@@ -250,5 +250,103 @@
       }
     ],
     "topic": "Curie law for paramagnets"
+  },
+  {
+    "id": "phy-05-q10",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Give three differences between diamagnetic, paramagnetic and ferromagnetic materials, with one example of each. [2]<br>(b) Two samples have relative permeability 0.96 and 500. Name the type of each, with a reason. [1]",
+    "model_answer": "*How much to write: a 3-row table, three examples and 2 lines for (b) · 5 minutes*\n\n**(a)** Differences in χ, in the field lines through the sample, and on heating:\n\n| Dia | Para | Ferro |\n|---|---|---|\n| $\\chi$ small, <u>negative</u> | $\\chi$ small, <u>positive</u> | $\\chi$ <u>very large</u>, positive |\n| field lines pushed out | drawn in a little | crowd inside |\n| heating: no effect | $\\chi$ falls as $\\frac1T$ | becomes para above $T_C$ |\n\n**Examples:** bismuth (dia), aluminium (para), iron (ferro).\n\n**(b)** Use $\\mu_r=1+\\chi$, so $\\chi=\\mu_r-1$.\n\n**First sample:**\n\n$$\\chi=0.96-1=-0.04$$\n\n$\\mu_r$ is <u>less than 1</u> and $\\chi$ is negative:\n\n$$\\boxed{\\text{diamagnetic}}$$\n\n**Second sample:**\n\n$$\\chi=500-1=499$$\n\n$\\mu_r$ is <u>much greater than 1</u>:\n\n$$\\boxed{\\text{ferromagnetic}}$$\n\n<mark>$\\mu_r<1$: diamagnetic. $\\mu_r$ just above 1: paramagnetic. $\\mu_r\\gg1$: ferromagnetic.</mark>\n\n:::tip Your answer must contain\n- three differences, each filled in for <u>all three</u> types\n- one correct example of each type\n- (b) the type <u>and</u> the reason from $\\mu_r$ or $\\chi$\n:::\n\n**Marks are lost for:** a difference given for only two of the types; copper or water written as paramagnetic; naming the samples in (b) with no reason.",
+    "scheme": [
+      {
+        "step": "Difference 1: $\\chi$ small and negative; small and positive; very large and positive (or the same in terms of $\\mu_r$).",
+        "marks": 0.5
+      },
+      {
+        "step": "Difference 2: field lines pushed out; drawn in slightly; crowd in strongly (or behaviour in a non-uniform field).",
+        "marks": 0.5
+      },
+      {
+        "step": "Difference 3: effect of temperature: none; $\\chi\\propto1/T$; paramagnetic above the Curie temperature.",
+        "marks": 0.5
+      },
+      {
+        "step": "One correct example of each type.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) $\\mu_r=0.96<1$ ($\\chi=-0.04$): diamagnetic.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\mu_r=500\\gg1$ ($\\chi=499$): ferromagnetic.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Pick bases you can fill in for all three types: the sign and size of χ, what the field lines do, and what heating does. For (b), ask whether each value is below 1, just above 1 or far above 1.",
+    "topic": "Magnetic materials"
+  },
+  {
+    "id": "phy-05-q11",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "State Gauss's law for magnetism and write it as an equation. What does it tell us about magnetic poles that Gauss's law of electrostatics does not say about charges?",
+    "model_answer": "*How much to write: about 5 lines, two small sketches if time allows · 3 minutes*\n\n**Gauss's law for magnetism:** the <u>net magnetic flux through any closed surface is zero</u>.\n\n$$\\boxed{\\oint\\vec B\\cdot d\\vec S=0}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 206\" role=\"img\" aria-label=\"Closed surface round a positive charge, and closed surface round a bar magnet\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"84\" cy=\"92\" rx=\"46\" ry=\"46\" class=\"u\" stroke-dasharray=\"5 4\" stroke-width=\"1.6\"/><circle cx=\"84\" cy=\"92\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M107.1,101.6L148.7,118.8\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M148.7,118.8L139.9,119.1L142.7,112.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M93.6,115.1L110.8,156.7\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M110.8,156.7L104.4,150.7L111.1,147.9Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M74.4,115.1L57.2,156.7\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M57.2,156.7L56.9,147.9L63.6,150.7Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M60.9,101.6L19.3,118.8\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M19.3,118.8L25.3,112.4L28.1,119.1Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M60.9,82.4L19.3,65.2\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M19.3,65.2L28.1,64.9L25.3,71.6Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M74.4,68.9L57.2,27.3\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M57.2,27.3L63.6,33.3L56.9,36.1Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M93.6,68.9L110.8,27.3\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M110.8,27.3L111.1,36.1L104.4,33.3Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M107.1,82.4L148.7,65.2\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M148.7,65.2L142.7,71.6L139.9,64.9Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M236,82H288V102H236Z\" stroke-width=\"1.8\"/><path d=\"M262,82L262,102\"/><ellipse cx=\"262\" cy=\"92\" rx=\"46\" ry=\"33\" class=\"u\" stroke-dasharray=\"5 4\" stroke-width=\"1.6\"/><path d=\"M288,96C332,102 314,140 262,140C210,140 192,102 236,96\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M257,140L266,135.9L266,144.1Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M288,96C354,102 336,168 262,168C188,168 170,102 236,96\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M257,168L266,163.9L266,172.1Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M288,88C332,82 314,44 262,44C210,44 192,82 236,88\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M257,44L266,40L266,48Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M288,88C354,82 336,16 262,16C188,16 170,82 236,88\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M257,16L266,11.9L266,20Z\" stroke=\"none\" fill=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"84\" y=\"82\" text-anchor=\"middle\">+q</text><text x=\"248\" y=\"97\" text-anchor=\"middle\" font-weight=\"bold\">S</text><text x=\"276\" y=\"97\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"84\" y=\"190\" text-anchor=\"middle\">net flux = q/ε₀</text><text x=\"262\" y=\"190\" text-anchor=\"middle\">net flux = 0</text></g></svg>\n<figcaption>Every line that leaves the surface round the magnet comes back in through it. The lines from a charge do not come back.</figcaption>\n</figure>\n\n**Compare with electrostatics:**\n\n$$\\oint\\vec E\\cdot d\\vec S=\\frac{q}{\\varepsilon_0}$$\n\nThis flux need not be zero, because a <u>single charge</u> can sit inside the surface. The magnetic flux is always zero, so no surface can ever enclose a single pole.\n\n<mark>Isolated magnetic poles (monopoles) do not exist: north and south poles always come in pairs.</mark>\n\nSo magnetic field lines have no start and no end; they are <u>closed loops</u>.\n\n:::tip Your answer must contain\n- the words \"<u>net</u> flux\" and \"<u>any closed</u> surface\"\n- the equation with the closed integral\n- \"no magnetic monopoles\", set against single charges, which do exist\n:::\n\n**Marks are lost for:** leaving out \"closed\"; writing that the field $\\vec B$ is zero on the surface (only the net flux is zero).",
+    "scheme": [
+      {
+        "step": "Net magnetic flux through any closed surface is zero.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\displaystyle\\oint\\vec B\\cdot d\\vec S=0$.",
+        "marks": 0.5
+      },
+      {
+        "step": "In electrostatics the flux is $q/\\varepsilon_0$, which need not be zero: single charges exist.",
+        "marks": 0.5
+      },
+      {
+        "step": "Magnetic monopoles do not exist: poles come in pairs (field lines are closed loops).",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Compare the right-hand sides of the two laws. What would have to sit inside the surface for the flux not to be zero?",
+    "topic": "Gauss's law for magnetism"
+  },
+  {
+    "id": "phy-05-q12",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "(a) A circular loop of radius $R$ carries a current $I$. Starting from its field on the axis, $B=\\dfrac{\\mu_0IR^2}{2(R^2+x^2)^{3/2}}$, show that far from the loop it behaves as a magnetic dipole, and name its magnetic moment. [1½]<br>(b) Why does a short bar magnet give a field of the same form on its axis? [½]",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Current loop and short bar magnet with the same moment m and the same axial field\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,48L316,48\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"250\" cy=\"48\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M250,48L296,48\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M296,48L288,51.6L288,44.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M130,140L316,140\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"250\" cy=\"140\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M250,140L296,140\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M296,140L288,143.6L288,136.4Z\" stroke=\"none\" fill=\"#E0B400\"/><ellipse cx=\"70\" cy=\"48\" rx=\"9\" ry=\"30\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M61,43L55.6,31L66.4,31Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M70,48L112,48\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M112,48L104,51.6L104,44.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,130H96V150H44Z\" stroke-width=\"1.8\"/><path d=\"M70,130L70,150\"/><path d=\"M98,140L126,140\" stroke=\"currentColor\" stroke-width=\"2.4\"/><path d=\"M126,140L118,143.6L118,136.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M70,90H70\" stroke-width=\"1\"/><path d=\"M150,92L70,92\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M70,92L78,88.4L78,95.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M170,92L250,92\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M250,92L242,95.6L242,88.4Z\" stroke=\"none\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"250\" y=\"38\" text-anchor=\"middle\">P</text><text x=\"300\" y=\"40\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"250\" y=\"130\" text-anchor=\"middle\">P</text><text x=\"300\" y=\"132\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"46\" y=\"34\" text-anchor=\"end\">I</text><text x=\"118\" y=\"42\" text-anchor=\"start\" font-weight=\"bold\">m</text><text x=\"57\" y=\"145\" text-anchor=\"middle\" font-weight=\"bold\">S</text><text x=\"83\" y=\"145\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"124\" y=\"132\" text-anchor=\"start\" font-weight=\"bold\">m</text><text x=\"160\" y=\"96.5\" text-anchor=\"middle\">x</text><text x=\"70\" y=\"184\" text-anchor=\"middle\">short bar magnet</text><text x=\"24\" y=\"14\" text-anchor=\"start\">current loop</text></g></svg>\n<figcaption>With the same moment m, the loop and the short magnet give the same field at a far point P on the axis.</figcaption>\n</figure>\n\n**(a)** Far away, $x\\gg R$, so $R^2$ can be dropped beside $x^2$:\n\n$$B=\\frac{\\mu_0IR^2}{2x^3}$$\n\nThe loop's <u>magnetic moment</u> is current × area, along the axis (right-hand rule):\n\n$$m=IA=I\\pi R^2$$\n\nPut $IR^2=\\dfrac m\\pi$:\n\n$$\\boxed{B=\\frac{\\mu_0}{4\\pi}\\,\\frac{2m}{x^3}}$$\n\nAn electric dipole has the same form on its axis:\n\n$$E=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{2p}{x^3}$$\n\n<mark>Same $1/x^3$ form, with $m$ in place of $p$: the loop is a magnetic dipole of moment $m=IA$.</mark>\n\n**(b)** A bar magnet is built of countless <u>atomic current loops lined up</u> the same way. Their moments add up to one moment $\\vec m$ from its S pole to its N pole, so its far field has the same form.\n\n:::tip Your answer must contain\n- the step $x\\gg R$, written out\n- $m=IA$ with its direction along the axis\n- the comparison with the electric dipole\n- (b) \"atomic current loops lined up\", or \"equivalent solenoid\"\n:::\n\n**Marks are lost for:** using $1/x^2$; writing $\\mu_0/4\\pi\\cdot m/x^3$, which is the field on the equatorial line; no direction for $\\vec m$.",
+    "scheme": [
+      {
+        "step": "For $x\\gg R$: $B=\\dfrac{\\mu_0IR^2}{2x^3}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$m=IA=I\\pi R^2$ along the axis, so $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{x^3}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Same form as the axial field of an electric dipole, with $m$ in place of $p$: the loop is a magnetic dipole.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) A bar magnet is made of lined-up atomic current loops (an equivalent solenoid), so it is a dipole too.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Drop R² beside x² when x is much larger than R. Then look for the area πR² hidden in the expression.",
+    "topic": "Magnetic dipole"
   }
 ]

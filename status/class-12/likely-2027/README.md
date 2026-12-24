@@ -22,8 +22,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] physics ch-02 Electrostatic Potential and Capacitance
 - [x] physics ch-03 Current Electricity
 - [x] physics ch-04 Moving Charges and Magnetism
-- [ ] physics ch-05 Magnetism and Matter
-- [ ] physics ch-06 Electromagnetic Induction
+- [x] physics ch-05 Magnetism and Matter
+- [x] physics ch-06 Electromagnetic Induction
 - [ ] physics ch-07 Alternating Current
 - [ ] physics ch-08 Electromagnetic Waves
 - [ ] physics ch-09 Ray Optics and Optical Instruments

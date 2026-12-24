@@ -166,20 +166,28 @@
     "marks": 3,
     "stars": 3,
     "label": "PYQ-style",
-    "stem": "Derive an expression for the mutual inductance of two long coaxial solenoids of the same length $l$, the inner of radius $r_1$ with $n_1$ turns per unit length and the outer with $n_2$ turns per unit length.",
-    "model_answer": "*How much to write: about 6 lines with a small sketch · 5 minutes*\n\nInner solenoid $S_1$ (radius $r_1$, $n_1$ turns per metre) inside outer solenoid $S_2$ ($n_2$ turns per metre), both of length $l$.\n\nPass current $I_2$ through the <u>outer</u> solenoid. Its field fills the inner one:\n\n$$B_2=\\mu_0n_2I_2$$\n\nFlux linked with the $N_1=n_1l$ turns of $S_1$ (area $\\pi r_1^2$):\n\n$$N_1\\Phi_1=(n_1l)(\\pi r_1^2)(\\mu_0n_2I_2)$$\n\n$$M=\\frac{N_1\\Phi_1}{I_2}$$\n\n$$\\boxed{M=\\mu_0n_1n_2\\pi r_1^2\\,l}$$\n\n<mark>The same value comes out if the current is passed through the inner one (M₁₂ = M₂₁).</mark>\n\n:::tip Your answer must contain\n- current in the <u>outer</u> coil and $B_2=\\mu_0n_2I_2$\n- the area of the <u>inner</u> coil, $\\pi r_1^2$\n- the boxed result\n:::\n\n**Marks are lost for:** using the outer radius; leaving out $n_1l$ turns.",
+    "stem": "Define mutual inductance. Derive an expression for the mutual inductance of two long coaxial solenoids of the same length $l$, the inner of radius $r_1$ with $n_1$ turns per unit length and the outer with $n_2$ turns per unit length.",
+    "model_answer": "*How much to write: about 8 lines with a small sketch · 5 minutes*\n\n**Mutual inductance** $M$ of two coils: the <u>flux linkage of one coil per unit current in the other</u>, $M=\\dfrac{N_1\\Phi_1}{I_2}$. SI unit: henry (H).\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Two coaxial solenoids of the same length, the inner one of radius r1\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M68.8,30A9,52 0 0 0 68.8,134\" stroke-width=\"1.5\"/><path d=\"M68.8,30A9,52 0 0 1 68.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M86.2,30A9,52 0 0 0 86.2,134\" stroke-width=\"1.5\"/><path d=\"M86.2,30A9,52 0 0 1 86.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M103.8,30A9,52 0 0 0 103.8,134\" stroke-width=\"1.5\"/><path d=\"M103.8,30A9,52 0 0 1 103.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M121.2,30A9,52 0 0 0 121.2,134\" stroke-width=\"1.5\"/><path d=\"M121.2,30A9,52 0 0 1 121.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M138.8,30A9,52 0 0 0 138.8,134\" stroke-width=\"1.5\"/><path d=\"M138.8,30A9,52 0 0 1 138.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M156.2,30A9,52 0 0 0 156.2,134\" stroke-width=\"1.5\"/><path d=\"M156.2,30A9,52 0 0 1 156.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M173.8,30A9,52 0 0 0 173.8,134\" stroke-width=\"1.5\"/><path d=\"M173.8,30A9,52 0 0 1 173.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M191.2,30A9,52 0 0 0 191.2,134\" stroke-width=\"1.5\"/><path d=\"M191.2,30A9,52 0 0 1 191.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M208.8,30A9,52 0 0 0 208.8,134\" stroke-width=\"1.5\"/><path d=\"M208.8,30A9,52 0 0 1 208.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M226.2,30A9,52 0 0 0 226.2,134\" stroke-width=\"1.5\"/><path d=\"M226.2,30A9,52 0 0 1 226.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M243.8,30A9,52 0 0 0 243.8,134\" stroke-width=\"1.5\"/><path d=\"M243.8,30A9,52 0 0 1 243.8,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M261.2,30A9,52 0 0 0 261.2,134\" stroke-width=\"1.5\"/><path d=\"M261.2,30A9,52 0 0 1 261.2,134\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M67.5,58A5,24 0 0 0 67.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M67.5,58A5,24 0 0 1 67.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M82.5,58A5,24 0 0 0 82.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M82.5,58A5,24 0 0 1 82.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M97.5,58A5,24 0 0 0 97.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M97.5,58A5,24 0 0 1 97.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M112.5,58A5,24 0 0 0 112.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M112.5,58A5,24 0 0 1 112.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M127.5,58A5,24 0 0 0 127.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M127.5,58A5,24 0 0 1 127.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M142.5,58A5,24 0 0 0 142.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M142.5,58A5,24 0 0 1 142.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M157.5,58A5,24 0 0 0 157.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M157.5,58A5,24 0 0 1 157.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M172.5,58A5,24 0 0 0 172.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M172.5,58A5,24 0 0 1 172.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M187.5,58A5,24 0 0 0 187.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M187.5,58A5,24 0 0 1 187.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M202.5,58A5,24 0 0 0 202.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M202.5,58A5,24 0 0 1 202.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M217.5,58A5,24 0 0 0 217.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M217.5,58A5,24 0 0 1 217.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M232.5,58A5,24 0 0 0 232.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M232.5,58A5,24 0 0 1 232.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M247.5,58A5,24 0 0 0 247.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M247.5,58A5,24 0 0 1 247.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M262.5,58A5,24 0 0 0 262.5,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M262.5,58A5,24 0 0 1 262.5,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M40,82L304,82\" stroke=\"#E0B400\" stroke-width=\"1.8\"/><path d=\"M304,82L296,85.6L296,78.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M283,82L283,58\" stroke-width=\"1\"/><path d=\"M283,58L285.7,64L280.3,64Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M100,24L92,34\" stroke-width=\"1\"/><path d=\"M48,100L66,98\" stroke-width=\"1\"/><path d=\"M155,158L62,158\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M62,158L70,154.4L70,161.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M175,158L268,158\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M268,158L260,161.6L260,154.4Z\" stroke=\"none\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"310\" y=\"86\" text-anchor=\"start\" font-weight=\"bold\">B₂</text><text x=\"289\" y=\"70\" text-anchor=\"start\">r₁</text><text x=\"166\" y=\"20\" text-anchor=\"middle\">outer S₂: n₂, current I₂</text><text x=\"44\" y=\"104\" text-anchor=\"end\">S₁</text><text x=\"44\" y=\"120\" text-anchor=\"end\">(n₁)</text><text x=\"165\" y=\"162.5\" text-anchor=\"middle\">l</text></g></svg>\n<figcaption>The field B₂ of the outer solenoid fills the inner one, whose turns enclose only the area πr₁².</figcaption>\n</figure>\n\nInner solenoid $S_1$ (radius $r_1$, $n_1$ turns per metre) inside outer solenoid $S_2$ ($n_2$ turns per metre), both of length $l$.\n\nPass current $I_2$ through the <u>outer</u> solenoid. Its field fills the inner one:\n\n$$B_2=\\mu_0n_2I_2$$\n\nFlux linked with the $N_1=n_1l$ turns of $S_1$ (area $\\pi r_1^2$):\n\n$$N_1\\Phi_1=(n_1l)(\\pi r_1^2)(\\mu_0n_2I_2)$$\n\n$$M=\\frac{N_1\\Phi_1}{I_2}$$\n\n$$\\boxed{M=\\mu_0n_1n_2\\pi r_1^2\\,l}$$\n\n<mark>The same value comes out if the current is passed through the inner one (M₁₂ = M₂₁).</mark>\n\n:::tip Your answer must contain\n- the definition: linkage of one coil per unit current in the <u>other</u>\n- current in the <u>outer</u> coil and $B_2=\\mu_0n_2I_2$\n- the area of the <u>inner</u> coil, $\\pi r_1^2$\n- the boxed result\n:::\n\n**Marks are lost for:** using the outer radius; leaving out $n_1l$ turns.",
     "scheme": [
       {
-        "step": "Diagram: inner solenoid $S_1$ inside outer $S_2$, length $l$. Current $I_2$ in $S_2$ gives $B_2=\\mu_0n_2I_2$ inside it.",
+        "step": "Mutual inductance: flux linkage of one coil per unit current in the other.",
+        "marks": 0.5
+      },
+      {
+        "step": "Sketch: inner solenoid $S_1$ inside outer $S_2$, length $l$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Current $I_2$ in $S_2$ gives $B_2=\\mu_0n_2I_2$ inside it.",
+        "marks": 0.5
+      },
+      {
+        "step": "Flux linked with $S_1$: $N_1\\Phi_1=(n_1l)(\\pi r_1^2)(\\mu_0n_2I_2)$.",
         "marks": 1
       },
       {
-        "step": "Flux linked with $S_1$: $N_1\\Phi_1=(n_1l)(\\pi r_1^2)(\\mu_0n_2I_2)$",
-        "marks": 1
-      },
-      {
-        "step": "$M=\\dfrac{N_1\\Phi_1}{I_2}=\\boxed{\\mu_0n_1n_2\\pi r_1^2l}$ (the same as $M_{21}$).",
-        "marks": 1
+        "step": "$M=\\dfrac{N_1\\Phi_1}{I_2}=\\mu_0n_1n_2\\pi r_1^2l$.",
+        "marks": 0.5
       }
     ],
     "hint": "Pass the current through the outer solenoid; its field fills the inner one.",
@@ -266,5 +274,227 @@
       }
     ],
     "topic": "Self-induction"
+  },
+  {
+    "id": "phy-06-q10",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Define the self-inductance of a coil. Derive an expression for the self-inductance of a long air-cored solenoid of length $l$, cross-section $A$ and $N$ turns. Show that the energy stored in an inductor $L$ carrying a current $I$ is $\\frac12LI^2$.",
+    "model_answer": "*How much to write: about 10 lines with a small sketch · 6 minutes*\n\n**Self-inductance** $L$: the <u>magnetic flux linkage of a coil per unit current</u> in it, $L=\\dfrac{N\\Phi}{I}$. SI unit: henry (H).\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Long solenoid of length l and cross-section A carrying a current I, with a uniform field inside\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M68.8,38A7,34 0 0 0 68.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M68.8,38A7,34 0 0 1 68.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M86.2,38A7,34 0 0 0 86.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M86.2,38A7,34 0 0 1 86.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M103.8,38A7,34 0 0 0 103.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M103.8,38A7,34 0 0 1 103.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M121.2,38A7,34 0 0 0 121.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M121.2,38A7,34 0 0 1 121.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M138.8,38A7,34 0 0 0 138.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M138.8,38A7,34 0 0 1 138.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M156.2,38A7,34 0 0 0 156.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M156.2,38A7,34 0 0 1 156.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M173.8,38A7,34 0 0 0 173.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M173.8,38A7,34 0 0 1 173.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M191.2,38A7,34 0 0 0 191.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M191.2,38A7,34 0 0 1 191.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M208.8,38A7,34 0 0 0 208.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M208.8,38A7,34 0 0 1 208.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M226.2,38A7,34 0 0 0 226.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M226.2,38A7,34 0 0 1 226.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M243.8,38A7,34 0 0 0 243.8,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M243.8,38A7,34 0 0 1 243.8,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M261.2,38A7,34 0 0 0 261.2,106\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M261.2,38A7,34 0 0 1 261.2,106\" class=\"u\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M46,56L300,56\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M300,56L292,59.6L292,52.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M46,72L300,72\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M300,72L292,75.6L292,68.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M46,88L300,88\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M300,88L292,91.6L292,84.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M68.8,106V150H40\"/><path d=\"M261.3,106V150H292\"/><path d=\"M40,150L56,150\" stroke=\"currentColor\"/><path d=\"M56,150L48,153.6L48,146.4Z\" stroke=\"none\" fill=\"currentColor\"/><ellipse cx=\"24\" cy=\"72\" rx=\"9\" ry=\"34\" stroke-dasharray=\"3 3\" stroke-width=\"1.2\"/><path d=\"M155,128L66,128\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M66,128L74,124.4L74,131.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M175,128L264,128\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M264,128L256,131.6L256,124.4Z\" stroke=\"none\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"36\" y=\"140\" text-anchor=\"end\">I</text><text x=\"306\" y=\"76\" text-anchor=\"start\" font-weight=\"bold\">B</text><text x=\"24\" y=\"28\" text-anchor=\"middle\">A</text><text x=\"165\" y=\"24\" text-anchor=\"middle\">N turns</text><text x=\"165\" y=\"132.5\" text-anchor=\"middle\">l</text></g></svg>\n<figcaption>Current I in the solenoid makes a uniform field B along its axis, and this field links all N turns.</figcaption>\n</figure>\n\n**Long solenoid:** the field inside is uniform:\n\n$$B=\\mu_0\\frac NlI$$\n\nEach turn has flux $\\Phi=BA$, so the <u>flux linkage of all $N$ turns</u> is\n\n$$N\\Phi=N\\times\\mu_0\\frac NlI\\times A$$\n\nDivide by $I$:\n\n$$\\boxed{L=\\frac{\\mu_0N^2A}{l}}$$\n\n**Energy stored:** while the current grows, the coil's back emf has size\n\n$$\\varepsilon=L\\frac{di}{dt}$$\n\nThe source works <u>against this back emf</u>. In time $dt$:\n\n$$dW=\\varepsilon\\,i\\,dt=L\\,i\\,di$$\n\nAdd this up from 0 to $I$:\n\n$$W=\\int_0^I L\\,i\\,di$$\n\n$$\\boxed{U=W=\\tfrac12LI^2}$$\n\n<mark>The work done against the back emf is stored as energy in the magnetic field.</mark>\n\n:::tip Your answer must contain\n- the definition in words: flux <u>linkage</u> per unit <u>current</u>\n- $B=\\mu_0(N/l)I$, then the linkage with all $N$ turns\n- $L\\propto N^2$ in the boxed result\n- \"work done against the back emf\", with the integral from 0 to $I$\n:::\n\n**Marks are lost for:** $N$ in place of $N^2$ (flux of one turn only); mixing up $N$ with $n=N/l$; writing $\\frac12LI^2$ with no integration.",
+    "scheme": [
+      {
+        "step": "Self-inductance: flux linkage per unit current, $N\\Phi=LI$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$B=\\mu_0\\dfrac NlI$ inside the solenoid.",
+        "marks": 0.5
+      },
+      {
+        "step": "Flux linkage $N\\Phi=N\\cdot\\mu_0\\dfrac NlI\\cdot A$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$L=\\dfrac{\\mu_0N^2A}{l}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Work against the back emf: $dW=\\varepsilon i\\,dt=Li\\,di$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Integrate from 0 to $I$: $U=\\frac12LI^2$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Find the flux linkage of all N turns, not of one turn, and divide by I. For the energy, find the work done against the back emf in a time dt, then integrate.",
+    "topic": "Self-inductance"
+  },
+  {
+    "id": "phy-06-q11",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "State Faraday's law of electromagnetic induction and Lenz's law. A bar magnet is dropped, N pole down, through a horizontal metal ring. Explain why its acceleration is less than $g$ both as it comes near the ring and as it moves away below it.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Faraday's law:** the size of the emf induced in a circuit equals the <u>rate of change of magnetic flux</u> through it:\n\n$$|\\varepsilon|=\\frac{d\\Phi_B}{dt}$$\n\n**Lenz's law:** the induced current flows in the direction that <u>opposes the change in flux</u> producing it.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"A magnet falling with its N pole down, above a metal ring and below it; the force of the ring on the magnet is upward both times\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"90\" cy=\"140\" rx=\"48\" ry=\"14\" class=\"u\" stroke-width=\"3.4\"/><path d=\"M77,40H103V92H77Z\" stroke-width=\"2\"/><path d=\"M77,66L103,66\"/><path d=\"M97,154L84,159.8L84,148.2Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M62,84L62,48\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M62,48L65.6,56L58.4,56Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M118,48L118,84\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M118,84L114.4,76L121.6,76Z\" stroke=\"none\" fill=\"currentColor\"/><ellipse cx=\"262\" cy=\"72\" rx=\"48\" ry=\"14\" class=\"u\" stroke-width=\"3.4\"/><path d=\"M249,112H275V164H249Z\" stroke-width=\"2\"/><path d=\"M249,138L275,138\"/><path d=\"M255,86L268,80.2L268,91.8Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M234,156L234,120\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M234,120L237.6,128L230.4,128Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M290,120L290,156\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M290,156L286.4,148L293.6,148Z\" stroke=\"none\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"90\" y=\"58\" text-anchor=\"middle\" font-weight=\"bold\">S</text><text x=\"90\" y=\"84\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"54\" y=\"64\" text-anchor=\"end\" font-weight=\"bold\">F</text><text x=\"126\" y=\"74\" text-anchor=\"start\">mg</text><text x=\"262\" y=\"130\" text-anchor=\"middle\" font-weight=\"bold\">S</text><text x=\"262\" y=\"156\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"226\" y=\"136\" text-anchor=\"end\" font-weight=\"bold\">F</text><text x=\"298\" y=\"146\" text-anchor=\"start\">mg</text><text x=\"90\" y=\"172\" text-anchor=\"middle\">top face of ring: N</text><text x=\"90\" y=\"190\" text-anchor=\"middle\">repels the N pole</text><text x=\"262\" y=\"46\" text-anchor=\"middle\">lower face of ring: N</text><text x=\"262\" y=\"190\" text-anchor=\"middle\">attracts the S pole</text><text x=\"90\" y=\"220\" text-anchor=\"middle\" font-weight=\"bold\">coming near</text><text x=\"262\" y=\"220\" text-anchor=\"middle\" font-weight=\"bold\">moving away</text></g></svg>\n<figcaption>The current in the ring reverses as the magnet passes, but the force F on the magnet is upward both times.</figcaption>\n</figure>\n\n- **Coming near:** the flux through the ring grows. The induced current makes the <u>top face of the ring a N pole</u>, which repels the magnet: the force is upward.\n- **Moving away:** the flux falls, so the current reverses. The <u>lower face becomes a N pole</u> and attracts the magnet's S pole: the force is again upward.\n\nThe upward force $F$ acts against the weight both times:\n\n$$\\boxed{a=\\frac{mg-F}{m}<g}$$\n\n<mark>The ring always opposes the motion of the magnet; the energy lost by the magnet becomes heat in the ring.</mark>\n\n:::tip Your answer must contain\n- \"<u>rate of change</u> of flux\" in Faraday's law\n- \"opposes the <u>change</u>\" in Lenz's law\n- the pole on the near face of the ring <u>in both stages</u>\n- upward force, so $a<g$\n:::\n\n**Marks are lost for:** \"opposes the flux\" in place of \"opposes the change in flux\"; explaining only the coming-near stage; saying that the magnet moves up or stops.",
+    "scheme": [
+      {
+        "step": "Faraday's law: induced emf equals the rate of change of magnetic flux.",
+        "marks": 0.5
+      },
+      {
+        "step": "Lenz's law: the induced current opposes the change in flux that produces it.",
+        "marks": 0.5
+      },
+      {
+        "step": "Coming near: near face of the ring is a N pole, repels the magnet; upward force, $a<g$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Moving away: the current reverses and the ring attracts the magnet's S pole; upward force again, $a<g$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Ask what is happening to the flux through the ring in each stage, growing or falling. Then decide which pole the near face of the ring must show to oppose that.",
+    "topic": "Lenz law"
+  },
+  {
+    "id": "phy-06-q12",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**The ring that jumps.** A teacher slips a light aluminium ring over the long iron core of a coil, so that it rests just above the coil. The coil is joined through a switch to a battery. When the switch is closed, the ring jumps up the core and then drops back. With another ring of the same size, which has a narrow cut through it, nothing is seen to happen.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 222\" role=\"img\" aria-label=\"A light metal ring round the iron core of a coil joined to a battery and a switch\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M112,26V170M138,26V170M112,26A13,4 0 0 1 138,26A13,4 0 0 1 112,26M112,170H138\" stroke-width=\"1.5\"/><path d=\"M106,100C106,107 144,107 144,100\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,109C106,116 144,116 144,109\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,118C106,125 144,125 144,118\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,127C106,134 144,134 144,127\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,136C106,143 144,143 144,136\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,145C106,152 144,152 144,145\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,154C106,161 144,161 144,154\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,163C106,170 144,170 144,163\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M106,100H60V186H112\"/><path d=\"M144,163H200V186H176\"/><path d=\"M112,176L112,196\"/><path d=\"M120,180L120,192\" stroke-width=\"3\"/><path d=\"M120,186L142,186\"/><circle cx=\"144\" cy=\"186\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"174\" cy=\"186\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M144,186L168,172\"/><path d=\"M112,74A34,10 0 1 0 138,74\" stroke=\"#E0B400\" stroke-width=\"3.6\"/><path d=\"M170,72L170,40\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M170,40L173.6,48L166.4,48Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M162,80L192,82\" stroke-width=\"1\"/><path d=\"M150,120L190,118\" stroke-width=\"1\"/><path d=\"M104,32L110,36\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"160\" y=\"208\" text-anchor=\"middle\">switch</text><text x=\"108\" y=\"216\" text-anchor=\"middle\">battery</text><text x=\"178\" y=\"52\" text-anchor=\"start\">jumps</text><text x=\"196\" y=\"86\" text-anchor=\"start\">light aluminium ring</text><text x=\"196\" y=\"122\" text-anchor=\"start\">coil</text><text x=\"74\" y=\"34\" text-anchor=\"middle\">iron core</text></g></svg>\n<figcaption>The ring sits loosely round the core, just above the coil.</figcaption>\n</figure>",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "At the moment the switch is closed, the current induced in the ring, compared with the current in the coil, flows",
+        "marks": 1,
+        "options": [
+          "in the same sense",
+          "in the opposite sense",
+          "first in the opposite sense and then along the core",
+          "only if the ring touches the coil"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** The flux through the ring is growing, so the induced current opposes the growth by circling the other way (Lenz's law)."
+      },
+      {
+        "id": "ii",
+        "stem": "The flux through the ring rises from zero to 4.0 mWb in 20 ms. The average emf induced in the ring is",
+        "marks": 1,
+        "options": [
+          "0.02 V",
+          "0.08 V",
+          "0.2 V",
+          "5 V"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{4.0\\times10^{-3}}{20\\times10^{-3}}=0.2$ V."
+      },
+      {
+        "id": "iii",
+        "stem": "The ring with the cut does not jump because",
+        "marks": 1,
+        "options": [
+          "an emf is induced in it, but no current can flow",
+          "no emf is induced in it",
+          "the current in it is too small to see, but the force is the same",
+          "the cut lets the flux escape"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** The flux still changes, so there is an emf, but the path is open: no current, no force."
+      },
+      {
+        "id": "iv",
+        "stem": "The switch is kept closed and the current in the coil becomes steady. The uncut ring then",
+        "marks": 1,
+        "options": [
+          "floats above the coil",
+          "keeps jumping up and down",
+          "carries a steady induced current",
+          "carries no induced current and rests on the coil"
+        ],
+        "answer": "D",
+        "model_answer": "**(D)** Steady current, steady flux: no emf and no current in the ring."
+      }
+    ],
+    "model_answer": "*How much to write: the option and a one-line reason for each part · 5 minutes*\n\n**(i) (B) in the opposite sense.** The coil's flux through the ring grows from zero. By <u>Lenz's law</u> the ring's current <u>opposes this growth</u>, so it circles the other way. <mark>Opposite currents repel, and the ring jumps.</mark>\n\n**(ii) (C) 0.2 V.**\n\n$$|\\varepsilon|=\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{4.0\\times10^{-3}}{20\\times10^{-3}}$$\n\n$$\\boxed{|\\varepsilon|=0.2\\ \\text{V}}$$\n\n**(iii) (A) an emf but no current.** The flux through the cut ring still changes, so there is an emf across the cut. The <u>path is not closed</u>, so no current flows and there is no force to lift the ring.\n\n**(iv) (D) no induced current.** A <u>steady current gives a steady flux</u>. With no change of flux there is no emf, so only the ring's weight acts and it rests on the coil.\n\n:::tip Your answer must contain\n- the option letter with a one-line reason\n- \"opposes the <u>change</u> in flux\" in (i)\n- milliweber and millisecond both changed to SI units in (ii)\n- in (iii), the difference between an induced <u>emf</u> and an induced <u>current</u>\n:::\n\n**Marks are lost for:** saying that the cut ring has no emf; thinking that a large steady flux keeps the ring up; writing only the letters when reasons are asked.",
+    "hint": "Two questions settle every part: is the flux through the ring changing at that moment, and is there a closed path for a current?",
+    "topic": "Lenz law"
+  },
+  {
+    "id": "phy-06-q13",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Draw a labelled diagram of an AC generator. State its principle and explain how it works. Derive the expression $\\varepsilon=NBA\\omega\\sin\\omega t$ for the emf it produces. In which position of the coil is the emf greatest?",
+    "model_answer": "*How much to write: a labelled diagram, about 12 lines and a small graph · 9 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 312\" role=\"img\" aria-label=\"AC generator: coil ABCD between the poles of a magnet, two slip rings, two brushes and a load\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10,45H62V155H10Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M350,45H298V155H350Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M68,78L112,78\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M112,78L104,81.6L104,74.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M248,78L292,78\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M292,78L284,81.6L284,74.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M68,122L112,122\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M112,122L104,125.6L104,118.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M248,122L292,122\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M292,122L284,125.6L284,118.4Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M180,18L180,282\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><path d=\"M172,188V152L128,158V58L232,42V142L188,148V188\" stroke-width=\"2.4\"/><path d=\"M188,196V222\" stroke-width=\"2.4\" stroke-dasharray=\"3 3\"/><path d=\"M128,96L132.5,106L123.5,106Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M232,104L227.5,94L236.5,94Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M166,52.2L156.8,58.2L155.4,49.3Z\" stroke=\"none\" fill=\"currentColor\"/><ellipse cx=\"180\" cy=\"190\" rx=\"24\" ry=\"7\" stroke-width=\"1.8\"/><path d=\"M156,190V201A24,7 0 0 0 204,201V190\" stroke-width=\"1.8\"/><path d=\"M205,193H219V202H205Z\" stroke=\"#E0B400\" fill=\"#E0B400\" stroke-width=\"1\"/><ellipse cx=\"180\" cy=\"226\" rx=\"24\" ry=\"7\" stroke-width=\"1.8\"/><path d=\"M156,226V237A24,7 0 0 0 204,237V226\" stroke-width=\"1.8\"/><path d=\"M205,229H219V238H205Z\" stroke=\"#E0B400\" fill=\"#E0B400\" stroke-width=\"1\"/><path d=\"M219,197.5H300V205\"/><path d=\"M219,233.5H300V240\"/><path d=\"M294,205H306V240H294Z\" stroke-width=\"1.6\"/><path d=\"M134,201L153,196\" stroke-width=\"1\"/><path d=\"M134,206L153,228\" stroke-width=\"1\"/><path d=\"M236,250L214,241\" stroke-width=\"1\"/><path d=\"M244,250L226,215L215,206\" stroke-width=\"1\"/><path d=\"M200,282A20,7 0 1 1 160,282\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M200,281L204.1,290L195.9,290Z\" stroke=\"none\" fill=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"36\" y=\"105\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"324\" y=\"105\" text-anchor=\"middle\" font-weight=\"bold\">S</text><text x=\"90\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\">B</text><text x=\"118\" y=\"174\" text-anchor=\"middle\">A</text><text x=\"118\" y=\"56\" text-anchor=\"middle\">B</text><text x=\"243\" y=\"40\" text-anchor=\"middle\">C</text><text x=\"243\" y=\"152\" text-anchor=\"middle\">D</text><text x=\"314\" y=\"227\" text-anchor=\"start\">load</text><text x=\"100\" y=\"206\" text-anchor=\"middle\">slip rings</text><text x=\"252\" y=\"264\" text-anchor=\"middle\">brushes</text><text x=\"210\" y=\"292\" text-anchor=\"start\" font-weight=\"bold\">ω</text><text x=\"120\" y=\"302\" text-anchor=\"middle\">axle turned</text></g></svg>\n<figcaption>AC generator. Each end of the coil ABCD has its own slip ring; the brushes stay still and touch the turning rings.</figcaption>\n</figure>\n\n**Principle:** <u>electromagnetic induction</u>. When a coil turns in a magnetic field, the flux through it changes, so an emf is induced in it.\n\n**Working**\n- An outside agent (steam, falling water) turns the coil $ABCD$ in the field $\\vec B$. The two long sides $AB$ and $CD$ <u>cut the field</u>.\n- In one half turn the induced current flows along $ABCD$. In the next half turn each long side moves the other way across the field, so the current flows along $DCBA$.\n- Each end of the coil stays joined to its <u>own slip ring</u>. The rings turn with the coil, and the fixed carbon <u>brushes</u> pass the current to the load.\n- So the current in the load <u>reverses every half turn</u>: it is alternating.\n\n**Derivation**\n\nLet the coil have $N$ turns of area $A$ and turn at a steady angular speed ω. If its normal is along $\\vec B$ at $t=0$, then at time $t$ the normal makes the angle $\\theta=\\omega t$ with $\\vec B$. Flux linkage:\n\n$$N\\Phi=NBA\\cos\\omega t$$\n\nBy Faraday's law:\n\n$$\\varepsilon=-\\frac{d(N\\Phi)}{dt}$$\n\n$$\\varepsilon=-NBA\\,\\frac{d}{dt}(\\cos\\omega t)$$\n\n$$\\boxed{\\varepsilon=NBA\\omega\\sin\\omega t}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Graph of the emf of the generator against time, a sine curve\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36,75L322,75\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M322,75L314,78.6L314,71.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M36,140L36,10\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M36,10L39.6,18L32.4,18Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M36,75L40,70.3L44,65.6L48,61.1L52,56.7L56,52.5L60,48.5L64,44.9L68,41.6L72,38.6L76,36L80,33.9L84,32.2L88,31L92,30.2L96,30L100,30.2L104,31L108,32.2L112,33.9L116,36L120,38.6L124,41.6L128,44.9L132,48.5L136,52.5L140,56.7L144,61.1L148,65.6L152,70.3L156,75L160,79.7L164,84.4L168,88.9L172,93.3L176,97.5L180,101.5L184,105.1L188,108.4L192,111.4L196,114L200,116.1L204,117.8L208,119L212,119.8L216,120L220,119.8L224,119L228,117.8L232,116.1L236,114L240,111.4L244,108.4L248,105.1L252,101.5L256,97.5L260,93.3L264,88.9L268,84.4L272,79.7L276,75\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M36,30L96,30\" stroke=\"#E0B400\" stroke-dasharray=\"4 3\"/><circle cx=\"96\" cy=\"30\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M156,71L156,79\"/><path d=\"M276,71L276,79\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"30\" y=\"34\" text-anchor=\"end\">ε₀</text><text x=\"28\" y=\"14\" text-anchor=\"end\">ε</text><text x=\"28\" y=\"80\" text-anchor=\"end\">0</text><text x=\"326\" y=\"92\" text-anchor=\"end\">t</text><text x=\"163\" y=\"68\" text-anchor=\"start\">T/2</text><text x=\"276\" y=\"95\" text-anchor=\"middle\">T</text><text x=\"108\" y=\"26\" text-anchor=\"start\">coil’s plane along B</text></g></svg>\n<figcaption>The emf reverses every half turn: an alternating emf of peak NBAω.</figcaption>\n</figure>\n\n**Greatest emf:** $\\varepsilon_0=NBA\\omega$, when $\\sin\\omega t=1$.\n\n<mark>The emf is greatest when the plane of the coil is parallel to $\\vec B$: the flux is zero, but it is changing fastest.</mark>\n\n:::tip Your answer must contain\n- a diagram with <u>poles, coil, two slip rings, brushes and load</u> labelled\n- the principle in one line\n- why the current reverses every half turn\n- $N\\Phi=NBA\\cos\\omega t$ <u>before</u> you differentiate\n- the peak value and the position of the coil for it\n:::\n\n**Marks are lost for:** one split ring in place of two slip rings (that gives DC); starting from the final formula; leaving out $N$; \"greatest when the flux is greatest\".",
+    "scheme": [
+      {
+        "step": "Diagram: coil between the poles of a magnet.",
+        "marks": 0.5
+      },
+      {
+        "step": "Two slip rings and brushes shown and labelled.",
+        "marks": 0.5
+      },
+      {
+        "step": "Load and direction of rotation shown.",
+        "marks": 0.5
+      },
+      {
+        "step": "Principle: electromagnetic induction; the flux through the turning coil changes.",
+        "marks": 0.5
+      },
+      {
+        "step": "Working: each long side reverses its motion across the field every half turn, so the current reverses.",
+        "marks": 0.5
+      },
+      {
+        "step": "Slip rings and brushes pass this alternating current to the load.",
+        "marks": 0.5
+      },
+      {
+        "step": "Flux linkage $N\\Phi=NBA\\cos\\omega t$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon=-\\dfrac{d(N\\Phi)}{dt}=NBA\\omega\\sin\\omega t$.",
+        "marks": 1
+      },
+      {
+        "step": "Greatest, $NBA\\omega$, when the plane of the coil is parallel to $\\vec B$.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Write the flux linkage first, when the normal of the coil makes the angle ωt with the field. Faraday's law then gives the emf in one step of differentiation.",
+    "topic": "AC generator"
+  },
+  {
+    "id": "phy-06-q14",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A metal rod of length $l$ turns about one end with angular speed $\\omega$ in a uniform field $B$ normal to the plane of rotation. Derive an expression for the emf between its ends. Find the emf for a rod of length 0.5 m making 10 revolutions per second in a field of 0.4 T.",
+    "model_answer": "*How much to write: a sketch and about 8 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 226\" role=\"img\" aria-label=\"Rod OA turning about O in a field into the page, with a small element dr at distance r\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70.5,112.5L77.5,119.5M70.5,119.5L77.5,112.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M108.5,74.5L115.5,81.5M108.5,81.5L115.5,74.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M108.5,112.5L115.5,119.5M108.5,119.5L115.5,112.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M108.5,150.5L115.5,157.5M108.5,157.5L115.5,150.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M146.5,150.5L153.5,157.5M146.5,157.5L153.5,150.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M146.5,188.5L153.5,195.5M146.5,195.5L153.5,188.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M184.5,150.5L191.5,157.5M184.5,157.5L191.5,150.5\" class=\"u\" stroke-width=\"1\"/><path d=\"M212.5,106.5L219.5,113.5M212.5,113.5L219.5,106.5\" class=\"u\" stroke-width=\"1\"/><ellipse cx=\"150\" cy=\"116\" rx=\"92\" ry=\"92\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M150,116L222.5,59.4\" class=\"u\" stroke-width=\"5\"/><path d=\"M191,84L197.3,79.1\" stroke=\"#E0B400\" stroke-width=\"6\"/><circle cx=\"150\" cy=\"116\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M194.1,81.5L173.2,54.7\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M173.2,54.7L181,58.8L175.3,63.3Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M198.1,85.5L262,122\" stroke-width=\"1\"/><path d=\"M255,101.2A106,106 0 0 0 245.3,69.5\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M244.4,67.9L251.3,73.4L244.9,76.6Z\" stroke=\"none\" fill=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"140\" y=\"132\" text-anchor=\"middle\">O</text><text x=\"230.5\" y=\"57.4\" text-anchor=\"start\" font-weight=\"bold\">A</text><text x=\"167.2\" y=\"51.7\" text-anchor=\"end\">v = ωr</text><text x=\"266\" y=\"127\" text-anchor=\"start\">dr at r</text><text x=\"266\" y=\"90\" text-anchor=\"start\" font-weight=\"bold\">ω</text><text x=\"334\" y=\"204\" text-anchor=\"end\">B into page</text></g></svg>\n<figcaption>Rod OA turns about O. The element dr at distance r moves at speed ωr across the field.</figcaption>\n</figure>\n\n**Derivation:** take a small element $dr$ at a distance $r$ from the fixed end $O$. Its speed is $v=\\omega r$, at right angles to the rod and to $\\vec B$. The motional emf across it is\n\n$$d\\varepsilon=Bv\\,dr=B\\omega r\\,dr$$\n\n<mark>The speed is not the same along the rod, so we add up the small emfs from $r=0$ to $r=l$.</mark>\n\n$$\\varepsilon=\\int_0^lB\\omega r\\,dr$$\n\n$$\\boxed{\\varepsilon=\\tfrac12B\\omega l^2}$$\n\n**Given:** $l=0.5$ m, $\\nu=10$ rev s⁻¹, $B=0.4\\ \\text{T}$<br>\n**To find:** $\\varepsilon$\n\n**Solution:** first change revolutions per second to <u>radian per second</u>:\n\n$$\\omega=2\\pi\\nu=2\\pi\\times10=62.8\\ \\text{rad s}^{-1}$$\n\n$$\\varepsilon=\\tfrac12\\times0.4\\times62.8\\times(0.5)^2$$\n\n$$\\boxed{\\varepsilon\\approx3.1\\ \\text{V}}$$\n\n:::tip Your answer must contain\n- a sketch with $O$, $dr$ and the direction of $\\vec B$\n- $v=\\omega r$ for the element\n- the integral with its limits, 0 to $l$\n- $\\omega=2\\pi\\nu$ before the numbers go in\n- the answer in volt\n:::\n\n**Marks are lost for:** using $Blv$ with the speed of the far end (that gives twice the answer); putting ω = 10; not squaring $l$.",
+    "scheme": [
+      {
+        "step": "Element $dr$ at distance $r$ from the fixed end moves at $v=\\omega r$ (sketch).",
+        "marks": 0.5
+      },
+      {
+        "step": "$d\\varepsilon=B\\omega r\\,dr$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon=\\displaystyle\\int_0^lB\\omega r\\,dr=\\frac12B\\omega l^2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\omega=2\\pi\\nu=62.8$ rad s⁻¹.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon=\\frac12\\times0.4\\times62.8\\times(0.5)^2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon\\approx3.1$ V.",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Points on the rod move at different speeds. Take a small piece dr at a distance r, write its emf, and add up. Turn revolutions per second into rad/s first.",
+    "topic": "Motional emf"
   }
 ]
