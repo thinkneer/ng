@@ -9401,36 +9401,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit I+II: 16 marks together (CBSE 2026–27); Ch 3 is usually 5–7 of them (estimate)",
-                      "summary": "Drift velocity · Ohm's law and resistivity · temperature dependence · emf and internal resistance · cells · Kirchhoff's rules · Wheatstone bridge",
-                      "questions": 18,
+                      "summary": "Drift velocity · Ohm's law, resistivity and their limits · temperature and heaters · power and bulbs · emf, internal resistance, cells · Kirchhoff's rules · cube of wires · Wheatstone bridge, balanced and not",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 5,
-                        "ar": 2,
-                        "case": 1,
-                        "vsa2": 3,
-                        "sa3": 6,
-                        "la5": 1
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 6,
+                        "sa3": 9,
+                        "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 5,
-                        "video": 3,
-                        "numerical": 6,
+                        "figure": 14,
+                        "video": 5,
+                        "numerical": 10,
                         "draw": 2,
+                        "explain": 1,
                         "mnemonic": 2,
-                        "derive": 2,
-                        "graph": 3,
-                        "fill": 1,
+                        "derive": 3,
+                        "fill": 3,
+                        "graph": 5,
                         "compare": 1,
                         "steps": 1
                       },
-                      "words": 2663,
-                      "read_minutes": 9,
+                      "words": 4921,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 5,
                       "book": {
                         "file": "leph103",
@@ -9455,8 +9461,20 @@
                             "notes": "Ohm's law, resistance and resistivity"
                           },
                           {
+                            "at": "Example 3.1",
+                            "notes": "Slow electrons, large currents"
+                          },
+                          {
+                            "at": "3.6 LIMITATIONS OF",
+                            "notes": "Where Ohm's law fails"
+                          },
+                          {
                             "at": "3.8 TEMPERATURE DEPENDENCE OF",
                             "notes": "How resistivity changes with temperature"
+                          },
+                          {
+                            "at": "Example 3.3",
+                            "notes": "Why a heater settles at one temperature"
                           },
                           {
                             "at": "3.9 ELECTRICAL ENERGY, POWER",
@@ -9467,16 +9485,28 @@
                             "notes": "EMF, internal resistance and cells"
                           },
                           {
+                            "at": "3.11 CELLS IN SERIES",
+                            "notes": "Cells in series and in parallel"
+                          },
+                          {
                             "at": "3.12 KIRCHHOFF’S RULES",
                             "notes": "Kirchhoff's rules"
                           },
                           {
+                            "at": "Example 3.5",
+                            "notes": "Using symmetry in a network"
+                          },
+                          {
                             "at": "3.13 WHEATSTONE BRIDGE",
                             "notes": "The Wheatstone bridge"
+                          },
+                          {
+                            "at": "Example 3.7",
+                            "notes": "A bridge that is not balanced"
                           }
                         ]
                       },
-                      "cards": 12,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
