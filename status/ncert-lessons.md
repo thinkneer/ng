@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-06:** a chapter about change needs graphs: one flux graph with its emf graph under it answers half the board's reasoning questions. Draw the two on one time axis.
+- Look for what does *not* depend on time (induced charge, emf × time, momentum). It turns three separate results into one idea and gives a famous problem without calculus.
+- A formula in `formulas.md` with no home in the notes (here q = NΔΦ/R) marks a missing section: compare the two files first.
+- The unit colour differs by unit (Unit IV is burnt orange, close to the gold). Never write "blue" in a caption, and draw a curve that sits beside a gold one in the dark ink.
+- The book moves topics between chapters (the AC generator is 6.8): give the idea here and link the page that holds the full machine.
 - **25 Dec 2026, Class 12 Physics ch-05:** for "can this be a magnetic field?" pictures teach three tests (does a line end, do two cross, does it stop dead at an edge), then let the student judge four drawings before tapping.
 - A qualitative chapter still needs one contest: field lining moments up against heat shaking them. Curie's law, saturation and the Curie temperature all follow from it.
 - Compare the book's own numbers with each other: the domain size and its atom count do not fit. Say so in a side note.
