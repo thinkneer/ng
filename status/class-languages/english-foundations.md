@@ -3,7 +3,7 @@
 _Second book of the Language Foundations class (admin request, 17 Dec 2026: "language fundamentals for English", within three weeks, by about 8 Jan 2027). Class `languages`, stream `general`, subject `english-foundations`, route `#/languages/english-foundations`. Not CBSE, no exam: **depth-first** like the Hindi book (CLAUDE.md §1e, §1f). Tone: mature and deep, for readers of any class who want to understand English, not just pass in it._
 
 ## Where it shows
-- Home → *Read for its own sake* → Language Foundations → Foundations of English; Today's "nearby" list.
+- The Language Foundations class at the top of the Library (CLAUDE.md §1f; Home's old *Read for its own sake* row went in the 22 Dec trim).
 - Library → English tab → card **First, the foundations** at the top, straight to the roadmap (the Hindi tab keeps its own card).
 - The roadmap (`roadmap.json`, English words) shows where the reader has reached: a stage is done when every written chapter in it has its L tick.
 
@@ -35,9 +35,9 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 | 5 Style | 14 | Idioms and phrasal verbs | 4 Jan | ✓ 18 Dec |
 | | 15 | Figures of speech | 4 Jan | ✓ 18 Dec |
 | | 16 | The paragraph and plain prose | 4 Jan | ✓ 18 Dec |
-| 6 Poetic craft | 17 | Metre and rhythm | 7 Jan | |
-| | 18 | Form, tone and imagery | 7 Jan | |
-| | | Final read-through on a phone, links, roadmap | 8 Jan | |
+| 6 Poetic craft | 17 | Metre and rhythm | 7 Jan | ✓ 25 Dec |
+| | 18 | Form, tone and imagery | 7 Jan | ✓ 25 Dec |
+| | | Final read-through on a phone, links, roadmap | 8 Jan | ✓ 25 Dec |
 
 ## Pronunciation (admin decision, 18 Dec 2026: "phone voice plus real recordings")
 - Every English Dictionary word has a speaker button (`app/speak.js`): the phone's own English voice (Web Speech API, en-GB first, then en-IN, then any English).
@@ -56,6 +56,8 @@ _Second book of the Language Foundations class (admin request, 17 Dec 2026: "lan
 
 - 18 Dec 2026, batch 5: Step 5 complete (over two weeks early): ch-14 Idioms and phrasal verbs (literal to figurative, dead metaphors and clichés, mixed metaphors, separable vs inseparable phrasal verbs with the pronoun-between rule in a figure, register), ch-15 Figures of speech (tenor / vehicle / ground in a Venn figure, simile and metaphor, personification, antithesis, oxymoron vs paradox, three ironies, sound devices, hyperbole and litotes, metonymy and synecdoche, name → quote → unpack → effect, English names beside अलंकार), ch-16 The paragraph and plain prose (paragraph shape with the topic sentence in gold, unity, PEEL, cohesion vs coherence, linkers by job, nominalisation, end-focus, plain English that stays formal, revising in four rounds); each with notes, Must know, Key rules, 24 problems and 12 cards; 19 new Dictionary entries plus English senses on 11 existing ones. Gold labels in the ch-12 and ch-13 figures fixed (a duplicate fill showed them white). build-index 0 warnings; content-check 0 FAIL / 0 WARN (ch-12–16); smoke OK. Commons still 429 for *west*.
 
+- 25 Dec 2026, batch 6 (book complete): ch-17 Metre and rhythm (English counts stresses, the दोहा counts मात्राएँ; the five feet in a figure; scansion in four steps on Gray's line; tetrameter and pentameter; metre against rhythm: the inverted first foot of *Richard III*, Hamlet's feminine ending, caesura, end-stopping and enjambment in *Endymion*; rhyme and its kinds, rhyme schemes, heroic couplets, blank and free verse) and ch-18 Form, tone and imagery (form as a promise and the free-verse line break; ballad, ode, elegy; Petrarchan and Shakespearean sonnets side by side with the turn in gold, Keats's Chapman's Homer and Sonnet 130; speaker, persona and *My Last Duchess*; tone and mood and how tone is made; imagery and symbol with *To Autumn* and *The Tyger*; reading a poem in seven moves). Each has notes, Must know, Key rules, 24 problems and 12 cards; 24 new Dictionary entries plus English senses on 8 existing ones. **Read-through (25 Dec):** every chapter's Read, Must know, Practice, Paper and Cards opened on a 390 px phone with no errors; all 513 in-app links from the book (Library works, Dictionary words, chapters) open; the 10 ch-02 recordings load; content-check 0 FAIL / 0 WARN on all 18 chapters. The roadmap's how-to line now says *I have read this* (the tick the steps flow uses) instead of the old L tick. Commons still 429 for *west* (phone voice reads it).
+
 ## What's next
-- Step 6 (ch-17 Metre and rhythm, ch-18 Form, tone and imagery; unit F, colour 4A4E8C), due 7 Jan; then the final read-through on 8 Jan.
+- The book is complete (18 chapters, 6 steps) for the 11 Jan launch. Anything more only on Niyaz's request (§6a): e.g. the *west* recording when Commons allows.
 - Words already in the Dictionary that later chapters can link: clause, subordinate-clause, conjunction, subordinating-conjunction, parallelism, subjunctive, hypothetical, passive-voice, agent, transitive-verb, suffix and prefix (English sense), compound-word, metaphor, simile, metre, rhythm, etymology, register.
