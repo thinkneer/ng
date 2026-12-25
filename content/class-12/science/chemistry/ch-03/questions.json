@@ -458,5 +458,131 @@
     ],
     "hint": "(b) Write the Arrhenius equation twice, once for each temperature, then subtract. (c) Put the numbers into the result of (b) and solve for E_a.",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
+  },
+  {
+    "id": "chem-c03-q04",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A first-order reaction is 25% complete in 20 minutes. (i) Calculate the time for 75% completion. (ii) Show that the time for 99% completion is twice the time for 90% completion. ($\\log2=0.3010$, $\\log3=0.4771$)",
+    "hint": "Turn each percentage completed into a percentage left. The first piece of data gives k.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**Given:** first order; 25% complete at $t=20$ min, so 75% is <u>left</u><br>\n**To find:** (i) $t$ for 75% completion (ii) $t_{99\\%}:t_{90\\%}$\n\n**Formula:**\n\n$$k=\\frac{2.303}{t}\\log\\frac{[R]_0}{[R]}$$\n\n**Solution (i):** take $[R]_0=100$.\n\n$$\\begin{aligned}k&=\\frac{2.303}{20}\\log\\frac{100}{75}\\\\&=\\frac{2.303}{20}\\times0.1249\\\\&=1.438\\times10^{-2}\\ \\text{min}^{-1}\\end{aligned}$$\n\nAt 75% completion, 25% is left:\n\n$$\\begin{aligned}t&=\\frac{2.303}{k}\\log\\frac{100}{25}\\\\&=\\frac{2.303\\times0.6020}{1.438\\times10^{-2}}\\end{aligned}$$\n\n$$\\boxed{t\\approx96.4\\ \\text{min}}$$\n\n**(ii)** At 99% completion 1% is left; at 90% completion 10% is left.\n\n$$t_{99\\%}=\\frac{2.303}{k}\\log\\frac{100}{1}=\\frac{2.303}{k}\\times2$$\n\n$$t_{90\\%}=\\frac{2.303}{k}\\log\\frac{100}{10}=\\frac{2.303}{k}\\times1$$\n\n<mark>Dividing, $t_{99\\%}=2\\,t_{90\\%}$.</mark>\n\n:::tip Your answer must contain\n- $[R]$ as the amount <u>left</u>: 75, 25, 10 and 1\n- the first-order equation written before any numbers\n- $k$ with its unit, min⁻¹\n- $\\log100=2$ against $\\log10=1$\n:::\n\n**Marks are lost for:** putting 25 in place of 75 in the first step; taking 75% completion as three times 20 minutes; leaving out the unit of time.",
+    "scheme": [
+      {
+        "step": "$k=\\dfrac{2.303}{20}\\log\\dfrac{100}{75}=1.438\\times10^{-2}$ min⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$t=\\dfrac{2.303}{k}\\log\\dfrac{100}{25}\\approx96.4$ min",
+        "marks": 1
+      },
+      {
+        "step": "$t_{99\\%}=\\dfrac{2.303}{k}\\times2$ and $t_{90\\%}=\\dfrac{2.303}{k}\\times1$, so the ratio is 2",
+        "marks": 1
+      }
+    ],
+    "topic": "First-order reactions"
+  },
+  {
+    "id": "chem-c03-q05",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "The initial rates of the gas reaction $\\ce{A + B -> P}$ were measured at a fixed temperature:\n\n| Expt | [A], [B] (mol L⁻¹) | Rate (mol L⁻¹ s⁻¹) |\n|---|---|---|\n| 1 | 0.10, 0.10 | $1.5\\times10^{-3}$ |\n| 2 | 0.20, 0.10 | $3.0\\times10^{-3}$ |\n| 3 | 0.10, 0.30 | $1.35\\times10^{-2}$ |\n\n(i) Find the order in A and in B, and write the rate law. (ii) Calculate the rate constant. (iii) How does the rate change if the volume of the vessel is reduced to one third?",
+    "hint": "Compare two experiments in which only one concentration changes. For (iii), first decide what happens to each concentration when the volume falls.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**(i)** Let rate $=k[\\ce{A}]^x[\\ce{B}]^y$.\n\n**Experiments 1 and 2** ([B] is constant):\n\n$$\\frac{3.0\\times10^{-3}}{1.5\\times10^{-3}}=\\left(\\frac{0.20}{0.10}\\right)^x$$\n\n$2=2^x$, so <u>$x=1$</u>.\n\n**Experiments 1 and 3** ([A] is constant):\n\n$$\\frac{1.35\\times10^{-2}}{1.5\\times10^{-3}}=\\left(\\frac{0.30}{0.10}\\right)^y$$\n\n$9=3^y$, so <u>$y=2$</u>.\n\n$$\\boxed{\\text{Rate}=k[\\ce{A}][\\ce{B}]^2}$$\n\n**(ii)** From experiment 1:\n\n$$k=\\frac{1.5\\times10^{-3}}{(0.10)(0.10)^2}$$\n\n$$\\boxed{k=1.5\\ \\text{L}^2\\,\\text{mol}^{-2}\\,\\text{s}^{-1}}$$\n\n**(iii)** When the volume becomes one third, <mark>each concentration becomes three times</mark>.\n\n$$\\begin{aligned}\\text{New rate}&=k(3[\\ce{A}])(3[\\ce{B}])^2\\\\&=27\\,k[\\ce{A}][\\ce{B}]^2\\end{aligned}$$\n\n$$\\boxed{\\text{The rate becomes 27 times}}$$\n\n:::tip Your answer must contain\n- the pair of experiments used for each order\n- the rate law with both powers\n- $k$ <u>with its unit</u>, L² mol⁻² s⁻¹\n- one third of the volume = three times the concentration\n:::\n\n**Marks are lost for:** reading the orders from the balanced equation; leaving out the unit of $k$; saying the rate becomes 3 times because the order in A is 1.",
+    "scheme": [
+      {
+        "step": "Order in A = 1 and in B = 2 from the right pairs (½); rate $=k[\\ce{A}][\\ce{B}]^2$ (½)",
+        "marks": 1
+      },
+      {
+        "step": "$k=1.5$ (½) L² mol⁻² s⁻¹ (½)",
+        "marks": 1
+      },
+      {
+        "step": "Concentrations become 3 times (½); rate becomes $3\\times3^2=27$ times (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Rate law and order"
+  },
+  {
+    "id": "chem-c03-q06",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The rate of a reaction becomes four times when the temperature is raised from 300 K to 320 K. (i) Calculate the energy of activation, assuming that it does not change with temperature. (ii) A graph of $\\log k$ against $1/T$ is drawn for this reaction. What is its slope? ($R=8.314$ J K⁻¹ mol⁻¹, $\\log4=0.6021$)",
+    "hint": "At the same concentrations, the ratio of the rates is the ratio of the rate constants. For (ii), write the Arrhenius equation in the form y = mx + c.",
+    "model_answer": "*How much to write: about 8 lines and a small sketch · 6 minutes*\n\n**Given:** $T_1=300$ K, $T_2=320$ K, $\\dfrac{k_2}{k_1}=4$<br>\n**To find:** (i) $E_a$ (ii) slope of $\\log k$ against $1/T$\n\n**Formula:**\n\n$$\\log\\frac{k_2}{k_1}=\\frac{E_a}{2.303R}\\cdot\\frac{T_2-T_1}{T_1T_2}$$\n\n**Solution (i):**\n\n$$0.6021=\\frac{E_a}{2.303\\times8.314}\\times\\frac{20}{300\\times320}$$\n\n$$\\begin{aligned}E_a&=\\frac{0.6021\\times2.303\\times8.314}{20}\\\\&\\quad\\times96000\\\\&=55337\\ \\text{J mol}^{-1}\\end{aligned}$$\n\n$$\\boxed{E_a\\approx55.3\\ \\text{kJ mol}^{-1}}$$\n\n**(ii)** The Arrhenius equation in log form is\n\n$$\\log k=\\log A-\\frac{E_a}{2.303R}\\cdot\\frac1T$$\n\n<mark>This is a straight line of slope $-\\dfrac{E_a}{2.303R}$.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 166\" role=\"img\" aria-label=\"Straight line of log k against 1/T with negative slope\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50,16V140H270\"/><path d=\"M50,13l-3,7h6z M273,140l-7,-3v6z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M74,34L240,122\" stroke-width=\"2\"/><path d=\"M116,56V100H199\" stroke-dasharray=\"4 3\" stroke=\"#E0B400\" stroke-width=\"1.8\"/><text x=\"56\" y=\"14\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">log k</text><text x=\"272\" y=\"157\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">1/T (K⁻¹)</text><text x=\"170\" y=\"58\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">slope = −E<tspan font-size=\"9\" dy=\"3\">a</tspan><tspan dy=\"-3\">&#8203;</tspan> / 2.303R</text><text x=\"44\" y=\"30\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">log A</text><path d=\"M50,21.3L74,34\" stroke-dasharray=\"3 3\"/></svg>\n<figcaption>The line falls to the right. Its intercept on the log k axis is log A.</figcaption>\n</figure>\n\n$$\\text{Slope}=-\\frac{55337}{2.303\\times8.314}$$\n\n$$\\boxed{\\text{slope}\\approx-2890\\ \\text{K}}$$\n\n:::tip Your answer must contain\n- the <u>two-temperature Arrhenius equation</u>\n- both temperatures in kelvin\n- $E_a$ in kJ mol⁻¹\n- the <u>minus sign</u> and the unit K for the slope\n:::\n\n**Marks are lost for:** using $\\log\\frac14$ with $T_2-T_1$ positive; writing $55.3$ J mol⁻¹; giving the slope as $-E_a/R$, which belongs to $\\ln k$.",
+    "scheme": [
+      {
+        "step": "Formula with $k_2/k_1=4$ and correct substitution",
+        "marks": 1
+      },
+      {
+        "step": "$E_a\\approx55.3$ kJ mol⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "Slope $=-\\dfrac{E_a}{2.303R}$ (½) $\\approx-2890$ K (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Arrhenius equation"
+  },
+  {
+    "id": "chem-c03-q07",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(i) Write one difference between order and molecularity of a reaction. (ii) What is a pseudo first-order reaction? Give one example. (iii) What is the rate-determining step of a reaction?",
+    "hint": "One of the two numbers is measured and the other is counted. For (ii), think of a reactant that is present in large excess.",
+    "model_answer": "*How much to write: 5–6 lines · 4 minutes*\n\n**(i)** One difference is enough:\n\n| Order | Molecularity |\n|---|---|\n| Sum of the powers in the rate law; found by <u>experiment</u> | Number of species that collide in one <u>elementary step</u> |\n| Can be zero or a fraction | Always a whole number, never zero |\n\n**(ii)** A **pseudo first-order reaction** is <mark>a reaction of higher order that behaves as first order because one reactant is in large excess</mark>, so its concentration stays almost constant.\n\n**Example:** acid hydrolysis of ethyl ethanoate, with <u>water in excess</u>:\n\n$$\\begin{aligned}&\\ce{CH3COOC2H5 + H2O}\\\\&\\quad\\ce{->[H+] CH3COOH + C2H5OH}\\end{aligned}$$\n\nRate $=k'[\\ce{CH3COOC2H5}]$\n\n**(iii)** The **rate-determining step** is the <u>slowest step</u> of a reaction that takes place in several steps. The whole reaction cannot go faster than this step.\n\n:::tip Your answer must contain\n- \"experiment\" for order against \"elementary step\" for molecularity\n- one reactant in <u>large excess</u>, with an equation\n- \"slowest step\"\n:::\n\n**Marks are lost for:** two sentences about order and none about molecularity; an example that does not say what is in excess; calling the fastest step rate-determining.",
+    "scheme": [
+      {
+        "step": "One correct difference between order and molecularity (½); rate-determining step = slowest step of the mechanism (½)",
+        "marks": 1
+      },
+      {
+        "step": "Pseudo first-order reaction defined with one reactant in large excess (½); example (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Order and molecularity"
+  },
+  {
+    "id": "chem-c03-q08",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "For a zero-order reaction $\\ce{R -> P}$: (i) derive the integrated rate equation, (ii) draw the graph of concentration of R against time and state what its slope gives, (iii) derive the expression for its half-life.",
+    "hint": "In a zero-order reaction the concentration is raised to the power zero, so the rate is simply k.",
+    "model_answer": "*How much to write: about 8 lines and a graph · 6 minutes*\n\n**(i) Integrated rate equation**\n\n$$\\text{Rate}=-\\frac{d[\\ce{R}]}{dt}=k[\\ce{R}]^0=k$$\n\n$$d[\\ce{R}]=-k\\,dt$$\n\nIntegrating both sides:\n\n$$[\\ce{R}]=-kt+I$$\n\nAt $t=0$, $[\\ce{R}]=[\\ce{R}]_0$, so $I=[\\ce{R}]_0$.\n\n$$\\boxed{[\\ce{R}]=[\\ce{R}]_0-kt}$$\n\n**(ii) Graph:** the equation has the form $y=mx+c$, so $[\\ce{R}]$ against $t$ is a straight line.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 166\" role=\"img\" aria-label=\"Zero-order reaction: concentration falls in a straight line with time\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M56,18V140H286\"/><path d=\"M56,15l-3,7h6z M289,140l-7,-3v6z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M56,40L250,140\" stroke-width=\"2\"/><path d=\"M56,90H153V140\" stroke=\"#E0B400\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><text x=\"62\" y=\"16\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">[R]</text><text x=\"288\" y=\"157\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">time t</text><text x=\"50\" y=\"44\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">[R]₀</text><text x=\"50\" y=\"94\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">[R]₀/2</text><text x=\"153\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">t½</text><text x=\"166\" y=\"82\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">slope = −k</text></svg>\n<figcaption>The concentration falls by equal amounts in equal times. At t½ it is half of [R]₀.</figcaption>\n</figure>\n\n<mark>Slope $=-k$; the intercept on the concentration axis is $[\\ce{R}]_0$.</mark>\n\n**(iii) Half-life:** at $t=t_{1/2}$, $[\\ce{R}]=\\dfrac{[\\ce{R}]_0}{2}$\n\n$$\\frac{[\\ce{R}]_0}{2}=[\\ce{R}]_0-k\\,t_{1/2}$$\n\n$$\\boxed{t_{1/2}=\\frac{[\\ce{R}]_0}{2k}}$$\n\nSo the half-life is <u>directly proportional to the initial concentration</u>.\n\n:::tip Your answer must contain\n- rate $=k$ and the <u>constant of integration</u> worked out at $t=0$\n- a straight line with both axes labelled and slope $-k$\n- $[\\ce{R}]_0/2$ put into the equation for the half-life\n:::\n\n**Marks are lost for:** drawing a curve, which belongs to first order; writing the slope as $+k$; quoting $0.693/k$ for the half-life.",
+    "scheme": [
+      {
+        "step": "Rate $=-d[\\ce{R}]/dt=k$ (½); integration with $I=[\\ce{R}]_0$ gives $[\\ce{R}]=[\\ce{R}]_0-kt$ (½)",
+        "marks": 1
+      },
+      {
+        "step": "Falling straight line with labelled axes (½); slope $=-k$ (½)",
+        "marks": 1
+      },
+      {
+        "step": "$[\\ce{R}]=[\\ce{R}]_0/2$ substituted (½); $t_{1/2}=[\\ce{R}]_0/2k$ (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Zero-order reactions"
   }
 ]
