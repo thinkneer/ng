@@ -27,6 +27,12 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Near point (D):** least distance of distinct vision, 25 cm.
 - **Magnifying power:** ratio of angle subtended by the image to that by the object.
 - **Normal adjustment:** final image at infinity.
+- **Half-covered mirror or lens:** whole image, half the brightness.
+- **Turning a mirror by θ:** the reflected ray turns by 2θ.
+- **Virtual object:** converging light meets the lens first; $u$ is positive.
+- **Lens cut along its axis:** same $f$, half the light.
+- **Lens cut down the middle:** half the power, so $2f$.
+- **Two equal deviations of a prism:** at $i$ and $e$, because light is reversible.
 - **Reflecting telescope:** uses a concave mirror as objective; no chromatic aberration.
 
 ## Key formulas
@@ -71,6 +77,18 @@ Normal adjustment $m=\dfrac{L}{f_o}\dfrac{D}{f_e}$; near point $m=\dfrac{L}{f_o}
 Normal adjustment $m=\dfrac{f_o}{f_e}$, $L=f_o+f_e$; near point $m=\dfrac{f_o}{f_e}\left(1+\dfrac{f_e}{D}\right)$.
 :::
 
+:::formula Displacement method for f
+$f=\dfrac{D^2-d^2}{4D}$; real image only if $D\ge4f$.
+:::
+
+:::formula Rise seen through a slab
+$t\left(1-\dfrac1n\right)$, wherever the slab is held.
+:::
+
+:::formula Widest ray into a fibre
+$\sin i=\sqrt{n_1^2-n_2^2}$ (entering from air).
+:::
+
 ## Answer skeletons
 
 :::skeleton Dv · Lens maker (3 marks)
@@ -104,6 +122,10 @@ Diagram with normals, $i$, $e$, $r_1$, $r_2$ [½] → $r_1+r_2=A$ [½] → $\del
 - **δ–i graph of a prism:** U-shaped with a minimum at $\delta_m$.
 
 ## Mark-losing traps
+
+:::tip Lenses that are apart
+$P=P_1+P_2$ is only for lenses in contact. If they are apart, take one lens at a time.
+:::
 
 :::tip Sign convention
 Put signs on u, f and R before substituting; never on the unknown.

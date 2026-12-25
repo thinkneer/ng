@@ -35,6 +35,31 @@ $$\boxed{\frac1v+\frac1u=\frac1f}$$
 
 **Marks examiners look for:** the ray diagram with arrows · both pairs of similar triangles · the sign convention stated before substituting · the boxed result.
 
+## Derivation sheet: Refraction at one curved surface
+
+*About 9 lines and one figure · 6 minutes · usually 3 marks.*
+
+**To prove:** for light going from a medium $n_1$ into $n_2$ through a surface of radius $R$,
+$$\frac{n_2}v-\frac{n_1}u=\frac{n_2-n_1}R$$
+
+<figure class="fig">
+<svg viewBox="0 0 370 176" role="img" aria-label="A ray from O in air meets a convex glass surface at N and bends towards the normal through C, reaching the axis at I" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8,110L362,110" stroke-width="0.8"/><path class="uf" d="M181.8,163.0L178.2,160.9L174.7,158.5L171.4,156.0L168.3,153.2L165.4,150.1L162.7,146.9L160.3,143.6L158.0,140.0L156.1,136.3L154.4,132.5L152.9,128.5L151.8,124.5L150.9,120.4L150.3,116.3L150.0,112.1L150.0,107.9L150.3,103.7L150.9,99.6L151.8,95.5L152.9,91.5L154.4,87.5L156.1,83.7L158.0,80.0L160.3,76.4L162.7,73.1L165.4,69.9L168.3,66.8L171.4,64.0L174.7,61.5L178.2,59.1L181.8,57.0L362,57L362,163Z" fill-opacity=".1" stroke="none"/><path class="u" d="M181.8,163L178.2,160.9L174.7,158.5L171.4,156L168.3,153.2L165.4,150.1L162.7,146.9L160.3,143.6L158,140L156.1,136.3L154.4,132.5L152.9,128.5L151.8,124.5L150.9,120.4L150.3,116.3L150,112.1L150,107.9L150.3,103.7L150.9,99.6L151.8,95.5L152.9,91.5L154.4,87.5L156.1,83.7L158,80L160.3,76.4L162.7,73.1L165.4,69.9L168.3,66.8L171.4,64L174.7,61.5L178.2,59.1L181.8,57" stroke-width="2.2"/><path d="M14,110L160.9,75.6" stroke="#E0B400" stroke-width="1.5"/><path d="M94.8,91.1L89.7,94.9L88.6,89.9Z" fill="#E0B400" stroke="none"/><path d="M160.9,75.6L308.5,110" stroke="#E0B400" stroke-width="1.5"/><path d="M242.1,94.5L235.9,95.7L237,90.7Z" fill="#E0B400" stroke="none"/><path d="M210,110L124,49.8" stroke-width="1" stroke-dasharray="4 3"/><path d="M137.5,81.1L137.2,79.7L137,78.2L136.9,76.8L136.9,75.3L136.9,73.9L137.1,72.5L137.3,71L137.6,69.6L138,68.3L138.5,66.9L139,65.6L139.7,64.3L140.4,63L141.2,61.8" stroke="#E0B400" stroke-width="1.4"/><path d="M195.9,83.7L195.7,84.7L195.4,85.6L195.1,86.6L194.8,87.5L194.5,88.4L194.1,89.4L193.7,90.3L193.3,91.1L192.9,92L192.4,92.9L191.9,93.8L191.4,94.6L190.9,95.4L190.3,96.2" stroke="#E0B400" stroke-width="1.4"/><circle cx="14" cy="110" r="2.4" fill="currentColor" stroke="none"/><circle cx="210" cy="110" r="2.4" fill="currentColor" stroke="none"/><circle cx="308.5" cy="110" r="2.4" fill="currentColor" stroke="none"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="14" y="128">O</text><text x="143" y="128" text-anchor="end">P</text><text x="210" y="128">C</text><text x="308.5" y="128">I</text><text x="124" y="71" text-anchor="end" font-style="italic">i</text><text x="208" y="99" text-anchor="middle" font-style="italic">r</text><text x="158" y="60">N</text><text x="40" y="40" text-anchor="start">air, n₁</text><text x="330" y="82" text-anchor="end">glass, n₂</text></g></svg>
+<figcaption>C is the centre of the surface. M is the foot of the perpendicular from N to the axis.</figcaption>
+</figure>
+
+1. The rays stay close to the axis, so every angle is small and equal to its tangent. M is almost at P.
+2. In triangle NOC, $i$ is the outside angle:
+$$i=\frac{NM}{OP}+\frac{NM}{PC}$$
+3. In triangle NCI, the angle at C is the outside angle, so
+$$r=\frac{NM}{PC}-\frac{NM}{PI}$$
+4. Snell's law for small angles: $n_1i=n_2r$.
+5. Put in $i$ and $r$ and cancel $NM$:
+$$\frac{n_1}{OP}+\frac{n_2}{PI}=\frac{n_2-n_1}{PC}$$
+6. Signs: $OP=-u$, $PI=+v$, $PC=+R$.
+$$\boxed{\frac{n_2}v-\frac{n_1}u=\frac{n_2-n_1}R}$$
+
+**Marks examiners look for:** the figure with N, C and both angles · the two angle relations · $n_1i=n_2r$ · signs put in once, at the end.
+
 ## Derivation sheet: Lens maker's formula
 
 *About 10 lines and one figure · 6 minutes · a 3- or 5-mark favourite.*
@@ -64,7 +89,7 @@ $$\frac{n_2}{v_1}-\frac{n_1}{u}=\frac{n_2-n_1}{R_1}$$
 3. Surface 2 (I₁ is its object, I at $v$; light goes from $n_2$ back to $n_1$; the lens is thin, so distances are from one point):
 $$\frac{n_1}{v}-\frac{n_2}{v_1}=\frac{n_1-n_2}{R_2}$$
 4. Add the two equations: the $n_2/v_1$ terms cancel.
-$$n_1\left(\frac1v-\frac1u\right)=(n_2-n_1)\left(\frac1{R_1}-\frac1{R_2}\right)$$
+$$\begin{aligned}&n_1\left(\frac1v-\frac1u\right)\\&=(n_2-n_1)\left(\frac1{R_1}-\frac1{R_2}\right)\end{aligned}$$
 5. Divide by $n_1$ and write $n_{21}=n_2/n_1$.
 6. For an object at infinity ($u=-\infty$) the image is at F ($v=f$):
 $$\boxed{\frac1f=(n_{21}-1)\left(\frac1{R_1}-\frac1{R_2}\right)}$$
@@ -102,6 +127,32 @@ $$n=\frac{\sin\frac{A+D_m}{2}}{\sin\frac A2}$$
 $$\boxed{n=\frac{\sin\frac{A+D_m}{2}}{\sin\frac A2}}$$
 
 **Marks examiners look for:** $r_1+r_2=A$ and $\delta=i+e-A$ · the symmetry statement at $D_m$ · the boxed result.
+
+## Derivation sheet: Magnifying power of a compound microscope
+
+*About 9 lines and one figure · 7 minutes · 3 or 5 marks.*
+
+**To prove:** with the final image at the near point $D$,
+$$m=\frac L{f_o}\left(1+\frac D{f_e}\right)$$
+
+<figure class="fig">
+<svg viewBox="0 0 344 184" role="img" aria-label="Compound microscope with the final image at the near point: the objective makes a real inverted image inside the focus of the eyepiece, which makes a large virtual image on the object side" font-family="sans-serif" font-size="12.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8,76L336,76" stroke-width="0.8"/><path class="u" d="M72,50Q80,76 72,102Q64,76 72,50Z" stroke-width="1.8"/><path class="u" d="M190.66666666666666,32Q202.66666666666666,76 190.66666666666666,120Q178.66666666666666,76 190.66666666666666,32Z" stroke-width="1.8"/><path d="M46,76L46,67" stroke-width="2"/><path d="M46,67L48.8,73.3L43.2,73.3Z" fill="currentColor" stroke="none"/><path class="u" d="M158.7,76L158.7,106" stroke-width="2"/><path class="uf" d="M158.7,106L155.8,99.7L161.5,99.7Z" fill="currentColor" stroke="none"/><path class="u" d="M101.8,76L101.8,159.3" stroke-width="2" stroke-dasharray="4 3"/><path class="uf" d="M101.8,159.3L99,153L104.6,153Z" fill="currentColor" stroke="none"/><path d="M46,67L72,76" stroke-width="1.4"/><path d="M64.2,73.3L57.9,73.9L59.6,69Z" fill="currentColor" stroke="none"/><path d="M72,76L190.7,117.1" stroke-width="1.4"/><path d="M125.4,94.5L119.1,95L120.8,90.2Z" fill="currentColor" stroke="none"/><path d="M190.7,117.1L312,59.4" stroke-width="1.4"/><path d="M263.5,82.5L259.4,87.3L257.1,82.6Z" fill="currentColor" stroke="none"/><path d="M190.7,117.1L101.8,159.3" stroke-width="0.9" stroke-dasharray="4 3"/><path d="M46,67L72,67" stroke="#E0B400" stroke-width="1.4"/><path d="M64.2,67L58.4,69.6L58.4,64.4Z" fill="#E0B400" stroke="none"/><path d="M72,67L190.7,120.4" stroke="#E0B400" stroke-width="1.4"/><path d="M125.4,91L119.1,91L121.2,86.3Z" fill="#E0B400" stroke="none"/><path d="M190.7,120.4L312,67.3" stroke="#E0B400" stroke-width="1.4"/><path d="M263.5,88.5L259.2,93.2L257.1,88.5Z" fill="#E0B400" stroke="none"/><path d="M190.7,120.4L101.8,159.3" stroke="#E0B400" stroke-width="0.9" stroke-dasharray="4 3"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="72" y="40">objective</text><text x="190.7" y="22">eyepiece</text><text x="42" y="60" text-anchor="end">A</text><text x="148" y="69">first image</text><text x="101.8" y="174.3">final image, 25 cm from the eye</text><text x="326" y="44" text-anchor="end">eye</text></g></svg>
+<figcaption>The first image lies just inside the focus of the eyepiece; the final image is 25 cm from the eye.</figcaption>
+</figure>
+
+1. Magnifying power is angle over angle, and it is the product of what the two lenses do: $m=m_o\,m_e$.
+2. **Objective.** The ray that enters parallel to the axis passes through its second focus. It makes the same angle there with the object height $h$ and the first image height $h'$:
+$$\frac h{f_o}=\frac{h'}L$$
+3. Here $L$ is the **tube length**: from the second focus of the objective to the first focus of the eyepiece. So
+$$m_o=\frac{h'}h=\frac L{f_o}$$
+4. **Eyepiece.** It is a simple microscope. With $v=-D$,
+$$\frac1{|u_e|}=\frac1D+\frac1{f_e}$$
+$$m_e=\frac D{|u_e|}=1+\frac D{f_e}$$
+5. Multiply:
+$$\boxed{m=\frac L{f_o}\left(1+\frac D{f_e}\right)}$$
+6. For a final image at infinity, $m_e=D/f_e$ and $m=\dfrac L{f_o}\cdot\dfrac D{f_e}$.
+
+**Marks examiners look for:** the ray diagram with arrows · what $L$ means · $m_o$ from similar triangles · $m_e$ from the lens formula · the product.
 
 ## Famous problem: Snell's window
 
