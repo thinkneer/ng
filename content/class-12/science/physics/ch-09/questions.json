@@ -15,7 +15,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A) convex lens of focal length 40 cm** $P=\\dfrac{1}{0.2}-\\dfrac{1}{0.4}=5-2.5=+2.5$ D, so $f=+40$ cm (converging).",
-    "topic": "Combination of lenses"
+    "topic": "Combination of lenses",
+    "hint": "Add the powers in dioptre: which sign wins?"
   },
   {
     "id": "phy-09-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) 45°** $\\sin c=1/n=1/\\sqrt2$, so $c=45^\\circ$.",
-    "topic": "TIR"
+    "topic": "TIR",
+    "hint": "$\\sin c=1/n$."
   },
   {
     "id": "phy-09-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) virtual, erect, 30 cm on the same side, 3 times larger** $\\dfrac1v=\\dfrac1{15}+\\dfrac1{-10}=-\\dfrac1{30}$, $v=-30$ cm (same side, virtual); $m=v/u=3$ (erect, magnified).",
-    "topic": "Thin lens"
+    "topic": "Thin lens",
+    "hint": "Is the object inside or outside the focus?"
   },
   {
     "id": "phy-09-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** Diamond's critical angle (about 24°) is small, so light entering it undergoes repeated total internal reflection before it escapes, making it sparkle.",
-    "topic": "TIR"
+    "topic": "TIR",
+    "hint": "Find both critical angles from $\\sin c=1/n$, then ask how often light is turned back."
   },
   {
     "id": "phy-09-q05",
@@ -502,5 +506,467 @@
       }
     ],
     "topic": "Microscope"
+  },
+  {
+    "id": "phy-09-q17",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The lower half of a concave mirror is covered with black paper. The image of a candle placed in front of it",
+    "options": [
+      "shows only the upper half of the candle",
+      "is complete but less bright",
+      "shows only the lower half of the candle",
+      "disappears"
+    ],
+    "answer": "B",
+    "hint": "Does one point of the mirror make one point of the image?",
+    "model_answer": "**(B)** Every part of the mirror sends light to <u>every point of the image</u>. Half the mirror gives the whole image with half the light.",
+    "topic": "Mirrors"
+  },
+  {
+    "id": "phy-09-q18",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Light falls normally on a plane mirror and returns along its own path. The mirror is turned through 5°. The reflected ray turns through",
+    "options": [
+      "2.5°",
+      "5°",
+      "10°",
+      "20°"
+    ],
+    "answer": "C",
+    "hint": "The angle of incidence and the angle of reflection both change.",
+    "model_answer": "**(C)** The normal turns by 5°, so $i=5^\\circ$ and $r=5^\\circ$. The reflected ray makes $i+r=$ <u>10°</u> with the incident ray: a turn of $2\\theta$.",
+    "topic": "Mirrors"
+  },
+  {
+    "id": "phy-09-q19",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An object and a screen are fixed 1.2 m apart. The largest focal length of a convex lens that can form a sharp image of the object on the screen is",
+    "options": [
+      "30 cm",
+      "40 cm",
+      "60 cm",
+      "120 cm"
+    ],
+    "answer": "A",
+    "hint": "The least object-to-screen distance for a real image is a multiple of $f$.",
+    "model_answer": "**(A)** A real image needs $D\\ge4f$, so $f_\\text{max}=\\dfrac D4=\\dfrac{120}{4}=$ <u>30 cm</u>.",
+    "topic": "Displacement method"
+  },
+  {
+    "id": "phy-09-q20",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A glass block ($n=1.5$) of thickness 6 cm is held above a printed page, not touching it. Seen from straight above, the print appears raised by",
+    "options": [
+      "4 cm",
+      "3 cm",
+      "an amount that depends on its height above the page",
+      "2 cm"
+    ],
+    "answer": "D",
+    "hint": "$t(1-1/n)$. Does the height of the block above the page enter?",
+    "model_answer": "**(D)** Rise $=t\\left(1-\\dfrac1n\\right)=6\\left(1-\\dfrac23\\right)=$ <u>2 cm</u>. It does not depend on where the block is held.",
+    "topic": "Refraction"
+  },
+  {
+    "id": "phy-09-q21",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** A glass lens of refractive index 1.47 cannot be seen in a liquid of refractive index 1.47.<br>**Reason (R):** Light does not bend or reflect at the surface between two media of the same refractive index.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "Put $n_{21}=1$ in the lens maker's formula.",
+    "model_answer": "**(A)** With $n_{21}=1$, $\\dfrac1f=0$: the lens acts like a flat sheet. Light passes the surface <u>without bending or reflecting</u>, so nothing marks the edge of the lens. R explains A.",
+    "topic": "Lens in a liquid"
+  },
+  {
+    "id": "phy-09-q22",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The objective of an astronomical telescope is given a large aperture.<br>**Reason (R):** The magnifying power of a telescope in normal adjustment is proportional to the aperture of its objective.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "Which quantities appear in $m=f_o/f_e$?",
+    "model_answer": "**(C)** A is true: a wide objective <u>collects more light</u> and separates close stars better. R is false: $m=f_o/f_e$ has no aperture in it.",
+    "topic": "Telescope"
+  },
+  {
+    "id": "phy-09-q23",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A small lamp lies at the bottom of a tank, 60 cm below the water surface ($n=\\frac43$). Find the area of the surface through which light from the lamp comes out.",
+    "hint": "The edge ray meets the surface at the critical angle.",
+    "model_answer": "*How much to write: about 6 lines with a small sketch · 3 minutes*\n\n**Given:** $h=0.60$ m, $n=\\frac43$<br>**To find:** area of the bright circle\n\n**Formula:** $\\sin c=\\dfrac1n$, $r=h\\tan c$\n\n**Solution:** $\\sin c=\\frac34$, so $\\tan c=\\dfrac{3}{\\sqrt7}=1.134$\n\n$$r=0.60\\times1.134=0.68\\ \\text{m}$$\n\n$$\\boxed{\\text{Area}=\\pi r^2\\approx1.45\\ \\text{m}^2}$$\n\n<mark>Rays meeting the surface outside this circle strike it beyond the <u>critical angle</u> and are totally reflected.</mark>\n\n:::tip Your answer must contain\n- $\\sin c=1/n$\n- $r=h\\tan c$, not $h\\sin c$\n- the area with its unit\n:::\n\n**Marks are lost for:** stopping at the radius; using $\\sin c$ in place of $\\tan c$.",
+    "scheme": [
+      {
+        "step": "sin c = 3/4 and r = h tan c = 0.68 m",
+        "marks": 1
+      },
+      {
+        "step": "Area = πr² ≈ 1.45 m²",
+        "marks": 1
+      }
+    ],
+    "topic": "TIR"
+  },
+  {
+    "id": "phy-09-q24",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "A converging beam of light would meet at a point P. A concave lens of focal length 30 cm is placed in its path, 15 cm before P. Where does the beam now meet?",
+    "hint": "P lies on the far side of the lens, along the light. What sign does $u$ get?",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** P is a <u>virtual object</u>: $u=+15$ cm; $f=-30$ cm<br>**To find:** $v$\n\n**Formula:** $\\dfrac1v-\\dfrac1u=\\dfrac1f$\n\n**Solution:**\n\n$$\\frac1v=-\\frac1{30}+\\frac1{15}=\\frac1{30}$$\n\n$$\\boxed{v=+30\\ \\text{cm}}$$\n\n<mark>The beam meets 30 cm beyond the lens, 15 cm past P.</mark> The image is real.\n\n:::tip Your answer must contain\n- $u$ positive, with the reason\n- $f$ negative for the concave lens\n- where the point is\n:::\n\n**Marks are lost for:** writing $u=-15$ cm, which gives a virtual image at 10 cm.",
+    "scheme": [
+      {
+        "step": "u = +15 cm (virtual object) and f = −30 cm in the lens formula",
+        "marks": 1
+      },
+      {
+        "step": "v = +30 cm, beyond the lens",
+        "marks": 1
+      }
+    ],
+    "topic": "Virtual object"
+  },
+  {
+    "id": "phy-09-q25",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The objective of a telescope has a focal length of 2.0 m. It is pointed at a tower 80 m tall and 4.0 km away. Find the height of the image formed by the objective. What is the magnifying power with an eyepiece of focal length 4.0 cm, in normal adjustment?",
+    "hint": "The angle made by the tower equals the angle made by its image at the objective.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $f_o=2.0$ m, $f_e=0.040$ m, height 80 m at 4000 m<br>**To find:** image height $h$ and $m$\n\n**Solution:** Angle made by the tower: $\\alpha=\\dfrac{80}{4000}=0.020$ rad\n\nThe image is at the focus, so\n\n$$h=f_o\\alpha=2.0\\times0.020=0.040\\ \\text{m}$$\n\n$$\\boxed{h=4.0\\ \\text{cm}}$$\n\n$$m=\\frac{f_o}{f_e}=\\frac{2.0}{0.040}=50$$\n\n<mark>The angle is made 50 times larger; the image itself is only 4 cm tall.</mark>\n\n:::tip Your answer must contain\n- $\\alpha$ = height ÷ distance\n- image taken at the focus, $h=f_o\\alpha$\n- $m=50$ with no unit\n:::\n\n**Marks are lost for:** mixing metres and centimetres; giving a unit to $m$.",
+    "scheme": [
+      {
+        "step": "α = 0.020 rad and h = f_oα = 4.0 cm",
+        "marks": 1
+      },
+      {
+        "step": "m = f_o/f_e = 50",
+        "marks": 1
+      }
+    ],
+    "topic": "Telescope"
+  },
+  {
+    "id": "phy-09-q26",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An equilateral glass prism ($n=1.5$) is moved from air into water ($n=\\frac43$). Find the angle of minimum deviation (a) in air and (b) in water. ($\\sin48.6^\\circ=0.75$, $\\sin34.2^\\circ=0.5625$)",
+    "hint": "In water use the index of glass relative to water.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**Given:** $A=60^\\circ$, $n_g=1.5$, $n_w=\\frac43$<br>**To find:** $\\delta_m$ in air and in water\n\n**Formula:** $n_{21}=\\dfrac{\\sin\\frac{A+\\delta_m}2}{\\sin\\frac A2}$\n\n**(a) In air:**\n\n$$\\sin\\frac{60^\\circ+\\delta_m}2=1.5\\times0.5=0.75$$\n\nSo $\\frac{60^\\circ+\\delta_m}2=48.6^\\circ$ and $\\boxed{\\delta_m=37.2^\\circ}$\n\n**(b) In water:** the <u>relative index</u> is $n_{gw}=\\dfrac{1.5}{4/3}=1.125$\n\n$$\\sin\\frac{60^\\circ+\\delta_m}2=1.125\\times0.5=0.5625$$\n\nSo $\\frac{60^\\circ+\\delta_m}2=34.2^\\circ$ and $\\boxed{\\delta_m=8.4^\\circ}$\n\n<mark>Glass and water differ little in speed of light, so the prism bends light much less in water.</mark>\n\n:::tip Your answer must contain\n- the formula\n- $n_{gw}=1.125$\n- both angles\n:::\n\n**Marks are lost for:** using $n=1.5$ again in water; forgetting to double the angle before subtracting 60°.",
+    "scheme": [
+      {
+        "step": "Formula and δm = 37.2° in air",
+        "marks": 1
+      },
+      {
+        "step": "Relative index 1.5 ÷ 4/3 = 1.125",
+        "marks": 1
+      },
+      {
+        "step": "δm = 8.4° in water",
+        "marks": 1
+      }
+    ],
+    "topic": "Prism"
+  },
+  {
+    "id": "phy-09-q27",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "An object and a screen are fixed a distance $D$ apart. A convex lens placed between them gives a sharp image on the screen in two positions a distance $d$ apart. (a) Show that $f=\\dfrac{D^2-d^2}{4D}$. (b) Find $f$ if $D=90$ cm and $d=30$ cm.",
+    "hint": "Light is reversible: $|u|$ and $v$ change places between the two positions.",
+    "model_answer": "*How much to write: about 9 lines with a sketch · 5 minutes*\n\n**(a)** In the first position let the object distance be $x$ and the image distance $D-x$. Light is <u>reversible</u>, so in the second position the two distances <u>change places</u>:\n\n$$(D-x)-x=d$$\n\n$$x=\\frac{D-d}2,\\qquad D-x=\\frac{D+d}2$$\n\nLens formula with $u=-x$ and $v=D-x$:\n\n$$\\frac1f=\\frac{2}{D+d}+\\frac{2}{D-d}=\\frac{4D}{D^2-d^2}$$\n\n$$\\boxed{f=\\frac{D^2-d^2}{4D}}$$\n\n**(b)**\n\n$$f=\\frac{90^2-30^2}{4\\times90}=\\frac{7200}{360}$$\n\n$$\\boxed{f=20\\ \\text{cm}}$$\n\n<mark>Check: the lens stands 30 cm from the object, then 60 cm.</mark> $\\frac1{60}+\\frac1{30}=\\frac1{20}$\n\n:::tip Your answer must contain\n- why $u$ and $v$ change places\n- both distances in terms of $D$ and $d$\n- the boxed formula and 20 cm\n:::\n\n**Marks are lost for:** using the final formula in (a) without proof; writing $\\frac1v-\\frac1u$ with $u$ positive.",
+    "scheme": [
+      {
+        "step": "Distances (D − d)/2 and (D + d)/2 with the reason",
+        "marks": 1
+      },
+      {
+        "step": "Lens formula leads to f = (D² − d²)/4D",
+        "marks": 1
+      },
+      {
+        "step": "f = 20 cm",
+        "marks": 1
+      }
+    ],
+    "topic": "Displacement method"
+  },
+  {
+    "id": "phy-09-q28",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A compound microscope has an objective of focal length 1.0 cm and an eyepiece of focal length 5.0 cm. An object is placed 1.2 cm from the objective and the final image is formed at the near point (25 cm). Find (a) the magnifying power and (b) the distance between the lenses.",
+    "hint": "Take one lens at a time. For the eyepiece $v_e=-25$ cm.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $f_o=1.0$ cm, $u_o=-1.2$ cm, $f_e=5.0$ cm, $v_e=-25$ cm<br>**To find:** $m$ and the distance between the lenses\n\n**Objective:**\n\n$$\\frac1{v_o}=\\frac1{1.0}-\\frac1{1.2}=\\frac1{6.0}$$\n\n$v_o=6.0$ cm, so $m_o=\\dfrac{v_o}{u_o}=\\dfrac{6.0}{-1.2}=-5$\n\n**Eyepiece:**\n\n$$\\frac1{|u_e|}=\\frac1{5.0}+\\frac1{25}=\\frac{6}{25}$$\n\n$|u_e|=4.17$ cm and $m_e=1+\\dfrac{25}{5}=6$\n\n**(a)** $m=m_o\\,m_e=(-5)(6)$\n\n$$\\boxed{|m|=30}$$ (inverted)\n\n**(b)** distance $=v_o+|u_e|=6.0+4.17$\n\n$$\\boxed{\\approx10.2\\ \\text{cm}}$$\n\n<mark>The first image falls 4.17 cm from the eyepiece, just inside its focus.</mark>\n\n:::tip Your answer must contain\n- both lenses worked separately\n- $m_e=1+D/f_e$\n- the two distances added\n:::\n\n**Marks are lost for:** using $m_o=L/f_o$ with the lens separation as $L$; adding $f_e$ in place of $|u_e|$.",
+    "scheme": [
+      {
+        "step": "v_o = 6.0 cm and m_o = −5",
+        "marks": 1
+      },
+      {
+        "step": "m_e = 6, so |m| = 30",
+        "marks": 1
+      },
+      {
+        "step": "|u_e| = 4.17 cm; distance ≈ 10.2 cm",
+        "marks": 1
+      }
+    ],
+    "topic": "Microscope"
+  },
+  {
+    "id": "phy-09-q29",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A light pipe has a core of refractive index 1.5 and a covering of refractive index 1.4. (a) Find the largest angle, measured from the axis, at which light can enter its flat end from air and still be totally reflected inside. (b) What happens to this angle if the covering is removed? ($\\sqrt{0.29}=0.539$, $\\sin32.6^\\circ=0.539$)",
+    "hint": "At the wall $i'=c$; at the end face $r=90^\\circ-i'$.",
+    "model_answer": "*How much to write: about 9 lines with a sketch · 5 minutes*\n\n**(a)** At the wall the ray must meet the <u>critical angle</u>:\n\n$$\\sin i'=\\frac{n_2}{n_1}=\\frac{1.4}{1.5}$$\n\nThe end face is at right angles to the wall, so $r=90^\\circ-i'$ and\n\n$$\\sin r=\\cos i'=\\sqrt{1-\\frac{1.4^2}{1.5^2}}$$\n\n<u>Snell's law</u> at the end face:\n\n$$\\sin i=n_1\\sin r=\\sqrt{1.5^2-1.4^2}=0.539$$\n\n$$\\boxed{i=32.6^\\circ}$$\n\n<mark>All rays within 32.6° of the axis are guided.</mark>\n\n**(b)** With air outside, $n_2=1$ and $\\sqrt{1.5^2-1^2}=1.12$, which is more than 1. No ray from air reaches this limit, so light entering at <u>any angle up to 90°</u> is totally reflected.\n\n:::tip Your answer must contain\n- critical angle at the wall\n- $r=90^\\circ-i'$\n- 32.6° and the reason in (b)\n:::\n\n**Marks are lost for:** measuring $i$ from the end face; giving the critical angle itself as the answer.",
+    "scheme": [
+      {
+        "step": "sin i′ = n₂/n₁ at the wall and r = 90° − i′",
+        "marks": 1
+      },
+      {
+        "step": "sin i = √(n₁² − n₂²) = 0.539, i = 32.6°",
+        "marks": 1
+      },
+      {
+        "step": "(b) the limit exceeds 1, so every angle works",
+        "marks": 1
+      }
+    ],
+    "topic": "TIR"
+  },
+  {
+    "id": "phy-09-q30",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Use the mirror formula to show that (a) a convex mirror always forms a virtual image, (b) this image lies between the pole and the focus, and (c) it is smaller than the object.",
+    "hint": "Put $u=-x$ with $x$ positive, and $f$ positive.",
+    "model_answer": "*How much to write: about 8 lines · 4 minutes*\n\nFor a convex mirror $f>0$. A real object has $u=-x$, with $x>0$.\n\n$$\\frac1v=\\frac1f-\\frac1u=\\frac1f+\\frac1x$$\n\n**(a)** Both terms are positive, so <u>$v$ is positive</u> for every $x$: the image is <u>behind the mirror</u>, so it is virtual.\n\n**(b)** $\\dfrac1v>\\dfrac1f$, so $0<v<f$: <mark>the image lies between P and F.</mark>\n\n**(c)** $v=\\dfrac{fx}{x+f}$, so\n\n$$m=-\\frac vu=\\frac{f}{x+f}$$\n\nThis is positive and always less than 1: the image is erect and <u>smaller</u> than the object.\n\n:::tip Your answer must contain\n- $f>0$ and $u<0$ stated first\n- $1/v>1/f$ for the position\n- $m=f/(x+f)<1$\n:::\n\n**Marks are lost for:** drawing one ray diagram in place of the proof; it shows one position, not all.",
+    "scheme": [
+      {
+        "step": "1/v = 1/f + 1/x > 0, so the image is virtual",
+        "marks": 1
+      },
+      {
+        "step": "1/v > 1/f, so 0 < v < f",
+        "marks": 1
+      },
+      {
+        "step": "m = f/(x + f) < 1",
+        "marks": 1
+      }
+    ],
+    "topic": "Mirrors"
+  },
+  {
+    "id": "phy-09-q31",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Derive the relation $\\dfrac{n_2}v-\\dfrac{n_1}u=\\dfrac{n_2-n_1}R$ for refraction at a convex spherical surface. (b) A point source in air is 40 cm from a convex glass surface ($n=1.5$) of radius 10 cm. Find the image distance.",
+    "hint": "Write $i$ and $r$ as sums or differences of the small angles at O, C and I.",
+    "model_answer": "*How much to write: about 10 lines with a figure · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 370 176\" role=\"img\" aria-label=\"A ray from O in air meets a convex glass surface at N and bends towards the normal through C, reaching the axis at I\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8,110L362,110\" stroke-width=\"0.8\"/><path class=\"uf\" d=\"M181.8,163.0L178.2,160.9L174.7,158.5L171.4,156.0L168.3,153.2L165.4,150.1L162.7,146.9L160.3,143.6L158.0,140.0L156.1,136.3L154.4,132.5L152.9,128.5L151.8,124.5L150.9,120.4L150.3,116.3L150.0,112.1L150.0,107.9L150.3,103.7L150.9,99.6L151.8,95.5L152.9,91.5L154.4,87.5L156.1,83.7L158.0,80.0L160.3,76.4L162.7,73.1L165.4,69.9L168.3,66.8L171.4,64.0L174.7,61.5L178.2,59.1L181.8,57.0L362,57L362,163Z\" fill-opacity=\".1\" stroke=\"none\"/><path class=\"u\" d=\"M181.8,163L178.2,160.9L174.7,158.5L171.4,156L168.3,153.2L165.4,150.1L162.7,146.9L160.3,143.6L158,140L156.1,136.3L154.4,132.5L152.9,128.5L151.8,124.5L150.9,120.4L150.3,116.3L150,112.1L150,107.9L150.3,103.7L150.9,99.6L151.8,95.5L152.9,91.5L154.4,87.5L156.1,83.7L158,80L160.3,76.4L162.7,73.1L165.4,69.9L168.3,66.8L171.4,64L174.7,61.5L178.2,59.1L181.8,57\" stroke-width=\"2.2\"/><path d=\"M14,110L160.9,75.6\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M94.8,91.1L89.7,94.9L88.6,89.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M160.9,75.6L308.5,110\" stroke=\"#E0B400\" stroke-width=\"1.5\"/><path d=\"M242.1,94.5L235.9,95.7L237,90.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M210,110L124,49.8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M137.5,81.1L137.2,79.7L137,78.2L136.9,76.8L136.9,75.3L136.9,73.9L137.1,72.5L137.3,71L137.6,69.6L138,68.3L138.5,66.9L139,65.6L139.7,64.3L140.4,63L141.2,61.8\" stroke=\"#E0B400\" stroke-width=\"1.4\"/><path d=\"M195.9,83.7L195.7,84.7L195.4,85.6L195.1,86.6L194.8,87.5L194.5,88.4L194.1,89.4L193.7,90.3L193.3,91.1L192.9,92L192.4,92.9L191.9,93.8L191.4,94.6L190.9,95.4L190.3,96.2\" stroke=\"#E0B400\" stroke-width=\"1.4\"/><circle cx=\"14\" cy=\"110\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"210\" cy=\"110\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"308.5\" cy=\"110\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"14\" y=\"128\">O</text><text x=\"143\" y=\"128\" text-anchor=\"end\">P</text><text x=\"210\" y=\"128\">C</text><text x=\"308.5\" y=\"128\">I</text><text x=\"124\" y=\"71\" text-anchor=\"end\" font-style=\"italic\">i</text><text x=\"208\" y=\"99\" text-anchor=\"middle\" font-style=\"italic\">r</text><text x=\"158\" y=\"60\">N</text><text x=\"40\" y=\"40\" text-anchor=\"start\">air, n₁</text><text x=\"330\" y=\"82\" text-anchor=\"end\">glass, n₂</text></g></svg>\n<figcaption>C is the centre of the surface. M is the foot of the perpendicular from N to the axis.</figcaption>\n</figure>\n\n**(a)** For rays <u>close to the axis</u> all angles are small. Let NM be the height of N.\n\nIn triangle NOC, $i=\\angle NOM+\\angle NCM$: $\\;i=\\dfrac{NM}{OP}+\\dfrac{NM}{PC}$\n\nIn triangle NCI, $r=\\angle NCM-\\angle NIM$: $\\;r=\\dfrac{NM}{PC}-\\dfrac{NM}{PI}$\n\n<u>Snell's law</u> for small angles: $n_1i=n_2r$\n\n$$\\frac{n_1}{OP}+\\frac{n_2}{PI}=\\frac{n_2-n_1}{PC}$$\n\nSigns: $OP=-u$, $PI=+v$, $PC=+R$\n\n$$\\boxed{\\frac{n_2}v-\\frac{n_1}u=\\frac{n_2-n_1}R}$$\n\n**(b)**\n\n$$\\frac{1.5}v=\\frac{0.5}{10}-\\frac1{40}=\\frac1{40}$$\n\n$$\\boxed{v=+60\\ \\text{cm}}$$\n\n<mark>A real image, 60 cm inside the glass.</mark>\n\n:::tip Your answer must contain\n- the figure with N, C and both angles\n- $n_1i=n_2r$ for small angles\n- the signs, stated before use\n:::\n\n**Marks are lost for:** no figure; putting signs in from the start and again at the end.",
+    "scheme": [
+      {
+        "step": "Figure and the two angle relations for i and r",
+        "marks": 1
+      },
+      {
+        "step": "n₁i = n₂r and signs give the result",
+        "marks": 1
+      },
+      {
+        "step": "v = +60 cm",
+        "marks": 1
+      }
+    ],
+    "topic": "Refraction at a spherical surface"
+  },
+  {
+    "id": "phy-09-q32",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Two thin lenses of focal lengths $f_1$ and $f_2$ are placed in contact. Show that $\\dfrac1f=\\dfrac1{f_1}+\\dfrac1{f_2}$. [2]<br>(b) A convex lens of focal length 20 cm and a concave lens of focal length 30 cm are placed 10 cm apart on the same axis. An object 2.0 cm tall stands 60 cm from the convex lens, on its far side from the concave lens. Find the position, nature and size of the final image. [3]",
+    "hint": "(b) Find the image made by the first lens, then ask where it lies as seen from the second.",
+    "model_answer": "*How much to write: about 15 lines · 9 minutes*\n\n**(a)** Let an object at $u$ be imaged by the first lens alone at $v_1$:\n\n$$\\frac1{v_1}-\\frac1u=\\frac1{f_1}$$\n\nThis image is the <u>object for the second lens</u>, which forms the final image at $v$:\n\n$$\\frac1v-\\frac1{v_1}=\\frac1{f_2}$$\n\nAdd; the $v_1$ terms cancel:\n\n$$\\frac1v-\\frac1u=\\frac1{f_1}+\\frac1{f_2}$$\n\nA single lens that does the same job has $\\frac1v-\\frac1u=\\frac1f$, so\n\n$$\\boxed{\\frac1f=\\frac1{f_1}+\\frac1{f_2}}$$\n\n**(b) First lens:** $u_1=-60$ cm, $f_1=+20$ cm\n\n$$\\frac1{v_1}=\\frac1{20}-\\frac1{60}=\\frac1{30}$$\n\n$v_1=+30$ cm, and $m_1=\\dfrac{30}{-60}=-\\dfrac12$\n\n**Second lens:** the first image lies $30-10=20$ cm beyond it: a <u>virtual object</u>, $u_2=+20$ cm; $f_2=-30$ cm\n\n$$\\frac1{v_2}=-\\frac1{30}+\\frac1{20}=\\frac1{60}$$\n\n$$\\boxed{v_2=+60\\ \\text{cm}}$$\n\n$m_2=\\dfrac{60}{20}=3$, so $m=m_1m_2=-1.5$\n\n$$\\boxed{\\text{size}=1.5\\times2.0=3.0\\ \\text{cm}}$$\n\n<mark>The image is real and inverted, 60 cm beyond the concave lens and 3.0 cm tall.</mark>\n\n:::tip Your answer must contain\n- two lens equations added in (a)\n- $u_2=+20$ cm with the reason\n- $m=m_1m_2$\n- position, nature and size\n:::\n\n**Marks are lost for:** using $\\frac1f=\\frac1{f_1}+\\frac1{f_2}$ in (b): the lenses are not in contact; writing $u_2=-20$ cm.",
+    "scheme": [
+      {
+        "step": "(a) Two lens equations, first image as object for the second",
+        "marks": 1
+      },
+      {
+        "step": "(a) Added and compared with a single lens",
+        "marks": 1
+      },
+      {
+        "step": "(b) v₁ = 30 cm, m₁ = −½",
+        "marks": 1
+      },
+      {
+        "step": "(b) u₂ = +20 cm, v₂ = +60 cm, real",
+        "marks": 1
+      },
+      {
+        "step": "(b) m = −1.5, size 3.0 cm, inverted",
+        "marks": 1
+      }
+    ],
+    "topic": "Combination of lenses"
+  },
+  {
+    "id": "phy-09-q33",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**A broken lens.** A lens grinder has a symmetrical convex lens of focal length 20 cm made of glass of refractive index 1.5. A student cuts one such lens along its principal axis, into an upper and a lower half. Another student cuts a second lens at right angles to the axis, into two equal plano-convex halves.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The focal length of the upper half of the first lens is",
+        "marks": 1,
+        "options": [
+          "10 cm",
+          "20 cm",
+          "40 cm",
+          "infinite"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** Both curved faces are still there."
+      },
+      {
+        "id": "ii",
+        "stem": "Used alone to make an image on a screen, the upper half gives",
+        "marks": 1,
+        "options": [
+          "the upper half of the image",
+          "the lower half of the image",
+          "a complete image, just as bright",
+          "a complete image, half as bright"
+        ],
+        "answer": "D",
+        "model_answer": "**(D)** Whole image, half the light."
+      },
+      {
+        "id": "iii",
+        "stem": "The power of one plano-convex half of the second lens is",
+        "marks": 1,
+        "options": [
+          "+10 D",
+          "+5 D",
+          "+2.5 D",
+          "−2.5 D"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** Half of +5 D: one curved face is left."
+      },
+      {
+        "id": "iv",
+        "stem": "The radius of curvature of each face of the lens was",
+        "marks": 1,
+        "options": [
+          "20 cm",
+          "10 cm",
+          "40 cm",
+          "5 cm"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** $\\frac1{20}=0.5\\times\\frac2R$ gives $R=20$ cm."
+      }
+    ],
+    "hint": "After each cut ask: how many curved faces are left, and has either radius changed?",
+    "model_answer": "*How much to write: 4 short answers with one line of reason each · 5 minutes*\n\n**(i) (B) 20 cm.** The upper half still has <u>both curved faces</u> with the same radii, so $\\frac1f=(n-1)\\left(\\frac1{R_1}-\\frac1{R_2}\\right)$ does not change.\n\n**(ii) (D)** Every part of a lens makes the whole image. <u>Half the area</u> lets through half the light.\n\n**(iii) (C) +2.5 D.** The whole lens has $P=\\dfrac1{0.20}=+5$ D, shared equally by its two faces. <mark>One curved face gives half the power, so $f=40$ cm.</mark>\n\n**(iv) (A) 20 cm.** Put $R_1=R$ and $R_2=-R$:\n\n$$\\frac1{20}=0.5\\times\\frac2R$$\n\n$$\\boxed{R=20\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- the option letter and one line of reason for each part\n- how many curved faces remain\n- the power in dioptre for (iii)\n:::\n\n**Marks are lost for:** saying the half lens gives half an image; halving $f$ instead of the power.",
+    "topic": "Cutting a lens"
+  },
+  {
+    "id": "phy-09-q34",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An equiconvex glass lens ($n=1.5$) lies on a plane mirror with a thin layer of a liquid between them. A pin held above the lens coincides with its own image when it is 45 cm from the lens. Without the liquid this distance is 30 cm. Find (a) the radius of curvature of the lens faces and (b) the refractive index of the liquid.",
+    "hint": "When pin and image coincide, the light falls straight on the mirror, so the pin is at the focus of whatever is above the mirror.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\nPin and image coincide when the light <u>meets the mirror normally</u> and returns along its path. So the pin is at the focus: $F=45$ cm with the liquid, $f_1=30$ cm without it.\n\n**(a)** For the glass lens:\n\n$$\\frac1{30}=(1.5-1)\\frac2R$$\n\n$$\\boxed{R=30\\ \\text{cm}}$$\n\n**(b)** Lens and liquid layer are in contact:\n\n$$\\frac1{f_2}=\\frac1{45}-\\frac1{30}=-\\frac1{90}$$\n\nThe liquid is a <u>plano-concave lens</u>: its upper face fits the glass ($R_1=-30$ cm) and its lower face is flat.\n\n$$-\\frac1{90}=(n-1)\\left(-\\frac1{30}\\right)$$\n\n$n-1=\\dfrac13$\n\n$$\\boxed{n\\approx1.33}$$\n\n<mark>The liquid could be water.</mark>\n\n:::tip Your answer must contain\n- why the pin is at the focus\n- $f_2=-90$ cm\n- the liquid lens is plano-concave with $R=-30$ cm\n:::\n\n**Marks are lost for:** taking the liquid lens as convex; using 45 cm as the focal length of the liquid.",
+    "scheme": [
+      {
+        "step": "Pin at the focus; R = 30 cm from the lens maker's formula",
+        "marks": 1
+      },
+      {
+        "step": "1/f₂ = 1/45 − 1/30, so f₂ = −90 cm",
+        "marks": 1
+      },
+      {
+        "step": "Plano-concave liquid lens gives n ≈ 1.33",
+        "marks": 1
+      }
+    ],
+    "topic": "Lens maker"
   }
 ]

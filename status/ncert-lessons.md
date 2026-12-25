@@ -207,55 +207,26 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Photographing pages:** open `?autologin`, change the hash and **reload** for each chapter (a hash change alone can keep the old page); then compare file sizes, identical ones mean the same page twice.
 - **Videos:** OLabs (channel amritacreate, "… - MeitY OLabs") covers most physics practicals and the organic tests; Allery Chemistry for halides; Khan Academy sitemaps and ocw.mit.edu pages give ids. Check each with oEmbed, slowly (it limits the rate). No clip is better than a coaching clip.
 
+### Class 12 Physics detailed pass ch-02 to ch-08, activities and projects (condensed 25 Dec 2026)
+- **Where the gaps are:** not in the formulas but in the *reasons* (why the zero is at infinity, why ½, why sharp ends leak). Go through the book's proofs, exercises and Points to Ponder with "do we say why?". Read the chapter's `likely.json` note first; compare `formulas.md` with the notes: a formula with no home marks a missing section.
+- **An idea hidden in one line, an example or an exercise of the book gets its own section** (field in a thick wire, the settling heater, E × B). That is where the 3-mark questions come from, and the bank questions stop being tricks.
+- **One question through the whole chapter:** *are v and i in step?*, *what is the same for both?* (radii), *what does not depend on time?* (induced charge), *what is held constant?* It replaces four separate tricks with one habit.
+- **Pictures that answer:** a flux graph with its emf graph below on one time axis; heat made against heat lost, the crossing is the answer; four field drawings to judge with three tests; which waves the air stops. Compute field lines and equipotentials from the charges by script; check ring arrows with the right-hand rule after drawing.
+- **Openers:** the book's results that sound like riddles (voltages adding to 311 V on 220 V), with round numbers of our own. Compare the book's own numbers with each other and say in a side note when they do not fit.
+- **Paper set:** a second `ng-derive` or `ng-draw` earlier in the file pushes the core one out, so put other derivations on Sheets and late sections last.
+- **Order of topics:** the book moves topics between chapters (AC generator): give the idea here, link the page with the full machine. A recipe section may start at an example when the book has no heading.
+- **Pins and labels:** a new label at least 20 units to the side of the arrow it names; a pin on a junction moves along the wire; a pin on a small slab hides its arrow, so name the arrow in the caption.
+- **Colours:** the unit colour differs by unit, so never write "blue" in a caption; beside a gold curve use dark ink; `ng-graph` has three curve colours. A `class="uf"` shape also needs `fill="currentColor"` for Sheets and answers.
+- **Fill cells:** one starting with ">", "+ " or "− " prints as a quotation or bullet; the short hidden answer goes in the narrow first column. No underscores or Greek letters in titles. One fraction chain per line in a `:::skeleton`.
+- **content-check does not open Sheets:** test `.katex-display` there for sideways scroll yourself. Full-page pictures need the window made tall first; over about 32 000 px, cut the page into parts.
+- **Activities (Maths manual `…/classXII/mathematics/lelm501.pdf` to `503`):** the model verifies, the algebra proves; pick whole-number models by working backwards; check the manual's method too (unequal axis units break the mirror in y = x).
+- **Projects and experiments:** include a sample with a known answer; do the arithmetic on a popular project before printing it; give a short experiment one visible moment to wait for; a deleted theory chapter must be taught from zero for the viva. Chemistry projects: `lelm1pr.pdf` beside `lelm101.pdf`.
+- **English listening, speaking, project:** one invented project through every page, labelled as made up; put a number on a skill (speak 130 words a minute, write 25, so note one word in five); listening scripts in a closed `<details>`.
+
 ## Run notes (newest first)
-_The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **25 Dec 2026, Class 12 Physics ch-08:** a short chapter of the book hides long ideas in single lines (the field between the plates, E × B, kx + ωt, photon energies). Give each exercise its own section and the bank questions stop being tricks.
-- "Give reasons" questions share one cause: draw which waves the air stops and the four usual answers can be read off the picture.
-- An `ng-fill` cell that starts with ">" prints as a quotation: write "over 0.1 m". No underscores or Greek letters in titles (*i_d* shows raw, ω becomes Ω in a tip title).
-- Lines with two tall fractions touch when they wrap: one fraction chain per line in a `:::skeleton`.
-- Check arrow directions on field rings by the right-hand rule after drawing: two of ours came out backwards at first.
-- **25 Dec 2026, Class 12 Physics ch-07:** ask one question of every section (*are v and i in step?*); phasors, power, resonance and the power-factor cure then read as one story.
-- Order the file for the paper set: a section from another chapter of the book (the generator) can go last so that the two most asked drawings come first.
-- The book's examples that sound like riddles (voltages that add to 311 V on a 220 V supply, a coil that drops volts and stays cold) are the best openers; give them round numbers of our own (160, 120, 200).
-- Never name the unit colour "blue" in a caption: it differs by unit (Unit IV is orange). An `ng-graph` has three curve colours; a fourth repeats the first.
-- content-check does not open Sheets: test `.katex-display` for sideways scroll there yourself.
-- **25 Dec 2026, Class 12 Physics ch-06:** a chapter about change needs graphs: one flux graph with its emf graph under it answers half the board's reasoning questions. Draw the two on one time axis.
-- Look for what does *not* depend on time (induced charge, emf × time, momentum). It turns three separate results into one idea and gives a famous problem without calculus.
-- A formula in `formulas.md` with no home in the notes (here q = NΔΦ/R) marks a missing section: compare the two files first.
-- The unit colour differs by unit (Unit IV is burnt orange, close to the gold). Never write "blue" in a caption, and draw a curve that sits beside a gold one in the dark ink.
-- The book moves topics between chapters (the AC generator is 6.8): give the idea here and link the page that holds the full machine.
-- **25 Dec 2026, Class 12 Physics ch-05:** for "can this be a magnetic field?" pictures teach three tests (does a line end, do two cross, does it stop dead at an edge), then let the student judge four drawings before tapping.
-- A qualitative chapter still needs one contest: field lining moments up against heat shaking them. Curie's law, saturation and the Curie temperature all follow from it.
-- Compare the book's own numbers with each other: the domain size and its atom count do not fit. Say so in a side note.
-- A shape with `class="uf"` also needs `fill="currentColor"`, or its arrowheads vanish on Sheets and in model answers.
-- **25 Dec 2026, Class 12 Physics ch-04:** for "compare the radii" questions teach one habit, *what is the same for both?*, with a table of four rows (speed, momentum, energy, voltage). It replaces four separate tricks.
-- An idea hidden inside a worked example of the book (field inside a thick wire, the semicircle, the meter that changes the current) deserves its own section: that is where the 3-mark questions come from.
-- Ask "what is held constant?" for a famous problem: more turns give more torque in a motor and less from a fixed length of wire.
-- Put a new text label at least 20 units to the side of the arrow it names; a pin on the arrow then hides nothing. Old figures often need the same shift.
-- A recipe section can start at an example ("Example 4.5") when the book has no heading there.
-- **25 Dec 2026, Class 12 Physics ch-03:** the book's *why* questions about drift (why so slow, why the bulb lights at once, why the speed stays steady) work best as a short question-and-answer section with one picture of the three speeds.
-- The setter's twist (a heater settling at one temperature) became its own section: draw heat made against heat lost; where the two lines meet is the answer.
-- For a cube of resistors, show how symmetry leaves one letter before writing any equation. For a bridge, predict which point is higher first, then calculate.
-- In an `ng-fill`, put the short hidden answer in the narrow first column. A pin on a junction covers its letter: move it along the wire.
-- Screenshots over about 32 000 px tall: cut them with Pillow, ImageMagick refuses.
-- **25 Dec 2026, Class 12 Physics ch-02 (first detailed pass of lane A):** the gaps were not in the formulas but in the *reasons*: why the zero is at infinity, why U = 0 at 90°, why ½ in ½QV, why sharp ends leak. Go through the book's proofs and Points to Ponder with "do we say why?".
-- Read the chapter's `likely.json` note first: the setter's twist (E from a V–x graph) had no section at all. It became a section, a figure, a card, a numerical and a 3-marker.
-- Put derivations that are not the core one on *Sheets*: a second `ng-derive` earlier in the file would push the slab derivation out of the paper set.
-- Compute equipotentials and field lines from the charges in a script (48 rays, root on each): true shapes in 20 lines of code, and the merged surface of two like charges comes out right.
-- Fill cells starting with "+ " print as bullets even in the first column: write "Plus, closer to +Q". A pin on a small slab hides the arrow it names: name the arrow in the caption instead.
-- **24 Dec 2026, Class 12 English listening, speaking and project:** follow one invented project through every page (question, dots, paragraph, report, viva). Each rule then has a case the student already knows. Label it as made up and assert its counts and word total in the script.
-- A skill needs a number too: people speak at about 130 words a minute and write 25, so *one word in five*. That single line explains why notes must be key words.
-- Listening practice without audio files: put the script in a closed `<details class="side-note">` for someone to read aloud, answers in an `ng-fill`. One answer should be worked out, one implied.
-- Show a discussion as bars on two lines, with a bad one (two speeches) under it; the difference is seen at once.
-- Full-page pictures come out blank unless the window is made as tall as the page first (`setViewportSize` to 13 500, then wait): the app draws only what is near the screen.
-- **24 Dec 2026, Class 12 Maths activities:** NCERT's manual is `…/sciencelaboratorymanuals/classXII/mathematics/lelm501.pdf` to `503` (27 activities; five are on deleted topics). Give each activity a *Why* after the readings: the model verifies, the algebra proves, and that is the commonest viva question.
-- Choose whole-number models by working backwards (24 × 9 sheet → cut 2, volume 200; differences 6, 3, 2 → 7; a 3-4-5 slope for skew wires). Then the ruler and the formula agree and the student sees it.
-- Check the manual's method as well as its numbers: unequal units on the axes break the mirror in y = x. A side view along one line turns a skew-line problem into a flat one.
-- An `ng-fill` cell that starts with "+ " or "− " can print as a bullet: write "plus → minus". Neither check catches it; look at the tables too.
-- **24 Dec 2026, Class 12 Chemistry project and exam day:** put a sample with a **known answer** into a project (milk you watered yourself): it tests the method and teaches what a control is for.
-- Do the arithmetic on a popular project before printing it: guava's vitamin C takes over five times as much permanganate as its oxalate, so the usual method measures the wrong thing. The trap became the best section.
-- Where sources disagree on a result, say so and leave the conclusion to the student's own numbers.
-- NCERT manual projects: `lelm1pr.pdf` in the same folder as `lelm101.pdf`. An exam-day plan drawn as bars shows the waiting time better than a table.
-- **24 Dec 2026, Class 12 Chemistry practicals, experiments and functional groups:** give a short experiment one visible moment to wait for (the cross fades, the flask turns blue, the green splits); the theory then explains something the student has already seen.
-- A deleted theory chapter (surface chemistry) can still be examined in the viva: its page must teach the idea from zero, not point back.
-- Seven pages in one run worked because every page came from one script (notes text, figures, facts, cards) and could be rebuilt after a fix.
+_Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-09:** a long chapter of formulas becomes readable when each instrument answers one question: *how big does it look?* Teach size as an angle first; the microscope and telescope formulas then follow in a line each.
+- The exercises hold the hard ideas (virtual object, cut lens, one lens in two places, the ray that never leaves a prism). Each got a section or figure with its own check.
+- Magnification and magnifying power are mixed up by most students: a table where one is ten and the other 2.8 settles it.
+- A chapter already near 3 600 words grows by moving things: proofs to Sheets, repeated worked examples out, facts into side notes and blocks (not counted). Trim by script so the count is seen after each edit.
+- Photograph every `ng-figure` alone in one contact sheet with its pins: half the hidden labels were in the old figures, not the new ones.
