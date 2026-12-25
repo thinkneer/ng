@@ -406,6 +406,12 @@ a.card.continue, button.card.continue { display: flex; }
 .auth__wait svg { width: 2rem; height: 2rem; }
 .btn--wa { background: linear-gradient(135deg, #1FAF5A, #25D366); box-shadow: 0 8px 22px -8px rgba(37, 211, 102, 0.6); }
 
+/* Unit colour in our own drawings: class="u" (stroke) / "uf" (fill). Kept here, not in the lazy interactive.css:
+   Sheets and model answers open without it, and their shapes turned black or vanished. */
+svg .u { stroke: var(--unit, var(--accent)); }
+svg .uf { fill: var(--unit, var(--accent)); }
+svg text.uf, svg .uf text { fill: var(--unit, var(--accent)); }
+
 /* Figures drawn as inline SVG inside notes (see CLAUDE.md §4) */
 .prose figure.fig { margin: 1.2em auto; max-width: 30rem; text-align: center; }
 .prose figure.fig svg { width: 100%; height: auto; color: var(--text); overflow: visible; }
@@ -514,8 +520,6 @@ a.unit-bar--link:hover { text-decoration: none; filter: brightness(1.06); }
 
 /* Mind tools (#/mind and the Today card): our own line sketches in the tool's colour */
 :where(.mind-tile__art) svg { width: 100%; height: auto; color: var(--text); display: block; }
-:where(.mind-tile__art) svg .u { stroke: var(--unit, var(--accent)); }
-:where(.mind-tile__art) svg .uf { fill: var(--unit, var(--accent)); }
 .mind-grid { margin-top: var(--s-5); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
 @media (min-width: 720px) { .mind-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .mind-tile { display: flex; flex-direction: column; gap: var(--s-1); padding: var(--s-3); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); color: inherit; text-decoration: none; border-top: 3px solid var(--unit, var(--accent)); }
