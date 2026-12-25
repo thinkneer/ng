@@ -751,5 +751,265 @@
       }
     ],
     "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q29",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "One photon of red light has a wavelength of 620 nm. One photon of an X-ray beam has a wavelength of 0.62 nm. The X-ray photon has",
+    "options": [
+      "the same energy, because both travel at $c$",
+      "1000 times less energy",
+      "1000 times more energy",
+      "$10^{6}$ times more energy"
+    ],
+    "answer": "C",
+    "hint": "$E=hc/\\lambda$: how many times shorter is the wavelength?",
+    "model_answer": "**(C)** $E=hc/\\lambda$. The wavelength is 1000 times <u>shorter</u>, so the energy is 1000 times larger (2 keV against 2 eV).",
+    "topic": "Photon energy"
+  },
+  {
+    "id": "phy-08-q30",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A capacitor with circular plates of radius $R$ is being charged. Between the plates, the magnetic field at the edge ($r=R$) is $B$. At $r=R/2$ it is",
+    "options": [
+      "$B$",
+      "$B/2$",
+      "$B/4$",
+      "$2B$"
+    ],
+    "answer": "B",
+    "hint": "What share of the displacement current does the smaller circle enclose, and how long is that circle?",
+    "model_answer": "**(B)** The circle encloses $\\tfrac14$ of the displacement current but is only half as long, so the field is $\\tfrac14\\div\\tfrac12=$ <u>half</u>: inside the plates $B\\propto r$.",
+    "topic": "Displacement current"
+  },
+  {
+    "id": "phy-08-q31",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The electric field of a plane EM wave in vacuum is $\\vec E=E_0\\sin(ky+\\omega t)\\,\\hat k$. When $\\vec E$ points along $+\\hat k$, $\\vec B$ points along",
+    "options": [
+      "$+\\hat i$",
+      "$+\\hat j$",
+      "$-\\hat j$",
+      "$-\\hat i$"
+    ],
+    "answer": "D",
+    "hint": "The wave travels along $-\\hat j$. Which direction makes $\\vec E\\times\\vec B$ come out as $-\\hat j$?",
+    "model_answer": "**(D)** The same sign in $ky+\\omega t$ means travel along $-\\hat j$. Since $\\hat k\\times\\hat i=\\hat j$, we need $\\hat k\\times(-\\hat i)=-\\hat j$, so $\\vec B$ is along $-\\hat i$.",
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q32",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** A charge moving through vacuum with a constant velocity does not send out electromagnetic waves.<br>**Reason (R):** A charge moving with a constant velocity has no magnetic field.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "A steady current is made of moving charges. Does it have a magnetic field?",
+    "model_answer": "**(C)** A is true: only <u>accelerated</u> charges radiate. R is false: a moving charge does have a magnetic field, as every current shows.",
+    "topic": "Sources of EM waves"
+  },
+  {
+    "id": "phy-08-q33",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An AM station broadcasts at 1000 kHz and a mobile phone works at 1.8 GHz. (a) Find the two wavelengths. (b) Why can the phone manage with an antenna a few centimetres long while the station needs a tall mast?",
+    "hint": "Compare the size of each antenna with its wavelength.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\nu_1=10^6$ Hz, $\\nu_2=1.8\\times10^9$ Hz<br>\n**To find:** $\\lambda_1$, $\\lambda_2$; reason for the antenna sizes\n\n**(a)** $\\lambda=c/\\nu$:\n\n$$\\lambda_1=\\frac{3\\times10^8}{10^6}=300\\ \\text{m}$$\n\n$$\\lambda_2=\\frac{3\\times10^8}{1.8\\times10^9}=0.17\\ \\text{m}$$\n\n$$\\boxed{300\\ \\text{m and }17\\ \\text{cm}}$$\n\n**(b)** <mark>An antenna radiates well only when its size is comparable to the wavelength.</mark> A few centimetres is a <u>quarter</u> of 17 cm, but a tiny fraction of 300 m.\n\n:::tip Your answer must contain\n- both wavelengths with units\n- the link between antenna size and wavelength\n:::\n\n**Marks are lost for:** leaving kHz or GHz unconverted; saying only that \"the phone is weaker\".",
+    "scheme": [
+      {
+        "step": "$\\lambda_1=300$ m and $\\lambda_2\\approx0.17$ m",
+        "marks": 1
+      },
+      {
+        "step": "Antenna works best when its size is comparable to the wavelength; applied to both",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q34",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Give reasons: (a) Telescopes for visible light and radio waves are built on the ground, but X-ray telescopes are placed on satellites. (b) The small amount of ozone high in the atmosphere is essential for life. (c) If the Earth had no atmosphere, its average surface temperature would be lower than it is now.",
+    "hint": "For each part ask one thing: which wave does the air absorb?",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**(a)** The atmosphere <u>absorbs X-rays</u> coming from space, but lets visible light and radio waves through. <mark>X-rays never reach the ground, so they must be caught above the atmosphere.</mark>\n\n**(b)** Ozone absorbs most of the <u>ultraviolet</u> radiation from the Sun. Without it this radiation would reach the ground and damage skin, eyes and other living tissue.\n\n**(c)** The warm ground gives out <u>infrared</u>. Gases such as carbon dioxide and water vapour absorb it and send part of it back (the <u>greenhouse effect</u>). With no atmosphere this heat would escape to space and the Earth would be colder.\n\n:::tip Your answer must contain\n- X-rays absorbed by the atmosphere\n- ultraviolet absorbed by ozone, with one harm\n- infrared trapped: greenhouse effect\n:::\n\n**Marks are lost for:** \"because space is closer to the stars\" in (a); naming the wrong wave for ozone.",
+    "scheme": [
+      {
+        "step": "(a) Atmosphere absorbs X-rays but passes visible light and radio waves",
+        "marks": 1
+      },
+      {
+        "step": "(b) Ozone absorbs harmful ultraviolet",
+        "marks": 1
+      },
+      {
+        "step": "(c) No greenhouse effect, so infrared would escape",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
+  },
+  {
+    "id": "phy-08-q35",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Find the energy in eV of a photon of wavelength (i) 12.4 µm, (ii) 620 nm, (iii) 0.050 nm. Name the part of the spectrum in each case and the kind of source it comes from. (Take $hc=1240$ eV nm.)",
+    "hint": "Change every wavelength to nanometres first. Then ask how large the system with that energy gap is.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $hc=1240$ eV nm<br>\n**Formula:** $E=hc/\\lambda$\n\n**(i)** $\\lambda=12\\,400$ nm:\n\n$$E=\\frac{1240}{12\\,400}=0.10\\ \\text{eV}$$\n\n<u>Infrared</u>, from vibrating molecules in a warm body.\n\n**(ii)** $\\lambda=620$ nm:\n\n$$E=\\frac{1240}{620}=2.0\\ \\text{eV}$$\n\n<u>Visible</u> (red-orange), from outer electrons changing levels in atoms.\n\n**(iii)** $\\lambda=0.050$ nm:\n\n$$E=\\frac{1240}{0.050}=2.5\\times10^{4}\\ \\text{eV}$$\n\n<u>X-rays</u>, from fast electrons stopped in a metal, or inner electrons of heavy atoms.\n\n<mark>The photon energy is about the gap between the energy levels of the source: the more tightly bound the system, the larger the photon.</mark>\n\n:::tip Your answer must contain\n- wavelengths changed to nm\n- three energies in eV\n- name and source of each\n:::\n\n**Marks are lost for:** using µm as nm in (i); saying X-rays come from the nucleus.",
+    "scheme": [
+      {
+        "step": "(i) 0.10 eV, infrared, molecules",
+        "marks": 1
+      },
+      {
+        "step": "(ii) 2.0 eV, visible, outer electrons",
+        "marks": 1
+      },
+      {
+        "step": "(iii) 25 keV, X-rays, stopped or inner electrons",
+        "marks": 1
+      }
+    ],
+    "topic": "Photon energy"
+  },
+  {
+    "id": "phy-08-q36",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Show that in a plane EM wave in vacuum the average energy density of the electric field equals that of the magnetic field. (b) Find the average total energy density when $E_0=50$ V m⁻¹. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻²)",
+    "hint": "Average of $\\sin^2$ is ½. Then use $B_0=E_0/c$ and $c^2=1/\\mu_0\\varepsilon_0$.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**(a)** At any instant $u_E=\\tfrac12\\varepsilon_0E^2$ and $u_B=\\dfrac{B^2}{2\\mu_0}$. The average of $\\sin^2$ over a cycle is ½, so\n\n$$u_E=\\tfrac14\\varepsilon_0E_0^2$$\n\n$$u_B=\\frac{B_0^2}{4\\mu_0}$$\n\nPut $B_0=E_0/c$ and <u>$c^2=1/\\mu_0\\varepsilon_0$</u>:\n\n$$u_B=\\frac{E_0^2\\,\\mu_0\\varepsilon_0}{4\\mu_0}=\\tfrac14\\varepsilon_0E_0^2$$\n\n<mark>So $u_B=u_E$: the wave shares its energy equally between the two fields.</mark>\n\n**(b)** Total:\n\n$$u=\\tfrac12\\varepsilon_0E_0^2$$\n\n$$=\\tfrac12\\times8.85\\times10^{-12}\\times2500$$\n\n$$\\boxed{u=1.1\\times10^{-8}\\ \\text{J m}^{-3}}$$\n\n:::tip Your answer must contain\n- the factor ½ from averaging $\\sin^2$\n- $B_0=E_0/c$ and $c^2=1/\\mu_0\\varepsilon_0$\n- the total as the sum of two equal parts\n:::\n\n**Marks are lost for:** forgetting the average; giving only the electric share in (b).",
+    "scheme": [
+      {
+        "step": "Average energy densities of E and B written",
+        "marks": 1
+      },
+      {
+        "step": "$B_0=E_0/c$, $c^2=1/\\mu_0\\varepsilon_0$ used to show they are equal",
+        "marks": 1
+      },
+      {
+        "step": "$u=\\tfrac12\\varepsilon_0E_0^2=1.1\\times10^{-8}$ J m⁻³",
+        "marks": 1
+      }
+    ],
+    "topic": "EM wave properties"
+  },
+  {
+    "id": "phy-08-q37",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Inside a microwave oven.** A tube called a magnetron sends waves of frequency 2.5 GHz into a metal box. Water molecules in the food take up energy from the waves and the food warms. The glass door has a metal mesh with holes about 1 mm wide, so you can see the food while the oven runs.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The wavelength of the waves is",
+        "marks": 1,
+        "options": [
+          "1.2 mm",
+          "12 cm",
+          "1.2 m",
+          "75 cm"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $\\lambda=c/\\nu=3\\times10^8/2.5\\times10^9=0.12$ m."
+      },
+      {
+        "id": "ii",
+        "stem": "The mesh keeps the microwaves in but lets light out because",
+        "marks": 1,
+        "options": [
+          "microwaves travel more slowly than light",
+          "glass absorbs only light",
+          "light has a longer wavelength than microwaves",
+          "the holes are much smaller than 12 cm but much larger than the wavelength of light"
+        ],
+        "answer": "D",
+        "model_answer": "**(D)** A wave hardly gets through holes much smaller than its wavelength."
+      },
+      {
+        "id": "iii",
+        "stem": "The energy of one of these photons is about",
+        "marks": 1,
+        "options": [
+          "$1.0\\times10^{-5}$ eV",
+          "1.0 eV",
+          "$1.0\\times10^{3}$ eV",
+          "$1.0\\times10^{7}$ eV"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** $\\lambda=1.2\\times10^8$ nm, so $E=1240/(1.2\\times10^8)\\approx1.0\\times10^{-5}$ eV."
+      },
+      {
+        "id": "iv",
+        "stem": "Food cooked in the oven does not become radioactive, because these waves",
+        "marks": 1,
+        "options": [
+          "are reflected by food",
+          "have no energy",
+          "only heat it: their photons are too small to ionise atoms or change nuclei",
+          "are absorbed by the mesh"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** The photons are about a million times too small to ionise an atom."
+      }
+    ],
+    "hint": "Find $\\lambda=c/\\nu$ first and compare it with the holes. For the photon, $E(\\text{eV})=1240/\\lambda(\\text{nm})$.",
+    "model_answer": "*How much to write: 4 short answers with one line of working each · 5 minutes*\n\n**Given:** $\\nu=2.5\\times10^9$ Hz; holes about 1 mm wide\n\n**(i) (B)** $\\lambda=\\dfrac c\\nu=\\dfrac{3\\times10^8}{2.5\\times10^9}=0.12$ m $=12$ cm.\n\n**(ii) (D)** The waves are <u>much longer than the holes</u>, so the mesh acts like a solid metal sheet. Visible light, about 0.0005 mm, passes easily.\n\n**(iii) (A)** $E=\\dfrac{1240}{1.2\\times10^{8}}\\approx1.0\\times10^{-5}$ eV.\n\n**(iv) (C)** <mark>A photon of $10^{-5}$ eV is far too small to remove an electron, which needs several eV: microwaves are non-ionising.</mark> They heat; they do not make food radioactive.\n\n:::tip Your answer must contain\n- the option letter for each part\n- $\\lambda=12$ cm compared with 1 mm\n- photon energy in eV and what it means\n:::\n\n**Marks are lost for:** using $\\lambda$ in metres in $1240/\\lambda$; calling every radiation harmful in the same way.",
+    "scheme": [
+      {
+        "step": "(i) $\\lambda=12$ cm",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Wavelength much larger than the holes",
+        "marks": 1
+      },
+      {
+        "step": "(iii) $E\\approx1.0\\times10^{-5}$ eV",
+        "marks": 1
+      },
+      {
+        "step": "(iv) Non-ionising: heats only",
+        "marks": 1
+      }
+    ],
+    "topic": "EM spectrum"
   }
 ]
