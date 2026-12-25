@@ -10043,35 +10043,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit V+VI: 18 marks together (CBSE 2026–27); Ch 8 is usually 2–3 of them (estimate)",
-                      "summary": "Displacement current · properties of EM waves · the EM spectrum, sources and uses",
-                      "questions": 28,
+                      "summary": "One loop, two surfaces · displacement current · B between the plates · Maxwell's four equations · sources of waves and Hertz · properties of EM waves · directions of E and B · reading a wave equation · speed · energy · spectrum, sources and uses · photon energy · what the air lets through",
+                      "questions": 37,
                       "question_types": {
-                        "mcq": 8,
-                        "ar": 3,
-                        "case": 2,
-                        "vsa2": 6,
-                        "sa3": 6,
+                        "mcq": 11,
+                        "ar": 4,
+                        "case": 3,
+                        "vsa2": 7,
+                        "sa3": 9,
                         "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 3,
-                        "video": 3,
-                        "numerical": 2,
+                        "figure": 14,
+                        "draw": 2,
+                        "explain": 3,
+                        "derive": 1,
+                        "video": 6,
+                        "numerical": 6,
                         "compare": 1,
+                        "graph": 2,
+                        "fill": 9,
                         "steps": 1,
-                        "mnemonic": 2,
-                        "draw": 1,
-                        "fill": 3,
-                        "graph": 1
+                        "mnemonic": 2
                       },
-                      "words": 1869,
-                      "read_minutes": 5,
+                      "words": 4357,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 3,
                       "book": {
                         "file": "leph108",
@@ -10089,19 +10096,59 @@
                         "sections": [
                           {
                             "at": "8.2 DISPLACEMENT CURRENT",
+                            "notes": "A hole in Ampère's law"
+                          },
+                          {
+                            "at": "We can actually guess",
                             "notes": "Displacement current"
                           },
                           {
+                            "at": "In all respects, the displacement",
+                            "notes": "The magnetic field between the plates"
+                          },
+                          {
+                            "at": "MAXWELL’S EQUATIONS IN VACUUM",
+                            "notes": "Four equations for electricity and magnetism"
+                          },
+                          {
                             "at": "8.3 ELECTROMAGNETIC WAVES",
+                            "notes": "What sends out a wave"
+                          },
+                          {
+                            "at": "8.3.2 Nature of",
                             "notes": "Electromagnetic waves and their properties"
+                          },
+                          {
+                            "at": "But what if a material",
+                            "notes": "How fast? In vacuum and in matter"
+                          },
+                          {
+                            "at": "The great technological importance",
+                            "notes": "Energy carried by the wave"
+                          },
+                          {
+                            "at": "Example 8.1 A plane",
+                            "notes": "Which way do E and B point?"
+                          },
+                          {
+                            "at": "Example 8.2 The magnetic",
+                            "notes": "Reading a wave equation"
                           },
                           {
                             "at": "8.4 ELECTROMAGNETIC SPECTRUM",
                             "notes": "The electromagnetic spectrum"
+                          },
+                          {
+                            "at": "8.4.1 Radio waves",
+                            "notes": "Long waves: radio, microwaves, infrared"
+                          },
+                          {
+                            "at": "8.4.4 Visible rays",
+                            "notes": "Short waves: ultraviolet, X-rays, gamma rays"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]

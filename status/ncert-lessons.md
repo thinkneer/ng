@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-08:** a short chapter of the book hides long ideas in single lines (the field between the plates, E × B, kx + ωt, photon energies). Give each exercise its own section and the bank questions stop being tricks.
+- "Give reasons" questions share one cause: draw which waves the air stops and the four usual answers can be read off the picture.
+- An `ng-fill` cell that starts with ">" prints as a quotation: write "over 0.1 m". No underscores or Greek letters in titles (*i_d* shows raw, ω becomes Ω in a tip title).
+- Lines with two tall fractions touch when they wrap: one fraction chain per line in a `:::skeleton`.
+- Check arrow directions on field rings by the right-hand rule after drawing: two of ours came out backwards at first.
 - **25 Dec 2026, Class 12 Physics ch-07:** ask one question of every section (*are v and i in step?*); phasors, power, resonance and the power-factor cure then read as one story.
 - Order the file for the paper set: a section from another chapter of the book (the generator) can go last so that the two most asked drawings come first.
 - The book's examples that sound like riddles (voltages that add to 311 V on a 220 V supply, a coil that drops volts and stays cold) are the best openers; give them round numbers of our own (160, 120, 200).
