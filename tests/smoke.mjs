@@ -12,7 +12,7 @@ const PHYSICS_CHAPTERS = require('../content/class-12/science/physics/subject.js
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/topics',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/topics', '/goal', '/goal/example',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/management', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],
@@ -66,7 +66,7 @@ async function homeAndDoors(page) {
   const missed = await seen({}), did = await seen({ '2026-12-22': { morning: 'done' } });
   say(!/Done for today/.test(missed.task) && /Continue reading/i.test(missed.task), `a session that passed without work shows: ${missed.task}`);
   say(/Done for today/.test(did.task) && !did.under, `a kept day shows: ${did.task}${did.under ? ' + Continue reading' : ''}`);
-  say(did.doors === '#/school #/library #/career', `doors on Home: ${did.doors}`);
+  say(did.doors === '#/school #/library #/career #/goal', `doors on Home: ${did.doors}`);
   const list = async (route) => { await page.goto(BASE + '#' + route); await page.waitForSelector('.option, .career-row'); await page.waitForTimeout(300); return page.locator('#view').innerText(); };
   say(/HVAC/.test(await list('/career')), 'the admin does not see HVAC on Career');
   say(!/HVAC|AI\b|IELTS|Feynman/.test(await list('/school')), 'School still lists a class after Class 12');
@@ -85,6 +85,23 @@ async function homeAndDoors(page) {
   say(/#\/library\/read\//.test(theirs.href) && !await page.locator('#art-add').count() && await page.locator('.topic').count() === 6 && !/pasted link|unsorted|only you|Paste/i.test(shared + theirs.text), 'a student sees one of the admin’s pasted links');
   const asStudent = await list('/career') + await list('/classes');
   say(/IELTS/.test(asStudent) && !/HVAC|cooling|Management/i.test(asStudent), 'a student sees HVAC or Management on Career or in the class picker');
+}
+
+/** The goal grid: write the goal and its eight parts, go into a block, zoom out; it is still there on Home and after a reload. */
+async function goalGrid(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`goal: ${msg}`); };
+  const scale = async (want) => page.waitForFunction((s) => Math.abs(new DOMMatrix(getComputedStyle(document.querySelector('.gg__board')).transform).a - s) < 0.01, want, { timeout: 3000 }).catch(() => say(false, `the grid does not reach scale ${want}`));
+  await page.goto(BASE + '#/goal'); await page.waitForSelector('.gg__cell'); await scale(1);
+  await page.click('[data-b="4"][data-p="4"]');
+  for (const t of ['Top marks', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']) { await page.keyboard.type(t); await page.keyboard.press('Enter'); }
+  await scale(1 / 3); // the last one written: the whole grid
+  say(await page.locator('[data-b="0"][data-p="4"]').innerText() === 'A' && await page.locator('[data-b="8"][data-p="4"]').innerText() === 'H', 'the parts did not move into the centres of their blocks');
+  await page.click('[data-b="8"][data-p="0"]'); await scale(1);
+  await page.click('[data-b="8"][data-p="8"]'); await page.keyboard.type('One page a day'); await page.click('[data-zoom="-1"]'); await scale(1 / 3);
+  await page.reload(); await page.waitForSelector('.gg__cell');
+  say(await page.locator('[data-b="8"][data-p="8"]').innerText() === 'One page a day', 'a step is lost after a reload');
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.door--goal');
+  say(/Top marks/.test(await page.locator('.door--goal').innerText()) && await page.locator('.door__grid rect[class]').count() === 18, 'Home does not show the grid as written');
 }
 
 /** The AI road as a student: only milestone 1 shows; walking its five steps passes it; nothing names a milestone 2. */
@@ -188,7 +205,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { at = 'vectors'; await vectorArrows(page); at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); }
+  if (who === '12|science') { at = 'vectors'; await vectorArrows(page); at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); at = 'goal'; await goalGrid(page); }
   await ctx.close();
 }
 await browser.close();

@@ -27,7 +27,7 @@ const TABS = [
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
 /** Which tab / side link a screen belongs to. */
-const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more', articles: 'articles', topics: 'home' };
+const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more', articles: 'articles', topics: 'home', goal: 'home' };
 
 function renderTabbar(active) {
   const a = { school: 'home', career: 'home', library: 'home', dictionary: 'more', write: 'more', articles: 'more' }[active] || active;

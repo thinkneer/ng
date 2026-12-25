@@ -754,6 +754,16 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
   .door--school::after, .door--library::after { width: 9rem; height: 9.2rem; }
   .door--career::after { top: .6rem; bottom: auto; width: 14rem; height: 6.2rem; }
 }
+/* the member's goal grid, full width under the three doors: its own cells light up as they are written (app/goal.js) */
+.door--goal { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: var(--s-4); min-height: 0; color: #F1F6EE; background: radial-gradient(100% 160% at 0% 0%, #2F6350, #15302A 75%); }
+.door--goal::after { display: none; }
+.door--goal .door__txt { min-width: 0; }
+.door--goal .door__t, .door--goal .door__s { display: block; }
+.door--goal .door__s { color: rgba(241,246,238,.85); overflow-wrap: anywhere; }
+.door__grid { flex: 0 0 5.25rem; line-height: 0; }
+.door__grid svg { width: 100%; height: auto; }
+.door__grid rect { fill: rgba(241,246,238,.15); }
+.door__grid .s { fill: rgba(241,246,238,.55); } .door__grid .a { fill: rgba(241,246,238,.9); } .door__grid .g { fill: #E8C66A; }
 @media print { .door::after { display: none; } }
 .option .badge svg { width: 0.75rem; height: 0.75rem; vertical-align: -1px; }
 

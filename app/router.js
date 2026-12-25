@@ -1,5 +1,5 @@
 // Hash router. Routes:
-//   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)  #/topics (the daily read: every article by topic)  #/articles[/<id>[/read]] (admin: pasted links, our notes, the saved article)
+//   #/ = #/home (one next task, three doors)  #/school (the member's class, then Classes 9–12)  #/career (the books after Class 12)  #/today, #/plan (→ Home)  #/subjects  #/classes  #/practice  #/progress  #/more[/x]  #/mind[/<tool>]  #/dictionary[/<word>]  #/glossary[/<term>] (HVAC, admin only)  #/library[/book|writer|read/<id>]  #/books[/<id>]  #/write[/…] (admin's private writing space)  #/requests[/open|done|discarded] (admin: read and request)  #/topics (the daily read: every article by topic)  #/goal[/example] (the member's own goal grid)  #/articles[/<id>[/read]] (admin: pasted links, our notes, the saved article)
 //   #/management                     two drawn maps without books (admin only): #/management/chain[/<part>] = Porter's value chain · #/management/lessons[/<book>] = one working day, seventeen business books
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
 //   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
@@ -49,7 +49,7 @@ export function parseHash(hash = location.hash) {
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }
   if (top === 'more') return { name: 'more', sub: seg[1] || null, seg };
-  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests', 'articles', 'topics'].includes(top)) return { name: top, sub: seg[1] || null, seg };
+  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests', 'articles', 'topics', 'goal'].includes(top)) return { name: top, sub: seg[1] || null, seg };
   return { name: 'not-found', seg };
 }
 
