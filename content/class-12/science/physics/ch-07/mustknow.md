@@ -10,11 +10,13 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 4. ★★ `Df` Power factor; wattless current; why pure L or C uses no power. [1–2]
 5. ★★ `Dv` AC generator: labelled diagram, emf $NBA\omega\sin\omega t$. [3]
 6. ★★ `G` Phase relations for pure R, L, C; $X_L$ and $X_C$ against frequency. [1–2]
+7. ★★ `R` Lamp with a capacitor or a coil; why high-voltage transmission; mending a power factor. [2–3]
 
 ## Must-know lines and definitions
 
 - **rms value of AC:** DC that produces the same heat in a resistor in the same time.
 - **Average of AC over a full cycle:** zero.
+- **Phasor of an AC quantity:** arrow of peak length turning at ω; its height is the instantaneous value.
 - **Inductive reactance:** opposition of an inductor to AC, $X_L=\omega L$.
 - **Capacitive reactance:** opposition of a capacitor to AC, $X_C=1/\omega C$.
 - **Pure inductor:** current lags voltage by π/2.
@@ -23,6 +25,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Resonance condition:** $X_L=X_C$; impedance minimum ($=R$), current maximum.
 - **Power factor:** $\cos\phi=R/Z$; ratio of true power to apparent power.
 - **Wattless current:** current component $I\sin\phi$ at 90° to voltage; carries no power.
+- **Pure L or C, energy:** taken for a quarter cycle, returned in the next; average power zero.
+- **Below the resonant frequency:** $X_C>X_L$, so the current leads.
+- **Above the resonant frequency:** $X_L>X_C$, so the current lags.
 - **AC generator:** converts mechanical energy into electrical energy by EM induction.
 - **Working of a transformer:** changes AC voltage using mutual induction; works only on AC.
 - **Step-up transformer:** more turns in the secondary; raises voltage, lowers current.
@@ -53,8 +58,20 @@ $P=V_\text{rms}I_\text{rms}\cos\phi$; power factor $\cos\phi=R/Z$.
 $\varepsilon=NBA\omega\sin\omega t$; peak $NBA\omega$.
 :::
 
+:::formula Voltages in series
+$V=\sqrt{V_R^2+(V_L-V_C)^2}$ (rms values add as phasors).
+:::
+
+:::formula Power and wattless current
+$I_p=I\cos\phi$ does the work; $I_q=I\sin\phi$ does none.
+:::
+
 :::formula Ideal transformer
 $\dfrac{V_s}{V_p}=\dfrac{N_s}{N_p}=\dfrac{I_p}{I_s}$.
+:::
+
+:::formula Efficiency and line loss
+$\eta=\dfrac{V_sI_s}{V_pI_p}$; line loss $=\left(\dfrac PV\right)^2r$.
 :::
 
 ## Answer skeletons
@@ -87,6 +104,12 @@ $X_L$, $X_C$ [½] → $Z$ [1] → $I=V/Z$ [½] → $\cos\phi=R/Z$, $P=VI\cos\phi
 - **Resonance in an RC or RL circuit:** not possible.
 - **Transformer on DC:** no output (no changing flux).
 - **Why laminated core:** reduces eddy-current loss.
+- **Lamp + capacitor on DC:** dark. On AC it glows; smaller C, dimmer.
+- **Iron rod into a coil in series with a lamp:** L rises, lamp dims.
+- **Principle of a metal detector:** resonance; metal changes L and so the current.
+- **Improving a power factor:** join a capacitor in parallel.
+- **Changing R in a series LCR circuit:** resonant frequency stays the same.
+- **Line voltage doubled, same power:** line loss becomes one quarter.
 - **Why high-voltage transmission:** lower current, smaller $I^2R$ loss.
 
 ## Mark-losing traps
@@ -105,6 +128,18 @@ Meters and quoted mains values are rms; convert peak with $\sqrt2$ before using.
 
 :::tip Generator emf maximum
 Maximum emf when the plane of the coil is parallel to B (flux zero), not perpendicular.
+:::
+
+:::tip Readings do not just add
+160 V across R and 120 V across C make 200 V, not 280 V. Square, add, take the root.
+:::
+
+:::tip Say who leads
+An angle alone loses a mark. Write "current lags" or "current leads".
+:::
+
+:::tip Transformer with losses
+Use input power × efficiency = output power. The simple current ratio holds only without losses.
 :::
 
 :::tip Out of syllabus

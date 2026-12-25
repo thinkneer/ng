@@ -24,6 +24,10 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Intensity of light (photon picture):** number of photons crossing unit area per second.
 - **Slope of the $V_0$–$\nu$ graph:** $h/e$, the same for all metals.
 - **de Broglie hypothesis:** moving matter has an associated wave of wavelength $h/p$.
+- **Current at zero collector potential:** not zero; photoelectrons leave with kinetic energy.
+- **Photons and collisions:** energy and momentum conserved; number of photons need not be.
+- **Neutral zinc under ultraviolet light:** loses electrons and becomes positive.
+- **de Broglie wavelength of a photon:** equal to the wavelength of the light.
 - **Matter waves of everyday objects:** wavelength too small to detect.
 
 ## Key formulas
@@ -56,6 +60,14 @@ $\lambda=\dfrac hp=\dfrac{h}{mv}=\dfrac{h}{\sqrt{2mK}}=\dfrac{h}{\sqrt{2mqV}}$.
 $\lambda=\dfrac{1.227}{\sqrt V}$ nm.
 :::
 
+:::formula Maximum speed of photoelectrons
+$\tfrac12mv_\text{max}^2=eV_0$ (work in joules).
+:::
+
+:::formula Shortest X-ray wavelength
+$\lambda_\text{min}=\dfrac{hc}{eV}$.
+:::
+
 ## Answer skeletons
 
 :::skeleton N · Photoelectric numerical (3 marks)
@@ -79,6 +91,10 @@ Same ν, two intensities: higher saturation current for brighter light, same $-V
 - **Photons in electric or magnetic fields:** not deflected.
 - **Same voltage:** $\lambda_e>\lambda_p>\lambda_\alpha$.
 - **Same momentum:** equal de Broglie wavelengths.
+- **Lamp moved twice as far:** photocurrent one-fourth, $V_0$ unchanged.
+- **Slope of the $K_\text{max}$–$\nu$ graph:** $h$, not $h/e$.
+- **Same speed, different masses:** the lighter particle has the longer wavelength.
+- **Quartz window of a photocell:** lets ultraviolet light through; glass does not.
 - **Doubling the speed of a particle:** de Broglie wavelength halves.
 - **Electron through 100 V:** $\lambda\approx0.123$ nm.
 
@@ -90,6 +106,14 @@ Use $hc=1240$ eV nm for eV answers, or convert: 1 eV $=1.6\times10^{-19}$ J.
 
 :::tip Stopping potential in volts
 $V_0$ in volts equals $K_\text{max}$ in eV; don't write "1.1 eV" for a potential.
+:::
+
+:::tip Doubling the frequency
+$K_\text{max}$ becomes more than double, because $\phi_0$ is subtracted only once.
+:::
+
+:::tip Electron and photon of the same wavelength
+Same momentum, different energy: $E=pc$ for the photon, $K=p^2/2m$ for the electron.
 :::
 
 :::tip Same K versus same V

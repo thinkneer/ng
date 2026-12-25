@@ -488,5 +488,139 @@
     "answer": "D",
     "model_answer": "**(D) Calcium chloride.** The rise in boiling point is $\\Delta T_b=i\\,K_b\\,m$. CaCl$_2$ gives three ions (i ≈ 3), NaCl two (i ≈ 2); glucose and urea do not dissociate (i = 1). More particles, larger rise.",
     "source_note": "Weekly refresh 2026-11-15 (own wording)"
+  },
+  {
+    "id": "chem-c01-q05",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "4.75 g of $\\ce{MgCl2}$ ($M=95$ g mol$^{-1}$) is dissolved in 250 g of water. Calculate the freezing point of the solution, assuming that $\\ce{MgCl2}$ ionises completely. ($K_f$ of water = 1.86 K kg mol$^{-1}$)",
+    "hint": "Write the ionisation equation first and count the ions from one formula unit. That number goes into the freezing-point formula.",
+    "model_answer": "*How much to write: 8–9 lines · 6 minutes*\n\n**Given:** $w_2=4.75$ g, $M_2=95$ g mol⁻¹, $w_1=250$ g, $K_f=1.86$ K kg mol⁻¹<br>\n**To find:** freezing point $T_f$ of the solution\n\n**Van't Hoff factor:** $\\ce{MgCl2 -> Mg^2+ + 2Cl-}$, so one formula unit gives <u>3 ions</u> and <mark>$i=3$</mark>.\n\n**Formula:**\n\n$$\\Delta T_f=i\\,K_f\\,m$$\n\n$$m=\\frac{w_2\\times1000}{M_2\\times w_1}$$\n\n**Solution:**\n\n$$\\begin{aligned}m&=\\frac{4.75\\times1000}{95\\times250} \\\\ &=0.20\\text{ mol kg}^{-1}\\end{aligned}$$\n\n$$\\begin{aligned}\\Delta T_f&=3\\times1.86\\times0.20 \\\\ &=1.116\\text{ K}\\end{aligned}$$\n\nPure water freezes at 0 °C, and the solution freezes <u>below</u> it:\n\n$$T_f=0-1.116$$\n\n$$\\boxed{T_f=-1.12\\ ^\\circ\\text{C}}$$\n\n(or $273.15-1.12=272.03$ K)\n\n:::tip Your answer must contain\n- the ionisation equation and $i=3$\n- the formula with $i$ in it, before any numbers\n- molality with its unit\n- the <u>freezing point</u>, not only $\\Delta T_f$\n:::\n\n**Marks are lost for:** leaving out $i$ (gives −0.37 °C); $i=2$; stopping at $\\Delta T_f$; a missing minus sign.",
+    "scheme": [
+      {
+        "step": "$i=3$ from the ionisation equation, and $\\Delta T_f=iK_fm$",
+        "marks": 1
+      },
+      {
+        "step": "Molality = 0.20 mol kg⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$\\Delta T_f=1.116$ K, so the freezing point is −1.12 °C (272.03 K)",
+        "marks": 1
+      }
+    ],
+    "topic": "Depression of freezing point"
+  },
+  {
+    "id": "chem-c01-q06",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "2.44 g of benzoic acid ($M=122$ g mol$^{-1}$) dissolved in 25 g of benzene lowers the freezing point by 2.0 K. Calculate the van't Hoff factor and the percentage of the acid that forms dimers. ($K_f$ of benzene = 4.9 K kg mol$^{-1}$)",
+    "hint": "First work out the depression you would expect if no molecules paired up. Then compare it with the 2.0 K that was measured.",
+    "model_answer": "*How much to write: 9–10 lines · 6 minutes*\n\n**Given:** $w_2=2.44$ g, $M_2=122$ g mol⁻¹, $w_1=25$ g, $K_f=4.9$ K kg mol⁻¹, $\\Delta T_f$ (observed) $=2.0$ K<br>\n**To find:** $i$ and the percentage association\n\n**Formula:**\n\n$$i=\\frac{\\Delta T_f\\text{ (observed)}}{\\Delta T_f\\text{ (calculated)}}$$\n\n**Solution:**\n\n$$\\begin{aligned}m&=\\frac{2.44\\times1000}{122\\times25} \\\\ &=0.80\\text{ mol kg}^{-1}\\end{aligned}$$\n\n$$\\begin{aligned}\\Delta T_f\\text{ (calculated)}&=K_f\\,m \\\\ &=4.9\\times0.80 \\\\ &=3.92\\text{ K}\\end{aligned}$$\n\n$$i=\\frac{2.0}{3.92}$$\n\n$$\\boxed{i=0.51}$$\n\n**Association into dimers:** let $\\alpha$ be the fraction of the acid that pairs up.\n\n$$\\begin{gathered}\\ce{2C6H5COOH}\\\\ \\ce{<=> (C6H5COOH)2}\\end{gathered}$$\n\nFrom 1 mol of acid, $1-\\alpha$ mol stays single and $\\dfrac{\\alpha}{2}$ mol of dimer forms:\n\n$$i=1-\\alpha+\\frac{\\alpha}{2}=1-\\frac{\\alpha}{2}$$\n\n$$\\begin{aligned}\\alpha&=2(1-i) \\\\ &=2(1-0.51) \\\\ &=0.98\\end{aligned}$$\n\n$$\\boxed{\\text{Association}=98\\%}$$\n\n<mark>$i$ is less than 1 because pairing leaves fewer particles in the solution.</mark>\n\n:::tip Your answer must contain\n- the calculated $\\Delta T_f$, found for no association\n- $i$ as <u>observed ÷ calculated</u>\n- the dimer equation and $i=1-\\frac{\\alpha}{2}$\n- the final answer as a percentage\n:::\n\n**Marks are lost for:** turning the ratio upside down ($i=1.96$); using the dissociation formula; stopping at $\\alpha$.",
+    "scheme": [
+      {
+        "step": "Molality 0.80 mol kg⁻¹ and calculated $\\Delta T_f$ = 3.92 K",
+        "marks": 1
+      },
+      {
+        "step": "$i=2.0/3.92=0.51$",
+        "marks": 1
+      },
+      {
+        "step": "$i=1-\\alpha/2$ for a dimer, so 98% association",
+        "marks": 1
+      }
+    ],
+    "topic": "Van't Hoff factor"
+  },
+  {
+    "id": "chem-c01-q07",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) State Raoult's law for a solution of two volatile liquids. [1]<br>(b) Give a reason for the kind of deviation shown by (i) acetone + carbon disulphide, (ii) phenol + aniline. [1]<br>(c) What type of azeotrope can each kind of deviation form? Why can an azeotrope not be separated by fractional distillation? [1]",
+    "hint": "Compare the attraction between unlike molecules with the attraction inside each pure liquid. Then ask what that does to the vapour pressure, and so to the boiling point.",
+    "model_answer": "*How much to write: about 8 lines and a sketch · 6 minutes*\n\n**(a) Raoult's law:** <mark>for a solution of volatile liquids, the partial vapour pressure of each component is directly proportional to its mole fraction in the solution.</mark>\n\n$$p_1=x_1p_1^\\circ,\\quad p_2=x_2p_2^\\circ$$\n\n**(b)**\n\n1. **Acetone + $\\ce{CS2}$: positive deviation.** The acetone–$\\ce{CS2}$ attractions are <u>weaker</u> than the dipole–dipole attractions between acetone molecules. Molecules escape more easily, so the vapour pressure is <u>higher</u> than the law predicts.\n2. **Phenol + aniline: negative deviation.** The <u>hydrogen bond between phenol and aniline is stronger</u> than the hydrogen bonds inside each pure liquid. Fewer molecules escape, so the vapour pressure is <u>lower</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 352 206\" role=\"img\" aria-label=\"Vapour pressure against mole fraction for positive and negative deviation from Raoult’s law\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,34V164H152V34\"/><path d=\"M34,100L152,164M34,164L152,86M34,100L152,86\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path class=\"u\" d=\"M34.0,100.0L37.0,101.6L39.9,103.0L42.9,104.4L45.8,105.7L48.8,107.0L51.7,108.2L54.6,109.3L57.6,110.4L60.5,111.4L63.5,112.4L66.5,113.4L69.4,114.3L72.3,115.2L75.3,116.1L78.2,117.0L81.2,117.8L84.2,118.7L87.1,119.6L90.0,120.4L93.0,121.3L96.0,122.3L98.9,123.2L101.8,124.2L104.8,125.3L107.8,126.4L110.7,127.6L113.7,128.9L116.6,130.3L119.5,131.8L122.5,133.4L125.5,135.3L128.4,137.3L131.3,139.5L134.3,142.0L137.2,144.7L140.2,147.8L143.2,151.2L146.1,155.0L149.1,159.2L152.0,164.0\" stroke-width=\"1.4\"/><path class=\"u\" d=\"M34.0,164.0L37.0,158.2L39.9,153.0L42.9,148.4L45.8,144.2L48.8,140.5L51.7,137.1L54.6,134.1L57.6,131.4L60.5,129.0L63.5,126.8L66.5,124.7L69.4,122.9L72.3,121.2L75.3,119.6L78.2,118.2L81.2,116.8L84.2,115.5L87.1,114.3L90.0,113.1L93.0,112.0L96.0,110.9L98.9,109.9L101.8,108.8L104.8,107.7L107.8,106.7L110.7,105.6L113.7,104.6L116.6,103.4L119.5,102.3L122.5,101.1L125.5,99.9L128.4,98.7L131.3,97.3L134.3,96.0L137.2,94.5L140.2,93.0L143.2,91.4L146.1,89.7L149.1,87.9L152.0,86.0\" stroke-width=\"1.4\"/><path d=\"M34.0,100.0L37.0,95.7L39.9,92.0L42.9,88.8L45.8,85.9L48.8,83.5L51.7,81.3L54.6,79.4L57.6,77.8L60.5,76.4L63.5,75.2L66.5,74.1L69.4,73.2L72.3,72.4L75.3,71.7L78.2,71.1L81.2,70.6L84.2,70.2L87.1,69.9L90.0,69.6L93.0,69.4L96.0,69.2L98.9,69.1L101.8,69.0L104.8,69.0L107.8,69.1L110.7,69.2L113.7,69.4L116.6,69.7L119.5,70.1L122.5,70.6L125.5,71.2L128.4,71.9L131.3,72.8L134.3,73.9L137.2,75.2L140.2,76.7L143.2,78.5L146.1,80.7L149.1,83.1L152.0,86.0\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><circle cx=\"101.8\" cy=\"69.0\" r=\"3\" fill=\"currentColor\"/><path d=\"M208,34V164H326V34\"/><path d=\"M208,92L326,164M208,164L326,78M208,92L326,78\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path class=\"u\" d=\"M208.0,92.0L210.9,93.9L213.9,95.9L216.8,98.0L219.8,100.2L222.8,102.5L225.7,104.8L228.7,107.3L231.6,109.8L234.6,112.3L237.5,114.8L240.4,117.4L243.4,120.0L246.3,122.5L249.3,125.1L252.2,127.6L255.2,130.0L258.1,132.4L261.1,134.8L264.1,137.1L267.0,139.3L269.9,141.4L272.9,143.4L275.9,145.4L278.8,147.2L281.8,149.0L284.7,150.6L287.6,152.2L290.6,153.6L293.6,155.0L296.5,156.3L299.4,157.4L302.4,158.5L305.4,159.5L308.3,160.3L311.2,161.1L314.2,161.9L317.1,162.5L320.1,163.1L323.1,163.6L326.0,164.0\" stroke-width=\"1.4\"/><path class=\"u\" d=\"M208.0,164.0L210.9,163.5L213.9,162.9L216.8,162.2L219.8,161.4L222.8,160.6L225.7,159.6L228.7,158.6L231.6,157.4L234.6,156.1L237.5,154.8L240.4,153.2L243.4,151.6L246.3,149.9L249.3,148.0L252.2,146.1L255.2,144.0L258.1,141.7L261.1,139.4L264.1,137.0L267.0,134.4L269.9,131.8L272.9,129.1L275.9,126.3L278.8,123.4L281.8,120.5L284.7,117.5L287.6,114.5L290.6,111.4L293.6,108.3L296.5,105.3L299.4,102.2L302.4,99.2L305.4,96.2L308.3,93.3L311.2,90.5L314.2,87.8L317.1,85.1L320.1,82.6L323.1,80.2L326.0,78.0\" stroke-width=\"1.4\"/><path d=\"M208.0,92.0L210.9,93.3L213.9,94.7L216.8,96.2L219.8,97.6L222.8,99.1L225.7,100.5L228.7,101.8L231.6,103.2L234.6,104.4L237.5,105.6L240.4,106.6L243.4,107.6L246.3,108.4L249.3,109.1L252.2,109.6L255.2,110.0L258.1,110.2L261.1,110.2L264.1,110.0L267.0,109.7L269.9,109.2L272.9,108.5L275.9,107.7L278.8,106.6L281.8,105.4L284.7,104.1L287.6,102.6L290.6,101.0L293.6,99.3L296.5,97.5L299.4,95.6L302.4,93.7L305.4,91.7L308.3,89.7L311.2,87.6L314.2,85.6L317.1,83.6L320.1,81.7L323.1,79.8L326.0,78.0\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><circle cx=\"261.1\" cy=\"110.2\" r=\"3\" fill=\"currentColor\"/><path d=\"M261.1,80.2V104.2\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"93\" y=\"16\" text-anchor=\"middle\">Positive deviation</text><text x=\"267\" y=\"16\" text-anchor=\"middle\">Negative deviation</text><text x=\"30\" y=\"104\" text-anchor=\"end\">p<tspan font-size=\"10\" dy=\"3\">1</tspan><tspan dy=\"-3\">°</tspan></text><text x=\"156\" y=\"90\" text-anchor=\"start\">p<tspan font-size=\"10\" dy=\"3\">2</tspan><tspan dy=\"-3\">°</tspan></text><text x=\"204\" y=\"96\" text-anchor=\"end\">p<tspan font-size=\"10\" dy=\"3\">1</tspan><tspan dy=\"-3\">°</tspan></text><text x=\"330\" y=\"82\" text-anchor=\"start\">p<tspan font-size=\"10\" dy=\"3\">2</tspan><tspan dy=\"-3\">°</tspan></text><text x=\"102\" y=\"61\" text-anchor=\"middle\">maximum</text><text x=\"261\" y=\"76\" text-anchor=\"middle\">minimum</text><text x=\"93\" y=\"180\" text-anchor=\"middle\">x<tspan font-size=\"10\" dy=\"3\">2</tspan><tspan dy=\"-3\"> →</tspan></text><text x=\"267\" y=\"180\" text-anchor=\"middle\">x<tspan font-size=\"10\" dy=\"3\">2</tspan><tspan dy=\"-3\"> →</tspan></text><text x=\"93\" y=\"198\" text-anchor=\"middle\" font-size=\"12\">● boils lowest</text><text x=\"267\" y=\"198\" text-anchor=\"middle\" font-size=\"12\">● boils highest</text><text x=\"27\" y=\"44\" text-anchor=\"middle\">p</text><text x=\"201\" y=\"44\" text-anchor=\"middle\">p</text></g></svg>\n<figcaption>Vapour pressure p against mole fraction. Dashed: Raoult’s law. Thin curves: real partial pressures. Gold: real total pressure.</figcaption>\n</figure>\n\n**(c)**\n\n- Large positive deviation: <u>minimum-boiling azeotrope</u>.\n- Large negative deviation: <u>maximum-boiling azeotrope</u>.\n\nAn azeotrope boils at a constant temperature, and <mark>its vapour has the same composition as the liquid</mark>. Boiling and condensing it again changes nothing, so fractional distillation cannot separate it.\n\n:::tip Your answer must contain\n- <u>partial vapour pressure</u>, <u>directly proportional</u> and <u>mole fraction</u> in the law\n- weaker or stronger attractions, compared with the <u>pure liquids</u>\n- positive with minimum-boiling, negative with maximum-boiling\n- same composition of liquid and vapour\n:::\n\n**Marks are lost for:** \"they do not obey the law\" as a reason; swapping the two azeotropes; saying only \"same boiling point\" in (c).",
+    "scheme": [
+      {
+        "step": "Raoult's law stated with partial vapour pressure and mole fraction",
+        "marks": 1
+      },
+      {
+        "step": "Acetone + CS₂: weaker attractions, positive deviation (½); phenol + aniline: stronger hydrogen bonds, negative deviation (½)",
+        "marks": 1
+      },
+      {
+        "step": "Minimum-boiling and maximum-boiling azeotropes (½); liquid and vapour have the same composition (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Raoult's law and azeotropes"
+  },
+  {
+    "id": "chem-c01-q08",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) State Henry's law and write two of its uses. [2]<br>(b) $\\ce{CO2}$ is packed over 500 mL of soda water at a pressure of $3.34\\times10^{5}$ Pa. Calculate the moles of $\\ce{CO2}$ dissolved. ($K_H$ for $\\ce{CO2}=1.67\\times10^{8}$ Pa; take the density of soda water as 1 g mL$^{-1}$) [1]",
+    "hint": "The law gives a mole fraction, not moles. You also need the moles of water in 500 mL.",
+    "model_answer": "*How much to write: 4 lines for (a), 5 lines for (b) · 6 minutes*\n\n**(a) Henry's law:** <mark>at a constant temperature, the partial pressure of a gas in the vapour phase is directly proportional to its mole fraction in the solution.</mark>\n\n$$p=K_H\\,x$$\n\n**Two uses:**\n\n1. Soft drinks and soda water are sealed under <u>high pressure of $\\ce{CO2}$</u> so that more gas dissolves.\n2. Deep-sea divers breathe air <u>diluted with helium</u>, which is much less soluble in blood than nitrogen, so that they avoid the bends.\n\n**(b) Given:** $p=3.34\\times10^{5}$ Pa, $K_H=1.67\\times10^{8}$ Pa, 500 mL (500 g) of water<br>\n**To find:** moles of $\\ce{CO2}$\n\n**Solution:**\n\n$$\\begin{aligned}x&=\\frac{p}{K_H} \\\\ &=\\frac{3.34\\times10^{5}}{1.67\\times10^{8}} \\\\ &=2.0\\times10^{-3}\\end{aligned}$$\n\n$$\\begin{aligned}n_{\\ce{H2O}}&=\\frac{500}{18} \\\\ &=27.78\\text{ mol}\\end{aligned}$$\n\nVery little $\\ce{CO2}$ dissolves compared with the water, so $x\\approx\\dfrac{n_{\\ce{CO2}}}{n_{\\ce{H2O}}}$:\n\n$$n_{\\ce{CO2}}=2.0\\times10^{-3}\\times27.78$$\n\n$$\\boxed{n_{\\ce{CO2}}=0.056\\text{ mol}}$$\n\n:::tip Your answer must contain\n- <u>constant temperature</u>, <u>partial pressure</u> and <u>mole fraction</u> in the law\n- two different uses, each with its reason\n- $x$ first, then the moles of water, then the moles of $\\ce{CO2}$\n:::\n\n**Marks are lost for:** leaving out \"constant temperature\"; giving $x$ as the final answer; using 500 mol or 0.5 mol for the water.",
+    "scheme": [
+      {
+        "step": "Henry's law stated, with $p=K_Hx$",
+        "marks": 1
+      },
+      {
+        "step": "Two uses, ½ each",
+        "marks": 1
+      },
+      {
+        "step": "$x=2.0\\times10^{-3}$",
+        "marks": 0.5
+      },
+      {
+        "step": "27.78 mol of water, so 0.056 mol of CO₂",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Henry's law"
+  },
+  {
+    "id": "chem-c01-q09",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Define osmotic pressure. Why is it preferred to other colligative properties for finding the molar mass of a protein? What happens to red blood cells kept in a salt solution stronger than 0.9% (mass/volume)?",
+    "hint": "Think about what heat does to a protein, and which way water moves when the solution outside a cell is the stronger one.",
+    "model_answer": "*How much to write: 5–6 lines · 4 minutes*\n\n**Osmotic pressure** is <mark>the extra pressure that must be applied on the solution side to just stop the flow of solvent into it through a semipermeable membrane.</mark>\n\n**Why it is preferred for proteins:**\n\n1. It is measured at about <u>room temperature</u>, so the protein is not denatured by heat.\n2. Its value is <u>large enough to measure</u> even for a very dilute solution, while $\\Delta T_b$ and $\\Delta T_f$ would be too small.\n\n**Red blood cells:** a salt solution stronger than 0.9% is <u>hypertonic</u> to the fluid inside the cells. Water flows <u>out of the cells</u> by osmosis, so <mark>the cells shrink</mark>.\n\n:::tip Your answer must contain\n- <u>semipermeable membrane</u> and <u>just stop</u> in the definition\n- both reasons: room temperature, measurable for dilute solutions\n- the direction in which water moves, then the word <u>shrink</u>\n:::\n\n**Marks are lost for:** defining osmosis instead of osmotic pressure; giving one reason only; writing that the cells swell.",
+    "scheme": [
+      {
+        "step": "Definition of osmotic pressure",
+        "marks": 0.5
+      },
+      {
+        "step": "Measured at room temperature (½); measurable even for very dilute solutions (½)",
+        "marks": 1
+      },
+      {
+        "step": "Water leaves the cells by osmosis and they shrink",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Osmotic pressure"
   }
 ]

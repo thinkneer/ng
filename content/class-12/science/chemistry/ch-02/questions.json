@@ -562,5 +562,177 @@
     "answer": "C",
     "model_answer": "**(C) 289500 C.** $\\ce{Al^3+ + 3e- -> Al}$: one mole of Al needs 3 mol of electrons, so the charge is $3\\times96500=2.895\\times10^5$ C.",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
+  },
+  {
+    "id": "chem-c02-q06",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "For the cell<br>\n$\\begin{gathered}\\ce{Mg(s) | Mg^2+(0.1 M)}\\\\ \\ce{|| Cu^2+(0.001 M) | Cu(s)}\\end{gathered}$<br>\nwrite the cell reaction and calculate, at 298 K, (a) the emf and (b) $\\Delta_rG^\\circ$.<br>\n($E^\\circ_{\\ce{Mg^2+/Mg}}=-2.37$ V, $E^\\circ_{\\ce{Cu^2+/Cu}}=+0.34$ V, $F=96500$ C mol$^{-1}$)",
+    "hint": "The cell reaction gives you n and tells you which ion goes on top in the log. Check which cell potential the Gibbs energy asks for.",
+    "model_answer": "*How much to write: 9–10 lines · 6 minutes*\n\n**Given:** $[\\ce{Mg^2+}]=0.1$ M, $[\\ce{Cu^2+}]=0.001$ M<br>\n**To find:** $E_\\text{cell}$ and $\\Delta_rG^\\circ$\n\n**Cell reaction:** magnesium is the anode, copper the cathode.\n\n$$\\begin{aligned}&\\ce{Mg(s) + Cu^2+(aq)}\\\\ &\\quad\\ce{-> Mg^2+(aq) + Cu(s)}\\end{aligned}$$\n\nTwo electrons are transferred, so <u>$n=2$</u>.\n\n$$\\begin{aligned}E^\\circ_\\text{cell}&=E^\\circ_\\text{cathode}-E^\\circ_\\text{anode} \\\\ &=0.34-(-2.37) \\\\ &=2.71\\text{ V}\\end{aligned}$$\n\n**(a) Formula (Nernst equation, 298 K):**\n\n<mark>$E_\\text{cell}=E^\\circ_\\text{cell}-\\dfrac{0.059}{2}\\log\\dfrac{[\\ce{Mg^2+}]}{[\\ce{Cu^2+}]}$</mark>\n\n**Solution:**\n\n$$\\begin{aligned}E_\\text{cell}&=2.71-0.0295\\log\\frac{0.1}{0.001} \\\\ &=2.71-0.0295\\times2 \\\\ &=2.71-0.059\\end{aligned}$$\n\n$$\\boxed{E_\\text{cell}=2.65\\text{ V}}$$\n\n**(b) Formula:**\n\n$$\\Delta_rG^\\circ=-nFE^\\circ_\\text{cell}$$\n\n**Solution:**\n\n$$\\begin{aligned}\\Delta_rG^\\circ&=-2\\times96500\\times2.71 \\\\ &=-523030\\text{ J mol}^{-1}\\end{aligned}$$\n\n$$\\boxed{\\Delta_rG^\\circ=-523\\text{ kJ mol}^{-1}}$$\n\nThe negative sign shows that the reaction is spontaneous.\n\n:::tip Your answer must contain\n- the balanced cell reaction and $n=2$\n- cathode minus anode, with the sign of −2.37 V handled correctly\n- $[\\ce{Mg^2+}]$ on top in the log\n- $E^\\circ_\\text{cell}$, not $E_\\text{cell}$, in part (b)\n- units: V, and kJ mol⁻¹ with a minus sign\n:::\n\n**Marks are lost for:** the log ratio upside down (gives 2.77 V); $0.34-2.37$ for $E^\\circ_\\text{cell}$; using 2.65 V in $\\Delta_rG^\\circ$; no unit.",
+    "scheme": [
+      {
+        "step": "Cell reaction (½) and $E^\\circ_\\text{cell}=2.71$ V (½)",
+        "marks": 1
+      },
+      {
+        "step": "Nernst equation with the correct ratio (½); $E_\\text{cell}=2.65$ V (½)",
+        "marks": 1
+      },
+      {
+        "step": "$\\Delta_rG^\\circ=-nFE^\\circ_\\text{cell}$ (½) = −523 kJ mol⁻¹ (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Nernst equation"
+  },
+  {
+    "id": "chem-c02-q07",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) State Kohlrausch's law of independent migration of ions. [1]<br>(b) The conductivity of 0.005 M ethanoic acid is $1.14\\times10^{-4}$ S cm$^{-1}$, and its limiting molar conductivity is 390.5 S cm$^2$ mol$^{-1}$. Calculate its molar conductivity, degree of dissociation and dissociation constant. [2]",
+    "hint": "Go in this order: conductivity to molar conductivity, molar conductivity to the fraction dissociated, and that fraction to the constant.",
+    "model_answer": "*How much to write: law in 2 lines, then 7–8 lines of working · 6 minutes*\n\n**(a) Kohlrausch's law:** <mark>the limiting molar conductivity of an electrolyte is the sum of the individual contributions of its cation and its anion.</mark>\n\n$$\\Lambda_m^\\circ=\\nu_+\\lambda_+^\\circ+\\nu_-\\lambda_-^\\circ$$\n\n**(b) Given:** $c=0.005$ M, $\\kappa=1.14\\times10^{-4}$ S cm⁻¹, $\\Lambda_m^\\circ=390.5$ S cm² mol⁻¹<br>\n**To find:** $\\Lambda_m$, $\\alpha$ and $K_a$\n\n**Molar conductivity:**\n\n$$\\begin{aligned}\\Lambda_m&=\\frac{1000\\,\\kappa}{c} \\\\ &=\\frac{1000\\times1.14\\times10^{-4}}{0.005}\\end{aligned}$$\n\n$$\\boxed{\\Lambda_m=22.8\\text{ S cm}^2\\text{ mol}^{-1}}$$\n\n**Degree of dissociation:**\n\n$$\\begin{aligned}\\alpha&=\\frac{\\Lambda_m}{\\Lambda_m^\\circ} \\\\ &=\\frac{22.8}{390.5}\\end{aligned}$$\n\n$$\\boxed{\\alpha=0.058}$$\n\n**Dissociation constant** for $\\begin{gathered}\\ce{CH3COOH}\\\\ \\ce{<=> CH3COO- + H+}\\end{gathered}$:\n\n$$K_a=\\frac{c\\,\\alpha^2}{1-\\alpha}$$\n\nKeep one extra figure in $\\alpha$ (0.0584):\n\n$$K_a=\\frac{0.005\\times(0.0584)^2}{1-0.0584}$$\n\n$$\\boxed{K_a=1.8\\times10^{-5}\\text{ mol L}^{-1}}$$\n\n:::tip Your answer must contain\n- the word <u>limiting</u> and both ions in the law\n- the factor <u>1000</u>, because $\\kappa$ is in S cm⁻¹\n- each formula before its numbers\n- $\\alpha$ with no unit\n:::\n\n**Marks are lost for:** leaving out the 1000; turning $\\alpha$ upside down; forgetting to square $\\alpha$; dropping the unit of $\\Lambda_m$.",
+    "scheme": [
+      {
+        "step": "Kohlrausch's law stated",
+        "marks": 1
+      },
+      {
+        "step": "$\\Lambda_m=22.8$ S cm² mol⁻¹",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\alpha=0.058$",
+        "marks": 0.5
+      },
+      {
+        "step": "$K_a=c\\alpha^2/(1-\\alpha)$ (½) = 1.8 × 10⁻⁵ (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Kohlrausch's law"
+  },
+  {
+    "id": "chem-c02-q08",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Write the anode, cathode and overall reactions of a lead storage battery when it is in use. What happens to the overall reaction on recharging? [1½]<br>(b) Why does a mercury cell give a constant voltage throughout its life? [½]<br>(c) Write two advantages of a fuel cell over an ordinary cell or a thermal power plant. [1]",
+    "hint": "(a) The same white solid forms on both plates. (b) Look for dissolved ions in the overall reaction of the mercury cell.",
+    "model_answer": "*How much to write: 3 equations and 5 lines · 6 minutes*\n\n**(a) In use (discharge)**\n\n**Anode** (lead, oxidation):\n\n$$\\begin{aligned}&\\ce{Pb(s) + SO4^2-(aq)}\\\\ &\\quad\\ce{-> PbSO4(s) + 2e-}\\end{aligned}$$\n\n**Cathode** (lead dioxide, reduction):\n\n$$\\begin{aligned}&\\ce{PbO2(s) + SO4^2-(aq)}\\\\ &\\quad\\ce{+ 4H+(aq) + 2e-}\\\\ &\\quad\\ce{-> PbSO4(s) + 2H2O(l)}\\end{aligned}$$\n\n**Overall:**\n\n$$\\begin{aligned}&\\ce{Pb(s) + PbO2(s) + 2H2SO4(aq)}\\\\ &\\quad\\ce{-> 2PbSO4(s) + 2H2O(l)}\\end{aligned}$$\n\n**On recharging**, current is passed in the opposite direction and <mark>the overall reaction is reversed</mark>: $\\ce{PbSO4}$ changes back to Pb and $\\ce{PbO2}$, and sulphuric acid is formed again.\n\n**(b) Mercury cell:** its overall reaction is\n\n$$\\begin{aligned}&\\ce{Zn(Hg) + HgO(s)}\\\\ &\\quad\\ce{-> ZnO(s) + Hg(l)}\\end{aligned}$$\n\nIt has <u>no ion in solution whose concentration can change</u>, so the voltage stays constant (about 1.35 V).\n\n**(c) Advantages of a fuel cell:**\n\n1. **High efficiency:** chemical energy changes <u>directly</u> into electrical energy, about 70% against about 40% in a thermal power plant.\n2. **No pollution:** the hydrogen–oxygen cell gives <u>only water</u>.\n\n(Also accepted: it works for as long as the fuel is supplied.)\n\n:::tip Your answer must contain\n- $\\ce{PbSO4}$ formed at <u>both</u> electrodes\n- $\\ce{4H+}$ and $\\ce{2H2O}$ in the cathode reaction\n- the word <u>reversed</u> for recharging\n- \"no ions in the overall reaction\" for the mercury cell\n- two different advantages\n:::\n\n**Marks are lost for:** an unbalanced cathode reaction; swapping Pb and $\\ce{PbO2}$; \"it is a primary cell\" as the reason in (b).",
+    "scheme": [
+      {
+        "step": "Anode and cathode reactions of the lead storage battery, ½ each",
+        "marks": 1
+      },
+      {
+        "step": "Overall reaction, reversed on recharging",
+        "marks": 0.5
+      },
+      {
+        "step": "Mercury cell: no ions in solution in the overall reaction, so constant voltage",
+        "marks": 0.5
+      },
+      {
+        "step": "Two advantages of a fuel cell, ½ each",
+        "marks": 1
+      }
+    ],
+    "topic": "Batteries and fuel cells"
+  },
+  {
+    "id": "chem-c02-q09",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "State Faraday's first law of electrolysis. A current of 1.5 A is passed through copper sulphate solution for 30 minutes. Calculate the mass of copper deposited at the cathode. ($M_{\\ce{Cu}}=63.5$ g mol$^{-1}$, $F=96500$ C mol$^{-1}$)",
+    "hint": "Current times time gives charge, once the time is in the right unit. Then use the electrode equation to see how many electrons one copper ion needs.",
+    "model_answer": "*How much to write: law in 2 lines, then 5 lines · 4 minutes*\n\n**Faraday's first law:** <mark>the amount of chemical reaction at an electrode during electrolysis is proportional to the quantity of electricity passed</mark> through the electrolyte.\n\n**Given:** $I=1.5$ A, $t=30\\times60=$ <u>1800 s</u><br>\n**To find:** mass of copper, $m$\n\n**Solution:**\n\n$$\\begin{aligned}Q&=I\\,t \\\\ &=1.5\\times1800 \\\\ &=2700\\text{ C}\\end{aligned}$$\n\n$\\ce{Cu^2+ + 2e- -> Cu}$, so <u>2 × 96500 C</u> deposits 63.5 g of copper.\n\n$$\\begin{aligned}m&=\\frac{M\\,Q}{2F} \\\\ &=\\frac{63.5\\times2700}{2\\times96500}\\end{aligned}$$\n\n$$\\boxed{m=0.89\\text{ g}}$$\n\n:::tip Your answer must contain\n- the word <u>proportional</u> in the law\n- time in seconds\n- the electrode equation with 2 electrons\n- the answer in grams\n:::\n\n**Marks are lost for:** time left in minutes; one electron for each copper ion (gives 1.78 g).",
+    "scheme": [
+      {
+        "step": "Faraday's first law stated",
+        "marks": 0.5
+      },
+      {
+        "step": "$Q=2700$ C",
+        "marks": 0.5
+      },
+      {
+        "step": "Two electrons per Cu²⁺ and correct substitution",
+        "marks": 0.5
+      },
+      {
+        "step": "Mass = 0.89 g",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Faraday's laws"
+  },
+  {
+    "id": "chem-c02-q10",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "How do the conductivity and the molar conductivity of a solution change on dilution? Draw a graph of $\\Lambda_m$ against $\\sqrt c$ for KCl and $\\ce{CH3COOH}$, and explain the two shapes.",
+    "hint": "One quantity counts the ions in 1 cm³ of solution. The other counts the ions from one whole mole of electrolyte.",
+    "model_answer": "*How much to write: 4–5 lines and a labelled graph · 4 minutes*\n\n**On dilution:**\n\n- **Conductivity decreases:** there are <u>fewer ions in unit volume</u> of the solution.\n- **Molar conductivity increases:** the volume that contains one mole of electrolyte increases more than the conductivity falls.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 196\" role=\"img\" aria-label=\"Molar conductivity against square root of concentration for KCl and ethanoic acid\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46,14V166H296\"/><path d=\"M42,20L46,12L50,20M290,162L298,166L290,170\"/><path d=\"M46,58L282,96\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><circle cx=\"46\" cy=\"58\" r=\"3\" fill=\"currentColor\"/><path class=\"u\" d=\"M59.0,50.6L60.2,58.4L61.3,65.3L62.5,71.3L63.7,76.6L64.9,81.4L66.1,85.6L67.2,89.5L68.4,93.0L69.6,96.1L70.8,99.0L72.0,101.7L73.1,104.2L74.3,106.4L75.5,108.5L76.7,110.5L77.9,112.3L79.0,114.0L80.2,115.6L81.4,117.1L82.6,118.5L83.8,119.8L84.9,121.1L86.1,122.2L87.3,123.4L88.5,124.4L89.7,125.4L90.8,126.4L92.0,127.3L93.2,128.2L94.4,129.0L95.6,129.8L96.7,130.5L97.9,131.2L99.1,131.9L100.3,132.6L101.5,133.2L102.6,133.8L103.8,134.4L105.0,135.0L106.2,135.5L107.4,136.1L108.5,136.6L109.7,137.0L110.9,137.5L112.1,138.0L113.3,138.4L114.4,138.8L115.6,139.2L116.8,139.6L118.0,140.0L119.2,140.4L120.3,140.8L121.5,141.1L122.7,141.4L123.9,141.8L125.1,142.1L126.2,142.4L127.4,142.7L128.6,143.0L129.8,143.3L131.0,143.6L132.1,143.8L133.3,144.1L134.5,144.4L135.7,144.6L136.9,144.9L138.0,145.1L139.2,145.3L140.4,145.6L141.6,145.8L142.8,146.0L143.9,146.2L145.1,146.4L146.3,146.6L147.5,146.8L148.7,147.0L149.8,147.2L151.0,147.4L152.2,147.5L153.4,147.7L154.6,147.9L155.7,148.1L156.9,148.2L158.1,148.4L159.3,148.6L160.5,148.7L161.6,148.9L162.8,149.0L164.0,149.2L165.2,149.3L166.4,149.4L167.5,149.6L168.7,149.7L169.9,149.8L171.1,150.0L172.3,150.1L173.4,150.2L174.6,150.4L175.8,150.5L177.0,150.6L178.2,150.7L179.3,150.8L180.5,150.9L181.7,151.1L182.9,151.2L184.1,151.3L185.2,151.4L186.4,151.5L187.6,151.6L188.8,151.7L190.0,151.8L191.1,151.9L192.3,152.0L193.5,152.1L194.7,152.2L195.9,152.3L197.0,152.3L198.2,152.4L199.4,152.5L200.6,152.6L201.8,152.7L202.9,152.8L204.1,152.9L205.3,152.9L206.5,153.0L207.7,153.1L208.8,153.2L210.0,153.3L211.2,153.3L212.4,153.4L213.6,153.5L214.7,153.5L215.9,153.6L217.1,153.7L218.3,153.8L219.5,153.8L220.6,153.9L221.8,154.0L223.0,154.0L224.2,154.1L225.4,154.2L226.5,154.2L227.7,154.3L228.9,154.3L230.1,154.4L231.3,154.5L232.4,154.5L233.6,154.6L234.8,154.6L236.0,154.7L237.2,154.8L238.3,154.8L239.5,154.9L240.7,154.9L241.9,155.0L243.1,155.0L244.2,155.1L245.4,155.1L246.6,155.2L247.8,155.2L249.0,155.3L250.1,155.3L251.3,155.4L252.5,155.4L253.7,155.5L254.9,155.5L256.0,155.6L257.2,155.6L258.4,155.7L259.6,155.7L260.8,155.8L261.9,155.8L263.1,155.8L264.3,155.9L265.5,155.9L266.7,156.0L267.8,156.0L269.0,156.1L270.2,156.1L271.4,156.1L272.6,156.2L273.7,156.2L274.9,156.3L276.1,156.3L277.3,156.3L278.5,156.4L279.6,156.4L280.8,156.5L282.0,156.5\" stroke-width=\"2.2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"171\" y=\"188\" text-anchor=\"middle\">√c →</text><text x=\"38\" y=\"30\" text-anchor=\"end\">Λ<tspan font-size=\"10\" dy=\"3\">m</tspan><tspan dy=\"-3\"></tspan></text><text x=\"38\" y=\"62\" text-anchor=\"end\">Λ<tspan font-size=\"10\" dy=\"3\">m</tspan><tspan dy=\"-3\">°</tspan></text><text x=\"200\" y=\"68\" text-anchor=\"start\">KCl (strong)</text><text x=\"150\" y=\"136\" text-anchor=\"start\">CH<tspan font-size=\"10\" dy=\"3\">3</tspan><tspan dy=\"-3\">COOH (weak)</tspan></text></g></svg>\n<figcaption>KCl: a nearly straight line that can be extended back to the axis. Ethanoic acid: low, then very steep near zero concentration.</figcaption>\n</figure>\n\n**KCl (strong electrolyte):** it is fully ionised at every concentration. On dilution the ions are further apart, attract each other less and move more easily. So $\\Lambda_m$ rises <u>slowly, in a nearly straight line</u>:\n\n$$\\Lambda_m=\\Lambda_m^\\circ-A\\sqrt c$$\n\n**$\\ce{CH3COOH}$ (weak electrolyte):** <mark>its degree of dissociation increases on dilution</mark>, so one mole gives many more ions. $\\Lambda_m$ rises <u>very steeply</u> near zero concentration.\n\n:::tip Your answer must contain\n- opposite changes for $\\kappa$ and $\\Lambda_m$\n- both axes labelled, with <u>√c</u> along the bottom\n- both curves named\n- ion movement for KCl, degree of dissociation for $\\ce{CH3COOH}$\n:::\n\n**Marks are lost for:** unlabelled curves; the same reason for both; writing that KCl ionises more on dilution.",
+    "scheme": [
+      {
+        "step": "Conductivity decreases, molar conductivity increases",
+        "marks": 0.5
+      },
+      {
+        "step": "Graph with labelled axes and both curves named",
+        "marks": 0.5
+      },
+      {
+        "step": "KCl: ions move more freely, slow linear rise",
+        "marks": 0.5
+      },
+      {
+        "step": "CH₃COOH: degree of dissociation increases, steep rise",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Molar conductivity and dilution"
+  },
+  {
+    "id": "chem-c02-q11",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Name the product at each electrode when aqueous solutions of (i) NaCl and (ii) $\\ce{CuCl2}$ are electrolysed with inert electrodes. Why is $\\ce{Cl2}$, and not $\\ce{O2}$, given off at the anode?<br>\n($E^\\circ$: $\\ce{Na+/Na}$ −2.71 V, $\\ce{H2O/H2}$ −0.83 V, $\\ce{Cu^2+/Cu}$ +0.34 V, $\\ce{O2/H2O}$ +1.23 V, $\\ce{Cl2/Cl-}$ +1.36 V)",
+    "hint": "At the cathode the higher reduction potential wins. At the anode the potentials alone point to oxygen, so something extra must slow oxygen down.",
+    "model_answer": "*How much to write: a small table and 3 lines · 4 minutes*\n\n| Solution | Cathode | Anode |\n|---|---|---|\n| (i) NaCl | $\\ce{H2}$ | $\\ce{Cl2}$ |\n| (ii) $\\ce{CuCl2}$ | Cu | $\\ce{Cl2}$ |\n\n**Cathode:** the species with the <u>higher reduction potential</u> is reduced. Water (−0.83 V) is reduced before $\\ce{Na+}$ (−2.71 V), but $\\ce{Cu^2+}$ (+0.34 V) is reduced before water.\n\n- (i) $\\ce{2H2O + 2e- -> H2 + 2OH-}$\n- (ii) $\\ce{Cu^2+ + 2e- -> Cu}$\n\n**Anode (both):** $\\ce{2Cl- -> Cl2 + 2e-}$\n\n**Why $\\ce{Cl2}$ and not $\\ce{O2}$:** by the potentials, water (1.23 V) should be oxidised before $\\ce{Cl-}$ (1.36 V). But <mark>oxygen needs a large extra voltage, called overpotential</mark>, to form at the electrode. So $\\ce{Cl-}$ is oxidised instead.\n\n:::tip Your answer must contain\n- hydrogen for NaCl, copper for $\\ce{CuCl2}$\n- chlorine at the anode in both\n- the word <u>overpotential</u>, for oxygen\n:::\n\n**Marks are lost for:** sodium at the cathode; \"chlorine has the lower potential\" as the reason; swapping anode and cathode.",
+    "scheme": [
+      {
+        "step": "NaCl: H₂ at the cathode, Cl₂ at the anode",
+        "marks": 0.5
+      },
+      {
+        "step": "CuCl₂: Cu at the cathode, Cl₂ at the anode",
+        "marks": 0.5
+      },
+      {
+        "step": "By potentials alone water would be oxidised first, but oxygen has a large overpotential, so Cl⁻ is oxidised",
+        "marks": 1
+      }
+    ],
+    "topic": "Products of electrolysis"
   }
 ]

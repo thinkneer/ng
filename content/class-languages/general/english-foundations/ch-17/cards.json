@@ -1,0 +1,102 @@
+[
+ {
+  "id": "five-feet",
+  "kind": "figure",
+  "title": "The five feet",
+  "svg": "ref: notes#e17-feet",
+  "back": "Iamb da-DUM, trochee DUM-da, anapaest da-da-DUM, dactyl DUM-da-da, spondee DUM-DUM.",
+  "stars": 3
+ },
+ {
+  "id": "scan-gray",
+  "kind": "figure",
+  "title": "A line scanned",
+  "svg": "ref: notes#e17-scan",
+  "back": "Gray's line: five iambs, so iambic pentameter. Little words weak, key words strong.",
+  "stars": 3
+ },
+ {
+  "id": "stress-vs-length",
+  "kind": "compare",
+  "title": "Stress or length",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"English counts stresses, the doha counts matras\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><circle cx=\"26.0\" cy=\"50\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"39.5\" y=\"38\" width=\"5\" height=\"16\" rx=\"1.2\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"58.0\" cy=\"50\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"71.5\" y=\"38\" width=\"5\" height=\"16\" rx=\"1.2\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"90.0\" cy=\"50\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"103.5\" y=\"38\" width=\"5\" height=\"16\" rx=\"1.2\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"66\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">English: stresses</text><path d=\"M144,46 H184\" stroke-width=\"4\" class=\"u\"/><path d=\"M190,46 H224\" stroke-width=\"4\" class=\"u\"/><text x=\"164\" y=\"36\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">13</text><text x=\"207\" y=\"36\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">11</text><text x=\"182\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">दोहा: मात्राएँ</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "English verse arranges stresses. Hindi's old metres count length in मात्राएँ: a दोहा line is 13 + 11.",
+  "stars": 2
+ },
+ {
+  "id": "rising-falling",
+  "kind": "compare",
+  "title": "Rising and falling feet",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Rising feet end on the stress, falling feet begin on it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><circle cx=\"58.0\" cy=\"54\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"71.5\" y=\"42\" width=\"5\" height=\"16\" rx=\"1.2\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"50.0\" cy=\"78\" r=\"2.6\" stroke-width=\"0.9\"/><circle cx=\"66.0\" cy=\"78\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"79.5\" y=\"66\" width=\"5\" height=\"16\" rx=\"1.2\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"163.5\" y=\"42\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"182.0\" cy=\"54\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"155.5\" y=\"66\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"174.0\" cy=\"78\" r=\"2.6\" stroke-width=\"0.9\"/><circle cx=\"190.0\" cy=\"78\" r=\"2.6\" stroke-width=\"0.9\"/><text x=\"66\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">rising</text><text x=\"174\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">falling</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Rising: iamb and anapaest end on the stress. Falling: trochee and dactyl begin on it.",
+  "stars": 2
+ },
+ {
+  "id": "name-metre",
+  "kind": "formula",
+  "title": "Naming a metre",
+  "tex": "\\text{foot}+\\text{number of feet}",
+  "legend": [
+   "tetra = four",
+   "penta = five"
+  ],
+  "back": "Five iambs = iambic pentameter. Four trochees = trochaic tetrameter.",
+  "stars": 3
+ },
+ {
+  "id": "scan-steps",
+  "kind": "process",
+  "title": "Scan in four steps",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Say, mark, divide, name\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><rect x=\"12\" y=\"44\" width=\"48\" height=\"26\" rx=\"4\" class=\"u\"/><text x=\"36\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">say</text><rect x=\"68\" y=\"44\" width=\"48\" height=\"26\" rx=\"4\" class=\"u\"/><text x=\"92\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">mark</text><rect x=\"124\" y=\"44\" width=\"48\" height=\"26\" rx=\"4\" class=\"u\"/><text x=\"148\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">divide</text><rect x=\"180\" y=\"44\" width=\"48\" height=\"26\" rx=\"4\" stroke=\"#E0B400\" stroke-width=\"1.3\"/><text x=\"204\" y=\"61\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">name</text><path d=\"M60,57 H68\" stroke-width=\"0.8\"/><path d=\"M116,57 H124\" stroke-width=\"0.8\"/><path d=\"M172,57 H180\" stroke-width=\"0.8\"/></svg>",
+  "back": "Say it naturally, mark speech stresses, divide into feet, name the metre. Then explain any break.",
+  "stars": 3
+ },
+ {
+  "id": "inverted-foot",
+  "kind": "compare",
+  "title": "Where the pattern breaks",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"An iambic line whose first foot is a trochee\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><rect x=\"45.5\" y=\"32\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"64.0\" cy=\"44\" r=\"2.6\" stroke-width=\"0.9\"/><circle cx=\"80.0\" cy=\"44\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"93.5\" y=\"32\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"112.0\" cy=\"44\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"125.5\" y=\"32\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"144.0\" cy=\"44\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"157.5\" y=\"32\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"176.0\" cy=\"44\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"189.5\" y=\"32\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><rect x=\"38\" y=\"26\" width=\"34\" height=\"34\" rx=\"4\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><text x=\"120\" y=\"82\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">NOW is the WIN-ter OF our DIS-con-TENT</text><text x=\"55\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">trochee</text></svg>",
+  "back": "Richard III opens with a trochee, not an iamb: the stress lands at once on Now. A break points to meaning.",
+  "stars": 2
+ },
+ {
+  "id": "feminine-ending",
+  "kind": "compare",
+  "title": "The line that hangs",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Ten syllables landing on a stress, eleven falling away\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><circle cx=\"40.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"53.5\" y=\"30\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"72.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"85.5\" y=\"30\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"104.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"117.5\" y=\"30\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><rect x=\"133.5\" y=\"30\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"152.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><circle cx=\"168.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><rect x=\"181.5\" y=\"30\" width=\"5\" height=\"16\" rx=\"1.2\" class=\"uf\" stroke=\"none\"/><circle cx=\"200.0\" cy=\"42\" r=\"2.6\" stroke-width=\"0.9\"/><circle cx=\"200\" cy=\"42\" r=\"9\" stroke=\"#E0B400\" stroke-width=\"1.2\"/><text x=\"120\" y=\"78\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">to BE, or NOT to BE, THAT is the QUES-tion</text><text x=\"200\" y=\"96\" font-size=\"9\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">11th syllable</text></svg>",
+  "back": "An extra weak syllable at the end, a feminine ending, leaves Hamlet's line falling, like his open question.",
+  "stars": 2
+ },
+ {
+  "id": "caesura-enjambment",
+  "kind": "compare",
+  "title": "Pause inside, run past",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"A caesura inside a line, and enjambment over a line break\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">To be, <tspan fill=\"#E0B400\">‖</tspan> or not to be</text><text x=\"66\" y=\"90\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">caesura</text><text x=\"174\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">it will <tspan fill=\"#E0B400\">never</tspan></text><text x=\"174\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Pass into nothingness</text><text x=\"174\" y=\"90\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">enjambment</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Caesura: a strong pause inside a line. Enjambment: the sense runs over the line break without a pause.",
+  "stars": 2
+ },
+ {
+  "id": "eye-rhyme",
+  "kind": "compare",
+  "title": "Heard, not seen",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"love and move look alike but do not rhyme; through and blue rhyme\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"66\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">love</text><text x=\"66\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">move</text><text x=\"174\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">through</text><text x=\"174\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">blue</text><text x=\"66\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">look alike: no rhyme</text><text x=\"174\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">sound alike: rhyme</text><path d=\"M120,24 V100\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Rhyme matches sounds from the last stressed vowel on. Spelling can hide it or fake it.",
+  "stars": 2
+ },
+ {
+  "id": "rhyme-letters",
+  "kind": "process",
+  "title": "Rhyme scheme in letters",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Four line endings lettered a b a b\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"70\" y=\"32\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">sea</text><text x=\"170\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">a</text><text x=\"70\" y=\"52\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">light</text><text x=\"170\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">b</text><text x=\"70\" y=\"72\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">free</text><text x=\"170\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">a</text><text x=\"70\" y=\"92\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">night</text><text x=\"170\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">b</text><path d=\"M120,22 V96\" stroke-width=\"0.5\" opacity=\"0.6\"/></svg>",
+  "back": "Each new rhyme sound gets the next letter; a returning sound keeps its letter. This stanza is abab.",
+  "stars": 3
+ },
+ {
+  "id": "three-verses",
+  "kind": "compare",
+  "title": "Couplets, blank, free",
+  "svg": "<svg viewBox=\"0 0 240 120\" role=\"img\" aria-label=\"Three kinds of verse by rhyme and metre\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.1\"><text x=\"40\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"150\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">metre</text><text x=\"206\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">rhyme</text><text x=\"14\" y=\"52\" font-size=\"10\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">heroic couplets</text><text x=\"150\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">yes</text><text x=\"206\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">yes</text><text x=\"14\" y=\"72\" font-size=\"10\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">blank verse</text><text x=\"150\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">yes</text><text x=\"206\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">no</text><text x=\"14\" y=\"92\" font-size=\"10\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">free verse</text><text x=\"150\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">no</text><text x=\"206\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"#E0B400\">no</text></svg>",
+  "back": "Heroic couplets: metre and rhyme (Pope). Blank verse: metre only (Shakespeare). Free verse: neither (Whitman).",
+  "stars": 3
+ }
+]

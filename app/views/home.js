@@ -1,5 +1,5 @@
 // Home (#/, #/home; old #/today and #/plan links land here): one next task, Continue reading, then three doors,
-// School, Library and Career (admin decisions, 22 Dec 2026: "one home page, one task", then Career as the third door). Everything else is one door away.
+// School, Library and Career, and the member's goal grid under them (25 Dec 2026) (admin decisions, 22 Dec 2026: "one home page, one task", then Career as the third door). Everything else is one door away.
 import { html, raw, icon, largeTitle, esc, cover, today as todayDate, parseDate, daysBetween, fmtDate } from '../ui.js';
 import { data, routeFor, className, isCareer } from '../data.js';
 import { store } from '../store.js';
@@ -9,6 +9,8 @@ import { locked } from '../locks.js';
 import { glance, state } from '../steps.js';
 import * as T from '../timetable.js';
 import { todaysRead } from '../daily.js';
+import { goalGrid, miniGrid } from '../goal.js';
+import * as GW from '../goal-week.js';
 
 function greeting() {
   const h = new Date().getHours();
@@ -113,7 +115,9 @@ export async function home() {
   const task = await nextTask(s, mine, cur);
   const step = cur && !task.reading && !task.done && state(cur.sub, cur.ch).next; // the chapter in hand, when the task is something else
   const mineName = s.class ? `${className(s.class)}${s.stream && s.stream !== 'general' ? ' · ' + s.stream[0].toUpperCase() + s.stream.slice(1) : ''}` : 'Classes 9 to 12';
-  const career = isCareer(s.class);
+  const career = isCareer(s.class), grid = goalGrid();
+  GW.catchUp();
+  const week = GW.score(GW.monday()), kept = GW.lately();
   const paperLine = paper ? (paper.days === 0 ? `${paper.name} paper today` : `${paper.name} paper in ${paper.days} ${paper.days === 1 ? 'day' : 'days'}`) : '';
 
   return {
@@ -129,10 +133,11 @@ export async function home() {
         ${String(cover({ colour: cur.ch.unitObj?.colour || cur.sub.colour, name: cur.sub.name }, { small: true }))}
         <span class="continue__main"><span class="continue__sec">${{ read: 'Continue reading', cards: 'Next · cards', paper: 'Next · on paper' }[step]}</span><span class="continue__title truncate" style="display:block">Ch ${esc(String(cur.ch.number))} · ${esc(cur.ch.title)}</span><span class="continue__sec">${esc(cur.sub.name)}${step === 'read' ? ` · ${Math.round(readSoFar(cur.sub, cur.ch) * 100)}% read` : ''}</span></span>
         ${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
-      <nav class="doors" aria-label="School, Library and Career">
+      <nav class="doors" aria-label="School, Library, Career and your goal grid">
         <a class="door door--school pressable" href="#/school"><span class="door__ic">${raw(icon('layers', { size: 26 }))}</span><span class="door__t">School</span><span class="door__s">${career ? 'Classes 9 to 12' : mineName}</span>${paperLine && !career ? raw(`<span class="door__s">${esc(paperLine)}</span>`) : ''}</a>
         <a class="door door--library pressable" href="#/library"><span class="door__ic">${raw(icon('book', { size: 26 }))}</span><span class="door__t">Library</span><span class="door__s">Stories, poems and big ideas</span><span class="door__s">English and हिन्दी</span></a>
         <a class="door door--career pressable" href="#/career"><span class="door__ic">${raw(icon('route', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Career</span><span class="door__s">${career ? `Your class: ${mineName}` : 'Fields to work in, deep study, study abroad'}</span></span></a>
+        <a class="door door--goal pressable" href="#/goal"><span class="door__txt"><span class="door__t">Goal grid</span><span class="door__s">${grid.goal.trim() || 'One goal, the eight things it needs, 64 small steps'}</span>${week.of ? raw(`<span class="door__score"><b>${week.got}</b> of ${week.of} this week</span>`) : ''}</span><span class="door__grid">${raw(miniGrid(grid, (id) => GW.depth(kept[id])))}</span></a>
       </nav>
       ${raw(await dailyCard())}
       ${pwa.installable && !store.flag('install-dismissed') ? raw(`<div class="card mt-6 install-banner" id="install-card"><div class="row"><span class="list__leading list__leading--soft">${icon('install')}</span><div class="grow"><div class="t-headline">Install ng on this device</div><div class="t-2 t-footnote">Opens full-screen and works offline.</div></div></div><div class="row mt-4"><button class="btn btn--sm" type="button" data-install>Install</button><button class="btn btn--sm btn--ghost" type="button" data-install-later>Not now</button></div></div>`) : ''}`,

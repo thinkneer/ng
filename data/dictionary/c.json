@@ -58,6 +58,28 @@
    "origin": "Greek kakos 'bad' + phone 'sound' (phone, symphony). Its opposite is euphony, 'good sound'."
   },
   {
+   "id": "caesura",
+   "word": "caesura",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "sih-ZYOOR-uh",
+   "short": "a strong pause inside a line of verse",
+   "senses": [
+    {
+     "meaning": "A strong pause within a line of verse, usually at a punctuation mark; marked ‖ when scanning.",
+     "example": "'To be, ‖ or not to be': the caesura falls after the comma.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "enjambment",
+    "end-stopped"
+   ]
+  },
+  {
    "id": "calculus",
    "word": "calculus",
    "kind": "term",
@@ -1225,6 +1247,29 @@
    ]
   },
   {
+   "id": "cathode-ray",
+   "word": "cathode ray",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KATH-ohd RAY",
+   "short": "a stream of electrons from the negative plate of a vacuum tube",
+   "senses": [
+    {
+     "meaning": "A stream of fast electrons that leaves the negative electrode of a tube of very low-pressure gas when a high voltage is applied.",
+     "example": "A cathode ray bends towards a positively charged plate.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Named in the 1870s, before anyone knew what the rays were: they came from the cathode.",
+   "related": [
+    "cathode",
+    "electron"
+   ]
+  },
+  {
    "id": "cation",
    "word": "cation",
    "kind": "term",
@@ -2122,6 +2167,29 @@
    ]
   },
   {
+   "id": "chromatic-aberration",
+   "word": "chromatic aberration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kroh-MAT-ik ab-uh-RAY-shun",
+   "short": "coloured edges, because a lens focuses each colour at its own place",
+   "senses": [
+    {
+     "meaning": "A fault of lenses: the refractive index differs for each colour, so violet meets closer to the lens than red.",
+     "example": "A mirror has no chromatic aberration.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek chroma, colour, and Latin aberrare, to wander off.",
+   "related": [
+    "dispersion",
+    "spherical-aberration"
+   ]
+  },
+  {
    "id": "chromyl-chloride",
    "word": "chromyl chloride",
    "kind": "term",
@@ -2222,6 +2290,28 @@
    "origin": "Thoreau's essay Civil Disobedience (1849) inspired Gandhi and Martin Luther King.",
    "related": [
     "prestige"
+   ]
+  },
+  {
+   "id": "cladding",
+   "word": "cladding",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLAD-ing",
+   "short": "the outer layer of an optical fibre, of lower refractive index",
+   "senses": [
+    {
+     "meaning": "The layer of glass or plastic round the core of a fibre. Its refractive index is lower than that of the core, so light is reflected back in.",
+     "example": "Without cladding, dust on the core would let light leak out.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From clad, an old past form of clothe: the core is dressed.",
+   "related": [
+    "optical-fibre"
    ]
   },
   {
@@ -2654,6 +2744,29 @@
    ],
    "origin": "Mail here is French maille, 'mesh, link' (Latin macula 'spot, mesh'), not post.",
    "tip": "Mail here means metal armour, not letters."
+  },
+  {
+   "id": "coaxial",
+   "word": "coaxial",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "koh-AK-see-ul",
+   "short": "sharing the same central line (axis)",
+   "senses": [
+    {
+     "meaning": "Two or more round objects are coaxial when one straight line runs through the middle of all of them, like a thin tube inside a wide one.",
+     "example": "The two solenoids are coaxial: the small one lies along the middle of the large one.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin co-, together, and axis, axle.",
+   "related": [
+    "solenoid",
+    "mutual-inductance"
+   ]
   },
   {
    "id": "cobalt-glass",
@@ -5020,6 +5133,29 @@
    ]
   },
   {
+   "id": "corpuscular-theory",
+   "word": "corpuscular theory",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kor-PUS-kyoo-lar THEE-uh-ree",
+   "short": "the old idea that light is a stream of tiny particles",
+   "senses": [
+    {
+     "meaning": "The model, made famous by Newton, that light is a stream of tiny particles. It needed light to travel faster in water than in air, which experiment showed to be wrong.",
+     "example": "The corpuscular theory explains sharp shadows but not fringes.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From Latin corpusculum, 'little body'; corpus means body.",
+   "related": [
+    "wavefront",
+    "photon"
+   ]
+  },
+  {
    "id": "correlative-conjunction",
    "word": "correlative conjunction",
    "kind": "grammar",
@@ -5263,6 +5399,27 @@
     "cretonne curtains"
    ],
    "origin": "French cretonne, perhaps named after Creton, a village in Normandy known for cloth."
+  },
+  {
+   "id": "critical-angle",
+   "word": "critical angle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KRIT-i-kul ANG-gul",
+   "short": "the angle in the denser medium at which light just grazes the surface",
+   "senses": [
+    {
+     "meaning": "The angle of incidence in the denser medium for which the angle of refraction is 90°: sin c = 1/n for a medium in air.",
+     "example": "The critical angle of water is about 49°.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "total-internal-reflection"
+   ]
   },
   {
    "id": "critical-point",

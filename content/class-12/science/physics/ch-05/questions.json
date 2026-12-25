@@ -15,7 +15,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) moves towards the weaker part of the field** Its induced moment is opposite to the field, so it is pushed from stronger to weaker field.",
-    "topic": "Magnetic materials"
+    "topic": "Magnetic materials",
+    "hint": "Its induced moment is opposite to the field. Which way does that push it?"
   },
   {
     "id": "phy-05-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) $1.8\\times10^{-5}$** Curie's law $\\chi\\propto1/T$: $1.2\\times10^{-5}\\times300/200=1.8\\times10^{-5}$.",
-    "topic": "Curie law"
+    "topic": "Curie law",
+    "hint": "Curie's law: χ × T stays the same."
   },
   {
     "id": "phy-05-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) 600** $\\mu_r=1+\\chi=600$ (a ferromagnetic material).",
-    "topic": "Susceptibility"
+    "topic": "Susceptibility",
+    "hint": "Relative permeability is 1 + χ."
   },
   {
     "id": "phy-05-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** Because there are no monopoles for lines to start or end on, every line closes on itself; the net flux through any closed surface is zero.",
-    "topic": "Bar magnet"
+    "topic": "Bar magnet",
+    "hint": "If there were single poles, where could a line begin?"
   },
   {
     "id": "phy-05-q05",
@@ -87,7 +91,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C)** A is true: every material shows the induced diamagnetic response. R is false: diamagnetic atoms have no net permanent moment.",
-    "topic": "Magnetic materials"
+    "topic": "Magnetic materials",
+    "hint": "Check R first: what is the net moment of a diamagnetic atom with no field?"
   },
   {
     "id": "phy-05-q06",
@@ -348,5 +353,569 @@
     ],
     "hint": "Drop R² beside x² when x is much larger than R. Then look for the area πR² hidden in the expression.",
     "topic": "Magnetic dipole"
+  },
+  {
+    "id": "phy-05-q13",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A bar magnet of magnetic moment $m$ is cut into two equal pieces along its length. The magnetic moment of each piece is",
+    "options": [
+      "zero",
+      "$m$",
+      "$\\dfrac m2$",
+      "$2m$"
+    ],
+    "answer": "C",
+    "hint": "Think of the solenoid it is equal to. What happens to the area of each loop?",
+    "model_answer": "**(C) $\\dfrac m2$** Cutting along the length halves the area of every atomic current sheet, and the length is the same. The two halves together must still make $m$.",
+    "topic": "Bar magnet"
+  },
+  {
+    "id": "phy-05-q14",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A magnet of moment 0.60 A m² lies along a uniform field of 0.20 T. The work needed to turn it until it points opposite to the field is",
+    "options": [
+      "zero",
+      "0.06 J",
+      "0.12 J",
+      "0.24 J"
+    ],
+    "answer": "D",
+    "hint": "Find U = −mB cos θ before and after, then subtract.",
+    "model_answer": "**(D) 0.24 J** $W=mB(\\cos0^\\circ-\\cos180^\\circ)=2mB$. So $W=2\\times0.60\\times0.20=0.24$ J.",
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-05-q15",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "The field of a short bar magnet at 10 cm from its centre, on its axis, is $B$. On its equator, at 20 cm from the centre, the field has the size",
+    "options": [
+      "$\\dfrac B2$",
+      "$\\dfrac B4$",
+      "$\\dfrac B8$",
+      "$\\dfrac B{16}$"
+    ],
+    "answer": "D",
+    "hint": "Two changes: axis to equator, and the distance doubled in a 1/r³ law.",
+    "model_answer": "**(D) $\\dfrac{B}{16}$** Axis to equator at the same distance: half. Twice the distance: $\\frac{1}{2^3}=\\frac18$. Together $\\frac12\\times\\frac18=\\frac1{16}$.",
+    "topic": "Field of a short magnet"
+  },
+  {
+    "id": "phy-05-q16",
+    "chapter": "ch-05",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Which of these pictures can **not** show a magnetic field?",
+    "options": [
+      "Circles round a straight wire",
+      "Straight lines spreading out from a wire in all directions",
+      "Closed loops that stay inside a ring-shaped coil",
+      "Lines that leave the N pole of a magnet and enter its S pole"
+    ],
+    "answer": "B",
+    "hint": "A magnetic field line has no beginning and no end.",
+    "model_answer": "**(B)** Lines that spread out of a point or a wire begin there, so the net flux through a surface round it is not zero. That is the electric field of a charged wire, never a magnetic field.",
+    "topic": "Magnetic field lines"
+  },
+  {
+    "id": "phy-05-q17",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** A compass needle in a uniform magnetic field feels no net force.<br>**Reason (R):** The torque on a compass needle in a uniform magnetic field is always zero.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "Two equal and opposite forces: do they always act along one line?",
+    "model_answer": "**(C)** A is true: the forces on the two poles are equal and opposite. R is false: they form a couple of torque $mB\\sin\\theta$, which is zero only when the needle is along or against the field.",
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-05-q18",
+    "chapter": "ch-05",
+    "type": "ar",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** Magnetic field lines should not be called lines of force for a moving charge.<br>**Reason (R):** The magnetic force on a moving charge is always perpendicular to the magnetic field.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "What is the direction of qv × B compared with B?",
+    "model_answer": "**(A)** The force $q\\vec v\\times\\vec B$ is at right angles to $\\vec B$, so it can never point along a field line. That is exactly why the name misleads.",
+    "topic": "Magnetic field lines"
+  },
+  {
+    "id": "phy-05-q19",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A short bar magnet placed with its axis at 30° to a uniform field of 0.20 T feels a torque of 0.036 N m. Find (a) its magnetic moment and (b) the greatest torque this field can give it.",
+    "hint": "Use τ = mB sin θ. For which angle is sin θ largest?",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\theta=30^\\circ$, $B=0.20$ T, $\\tau=0.036$ N m<br>**To find:** $m$ and $\\tau_\\text{max}$\n\n**Formula:** $\\tau=mB\\sin\\theta$\n\n**(a)**\n\n$$m=\\frac{\\tau}{B\\sin\\theta}=\\frac{0.036}{0.20\\times0.5}$$\n\n$$\\boxed{m=0.36\\ \\text{A m}^2}$$\n\n**(b)** The torque is greatest when the magnet is <u>perpendicular</u> to the field, $\\sin\\theta=1$:\n\n$$\\tau_\\text{max}=mB=0.36\\times0.20$$\n\n$$\\boxed{\\tau_\\text{max}=0.072\\ \\text{N m}}$$\n\n<mark>θ is the angle between the magnetic moment (the axis of the magnet) and the field.</mark>\n\n:::tip Your answer must contain\n- $\\tau=mB\\sin\\theta$ before any number\n- $\\sin30^\\circ=0.5$ put in\n- both units\n:::\n\n**Marks are lost for:** using $\\cos30^\\circ$; leaving out the unit A m² (or J T⁻¹).",
+    "scheme": [
+      {
+        "step": "$\\tau=mB\\sin\\theta$, so $m=\\dfrac{0.036}{0.20\\times0.5}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{m=0.36\\text{ A m}^2}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Greatest at $\\theta=90^\\circ$: $\\tau_\\text{max}=mB$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.072\\text{ N m}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-05-q20",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A magnetised needle in a uniform magnetic field feels a torque but no net force. An iron nail near a bar magnet feels a force of attraction as well. Explain why.",
+    "hint": "Compare the field at the two ends of each object.",
+    "model_answer": "*How much to write: 4 lines and a small sketch · 3 minutes*\n\n**Needle in a uniform field:** the field is the <u>same at both poles</u>. The two forces are equal and opposite, so the net force is zero. They do not act along one line, so they form a couple.\n\n**Nail near a magnet:** the field is <u>non-uniform</u>, stronger nearer the magnet. The magnet <u>induces</u> magnetism in the nail, with the unlike pole at the near end.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 150\" role=\"img\" aria-label=\"An iron nail near the north pole of a magnet: the near end is pulled harder than the far end is pushed\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M14,58H104V92H14Z\" stroke-width=\"2.4\"/><path class=\"u\" d=\"M59,58V92\" stroke-width=\"1.2\"/><path opacity=\"0.55\" d=\"M104,61.2L112,57.9L120,54.1L128,49.9L136,45.3L144,40.3L152,34.9L160,29L168,22.7L176,16L184,8.9\" stroke-width=\"1\"/><path opacity=\"0.55\" d=\"M104,65.8L112,63.6L120,61.1L128,58.3L136,55.2L144,51.9L152,48.3L160,44.3L168,40.1L176,35.7L184,30.9L192,25.9L200,20.6L208,15L216,9.1\" stroke-width=\"1\"/><path opacity=\"0.55\" d=\"M104,75L112,75L120,75L128,75L136,75L144,75L152,75L160,75L168,75L176,75L184,75L192,75L200,75L208,75L216,75L224,75L232,75L240,75L248,75L256,75L264,75L272,75L280,75L288,75L296,75L304,75L312,75\" stroke-width=\"1\"/><path opacity=\"0.55\" d=\"M104,84.2L112,86.4L120,88.9L128,91.7L136,94.8L144,98.1L152,101.7L160,105.7L168,109.9L176,114.3L184,119.1L192,124.1L200,129.4L208,135L216,140.9\" stroke-width=\"1\"/><path opacity=\"0.55\" d=\"M104,88.8L112,92.1L120,95.9L128,100.1L136,104.7L144,109.7L152,115.1L160,121L168,127.3L176,134L184,141.1\" stroke-width=\"1\"/><path d=\"M168,70H262V80H168Z\" stroke-width=\"2\"/><path d=\"M262,64V86\" stroke-width=\"3\"/><path stroke=\"#E0B400\" d=\"M166,75L132,75\" stroke-width=\"3\"/><path d=\"M124,75L133,71L133,79Z\" fill=\"#E0B400\" stroke=\"none\"/><path stroke=\"#E0B400\" d=\"M265,75L278,75\" stroke-width=\"2.2\"/><path d=\"M284,75L277,78L277,72Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"36\" y=\"80\" font-weight=\"bold\">S</text><text x=\"82\" y=\"80\" font-weight=\"bold\">N</text><text x=\"180\" y=\"64\" font-weight=\"bold\">S</text><text x=\"248\" y=\"64\" font-weight=\"bold\">N</text></g></svg>\n<figcaption>The pull on the near end is larger than the push on the far end.</figcaption>\n</figure>\n\n<mark>The near end is in the stronger field, so its attraction is greater than the repulsion of the far end: the net force pulls the nail in.</mark>\n\n:::tip Your answer must contain\n- uniform field: equal and opposite forces\n- \"induced\" magnetism in the nail\n- the unlike pole is nearer, in the stronger field\n:::\n\n**Marks are lost for:** saying only \"iron is magnetic\"; leaving out that the field near the magnet is non-uniform.",
+    "scheme": [
+      {
+        "step": "Uniform field: equal and opposite forces on the poles, no net force, only a couple.",
+        "marks": 0.5
+      },
+      {
+        "step": "The field of the bar magnet is non-uniform.",
+        "marks": 0.5
+      },
+      {
+        "step": "The nail is magnetised by induction, unlike pole nearer.",
+        "marks": 0.5
+      },
+      {
+        "step": "The near pole is in the stronger field, so there is a net attraction.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-05-q21",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "Two iron bars A and B look the same. One of them is surely a magnet. Using only the two bars, how would you find out (a) whether both are magnets, and (b) if only one is, which one?",
+    "hint": "Which of the two, attraction or repulsion, is possible only between two magnets? And where is a magnet weakest?",
+    "model_answer": "*How much to write: 4 to 5 lines · 3 minutes*\n\n**(a)** Bring the ends of A near the ends of B, trying all pairs. If <u>any pair repels</u>, both bars are magnets. If every pair attracts, only one is a magnet: it pulls plain iron with either end.\n\n**(b)** Take bar A and touch one of its ends to the <u>middle</u> of bar B.\n\n- **No pull at the middle:** B is the magnet, because a magnet's field is weakest at its middle.\n- **The same strong pull as at the ends:** A is the magnet, because its pole attracts plain iron anywhere.\n\n<mark>Repulsion is the sure test of a magnet; attraction is not.</mark>\n\n:::tip Your answer must contain\n- repulsion → both are magnets\n- one end against the <u>middle</u> of the other bar\n- what each result means\n:::\n\n**Marks are lost for:** taking attraction as proof; using a third magnet or a thread, which is not allowed here.",
+    "scheme": [
+      {
+        "step": "Try all pairs of ends: repulsion in any position shows both are magnets.",
+        "marks": 1
+      },
+      {
+        "step": "Touch an end of A to the middle of B.",
+        "marks": 0.5
+      },
+      {
+        "step": "No pull: B is the magnet. Strong pull: A is the magnet.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Bar magnet"
+  },
+  {
+    "id": "phy-05-q22",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A closely wound solenoid of 1200 turns and cross-section $2.0\\times10^{-4}$ m² carries a current of 2.5 A. (a) Find its magnetic moment. (b) Find the torque on it when its axis is at 30° to a uniform field of 0.20 T.",
+    "hint": "The moments of the turns add: m = NIA. Then use the torque on a dipole.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $N=1200$, $A=2.0\\times10^{-4}$ m², $I=2.5$ A, $B=0.20$ T, $\\theta=30^\\circ$<br>**To find:** $m$ and $\\tau$\n\n**(a) Formula:** $m=NIA$\n\n$$m=1200\\times2.5\\times2.0\\times10^{-4}$$\n\n$$\\boxed{m=0.60\\ \\text{A m}^2}$$\n\nIt is directed <u>along the axis</u>, by the right-hand rule, so the solenoid acts like a bar magnet.\n\n**(b) Formula:** $\\tau=mB\\sin\\theta$\n\n$$\\tau=0.60\\times0.20\\times0.5$$\n\n$$\\boxed{\\tau=0.060\\ \\text{N m}}$$\n\n<mark>The torque turns the axis of the solenoid towards the field, as it would turn a bar magnet.</mark>\n\n:::tip Your answer must contain\n- $m=NIA$ with all the turns\n- the angle taken between the axis and the field\n- both answers with units\n:::\n\n**Marks are lost for:** forgetting $N$; using $\\cos30^\\circ$.",
+    "scheme": [
+      {
+        "step": "$m=NIA=1200\\times2.5\\times2.0\\times10^{-4}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.60\\text{ A m}^2}$ along the axis.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\tau=mB\\sin\\theta=0.60\\times0.20\\times0.5$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.060\\text{ N m}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Equivalent solenoid"
+  },
+  {
+    "id": "phy-05-q23",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A magnet of moment 0.80 A m² can turn freely in a uniform field of 0.25 T. (a) In which positions is it in stable and in unstable equilibrium, and what is its potential energy in each? [1½]<br>(b) How much work is needed to turn it from the stable position to a right angle with the field? What is the torque on it there? [1½]",
+    "hint": "Write U = −mB cos θ first. Equilibrium means zero torque.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $m=0.80$ A m², $B=0.25$ T<br>**To find:** the equilibrium positions, $U$, $W$ and $\\tau$\n\n**Formula:** $U=-mB\\cos\\theta$, with $mB=0.80\\times0.25=0.20$ J\n\n**(a)** The torque $mB\\sin\\theta$ is zero at 0° and at 180°.\n\n**Stable:** $\\vec m$ <u>along</u> $\\vec B$, $\\theta=0^\\circ$\n\n$$\\boxed{U=-0.20\\ \\text{J}}$$\n\n**Unstable:** $\\vec m$ <u>opposite</u> to $\\vec B$, $\\theta=180^\\circ$\n\n$$\\boxed{U=+0.20\\ \\text{J}}$$\n\n**(b)** At 90°, $U=0$. Work done = rise in energy:\n\n$$W=0-(-0.20)$$\n\n$$\\boxed{W=0.20\\ \\text{J}}$$\n\n$$\\tau=mB\\sin90^\\circ$$\n\n$$\\boxed{\\tau=0.20\\ \\text{N m}}$$\n\n<mark>Potential energy is least where the equilibrium is stable.</mark>\n\n:::tip Your answer must contain\n- $U=-mB\\cos\\theta$ with its minus sign\n- both positions named by angle\n- work as a <u>difference</u> of energies\n:::\n\n**Marks are lost for:** a wrong sign of $U$; giving the torque in joules; calling 90° an equilibrium because $U=0$ there.",
+    "scheme": [
+      {
+        "step": "$U=-mB\\cos\\theta$, $mB=0.20$ J.",
+        "marks": 0.5
+      },
+      {
+        "step": "Stable at $\\theta=0^\\circ$: $\\boxed{U=-0.20\\text{ J}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Unstable at $\\theta=180^\\circ$: $\\boxed{U=+0.20\\text{ J}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$W=mB(\\cos0^\\circ-\\cos90^\\circ)$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{W=0.20\\text{ J}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\tau=mB\\sin90^\\circ=\\boxed{0.20\\text{ N m}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Dipole in a field"
+  },
+  {
+    "id": "phy-05-q24",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "A short bar magnet has a magnetic moment of 0.60 A m². Find the size and direction of its field at a distance of 10 cm from its centre (a) on its axis and (b) on its equatorial line. (c) At what distance on the axis is the field equal to that in (b)?",
+    "hint": "Use the dipole formulas with μ₀/4π = 10⁻⁷. In (c), set the two expressions equal and take a cube root.",
+    "model_answer": "*How much to write: about 10 lines and a small sketch · 5 minutes*\n\n**Given:** $m=0.60$ A m², $r=0.10$ m<br>**To find:** $B_\\text{axis}$, $B_\\text{eq}$ and the distance in (c)\n\n<figure class=\"fig\">\n<svg viewBox=\"14 8 330 196\" role=\"img\" aria-label=\"Field of a short magnet at equal distances on its axis and on its equator\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,150H119M181,150H330M150,20V140\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><path class=\"u\" d=\"M120,141H180V159H120Z\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M134,174L162,174\" stroke-width=\"2.4\"/><path d=\"M168,174L161,177L161,171Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"150\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"150\" cy=\"50\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"50\" cy=\"150\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><path stroke=\"#E0B400\" d=\"M250,150L306,150\" stroke-width=\"3\"/><path d=\"M314,150L305,154L305,146Z\" fill=\"#E0B400\" stroke=\"none\"/><path stroke=\"#E0B400\" d=\"M150,50L126,50\" stroke-width=\"3\"/><path d=\"M118,50L127,46L127,54Z\" fill=\"#E0B400\" stroke=\"none\"/><path stroke=\"#E0B400\" d=\"M50,150L106,150\" stroke-width=\"3\"/><path d=\"M114,150L105,154L105,146Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M160,56L246,140\" stroke-width=\"0\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"130\" y=\"154.5\" font-weight=\"bold\">S</text><text x=\"170\" y=\"154.5\" font-weight=\"bold\">N</text><text x=\"176\" y=\"179\" text-anchor=\"start\" font-weight=\"bold\">m</text><text x=\"250\" y=\"138\">A</text><text x=\"163\" y=\"43\">E</text><text x=\"290\" y=\"128\">2B</text><text x=\"132\" y=\"30\">B</text><text x=\"161\" y=\"104\" text-anchor=\"start\" font-style=\"italic\">r</text><text x=\"208\" y=\"143\" font-style=\"italic\">r</text><text x=\"38\" y=\"140\" font-size=\"12\">axis</text><text x=\"180\" y=\"54\" text-anchor=\"start\" font-size=\"12\">equator</text></g></svg>\n<figcaption>Along m on the axis, opposite to m on the equator.</figcaption>\n</figure>\n\n**(a) Axis**\n\n$$B=\\frac{\\mu_0}{4\\pi}\\,\\frac{2m}{r^3}$$\n\n$$B=\\frac{10^{-7}\\times2\\times0.60}{(0.10)^3}$$\n\n$$\\boxed{1.2\\times10^{-4}\\ \\text{T}}$$\n\n<u>along</u> $\\vec m$ (from S to N).\n\n**(b) Equator**\n\n$$B=\\frac{\\mu_0}{4\\pi}\\,\\frac{m}{r^3}$$\n\n$$\\boxed{0.60\\times10^{-4}\\ \\text{T}}$$\n\n<u>opposite</u> to $\\vec m$ (from N to S).\n\n**(c)** On the axis at distance $x$:\n\n$$\\frac{2m}{x^3}=\\frac{m}{r^3}$$\n\n$$x=2^{1/3}\\,r=1.26\\times10\\ \\text{cm}$$\n\n$$\\boxed{x\\approx12.6\\ \\text{cm}}$$\n\n<mark>At equal distances the axial field is twice the equatorial field.</mark>\n\n:::tip Your answer must contain\n- both formulas\n- r in metres, cubed\n- a direction for each field\n:::\n\n**Marks are lost for:** $1/r^2$ in place of $1/r^3$; no directions; 10 cm left as 10.",
+    "scheme": [
+      {
+        "step": "Axis: $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}=\\boxed{1.2\\times10^{-4}\\text{ T}}$.",
+        "marks": 1
+      },
+      {
+        "step": "Equator: $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3}=\\boxed{0.60\\times10^{-4}\\text{ T}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Directions: along $\\vec m$ on the axis, opposite to $\\vec m$ on the equator.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) $\\dfrac{2m}{x^3}=\\dfrac{m}{r^3}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$x=2^{1/3}r\\approx\\boxed{12.6\\text{ cm}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Field of a short magnet"
+  },
+  {
+    "id": "phy-05-q25",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A solenoid of 800 turns per metre carries 1.5 A and has a core of relative permeability 500. Find (a) the magnetic intensity $H$, (b) the field $B$ in the core and (c) the magnetisation $M$. [Take $\\pi=3.14$]",
+    "hint": "H depends only on the current and the turns. Then B = μᵣμ₀H and M = (μᵣ − 1)H.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**Given:** $n=800$ m⁻¹, $I=1.5$ A, $\\mu_r=500$<br>**To find:** $H$, $B$, $M$\n\n**(a)** $H$ is due to the <u>current alone</u>:\n\n$$H=nI=800\\times1.5$$\n\n$$\\boxed{H=1200\\ \\text{A m}^{-1}}$$\n\n**(b)**\n\n$$B=\\mu_r\\mu_0H$$\n\n$$B=500\\times4\\pi\\times10^{-7}\\times1200$$\n\n$$\\boxed{B=0.75\\ \\text{T}}$$\n\n**(c)** From $B=\\mu_0(H+M)$:\n\n$$M=(\\mu_r-1)H=499\\times1200$$\n\n$$\\boxed{M\\approx6.0\\times10^5\\ \\text{A m}^{-1}}$$\n\n<mark>The core does not change $H$; it multiplies $B$ by $\\mu_r$.</mark>\n\n:::tip Your answer must contain\n- $H=nI$, with no $\\mu_r$ in it\n- $B=\\mu_r\\mu_0H$\n- $M=(\\mu_r-1)H$ or $\\chi H$, unit A m⁻¹\n:::\n\n**Marks are lost for:** multiplying $H$ by $\\mu_r$; giving $M$ in tesla.",
+    "scheme": [
+      {
+        "step": "$H=nI=\\boxed{1200\\text{ A m}^{-1}}$.",
+        "marks": 1
+      },
+      {
+        "step": "$B=\\mu_r\\mu_0H$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.75\\text{ T}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$M=(\\mu_r-1)H$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{6.0\\times10^5\\text{ A m}^{-1}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Solenoid with a core"
+  },
+  {
+    "id": "phy-05-q26",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Explain in terms of atomic magnetic moments (a) why a diamagnetic substance is repelled by a magnet, and (b) why the magnetisation of a paramagnetic substance depends on temperature while that of a diamagnetic substance does not.",
+    "hint": "For each kind ask: does the atom have a moment before the field is applied?",
+    "model_answer": "*How much to write: 6 to 7 lines with a sketch · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 346 242\" role=\"img\" aria-label=\"Atoms of a diamagnet and of a paramagnet without and with a field\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12,30H162V104H12ZM184,30H334V104H184ZM12,140H162V214H12ZM184,140H334V214H184Z\" stroke-width=\"1.2\"/><circle cx=\"29\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"29\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"29\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"58\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"58\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"58\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"87\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"87\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"87\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"116\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"116\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"116\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"145\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"145\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"145\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><circle cx=\"201\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M206,44L198.5,44\" stroke-width=\"1.6\"/><path d=\"M195,44L199.5,41.8L199.5,46.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"201\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M206,67L198.5,67\" stroke-width=\"1.6\"/><path d=\"M195,67L199.5,64.8L199.5,69.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"201\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M206,90L198.5,90\" stroke-width=\"1.6\"/><path d=\"M195,90L199.5,87.8L199.5,92.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M235,44L227.5,44\" stroke-width=\"1.6\"/><path d=\"M224,44L228.5,41.8L228.5,46.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M235,67L227.5,67\" stroke-width=\"1.6\"/><path d=\"M224,67L228.5,64.8L228.5,69.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M235,90L227.5,90\" stroke-width=\"1.6\"/><path d=\"M224,90L228.5,87.8L228.5,92.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M264,44L256.5,44\" stroke-width=\"1.6\"/><path d=\"M253,44L257.5,41.8L257.5,46.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M264,67L256.5,67\" stroke-width=\"1.6\"/><path d=\"M253,67L257.5,64.8L257.5,69.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M264,90L256.5,90\" stroke-width=\"1.6\"/><path d=\"M253,90L257.5,87.8L257.5,92.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M293,44L285.5,44\" stroke-width=\"1.6\"/><path d=\"M282,44L286.5,41.8L286.5,46.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M293,67L285.5,67\" stroke-width=\"1.6\"/><path d=\"M282,67L286.5,64.8L286.5,69.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M293,90L285.5,90\" stroke-width=\"1.6\"/><path d=\"M282,90L286.5,87.8L286.5,92.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"44\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M322,44L314.5,44\" stroke-width=\"1.6\"/><path d=\"M311,44L315.5,41.8L315.5,46.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"67\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M322,67L314.5,67\" stroke-width=\"1.6\"/><path d=\"M311,67L315.5,64.8L315.5,69.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"90\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M322,90L314.5,90\" stroke-width=\"1.6\"/><path d=\"M311,90L315.5,87.8L315.5,92.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"29\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M24.9,147.1L31,157.4\" stroke-width=\"1.9\"/><path d=\"M33.6,161.8L28.1,158L32.9,155.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"29\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M28.1,169.1L29.5,181\" stroke-width=\"1.9\"/><path d=\"M30,185.9L26.6,180.3L32.1,179.7Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"29\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M22.6,204.8L32.2,197.6\" stroke-width=\"1.9\"/><path d=\"M36.2,194.6L33.1,200.5L29.7,196Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M54.1,161L60,150.5\" stroke-width=\"1.9\"/><path d=\"M62.4,146.2L61.9,152.8L57,150Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M50.2,178.7L61.9,176.1\" stroke-width=\"1.9\"/><path d=\"M66.8,175L61.5,179.1L60.3,173.6Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M51.5,195.4L61.3,202.3\" stroke-width=\"1.9\"/><path d=\"M65.3,205.2L58.8,204L62.1,199.5Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"87\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M94.3,150.7L83.4,155.7\" stroke-width=\"1.9\"/><path d=\"M78.8,157.7L83.1,152.7L85.4,157.8Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"87\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M95,176.9L83,177\" stroke-width=\"1.9\"/><path d=\"M78,177.1L84,174.2L84,179.8Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"87\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M79.2,198.4L90.9,200.8\" stroke-width=\"1.9\"/><path d=\"M95.8,201.8L89.4,203.3L90.5,197.9Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"116\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M123.3,157.2L112.3,152.4\" stroke-width=\"1.9\"/><path d=\"M107.7,150.4L114.4,150.2L112.1,155.4Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"116\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M118.5,184.6L114.7,173.2\" stroke-width=\"1.9\"/><path d=\"M113.1,168.5L117.7,173.3L112.4,175Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"116\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M121.3,194L113.4,203\" stroke-width=\"1.9\"/><path d=\"M110,206.7L111.9,200.4L116.1,204.1Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"145\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M144.2,162L145.4,150\" stroke-width=\"1.9\"/><path d=\"M145.9,145L148.1,151.3L142.5,150.7Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"145\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M147.4,169.4L143.8,180.8\" stroke-width=\"1.9\"/><path d=\"M142.3,185.6L141.4,179L146.8,180.7Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"145\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M150.4,205.9L142.3,197.1\" stroke-width=\"1.9\"/><path d=\"M138.9,193.4L145,195.9L140.9,199.7Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"201\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M193,154.4L205,153.8\" stroke-width=\"1.9\"/><path d=\"M210,153.6L204.1,156.7L203.9,151.1Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"201\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M193.6,180L204.7,175.5\" stroke-width=\"1.9\"/><path d=\"M209.4,173.7L204.8,178.5L202.7,173.3Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"201\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M193,199.5L205,200.3\" stroke-width=\"1.9\"/><path d=\"M210,200.6L203.8,203L204.2,197.4Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M222,153.1L234,154.4\" stroke-width=\"1.9\"/><path d=\"M238.9,155L232.7,157.1L233.3,151.5Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M224,182.3L233,174.3\" stroke-width=\"1.9\"/><path d=\"M236.7,171L234.1,177.1L230.4,172.9Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M222.7,203.3L233.6,198.4\" stroke-width=\"1.9\"/><path d=\"M238.2,196.3L233.9,201.3L231.6,196.2Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M251.4,156.6L262.8,152.7\" stroke-width=\"1.9\"/><path d=\"M267.5,151.1L262.7,155.7L260.9,150.4Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M252.5,172.3L262.2,179.3\" stroke-width=\"1.9\"/><path d=\"M266.3,182.3L259.8,181L263.1,176.5Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"259\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M251.6,196.9L262.7,201.6\" stroke-width=\"1.9\"/><path d=\"M267.3,203.5L260.7,203.7L262.9,198.6Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M281,157.9L291.5,152\" stroke-width=\"1.9\"/><path d=\"M295.9,149.6L292,155L289.2,150.1Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M280.8,173.6L291.6,178.7\" stroke-width=\"1.9\"/><path d=\"M296.1,180.9L289.5,180.8L291.9,175.8Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"288\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M281.1,204.1L291.4,197.9\" stroke-width=\"1.9\"/><path d=\"M295.7,195.4L292,200.9L289.1,196.1Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"154\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M309.1,152.6L320.9,154.7\" stroke-width=\"1.9\"/><path d=\"M325.9,155.6L319.5,157.3L320.4,151.8Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"177\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M310.2,181.2L320.4,174.9\" stroke-width=\"1.9\"/><path d=\"M324.6,172.2L321,177.8L318.1,173Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"317\" cy=\"200\" r=\"9.5\" stroke-width=\"1\"/><path class=\"u\" d=\"M311.1,205.4L319.9,197.3\" stroke-width=\"1.9\"/><path d=\"M323.6,193.9L321.1,200L317.3,195.9Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><path stroke=\"#E0B400\" d=\"M262,16L306,16\" stroke-width=\"2.4\"/><path d=\"M312,16L305,19L305,13Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"87\" y=\"20\">no field</text><text x=\"228\" y=\"20\">field</text><text x=\"250\" y=\"20\" font-weight=\"bold\">B</text><text x=\"173\" y=\"124\" font-size=\"12.5\">diamagnetic</text><text x=\"173\" y=\"234\" font-size=\"12.5\">paramagnetic</text></g></svg>\n<figcaption>Dia: a moment is induced against B. Para: ready-made moments turn partly along B.</figcaption>\n</figure>\n\n**(a)** In a diamagnetic atom the orbital moments of the electrons cancel: the <u>net moment is zero</u>. When a field is applied, electrons with moments along the field slow down and those with opposite moments speed up (an induced effect, by Lenz's law). A small net moment appears <u>opposite to the field</u>.\n\n<mark>A moment opposite to the field is pushed from the stronger to the weaker part of the field, away from the magnet.</mark>\n\n**(b) Paramagnetic:** each atom has a <u>permanent moment</u>. The field lines the moments up; <u>thermal motion</u> mixes them again. Cooling weakens the mixing, so the magnetisation rises.\n\n**Diamagnetic:** there are no permanent moments for heat to disturb. The induced moment depends on the orbits of the electrons, which hardly change with temperature.\n\n:::tip Your answer must contain\n- dia: no net moment, then an induced moment opposite to the field\n- para: permanent moments, field against thermal motion\n- why there is nothing for heat to disturb in a diamagnet\n:::\n\n**Marks are lost for:** giving diamagnetic atoms permanent moments; writing only \"heat affects it\" with no reason.",
+    "scheme": [
+      {
+        "step": "Dia: net atomic moment is zero without a field.",
+        "marks": 0.5
+      },
+      {
+        "step": "The field induces a net moment opposite to itself.",
+        "marks": 0.5
+      },
+      {
+        "step": "So it moves from stronger to weaker field: repulsion.",
+        "marks": 0.5
+      },
+      {
+        "step": "Para: atoms have permanent moments, lined up by the field.",
+        "marks": 0.5
+      },
+      {
+        "step": "Thermal agitation disturbs the alignment, so magnetisation falls on heating.",
+        "marks": 0.5
+      },
+      {
+        "step": "Dia: no permanent moments to disturb, so practically no effect of temperature.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Magnetic materials"
+  },
+  {
+    "id": "phy-05-q27",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "A small magnetised needle P is fixed. An identical needle Q is placed at a distance $r$ from it, first on the axis of P and then on its equatorial line. (a) In each place, which way must Q point for stable equilibrium? (b) Which of the two stable arrangements has the lower energy, and how many times lower? (c) Name one arrangement that is not in equilibrium.",
+    "hint": "Draw the field of P at the two places first. Q is stable when it lies along that field.",
+    "model_answer": "*How much to write: 7 lines and one sketch · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"A fixed needle P and four places for a second needle, with the energy of each\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"170\" cy=\"120\" r=\"92\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><path d=\"M146,120L186,120\" stroke-width=\"3\"/><path d=\"M194,120L185,124L185,116Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M242,120L274,120\" stroke-width=\"3\"/><path d=\"M282,120L273,124L273,116Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M98,120L66,120\" stroke-width=\"3\"/><path d=\"M58,120L67,116L67,124Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M190,28L158,28\" stroke-width=\"3\"/><path d=\"M150,28L159,24L159,32Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M150,212L182,212\" stroke-width=\"3\"/><path d=\"M190,212L181,216L181,208Z\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"170\" y=\"142\">P</text><text x=\"244\" y=\"106\">1</text><text x=\"296\" y=\"152\">−2 units</text><text x=\"96\" y=\"106\">2</text><text x=\"44\" y=\"152\">+2 units</text><text x=\"170\" y=\"50\">3</text><text x=\"234\" y=\"30\" text-anchor=\"start\">−1 unit</text><text x=\"170\" y=\"198\">4</text><text x=\"234\" y=\"220\" text-anchor=\"start\">+1 unit</text></g></svg>\n<figcaption>Places 1 and 3 are stable; 2 and 4 are unstable.</figcaption>\n</figure>\n\n**(a)** Q is stable when $\\vec m_Q$ is <u>along the field of P</u>.\n\n- **On the axis** the field of P is along $\\vec m_P$: Q must be <u>parallel</u> to P.\n- **On the equator** the field is opposite to $\\vec m_P$: Q must be <u>antiparallel</u> to P.\n\n**(b)** The energy is $U=-m_QB_P$.\n\nAxis:\n\n$$U=-\\frac{\\mu_0}{4\\pi}\\,\\frac{2m^2}{r^3}$$\n\nEquator:\n\n$$U=-\\frac{\\mu_0}{4\\pi}\\,\\frac{m^2}{r^3}$$\n\n<mark>Head to tail on the axis has the lower energy: twice as far below zero.</mark>\n\n**(c)** Q <u>perpendicular</u> to P, on the axis or on the equator. The torque $m_QB_P$ is then the greatest possible.\n\n:::tip Your answer must contain\n- the direction of the field of P at both places\n- $U=-m_QB_P$ worked out twice\n- \"perpendicular\" as the case with a torque\n:::\n\n**Marks are lost for:** calling the parallel position on the equator stable; comparing without the minus signs.",
+    "scheme": [
+      {
+        "step": "Axis: field of P is along $\\vec m_P$, so Q parallel to P is stable.",
+        "marks": 0.5
+      },
+      {
+        "step": "Equator: field is opposite to $\\vec m_P$, so Q antiparallel is stable.",
+        "marks": 0.5
+      },
+      {
+        "step": "Axis: $U=-\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m^2}{r^3}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Equator: $U=-\\dfrac{\\mu_0}{4\\pi}\\dfrac{m^2}{r^3}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Axis arrangement lower, twice as far below zero.",
+        "marks": 0.5
+      },
+      {
+        "step": "Q perpendicular to P is not in equilibrium.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Two magnetic dipoles"
+  },
+  {
+    "id": "phy-05-q28",
+    "chapter": "ch-05",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**The scrap-yard crane.** A crane lifts scrap metal with a large coil wound on an iron core. With the current on, it holds steel beams, but pieces of copper and aluminium stay on the ground. When the operator switches the current off, the beams drop at once. An engineer explains that the iron in the core is divided into regions about a millimetre or less across, each already magnetised, and that the current only brings these regions into line. The core must never be allowed to get very hot.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The regions are called",
+        "marks": 1,
+        "options": [
+          "poles",
+          "domains",
+          "dipoles",
+          "monopoles"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** A domain is a region in which all atomic moments point the same way."
+      },
+      {
+        "id": "ii",
+        "stem": "The best material for the core is",
+        "marks": 1,
+        "options": [
+          "soft iron, because it loses its magnetism when the current stops",
+          "alnico, because it keeps its magnetism",
+          "bismuth, because it is repelled",
+          "aluminium, because it is light"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** The load must drop when the current stops: a soft ferromagnet is needed."
+      },
+      {
+        "id": "iii",
+        "stem": "Why does the crane lift steel but not copper or aluminium?",
+        "marks": 1,
+        "model_answer": "Steel is ferromagnetic (huge χ). Copper is diamagnetic and aluminium paramagnetic, with χ about 10⁻⁵: the force is far too small.",
+        "scheme": [
+          {
+            "step": "Steel is ferromagnetic: strongly attracted.",
+            "marks": 0.5
+          },
+          {
+            "step": "Copper (dia) and aluminium (para) have tiny χ: negligible force.",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "iv",
+        "stem": "What happens if the core is heated above 770 °C with the current on?",
+        "marks": 1,
+        "model_answer": "770 °C is the Curie temperature of iron. The domains break up, the core becomes paramagnetic and the crane drops its load.",
+        "scheme": [
+          {
+            "step": "Above the Curie temperature the domains disappear: iron becomes paramagnetic.",
+            "marks": 0.5
+          },
+          {
+            "step": "The lifting force almost vanishes.",
+            "marks": 0.5
+          }
+        ]
+      }
+    ],
+    "hint": "Decide for each part: which material, which property. The word for the small regions is the key to parts (i) and (iv).",
+    "model_answer": "*How much to write: 4 short answers · 5 minutes*\n\n**(i) (B) domains.** In each one all the atomic moments are <u>lined up</u>.\n\n**(ii) (A)** The core must <u>lose</u> its magnetism when the current stops, so it must be a <u>soft</u> ferromagnet.\n\n**(iii)** Steel is <u>ferromagnetic</u>, with $\\chi$ in the hundreds or thousands: strongly attracted. Copper is <u>diamagnetic</u> and aluminium <u>paramagnetic</u>, both with $\\chi$ of about $10^{-5}$: the force on them is far too small to lift them.\n\n**(iv)** Above the <u>Curie temperature</u> (about 770 °C for iron) the domains break up. <mark>The core becomes paramagnetic and the crane lets go.</mark>\n\n:::tip Your answer must contain\n- the option letter with its reason in (i) and (ii)\n- the type of all three metals in (iii)\n- the Curie temperature named in (iv)\n:::\n\n**Marks are lost for:** calling copper paramagnetic; \"soft\" explained as easy to bend.",
+    "topic": "Ferromagnetism"
+  },
+  {
+    "id": "phy-05-q29",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "The figure shows four drawings of field lines. For each, say whether it can be a **magnetic** field, with a reason. If it can be an electrostatic field, say so.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 274\" role=\"img\" aria-label=\"Four pictures of field lines: radial from a wire, circles round a wire, two crossing lines, straight lines between two poles\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M175,8V268M6,138H344\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><circle class=\"u uf\" fill=\"currentColor\" cx=\"88\" cy=\"66\" r=\"4\"/><path d=\"M97.2,69.8L122.2,80.2\" stroke-width=\"1.4\"/><path d=\"M126.8,82.1L120.3,82.2L122.3,77.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M91.8,75.2L102.2,100.2\" stroke-width=\"1.4\"/><path d=\"M104.1,104.8L99.4,100.3L104.2,98.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M84.2,75.2L73.8,100.2\" stroke-width=\"1.4\"/><path d=\"M71.9,104.8L71.8,98.3L76.6,100.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78.8,69.8L53.8,80.2\" stroke-width=\"1.4\"/><path d=\"M49.2,82.1L53.7,77.4L55.7,82.2Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78.8,62.2L53.8,51.8\" stroke-width=\"1.4\"/><path d=\"M49.2,49.9L55.7,49.8L53.7,54.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M84.2,56.8L73.8,31.8\" stroke-width=\"1.4\"/><path d=\"M71.9,27.2L76.6,31.7L71.8,33.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M91.8,56.8L102.2,31.8\" stroke-width=\"1.4\"/><path d=\"M104.1,27.2L104.2,33.7L99.4,31.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M97.2,62.2L122.2,51.8\" stroke-width=\"1.4\"/><path d=\"M126.8,49.9L122.3,54.6L120.3,49.8Z\" fill=\"currentColor\" stroke=\"none\"/><circle class=\"u\" cx=\"262\" cy=\"66\" r=\"6\" stroke-width=\"1.8\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"262\" cy=\"66\" r=\"1.8\" stroke=\"none\"/><circle cx=\"262\" cy=\"66\" r=\"18\"/><path d=\"M280,63L282.6,69L277.4,69Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"262\" cy=\"66\" r=\"31\"/><path d=\"M293,63L295.6,69L290.4,69Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"262\" cy=\"66\" r=\"46\"/><path d=\"M308,63L310.6,69L305.4,69Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M24,238L32,237.5L40,236.3L48,234.5L56,232L64,228.9L72,225.1L80,220.6L88,215.4L96,209.6L104,203.1L112,196L120,188.2L128,179.7L136,170.5L144,160.7L152,150.2\" stroke-width=\"1.5\"/><path d=\"M152,150.2L150.1,157.6L145.4,154Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M24,172L32,172.7L40,173.8L48,175.5L56,177.7L64,180.4L72,183.6L80,187.3L88,191.6L96,196.3L104,201.6L112,207.4L120,213.7L128,220.5L136,227.8L144,235.6L152,243.9\" stroke-width=\"1.5\"/><path d=\"M152,243.9L145,241L149.3,236.8Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M190,170H226V236H190ZM298,170H334V236H298Z\" stroke-width=\"2.2\"/><path d=\"M228,176L291,176\" stroke-width=\"1.4\"/><path d=\"M296,176L290,178.6L290,173.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M228,189.5L291,189.5\" stroke-width=\"1.4\"/><path d=\"M296,189.5L290,192.1L290,186.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M228,203L291,203\" stroke-width=\"1.4\"/><path d=\"M296,203L290,205.6L290,200.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M228,216.5L291,216.5\" stroke-width=\"1.4\"/><path d=\"M296,216.5L290,219.1L290,213.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M228,230L291,230\" stroke-width=\"1.4\"/><path d=\"M296,230L290,232.6L290,227.4Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"16\" y=\"22\" text-anchor=\"start\" font-weight=\"bold\">(a)</text><text x=\"188\" y=\"22\" text-anchor=\"start\" font-weight=\"bold\">(b)</text><text x=\"16\" y=\"158\" text-anchor=\"start\" font-weight=\"bold\">(c)</text><text x=\"188\" y=\"158\" text-anchor=\"start\" font-weight=\"bold\">(d)</text><text x=\"208\" y=\"208\" font-weight=\"bold\">N</text><text x=\"316\" y=\"208\" font-weight=\"bold\">S</text><text x=\"88\" y=\"128\" font-size=\"12\">wire, end on</text><text x=\"262\" y=\"128\" font-size=\"12\">wire, end on</text></g></svg>\n<figcaption>(a) and (b): a long wire seen end on. (d): two flat poles.</figcaption>\n</figure>",
+    "hint": "Ask of each: does a line start, do lines cross, do lines stop bulging at an edge?",
+    "model_answer": "*How much to write: one or two lines for each drawing · 5 minutes*\n\n**(a) Not magnetic.** The lines <u>start at the wire</u>, so the net flux through a surface round it is not zero. It is the <u>electrostatic</u> field of a long positively charged wire.\n\n**(b) Magnetic.** <u>Closed circles round a current</u>: the field of a long straight wire. Electrostatic lines can never close.\n\n**(c) Neither.** The lines <u>cross</u>. At the crossing the field would have two directions.\n\n**(d) Not magnetic as drawn.** The lines are straight up to the edge and then stop. Real lines <u>bulge outwards</u> at the edges (fringing). This is true of an electric field between plates too.\n\n<mark>Magnetic field lines never start, never end and never cross.</mark>\n\n:::tip Your answer must contain\n- a verdict <u>and</u> a reason for each drawing\n- the words \"closed loops\" and \"net flux\"\n- the electrostatic field named in (a)\n:::\n\n**Marks are lost for:** a verdict with no reason; calling (d) correct because it runs from N to S.",
+    "scheme": [
+      {
+        "step": "(a) Not magnetic: lines start at the wire (net flux not zero).",
+        "marks": 0.5
+      },
+      {
+        "step": "It is the electrostatic field of a charged wire.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) Magnetic: closed circles round a current.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Neither: lines cannot cross.",
+        "marks": 0.5
+      },
+      {
+        "step": "Because the field would have two directions at one point.",
+        "marks": 0.5
+      },
+      {
+        "step": "(d) Wrong: lines must bulge at the edges.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Magnetic field lines"
+  },
+  {
+    "id": "phy-05-q30",
+    "chapter": "ch-05",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Give two reasons for calling a bar magnet an equivalent solenoid. [1]<br>(b) A magnet of moment $\\vec m$ makes an angle $\\theta$ with a uniform field $\\vec B$. Write the torque on it and derive its potential energy. Where is the zero of energy taken? [2]<br>(c) A solenoid of 1500 turns and cross-section $3.0\\times10^{-4}$ m² carries 2.0 A and hangs freely with its axis along a uniform field of 0.10 T. Find its magnetic moment and the work needed to reverse its direction. [2]",
+    "hint": "In (b) add up the work dW = τ dθ starting from 90°. In (c) reversing means from 0° to 180°.",
+    "model_answer": "*How much to write: about one page with a sketch · 9 minutes*\n\n**(a)** Any two:\n\n- The <u>field lines</u> of a bar magnet and of a current-carrying solenoid have the same pattern.\n- The far field on the axis has the same form, $B=\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m}{r^3}$.\n- Cutting either gives two <u>smaller ones</u>, each with an N and an S pole.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 364 196\" role=\"img\" aria-label=\"Computed field lines of a bar magnet and of a solenoid of the same size\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M92,88L98,88L104,88L110,88L116,88L122,88L128,88L134,88L140,88L146,88L152,88L158,88L164,88L170,88L176,88L178.4,88\" stroke-width=\"1.1\"/><path d=\"M92,88L86,88L80,88L74,88L68,88L62,88L56,88L50,88L44,88L38,88L32,88L26,88L20,88L14,88L8,88L5.6,88\" stroke-width=\"1.1\"/><path d=\"M148.4,88L142.4,90.5L142.4,85.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M35.6,88L29.6,90.5L29.6,85.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M92,84.6L98,84.6L104,84.6L110,84.5L116,84.5L122,84.4L128,84.1L133.9,83.4L139.8,82L145.4,80L150.9,77.6L156.3,74.9L161.6,72.1L166.9,69.2L172,66.2L177.2,63L178.2,62.4\" stroke-width=\"1.1\"/><path d=\"M92,84.6L86,84.6L80,84.6L74,84.5L68,84.5L62,84.4L56,84.1L50.1,83.4L44.2,82L38.6,80L33.1,77.6L27.7,74.9L22.4,72.1L17.1,69.2L12,66.2L6.8,63L5.8,62.4\" stroke-width=\"1.1\"/><path d=\"M92,91.4L98,91.4L104,91.4L110,91.5L116,91.5L122,91.6L128,91.9L133.9,92.6L139.8,94L145.4,96L150.9,98.4L156.3,101.1L161.6,103.9L166.9,106.8L172,109.8L177.2,113L178.2,113.6\" stroke-width=\"1.1\"/><path d=\"M92,91.4L86,91.4L80,91.4L74,91.5L68,91.5L62,91.6L56,91.9L50.1,92.6L44.2,94L38.6,96L33.1,98.4L27.7,101.1L22.4,103.9L17.1,106.8L12,109.8L6.8,113L5.8,113.6\" stroke-width=\"1.1\"/><path d=\"M92,81L98,81L104,81L110,80.9L116,80.8L122,80.5L128,80L133.8,78.6L138.7,75.3L142.6,70.6L145.8,65.6L148.8,60.4L151.4,55L153.8,49.5L156,43.9L157.9,38.2L159.6,32.5L161,26.7L162.2,20.8L163,14.8L163.6,8.9L163.7,7.7\" stroke-width=\"1.1\"/><path d=\"M92,81L86,81L80,81L74,80.9L68,80.8L62,80.5L56,80L50.2,78.6L45.3,75.3L41.4,70.6L38.2,65.6L35.2,60.4L32.6,55L30.2,49.5L28,43.9L26.1,38.2L24.4,32.5L23,26.7L21.8,20.8L21,14.8L20.4,8.9L20.3,7.7\" stroke-width=\"1.1\"/><path d=\"M148.2,61.4L147.5,67.9L143.1,65.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M35.8,61.4L30.8,57.3L35.2,55Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M92,95L98,95L104,95L110,95.1L116,95.2L122,95.5L128,96L133.8,97.4L138.7,100.7L142.6,105.4L145.8,110.4L148.8,115.6L151.4,121L153.8,126.5L156,132.1L157.9,137.8L159.6,143.5L161,149.3L162.2,155.2L163,161.2L163.6,167.1L163.7,168.3\" stroke-width=\"1.1\"/><path d=\"M92,95L86,95L80,95L74,95.1L68,95.2L62,95.5L56,96L50.2,97.4L45.3,100.7L41.4,105.4L38.2,110.4L35.2,115.6L32.6,121L30.2,126.5L28,132.1L26.1,137.8L24.4,143.5L23,149.3L21.8,155.2L21,161.2L20.4,167.1L20.3,168.3\" stroke-width=\"1.1\"/><path d=\"M148.2,114.6L143.1,110.5L147.5,108.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M35.8,114.6L35.2,121L30.8,118.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M92,77.8L98,77.8L104,77.7L110,77.6L116,77.5L122,77.2L127.9,76.5L133.5,74.7L134.1,68.8L133.6,62.8L132.7,56.9L131.4,51L129.7,45.3L127.5,39.7L124.7,34.4L121.3,29.4L117.4,24.9L112.9,20.9L107.8,17.7L102.3,15.4L96.5,14L91.7,13.7\" stroke-width=\"1.1\"/><path d=\"M92,77.8L86,77.8L80,77.7L74,77.6L68,77.5L62,77.2L56.1,76.5L50.5,74.7L49.9,68.8L50.4,62.8L51.3,56.9L52.6,51L54.3,45.3L56.5,39.7L59.3,34.4L62.7,29.4L66.6,24.9L71.1,20.9L76.2,17.7L81.7,15.4L87.5,14L92.3,13.7\" stroke-width=\"1.1\"/><path d=\"M92,98.2L98,98.2L104,98.3L110,98.4L116,98.5L122,98.8L127.9,99.5L133.5,101.3L134.1,107.2L133.6,113.2L132.7,119.1L131.4,125L129.7,130.7L127.5,136.3L124.7,141.6L121.3,146.6L117.4,151.1L112.9,155.1L107.8,158.3L102.3,160.6L96.5,162L91.7,162.3\" stroke-width=\"1.1\"/><path d=\"M92,98.2L86,98.2L80,98.3L74,98.4L68,98.5L62,98.8L56.1,99.5L50.5,101.3L49.9,107.2L50.4,113.2L51.3,119.1L52.6,125L54.3,130.7L56.5,136.3L59.3,141.6L62.7,146.6L66.6,151.1L71.1,155.1L76.2,158.3L81.7,160.6L87.5,162L92.3,162.3\" stroke-width=\"1.1\"/><path d=\"M92,75.4L97.9,75.3L103.8,75.1L109.7,74.9L115.6,75L121.4,75L126.8,74.8L127,70.2L123.3,65.5L119.5,60.9L115.3,56.6L110.6,52.9L105.4,49.9L99.8,47.8L93.9,46.8L91.5,46.7\" stroke-width=\"1.1\"/><path d=\"M92,75.4L86.1,75.3L80.2,75.1L74.3,74.9L68.4,75L62.6,75L57.2,74.8L57,70.2L60.7,65.5L64.5,60.9L68.7,56.6L73.4,52.9L78.6,49.9L84.2,47.8L90.1,46.8L92.5,46.7\" stroke-width=\"1.1\"/><path d=\"M92,100.6L97.9,100.7L103.8,100.9L109.7,101.1L115.6,101L121.4,101L126.8,101.2L127,105.8L123.3,110.5L119.5,115.1L115.3,119.4L110.6,123.1L105.4,126.1L99.8,128.2L93.9,129.2L91.5,129.3\" stroke-width=\"1.1\"/><path d=\"M92,100.6L86.1,100.7L80.2,100.9L74.3,101.1L68.4,101L62.6,101L57.2,101.2L57,105.8L60.7,110.5L64.5,115.1L68.7,119.4L73.4,123.1L78.6,126.1L84.2,128.2L90.1,129.2L92.5,129.3\" stroke-width=\"1.1\"/><path class=\"u\" d=\"M52,74H132V102H52Z\" stroke-width=\"2.4\"/><path d=\"M272,88L278,88L284,88L290,88L296,88L302,88L308,88L314,88L320,88L326,88L332,88L338,88L344,88L350,88L356,88L358.4,88\" stroke-width=\"1.1\"/><path d=\"M272,88L266,88L260,88L254,88L248,88L242,88L236,88L230,88L224,88L218,88L212,88L206,88L200,88L194,88L188,88L185.6,88\" stroke-width=\"1.1\"/><path d=\"M328.4,88L322.4,90.5L322.4,85.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M215.6,88L209.6,90.5L209.6,85.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M272,84.6L278,84.6L284,84.6L290,84.5L296,84.5L302,84.4L308,84.1L313.9,83.4L319.8,82L325.4,80L330.9,77.6L336.3,74.9L341.6,72.1L346.9,69.2L352,66.2L357.2,63L358.2,62.4\" stroke-width=\"1.1\"/><path d=\"M272,84.6L266,84.6L260,84.6L254,84.5L248,84.5L242,84.4L236,84.1L230.1,83.4L224.2,82L218.6,80L213.1,77.6L207.7,74.9L202.4,72.1L197.1,69.2L192,66.2L186.8,63L185.8,62.4\" stroke-width=\"1.1\"/><path d=\"M272,91.4L278,91.4L284,91.4L290,91.5L296,91.5L302,91.6L308,91.9L313.9,92.6L319.8,94L325.4,96L330.9,98.4L336.3,101.1L341.6,103.9L346.9,106.8L352,109.8L357.2,113L358.2,113.6\" stroke-width=\"1.1\"/><path d=\"M272,91.4L266,91.4L260,91.4L254,91.5L248,91.5L242,91.6L236,91.9L230.1,92.6L224.2,94L218.6,96L213.1,98.4L207.7,101.1L202.4,103.9L197.1,106.8L192,109.8L186.8,113L185.8,113.6\" stroke-width=\"1.1\"/><path d=\"M272,81L278,81L284,81L290,80.9L296,80.8L302,80.5L308,80L313.8,78.6L318.7,75.3L322.6,70.6L325.8,65.6L328.8,60.4L331.4,55L333.8,49.5L336,43.9L337.9,38.2L339.6,32.5L341,26.7L342.2,20.8L343,14.8L343.6,8.9L343.7,7.7\" stroke-width=\"1.1\"/><path d=\"M272,81L266,81L260,81L254,80.9L248,80.8L242,80.5L236,80L230.2,78.6L225.3,75.3L221.4,70.6L218.2,65.6L215.2,60.4L212.6,55L210.2,49.5L208,43.9L206.1,38.2L204.4,32.5L203,26.7L201.8,20.8L201,14.8L200.4,8.9L200.3,7.7\" stroke-width=\"1.1\"/><path d=\"M328.2,61.4L327.5,67.9L323.1,65.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M215.8,61.4L210.8,57.3L215.2,55Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M272,95L278,95L284,95L290,95.1L296,95.2L302,95.5L308,96L313.8,97.4L318.7,100.7L322.6,105.4L325.8,110.4L328.8,115.6L331.4,121L333.8,126.5L336,132.1L337.9,137.8L339.6,143.5L341,149.3L342.2,155.2L343,161.2L343.6,167.1L343.7,168.3\" stroke-width=\"1.1\"/><path d=\"M272,95L266,95L260,95L254,95.1L248,95.2L242,95.5L236,96L230.2,97.4L225.3,100.7L221.4,105.4L218.2,110.4L215.2,115.6L212.6,121L210.2,126.5L208,132.1L206.1,137.8L204.4,143.5L203,149.3L201.8,155.2L201,161.2L200.4,167.1L200.3,168.3\" stroke-width=\"1.1\"/><path d=\"M328.2,114.6L323.1,110.5L327.5,108.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M215.8,114.6L215.2,121L210.8,118.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M272,77.8L278,77.8L284,77.7L290,77.6L296,77.5L302,77.2L307.9,76.5L313.5,74.7L314.1,68.8L313.6,62.8L312.7,56.9L311.4,51L309.7,45.3L307.5,39.7L304.7,34.4L301.3,29.4L297.4,24.9L292.9,20.9L287.8,17.7L282.3,15.4L276.5,14L271.7,13.7\" stroke-width=\"1.1\"/><path d=\"M272,77.8L266,77.8L260,77.7L254,77.6L248,77.5L242,77.2L236.1,76.5L230.5,74.7L229.9,68.8L230.4,62.8L231.3,56.9L232.6,51L234.3,45.3L236.5,39.7L239.3,34.4L242.7,29.4L246.6,24.9L251.1,20.9L256.2,17.7L261.7,15.4L267.5,14L272.3,13.7\" stroke-width=\"1.1\"/><path d=\"M272,98.2L278,98.2L284,98.3L290,98.4L296,98.5L302,98.8L307.9,99.5L313.5,101.3L314.1,107.2L313.6,113.2L312.7,119.1L311.4,125L309.7,130.7L307.5,136.3L304.7,141.6L301.3,146.6L297.4,151.1L292.9,155.1L287.8,158.3L282.3,160.6L276.5,162L271.7,162.3\" stroke-width=\"1.1\"/><path d=\"M272,98.2L266,98.2L260,98.3L254,98.4L248,98.5L242,98.8L236.1,99.5L230.5,101.3L229.9,107.2L230.4,113.2L231.3,119.1L232.6,125L234.3,130.7L236.5,136.3L239.3,141.6L242.7,146.6L246.6,151.1L251.1,155.1L256.2,158.3L261.7,160.6L267.5,162L272.3,162.3\" stroke-width=\"1.1\"/><path d=\"M272,75.4L277.9,75.3L283.8,75.1L289.7,74.9L295.6,75L301.4,75L306.8,74.8L307,70.2L303.3,65.5L299.5,60.9L295.3,56.6L290.6,52.9L285.4,49.9L279.8,47.8L273.9,46.8L271.5,46.7\" stroke-width=\"1.1\"/><path d=\"M272,75.4L266.1,75.3L260.2,75.1L254.3,74.9L248.4,75L242.6,75L237.2,74.8L237,70.2L240.7,65.5L244.5,60.9L248.7,56.6L253.4,52.9L258.6,49.9L264.2,47.8L270.1,46.8L272.5,46.7\" stroke-width=\"1.1\"/><path d=\"M272,100.6L277.9,100.7L283.8,100.9L289.7,101.1L295.6,101L301.4,101L306.8,101.2L307,105.8L303.3,110.5L299.5,115.1L295.3,119.4L290.6,123.1L285.4,126.1L279.8,128.2L273.9,129.2L271.5,129.3\" stroke-width=\"1.1\"/><path d=\"M272,100.6L266.1,100.7L260.2,100.9L254.3,101.1L248.4,101L242.6,101L237.2,101.2L237,105.8L240.7,110.5L244.5,115.1L248.7,119.4L253.4,123.1L258.6,126.1L264.2,128.2L270.1,129.2L272.5,129.3\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"232\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"232\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"232\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M230,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"242\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"242\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"242\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M240,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"252\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"252\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"252\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M250,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"262\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"262\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"262\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M260,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"272\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"272\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"272\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M270,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"282\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"282\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"282\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M280,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"292\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"292\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"292\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M290,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"302\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"302\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"302\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M300,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><circle class=\"u\" cx=\"312\" cy=\"74\" r=\"3.6\" stroke-width=\"1.5\"/><circle class=\"uf\" fill=\"currentColor\" cx=\"312\" cy=\"74\" r=\"1.2\" stroke=\"none\"/><circle class=\"u\" cx=\"312\" cy=\"102\" r=\"3.6\" stroke-width=\"1.5\"/><path class=\"u\" d=\"M310,100l4,4m0,-4l-4,4\" stroke-width=\"1.1\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"30\" y=\"188\" font-weight=\"bold\">S</text><text x=\"154\" y=\"188\" font-weight=\"bold\">N</text><text x=\"210\" y=\"188\" font-weight=\"bold\">S</text><text x=\"334\" y=\"188\" font-weight=\"bold\">N</text><text x=\"92\" y=\"188\">bar magnet</text><text x=\"272\" y=\"188\">solenoid</text></g></svg>\n<figcaption>The same lines outside a magnet and a solenoid.</figcaption>\n</figure>\n\n**(b)** The torque is $\\vec\\tau=\\vec m\\times\\vec B$, of size\n\n$$\\tau=mB\\sin\\theta$$\n\nWork done to turn the magnet slowly by $d\\theta$ is $dW=\\tau\\,d\\theta$. Take $U=0$ at <u>$\\theta=90^\\circ$</u>:\n\n$$U=\\int_{90^\\circ}^{\\theta}mB\\sin\\theta\\,d\\theta$$\n\n$$U=-mB\\,[\\cos\\theta]_{90^\\circ}^{\\theta}$$\n\n$$\\boxed{U=-mB\\cos\\theta=-\\vec m\\cdot\\vec B}$$\n\n**(c)** **Given:** $N=1500$, $A=3.0\\times10^{-4}$ m², $I=2.0$ A, $B=0.10$ T\n\n$$m=NIA=1500\\times2.0\\times3.0\\times10^{-4}$$\n\n$$\\boxed{m=0.90\\ \\text{A m}^2}$$\n\nTo reverse it, $\\theta$ goes from 0° to 180°:\n\n$$W=U_{180^\\circ}-U_{0^\\circ}=2mB$$\n\n$$W=2\\times0.90\\times0.10$$\n\n$$\\boxed{W=0.18\\ \\text{J}}$$\n\n<mark>Reversing a magnet that lies along the field always costs $2mB$.</mark>\n\n:::tip Your answer must contain\n- two clear reasons in (a)\n- the integral with its limits, and the zero at 90°\n- $m=NIA$\n- $W=2mB$, with the energies subtracted\n:::\n\n**Marks are lost for:** the minus sign in $U$; $W=mB$ (that is only to 90°); not saying where $U=0$.",
+    "scheme": [
+      {
+        "step": "Two correct reasons (½ each).",
+        "marks": 1
+      },
+      {
+        "step": "$\\tau=mB\\sin\\theta$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U=\\int\\tau\\,d\\theta$ with limits; zero at $\\theta=90^\\circ$.",
+        "marks": 1
+      },
+      {
+        "step": "$\\boxed{U=-mB\\cos\\theta}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$m=NIA=\\boxed{0.90\\text{ A m}^2}$.",
+        "marks": 1
+      },
+      {
+        "step": "$W=2mB$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.18\\text{ J}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Bar magnet and dipole"
   }
 ]

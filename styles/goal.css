@@ -1,0 +1,104 @@
+/* The goal grid (#/goal, app/views/goal.js). The window is a square; the board inside is three windows wide and is moved
+   and scaled by a transform. Every size on the board is a share of one cell (--cell), so it prints at any width. */
+.gg { width: 100%; max-width: min(40rem, max(20rem, calc(100dvh - 17rem))); margin: 0 auto; }
+.gg__head { min-height: 6.5rem; display: grid; align-items: center; padding: var(--s-2) 0; }
+.gg__hint b, .gg__hint span { display: block; }
+.gg__hint b { font-size: var(--fs-title2); line-height: 1.2; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.gg__hint span { margin-top: var(--s-1); color: var(--text-2); font-size: var(--fs-subhead); line-height: 1.4; }
+.gg__edit { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--s-1) var(--s-3); }
+.gg__edit[hidden], .gg__hint[hidden] { display: none; }
+.gg__label { grid-column: 1; margin: 0; font-size: var(--fs-footnote); color: var(--text-2); }
+.gg__steps { min-height: 1.75rem; padding: 0; border: 0; background: none; color: var(--accent-text); font-size: var(--fs-footnote); font-weight: 600; cursor: pointer; }
+.gg__row { grid-column: 1 / -1; display: flex; gap: var(--s-2); }
+.gg__row input { flex: 1; min-width: 0; }
+.gg__win { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-2); user-select: none; -webkit-user-select: none; cursor: grab; }
+.gg__win:active { cursor: grabbing; }
+.gg__board { --cell: calc(var(--w, 22rem) * .305); position: absolute; inset: 0 auto auto 0; width: calc(var(--w, 22rem) * 3); height: calc(var(--w, 22rem) * 3); display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); transform-origin: 0 0; }
+.gg__block { display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: calc(var(--cell) * .035); padding: calc(var(--cell) * .09); min-width: 0; min-height: 0; }
+.gg__cell { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: calc(var(--cell) * .05); border: 0; border-radius: calc(var(--cell) * .09); cursor: pointer; overflow: hidden;
+  background: color-mix(in srgb, var(--c) 9%, var(--surface)); color: var(--text); font-size: calc(var(--cell) * var(--k, .16)); font-weight: 500; line-height: 1.25; text-align: center; overflow-wrap: anywhere; touch-action: inherit; }
+.gg__cell--area { background: var(--c); color: #fff; font-weight: 600; }
+.gg__cell--goal { background: #E0B400; color: #2A2200; font-weight: 700; }
+.gg__cell--area.is-empty { background: color-mix(in srgb, var(--c) 26%, var(--surface)); color: var(--text); }
+.gg__cell.is-empty span::before { content: '+'; opacity: .45; font-weight: 400; }
+.gg__win.is-whole .gg__cell.is-empty span::before { opacity: .2; }
+.gg__cell.is-on { box-shadow: 0 0 0 calc(var(--cell) * .025) var(--surface), 0 0 0 calc(var(--cell) * .05) var(--text); overflow: visible; }
+.gg__cell:focus-visible { outline: calc(var(--cell) * .035) solid var(--accent); outline-offset: 0; box-shadow: none; }
+.gg__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); margin-top: var(--s-4); }
+.gg__bar .btn { padding: 0 var(--s-3); }
+.gg__zoom { display: flex; gap: var(--s-2); }
+.gg__zoom .btn { width: var(--tap); font-size: 1.4rem; }
+.gg__map { display: grid; grid-template-columns: repeat(3, 1.75rem); gap: 2px; }
+.gg__map button { height: 1.5rem; padding: 0; border: 0; border-radius: 5px; background: var(--c); opacity: .4; cursor: pointer; }
+.gg__map button[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text); z-index: 1; }
+.gg__more { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-1); margin: var(--s-4) 0; }
+@media print {
+  .gg { max-width: none; }
+  .gg__head { display: none; }
+  .gg__win { width: 180mm; height: 180mm; overflow: visible; box-shadow: none; background: none; }
+  .gg__board { --cell: 18.3mm; width: 180mm; height: 180mm; transform: none !important; }
+  .gg__cell, .gg__cell--area.is-empty { background: #fff; color: #000; border: 1px solid #999; border-radius: 0; }
+  .gg__cell--area { background: #eee; border-color: #333; } .gg__cell--goal { background: #F3DC7A; border-color: #333; }
+  .gg__cell, .gg__win { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .gg__cell:focus-visible { outline: 0; }
+  .gg__cell.is-empty span::before { content: none; }
+}
+/* Following it (app/goal-week.js): a step's square deepens with the days it was done; a gold corner = in this week's plan */
+.gg__cell--step[data-d="1"] { background: color-mix(in srgb, var(--c) 24%, var(--surface)); }
+.gg__cell--step[data-d="2"] { background: color-mix(in srgb, var(--c) 42%, var(--surface)); }
+.gg__cell--step[data-d="3"] { background: color-mix(in srgb, var(--c) 88%, var(--surface)); color: #fff; }
+.gg__cell.is-week::after { content: ''; position: absolute; top: calc(var(--cell) * .06); right: calc(var(--cell) * .06); width: calc(var(--cell) * .1); height: calc(var(--cell) * .1); border-radius: 50%; background: #E0B400; }
+.gf { display: grid; gap: var(--s-3); max-width: 40rem; margin: 0 auto; }
+.gf > * { min-width: 0; }
+.gf__top:empty, .gf__foot:empty { display: none; }
+@media (min-width: 1024px) {
+  .gf:has(.gw) { max-width: 66rem; grid-template: auto 1fr / minmax(0, 1fr) 22rem; column-gap: var(--s-8); }
+  .gf:has(.gw) .gg { grid-area: 1 / 1 / 3 / 2; }
+  .gf:has(.gw) .gf__top { grid-area: 1 / 2; margin-top: var(--s-4); }
+  .gf:has(.gw) .gf__foot { grid-area: 2 / 2; }
+}
+.gw { margin-top: var(--s-3); padding: var(--s-4); }
+.gw__t { margin: 0; font-size: var(--fs-headline); font-weight: 700; }
+.gw__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s-3); }
+.gw__score { margin: 0; font-size: var(--fs-title3); color: var(--text-2); }
+.gw__score b { font-size: 2.75rem; line-height: 1.1; letter-spacing: -.03em; color: var(--text); }
+.gw__bar { height: .5rem; margin: var(--s-2) 0 var(--s-3); border-radius: 1rem; background: var(--surface-2); overflow: hidden; }
+.gw__bar span { display: block; height: 100%; border-radius: inherit; background: #E0B400; transition: width var(--t-slow) var(--ease-out); }
+.gw__back { margin-bottom: var(--s-3); padding: var(--s-3); border-radius: var(--r-md); background: var(--surface-2); font-size: var(--fs-subhead); }
+.gw__back p { margin: 0 0 var(--s-1); }
+.gw__btns { display: flex; gap: var(--s-2); margin-top: var(--s-2); }
+.gw__back .btn--plain { background: var(--surface); }
+.gw ul { list-style: none; margin: 0; padding: 0; }
+.gw__row { display: flex; align-items: center; gap: var(--s-3); min-height: 3.25rem; border-top: 1px solid var(--separator); }
+.gw__tick { flex: 0 0 auto; display: grid; place-items: center; width: var(--tap); height: var(--tap); margin-left: calc(-1 * var(--s-2)); padding: 0; border: 0; background: none; color: transparent; cursor: pointer; }
+.gw__tick svg { width: 1.75rem; height: 1.75rem; padding: .25rem; border: 2px solid var(--text-3); border-radius: 50%; }
+.gw__tick[aria-pressed="true"] svg { border-color: var(--c); background: var(--c); color: #fff; }
+.gw__step { flex: 1; min-width: 0; min-height: var(--tap); padding: var(--s-1) 0; border: 0; background: none; text-align: left; cursor: pointer; }
+.gw__name { display: block; font-size: var(--fs-callout); font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.gw__sub { display: block; font-size: var(--fs-footnote); color: var(--text-2); }
+.gw__n { flex: 0 0 auto; font-size: var(--fs-footnote); color: var(--text-2); } .gw__n b { font-size: var(--fs-callout); color: var(--text); }
+.gw__line { margin: var(--s-2) 0 0; font-size: var(--fs-footnote); line-height: 1.45; color: var(--text-2); }
+.gw .btn:not(.btn--sm) { margin-top: var(--s-3); }
+.gw__areas { margin-top: var(--s-2) !important; }
+.gw__areas button { display: grid; grid-template-columns: minmax(0, 8.5rem) 1fr 1.75rem; align-items: center; gap: var(--s-3); width: 100%; min-height: var(--tap); padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
+.gw__areas .gw__name { font-size: var(--fs-subhead); font-weight: 500; }
+.gw__areas b { text-align: right; font-size: var(--fs-subhead); }
+.gw__meter { height: .5rem; border-radius: 1rem; background: var(--surface-2); overflow: hidden; }
+.gw__meter span { display: block; height: 100%; border-radius: inherit; background: var(--c); }
+.gw__weeks summary { min-height: var(--tap); display: flex; align-items: center; color: var(--accent-text); font-size: var(--fs-subhead); cursor: pointer; }
+.gw__weeks li { display: flex; justify-content: space-between; padding: var(--s-1) 0; font-size: var(--fs-subhead); }
+.gw__group { display: flex; align-items: baseline; gap: var(--s-2); margin: var(--s-4) 0 0; font-size: var(--fs-subhead); }
+.gw__group::before { content: ''; width: .7rem; height: .7rem; border-radius: 3px; background: var(--c); }
+.gw__group span { font-size: var(--fs-footnote); font-weight: 400; color: var(--text-2); }
+.gw__pick { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.gw__pick .check { flex: 1; min-width: 0; margin: 0; }
+.gw__days { flex: 0 0 auto; display: inline-flex; align-items: center; gap: var(--s-1); font-size: var(--fs-footnote); }
+.gw__days > span { min-width: 3.1rem; text-align: center; }
+.gw__days button { display: grid; place-items: center; padding: 0; width: 2.5rem; height: 2.5rem; border: 0; border-radius: var(--r-sm); background: var(--surface-2); font-size: 1.2rem; cursor: pointer; }
+.gw__label { display: block; margin: var(--s-4) 0 var(--s-2); font-size: var(--fs-footnote); font-weight: 600; color: var(--text-2); }
+.gw__week { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--s-1); }
+.gw__week button { display: grid; place-items: center; height: var(--tap); padding: 0; border: 0; border-radius: var(--r-sm); background: var(--surface-2); font-weight: 600; cursor: pointer; }
+.gw__week button[aria-pressed="true"] { background: var(--c); color: #fff; }
+.gw__week button:disabled { opacity: .4; cursor: default; }
+#gw-auto { width: 100%; }
+@media print { .gf { display: block; max-width: none; } .gg__cell.is-week::after { display: none; } .gg__cell--step[data-d] { background: #fff; color: #000; } }

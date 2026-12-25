@@ -34,8 +34,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] physics ch-14 Semiconductor Electronics
 
 ### Chemistry (27 Feb)
-- [ ] chemistry ch-01 Solutions
-- [ ] chemistry ch-02 Electrochemistry
+- [x] chemistry ch-01 Solutions
+- [x] chemistry ch-02 Electrochemistry
 - [ ] chemistry ch-03 Chemical Kinetics
 - [ ] chemistry ch-04 The d- and f-Block Elements
 - [ ] chemistry ch-05 Coordination Compounds

@@ -10,6 +10,19 @@ $E_y=E_0\sin(kx-\omega t)$, $B_z=B_0\sin(kx-\omega t)$;   $k=\dfrac{2\pi}\lambda
 
 - Transverse; $\vec E\perp\vec B\perp$ direction of propagation ($\vec E\times\vec B$); $E$ and $B$ in phase; no medium needed.
 - Produced by **accelerated** charges; carry energy and momentum.
+- $kx-\omega t$: travels along $+x$. $kx+\omega t$: travels along $-x$.
+
+:::formula Field between circular plates (radius R)
+$B=\dfrac{\mu_0ir}{2\pi R^2}$ for $r<R$<br>
+$B=\dfrac{\mu_0i}{2\pi r}$ for $r>R$
+:::
+
+:::formula Energy in the wave
+Average $u_E=u_B=\tfrac14\varepsilon_0E_0^2$<br>
+Total $u=\tfrac12\varepsilon_0E_0^2$<br>
+One photon: $E=h\nu$<br>
+$E\,(\text{eV})=\dfrac{1240}{\lambda\,(\text{nm})}$
+:::
 
 ## The EM spectrum
 

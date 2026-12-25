@@ -9652,34 +9652,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 5 is usually 2–4 of them (estimate)",
-                      "summary": "Bar magnet as an equivalent solenoid · field lines · dipole in a field · magnetisation, H, susceptibility · dia-, para- and ferromagnetism",
-                      "questions": 13,
+                      "summary": "Bar magnet as an equivalent solenoid · field lines · torque and energy · axis and equator · Gauss's law for magnetism · magnetisation, H, susceptibility · iron cores · dia-, para- and ferromagnetism · domains · hard and soft magnets",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 2,
-                        "case": 1,
-                        "vsa2": 4,
-                        "sa3": 3
+                        "mcq": 7,
+                        "ar": 4,
+                        "case": 2,
+                        "vsa2": 8,
+                        "sa3": 9,
+                        "la5": 1
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 2,
-                        "video": 3,
-                        "explain": 2,
-                        "fill": 2,
-                        "numerical": 2,
+                        "figure": 12,
+                        "draw": 2,
+                        "explain": 5,
+                        "fill": 7,
+                        "numerical": 3,
+                        "video": 4,
+                        "derive": 1,
                         "mnemonic": 2,
-                        "graph": 1,
-                        "steps": 1,
-                        "draw": 1
+                        "graph": 2,
+                        "steps": 1
                       },
-                      "words": 2059,
-                      "read_minutes": 7,
+                      "words": 3893,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 3,
                       "book": {
                         "file": "leph105",
@@ -9708,16 +9715,56 @@
                             "notes": "A magnet in a uniform field"
                           },
                           {
+                            "at": "Example 5.1",
+                            "notes": "When the field is not uniform"
+                          },
+                          {
+                            "at": "5.2.4 The electrostatic analog",
+                            "notes": "The field of a short magnet"
+                          },
+                          {
+                            "at": "Example 5.2",
+                            "notes": "Two needles side by side"
+                          },
+                          {
+                            "at": "5.3 MAGNETISM AND GAUSS",
+                            "notes": "Gauss's law for magnetism"
+                          },
+                          {
+                            "at": "Example 5.3",
+                            "notes": "Right or wrong field lines"
+                          },
+                          {
                             "at": "5.4 MAGNETISATION AND MAGNETIC",
                             "notes": "Magnetisation, H and susceptibility"
                           },
                           {
+                            "at": "Example 5.5",
+                            "notes": "A core inside a solenoid"
+                          },
+                          {
                             "at": "5.5 MAGNETIC PROPERTIES OF",
                             "notes": "Diamagnetism, paramagnetism and ferromagnetism"
+                          },
+                          {
+                            "at": "5.5.1 Diamagnetism",
+                            "notes": "Diamagnets: pushed out of the field"
+                          },
+                          {
+                            "at": "5.5.2 Paramagnetism",
+                            "notes": "Paramagnets: order against heat"
+                          },
+                          {
+                            "at": "5.5.3 Ferromagnetism",
+                            "notes": "Ferromagnets: domains"
+                          },
+                          {
+                            "at": "We may wonder as to",
+                            "notes": "Hard and soft magnets"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 14,
                       "mnemonics": 3
                     }
                   ]
@@ -9738,36 +9785,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 6 is usually 4–6 of them (estimate)",
-                      "summary": "Flux · Faraday's and Lenz's laws · motional emf · self and mutual inductance · energy in an inductor",
-                      "questions": 15,
+                      "summary": "Faraday's experiments · flux · Faraday's and Lenz's laws · flux graphs · induced charge · loops crossing a field · falling magnet · motional emf · turning rod · self and mutual inductance · energy in the field · AC generator",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 2,
-                        "vsa2": 3,
-                        "sa3": 4,
-                        "la5": 2
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "numerical": 5,
-                        "video": 4,
-                        "figure": 2,
+                        "figure": 14,
+                        "fill": 4,
+                        "numerical": 11,
+                        "video": 6,
+                        "explain": 2,
+                        "graph": 3,
                         "steps": 1,
                         "mnemonic": 2,
                         "draw": 2,
-                        "fill": 1,
-                        "graph": 1,
                         "derive": 2,
                         "compare": 1
                       },
-                      "words": 2649,
-                      "read_minutes": 9,
+                      "words": 4776,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph106",
@@ -9785,31 +9838,67 @@
                         "sections": [
                           {
                             "at": "6.2 THE EXPERIMENTS OF",
-                            "notes": "Faraday's experiments and Faraday's law"
+                            "notes": "Three experiments, one pattern"
                           },
                           {
                             "at": "6.3 MAGNETIC FLUX",
                             "notes": "Magnetic flux"
                           },
                           {
+                            "at": "6.4 FARADAY’S LAW OF",
+                            "notes": "Faraday's law of induction"
+                          },
+                          {
+                            "at": "Example 6.3",
+                            "notes": "Flipping a coil, and the charge that flows"
+                          },
+                          {
                             "at": "6.5 LENZ’S LAW AND",
                             "notes": "Lenz's law and energy"
+                          },
+                          {
+                            "at": "Example 6.4",
+                            "notes": "Which way round? Practice with loops"
+                          },
+                          {
+                            "at": "Example 6.5",
+                            "notes": "A loop crosses a field"
                           },
                           {
                             "at": "6.6 MOTIONAL ELECTROMOTIVE FORCE",
                             "notes": "Motional emf"
                           },
                           {
+                            "at": "It is also possible to",
+                            "notes": "Why the charges move"
+                          },
+                          {
+                            "at": "Example 6.6",
+                            "notes": "A rod that turns about one end"
+                          },
+                          {
                             "at": "6.7.1 Mutual inductance",
                             "notes": "Mutual inductance"
                           },
                           {
+                            "at": "Example 6.8",
+                            "notes": "The easy way round: a small coil in a big one"
+                          },
+                          {
                             "at": "6.7.2 Self-inductance",
                             "notes": "Self-inductance"
+                          },
+                          {
+                            "at": "Example 6.9",
+                            "notes": "Energy in a magnetic field"
+                          },
+                          {
+                            "at": "6.8 AC GENERATOR",
+                            "notes": "Turning a coil: the AC generator"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 3
                     },
                     {
@@ -9821,36 +9910,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 7 is usually 4–6 of them (estimate)",
-                      "summary": "rms values · R, L, C in AC · phasors · series LCR and resonance · power and power factor · AC generator · transformer",
-                      "questions": 14,
+                      "summary": "AC on a resistor · rms · phasors · coil and capacitor on AC · reactance and frequency · series LCR · resonance, tuning and metal detectors · power factor and its cure · transformer and its losses · power lines · AC generator",
+                      "questions": 33,
                       "question_types": {
-                        "mcq": 4,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 2,
-                        "sa3": 3,
-                        "la5": 3
+                        "mcq": 9,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 5,
+                        "sa3": 9,
+                        "la5": 5
                       },
                       "diagrams": [],
                       "blocks": {
-                        "video": 5,
-                        "numerical": 6,
-                        "figure": 5,
-                        "graph": 2,
+                        "figure": 16,
+                        "fill": 6,
+                        "video": 7,
+                        "numerical": 9,
+                        "explain": 3,
                         "mnemonic": 2,
-                        "fill": 2,
+                        "graph": 4,
                         "derive": 2,
                         "draw": 3,
-                        "steps": 1,
-                        "explain": 1
+                        "steps": 1
                       },
-                      "words": 2768,
-                      "read_minutes": 10,
+                      "words": 4559,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph107",
@@ -9868,11 +9962,27 @@
                         "sections": [
                           {
                             "at": "7.2 AC VOLTAGE APPLIED",
-                            "notes": "AC voltage and rms values"
+                            "notes": "A voltage that swings"
+                          },
+                          {
+                            "at": "not mean that the average power",
+                            "notes": "rms: the steady current that heats as much"
+                          },
+                          {
+                            "at": "7.3 REPRESENTATION OF AC CURRENT",
+                            "notes": "Phasors: arrows that turn"
                           },
                           {
                             "at": "7.4 AC VOLTAGE APPLIED",
-                            "notes": "Resistor, inductor and capacitor in AC"
+                            "notes": "A coil on AC: the current is late"
+                          },
+                          {
+                            "at": "7.5 AC VOLTAGE APPLIED",
+                            "notes": "A capacitor on AC: the current is early"
+                          },
+                          {
+                            "at": "Example 7.3",
+                            "notes": "Who blocks what: reactance and frequency"
                           },
                           {
                             "at": "7.6 AC VOLTAGE APPLIED",
@@ -9883,16 +9993,36 @@
                             "notes": "Resonance"
                           },
                           {
+                            "at": "Example 7.6",
+                            "notes": "The voltages that add up to too much"
+                          },
+                          {
                             "at": "7.7 POWER IN AC",
                             "notes": "Power in AC circuits and power factor"
                           },
                           {
+                            "at": "Example 7.7",
+                            "notes": "Mending a poor power factor"
+                          },
+                          {
+                            "at": "Example 7.10",
+                            "notes": "Either side of resonance, and what it is used for"
+                          },
+                          {
                             "at": "7.8 TRANSFORMERS",
                             "notes": "The transformer"
+                          },
+                          {
+                            "at": "(i) Flux Leakage",
+                            "notes": "Where a real transformer loses energy"
+                          },
+                          {
+                            "at": "The large scale transmission",
+                            "notes": "From the power station to your plug"
                           }
                         ]
                       },
-                      "cards": 13,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
@@ -9913,35 +10043,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit V+VI: 18 marks together (CBSE 2026–27); Ch 8 is usually 2–3 of them (estimate)",
-                      "summary": "Displacement current · properties of EM waves · the EM spectrum, sources and uses",
-                      "questions": 28,
+                      "summary": "One loop, two surfaces · displacement current · B between the plates · Maxwell's four equations · sources of waves and Hertz · properties of EM waves · directions of E and B · reading a wave equation · speed · energy · spectrum, sources and uses · photon energy · what the air lets through",
+                      "questions": 37,
                       "question_types": {
-                        "mcq": 8,
-                        "ar": 3,
-                        "case": 2,
-                        "vsa2": 6,
-                        "sa3": 6,
+                        "mcq": 11,
+                        "ar": 4,
+                        "case": 3,
+                        "vsa2": 7,
+                        "sa3": 9,
                         "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 3,
-                        "video": 3,
-                        "numerical": 2,
+                        "figure": 14,
+                        "draw": 2,
+                        "explain": 3,
+                        "derive": 1,
+                        "video": 6,
+                        "numerical": 6,
                         "compare": 1,
+                        "graph": 2,
+                        "fill": 9,
                         "steps": 1,
-                        "mnemonic": 2,
-                        "draw": 1,
-                        "fill": 3,
-                        "graph": 1
+                        "mnemonic": 2
                       },
-                      "words": 1869,
-                      "read_minutes": 5,
+                      "words": 4357,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 3,
                       "book": {
                         "file": "leph108",
@@ -9959,19 +10096,59 @@
                         "sections": [
                           {
                             "at": "8.2 DISPLACEMENT CURRENT",
+                            "notes": "A hole in Ampère's law"
+                          },
+                          {
+                            "at": "We can actually guess",
                             "notes": "Displacement current"
                           },
                           {
+                            "at": "In all respects, the displacement",
+                            "notes": "The magnetic field between the plates"
+                          },
+                          {
+                            "at": "MAXWELL’S EQUATIONS IN VACUUM",
+                            "notes": "Four equations for electricity and magnetism"
+                          },
+                          {
                             "at": "8.3 ELECTROMAGNETIC WAVES",
+                            "notes": "What sends out a wave"
+                          },
+                          {
+                            "at": "8.3.2 Nature of",
                             "notes": "Electromagnetic waves and their properties"
+                          },
+                          {
+                            "at": "But what if a material",
+                            "notes": "How fast? In vacuum and in matter"
+                          },
+                          {
+                            "at": "The great technological importance",
+                            "notes": "Energy carried by the wave"
+                          },
+                          {
+                            "at": "Example 8.1 A plane",
+                            "notes": "Which way do E and B point?"
+                          },
+                          {
+                            "at": "Example 8.2 The magnetic",
+                            "notes": "Reading a wave equation"
                           },
                           {
                             "at": "8.4 ELECTROMAGNETIC SPECTRUM",
                             "notes": "The electromagnetic spectrum"
+                          },
+                          {
+                            "at": "8.4.1 Radio waves",
+                            "notes": "Long waves: radio, microwaves, infrared"
+                          },
+                          {
+                            "at": "8.4.4 Visible rays",
+                            "notes": "Short waves: ultraviolet, X-rays, gamma rays"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
@@ -9998,34 +10175,35 @@
                         "questions": true
                       },
                       "marks_hint": "Unit V+VI: 18 marks together (CBSE 2026–27); Ch 9 is usually 9–11 of them (estimate)",
-                      "summary": "Mirrors · refraction · TIR · spherical surfaces · lenses and lens maker's formula · power · prism · microscope · telescope",
-                      "questions": 18,
+                      "summary": "Mirrors, six positions · Snell's law · slabs and raised images · TIR, prisms, fibres, mirage · one curved surface · lens maker's formula · power, cut lenses, lenses apart · displacement method · prism and its deviation curve · simple and compound microscope · telescopes with lenses and mirrors",
+                      "questions": 36,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 2,
-                        "sa3": 6,
-                        "la5": 5
+                        "mcq": 7,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 5,
+                        "sa3": 13,
+                        "la5": 6
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 13,
-                        "numerical": 7,
+                        "figure": 26,
+                        "numerical": 14,
                         "mnemonic": 2,
                         "draw": 7,
-                        "graph": 2,
-                        "video": 3,
-                        "fill": 2,
+                        "fill": 6,
+                        "graph": 4,
+                        "explain": 3,
+                        "video": 5,
                         "lab": 1,
                         "derive": 1,
                         "steps": 1,
                         "compare": 2
                       },
-                      "words": 4314,
-                      "read_minutes": 17,
+                      "words": 5996,
+                      "read_minutes": 24,
                       "sheets": {
-                        "derivations": 3,
+                        "derivations": 5,
                         "problems": 2
                       },
                       "likely": 6,
@@ -10048,32 +10226,64 @@
                             "notes": "Mirrors and the sign convention"
                           },
                           {
+                            "at": "Example 9.1 Suppose that",
+                            "notes": "What the mirror formula tells you without a drawing"
+                          },
+                          {
                             "at": "9.3 REFRACTION",
                             "notes": "Refraction and refractive index"
+                          },
+                          {
+                            "at": "Some elementary results based",
+                            "notes": "Slabs, pools and raised images"
                           },
                           {
                             "at": "9.4 TOTAL INTERNAL REFLECTION",
                             "notes": "Total internal reflection"
                           },
                           {
+                            "at": "9.4.1 Total internal reflection",
+                            "notes": "Prisms, fibres, diamonds and mirages"
+                          },
+                          {
                             "at": "9.5 REFRACTION AT SPHERICAL",
-                            "notes": "Refraction at a spherical surface and lenses"
+                            "notes": "One curved surface"
+                          },
+                          {
+                            "at": "9.5.2 Refraction by a",
+                            "notes": "Lenses"
+                          },
+                          {
+                            "at": "9.5.3 Power of a",
+                            "notes": "Power, and lenses together"
                           },
                           {
                             "at": "9.6 REFRACTION THROUGH A",
                             "notes": "Refraction through a prism"
                           },
                           {
+                            "at": "Thus, the angle of deviation",
+                            "notes": "Prism: the deviation curve and the ray that cannot leave"
+                          },
+                          {
                             "at": "9.7.1 The microscope",
-                            "notes": "Microscopes"
+                            "notes": "How big does it look? The simple microscope"
+                          },
+                          {
+                            "at": "A simple microscope has a",
+                            "notes": "The compound microscope"
                           },
                           {
                             "at": "9.7.2 Telescope",
                             "notes": "Telescopes"
+                          },
+                          {
+                            "at": "For these reasons, modern telescopes",
+                            "notes": "Telescopes with mirrors"
                           }
                         ]
                       },
-                      "cards": 13,
+                      "cards": 15,
                       "mnemonics": 3
                     },
                     {
@@ -10085,37 +10295,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit V+VI: 18 marks together (CBSE 2026–27); Ch 10 is usually 5–7 of them (estimate)",
-                      "summary": "Wavefronts · Huygens' principle · reflection and refraction · coherent sources · interference and YDSE · single-slit diffraction",
-                      "questions": 15,
+                      "summary": "Wavefronts · Huygens' principle · refraction, critical angle and reflection by construction · what a lens does to a wavefront · coherence · the cos² rule · Young's double slit · two colours at once · single-slit diffraction · fringes inside the slit pattern",
+                      "questions": 34,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 3,
-                        "sa3": 4,
-                        "la5": 3
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 7,
+                        "sa3": 10,
+                        "la5": 4
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 4,
-                        "video": 3,
-                        "fill": 1,
+                        "figure": 17,
+                        "video": 7,
+                        "fill": 7,
                         "steps": 1,
                         "derive": 1,
-                        "draw": 2,
-                        "numerical": 4,
-                        "graph": 2,
+                        "draw": 3,
+                        "explain": 4,
+                        "numerical": 6,
+                        "graph": 3,
                         "mnemonic": 2,
-                        "compare": 1,
-                        "explain": 1
+                        "compare": 1
                       },
-                      "words": 2376,
-                      "read_minutes": 8,
+                      "words": 4300,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph202",
@@ -10137,23 +10352,63 @@
                           },
                           {
                             "at": "10.3 REFRACTION AND REFLECTION",
-                            "notes": "Refraction and reflection by Huygens' construction"
+                            "notes": "Refraction by Huygens' construction"
+                          },
+                          {
+                            "at": "From the above equation, we",
+                            "notes": "What changes in the second medium, and what does not"
+                          },
+                          {
+                            "at": "10.3.2 Refraction at a",
+                            "notes": "Into a rarer medium: where the tangent runs out"
+                          },
+                          {
+                            "at": "10.3.3 Reflection of a",
+                            "notes": "Reflection by Huygens' construction"
+                          },
+                          {
+                            "at": "Once we have the laws",
+                            "notes": "Prisms, lenses and mirrors: the part that arrives late"
                           },
                           {
                             "at": "10.4 COHERENT AND INCOHERENT",
                             "notes": "Coherent sources and interference"
                           },
                           {
-                            "at": "10.5 INTERFERENCE OF LIGHT",
+                            "at": "Now, for any other arbitrary",
+                            "notes": "Between bright and dark: the cos² rule"
+                          },
+                          {
+                            "at": "Now if the two sources",
+                            "notes": "Why two lamps never make fringes"
+                          },
+                          {
+                            "at": "The British physicist Thomas",
                             "notes": "Young's double-slit experiment"
                           },
                           {
+                            "at": "We will have constructive interference",
+                            "notes": "Where the fringes fall"
+                          },
+                          {
                             "at": "10.6 DIFFRACTION",
+                            "notes": "Waves spread at every gap"
+                          },
+                          {
+                            "at": "10.6.1 The single",
                             "notes": "Diffraction at a single slit"
+                          },
+                          {
+                            "at": "It is observed that the",
+                            "notes": "Why the side bands are weak, and real double slits"
+                          },
+                          {
+                            "at": "There has been prolonged",
+                            "notes": "Interference or diffraction?"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
@@ -10174,34 +10429,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit VII+VIII: 12 marks together (CBSE 2026–27); Ch 11 is usually 4–5 of them (estimate)",
-                      "summary": "Photoelectric effect · Einstein's equation · photon picture · matter waves and de Broglie wavelength",
-                      "questions": 14,
+                      "summary": "Work function · photocurrent and intensity · stopping potential · threshold frequency · Einstein's equation · Planck's constant from a straight line · photons and their momentum · X-ray limit · wave–particle duality · de Broglie wavelength",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 2,
-                        "vsa2": 5,
-                        "sa3": 3
+                        "mcq": 7,
+                        "ar": 3,
+                        "case": 3,
+                        "vsa2": 9,
+                        "sa3": 7,
+                        "la5": 2
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 3,
-                        "video": 3,
-                        "fill": 2,
-                        "explain": 1,
-                        "numerical": 3,
-                        "graph": 2,
+                        "figure": 15,
+                        "fill": 7,
+                        "video": 7,
+                        "explain": 3,
+                        "draw": 2,
                         "mnemonic": 2,
+                        "numerical": 5,
                         "compare": 1,
-                        "draw": 1
+                        "derive": 1,
+                        "graph": 2
                       },
-                      "words": 2425,
-                      "read_minutes": 8,
+                      "words": 4098,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 5,
                       "book": {
                         "file": "leph203",
@@ -10218,8 +10480,24 @@
                         "maths": true,
                         "sections": [
                           {
-                            "at": "11.2 ELECTRON EMISSION",
-                            "notes": "Electron emission and the photoelectric effect"
+                            "at": "11.1 INTRODUCTION",
+                            "notes": "Getting an electron out of a metal"
+                          },
+                          {
+                            "at": "11.3 PHOTOELECTRIC EFFECT",
+                            "notes": "Light knocks electrons out: the zinc plate"
+                          },
+                          {
+                            "at": "11.4 EXPERIMENTAL STUDY OF",
+                            "notes": "The experiment, and how many electrons come out"
+                          },
+                          {
+                            "at": "11.4.2 Effect of potential",
+                            "notes": "The collector's potential: saturation and stopping"
+                          },
+                          {
+                            "at": "11.4.3 Effect of frequency",
+                            "notes": "Change the colour: threshold and no delay"
                           },
                           {
                             "at": "11.5 PHOTOELECTRIC EFFECT AND",
@@ -10230,16 +10508,36 @@
                             "notes": "Einstein's photoelectric equation"
                           },
                           {
+                            "at": "This is an important result",
+                            "notes": "The straight line that measured h"
+                          },
+                          {
                             "at": "11.7 PARTICLE NATURE OF",
-                            "notes": "Photons"
+                            "notes": "The photon as a particle"
+                          },
+                          {
+                            "at": "Example 11.1",
+                            "notes": "Counting photons"
                           },
                           {
                             "at": "11.8 WAVE NATURE OF",
+                            "notes": "Wave or particle? Ask what the experiment does"
+                          },
+                          {
+                            "at": "A natural question arises",
                             "notes": "Matter waves: the de Broglie relation"
+                          },
+                          {
+                            "at": "Clearly, from",
+                            "notes": "Comparing wavelengths: what is kept the same?"
+                          },
+                          {
+                            "at": "Example 11.3",
+                            "notes": "Why a cricket ball never bends round a corner"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
@@ -11004,12 +11302,12 @@
                       },
                       "marks_hint": "7 marks (unit weightage, CBSE 2026–27)",
                       "summary": "Concentration · Henry & Raoult · ideal/non-ideal · colligative properties · van't Hoff factor",
-                      "questions": 18,
+                      "questions": 23,
                       "question_types": {
                         "mcq": 5,
                         "ar": 2,
-                        "vsa2": 4,
-                        "sa3": 3,
+                        "vsa2": 5,
+                        "sa3": 7,
                         "la5": 2,
                         "case": 2
                       },
@@ -11104,11 +11402,11 @@
                       },
                       "marks_hint": "9 marks (unit weightage, CBSE 2026–27)",
                       "summary": "Galvanic cells · Nernst · conductance · Kohlrausch · electrolysis · batteries & fuel cells · corrosion",
-                      "questions": 21,
+                      "questions": 27,
                       "question_types": {
                         "mcq": 6,
-                        "vsa2": 4,
-                        "sa3": 5,
+                        "vsa2": 7,
+                        "sa3": 8,
                         "la5": 2,
                         "ar": 2,
                         "case": 2
@@ -27402,22 +27700,76 @@
                       "number": 17,
                       "title": "Metre and rhythm",
                       "unit": "F",
-                      "items": {},
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
                       "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "summary": "English verse counts stresses · scansion · the five feet: iamb, trochee, anapaest, dactyl, spondee · tetrameter and pentameter · iambic pentameter · metre versus rhythm: inverted feet, feminine endings · caesura, enjambment · rhyme, rhyme scheme, blank verse and free verse",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 2,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "fill": 3,
+                        "steps": 1,
+                        "compare": 1,
+                        "draw": 1
+                      },
+                      "words": 2280,
+                      "read_minutes": 8,
+                      "cards": 12,
+                      "mnemonics": 2
                     },
                     {
                       "id": "ch-18",
                       "number": 18,
                       "title": "Form, tone and imagery",
                       "unit": "F",
-                      "items": {},
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
                       "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "summary": "Form as a promise: stanza, couplet, tercet, quatrain · ballad, ode, elegy · free verse and the line break · the sonnet: Petrarchan and Shakespearean, octave, sestet, volta · speaker, persona, dramatic monologue · tone and mood · imagery and symbol · reading a poem whole",
+                      "questions": 24,
+                      "question_types": {
+                        "mcq": 5,
+                        "ar": 1,
+                        "vsa2": 4,
+                        "sa3": 4,
+                        "la5": 6,
+                        "case": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 3,
+                        "figure": 1,
+                        "compare": 1,
+                        "mnemonic": 1,
+                        "explain": 2,
+                        "steps": 1,
+                        "draw": 1
+                      },
+                      "words": 2253,
+                      "read_minutes": 8,
+                      "cards": 12,
+                      "mnemonics": 2
                     }
                   ]
                 }
@@ -27438,10 +27790,10 @@
               "papers": [],
               "roadmap": true,
               "counts": {
-                "notes": 16,
-                "mustknow": 16,
-                "formulas": 16,
-                "questions": 16,
+                "notes": 18,
+                "mustknow": 18,
+                "formulas": 18,
+                "questions": 18,
                 "chapters": 18
               },
               "exam_mode": "built"

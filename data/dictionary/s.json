@@ -542,6 +542,31 @@
    ]
   },
   {
+   "id": "scansion",
+   "word": "scansion",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "SKAN-shun",
+   "short": "marking the stressed and weak syllables of a line of verse",
+   "senses": [
+    {
+     "meaning": "Marking the stressed and weak syllables of a line of verse, dividing it into feet and naming its metre.",
+     "example": "Her scansion showed that the first foot of the line was a trochee.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "forms": [
+    "scan (verb)"
+   ],
+   "related": [
+    "metre",
+    "foot"
+   ]
+  },
+  {
    "id": "sceptic",
    "word": "sceptic",
    "kind": "word",
@@ -832,6 +857,29 @@
    "related": [
     "derivative",
     "local-maximum"
+   ]
+  },
+  {
+   "id": "secondary-maximum",
+   "word": "secondary maximum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-un-dree MAK-si-mum",
+   "short": "one of the weaker bright bands beside the centre of a diffraction pattern",
+   "senses": [
+    {
+     "meaning": "A weaker bright band between two dark places of a single-slit pattern, near a sin θ = (n + ½)λ. The first has less than 5 % of the central brightness.",
+     "example": "Each secondary maximum is half as wide as the central one.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Secondary, from Latin secundus, 'following'; maximum, 'greatest'.",
+   "related": [
+    "central-maximum",
+    "diffraction"
    ]
   },
   {
@@ -1570,6 +1618,28 @@
    "origin": "Service, Latin servitium 'slavery, service' (servant)."
   },
   {
+   "id": "sestet",
+   "word": "sestet",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "ses-TET",
+   "short": "the last six lines of a Petrarchan sonnet, or any six-line stanza",
+   "senses": [
+    {
+     "meaning": "The last six lines of a Petrarchan sonnet, after the turn; also any stanza of six lines.",
+     "example": "The sestet answers the question the octave raised.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "octave",
+    "petrarchan-sonnet"
+   ]
+  },
+  {
    "id": "set",
    "word": "set",
    "kind": "term",
@@ -1655,6 +1725,32 @@
    "related": [
     "pelvic-inflammatory-disease",
     "reproductive-health"
+   ]
+  },
+  {
+   "id": "shakespearean-sonnet",
+   "word": "Shakespearean sonnet",
+   "kind": "literary",
+   "pos": "noun phrase",
+   "say": "shayk-SPEER-ee-un SON-it",
+   "short": "a sonnet of three quatrains and a couplet: abab cdcd efef gg",
+   "senses": [
+    {
+     "meaning": "A sonnet of three quatrains and a closing couplet (abab cdcd efef gg), the turn often in the couplet; also called the English sonnet.",
+     "example": "Sonnet 130 is a Shakespearean sonnet with a twist in its couplet.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "synonyms": [
+    "English sonnet"
+   ],
+   "related": [
+    "sonnet",
+    "quatrain",
+    "couplet"
    ]
   },
   {
@@ -2794,6 +2890,29 @@
    ]
   },
   {
+   "id": "sonnet",
+   "word": "sonnet",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "SON-it",
+   "short": "a fourteen-line poem in iambic pentameter with a turn",
+   "senses": [
+    {
+     "meaning": "A poem of fourteen lines, usually in iambic pentameter, with a set rhyme scheme and a turn (volta) where the thought changes direction.",
+     "example": "Shakespeare wrote 154 sonnets.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "petrarchan-sonnet",
+    "shakespearean-sonnet",
+    "volta"
+   ]
+  },
+  {
    "id": "sonometer",
    "word": "sonometer",
    "kind": "term",
@@ -3031,6 +3150,28 @@
    ]
   },
   {
+   "id": "specific-charge",
+   "word": "specific charge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "speh-SIF-ik CHARJ",
+   "short": "the charge of a particle divided by its mass",
+   "senses": [
+    {
+     "meaning": "Charge per unit mass, q/m, in coulomb per kilogram. It decides how strongly a particle is bent by electric and magnetic fields.",
+     "example": "The specific charge of the electron is 1.76 × 10¹¹ C/kg.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "electron",
+    "cathode-ray"
+   ]
+  },
+  {
    "id": "spectrochemical-series",
    "word": "spectrochemical series",
    "kind": "term",
@@ -3119,6 +3260,29 @@
    "related": [
     "spermatogenesis",
     "acrosome"
+   ]
+  },
+  {
+   "id": "spherical-aberration",
+   "word": "spherical aberration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SFEER-i-kul ab-uh-RAY-shun",
+   "short": "a blur, because edge rays and central rays meet at different places",
+   "senses": [
+    {
+     "meaning": "A fault of mirrors and lenses with spherical faces: rays far from the axis do not meet at the focus of the central rays.",
+     "example": "A paraboloidal mirror removes spherical aberration for a star.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin aberrare, to wander off: the edge rays stray.",
+   "related": [
+    "paraxial-ray",
+    "chromatic-aberration"
    ]
   },
   {
@@ -3212,6 +3376,27 @@
    "related": [
     "intron",
     "exon"
+   ]
+  },
+  {
+   "id": "spondee",
+   "word": "spondee",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "SPON-dee",
+   "short": "a foot of two stressed syllables: DUM-DUM",
+   "senses": [
+    {
+     "meaning": "A foot of two stressed syllables (DUM-DUM), as in heartbreak; never a whole metre, but a moment of weight within one.",
+     "example": "The spondee 'dead stop' slows the line.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "related": [
+    "foot"
    ]
   },
   {
@@ -3881,6 +4066,28 @@
    "related": [
     "transformer",
     "alternating-current"
+   ]
+  },
+  {
+   "id": "step-up-transformer",
+   "word": "step-up transformer",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STEP-up trans-FOR-mer",
+   "short": "a transformer with more turns in its secondary, so the voltage rises",
+   "senses": [
+    {
+     "meaning": "A transformer whose secondary coil has more turns than its primary. The voltage goes up and the current comes down in the same ratio, so no energy is gained.",
+     "example": "A step-up transformer at the power station raises 11 kV to 400 kV for the line.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "transformer",
+    "step-down-transformer"
    ]
   },
   {
@@ -5054,6 +5261,32 @@
    "related": [
     "stress-timed",
     "rhythm"
+   ]
+  },
+  {
+   "id": "symbol",
+   "word": "symbol (in literature)",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "SIM-bul",
+   "short": "a concrete thing that stands for something larger",
+   "senses": [
+    {
+     "meaning": "In literature, a concrete thing (an object, creature or place) that keeps its literal meaning but also stands for a larger idea, without the text saying so.",
+     "example": "Blake's tiger is a real beast and a symbol of fierce creation.",
+     "subject": "english-foundations",
+     "classes": [
+      "languages"
+     ]
+    }
+   ],
+   "forms": [
+    "symbolic (adjective)",
+    "symbolise (verb)"
+   ],
+   "related": [
+    "imagery",
+    "metaphor"
    ]
   },
   {

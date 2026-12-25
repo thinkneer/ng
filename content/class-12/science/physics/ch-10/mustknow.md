@@ -26,6 +26,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Fringe width:** distance between two consecutive bright or dark fringes.
 - **Diffraction of light:** bending of light round the edges of an obstacle or aperture.
 - **Single-slit minimum:** $a\sin\theta=n\lambda$.
+- **Incoherent sources:** the phase difference keeps changing; intensities simply add.
+- **Convex lens and a plane wavefront:** the centre is delayed most; a converging sphere comes out.
+- **Object to image through a lens:** every ray takes the same time.
 
 ## Key formulas
 
@@ -53,6 +56,18 @@ Angular $\dfrac{2\lambda}{a}$; linear $\dfrac{2\lambda D}{a}$.
 $\dfrac{\sin i}{\sin r}=\dfrac{v_1}{v_2}=n_{21}$.
 :::
 
+:::formula Critical angle from the speeds
+$\sin i_c=\dfrac{v_1}{v_2}=\dfrac{n_2}{n_1}$ (slower to faster medium).
+:::
+
+:::formula Two colours coincide
+$n_1\lambda_1=n_2\lambda_2$ with the smallest whole numbers.
+:::
+
+:::formula Maximum to minimum intensity
+$\dfrac{I_\text{max}}{I_\text{min}}=\left(\dfrac{a_1+a_2}{a_1-a_2}\right)^2$, with $a\propto\sqrt I$.
+:::
+
 ## Answer skeletons
 
 :::skeleton Dv · Snell's law by Huygens (3 marks)
@@ -64,7 +79,7 @@ Diagram with incident AB and reflected CE [1] → $BC=AE=v\tau$, common AC, righ
 :::
 
 :::skeleton Cmp · Interference vs diffraction (2 marks)
-Source of waves (two coherent sources vs one wavefront) [½] → fringe widths (equal vs central double) [½] → intensities (equal vs falling) [½] → dark fringes (perfect vs not) [½]
+Source of waves (two coherent sources vs one wavefront) [½] → fringe widths (equal vs central double) [½] → intensities (equal vs falling) [½] → path difference $\lambda$ (bright vs dark) [½]
 :::
 
 ## Quick 1-mark facts (MCQ, A–R)
@@ -79,6 +94,10 @@ Source of waves (two coherent sources vs one wavefront) [½] → fringe widths (
 - **Central maximum vs other maxima:** twice as wide.
 - **Phase difference π:** dark (destructive) for equal amplitudes.
 - **Huygens' backward wavelets:** ignored (their effect cancels).
+- **Intensity at path 0, λ/6, λ/4, λ/3, λ/2:** 4, 3, 2, 1, 0 times I₀.
+- **Fourth dark fringe:** at 3.5β, not 4β.
+- **Average intensity of the fringes:** 2I₀, so energy is conserved.
+- **Reflected light in air:** same wavelength, frequency and speed as before.
 
 ## Mark-losing traps
 
@@ -92,6 +111,14 @@ Angular width is $\lambda/d$ (YDSE) or $2\lambda/a$ (central max); linear width 
 
 :::tip Units in YDSE
 Convert mm to m and nm to m before using $\beta=\lambda D/d$.
+:::
+
+:::tip λ means bright or dark?
+Two slits: path difference $\lambda$ is bright. One slit: $a\sin\theta=\lambda$ from edge to edge is dark.
+:::
+
+:::tip Half the phase
+Use $\phi/2$ inside the cosine, not $\phi$ and not the path difference.
 :::
 
 :::tip Polarisation is out

@@ -1,10 +1,10 @@
 {
-  "note": "Zener diodes, LEDs, solar cells, transistors and logic gates are in old papers but no longer in the syllabus. Skip them.",
+  "note": "Zener diodes, LEDs, solar cells, transistors and logic gates are in old papers but no longer in the syllabus. Skip them. Also practise the energy bands of n-type and p-type material.",
   "questions": [
     {
       "id": "lk-01",
       "ask": "Draw a full-wave rectifier with input and output waveforms, and explain which diode conducts in each half cycle. What is the output frequency for a 50 Hz input?",
-      "marks": "3 or 4",
+      "marks": "3",
       "seen": [
         "2017",
         "2019",
@@ -27,32 +27,30 @@
         "2026"
       ],
       "stars": 2,
-      "practice": "phy-14-q10",
-      "answer": "Diffusion and drift; forward bias makes the layer narrower and the barrier lower"
+      "practice": "phy-14-q10"
     },
     {
       "id": "lk-03",
-      "ask": "Draw the circuits and the V–I characteristics of a p–n diode in forward and reverse bias. Give two facts you can read from the curves.",
+      "ask": "Draw the circuits used to study a p–n diode in forward and reverse bias, and its V–I characteristics. Write two facts you can read from the curves.",
       "marks": "3",
       "seen": [
         "2018",
         "2025"
       ],
       "stars": 1,
-      "practice": "phy-14-q11",
-      "answer": "Threshold about 0.7 V (Si), then a steep rise in mA; reverse current a few µA, almost constant until breakdown"
+      "practice": "phy-14-q11"
     },
     {
       "id": "lk-04",
-      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor, and explain why they conduct so differently. Silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 4.5 × 10²² holes per m³: find the electron density. Is it n-type or p-type?",
-      "marks": "2 or 3",
+      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor and compare how they conduct. Doped silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 3.0 × 10²² holes per m³: find the electron density and name the type.",
+      "marks": "3",
       "seen": [
         "2023",
         "2025",
         "SQP"
       ],
       "stars": 2,
-      "answer": "5 × 10⁹ m⁻³; p-type",
+      "answer": "7.5 × 10⁹ m⁻³; p-type",
       "practice": "phy-14-q12"
     }
   ]

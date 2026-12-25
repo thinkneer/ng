@@ -282,13 +282,13 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] physics ch-02 (25 Dec 2026)
 - [x] physics ch-03
 - [x] physics ch-04 · 25 Dec 2026
-- [ ] physics ch-05
-- [ ] physics ch-06
-- [ ] physics ch-07
-- [ ] physics ch-08
-- [ ] physics ch-09 (collector's pilot is live: recipe + gaps only)
-- [ ] physics ch-10
-- [ ] physics ch-11
+- [x] physics ch-05 · 25 Dec 2026
+- [x] physics ch-06 · 25 Dec 2026
+- [x] physics ch-07 · 25 Dec 2026
+- [x] physics ch-08 · 25 Dec 2026
+- [x] physics ch-09 · 25 Dec 2026
+- [x] physics ch-10 · 25 Dec 2026
+- [x] physics ch-11 · 25 Dec 2026
 - [ ] physics ch-12
 - [ ] physics ch-13
 - [ ] physics ch-14
@@ -339,6 +339,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
+- 25 Dec 2026, fixed: the unit colour of drawings (`svg .u`, `svg .uf`) now sits in `styles/components.css`, which every page loads, so shapes on Sheets and in model answers no longer come out black or vanish. A `class="uf"` shape needs no `fill` attribute.
 - 25 Dec 2026: in Read at 390 px, an inline formula that meets the end of a line is sometimes put on a line of its own, with the comma or colon after it alone on the next line (Physics ch-02: *Taking U = 0 at θ = 90°:*, *V = Ed = Qd/Aε₀,*). `.math-wide` in `app/markdown.js` seems to be set for formulas that would fit on a fresh line.
 - 24 Dec 2026: the English Core subject page in *Book order* sorts by the number inside each unit, so units mix (Unseen passage, Notice, The Last Lesson, My Mother at Sixty-six…, all "1"). Sorting by unit first would keep each book together.
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.
@@ -486,3 +487,10 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-25 01:31 UTC · Class 12 · physics ch-02 Electrostatic Potential and Capacitance, detailed pass · NCERT map line under every section, three new sections (field from a V–x graph, charges and dipoles in an external field, a dielectric inside the capacitor), 7 new figures with pins, `ng-steps` on a slab becoming polarised, 7 new quick checks, `sheets.md` (3 derivations + *Where did half the energy go?*), questions 20 → 31, cards 11 → 14, 5 new dictionary words, 1 timeline event (Green 1828), recipe 9 → 12 sections; videos +1 for all (now 5), 0 admin-only, X: not searched again (none credible on 17 Dec); no layout map (298 blocks read back differently) · next: physics ch-03
 - 2026-12-25 03:32 UTC · Class 12 · physics ch-03 Current Electricity, detailed pass · 7 → 13 sections with NCERT map lines, 9 pinned figures, heater-settling and out-of-balance-bridge graphs, first Sheets page, questions 18 → 31, deck 15, 5 videos, 5 new dictionary entries, recipe 13/13 (no layout map) · next: physics ch-04
 - 2026-12-25 05:32 UTC · Class 12 · physics ch-04 Moving Charges and Magnetism, detailed pass · 9 → 15 sections with NCERT map lines, 11 new pinned figures, thick-wire graph, first Sheets page (torque, parallel currents, *One wire, which coil turns hardest?*), questions 14 → 31, deck 15, 6 videos for all (+3) + 1 admin-only, 4 new dictionary words, recipe 15/15 (no layout map); no timeline event added (ch-04 has three, d'Arsonval is under ch-17); X: not searched again · next: physics ch-05
+- 2026-12-25 07:33 UTC · Class 12 · physics ch-05 Magnetism and Matter, detailed pass · 5 → 15 sections with NCERT map lines, 10 new pinned figures, saturation graph, first Sheets page (*Can a magnet float a drop of water?*), questions 13 → 31, deck 9 → 14, 4 videos (+1), 4 new dictionary words, 3 timeline events, recipe 15/15 (no layout map); X: not searched · next: physics ch-06
+- 2026-12-25 09:32 UTC · Class 12 · physics ch-06 Electromagnetic Induction, detailed pass · 6 → 16 sections with NCERT map lines, 12 new pinned figures, 2 living graphs, first Sheets page (turning rod, coaxial solenoids both ways, energy, *The rod that never quite stops*), questions 15 → 31, deck 10 → 15, 6 videos (+2), 4 new dictionary words, 1 timeline event, recipe 15/15 (no layout map); X: not searched · next: physics ch-07
+- 2026-12-25 12:05 UTC · Class 12 · physics ch-07 Alternating Current, detailed pass · 7 → 17 sections with NCERT map lines, 11 new pinned figures and a redrawn generator (slip rings and brushes), 2 living graphs (power against phase, line loss), first Sheets page (pure inductor, VI cos φ, *Run a 110 V lamp on 220 V without wasting a watt*), questions 14 → 33, deck 13 → 15, 7 videos (+2), 1 new dictionary word, 2 timeline events, recipe 15/15 (no layout map); X: not searched · next: physics ch-08
+- 2026-12-25 13:30 UTC · Class 12 · physics ch-08 Electromagnetic Waves, detailed pass · 3 → 15 sections with NCERT map lines, 11 new pinned figures, 1 living graph, first Sheets page (field in the gap, equal energies, *Measure the speed of light with a bar of chocolate*), questions 28 → 37, deck 9 → 15, 6 videos (+3), 5 new dictionary words, 3 timeline events, recipe 13 sections linked (no layout map); X: not searched · next: physics ch-09 (recipe + gaps only)
+- 2026-12-25 15:36 UTC · Class 12 · physics ch-09 Ray Optics and Optical Instruments, detailed pass · 7 → 16 sections with NCERT map lines, 13 new pinned figures, 2 living graphs, 2 more derivation sheets, questions 18 → 36, deck 13 → 15, 5 videos (+2), 14 new dictionary words, 2 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-10
+- 2026-12-25 18:00 UTC · Class 12 · physics ch-10 Wave Optics, detailed pass · 5 → 16 sections with NCERT map lines, 13 new pinned figures, 1 living graph, first Sheets page (law of reflection, cos² rule, fringe width, *The bright spot that should not be there*), questions 15 → 34, deck 10 → 15, 7 videos (+4), 4 new dictionary words, 3 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-11
+- 2026-12-25 19:32 UTC · Class 12 · physics ch-11 Dual Nature of Radiation and Matter, detailed pass · 5 → 15 sections with NCERT map lines, 12 new pinned figures, first Sheets page (electron wavelength, h from two colours, *How far away can you see a candle?*), questions 14 → 31, deck 9 → 15, 7 videos (+4), 5 new dictionary words, 3 timeline events, recipe 14 sections linked (no layout map); X: not searched · next: physics ch-12

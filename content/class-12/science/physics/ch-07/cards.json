@@ -140,5 +140,27 @@
     "back": "\"ELI the ICE man\": in L, E (voltage) before I; in C, I before E. The lead or lag is always π/2.",
     "svg": "ref: notes#ch07-lag",
     "stars": 2
+  },
+  {
+    "id": "heating-average",
+    "kind": "figure",
+    "title": "Why rms is the peak ÷ √2",
+    "svg": "ref: notes#ch07-heating",
+    "back": "The humps fill the dips, so the average of i² is half its peak: I = i_m/√2.",
+    "stars": 2,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "capacitor-cures",
+    "kind": "figure",
+    "title": "Mending a poor power factor",
+    "svg": "ref: notes#ch07-correct",
+    "back": "A capacitor in parallel draws a leading current that cancels the lagging wattless part. The line carries less.",
+    "stars": 2,
+    "tags": [
+      "reason"
+    ]
   }
 ]

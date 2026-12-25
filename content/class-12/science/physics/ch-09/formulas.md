@@ -14,6 +14,12 @@ Apparent depth $=\dfrac{\text{real depth}}{n}$;   TIR: $\sin c=\dfrac1{n_{21}}$ 
 Spherical surface: $\dfrac{n_2}{v}-\dfrac{n_1}{u}=\dfrac{n_2-n_1}{R}$
 :::
 
+:::formula Slabs, lamps and fibres
+Rise through a slab: $t\left(1-\dfrac1n\right)$;   sideways shift: $d=\dfrac{t\sin(i-r)}{\cos r}$<br>
+Bright circle over a lamp at depth $h$: $r=\dfrac h{\sqrt{n^2-1}}$<br>
+Fibre, widest ray from air: $\sin i=\sqrt{n_1^2-n_2^2}$
+:::
+
 - TIR uses: mirage, sparkle of diamond ($c\approx24.4^\circ$), optical fibres, totally reflecting prisms (glass $c\approx42^\circ$).
 
 ## Lenses
@@ -22,6 +28,13 @@ Spherical surface: $\dfrac{n_2}{v}-\dfrac{n_1}{u}=\dfrac{n_2-n_1}{R}$
 Lens maker: $\dfrac1f=(n_{21}-1)\left(\dfrac1{R_1}-\dfrac1{R_2}\right)$;   lens: $\dfrac1v-\dfrac1u=\dfrac1f$;   $m=\dfrac vu$<br>
 Power $P=\dfrac1{f(\text{m})}$ dioptre;   contact: $\dfrac1F=\sum\dfrac1{f_i}$, $P=\sum P_i$, $m=m_1m_2$
 :::
+
+:::formula Displacement method
+$f=\dfrac{D^2-d^2}{4D}$;   $D\ge4f$;   $h=\sqrt{h_1h_2}$
+:::
+
+- Cut along the axis: $f$ unchanged, half the light. Cut down the middle: $2f$.
+- Virtual object (light converging on the lens): $u$ positive.
 
 ## Prism
 
