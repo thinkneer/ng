@@ -14,6 +14,7 @@
       "20 mV"
     ],
     "answer": "A",
+    "hint": "Differentiate Φ with respect to t, then put t = 2 s.",
     "model_answer": "**(A) 23 mV** $|\\varepsilon|=d\\Phi/dt=10t+3=23$ mV at $t=2$ s.",
     "topic": "Faraday law"
   },
@@ -32,6 +33,7 @@
       "half"
     ],
     "answer": "C",
+    "hint": "Look at how N enters L = μ₀N²A/l.",
     "model_answer": "**(C) four times** $L=\\mu_0N^2A/l\\propto N^2$.",
     "topic": "Self-inductance"
   },
@@ -50,6 +52,7 @@
       "25 V"
     ],
     "answer": "B",
+    "hint": "Rod, velocity and field are all at right angles: ε = Blv.",
     "model_answer": "**(B) 1 V** $\\varepsilon=Blv=0.2\\times1\\times5=1$ V.",
     "topic": "Motional emf"
   },
@@ -68,6 +71,7 @@
       "Both A and R are false."
     ],
     "answer": "A",
+    "hint": "What does the ring do to the magnet, by Lenz’s law?",
     "model_answer": "**(A)** By Lenz's law the ring repels the approaching magnet and attracts it as it leaves; this opposing force reduces its acceleration.",
     "topic": "Lenz law"
   },
@@ -495,6 +499,485 @@
       }
     ],
     "hint": "Points on the rod move at different speeds. Take a small piece dr at a distance r, write its emf, and add up. Turn revolutions per second into rad/s first.",
+    "topic": "Motional emf"
+  },
+  {
+    "id": "phy-06-q15",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A coil of 50 turns has a total circuit resistance of 10 Ω. The flux through each turn falls from 6 mWb to 2 mWb. The charge that flows through the coil is",
+    "options": [
+      "0.002 C",
+      "0.02 C",
+      "0.2 C",
+      "not known, because the time is not given"
+    ],
+    "answer": "B",
+    "hint": "Charge = N ΔΦ / R. Is the time needed?",
+    "model_answer": "**(B) 0.02 C** $q=\\dfrac{N\\,\\Delta\\Phi}{R}=\\dfrac{50\\times4\\times10^{-3}}{10}=0.02$ C. The time taken changes the current, not the charge.",
+    "topic": "Induced charge"
+  },
+  {
+    "id": "phy-06-q16",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A square metal loop moves at a constant speed, staying completely inside a uniform magnetic field that is normal to its plane. The current induced in the loop is",
+    "options": [
+      "clockwise and constant",
+      "anticlockwise and constant",
+      "alternating",
+      "zero"
+    ],
+    "answer": "D",
+    "hint": "Does the flux through the loop change?",
+    "model_answer": "**(D) zero.** $B$, $A$ and $\\theta$ are all constant, so the flux does not change. The front and back sides have equal emfs that cancel round the loop.",
+    "topic": "Loop in a field"
+  },
+  {
+    "id": "phy-06-q17",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A long straight wire on the page carries a current to the right. A circular loop lies on the page below the wire. The current in the wire is increasing. The induced current in the loop is",
+    "options": [
+      "anticlockwise",
+      "clockwise",
+      "zero",
+      "first clockwise, then anticlockwise"
+    ],
+    "answer": "A",
+    "hint": "First find the direction of the wire’s field at the loop with the right-hand thumb rule.",
+    "model_answer": "**(A) anticlockwise.** Below the wire its field is into the page. That flux is growing, so the induced field must point out of the page, and an anticlockwise current gives it.",
+    "topic": "Lenz law"
+  },
+  {
+    "id": "phy-06-q18",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "A metal rod of length $l$ turns about its **middle point** with angular speed $\\omega$, in a uniform field $B$ parallel to the axis. The potential difference between its two ends is",
+    "options": [
+      "zero",
+      "$\\frac18B\\omega l^2$",
+      "$\\frac12B\\omega l^2$",
+      "$B\\omega l^2$"
+    ],
+    "answer": "A",
+    "hint": "Treat it as two rods, each turning about one end.",
+    "model_answer": "**(A) zero.** Each half has an emf $\\tfrac12B\\omega(l/2)^2$ between the centre and its end. Both ends are at the same potential, so there is no difference between them.",
+    "topic": "Rotating rod"
+  },
+  {
+    "id": "phy-06-q19",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "The dimensional formula of inductance is",
+    "options": [
+      "$[\\text{M L}^2\\,\\text{T}^{-2}\\,\\text{A}^{-1}]$",
+      "$[\\text{M L}^2\\,\\text{T}^{-3}\\,\\text{A}^{-2}]$",
+      "$[\\text{M L}^2\\,\\text{T}^{-2}\\,\\text{A}^{-2}]$",
+      "$[\\text{M L T}^{-2}\\,\\text{A}^{-2}]$"
+    ],
+    "answer": "C",
+    "hint": "Use energy = ½LI².",
+    "model_answer": "**(C)** From $U=\\tfrac12LI^2$, $[L]=\\dfrac{[\\text{M L}^2\\,\\text{T}^{-2}]}{[\\text{A}^2]}=[\\text{M L}^2\\,\\text{T}^{-2}\\,\\text{A}^{-2}]$.",
+    "topic": "Inductance"
+  },
+  {
+    "id": "phy-06-q20",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** A bar magnet dropped through a metal ring that has a narrow cut falls with acceleration $g$.<br>**Reason (R):** No emf is induced in a ring that has a cut.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "hint": "An emf needs a changing flux. What more does a current need?",
+    "model_answer": "**(C)** The flux through the cut ring still changes, so an emf **is** induced across the cut: R is false. But no current can flow, so there is no force on the magnet: A is true.",
+    "topic": "Lenz law"
+  },
+  {
+    "id": "phy-06-q21",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The mutual inductance of two coils changes when one of them is turned about its diameter.<br>**Reason (R):** The flux of one coil through the other depends on the angle between the field and the normal to the second coil.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "M is flux linkage per unit current.",
+    "model_answer": "**(A)** $M=N_2\\Phi_2/I_1$ and $\\Phi_2$ contains $\\cos\\theta$. So turning a coil changes the flux it catches, and with it $M$.",
+    "topic": "Mutual inductance"
+  },
+  {
+    "id": "phy-06-q22",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A rectangular loop 12 cm × 5.0 cm with a small cut is pulled out of a uniform field of 0.20 T, normal to its plane, at 3.0 cm s⁻¹. Find the emf across the cut and the time for which it lasts when the loop moves at right angles to (a) its longer side, (b) its shorter side.",
+    "hint": "The side that cuts the field lines is the side at right angles to the velocity. The other side decides the time.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $B=0.20$ T, $v=0.030$ m s⁻¹, sides 0.12 m and 0.050 m<br>**To find:** emf and time in each case\n\n**Formula:** $\\varepsilon=Blv$, with $l$ the side <u>at right angles to</u> $\\vec v$\n\n**(a)** $l=0.12$ m:\n\n$$\\varepsilon=0.20\\times0.12\\times0.030$$\n\n$$\\boxed{\\varepsilon=7.2\\times10^{-4}\\ \\text{V}}$$\n\nIt lasts while 5.0 cm leaves the field: $5.0/3.0=$ **1.7 s**\n\n**(b)** $l=0.050$ m:\n\n$$\\boxed{\\varepsilon=3.0\\times10^{-4}\\ \\text{V}}$$\n\nIt lasts $12/3.0=$ **4.0 s**\n\n<mark>Emf × time is the same in both, 1.2 × 10⁻³ Wb: the flux the loop had to lose.</mark>\n\n:::tip Your answer must contain\n- the correct side in each case\n- lengths in metres\n- both times\n:::\n\n**Marks are lost for:** using the wrong side; leaving out the times.",
+    "scheme": [
+      {
+        "step": "(a) $\\varepsilon=Blv=\\boxed{7.2\\times10^{-4}\\text{ V}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(a) time 1.7 s.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) $\\varepsilon=\\boxed{3.0\\times10^{-4}\\text{ V}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) time 4.0 s.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Loop in a field"
+  },
+  {
+    "id": "phy-06-q23",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A horizontal wire 8.0 m long, lying east–west, falls at 4.0 m s⁻¹. The horizontal component of the Earth’s magnetic field there is 3.2 × 10⁻⁵ T. Find the emf induced in the wire at that moment, and say which end is at the higher potential.",
+    "hint": "Use ε = Blv. The positive end is the one to which v × B points.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Given:** $l=8.0$ m, $v=4.0$ m s⁻¹ down, $B=3.2\\times10^{-5}$ T to the north<br>**To find:** $\\varepsilon$ and the end at higher potential\n\n**Formula:** $\\varepsilon=Blv$ (all three at right angles)\n\n$$\\varepsilon=3.2\\times10^{-5}\\times8.0\\times4.0$$\n\n$$\\boxed{\\varepsilon=1.0\\times10^{-3}\\ \\text{V}}$$\n\nThe force on a positive charge is along <u>$\\vec v\\times\\vec B$</u>: down × north = <u>east</u>.\n\n<mark>Positive charge gathers at the eastern end, so the eastern end is at the higher potential.</mark>\n\n:::tip Your answer must contain\n- ε = Blv with the horizontal component\n- the direction of v × B\n- the word east, with the reason\n:::\n\n**Marks are lost for:** naming an end without a reason.",
+    "scheme": [
+      {
+        "step": "$\\varepsilon=Blv$ with substitution.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{1.0\\times10^{-3}\\text{ V}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\vec v\\times\\vec B$ points east.",
+        "marks": 0.5
+      },
+      {
+        "step": "Eastern end at the higher potential.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Motional emf"
+  },
+  {
+    "id": "phy-06-q24",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "When a switch is opened, the current in a coil falls from 4.0 A to zero in 0.050 s, and an average emf of 160 V is induced. (a) Estimate the self-inductance of the coil. (b) Why is a spark often seen at the switch?",
+    "hint": "Use ε = L ΔI/Δt. For (b), think of the size of dI/dt.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\Delta I=4.0$ A, $\\Delta t=0.050$ s, $|\\varepsilon|=160$ V<br>**To find:** $L$\n\n**(a)** $|\\varepsilon|=L\\dfrac{\\Delta I}{\\Delta t}$, so\n\n$$L=\\frac{|\\varepsilon|\\,\\Delta t}{\\Delta I}=\\frac{160\\times0.050}{4.0}$$\n\n$$\\boxed{L=2.0\\ \\text{H}}$$\n\n**(b)** On opening the switch the current falls to zero in a <u>very short time</u>, so <u>$dI/dt$ is very large</u>. <mark>The self-induced emf $L\\,dI/dt$ becomes large enough to drive the current on through the air gap</mark>, and we see a spark.\n\n:::tip Your answer must contain\n- the formula turned round for L\n- the unit henry\n- a large dI/dt as the cause of the spark\n:::\n\n**Marks are lost for:** saying \"the battery makes the spark\"; no unit.",
+    "scheme": [
+      {
+        "step": "$L=\\varepsilon\\,\\Delta t/\\Delta I$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{2.0\\text{ H}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Current falls very fast, so $dI/dt$ is large.",
+        "marks": 0.5
+      },
+      {
+        "step": "Large self-induced emf drives current across the gap.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Self-induction"
+  },
+  {
+    "id": "phy-06-q25",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The flux through a coil of 100 turns changes with time as shown: it rises steadily from 0 to 6 mWb in 2 s, stays constant until 5 s, and falls steadily to zero at 6 s. (a) Find the emf induced in the coil in each part. (b) Draw the graph of emf against time. (c) The circuit has a resistance of 20 Ω. Find the charge that flows in the first 2 s.",
+    "hint": "The emf is −N times the slope of the graph. For (c) use q = N ΔΦ/R.",
+    "model_answer": "*How much to write: about 9 lines and one graph · 5 minutes*\n\n**Given:** $N=100$, $R=20$ Ω, flux values from the graph<br>**To find:** emf in each part, its graph, and $q$\n\n**Formula:** $\\varepsilon=-N\\dfrac{\\Delta\\Phi}{\\Delta t}$ (minus N times the <u>slope</u>)\n\n**(a)** 0 to 2 s: $\\varepsilon=-100\\times\\dfrac{6\\times10^{-3}}{2}=$ **−0.30 V**\n\n2 to 5 s: <u>constant flux</u>, so $\\varepsilon=$ **0**\n\n5 to 6 s: $\\varepsilon=+100\\times\\dfrac{6\\times10^{-3}}{1}=$ **+0.60 V**\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 250\" role=\"img\" aria-label=\"Flux against time above, induced emf against time below: a gentle rise, a flat part and a steep fall\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50,116L330,116\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M338,116L330,119.6L330,112.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,116L50,22\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50,14L53.6,22L46.4,22Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,202L330,202\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M338,202L330,205.6L330,198.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,242L50,170\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50,162L53.6,170L46.4,170Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,116L134,38H260L302,116\" class=\"u\" stroke-width=\"2.6\"/><path d=\"M50,226H134V202H260V154H302V202\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><path d=\"M134,38V154M260,38V154M302,116V154\" stroke-dasharray=\"3 4\" stroke-width=\"1\"/><path d=\"M50,38H134\" stroke-dasharray=\"3 4\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"44\" y=\"24\" text-anchor=\"end\" font-weight=\"bold\">Φ</text><text x=\"44\" y=\"42.5\" text-anchor=\"end\">6</text><text x=\"338\" y=\"108\" text-anchor=\"end\">t (s)</text><text x=\"44\" y=\"142\" text-anchor=\"end\" font-weight=\"bold\">ε</text><text x=\"44\" y=\"158.5\" text-anchor=\"end\">+6</text><text x=\"44\" y=\"230.5\" text-anchor=\"end\">−3</text><text x=\"338\" y=\"194\" text-anchor=\"end\">t (s)</text><text x=\"56\" y=\"24\" text-anchor=\"start\">(mWb)</text><text x=\"56\" y=\"142\" text-anchor=\"start\">(mV)</text><text x=\"127\" y=\"131\" text-anchor=\"middle\">2</text><text x=\"253\" y=\"131\" text-anchor=\"middle\">5</text><text x=\"295\" y=\"131\" text-anchor=\"middle\">6</text></g></svg>\n<figcaption>For one turn, in mV. For 100 turns the steps are −0.30 V and +0.60 V.</figcaption>\n</figure>\n\n**(c)**\n\n$$q=\\frac{N\\,\\Delta\\Phi}{R}=\\frac{100\\times6\\times10^{-3}}{20}$$\n\n$$\\boxed{q=0.030\\ \\text{C}}$$\n\n<mark>Greatest flux does not mean greatest emf: only the slope counts.</mark>\n\n:::tip Your answer must contain\n- the factor N\n- zero emf in the flat part\n- opposite signs for rise and fall\n- a graph with both axes labelled\n:::\n\n**Marks are lost for:** forgetting N; the same sign in both parts.",
+    "scheme": [
+      {
+        "step": "0–2 s: $\\varepsilon=-0.30$ V.",
+        "marks": 0.5
+      },
+      {
+        "step": "2–5 s: zero.",
+        "marks": 0.5
+      },
+      {
+        "step": "5–6 s: $\\varepsilon=+0.60$ V.",
+        "marks": 0.5
+      },
+      {
+        "step": "Graph: two steps of opposite sign, the second twice as high.",
+        "marks": 0.5
+      },
+      {
+        "step": "$q=N\\Delta\\Phi/R$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{0.030\\text{ C}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Flux graph"
+  },
+  {
+    "id": "phy-06-q26",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A square loop of side 10 cm and resistance 0.20 Ω moves at a steady 5.0 cm s⁻¹ through a region 30 cm wide, in which a uniform field of 0.80 T points into the page. (a) Find the emf and the current while the loop is entering. (b) What force must be applied to keep its speed steady while it enters? (c) Draw a graph of the emf against time from the moment it starts to enter until it has left.",
+    "hint": "Only one side cuts the field while the loop enters or leaves. Work out how long each stage lasts.",
+    "model_answer": "*How much to write: about 10 lines and one graph · 6 minutes*\n\n**Given:** $l=0.10$ m, $R=0.20$ Ω, $v=0.050$ m s⁻¹, $B=0.80$ T<br>**To find:** $\\varepsilon$, $I$, $F$ and the graph\n\n**(a)**\n\n$$\\varepsilon=Blv=0.80\\times0.10\\times0.050$$\n\n$$\\boxed{\\varepsilon=4.0\\times10^{-3}\\ \\text{V}}$$\n\n$$I=\\frac{\\varepsilon}{R}=\\frac{4.0\\times10^{-3}}{0.20}=\\boxed{0.020\\ \\text{A}}$$\n\nIt flows <u>anticlockwise</u>, against the growing flux.\n\n**(b)** The side inside the field feels $F=IlB$ backwards, so we must push with\n\n$$F=0.020\\times0.10\\times0.80$$\n\n$$\\boxed{F=1.6\\times10^{-3}\\ \\text{N}}$$\n\n**(c)** Entering takes $10/5=2$ s; then $20/5=4$ s <u>fully inside</u>; then 2 s leaving.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 226\" role=\"img\" aria-label=\"A square loop entering, inside and leaving a field, with a graph of the induced emf below\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"100\" y=\"24\" width=\"144\" height=\"96\" class=\"u\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><path d=\"M108.5,32.5L115.5,39.5M108.5,39.5L115.5,32.5M108.5,56.5L115.5,63.5M108.5,63.5L115.5,56.5M108.5,80.5L115.5,87.5M108.5,87.5L115.5,80.5M108.5,104.5L115.5,111.5M108.5,111.5L115.5,104.5M128.5,32.5L135.5,39.5M128.5,39.5L135.5,32.5M128.5,56.5L135.5,63.5M128.5,63.5L135.5,56.5M128.5,80.5L135.5,87.5M128.5,87.5L135.5,80.5M128.5,104.5L135.5,111.5M128.5,111.5L135.5,104.5M148.5,32.5L155.5,39.5M148.5,39.5L155.5,32.5M148.5,56.5L155.5,63.5M148.5,63.5L155.5,56.5M148.5,80.5L155.5,87.5M148.5,87.5L155.5,80.5M148.5,104.5L155.5,111.5M148.5,111.5L155.5,104.5M168.5,32.5L175.5,39.5M168.5,39.5L175.5,32.5M168.5,56.5L175.5,63.5M168.5,63.5L175.5,56.5M168.5,80.5L175.5,87.5M168.5,87.5L175.5,80.5M168.5,104.5L175.5,111.5M168.5,111.5L175.5,104.5M188.5,32.5L195.5,39.5M188.5,39.5L195.5,32.5M188.5,56.5L195.5,63.5M188.5,63.5L195.5,56.5M188.5,80.5L195.5,87.5M188.5,87.5L195.5,80.5M188.5,104.5L195.5,111.5M188.5,111.5L195.5,104.5M208.5,32.5L215.5,39.5M208.5,39.5L215.5,32.5M208.5,56.5L215.5,63.5M208.5,63.5L215.5,56.5M208.5,80.5L215.5,87.5M208.5,87.5L215.5,80.5M208.5,104.5L215.5,111.5M208.5,111.5L215.5,104.5M228.5,32.5L235.5,39.5M228.5,39.5L235.5,32.5M228.5,56.5L235.5,63.5M228.5,63.5L235.5,56.5M228.5,80.5L235.5,87.5M228.5,87.5L235.5,80.5M228.5,104.5L235.5,111.5M228.5,111.5L235.5,104.5\" class=\"u\" stroke-width=\"1\"/><rect x=\"73\" y=\"46\" width=\"50\" height=\"52\" stroke-width=\"2.6\"/><rect x=\"147\" y=\"46\" width=\"50\" height=\"52\" stroke-width=\"2.6\"/><rect x=\"221\" y=\"46\" width=\"50\" height=\"52\" stroke-width=\"2.6\"/><path d=\"M123,90L123,71\" stroke=\"currentColor\" stroke-width=\"2.6\"/><path d=\"M123,62L127,71L119,71Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M221,90L221,71\" stroke=\"currentColor\" stroke-width=\"2.6\"/><path d=\"M221,62L225.1,71L216.9,71Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M66,72L38,72\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M30,72L38,68.4L38,75.6Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M320,72L292,72\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M284,72L292,68.4L292,75.6Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M140,12L196,12\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M204,12L196,15.6L196,8.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M28,182L322,182\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M330,182L322,185.6L322,178.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M28,218L28,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M28,140L31.6,148L24.4,148Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M28,182H75V156H125V182H219V208H269V182H318\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"134\" y=\"16\" text-anchor=\"end\">moving at v</text><text x=\"22\" y=\"76\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"330\" y=\"76\" text-anchor=\"middle\" font-weight=\"bold\">F</text><text x=\"340\" y=\"16\" text-anchor=\"end\">B into page</text><text x=\"22\" y=\"150\" text-anchor=\"end\" font-weight=\"bold\">ε</text><text x=\"332\" y=\"174\" text-anchor=\"end\">t</text><text x=\"100\" y=\"200\" text-anchor=\"middle\">entering</text><text x=\"172\" y=\"200\" text-anchor=\"middle\">inside</text><text x=\"244\" y=\"172\" text-anchor=\"middle\">leaving</text></g></svg>\n<figcaption>+4.0 mV from 0 to 2 s, zero from 2 s to 6 s, −4.0 mV from 6 s to 8 s.</figcaption>\n</figure>\n\n<mark>Inside a uniform field the flux is constant, so there is no emf although the loop is moving.</mark>\n\n:::tip Your answer must contain\n- Blv with one side only\n- F = IlB, against the motion\n- the times 2 s, 6 s and 8 s on the graph\n- opposite signs for entering and leaving\n:::\n\n**Marks are lost for:** an emf drawn while the loop is fully inside; no times on the graph.",
+    "scheme": [
+      {
+        "step": "$\\varepsilon=Blv=\\boxed{4.0\\times10^{-3}\\text{ V}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$I=\\varepsilon/R=\\boxed{0.020\\text{ A}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$F=IlB=\\boxed{1.6\\times10^{-3}\\text{ N}}$.",
+        "marks": 1
+      },
+      {
+        "step": "Graph: equal steps of opposite sign, zero in between.",
+        "marks": 0.5
+      },
+      {
+        "step": "Times 2 s, 6 s and 8 s marked.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Loop in a field"
+  },
+  {
+    "id": "phy-06-q27",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A small circular coil of 50 turns and radius 1.0 cm lies at the centre of a large circular coil of 100 turns and radius 20 cm, in the same plane. (a) Derive an expression for their mutual inductance and find its value. (b) The current in the **small** coil changes at 40 A s⁻¹. Find the emf induced in the large coil.",
+    "hint": "Send the current through the large coil to find M. Then use M₁₂ = M₂₁ in (b).",
+    "model_answer": "*How much to write: a small sketch and about 9 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 364 212\" role=\"img\" aria-label=\"A small circular coil at the centre of a large one, face on, with the field of the large coil into the page\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"110\" r=\"92\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"110\" r=\"20\" class=\"u\" stroke-width=\"3\"/><path d=\"M116.5,106.5L123.5,113.5M116.5,113.5L123.5,106.5M106.5,99.5L113.5,106.5M106.5,106.5L113.5,99.5M126.5,99.5L133.5,106.5M126.5,106.5L133.5,99.5M106.5,113.5L113.5,120.5M106.5,120.5L113.5,113.5M126.5,113.5L133.5,120.5M126.5,120.5L133.5,113.5M169.1,125.7L176.1,132.7M169.1,132.7L176.1,125.7M140.2,157.3L147.2,164.3M140.2,164.3L147.2,157.3M97.3,159.1L104.3,166.1M97.3,166.1L104.3,159.1M65.7,130.2L72.7,137.2M65.7,137.2L72.7,130.2M63.9,87.3L70.9,94.3M63.9,94.3L70.9,87.3M92.8,55.7L99.8,62.7M92.8,62.7L99.8,55.7M135.7,53.9L142.7,60.9M135.7,60.9L142.7,53.9M167.3,82.8L174.3,89.8M167.3,89.8L174.3,82.8\" class=\"u\" stroke-width=\"1\"/><path d=\"M118,18l-0,0\"/><path d=\"M128,18L115,12.5V23.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M145,97L232,64M209,130L236,136\" stroke-width=\"1\"/><path d=\"M120,110L178.9,169.9\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M184.5,175.6L176.3,172.4L181.5,167.4Z\" stroke=\"none\" fill=\"#E0B400\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"238\" y=\"60\" text-anchor=\"start\">small coil: N₁, r₁</text><text x=\"238\" y=\"78\" text-anchor=\"start\">emf ε₁</text><text x=\"238\" y=\"140\" text-anchor=\"start\">large coil: N₂, r₂</text><text x=\"238\" y=\"158\" text-anchor=\"start\">current I₂</text><text x=\"142\" y=\"150\" text-anchor=\"end\" font-weight=\"bold\">r₂</text></g></svg>\n<figcaption>The field of the large coil is almost uniform over the small one.</figcaption>\n</figure>\n\n**(a)** Let a current $I_2$ flow in the <u>large</u> coil. The field at its centre is\n\n$$B_2=\\frac{\\mu_0N_2I_2}{2r_2}$$\n\nSince $r_1\\ll r_2$, $B_2$ is <u>uniform</u> over the small coil. Its flux linkage is\n\n$$N_1\\Phi_1=N_1\\,\\pi r_1^2\\,B_2$$\n\n$$\\boxed{M=\\frac{\\mu_0\\pi r_1^2N_1N_2}{2r_2}}$$\n\n**Given:** $N_1=50$, $r_1=0.010$ m, $N_2=100$, $r_2=0.20$ m\n\n$$M=\\frac{4\\pi\\times10^{-7}\\times\\pi\\times10^{-4}\\times5000}{2\\times0.20}$$\n\n$$\\boxed{M=4.9\\times10^{-6}\\ \\text{H}}$$\n\n**(b)** <mark>$M_{12}=M_{21}$, so the same $M$ works with the current in the small coil:</mark>\n\n$$\\varepsilon=M\\frac{dI}{dt}=4.9\\times10^{-6}\\times40$$\n\n$$\\boxed{\\varepsilon=2.0\\times10^{-4}\\ \\text{V}}$$\n\n:::tip Your answer must contain\n- the field at the centre of the large coil\n- the area of the small coil\n- why the field may be taken as uniform\n- $M_{12}=M_{21}$ in (b)\n:::\n\n**Marks are lost for:** using the area of the large coil; leaving out one of the turn numbers.",
+    "scheme": [
+      {
+        "step": "$B_2=\\mu_0N_2I_2/2r_2$ at the centre.",
+        "marks": 0.5
+      },
+      {
+        "step": "$N_1\\Phi_1=N_1\\pi r_1^2B_2$, field uniform as $r_1\\ll r_2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$M=\\mu_0\\pi r_1^2N_1N_2/2r_2$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{4.9\\times10^{-6}\\text{ H}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$M_{12}=M_{21}$, $\\varepsilon=M\\,dI/dt$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\boxed{2.0\\times10^{-4}\\text{ V}}$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Mutual inductance"
+  },
+  {
+    "id": "phy-06-q28",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Starting from $U=\\frac12LI^2$, show that the magnetic energy stored per unit volume in a long solenoid is $B^2/2\\mu_0$. (b) A solenoid of 1000 turns, length 0.50 m and cross-section $2.0\\times10^{-3}$ m² carries 3.0 A. Find $B$ inside it and the energy stored. (c) Write the matching expression for an electric field.",
+    "hint": "Write L and I in terms of n and B, then divide by the volume Al.",
+    "model_answer": "*How much to write: about 11 lines · 6 minutes*\n\n**(a)** For a long solenoid\n\n$$L=\\mu_0n^2Al,\\qquad B=\\mu_0nI$$\n\nSo $I=\\dfrac{B}{\\mu_0n}$. Put both in $U=\\tfrac12LI^2$:\n\n$$U=\\tfrac12\\,\\mu_0n^2Al\\left(\\frac{B}{\\mu_0n}\\right)^2$$\n\n$$U=\\frac{B^2}{2\\mu_0}\\,Al$$\n\n$Al$ is the <u>volume</u> filled by the field, so\n\n$$\\boxed{u_B=\\frac{U}{Al}=\\frac{B^2}{2\\mu_0}}$$\n\n**(b)** **Given:** $n=1000/0.50=2000$ m⁻¹, $I=3.0$ A, $Al=1.0\\times10^{-3}$ m³\n\n$$B=\\mu_0nI=4\\pi\\times10^{-7}\\times2000\\times3.0$$\n\n$$\\boxed{B=7.5\\times10^{-3}\\ \\text{T}}$$\n\n$$U=\\frac{(7.54\\times10^{-3})^2}{8\\pi\\times10^{-7}}\\times1.0\\times10^{-3}$$\n\n$$\\boxed{U=2.3\\times10^{-2}\\ \\text{J}}$$\n\n**(c)** $u_E=\\tfrac12\\varepsilon_0E^2$. <mark>Both energies go as the square of the field.</mark>\n\n:::tip Your answer must contain\n- L and B of a solenoid\n- the volume Al named\n- n in turns per metre\n- $\\tfrac12\\varepsilon_0E^2$ in (c)\n:::\n\n**Marks are lost for:** using N in place of n; forgetting to square B.",
+    "scheme": [
+      {
+        "step": "$L=\\mu_0n^2Al$ and $I=B/\\mu_0n$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U=\\dfrac{B^2}{2\\mu_0}Al$, so $u_B=\\dfrac{B^2}{2\\mu_0}$.",
+        "marks": 1
+      },
+      {
+        "step": "$B=\\boxed{7.5\\times10^{-3}\\text{ T}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$U=\\boxed{2.3\\times10^{-2}\\text{ J}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$u_E=\\tfrac12\\varepsilon_0E^2$.",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Magnetic energy"
+  },
+  {
+    "id": "phy-06-q29",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**The torch without a battery.** In a shake torch a strong magnet slides to and fro inside a plastic tube. A coil of 400 turns is wound round the middle of the tube. Each time the torch is shaken, the magnet passes through the coil. The current from the coil goes through diodes to a capacitor, and the capacitor lights a small LED. As the magnet moves in, the flux through each turn rises from zero to $2.5\\times10^{-4}$ Wb in 0.050 s.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The torch lies still with the magnet at rest inside the coil. There is no emf because",
+        "marks": 1,
+        "options": [
+          "the coil has too few turns",
+          "the flux through the coil is zero",
+          "the flux through the coil is not changing",
+          "the diodes block it"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** The flux is large but constant. An emf needs a changing flux."
+      },
+      {
+        "id": "ii",
+        "stem": "The average emf while the magnet moves into the coil is",
+        "marks": 1,
+        "options": [
+          "0.5 V",
+          "2.0 V",
+          "5.0 V",
+          "20 V"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $\\varepsilon=N\\dfrac{\\Delta\\Phi}{\\Delta t}=\\dfrac{400\\times2.5\\times10^{-4}}{0.050}=2.0$ V."
+      },
+      {
+        "id": "iii",
+        "stem": "The current must pass through diodes before it reaches the capacitor because the emf",
+        "marks": 1,
+        "options": [
+          "is too large for the capacitor",
+          "changes sign as the magnet enters and leaves",
+          "is the same in both directions",
+          "is zero while the magnet moves"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** The flux grows as the magnet enters and falls as it leaves, so the emf reverses. The diodes let charge flow only one way."
+      },
+      {
+        "id": "iv",
+        "stem": "With the lamp circuit joined, the torch is a little harder to shake than with the circuit open. The reason is that",
+        "marks": 1,
+        "options": [
+          "the magnet becomes heavier",
+          "an emf is induced only when the circuit is closed",
+          "the induced current opposes the motion of the magnet",
+          "the coil becomes a permanent magnet"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** Now a current flows. By Lenz’s law it opposes the motion, and the extra work becomes electrical energy."
+      }
+    ],
+    "hint": "Ask at each stage: is the flux changing, and is there a complete circuit?",
+    "model_answer": "*How much to write: 4 short answers · 5 minutes*\n\n**(i) (C)** The flux through the coil is large but <u>constant</u>. An emf needs a changing flux.\n\n**(ii) (B)** **Given:** $N=400$, $\\Delta\\Phi=2.5\\times10^{-4}$ Wb, $\\Delta t=0.050$ s\n\n$$\\varepsilon=N\\frac{\\Delta\\Phi}{\\Delta t}=\\frac{400\\times2.5\\times10^{-4}}{0.050}$$\n\n$$\\boxed{\\varepsilon=2.0\\ \\text{V}}$$\n\n**(iii) (B)** The flux grows as the magnet enters and falls as it leaves, so the emf <u>changes sign</u>. The diodes let the charge go only one way into the capacitor.\n\n**(iv) (C)** With the circuit complete, an induced <u>current</u> flows. <mark>By Lenz's law it opposes the motion of the magnet, and the extra work you do is the energy stored.</mark>\n\n:::tip Your answer must contain\n- \"changing flux\" in (i)\n- the factor N in (ii)\n- a change of sign in (iii)\n- Lenz’s law and energy in (iv)\n:::\n\n**Marks are lost for:** writing \"no flux\" in (i); forgetting that an open circuit has an emf but no current.",
+    "topic": "Faraday law"
+  },
+  {
+    "id": "phy-06-q30",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) A straight rod of length $l$ moves with velocity $\\vec v$ at right angles to its length and to a uniform field $\\vec B$. Using the force on a free charge in the rod, derive the emf between its ends. Which end is at the higher potential? [2]<br>(b) The rod, 0.50 m long, slides at a steady 3.0 m s⁻¹ on smooth rails joined by a resistor, in a field of 0.80 T. The total resistance is 0.60 Ω. Find the emf, the current, the force needed, and show that the power supplied equals the heat produced per second. [2]<br>(c) The force is now removed. Describe the motion of the rod after this, and say where its energy goes. [1]",
+    "hint": "In (a) find the work done on a charge q over the length l. In (c) the backward force depends on the speed.",
+    "model_answer": "*How much to write: about one page with a sketch · 9 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 196\" role=\"img\" aria-label=\"A rod moving to the right in a field into the page: positive charge gathers at the top, so the rod acts like a cell\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16.5,26.5L23.5,33.5M16.5,33.5L23.5,26.5M16.5,58.5L23.5,65.5M16.5,65.5L23.5,58.5M16.5,90.5L23.5,97.5M16.5,97.5L23.5,90.5M16.5,122.5L23.5,129.5M16.5,129.5L23.5,122.5M16.5,154.5L23.5,161.5M16.5,161.5L23.5,154.5M50.5,26.5L57.5,33.5M50.5,33.5L57.5,26.5M50.5,58.5L57.5,65.5M50.5,65.5L57.5,58.5M50.5,154.5L57.5,161.5M50.5,161.5L57.5,154.5M118.5,26.5L125.5,33.5M118.5,33.5L125.5,26.5M118.5,122.5L125.5,129.5M118.5,129.5L125.5,122.5M152.5,26.5L159.5,33.5M152.5,33.5L159.5,26.5M152.5,58.5L159.5,65.5M152.5,65.5L159.5,58.5M152.5,90.5L159.5,97.5M152.5,97.5L159.5,90.5M152.5,122.5L159.5,129.5M152.5,129.5L159.5,122.5\" class=\"u\" stroke-width=\"1\"/><rect x=\"78\" y=\"22\" width=\"20\" height=\"142\" rx=\"4\" stroke-width=\"2\"/><circle cx=\"88\" cy=\"92\" r=\"7\" class=\"uf\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M110,92L110,66\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M110,58L113.6,66L106.4,66Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M66,92L66,118\" class=\"u\" stroke-width=\"2.6\"/><path d=\"M66,126L62.4,118L69.6,118Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M122,148L156,148\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M164,148L156,151.6L156,144.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M262,84V34H322V76M322,110V152H262V94\"/><path d=\"M248,84H276\"/><path d=\"M255,94H269\" stroke-width=\"3.4\"/><rect x=\"314\" y=\"76\" width=\"16\" height=\"34\"/><path d=\"M280,34L292,34\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M300,34L292,37.6L292,30.4Z\" stroke=\"none\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"88\" y=\"38\" text-anchor=\"middle\" font-weight=\"bold\">+</text><text x=\"88\" y=\"52\" text-anchor=\"middle\" font-weight=\"bold\">+</text><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-weight=\"bold\">+</text><text x=\"88\" y=\"132\" text-anchor=\"middle\" font-weight=\"bold\">−</text><text x=\"88\" y=\"145\" text-anchor=\"middle\" font-weight=\"bold\">−</text><text x=\"88\" y=\"158\" text-anchor=\"middle\" font-weight=\"bold\">−</text><text x=\"116\" y=\"74\" text-anchor=\"start\" font-weight=\"bold\">qvB</text><text x=\"60\" y=\"114\" text-anchor=\"end\" font-weight=\"bold\">qE</text><text x=\"168\" y=\"152\" text-anchor=\"start\" font-weight=\"bold\">v</text><text x=\"88\" y=\"186\" text-anchor=\"middle\">moving rod</text><text x=\"238\" y=\"88\" text-anchor=\"end\" font-weight=\"bold\">+</text><text x=\"238\" y=\"104\" text-anchor=\"end\" font-weight=\"bold\">−</text><text x=\"306\" y=\"98\" text-anchor=\"end\">R</text><text x=\"292\" y=\"26\" text-anchor=\"middle\">I</text><text x=\"290\" y=\"186\" text-anchor=\"middle\">same as a cell</text><text x=\"208\" y=\"98\" text-anchor=\"middle\" font-size=\"22\">=</text></g></svg>\n<figcaption>The moving rod acts as a cell of emf Blv.</figcaption>\n</figure>\n\n**(a)** A free charge $q$ moves with the rod at $\\vec v$. The magnetic force on it is\n\n$$\\vec F=q\\,\\vec v\\times\\vec B,\\qquad F=qvB$$\n\ndirected <u>along the rod</u>. The work done in taking $q$ from one end to the other is\n\n$$W=qvB\\,l$$\n\nEmf is <u>work done per unit charge</u>:\n\n$$\\boxed{\\varepsilon=\\frac Wq=Blv}$$\n\nThe end <u>towards which $\\vec v\\times\\vec B$ points</u> gets the positive charge: it is at the higher potential.\n\n**(b)** **Given:** $l=0.50$ m, $v=3.0$ m s⁻¹, $B=0.80$ T, $R=0.60$ Ω\n\n$$\\varepsilon=Blv=0.80\\times0.50\\times3.0=\\boxed{1.2\\ \\text{V}}$$\n\n$$I=\\frac{\\varepsilon}{R}=\\frac{1.2}{0.60}=\\boxed{2.0\\ \\text{A}}$$\n\n$$F=IlB=2.0\\times0.50\\times0.80$$\n\n$$\\boxed{F=0.80\\ \\text{N}}$$\n\nPower supplied: $Fv=0.80\\times3.0=2.4$ W\n\nHeat per second: $I^2R=(2.0)^2\\times0.60=2.4$ W. <u>They are equal.</u>\n\n**(c)** Only the backward force $\\dfrac{B^2l^2v}{R}$ is left. <mark>The rod slows down, and the force gets smaller as the speed falls, so it slows ever more gently until it stops.</mark> All its kinetic energy becomes heat in the resistance.\n\n:::tip Your answer must contain\n- the force qvB along the rod\n- emf as work per unit charge\n- all four values in (b) with units\n- a force that falls with speed in (c)\n:::\n\n**Marks are lost for:** starting (a) from flux when the force is asked; saying in (c) that the rod keeps a steady speed.",
+    "scheme": [
+      {
+        "step": "Force $qvB$ on a free charge, along the rod.",
+        "marks": 0.5
+      },
+      {
+        "step": "$W=qvBl$, so $\\boxed{\\varepsilon=Blv}$.",
+        "marks": 1
+      },
+      {
+        "step": "Higher potential at the end towards which $\\vec v\\times\\vec B$ points.",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\varepsilon=\\boxed{1.2\\text{ V}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$I=\\boxed{2.0\\text{ A}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$F=IlB=\\boxed{0.80\\text{ N}}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "$Fv=I^2R=2.4$ W.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Slows down more and more gently and stops; kinetic energy becomes heat.",
+        "marks": 1
+      }
+    ],
     "topic": "Motional emf"
   }
 ]

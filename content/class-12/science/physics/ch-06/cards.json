@@ -111,5 +111,61 @@
     "back": "\"Lenz = ladne wala\": the induced current always fights the change in flux. N comes in → near face N; N goes away → near face S.",
     "svg": "ref: notes#ch06-lenz",
     "stars": 3
+  },
+  {
+    "id": "loop-crossing",
+    "kind": "figure",
+    "title": "A loop crosses a field",
+    "svg": "ref: notes#ch06-loop",
+    "back": "An emf only while the edge of the field cuts the loop: one way entering, the other leaving, none inside.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "graph"
+    ]
+  },
+  {
+    "id": "flux-to-emf",
+    "kind": "figure",
+    "title": "From the flux graph to the emf graph",
+    "svg": "ref: notes#ch06-flux-graph",
+    "back": "The emf is minus the slope. Flat flux gives zero; steeper gives more.",
+    "stars": 2,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "falling-magnet",
+    "kind": "figure",
+    "title": "A magnet falling through a ring",
+    "svg": "ref: notes#ch06-falling",
+    "back": "The ring pushes up as the magnet comes and pulls up as it leaves, so a < g both times.",
+    "stars": 3,
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "turning-rod",
+    "kind": "figure",
+    "title": "A rod turning about one end",
+    "svg": "ref: notes#ch06-turning-rod",
+    "back": "ε = ½Bωl², because the average speed along the rod is ½ωl. Use ω = 2πν.",
+    "stars": 2,
+    "tags": [
+      "derivation"
+    ]
+  },
+  {
+    "id": "energy-density",
+    "kind": "formula",
+    "title": "Magnetic energy density",
+    "tex": "u_B=\\dfrac{B^2}{2\\mu_0}",
+    "legend": [
+      "B = field in tesla"
+    ],
+    "back": "Its twin in an electric field is ½ε₀E². Both go as the square of the field.",
+    "stars": 2
   }
 ]

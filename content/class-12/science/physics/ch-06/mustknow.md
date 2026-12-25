@@ -9,7 +9,8 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 3. ★★ `Dv` `N` Motional emf $Blv$ (flux method or Lorentz force); current, force, power. [2–3]
 4. ★★ `N` Induced emf from a changing $B$, area or angle; charge through a coil. [2–3]
 5. ★★ `Dv` Energy stored in an inductor $\tfrac12LI^2$. [2]
-6. ★ `MCQ` Magnet falling through a coil: acceleration less than g; direction of current. [1]
+6. ★★★ `R` Magnet falling through a ring: acceleration less than g; direction of current. [1–2]
+7. ★★ `Dv` `N` Rod turning about one end: $\tfrac12B\omega l^2$. [2–3]
 
 ## Must-know lines and definitions
 
@@ -19,6 +20,8 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Lenz's law:** induced current opposes the change in flux that produces it.
 - **Lenz's law and energy:** it is a consequence of conservation of energy.
 - **Motional emf:** emf $Blv$ across a conductor moving through a magnetic field.
+- **Positive end of a moving rod:** the end towards which $\vec v\times\vec B$ points.
+- **Emf in a coil at rest:** a changing magnetic field makes an electric field.
 - **Self-induction of a coil:** emf induced in a coil by a change in its own current.
 - **Coefficient of self-inductance:** flux linkage per unit current, $L=N\Phi/I$.
 - **SI unit of inductance:** inductance in which 1 A s⁻¹ change of current induces 1 V.
@@ -36,6 +39,10 @@ $\varepsilon=-N\dfrac{d\Phi_B}{dt}$; $\Phi_B=BA\cos\theta$.
 $\varepsilon=Blv$; $I=Blv/R$; force needed $F=B^2l^2v/R$.
 :::
 
+:::formula Rod turning about one end
+$\varepsilon=\tfrac12B\omega l^2$, with $\omega=2\pi\nu$.
+:::
+
 :::formula Self-induced emf
 $N\Phi=LI$; $\varepsilon=-L\dfrac{dI}{dt}$.
 :::
@@ -50,6 +57,10 @@ $M=\mu_0n_1n_2\pi r_1^2l$; $\varepsilon_2=-M\,dI_1/dt$.
 
 :::formula Energy stored in an inductor
 $U=\dfrac12LI^2$.
+:::
+
+:::formula Magnetic energy density
+$u_B=\dfrac{B^2}{2\mu_0}$ (electric twin: $\tfrac12\varepsilon_0E^2$).
 :::
 
 :::formula Charge through a coil
@@ -79,6 +90,10 @@ If induced current aided the change, the magnet would accelerate with no work in
 - **Steady current in a nearby coil:** no induced emf.
 - **Loop moving in a uniform field, flux constant:** no emf.
 - **Magnet dropped through a coil:** falls with acceleration less than g.
+- **Ring with a cut:** an emf but no current, so no force.
+- **Loop entering a field (into the page):** anticlockwise current; leaving, clockwise.
+- **Coil turned through 180°:** change of flux is $2BA$, not zero.
+- **Wheel with many spokes:** same emf as one spoke (parallel).
 - **N pole approaching a coil:** near face of coil becomes N.
 - **Doubling turns of a solenoid (same length):** L becomes four times.
 - **Soft-iron core in a coil:** increases L (and M) by $\mu_r$.
@@ -102,6 +117,14 @@ Use the inner solenoid's cross-section $\pi r_1^2$ in $M=\mu_0n_1n_2\pi r_1^2l$.
 
 :::tip Angle in flux
 $\theta$ is between $\vec B$ and the normal to the coil; a coil "in the plane of the field" has zero flux.
+:::
+
+:::tip Largest flux, zero emf
+The emf follows the slope of the flux graph, not its height. Flat graph: no emf.
+:::
+
+:::tip Revolutions are not radians
+In $\tfrac12B\omega l^2$ first change revolutions per second to $\omega=2\pi\nu$.
 :::
 
 :::tip Eddy currents are out

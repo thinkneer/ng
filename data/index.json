@@ -9785,36 +9785,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 6 is usually 4–6 of them (estimate)",
-                      "summary": "Flux · Faraday's and Lenz's laws · motional emf · self and mutual inductance · energy in an inductor",
-                      "questions": 15,
+                      "summary": "Faraday's experiments · flux · Faraday's and Lenz's laws · flux graphs · induced charge · loops crossing a field · falling magnet · motional emf · turning rod · self and mutual inductance · energy in the field · AC generator",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 2,
-                        "vsa2": 3,
-                        "sa3": 4,
-                        "la5": 2
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "numerical": 5,
-                        "video": 4,
-                        "figure": 2,
+                        "figure": 14,
+                        "fill": 4,
+                        "numerical": 11,
+                        "video": 6,
+                        "explain": 2,
+                        "graph": 3,
                         "steps": 1,
                         "mnemonic": 2,
                         "draw": 2,
-                        "fill": 1,
-                        "graph": 1,
                         "derive": 2,
                         "compare": 1
                       },
-                      "words": 2649,
-                      "read_minutes": 9,
+                      "words": 4776,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph106",
@@ -9832,31 +9838,67 @@
                         "sections": [
                           {
                             "at": "6.2 THE EXPERIMENTS OF",
-                            "notes": "Faraday's experiments and Faraday's law"
+                            "notes": "Three experiments, one pattern"
                           },
                           {
                             "at": "6.3 MAGNETIC FLUX",
                             "notes": "Magnetic flux"
                           },
                           {
+                            "at": "6.4 FARADAY’S LAW OF",
+                            "notes": "Faraday's law of induction"
+                          },
+                          {
+                            "at": "Example 6.3",
+                            "notes": "Flipping a coil, and the charge that flows"
+                          },
+                          {
                             "at": "6.5 LENZ’S LAW AND",
                             "notes": "Lenz's law and energy"
+                          },
+                          {
+                            "at": "Example 6.4",
+                            "notes": "Which way round? Practice with loops"
+                          },
+                          {
+                            "at": "Example 6.5",
+                            "notes": "A loop crosses a field"
                           },
                           {
                             "at": "6.6 MOTIONAL ELECTROMOTIVE FORCE",
                             "notes": "Motional emf"
                           },
                           {
+                            "at": "It is also possible to",
+                            "notes": "Why the charges move"
+                          },
+                          {
+                            "at": "Example 6.6",
+                            "notes": "A rod that turns about one end"
+                          },
+                          {
                             "at": "6.7.1 Mutual inductance",
                             "notes": "Mutual inductance"
                           },
                           {
+                            "at": "Example 6.8",
+                            "notes": "The easy way round: a small coil in a big one"
+                          },
+                          {
                             "at": "6.7.2 Self-inductance",
                             "notes": "Self-inductance"
+                          },
+                          {
+                            "at": "Example 6.9",
+                            "notes": "Energy in a magnetic field"
+                          },
+                          {
+                            "at": "6.8 AC GENERATOR",
+                            "notes": "Turning a coil: the AC generator"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 3
                     },
                     {
