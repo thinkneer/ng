@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 physics ch-12 · 2026-12-25 21:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -290,7 +289,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] physics ch-09 · 25 Dec 2026
 - [x] physics ch-10 · 25 Dec 2026
 - [x] physics ch-11 · 25 Dec 2026
-- [ ] physics ch-12
+- [x] physics ch-12 · 26 Dec 2026
 - [ ] physics ch-13
 - [ ] physics ch-14
 - [ ] chemistry ch-01
@@ -495,3 +494,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-25 15:36 UTC · Class 12 · physics ch-09 Ray Optics and Optical Instruments, detailed pass · 7 → 16 sections with NCERT map lines, 13 new pinned figures, 2 living graphs, 2 more derivation sheets, questions 18 → 36, deck 13 → 15, 5 videos (+2), 14 new dictionary words, 2 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-10
 - 2026-12-25 18:00 UTC · Class 12 · physics ch-10 Wave Optics, detailed pass · 5 → 16 sections with NCERT map lines, 13 new pinned figures, 1 living graph, first Sheets page (law of reflection, cos² rule, fringe width, *The bright spot that should not be there*), questions 15 → 34, deck 10 → 15, 7 videos (+4), 4 new dictionary words, 3 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-11
 - 2026-12-25 19:32 UTC · Class 12 · physics ch-11 Dual Nature of Radiation and Matter, detailed pass · 5 → 15 sections with NCERT map lines, 12 new pinned figures, first Sheets page (electron wavelength, h from two colours, *How far away can you see a candle?*), questions 14 → 31, deck 9 → 15, 7 videos (+4), 5 new dictionary words, 3 timeline events, recipe 14 sections linked (no layout map); X: not searched · next: physics ch-12
+- 2026-12-25 21:32 UTC · Class 12 · physics ch-12 Atoms, detailed pass · 5 → 16 sections with NCERT map lines, 10 new pinned figures, 2 living graphs, first Sheets page (Bohr's atom, closest approach, *How long would Rutherford's atom live?*), questions 14 → 33, deck 8 → 15, 7 videos (+4), 5 new dictionary words, 2 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-13

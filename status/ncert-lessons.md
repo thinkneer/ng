@@ -225,6 +225,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026, Class 12 Physics ch-12:** one picture used in every section (a ladder: which rung, how big a jump) turns a chapter of formulas into one method.
+- Draw levels and orbits **to scale** once: the first step being three quarters of the climb explains Lyman = ultraviolet without a formula.
+- Put two rules that look alike in one figure (a photon is all or nothing, an electron keeps the change).
+- The original data are often free facts: the 1913 scattering counts on a power-of-ten scale beat a sketched curve.
+- Check repeated "textbook" numbers by calculation: the collapse time was wrong by a thousand times in our old notes.
+- Inline maths with several "=" or "∝" drops to its own line in the reader: use plain text in **In one breath** lines.
 - **25 Dec 2026, Class 12 Physics ch-11:** two questions asked separately, *how many?* and *how energetic?*, sort every intensity and frequency question. Look for the pair of questions a chapter keeps mixing up.
 - Draw an abstract quantity as something to climb: the stopping potential as a hill, the work function as the wall of a well. Definitions then follow from the picture.
 - An exercise with no section in the book (X-ray limit) fits best as the chapter's idea run backwards.

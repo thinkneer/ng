@@ -18,12 +18,17 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Impact parameter:** perpendicular distance of the α particle's initial path from the nucleus.
 - **Distance of closest approach:** separation at which a head-on α particle momentarily stops.
 - **Rutherford model failure:** orbiting electron should radiate, spiral in and give a continuous spectrum.
+- **Thomson's atom:** positive charge spread through the whole ball, electrons sitting inside.
+- **Emission line spectrum:** bright lines from a thin gas made to glow.
+- **Absorption line spectrum:** dark lines at the wavelengths the gas can emit.
 - **Bohr's first postulate:** electrons revolve in certain stationary orbits without radiating.
 - **Bohr's second postulate:** angular momentum $mvr=nh/2\pi$.
 - **Bohr's third postulate:** photon emitted on a jump, $h\nu=E_i-E_f$.
 - **Ground state:** lowest energy state, n = 1.
 - **Ionisation energy of hydrogen:** 13.6 eV.
 - **First excitation energy of hydrogen:** 10.2 eV (n = 1 to 2).
+- **Second excited state:** n = 3, at −1.51 eV.
+- **Limits of Bohr's model:** one-electron atoms only; cannot explain the brightness of lines.
 - **De Broglie and Bohr:** stable orbit holds a whole number of wavelengths, $2\pi r=n\lambda$.
 
 ## Key formulas
@@ -46,6 +51,14 @@ $E_n=-\dfrac{me^4}{8\varepsilon_0^2n^2h^2}=-\dfrac{13.6}{n^2}$ eV; $K=-E$, $U=2E
 
 :::formula Rydberg formula
 $\dfrac1\lambda=R\left(\dfrac1{n_f^2}-\dfrac1{n_i^2}\right)$, $R=1.097\times10^7$ m⁻¹.
+:::
+
+:::formula Period of the nth orbit
+$T_n=\dfrac{2\pi r_n}{v_n}\propto n^3$; $T_1=1.5\times10^{-16}$ s.
+:::
+
+:::formula Number of spectral lines
+$\dfrac{n(n-1)}{2}$, when many atoms fall from level $n$.
 :::
 
 ## Answer skeletons
@@ -74,6 +87,10 @@ Set-up: α source, gold foil, ZnS screen [½] → three observations (most throu
 - **Series limit:** $n_i=\infty$, shortest wavelength.
 - **Head-on α particle:** deflection 180°, impact parameter zero.
 - **Bohr model valid for:** hydrogen and one-electron ions only.
+- **Ratio K : U : E in an orbit:** 1 : −2 : −1.
+- **Period and n:** $T\propto n^3$.
+- **Waves in the nth orbit:** exactly $n$ de Broglie wavelengths.
+- **Alpha particle on hydrogen:** never bounces back; a proton is four times lighter.
 
 ## Mark-losing traps
 
@@ -91,4 +108,12 @@ In $1/\lambda=R(1/n_f^2-1/n_i^2)$ the lower level is $n_f$; swapping gives a neg
 
 :::tip Thomson cannot bounce
 Only a concentrated nucleus can turn an α particle back; say this explicitly in the conclusion.
+:::
+
+:::tip Half the speed or half the energy
+Half the kinetic energy doubles $r_0$; half the speed makes it four times.
+:::
+
+:::tip Photon against electron
+A photon must match a gap exactly; an electron can give part of its energy.
 :::
