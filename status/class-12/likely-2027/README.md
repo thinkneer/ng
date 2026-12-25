@@ -28,8 +28,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] physics ch-08 Electromagnetic Waves
 - [x] physics ch-09 Ray Optics and Optical Instruments
 - [x] physics ch-10 Wave Optics
-- [ ] physics ch-11 Dual Nature of Radiation and Matter
-- [ ] physics ch-12 Atoms
+- [x] physics ch-11 Dual Nature of Radiation and Matter
+- [x] physics ch-12 Atoms
 - [ ] physics ch-13 Nuclei
 - [ ] physics ch-14 Semiconductor Electronics
 
