@@ -9527,36 +9527,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 4 is usually 5–7 of them (estimate)",
-                      "summary": "Lorentz force · motion in a magnetic field · Biot–Savart · circular loop · Ampère's law · solenoid · force between currents · torque on a loop · galvanometer",
-                      "questions": 14,
+                      "summary": "Lorentz force · circles and helices · force on a wire · Biot–Savart · loops and arcs · Ampère's law, thick wires, solenoid · parallel currents · torque · the loop as a magnet · galvanometer, ammeter, voltmeter",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 2,
-                        "sa3": 4,
-                        "la5": 3
+                        "mcq": 7,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 5,
+                        "sa3": 9,
+                        "la5": 5
                       },
                       "diagrams": [],
                       "blocks": {
+                        "figure": 15,
                         "mnemonic": 3,
-                        "numerical": 8,
-                        "figure": 4,
-                        "fill": 1,
-                        "graph": 2,
-                        "derive": 2,
+                        "numerical": 12,
+                        "fill": 3,
+                        "video": 6,
+                        "compare": 2,
+                        "graph": 3,
+                        "derive": 3,
                         "draw": 2,
-                        "video": 3,
-                        "steps": 1,
-                        "compare": 1
+                        "explain": 2,
+                        "steps": 1
                       },
-                      "words": 3114,
-                      "read_minutes": 11,
+                      "words": 5080,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 5,
                       "book": {
                         "file": "leph104",
@@ -9585,6 +9591,10 @@
                             "notes": "Motion of a charge in a uniform magnetic field"
                           },
                           {
+                            "at": "If there is a component",
+                            "notes": "Helical paths and comparing particles"
+                          },
+                          {
                             "at": "4.4 MA G N E",
                             "notes": "The Biot–Savart law"
                           },
@@ -9593,8 +9603,20 @@
                             "notes": "Field on the axis of a circular loop"
                           },
                           {
+                            "at": "Example 4.5",
+                            "notes": "Arcs and bent wires"
+                          },
+                          {
                             "at": "4.6 AMPERE’S CIRCUITAL LAW",
                             "notes": "Ampère's circuital law and a long straight wire"
+                          },
+                          {
+                            "at": "Example 4.7",
+                            "notes": "Inside a thick wire"
+                          },
+                          {
+                            "at": "4.7 THE SOLENOID",
+                            "notes": "The solenoid"
                           },
                           {
                             "at": "4.8 FORCE BETWEEN TWO",
@@ -9605,12 +9627,20 @@
                             "notes": "Torque on a current loop: the magnetic dipole"
                           },
                           {
+                            "at": "4.9.2 Circular current loop",
+                            "notes": "The current loop as a small magnet"
+                          },
+                          {
                             "at": "4.10 THE MOVING COIL",
                             "notes": "The moving coil galvanometer"
+                          },
+                          {
+                            "at": "Example 4.12",
+                            "notes": "Does the meter change the reading?"
                           }
                         ]
                       },
-                      "cards": 12,
+                      "cards": 15,
                       "mnemonics": 3
                     },
                     {

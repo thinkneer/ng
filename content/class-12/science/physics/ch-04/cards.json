@@ -130,5 +130,40 @@
     ],
     "back": "Ammeter: small shunt in parallel. Voltmeter: big resistance in series.",
     "stars": 3
+  },
+  {
+    "id": "ch04-helix",
+    "kind": "figure",
+    "title": "A helix along the field",
+    "svg": "ref: notes#ch04-helix",
+    "back": "v sin θ goes round, v cos θ goes along B. Pitch p = 2πmv cos θ/qB.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch04-thick",
+    "kind": "figure",
+    "title": "Field inside and outside a wire",
+    "svg": "ref: notes#ch04-thick",
+    "back": "Inside B ∝ r, outside B ∝ 1/r. Largest at the surface: μ₀I/2πa.",
+    "stars": 2,
+    "tags": [
+      "graph",
+      "3-mark"
+    ]
+  },
+  {
+    "id": "ch04-torque",
+    "kind": "figure",
+    "title": "Why a current loop turns",
+    "svg": "ref: notes#ch04-torque",
+    "back": "Two equal, opposite forces IbB, a sin θ apart: τ = NIAB sin θ, with θ from the normal.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "3-mark"
+    ]
   }
 ]

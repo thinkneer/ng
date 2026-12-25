@@ -8,8 +8,8 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 2. ★★★ `Dv` `N` Force between two parallel currents; define the ampere. [2–3]
 3. ★★★ `Dv` Moving coil galvanometer: principle, radial field, current/voltage sensitivity; convert to ammeter/voltmeter. [3–5]
 4. ★★ `N` Charge in a uniform field: radius, period, kinetic energy; velocity selector $v=E/B$. [2–3]
-5. ★★ `Dv` Ampère's law: field of a long straight wire; solenoid (qualitative). [2–3]
-6. ★★ `Dv` Torque on a current loop; magnetic moment of a loop or a revolving electron. [2–3]
+5. ★★ `Dv` Ampère's law: field of a long straight wire, inside and outside; solenoid (qualitative). [2–3]
+6. ★★ `Dv` Torque on a current loop; magnetic moment of a loop; same wire as square and circle. [2–3]
 
 ## Must-know lines and definitions
 
@@ -23,6 +23,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Magnetic dipole moment of a loop:** $m=NIA$, along the normal by the right-hand rule.
 - **Current sensitivity:** deflection per unit current, $NAB/k$.
 - **Voltage sensitivity:** deflection per unit voltage, $NAB/kG$.
+- **Pitch of a helix:** distance moved along B in one turn, $v\cos\theta\times T$.
+- **Magnetic field lines:** closed loops, with no beginning and no end.
+- **Current loop as a dipole:** behaves like a small magnet of moment $NIA$.
 - **Radial field in a galvanometer:** keeps the coil's plane along B, so torque $=NIAB$.
 - **Shunt resistance:** small resistance in parallel with a galvanometer to make an ammeter.
 - **Bohr magneton:** $eh/4\pi m_e=9.27\times10^{-24}$ A m².
@@ -51,6 +54,18 @@ $B=\dfrac{\mu_0NIR^2}{2(R^2+x^2)^{3/2}}$.
 
 :::formula Field of a long straight wire
 $B=\dfrac{\mu_0I}{2\pi r}$.
+:::
+
+:::formula Field inside a thick wire
+$B=\dfrac{\mu_0Ir}{2\pi a^2}$ for $r<a$; largest at the surface.
+:::
+
+:::formula Field at the centre of a semicircle
+$B=\dfrac{\mu_0I}{4R}$; arc of angle $\alpha$: $\dfrac{\mu_0I\alpha}{4\pi R}$.
+:::
+
+:::formula Far field of a current loop
+On the axis $B=\dfrac{\mu_0}{4\pi}\dfrac{2m}{x^3}$, for $x\gg R$.
 :::
 
 :::formula Field inside a long solenoid
@@ -94,6 +109,12 @@ $I=e/T=ev/2\pi r$, $A=\pi r^2$ [½] → $\mu=IA=evr/2$ [½] → $l=m_evr$ ⇒ $\
 - **Doubling speed in a uniform B:** radius doubles, period unchanged.
 - **Path when v has a component along B:** helix.
 - **Undeflected in crossed fields:** $v=E/B$.
+- **Same kinetic energy, proton and α:** equal radii.
+- **Same accelerating voltage, α and proton:** radii $\sqrt2:1$.
+- **Straight wire pointing at the point P:** gives no field at P.
+- **Field at $a/2$ and at $2a$ of a thick wire:** equal.
+- **Same wire, circle vs square loop:** torque ratio $4:\pi$.
+- **Stable position of a current loop:** $\vec m$ along $\vec B$.
 - **Net force on a closed loop in a uniform field:** zero (torque may not be).
 - **Field at the centre vs axis of a loop:** maximum at the centre.
 - **Field outside a long solenoid:** nearly zero.
@@ -113,6 +134,14 @@ Parallel same-direction currents attract, unlike charges' behaviour; opposite cu
 
 :::tip Angle in the torque formula
 $\theta$ is between $\vec B$ and the normal to the loop, not the plane of the loop.
+:::
+
+:::tip Current enclosed inside a wire
+For $r<a$ use only $Ir^2/a^2$, not the whole current.
+:::
+
+:::tip Layers of a solenoid
+$n$ counts the turns of all layers in one metre of solenoid.
 :::
 
 :::tip Shunt placement

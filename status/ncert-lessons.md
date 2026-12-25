@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-04:** for "compare the radii" questions teach one habit, *what is the same for both?*, with a table of four rows (speed, momentum, energy, voltage). It replaces four separate tricks.
+- An idea hidden inside a worked example of the book (field inside a thick wire, the semicircle, the meter that changes the current) deserves its own section: that is where the 3-mark questions come from.
+- Ask "what is held constant?" for a famous problem: more turns give more torque in a motor and less from a fixed length of wire.
+- Put a new text label at least 20 units to the side of the arrow it names; a pin on the arrow then hides nothing. Old figures often need the same shift.
+- A recipe section can start at an example ("Example 4.5") when the book has no heading there.
 - **25 Dec 2026, Class 12 Physics ch-03:** the book's *why* questions about drift (why so slow, why the bulb lights at once, why the speed stays steady) work best as a short question-and-answer section with one picture of the three speeds.
 - The setter's twist (a heater settling at one temperature) became its own section: draw heat made against heat lost; where the two lines meet is the answer.
 - For a cube of resistors, show how symmetry leaves one letter before writing any equation. For a bridge, predict which point is higher first, then calculate.
