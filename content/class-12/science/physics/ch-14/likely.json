@@ -1,10 +1,10 @@
 {
-  "note": "Zener diodes, LEDs, solar cells, transistors and logic gates are in old papers but no longer in the syllabus. Skip them.",
+  "note": "Zener diodes, LEDs, solar cells, transistors and logic gates are in old papers but no longer in the syllabus. Skip them. Also practise the energy bands of n-type and p-type material.",
   "questions": [
     {
       "id": "lk-01",
       "ask": "Draw a full-wave rectifier with input and output waveforms, and explain which diode conducts in each half cycle. What is the output frequency for a 50 Hz input?",
-      "marks": "3 or 4",
+      "marks": "3",
       "seen": [
         "2017",
         "2019",
@@ -13,11 +13,12 @@
         "2026"
       ],
       "stars": 3,
-      "answer": "100 Hz"
+      "answer": "100 Hz",
+      "practice": "phy-14-q09"
     },
     {
       "id": "lk-02",
-      "ask": "Explain the two processes that form a p–n junction. Define depletion region and barrier potential. What does forward bias do to each?",
+      "ask": "Name and explain the two processes that form a p–n junction. Define depletion region and barrier potential. What does forward bias do to each?",
       "marks": "3",
       "seen": [
         "2018",
@@ -25,29 +26,32 @@
         "2023",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "practice": "phy-14-q10"
     },
     {
       "id": "lk-03",
-      "ask": "Draw the circuit and the V–I characteristics of a p–n diode in forward and reverse bias. Give two facts you can read from the curves.",
+      "ask": "Draw the circuits used to study a p–n diode in forward and reverse bias, and its V–I characteristics. Write two facts you can read from the curves.",
       "marks": "3",
       "seen": [
         "2018",
         "2025"
       ],
-      "stars": 1
+      "stars": 1,
+      "practice": "phy-14-q11"
     },
     {
       "id": "lk-04",
-      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor, or of n-type and p-type material. Silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 4.5 × 10²² holes per m³: find the electron density.",
-      "marks": "2 or 3",
+      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor and compare how they conduct. Doped silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 3.0 × 10²² holes per m³: find the electron density and name the type.",
+      "marks": "3",
       "seen": [
         "2023",
         "2025",
         "SQP"
       ],
       "stars": 2,
-      "answer": "5 × 10⁹ m⁻³"
+      "answer": "7.5 × 10⁹ m⁻³; p-type",
+      "practice": "phy-14-q12"
     }
   ]
 }

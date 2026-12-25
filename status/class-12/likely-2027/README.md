@@ -30,8 +30,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] physics ch-10 Wave Optics
 - [x] physics ch-11 Dual Nature of Radiation and Matter
 - [x] physics ch-12 Atoms
-- [ ] physics ch-13 Nuclei
-- [ ] physics ch-14 Semiconductor Electronics
+- [x] physics ch-13 Nuclei
+- [x] physics ch-14 Semiconductor Electronics
 
 ### Chemistry (27 Feb)
 - [ ] chemistry ch-01 Solutions
