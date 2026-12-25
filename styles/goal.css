@@ -1,0 +1,45 @@
+/* The goal grid (#/goal, app/views/goal.js). The window is a square; the board inside is three windows wide and is moved
+   and scaled by a transform. Every size on the board is a share of one cell (--cell), so it prints at any width. */
+.gg { width: 100%; max-width: min(40rem, max(20rem, calc(100dvh - 17rem))); margin: 0 auto; }
+.gg__head { min-height: 6.5rem; display: grid; align-items: center; padding: var(--s-2) 0; }
+.gg__hint b, .gg__hint span { display: block; }
+.gg__hint b { font-size: var(--fs-title2); line-height: 1.2; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.gg__hint span { margin-top: var(--s-1); color: var(--text-2); font-size: var(--fs-subhead); line-height: 1.4; }
+.gg__edit { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--s-1) var(--s-3); }
+.gg__edit[hidden], .gg__hint[hidden] { display: none; }
+.gg__label { grid-column: 1; margin: 0; font-size: var(--fs-footnote); color: var(--text-2); }
+.gg__steps { min-height: 1.75rem; padding: 0; border: 0; background: none; color: var(--accent-text); font-size: var(--fs-footnote); font-weight: 600; cursor: pointer; }
+.gg__row { grid-column: 1 / -1; display: flex; gap: var(--s-2); }
+.gg__row input { flex: 1; min-width: 0; }
+.gg__win { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-2); user-select: none; -webkit-user-select: none; cursor: grab; }
+.gg__win:active { cursor: grabbing; }
+.gg__board { --cell: calc(var(--w, 22rem) * .305); position: absolute; inset: 0 auto auto 0; width: calc(var(--w, 22rem) * 3); height: calc(var(--w, 22rem) * 3); display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); transform-origin: 0 0; }
+.gg__block { display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: calc(var(--cell) * .035); padding: calc(var(--cell) * .09); min-width: 0; min-height: 0; }
+.gg__cell { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: calc(var(--cell) * .05); border: 0; border-radius: calc(var(--cell) * .09); cursor: pointer; overflow: hidden;
+  background: color-mix(in srgb, var(--c) 9%, var(--surface)); color: var(--text); font-size: calc(var(--cell) * var(--k, .16)); font-weight: 500; line-height: 1.25; text-align: center; overflow-wrap: anywhere; touch-action: inherit; }
+.gg__cell--area { background: var(--c); color: #fff; font-weight: 600; }
+.gg__cell--goal { background: #E0B400; color: #2A2200; font-weight: 700; }
+.gg__cell--area.is-empty { background: color-mix(in srgb, var(--c) 26%, var(--surface)); color: var(--text); }
+.gg__cell.is-empty span::before { content: '+'; opacity: .45; font-weight: 400; }
+.gg__win.is-whole .gg__cell.is-empty span::before { opacity: .2; }
+.gg__cell.is-on { box-shadow: 0 0 0 calc(var(--cell) * .025) var(--surface), 0 0 0 calc(var(--cell) * .05) var(--text); overflow: visible; }
+.gg__cell:focus-visible { outline: calc(var(--cell) * .035) solid var(--accent); outline-offset: 0; box-shadow: none; }
+.gg__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); margin-top: var(--s-4); }
+.gg__bar .btn { padding: 0 var(--s-3); }
+.gg__zoom { display: flex; gap: var(--s-2); }
+.gg__zoom .btn { width: var(--tap); font-size: 1.4rem; }
+.gg__map { display: grid; grid-template-columns: repeat(3, 1.75rem); gap: 2px; }
+.gg__map button { height: 1.5rem; padding: 0; border: 0; border-radius: 5px; background: var(--c); opacity: .4; cursor: pointer; }
+.gg__map button[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text); z-index: 1; }
+.gg__more { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-1); margin: var(--s-4) 0; }
+@media print {
+  .gg { max-width: none; }
+  .gg__head { display: none; }
+  .gg__win { width: 180mm; height: 180mm; overflow: visible; box-shadow: none; background: none; }
+  .gg__board { --cell: 18.3mm; width: 180mm; height: 180mm; transform: none !important; }
+  .gg__cell, .gg__cell--area.is-empty { background: #fff; color: #000; border: 1px solid #999; border-radius: 0; }
+  .gg__cell--area { background: #eee; border-color: #333; } .gg__cell--goal { background: #F3DC7A; border-color: #333; }
+  .gg__cell, .gg__win { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .gg__cell:focus-visible { outline: 0; }
+  .gg__cell.is-empty span::before { content: none; }
+}

@@ -35,6 +35,7 @@ const L = {
   articles: () => import('./articles.js'),
   topics: () => import('./topics.js'),
   likely: () => import('./likely.js'),
+  goal: () => import('./goal.js'),
 };
 
 export const views = {
@@ -82,4 +83,5 @@ export const views = {
   management: lazy(L.management, 'management'),
   articles: lazy(L.articles, 'articles'),
   topics: lazy(L.topics, 'topics'),
+  goal: lazy(L.goal, 'goal'),
 };
