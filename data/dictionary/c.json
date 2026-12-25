@@ -3846,6 +3846,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "How well a material lets current flow: the reciprocal of its resistivity, σ = 1/ρ, in S m⁻¹.",
+     "example": "Copper has a conductivity of about 6 × 10⁷ S m⁻¹.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
     }
    ],
    "origin": "Latin conducere, 'to lead together'.",
@@ -5544,6 +5552,30 @@
     "currency notes"
    ],
    "origin": "Latin currere, 'to run' (current, course): money that runs from hand to hand. Ideas that are widely used also 'have currency'."
+  },
+  {
+   "id": "current-density",
+   "word": "current density",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KUR-uhnt DEN-si-tee",
+   "short": "the current through each square metre held across the flow",
+   "senses": [
+    {
+     "meaning": "Current per unit area taken at right angles to the flow, j = I/A = nev_d, in A m⁻². It is a vector along the electric field.",
+     "example": "A thin fuse wire melts first because the same current gives it the largest current density.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Current is a scalar; current density is a vector.",
+   "related": [
+    "electric-current",
+    "drift-velocity",
+    "resistivity"
+   ]
   },
   {
    "id": "current-sensitivity",

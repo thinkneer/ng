@@ -1,526 +1,935 @@
 [
-  {
-    "id": "phy-03-q01",
-    "chapter": "ch-03",
-    "type": "mcq",
+ {
+  "id": "phy-03-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A wire of resistance $R$ is stretched uniformly to twice its length. Its new resistance is",
+  "options": [
+   "$R/2$",
+   "$2R$",
+   "$4R$",
+   "$R/4$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C) $4R$** Volume is constant: $l\\to2l$, $A\\to A/2$, so $R=\\rho l/A\\to4R$.",
+  "topic": "Resistance",
+  "hint": "Stretching keeps the volume the same, so the area shrinks as the length grows."
+ },
+ {
+  "id": "phy-03-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "At constant temperature, the potential difference across a metal wire is doubled. The drift speed of its electrons",
+  "options": [
+   "halves",
+   "stays the same",
+   "doubles",
+   "becomes four times"
+  ],
+  "answer": "C",
+  "model_answer": "**(C) doubles** $v_d=eE\\tau/m$ and $E=V/l$, so $v_d\\propto V$.",
+  "topic": "Drift velocity",
+  "hint": "Drift speed is proportional to the field, and the field is V/l."
+ },
+ {
+  "id": "phy-03-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A cell of emf 2.0 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. The terminal voltage is",
+  "options": [
+   "2.0 V",
+   "1.75 V",
+   "1.5 V",
+   "0.25 V"
+  ],
+  "answer": "B",
+  "model_answer": "**(B) 1.75 V** $I=\\dfrac{2}{3.5+0.5}=0.5$ A; $V=IR=1.75$ V.",
+  "topic": "EMF and internal resistance",
+  "hint": "Find the current with the total resistance first, then subtract Ir from the emf."
+ },
+ {
+  "id": "phy-03-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The $I$–$V$ graphs of the same metal wire at temperatures $T_1$ and $T_2$ are straight lines through the origin; the line for $T_1$ is steeper. Then",
+  "options": [
+   "$T_1>T_2$",
+   "$T_1<T_2$",
+   "$T_1=T_2$",
+   "cannot be decided"
+  ],
+  "answer": "B",
+  "model_answer": "**(B) $T_1<T_2$** The slope of an $I$–$V$ graph is $1/R$. Steeper at $T_1$ means smaller $R$, and a metal's resistance rises with temperature, so $T_1<T_2$.",
+  "topic": "Temperature dependence",
+  "hint": "On an I–V graph a steeper line means a smaller resistance."
+ },
+ {
+  "id": "phy-03-q05",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The resistivity of a conductor depends on",
+  "options": [
+   "its length",
+   "its cross-section area",
+   "its material and temperature",
+   "its shape"
+  ],
+  "answer": "C",
+  "model_answer": "**(C) its material and temperature** Resistivity is a property of the material and its temperature, not of its dimensions.",
+  "topic": "Resistivity",
+  "hint": "Think of what changes when you cut the same metal into a different shape."
+ },
+ {
+  "id": "phy-03-q06",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The resistance of a semiconductor falls as its temperature rises.<br>**Reason (R):** The relaxation time of charge carriers increases with temperature.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A is true because the number of carriers rises sharply. R is false: the relaxation time decreases with temperature.",
+  "topic": "Temperature dependence",
+  "hint": "What happens to the number of carriers, and what to the time between collisions?"
+ },
+ {
+  "id": "phy-03-q07",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 1,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The element of an electric heater is made of nichrome.<br>**Reason (R):** Nichrome has a low temperature coefficient of resistance.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true, but nichrome is used for heaters because of its high resistivity and high melting point (and it does not oxidise easily). Its low α is why it suits standard resistors.",
+  "topic": "Resistivity",
+  "hint": "Ask what a heater wire needs, and whether R is that reason."
+ },
+ {
+  "id": "phy-03-q08",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**How fast do electrons move?** A copper wire of cross-section $2.0\\times10^{-6}$ m² carries 3.4 A. Copper has $8.5\\times10^{28}$ free electrons per m³; $e=1.6\\times10^{-19}$ C. Even so, a bulb lights the instant the switch is closed.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "The drift speed is about",
     "marks": 1,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "A wire of resistance $R$ is stretched uniformly to twice its length. Its new resistance is",
     "options": [
-      "$R/2$",
-      "$2R$",
-      "$4R$",
-      "$R/4$"
+     "$1.25\\times10^{-4}$ m/s",
+     "$1.25\\times10^{-2}$ m/s",
+     "$3\\times10^{8}$ m/s",
+     "$2.5\\times10^{-5}$ m/s"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $v_d=\\dfrac{I}{neA}=\\dfrac{3.4}{8.5\\times10^{28}\\times1.6\\times10^{-19}\\times2\\times10^{-6}}=1.25\\times10^{-4}$ m/s."
+   },
+   {
+    "id": "ii",
+    "stem": "The same current through a copper wire of half the cross-section gives a drift speed that is",
+    "marks": 1,
+    "options": [
+     "half",
+     "the same",
+     "double",
+     "four times"
     ],
     "answer": "C",
-    "model_answer": "**(C) $4R$** Volume is constant: $l\\to2l$, $A\\to A/2$, so $R=\\rho l/A\\to4R$.",
-    "topic": "Resistance"
-  },
-  {
-    "id": "phy-03-q02",
-    "chapter": "ch-03",
-    "type": "mcq",
+    "model_answer": "**(C)** $v_d\\propto1/A$ at fixed $I$."
+   },
+   {
+    "id": "iii",
+    "stem": "The bulb lights at once because",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "At constant temperature, the potential difference across a metal wire is doubled. The drift speed of its electrons",
     "options": [
-      "halves",
-      "stays the same",
-      "doubles",
-      "becomes four times"
-    ],
-    "answer": "C",
-    "model_answer": "**(C) doubles** $v_d=eE\\tau/m$ and $E=V/l$, so $v_d\\propto V$.",
-    "topic": "Drift velocity"
-  },
-  {
-    "id": "phy-03-q03",
-    "chapter": "ch-03",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "A cell of emf 2.0 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. The terminal voltage is",
-    "options": [
-      "2.0 V",
-      "1.75 V",
-      "1.5 V",
-      "0.25 V"
+     "electrons move at the speed of light",
+     "the electric field is set up along the wire almost at the speed of light",
+     "the bulb stores charge",
+     "drift speed rises sharply at switch-on"
     ],
     "answer": "B",
-    "model_answer": "**(B) 1.75 V** $I=\\dfrac{2}{3.5+0.5}=0.5$ A; $V=IR=1.75$ V.",
-    "topic": "EMF and internal resistance"
-  },
-  {
-    "id": "phy-03-q04",
-    "chapter": "ch-03",
-    "type": "mcq",
+    "model_answer": "**(B)** Electrons all along the wire start drifting together as soon as the field is established."
+   },
+   {
+    "id": "iv",
+    "stem": "If the relaxation time of the electrons doubled, their mobility would",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "The $I$–$V$ graphs of the same metal wire at temperatures $T_1$ and $T_2$ are straight lines through the origin; the line for $T_1$ is steeper. Then",
     "options": [
-      "$T_1>T_2$",
-      "$T_1<T_2$",
-      "$T_1=T_2$",
-      "cannot be decided"
-    ],
-    "answer": "B",
-    "model_answer": "**(B) $T_1<T_2$** The slope of an $I$–$V$ graph is $1/R$. Steeper at $T_1$ means smaller $R$, and a metal's resistance rises with temperature, so $T_1<T_2$.",
-    "topic": "Temperature dependence"
-  },
-  {
-    "id": "phy-03-q05",
-    "chapter": "ch-03",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "The resistivity of a conductor depends on",
-    "options": [
-      "its length",
-      "its cross-section area",
-      "its material and temperature",
-      "its shape"
+     "halve",
+     "stay the same",
+     "double",
+     "become four times"
     ],
     "answer": "C",
-    "model_answer": "**(C) its material and temperature** Resistivity is a property of the material and its temperature, not of its dimensions.",
-    "topic": "Resistivity"
-  },
-  {
-    "id": "phy-03-q06",
-    "chapter": "ch-03",
-    "type": "ar",
+    "model_answer": "**(C)** $\\mu=e\\tau/m\\propto\\tau$."
+   }
+  ],
+  "topic": "Drift velocity",
+  "hint": "v_d = I/(neA). Drift speed is tiny, yet the field travels along the wire almost at the speed of light.",
+  "model_answer": "*How much to write: 4 one-line answers: option letter + reason · 4 minutes*\n\n**(i) (A) $1.25\\times10^{-4}$ m/s.**\n\n$$v_d=\\frac{I}{neA}$$\n\nHere $neA=8.5\\times10^{28}\\times1.6\\times10^{-19}\\times2\\times10^{-6}=2.72\\times10^{4}$ C m⁻¹.\n\n$$v_d=\\frac{3.4}{2.72\\times10^{4}}$$\n\n$$v_d=1.25\\times10^{-4}\\ \\text{m s}^{-1}$$\n\n**(ii) (C) double.** At fixed I, $v_d\\propto1/A$.\n\n**(iii) (B)** <mark>the electric field is set up along the wire almost at the speed of light</mark>, so electrons everywhere start drifting together.\n\n**(iv) (C) double.** Mobility $\\mu=e\\tau/m\\propto\\tau$.\n\n:::tip Your answer must contain\n- the option letter for each part\n- a one-line reason or the working for every numerical part\n:::\n\n**Marks are lost for:** saying electrons move at the speed of light; halving in (ii)."
+ },
+ {
+  "id": "phy-03-q09",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Derive the relation $I=neAv_d$ between current and drift velocity.",
+  "model_answer": "*How much to write: 3–4 lines with a small sketch of the wire · 3 minutes*\n\nTake a conductor of cross-section $A$ with $n$ free electrons per m³, drifting at $v_d$.\n\nIn time $\\Delta t$, every electron within a length $v_d\\Delta t$ behind a cross-section crosses it. Number crossing:\n\n$$N=nAv_d\\Delta t$$\n\nCharge crossing:\n\n$$\\Delta q=neAv_d\\Delta t$$\n\n$$\\boxed{I=\\frac{\\Delta q}{\\Delta t}=neAv_d}$$\n\n<mark>Current is proportional to the drift speed.</mark>\n\n:::tip Your answer must contain\n- the <u>cylinder of length $v_d\\Delta t$</u> idea\n- number of electrons, then charge, then $I=\\Delta q/\\Delta t$\n:::\n\n**Marks are lost for:** writing the result without the counting step.",
+  "scheme": [
+   {
+    "step": "Conductor of area $A$ with $n$ free electrons per m³ drifting at $v_d$. In time $\\Delta t$, electrons within a length $v_d\\Delta t$ cross a section: number $=nAv_d\\Delta t$.",
+    "marks": 1
+   },
+   {
+    "step": "Charge $\\Delta q=neAv_d\\Delta t$, so $I=\\Delta q/\\Delta t=\\boxed{neAv_d}$.",
+    "marks": 1
+   }
+  ],
+  "hint": "Count the electrons in a cylinder of length v_d Δt behind the cross-section.",
+  "topic": "Drift velocity"
+ },
+ {
+  "id": "phy-03-q10",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Cells of emf 1.5 V and 2.0 V, with internal resistances 1 Ω and 2 Ω, are connected in parallel (positive to positive). Find the emf and internal resistance of the equivalent cell.",
+  "model_answer": "*How much to write: about 5 lines, two boxed answers · 3 minutes*\n\n**Given:** $\\varepsilon_1=1.5$ V, $r_1=1\\ \\Omega$; $\\varepsilon_2=2.0$ V, $r_2=2\\ \\Omega$, in parallel<br>\n**To find:** $\\varepsilon_\\text{eq}$ and $r_\\text{eq}$\n\n**Formula:**\n\n$$\\varepsilon_\\text{eq}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$$\n\n$$r_\\text{eq}=\\frac{r_1r_2}{r_1+r_2}$$\n\n**Solution:**\n\n$$\\varepsilon_\\text{eq}=\\frac{1.5\\times2+2.0\\times1}{1+2}=\\frac{5}{3}$$\n\n$$\\boxed{\\varepsilon_\\text{eq}\\approx1.67\\ \\text{V}}$$\n\n$$r_\\text{eq}=\\frac{1\\times2}{1+2}$$\n\n$$\\boxed{r_\\text{eq}\\approx0.67\\ \\Omega}$$\n\nThe equivalent emf lies <u>between</u> the two emfs, and <mark>the internal resistance is smaller than either</mark>: that is why cells are put in parallel to draw a larger current.\n\n:::tip Your answer must contain\n- both <u>formulas</u> written before the numbers\n- $\\varepsilon_\\text{eq}$ with unit V and $r_\\text{eq}$ with unit Ω\n:::\n\n**Marks are lost for:** adding the emfs (3.5 V) as if in series; writing $r_1+r_2$ for the internal resistance; dropping units.",
+  "scheme": [
+   {
+    "step": "$\\varepsilon_\\text{eq}=\\dfrac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$, $r_\\text{eq}=\\dfrac{r_1r_2}{r_1+r_2}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\varepsilon_\\text{eq}=\\dfrac{1.5\\times2+2\\times1}{3}=\\boxed{1.67\\text{ V}}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$r_\\text{eq}=\\dfrac{2}{3}=\\boxed{0.67\\ \\Omega}$",
+    "marks": 0.5
+   }
+  ],
+  "topic": "Combination of cells",
+  "hint": "Cells in parallel share one terminal voltage. Use the parallel-cells formulas for ε_eq and r_eq."
+ },
+ {
+  "id": "phy-03-q11",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Three branches join junctions $A$ (top) and $B$ (bottom). Left branch: a 12 V cell and a 2 Ω resistor. Middle branch: a 4 Ω resistor. Right branch: a 6 V cell and a 2 Ω resistor. The positive terminals of both cells face $A$. Use Kirchhoff's rules to find the current in each branch. Is the 6 V cell charging or discharging?",
+  "model_answer": "*How much to write: about 8 lines with the circuit and current arrows · 6 minutes*\n\n**Assume:** $I_1$ up the 12 V branch, $I_3$ up the 6 V branch, $I_2$ down the 4 Ω branch.\n\n**Junction A:**\n\n$$I_2=I_1+I_3$$\n\n**Left loop** (12 V, 2 Ω, 4 Ω):\n\n$$12-2I_1-4I_2=0$$\n\n**Right loop** (6 V, 2 Ω, 4 Ω):\n\n$$6-2I_3-4I_2=0$$\n\n**Solving:**\n\n$$\\boxed{I_1=2.4\\ \\text{A}}$$\n\n$$\\boxed{I_2=1.8\\ \\text{A}}$$\n\n$$\\boxed{I_3=-0.6\\ \\text{A}}$$\n\n$I_3$ is negative: 0.6 A actually flows <u>down</u> through the 6 V cell, entering at its + terminal. <mark>So the 6 V cell is being charged.</mark>\n\n:::tip Your answer must contain\n- assumed directions marked on a diagram\n- one junction and two loop equations\n- the meaning of the <u>negative sign</u>\n:::\n\n**Marks are lost for:** a sign slip in a loop equation; reporting −0.6 A without saying what it means.",
+  "scheme": [
+   {
+    "step": "Let $I_1$ flow up the 12 V branch, $I_3$ up the 6 V branch and $I_2$ down the 4 Ω. Junction $A$: $I_2=I_1+I_3$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Left loop: $12-2I_1-4I_2=0$; right loop: $6-2I_3-4I_2=0$.",
+    "marks": 1
+   },
+   {
+    "step": "Solving: $I_1=2.4$ A, $I_2=1.8$ A, $I_3=-0.6$ A.",
+    "marks": 1
+   },
+   {
+    "step": "$I_3$ is negative: 0.6 A flows down through the 6 V cell, from its + to its − terminal inside it, so the 6 V cell is being **charged**.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Guess the directions, write one junction and two loop equations, and let the signs decide.",
+  "topic": "Kirchhoff rules"
+ },
+ {
+  "id": "phy-03-q12",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Starting from the drift velocity of electrons, show that the resistivity of a conductor is $\\rho=\\dfrac{m}{ne^2\\tau}$. How does $\\rho$ of a metal change with temperature, and why?",
+  "model_answer": "*How much to write: about 9 lines · 7 minutes*\n\nBetween collisions an electron accelerates:\n\n$$a=-\\frac{eE}{m}$$\n\nAveraged over the <u>relaxation time</u> τ, the drift velocity is\n\n$$v_d=-\\frac{eE\\tau}{m}$$\n\nCurrent through area $A$, with $E=V/l$:\n\n$$I=neA|v_d|=\\frac{ne^2A\\tau}{m}\\cdot\\frac{V}{l}$$\n\n$$V=\\left(\\frac{m}{ne^2\\tau}\\right)\\frac{l}{A}\\,I$$\n\nCompare with $V=IR$ and $R=\\rho\\,l/A$:\n\n$$\\boxed{\\rho=\\frac{m}{ne^2\\tau}}$$\n\n**Effect of temperature (metal):** $n$ hardly changes, but as T rises the ions vibrate more, collisions become more frequent, <mark>τ falls, so ρ rises</mark>.\n\n:::tip Your answer must contain\n- $v_d=eE\\tau/m$ with τ named as relaxation time\n- $I=neAv_d$ used, then comparison with $R=\\rho l/A$\n- the temperature reason in terms of τ\n:::\n\n**Marks are lost for:** saying n falls with temperature in a metal; skipping the comparison step.",
+  "scheme": [
+   {
+    "step": "Between collisions $a=-\\dfrac{eE}{m}$; averaging over the relaxation time, $v_d=-\\dfrac{eE\\tau}{m}$.",
+    "marks": 1
+   },
+   {
+    "step": "$I=neAv_d=\\dfrac{ne^2A\\tau}{m}E$ with $E=V/l$.",
+    "marks": 0.5
+   },
+   {
+    "step": "$V=\\dfrac{ml}{ne^2\\tau A}I$, so $R=\\dfrac{m}{ne^2\\tau}\\cdot\\dfrac{l}{A}$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Compare with $R=\\rho l/A$: $\\boxed{\\rho=\\dfrac{m}{ne^2\\tau}}$",
+    "marks": 0.5
+   },
+   {
+    "step": "Metal: $n$ hardly changes, but collisions become more frequent as $T$ rises, so $\\tau$ falls and $\\rho$ rises.",
+    "marks": 0.5
+   }
+  ],
+  "topic": "Resistivity",
+  "hint": "Find v_d from a = eE/m acting for a time τ, put it into I = neAv_d, and compare V = IR with R = ρl/A."
+ },
+ {
+  "id": "phy-03-q13",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) State Kirchhoff's two rules. Use them to derive the balance condition of a Wheatstone bridge. Draw the circuit. [3]<br>(b) A Wheatstone bridge has $P=10\\ \\Omega$, $Q=15\\ \\Omega$, $R=6\\ \\Omega$ and $S=12\\ \\Omega$. What resistance must be joined in parallel with $S$ to balance the bridge? [2]",
+  "model_answer": "*How much to write: about 14 lines with the bridge diagram · 10 minutes*\n\n**(a) Kirchhoff's rules**\n\n- **Junction rule:** the currents entering a junction add up to the currents leaving it (<u>conservation of charge</u>).\n- **Loop rule:** the algebraic sum of the potential changes round any closed loop is zero (<u>conservation of energy</u>).\n\n**Wheatstone bridge:** $P$ in AB, $Q$ in BC, $R$ in AD, $S$ in DC; galvanometer between B and D; cell across A and C.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Wheatstone bridge with resistances P, Q, R, S and galvanometer G\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100,60) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,60) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(100,130) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,130) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(150,95) rotate(90)\"><path d=\"M-70,0L-10,0\"/><circle cx=\"0\" cy=\"0\" r=\"10\"/><path d=\"M10,0L70,0\"/></g><path d=\"M50,95L18,95\"/><path d=\"M18,95L18,192\"/><path d=\"M18,192L60,192\"/><g transform=\"translate(77.5,192) rotate(0)\"><path d=\"M-17.5,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L17.5,0\"/></g><path d=\"M95,192L282,192\"/><path d=\"M282,192L282,95\"/><path d=\"M282,95L250,95\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"99\" font-size=\"11\">G</text><text x=\"42\" y=\"88\" text-anchor=\"end\">A</text><text x=\"150\" y=\"16\">B</text><text x=\"258\" y=\"88\" text-anchor=\"start\">C</text><text x=\"160\" y=\"178\" text-anchor=\"start\">D</text><text x=\"88\" y=\"52\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"212\" y=\"52\" text-anchor=\"start\" font-style=\"italic\">Q</text><text x=\"88\" y=\"144\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"212\" y=\"144\" text-anchor=\"start\" font-style=\"italic\">S</text></g></svg>\n<figcaption>Wheatstone bridge: arms P, Q, R, S, galvanometer G across BD, cell across AC.</figcaption>\n</figure>\n\nAt balance $I_g=0$, so the same $I_1$ flows through $P$ and $Q$, and the same $I_2$ through $R$ and $S$.\n\nLoop ABDA:\n\n$$-I_1P+I_2R=0$$\n\nLoop BCDB:\n\n$$-I_1Q+I_2S=0$$\n\nDividing:\n\n$$\\boxed{\\frac{P}{Q}=\\frac{R}{S}}$$\n\n**(b) Given:** $P=10\\ \\Omega$, $Q=15\\ \\Omega$, $R=6\\ \\Omega$, $S=12\\ \\Omega$<br>\n**To find:** $x$ in parallel with $S$ for balance\n\n$$S'=\\frac{RQ}{P}=\\frac{6\\times15}{10}=9\\ \\Omega$$\n\n$$\\frac{12x}{12+x}=9$$\n\n$$12x=108+9x$$\n\n$$\\boxed{x=36\\ \\Omega}$$\n\n<mark>A parallel resistor lowers S from 12 Ω to the 9 Ω needed.</mark>\n\n:::tip Your answer must contain\n- both rules with what each <u>conserves</u>\n- a labelled bridge diagram\n- $I_g=0$ stated, two loop equations, the boxed condition\n- (b) the required S′ first, then the parallel step\n:::\n\n**Marks are lost for:** no diagram; skipping \"$I_g=0$\"; adding 3 Ω in series (series raises S).",
+  "scheme": [
+   {
+    "step": "(a) Junction rule: currents entering a junction add up to the currents leaving it (charge conservation). Loop rule: the algebraic sum of potential changes round a closed loop is zero (energy conservation).",
+    "marks": 1
+   },
+   {
+    "step": "Bridge $ABCD$: $P$ in $AB$, $Q$ in $BC$, $R$ in $AD$, $S$ in $DC$; galvanometer between $B$ and $D$; cell across $A$ and $C$ (diagram).",
+    "marks": 0.5
+   },
+   {
+    "step": "At balance $I_g=0$, so $I_1$ flows through $P$ and $Q$ and $I_2$ through $R$ and $S$. Loop $ABDA$: $-I_1P+I_2R=0$; loop $BCDB$: $-I_1Q+I_2S=0$.",
+    "marks": 1
+   },
+   {
+    "step": "Dividing: $\\boxed{\\dfrac{P}{Q}=\\dfrac{R}{S}}$",
+    "marks": 0.5
+   },
+   {
+    "step": "(b) Balance needs $S'=\\dfrac{RQ}{P}=\\dfrac{6\\times15}{10}=9\\ \\Omega$.",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{12x}{12+x}=9\\Rightarrow12x=108+9x\\Rightarrow\\boxed{x=36\\ \\Omega}$",
+    "marks": 1
+   }
+  ],
+  "hint": "At balance no current flows through the galvanometer, so B and D are at the same potential.",
+  "topic": "Wheatstone bridge"
+ },
+ {
+  "id": "phy-03-q14",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "(a) Two cells of emfs $\\varepsilon_1$, $\\varepsilon_2$ and internal resistances $r_1$, $r_2$ are joined in parallel, positive to positive. Derive the emf and internal resistance of the single cell that can replace them. [2]<br>(b) Cells of 3 V, 1 Ω and 6 V, 2 Ω are joined this way across a resistor of $\\frac43$ Ω. Find the current in the resistor. [1]",
+  "model_answer": "*How much to write: about 10 lines with the circuit · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Two cells in parallel between B and A, joined to a load resistor R\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50,40L50,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M290,40L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50,40L117,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,40) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,40L187,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,40) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,40L290,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,40L256,40\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,40.0L250.0,37.3L250.0,42.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,92L117,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,92) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,92L187,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,92) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,92L290,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,92L256,92\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,92.0L250.0,89.3L250.0,94.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,148L157,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(170,148) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M183,148L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M262,148L242,148\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M242.0,148.0L248.0,150.7L248.0,145.3Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"50\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"290\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"120\" y=\"22\" text-anchor=\"middle\">ε₁</text><text x=\"200\" y=\"26\" text-anchor=\"middle\">r₁</text><text x=\"246\" y=\"30\" text-anchor=\"middle\">I₁</text><text x=\"120\" y=\"74\" text-anchor=\"middle\">ε₂</text><text x=\"200\" y=\"78\" text-anchor=\"middle\">r₂</text><text x=\"246\" y=\"82\" text-anchor=\"middle\">I₂</text><text x=\"170\" y=\"134\" text-anchor=\"middle\">R</text><text x=\"252\" y=\"138\" text-anchor=\"middle\">I</text><text x=\"40\" y=\"96\" text-anchor=\"end\">B</text><text x=\"300\" y=\"96\" text-anchor=\"middle\">A</text></g></svg>\n<figcaption>Both + plates face A, so both cells drive current towards A.</figcaption>\n</figure>\n\n**(a)** Both cells lie between A and B, so they have the <u>same terminal voltage</u> $V$.\n\nFor each cell $V=\\varepsilon-Ir$, so\n\n$$I_1=\\frac{\\varepsilon_1-V}{r_1}$$\n\n$$I_2=\\frac{\\varepsilon_2-V}{r_2}$$\n\nAt junction A:\n\n$$I=I_1+I_2$$\n\n$$I=\\left(\\frac{\\varepsilon_1}{r_1}+\\frac{\\varepsilon_2}{r_2}\\right)-V\\left(\\frac1{r_1}+\\frac1{r_2}\\right)$$\n\nMaking $V$ the subject:\n\n$$V=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}-I\\,\\frac{r_1r_2}{r_1+r_2}$$\n\n<mark>Compare with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$:</mark>\n\n$$\\boxed{\\varepsilon_\\text{eq}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}}$$\n\n$$\\boxed{r_\\text{eq}=\\frac{r_1r_2}{r_1+r_2}}$$\n\n**(b) Given:** 3 V, 1 Ω; 6 V, 2 Ω; $R=\\frac43$ Ω<br>\n**To find:** current $I$ in $R$\n\n$$\\varepsilon_\\text{eq}=\\frac{3\\times2+6\\times1}{1+2}=4\\ \\text{V}$$\n\n$$r_\\text{eq}=\\frac{1\\times2}{1+2}=\\tfrac23\\ \\Omega$$\n\n$$I=\\frac{\\varepsilon_\\text{eq}}{R+r_\\text{eq}}=\\frac{4}{\\frac43+\\frac23}$$\n\n$$\\boxed{I=2\\ \\text{A}}$$\n\n:::tip Your answer must contain\n- the circuit with both + plates on the <u>same side</u>\n- \"same terminal voltage\" and $I=I_1+I_2$\n- the comparison with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$\n- (b) $r_\\text{eq}$ added to $R$ before finding $I$\n:::\n\n**Marks are lost for:** writing the two results without the derivation; adding the emfs to get 9 V; leaving $r_\\text{eq}$ out of the current.",
+  "scheme": [
+   {
+    "step": "Same $V$ across both cells: $I_1=\\dfrac{\\varepsilon_1-V}{r_1}$, $I_2=\\dfrac{\\varepsilon_2-V}{r_2}$ (circuit drawn).",
+    "marks": 0.5
+   },
+   {
+    "step": "$I=I_1+I_2$, rearranged to give $V$ in terms of $I$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Compared with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$: $\\varepsilon_\\text{eq}=\\dfrac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$.",
+    "marks": 0.5
+   },
+   {
+    "step": "$r_\\text{eq}=\\dfrac{r_1r_2}{r_1+r_2}$.",
+    "marks": 0.5
+   },
+   {
+    "step": "(b) $\\varepsilon_\\text{eq}=4$ V, $r_\\text{eq}=\\frac23$ Ω.",
+    "marks": 0.5
+   },
+   {
+    "step": "$I=\\dfrac{4}{\\frac43+\\frac23}=2$ A.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Both cells have the same voltage V across them. Write each cell's current in terms of V, add the two, and compare with V = ε − Ir.",
+  "topic": "Combination of cells"
+ },
+ {
+  "id": "phy-03-q15",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) Define drift velocity and relaxation time. [1]<br>(b) Use them to show that the resistivity of a conductor is $\\rho=\\dfrac{m}{ne^2\\tau}$. [1½]<br>(c) A wire is replaced by one of the same metal and thickness but twice as long, with the same voltage across it. How does the drift velocity change? [½]",
+  "model_answer": "*How much to write: two definitions and about 8 lines · 6 minutes*\n\n**(a) Drift velocity** $v_d$: the <u>average velocity</u> that the free electrons of a conductor gain, <u>opposite to the electric field</u>, when a voltage is applied.\n\n**Relaxation time** $\\tau$: the <u>average time between two successive collisions</u> of an electron with the ions of the conductor.\n\n**(b)** In a field $E$ an electron has acceleration $a=\\dfrac{eE}{m}$ (magnitude). It lasts for a time $\\tau$ on average, so\n\n$$v_d=\\frac{eE\\tau}{m}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"Electrons drifting through a conductor of cross-section A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><path d=\"M60,35L300,35\"/><path d=\"M60,95L300,95\"/><path d=\"M300,35 A12,30 0 0 1 300,95\"/><ellipse class=\"u\" cx=\"170\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><ellipse class=\"u\" cx=\"250\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"195\" cy=\"50\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"215\" cy=\"75\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"235\" cy=\"58\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"205\" cy=\"85\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"225\" cy=\"45\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"80\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M150,65L120,65\"/><path d=\"M120,65L124.6,63L124.6,67Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L250,112\"/><path d=\"M250,112L246.3,113.6L246.3,110.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L173.7,110.4L173.7,113.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,18L310,18\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M310,18L304.5,20.4L304.5,15.6Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"135\" y=\"58\" font-size=\"11\">e⁻ drift</text><text x=\"210\" y=\"126\" font-style=\"italic\">v<tspan font-size=\"8\" dy=\"3\">d</tspan><tspan dy=\"-3\"> Δt</tspan></text><text x=\"170\" y=\"27\">area A</text><text x=\"315\" y=\"22\" text-anchor=\"start\" font-style=\"italic\">E, I</text></g></svg>\n<figcaption>All the free electrons within a length v<sub>d</sub>Δt cross the section in time Δt.</figcaption>\n</figure>\n\nIn time $\\Delta t$ the electrons in a length $v_d\\Delta t$ cross area $A$, so\n\n$$I=neAv_d$$\n\n$$I=\\frac{ne^2\\tau A}{m}\\,E$$\n\nFor a wire of length $l$, $E=\\dfrac Vl$:\n\n$$V=\\left(\\frac{m}{ne^2\\tau}\\right)\\frac lA\\,I$$\n\nCompare with $V=IR$ and $R=\\rho\\,\\dfrac lA$:\n\n$$\\boxed{\\rho=\\frac{m}{ne^2\\tau}}$$\n\n**(c)**\n\n$$v_d=\\frac{eE\\tau}{m}=\\frac{eV\\tau}{ml}$$\n\n$V$ and $\\tau$ are unchanged, so $v_d\\propto\\dfrac1l$. <mark>Twice the length halves the field, so the drift velocity is halved.</mark>\n\n:::tip Your answer must contain\n- \"average\" in both definitions\n- $v_d=eE\\tau/m$ and $I=neAv_d$\n- $E=V/l$, then the comparison with $R=\\rho l/A$\n- (c) $v_d\\propto1/l$ at fixed $V$, not only \"it halves\"\n:::\n\n**Marks are lost for:** calling $\\tau$ the time for one collision; quoting $\\rho=m/ne^2\\tau$ without the steps; saying drift velocity does not depend on length.",
+  "scheme": [
+   {
+    "step": "Drift velocity: average velocity gained by free electrons opposite to the field.",
+    "marks": 0.5
+   },
+   {
+    "step": "Relaxation time: average time between successive collisions.",
+    "marks": 0.5
+   },
+   {
+    "step": "$v_d=\\dfrac{eE\\tau}{m}$.",
+    "marks": 0.5
+   },
+   {
+    "step": "$I=neAv_d=\\dfrac{ne^2\\tau A}{m}\\cdot\\dfrac Vl$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Compared with $V=I\\rho l/A$: $\\rho=\\dfrac{m}{ne^2\\tau}$.",
+    "marks": 0.5
+   },
+   {
+    "step": "$v_d=\\dfrac{eV\\tau}{ml}$, so it is halved.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Between collisions an electron accelerates at eE/m for an average time τ. For the last part, ask what doubling the length does to the field E = V/l.",
+  "topic": "Drift velocity"
+ },
+ {
+  "id": "phy-03-q16",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "(a) State Kirchhoff's two rules and name the conservation law behind each. [1]<br>(b) Use them to obtain the balance condition of a Wheatstone bridge. [1½]<br>(c) The cell and the galvanometer of a balanced bridge change places. Is the bridge still balanced? [½]",
+  "model_answer": "*How much to write: two rules, the diagram and about 6 lines · 6 minutes*\n\n**(a) Junction rule:** the sum of the currents entering a junction equals the sum of the currents leaving it. It expresses <u>conservation of charge</u>.\n\n**Loop rule:** the algebraic sum of the changes in potential round any closed loop is zero. It expresses <u>conservation of energy</u>.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Wheatstone bridge with resistances P, Q, R, S and galvanometer G\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100,60) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,60) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(100,130) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,130) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(150,95) rotate(90)\"><path d=\"M-70,0L-10,0\"/><circle cx=\"0\" cy=\"0\" r=\"10\"/><path d=\"M10,0L70,0\"/></g><path d=\"M50,95L18,95\"/><path d=\"M18,95L18,192\"/><path d=\"M18,192L60,192\"/><g transform=\"translate(77.5,192) rotate(0)\"><path d=\"M-17.5,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L17.5,0\"/></g><path d=\"M95,192L282,192\"/><path d=\"M282,192L282,95\"/><path d=\"M282,95L250,95\"/><path d=\"M78.0,75.4L69.4,77.0L73.5,82.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,79.6L223.5,72.1L219.4,78.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M78.0,114.6L73.5,107.1L69.4,113.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,110.4L219.4,112.0L223.5,117.9Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"66\" y=\"70\" text-anchor=\"end\">I₁</text><text x=\"236\" y=\"70\" text-anchor=\"start\">I₁</text><text x=\"66\" y=\"130\" text-anchor=\"end\">I₂</text><text x=\"236\" y=\"130\" text-anchor=\"start\">I₂</text></g><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"99\" font-size=\"11\">G</text><text x=\"42\" y=\"88\" text-anchor=\"end\">A</text><text x=\"150\" y=\"16\">B</text><text x=\"258\" y=\"88\" text-anchor=\"start\">C</text><text x=\"160\" y=\"178\" text-anchor=\"start\">D</text><text x=\"88\" y=\"52\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"212\" y=\"52\" text-anchor=\"start\" font-style=\"italic\">Q</text><text x=\"88\" y=\"144\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"212\" y=\"144\" text-anchor=\"start\" font-style=\"italic\">S</text></g></svg>\n<figcaption>At balance no current flows through G: I₁ passes through P and Q, I₂ through R and S.</figcaption>\n</figure>\n\nThe bridge is balanced when <mark>$I_g=0$</mark>. By the junction rule at B and at D, the current $I_1$ in $P$ goes on through $Q$, and $I_2$ in $R$ goes on through $S$.\n\nLoop ABDA:\n\n$$-I_1P+I_2R=0$$\n\n$$I_1P=I_2R\\quad(1)$$\n\nLoop BCDB:\n\n$$-I_1Q+I_2S=0$$\n\n$$I_1Q=I_2S\\quad(2)$$\n\nDivide (1) by (2):\n\n$$\\boxed{\\frac PQ=\\frac RS}$$\n\n**(c)** After the exchange the condition is $\\dfrac PR=\\dfrac QS$. This is the <u>same equation</u>, $PS=QR$, so the bridge <u>stays balanced</u>.\n\n:::tip Your answer must contain\n- both rules, each with its <u>conservation law</u>\n- a labelled bridge with the currents marked\n- \"$I_g=0$\" before the loop equations\n- (c) yes, with $PS=QR$ as the reason\n:::\n\n**Marks are lost for:** a diagram without currents; using $P/Q=R/S$ without the two loop equations; \"yes\" in (c) with no reason.",
+  "scheme": [
+   {
+    "step": "Junction rule, from conservation of charge.",
+    "marks": 0.5
+   },
+   {
+    "step": "Loop rule, from conservation of energy.",
+    "marks": 0.5
+   },
+   {
+    "step": "Labelled bridge; at balance $I_g=0$, so $I_1$ is in $P$ and $Q$, $I_2$ in $R$ and $S$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Loop equations: $I_1P=I_2R$ and $I_1Q=I_2S$.",
+    "marks": 0.5
+   },
+   {
+    "step": "Dividing: $\\dfrac PQ=\\dfrac RS$.",
+    "marks": 0.5
+   },
+   {
+    "step": "(c) Still balanced: the condition is again $PS=QR$.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "At balance the galvanometer current is zero, so only two different currents are left. Write one loop equation for each side of the galvanometer.",
+  "topic": "Kirchhoff rules"
+ },
+ {
+  "id": "phy-03-q17",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 1,
+  "label": "PYQ-style",
+  "stem": "The terminal voltage of a cell is 5.6 V when it supplies 0.4 A and 5.0 V when it supplies 1.0 A. (a) Find its emf and internal resistance. [2]<br>(b) Sketch the graph of terminal voltage against current. What do its intercept on the voltage axis and its slope give? [1]",
+  "model_answer": "*How much to write: about 6 lines and a graph · 5 minutes*\n\n**Given:** $V_1=5.6$ V at $I_1=0.4$ A; $V_2=5.0$ V at $I_2=1.0$ A<br>\n**To find:** emf $\\varepsilon$, internal resistance $r$\n\n**Formula:** $V=\\varepsilon-Ir$\n\n**(a) Solution:**\n\n$$5.6=\\varepsilon-0.4\\,r\\quad(1)$$\n\n$$5.0=\\varepsilon-1.0\\,r\\quad(2)$$\n\n(1) − (2):\n\n$$0.6=0.6\\,r$$\n\n$$\\boxed{r=1.0\\ \\Omega}$$\n\nPut this in (1):\n\n$$\\varepsilon=5.6+0.4\\times1.0$$\n\n$$\\boxed{\\varepsilon=6.0\\ \\text{V}}$$\n\n**(b)** $V=\\varepsilon-rI$ is a <u>straight line with a negative slope</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 196\" role=\"img\" aria-label=\"Terminal voltage against current: a straight line from 6.0 V, falling to zero at 6.0 A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M55,160L310,160\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M310.0,160.0L304.0,157.3L304.0,162.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M55,160L55,10\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M55.0,10.0L52.3,16.0L57.7,16.0Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M55,28L115.8,63.2\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M115.8,63.2L283,160\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"70.2\" cy=\"36.8\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"93\" cy=\"50\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M51,28L59,28\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M283,156L283,164\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"44\" y=\"14\" text-anchor=\"end\">V (V)</text><text x=\"46\" y=\"32\" text-anchor=\"end\">6.0</text><text x=\"283\" y=\"178\" text-anchor=\"middle\">6.0</text><text x=\"290\" y=\"192\" text-anchor=\"middle\">I (A)</text><text x=\"80\" y=\"37.8\" text-anchor=\"start\">(0.4 A, 5.6 V)</text><text x=\"108\" y=\"52\" text-anchor=\"start\">(1.0 A, 5.0 V)</text><text x=\"196\" y=\"92\" text-anchor=\"start\">slope = −r</text><text x=\"46\" y=\"164\" text-anchor=\"end\">0</text></g></svg>\n<figcaption>Solid: measured part. Dashed: the line carried on to V = 0.</figcaption>\n</figure>\n\n- <mark>Intercept on the $V$-axis ($I=0$) = emf = 6.0 V.</mark>\n- Slope $=-r$, so its size is the <u>internal resistance</u>, 1.0 Ω.\n\n:::tip Your answer must contain\n- $V=\\varepsilon-Ir$ written for <u>both</u> readings\n- $r$ in Ω and $\\varepsilon$ in V\n- a falling straight line that starts at $\\varepsilon$, not at the origin\n- what the intercept and the slope mean\n:::\n\n**Marks are lost for:** a line through the origin; using $V=\\varepsilon+Ir$ (that is a cell being charged); axes without names or units.",
+  "scheme": [
+   {
+    "step": "$V=\\varepsilon-Ir$ applied to both readings.",
+    "marks": 0.5
+   },
+   {
+    "step": "Subtracting the two equations.",
+    "marks": 0.5
+   },
+   {
+    "step": "$r=1.0\\ \\Omega$.",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\varepsilon=6.0$ V.",
+    "marks": 0.5
+   },
+   {
+    "step": "Straight line falling from $\\varepsilon$ on the $V$-axis, axes labelled.",
+    "marks": 0.5
+   },
+   {
+    "step": "Intercept $=\\varepsilon$; slope $=-r$.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Write V = ε − Ir once for each reading and subtract. Then read the same equation as a straight line, y = c + mx.",
+  "topic": "EMF and internal resistance"
+ },
+ {
+  "id": "phy-03-q18",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Two bulbs rated 40 W, 220 V and 60 W, 220 V are joined to a 220 V supply, (a) in series, (b) in parallel. In each case find the total power and say which bulb glows brighter. Take their resistances as constant.",
+  "model_answer": "*How much to write: about 7 lines · 4 minutes*\n\n**Given:** $P_1=40$ W, $P_2=60$ W, each at $V=220$ V<br>\n**To find:** total power and the brighter bulb, in series and in parallel\n\n**Formula:** $R=\\dfrac{V^2}{P}$, so the <u>40 W bulb has the larger resistance</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Two bulbs in series and in parallel across 220 V\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,45L39,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"50\" cy=\"45\" r=\"11\"/><path d=\"M42.2,37.2L57.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M42.2,52.8L57.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M61,45L99,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"110\" cy=\"45\" r=\"11\"/><path d=\"M102.2,37.2L117.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M102.2,52.8L117.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M121,45L140,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,45L140,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,120L88,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M72,120L20,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M20,120L20,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"72\" cy=\"120\" r=\"2.4\"/><circle cx=\"88\" cy=\"120\" r=\"2.4\"/><path d=\"M200,40L249,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"40\" r=\"11\"/><path d=\"M252.2,32.2L267.8,47.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,47.8L267.8,32.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,40L320,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,82L249,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"82\" r=\"11\"/><path d=\"M252.2,74.2L267.8,89.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,89.8L267.8,74.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,82L320,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,40L200,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M320,40L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,120L252,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M268,120L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"200\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"320\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"252\" cy=\"120\" r=\"2.4\"/><circle cx=\"268\" cy=\"120\" r=\"2.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"50\" y=\"26\" text-anchor=\"middle\">40 W</text><text x=\"110\" y=\"26\" text-anchor=\"middle\">60 W</text><text x=\"80\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"80\" y=\"160\" text-anchor=\"middle\">(a) series</text><text x=\"260\" y=\"22\" text-anchor=\"middle\">40 W</text><text x=\"260\" y=\"64\" text-anchor=\"middle\">60 W</text><text x=\"260\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"260\" y=\"160\" text-anchor=\"middle\">(b) parallel</text></g></svg>\n<figcaption>Series: one current. Parallel: one voltage.</figcaption>\n</figure>\n\n**(a) Series:** the resistances add:\n\n$$R_s=\\frac{V^2}{P_1}+\\frac{V^2}{P_2}$$\n\n$$P_s=\\frac{V^2}{R_s}=\\frac{P_1P_2}{P_1+P_2}$$\n\n$$P_s=\\frac{40\\times60}{100}$$\n\n$$\\boxed{P_s=24\\ \\text{W}}$$\n\nThe current is the same, so $P=I^2R$ is larger for the larger $R$: <mark>the 40 W bulb glows brighter</mark>.\n\n**(b) Parallel:** each bulb gets its rated 220 V, so\n\n$$P_p=P_1+P_2$$\n\n$$\\boxed{P_p=100\\ \\text{W}}$$\n\nThe voltage is the same, so $P=\\dfrac{V^2}{R}$ is larger for the smaller $R$: the <u>60 W bulb glows brighter</u>.\n\n:::tip Your answer must contain\n- which bulb has the larger resistance, from $R=V^2/P$\n- 24 W and 100 W with their working\n- \"same current\" in series, \"same voltage\" in parallel\n:::\n\n**Marks are lost for:** adding the ratings in series; saying the 60 W bulb is always brighter; a choice of bulb with no reason.",
+  "scheme": [
+   {
+    "step": "Series: $P_s=\\dfrac{P_1P_2}{P_1+P_2}=24$ W.",
+    "marks": 0.5
+   },
+   {
+    "step": "Same current, $P=I^2R$: the 40 W bulb (larger $R$) is brighter.",
+    "marks": 0.5
+   },
+   {
+    "step": "Parallel: $P_p=P_1+P_2=100$ W.",
+    "marks": 0.5
+   },
+   {
+    "step": "Same voltage, $P=V^2/R$: the 60 W bulb is brighter.",
+    "marks": 0.5
+   }
+  ],
+  "hint": "First compare the two resistances using R = V²/P. Then choose I²R where the current is the same and V²/R where the voltage is the same.",
+  "topic": "Electrical power"
+ },
+ {
+  "id": "phy-03-q19",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A car battery has emf 12 V and internal resistance 0.05 Ω. The largest current it can supply is",
+  "options": [
+   "0.6 A",
+   "12 A",
+   "24 A",
+   "240 A"
+  ],
+  "answer": "D",
+  "model_answer": "**(D) 240 A.** The current is largest when the outer resistance is zero: $I=\\varepsilon/r=12/0.05=240$ A.",
+  "hint": "The largest current flows when the outer resistance is zero.",
+  "topic": "EMF and internal resistance"
+ },
+ {
+  "id": "phy-03-q20",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Two bulbs rated 25 W, 220 V and 100 W, 220 V are joined in series across 220 V. Take their resistances as constant. Which statement is correct?",
+  "options": [
+   "The 100 W bulb is brighter; the total is 125 W",
+   "The 25 W bulb is brighter; the total is 20 W",
+   "Both are equally bright; the total is 62.5 W",
+   "The 25 W bulb is brighter; the total is 125 W"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $R=V^2/P$, so the 25 W bulb has four times the resistance. With the same current it takes four times the power. Total $=\\dfrac{25\\times100}{125}=20$ W.",
+  "hint": "Find which bulb has the larger resistance, then use the fact that the current is the same.",
+  "topic": "Electrical power"
+ },
+ {
+  "id": "phy-03-q21",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "For which of these can the same current flow at more than one voltage?",
+  "options": [
+   "Copper wire",
+   "Bulb filament",
+   "Gallium arsenide",
+   "Manganin wire"
+  ],
+  "answer": "C",
+  "model_answer": "**(C) Gallium arsenide.** Its current rises, dips and rises again, so one value of $I$ can go with several values of $V$.",
+  "hint": "Look for a graph that rises, falls and rises again.",
+  "topic": "Limitations of Ohm's law"
+ },
+ {
+  "id": "phy-03-q22",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** Bending the wires that meet at a junction does not change Kirchhoff's junction rule.<br>**Reason (R):** Currents at a junction are added by the law of vector addition.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A is true: the rule is only conservation of charge, whatever the angles. R is false: current is a scalar, so currents add as plain numbers.",
+  "hint": "Is electric current a vector?",
+  "topic": "Kirchhoff rules"
+ },
+ {
+  "id": "phy-03-q23",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A copper wire 2.5 m long and 1.5 mm² in cross-section carries 2.4 A. Copper has $8.5\\times10^{28}$ free electrons per m³. How long does an electron take to drift from one end to the other? Why does a lamp joined to this wire still light at once?",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $l=2.5$ m, $A=1.5\\times10^{-6}$ m², $I=2.4$ A, $n=8.5\\times10^{28}$ m⁻³<br>\n**To find:** time $t$ to drift the length $l$\n\n**Formula:** $I=neAv_d$ and $t=\\dfrac{l}{v_d}$\n\n**Solution:**\n\n$$neA=2.04\\times10^{4}\\ \\text{C m}^{-1}$$\n\n$$v_d=\\frac{2.4}{2.04\\times10^{4}}$$\n\n$$v_d=1.18\\times10^{-4}\\ \\text{m s}^{-1}$$\n\n$$t=\\frac{2.5}{1.18\\times10^{-4}}$$\n\n$$\\boxed{t\\approx2.1\\times10^{4}\\ \\text{s}\\approx5.9\\ \\text{h}}$$\n\nThe lamp lights at once because <mark>the <u>electric field</u> is set up along the whole wire almost at the speed of light</mark>, so electrons everywhere start to drift together.\n\n:::tip Your answer must contain\n- the area in m²\n- $v_d$ with its unit, then the time\n- the field, not the electrons, travels fast\n:::\n\n**Marks are lost for:** leaving the area in mm²; saying that electrons travel at the speed of light.",
+  "scheme": [
+   {
+    "step": "$v_d=\\dfrac{I}{neA}=1.18\\times10^{-4}$ m s⁻¹",
+    "marks": 0.5
+   },
+   {
+    "step": "$t=\\dfrac{l}{v_d}\\approx2.1\\times10^4$ s (5.9 h)",
+    "marks": 0.5
+   },
+   {
+    "step": "The field is set up along the wire almost at the speed of light, so all the electrons start drifting together",
+    "marks": 1
+   }
+  ],
+  "hint": "Find the drift speed from I = neAv_d first, then use time = distance ÷ speed.",
+  "topic": "Drift velocity"
+ },
+ {
+  "id": "phy-03-q24",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A metal wire has a resistance of 4.0 Ω at 25 °C and 5.2 Ω at 100 °C. Find its temperature coefficient of resistance, taking 25 °C as the reference temperature. What would its resistance be at 0 °C?",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $R_1=4.0\\ \\Omega$ at $T_1=25$ °C; $R_2=5.2\\ \\Omega$ at $T_2=100$ °C<br>\n**To find:** $\\alpha$, and $R$ at 0 °C\n\n**Formula:** $R_2=R_1\\left[1+\\alpha(T_2-T_1)\\right]$\n\n**Solution:**\n\n$$\\alpha=\\frac{R_2-R_1}{R_1(T_2-T_1)}$$\n\n$$\\alpha=\\frac{5.2-4.0}{4.0\\times75}$$\n\n$$\\boxed{\\alpha=4.0\\times10^{-3}\\ {}^\\circ\\text{C}^{-1}}$$\n\nAt 0 °C the change from the reference is $-25$ °C:\n\n$$R=4.0\\left[1-4.0\\times10^{-3}\\times25\\right]$$\n\n$$\\boxed{R=3.6\\ \\Omega}$$\n\n<mark>α is <u>positive</u>, as for every metal: cooler means less resistance.</mark>\n\n:::tip Your answer must contain\n- the formula with the reference resistance below\n- α with its unit\n- a minus sign for the change to 0 °C\n:::\n\n**Marks are lost for:** dividing by 5.2 instead of 4.0; leaving out the unit of α.",
+  "scheme": [
+   {
+    "step": "$\\alpha=\\dfrac{R_2-R_1}{R_1(T_2-T_1)}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\alpha=4.0\\times10^{-3}$ °C⁻¹",
+    "marks": 0.5
+   },
+   {
+    "step": "$R=4.0[1+4.0\\times10^{-3}\\times(0-25)]$",
+    "marks": 0.5
+   },
+   {
+    "step": "$R=3.6\\ \\Omega$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Divide the change of resistance by the resistance at 25 °C and by the change of temperature.",
+  "topic": "Temperature dependence"
+ },
+ {
+  "id": "phy-03-q25",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A 12 V battery of internal resistance 0.5 Ω is charged by a 48 V dc supply through a series resistor of 11.5 Ω. Find the terminal voltage of the battery during charging. Why is the series resistor needed?",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\varepsilon=12$ V, $r=0.5\\ \\Omega$, supply 48 V, $R=11.5\\ \\Omega$<br>\n**To find:** terminal voltage $V$ while charging\n\n**Formula:** $I=\\dfrac{V_s-\\varepsilon}{R+r}$ and $V=\\varepsilon+Ir$\n\n**Solution:** the battery's emf opposes the supply.\n\n$$I=\\frac{48-12}{11.5+0.5}=3.0\\ \\text{A}$$\n\n$$V=12+3.0\\times0.5$$\n\n$$\\boxed{V=13.5\\ \\text{V}}$$\n\n<mark>The series resistor <u>limits the charging current</u>.</mark> Without it the current would be $36/0.5=72$ A, which would overheat and damage the battery.\n\n:::tip Your answer must contain\n- the difference of the two voltages\n- a <u>plus</u> sign in $V=\\varepsilon+Ir$\n- the reason for the resistor, with the current it prevents\n:::\n\n**Marks are lost for:** using $V=\\varepsilon-Ir$ (that is for discharging); adding 48 V and 12 V.",
+  "scheme": [
+   {
+    "step": "$I=\\dfrac{48-12}{12}=3.0$ A",
+    "marks": 0.5
+   },
+   {
+    "step": "$V=\\varepsilon+Ir=13.5$ V",
+    "marks": 0.5
+   },
+   {
+    "step": "The resistor limits the charging current; without it 72 A would flow and damage the battery",
+    "marks": 1
+   }
+  ],
+  "hint": "While charging, the current enters at the + terminal, so Ir is added to the emf.",
+  "topic": "EMF and internal resistance"
+ },
+ {
+  "id": "phy-03-q26",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A nichrome heating element on a 230 V supply draws 4.6 A at first and 4.0 A after a few seconds. The room is at 25 °C and $\\alpha=1.7\\times10^{-4}$ °C⁻¹.<br>(a) Explain why the current falls and then becomes steady. [1]<br>(b) Find the steady temperature of the element. [2]",
+  "model_answer": "*How much to write: about 10 lines · 5 minutes*\n\n**(a)** The current heats the element. As the <u>temperature rises, its resistance rises</u>, so at the same voltage the current falls. A hotter element also loses heat faster. <mark>When the <u>heat lost each second equals the heat produced each second</u>, the temperature stops rising</mark>, and so do the changes in resistance and current.\n\n**(b) Given:** $V=230$ V, $I_1=4.6$ A at 25 °C, $I_2=4.0$ A, $\\alpha=1.7\\times10^{-4}$ °C⁻¹<br>\n**To find:** steady temperature $T_2$\n\n**Formula:** $R=\\dfrac VI$ and $R_2=R_1[1+\\alpha(T_2-T_1)]$\n\n**Solution:**\n\n$$R_1=\\frac{230}{4.6}=50\\ \\Omega$$\n\n$$R_2=\\frac{230}{4.0}=57.5\\ \\Omega$$\n\n$$T_2-T_1=\\frac{R_2-R_1}{\\alpha R_1}$$\n\n$$T_2-T_1=\\frac{7.5}{1.7\\times10^{-4}\\times50}$$\n\n$$T_2-T_1=882\\ {}^\\circ\\text{C}$$\n\n$$\\boxed{T_2\\approx907\\ {}^\\circ\\text{C}}$$\n\n:::tip Your answer must contain\n- resistance rises with temperature, so the current falls\n- heat lost = heat produced at the steady state\n- both resistances, then the temperature <u>difference</u>\n- the room temperature added at the end\n:::\n\n**Marks are lost for:** giving 882 °C as the final answer; writing only \"it reaches equilibrium\" without saying what is balanced.",
+  "scheme": [
+   {
+    "step": "Heating raises the resistance, so the current falls",
+    "marks": 0.5
+   },
+   {
+    "step": "Steady when heat lost per second equals heat produced per second",
+    "marks": 0.5
+   },
+   {
+    "step": "$R_1=50\\ \\Omega$ and $R_2=57.5\\ \\Omega$",
+    "marks": 0.5
+   },
+   {
+    "step": "$R_2=R_1[1+\\alpha(T_2-T_1)]$",
+    "marks": 0.5
+   },
+   {
+    "step": "$T_2-T_1=882$ °C",
+    "marks": 0.5
+   },
+   {
+    "step": "$T_2\\approx907$ °C",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Use the first and the steady current to get two resistances.",
+  "topic": "Temperature dependence"
+ },
+ {
+  "id": "phy-03-q27",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A town clinic needs 33 kW. It is fed through a cable of resistance 0.4 Ω.<br>(a) Derive an expression for the power wasted in the cable when power $P$ is delivered at voltage $V$. [1]<br>(b) Find the power wasted if the delivery voltage is 220 V, and if it is 11 kV. [1½]<br>(c) What does this say about transmission lines? [½]",
+  "model_answer": "*How much to write: about 10 lines · 5 minutes*\n\n**(a)** To deliver $P$ at voltage $V$ the current is $I=\\dfrac PV$. The cable, of resistance $R_c$, wastes\n\n$$P_c=I^2R_c$$\n\n$$\\boxed{P_c=\\frac{P^2R_c}{V^2}}$$\n\n**(b) At 220 V:**\n\n$$I=\\frac{33000}{220}=150\\ \\text{A}$$\n\n$$P_c=150^2\\times0.4$$\n\n$$\\boxed{P_c=9000\\ \\text{W}}$$\n\n**At 11 kV:**\n\n$$I=\\frac{33000}{11000}=3\\ \\text{A}$$\n\n$$P_c=3^2\\times0.4$$\n\n$$\\boxed{P_c=3.6\\ \\text{W}}$$\n\n**(c)** <mark>For the same power the loss is <u>inversely proportional to $V^2$</u></mark>, so power is sent at high voltage and lowered by a transformer near the user.\n\n:::tip Your answer must contain\n- $I=P/V$ before $I^2R_c$\n- two currents and two losses, with units\n- loss ∝ 1/V²\n:::\n\n**Marks are lost for:** using $V^2/R_c$ with the delivery voltage: that voltage is not across the cable.",
+  "scheme": [
+   {
+    "step": "$I=P/V$",
+    "marks": 0.5
+   },
+   {
+    "step": "$P_c=\\dfrac{P^2R_c}{V^2}$",
+    "marks": 0.5
+   },
+   {
+    "step": "220 V: 150 A, 9000 W",
+    "marks": 0.75
+   },
+   {
+    "step": "11 kV: 3 A, 3.6 W",
+    "marks": 0.75
+   },
+   {
+    "step": "Loss varies as $1/V^2$, so high voltage is used",
+    "marks": 0.5
+   }
+  ],
+  "hint": "First find the current from P = VI; the loss is that current squared times the cable resistance.",
+  "topic": "Electrical power"
+ },
+ {
+  "id": "phy-03-q28",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "Twelve wires, each of resistance 6 Ω, are joined to form a cube. A 12 V battery of negligible internal resistance is connected across two diagonally opposite corners. Find (a) the equivalent resistance and (b) the current in each edge.",
+  "model_answer": "*How much to write: about 9 lines and one figure · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 228\" role=\"img\" aria-label=\"Cube of twelve equal wires with the current entering at one corner and leaving at the opposite corner\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,200L190,200\" class=\"u\" stroke-width=\"3\"/><path d=\"M144.4,200L136.6,204.5L136.6,195.5Z\" class=\"uf\" stroke=\"none\"/><path d=\"M70,200L70,90\" class=\"u\" stroke-width=\"3\"/><path d=\"M70,131.8L74.5,139.6L65.5,139.6Z\" class=\"uf\" stroke=\"none\"/><path d=\"M70,200L140,148\" class=\"u\" stroke-width=\"3\"/><path d=\"M113.4,167.8L109.8,176L104.5,168.8Z\" class=\"uf\" stroke=\"none\"/><path d=\"M190,200L260,148\" stroke-width=\"1.5\"/><path d=\"M233.4,167.8L229.8,176L224.5,168.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M190,200L190,90\" stroke-width=\"1.5\"/><path d=\"M190,131.8L194.5,139.6L185.5,139.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,90L190,90\" stroke-width=\"1.5\"/><path d=\"M144.4,90L136.6,94.5L136.6,85.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,90L140,38\" stroke-width=\"1.5\"/><path d=\"M113.4,57.8L109.8,66L104.5,58.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M140,148L260,148\" stroke-width=\"1.5\"/><path d=\"M214.4,148L206.6,152.5L206.6,143.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M140,148L140,38\" stroke-width=\"1.5\"/><path d=\"M140,79.8L144.5,87.6L135.5,87.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,148L260,38\" class=\"u\" stroke-width=\"3\"/><path d=\"M260,79.8L264.5,87.6L255.5,87.6Z\" class=\"uf\" stroke=\"none\"/><path d=\"M190,90L260,38\" class=\"u\" stroke-width=\"3\"/><path d=\"M233.4,57.8L229.8,66L224.5,58.8Z\" class=\"uf\" stroke=\"none\"/><path d=\"M140,38L260,38\" class=\"u\" stroke-width=\"3\"/><path d=\"M214.4,38L206.6,42.5L206.6,33.5Z\" class=\"uf\" stroke=\"none\"/><path d=\"M28,200L62,200\"/><path d=\"M62,200L55.9,203.5L55.9,196.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M268,38L304,38\"/><path d=\"M304,38L297.9,41.5L297.9,34.5Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"200\" r=\"6\" fill=\"#E0B400\" stroke=\"currentColor\"/><circle cx=\"70\" cy=\"90\" r=\"6\" fill=\"#E0B400\" stroke=\"currentColor\"/><circle cx=\"140\" cy=\"148\" r=\"6\" fill=\"#E0B400\" stroke=\"currentColor\"/><circle cx=\"70\" cy=\"200\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"260\" cy=\"148\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"190\" cy=\"90\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"140\" cy=\"38\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"260\" cy=\"38\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"26\" y=\"192\" font-style=\"italic\">3I</text><text x=\"300\" y=\"28\" font-style=\"italic\">3I</text><text x=\"66\" y=\"219\">A</text><text x=\"130\" y=\"219\" font-style=\"italic\">I</text><text x=\"58\" y=\"150\" font-style=\"italic\">I</text><text x=\"232\" y=\"184\" text-anchor=\"start\" font-style=\"italic\">I/2</text><text x=\"104\" y=\"84\" font-style=\"italic\">I/2</text><text x=\"248\" y=\"18\">C′</text><text x=\"200\" y=\"28\" font-style=\"italic\">I</text><text x=\"272\" y=\"98\" text-anchor=\"start\" font-style=\"italic\">I</text></g></svg>\n<figcaption>Currents by symmetry: I, I/2, I along any path.</figcaption>\n</figure>\n\n**Given:** $R=6\\ \\Omega$ for each edge, $\\varepsilon=12$ V<br>\n**To find:** $R_\\text{eq}$ and the current in each edge\n\n**Solution:** the three edges at A are placed <u>alike</u>, so each carries the same current $I$. At the next corners each $I$ divides into two equal parts, $I/2$. By symmetry the last three edges carry $I$ again.\n\nLoop rule along one path from A to C′ and back through the battery:\n\n$$\\varepsilon-IR-\\frac I2R-IR=0$$\n\n$$\\varepsilon=\\frac52IR$$\n\nThe battery gives $3I$, so\n\n$$R_\\text{eq}=\\frac{\\varepsilon}{3I}=\\frac56R$$\n\n$$\\boxed{R_\\text{eq}=5\\ \\Omega}$$\n\n$$3I=\\frac{12}{5}=2.4\\ \\text{A}$$\n\n<mark>Six edges, three at A and three at C′, carry **0.8 A** each; the other six carry **0.4 A** each.</mark>\n\n:::tip Your answer must contain\n- a cube with currents marked\n- the word <u>symmetry</u> as the reason for equal currents\n- one loop equation\n- both edge currents\n:::\n\n**Marks are lost for:** treating the edges as simple series and parallel sets without a reason; giving only the total current.",
+  "scheme": [
+   {
+    "step": "Symmetry: currents $I$, $I/2$, $I$ marked on the cube",
+    "marks": 1
+   },
+   {
+    "step": "$\\varepsilon=\\frac52IR$ from one loop",
+    "marks": 0.5
+   },
+   {
+    "step": "$R_\\text{eq}=\\frac56R=5\\ \\Omega$",
+    "marks": 0.5
+   },
+   {
+    "step": "Total 2.4 A; edges 0.8 A and 0.4 A",
+    "marks": 1
+   }
+  ],
+  "hint": "The three edges at the first corner are alike. How must the current divide there, and at the next corners?",
+  "topic": "Kirchhoff rules"
+ },
+ {
+  "id": "phy-03-q29",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "In a Wheatstone bridge AB = 1 Ω, BC = 10 Ω, AD = 3 Ω and DC = 2 Ω. A galvanometer of resistance 4 Ω joins B and D. A 12 V cell of negligible internal resistance is connected with its positive terminal at A and its negative terminal at C.<br>(a) Show that the bridge is not balanced. [1]<br>(b) Use Kirchhoff's rules to find the current through the galvanometer and its direction. [3]<br>(c) To what value must DC be changed to balance the bridge? [1]",
+  "model_answer": "*How much to write: about 14 lines and the circuit · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 242\" role=\"img\" aria-label=\"Wheatstone bridge with resistances 1, 10, 3 and 2 ohm, a 4 ohm galvanometer and a 12 volt cell\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(105,61) rotate(-35.3)\"><path d=\"M-67.4,0L-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0L67.4,0\"/></g><g transform=\"translate(215,61) rotate(35.3)\"><path d=\"M-67.4,0L-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0L67.4,0\"/></g><g transform=\"translate(105,139) rotate(35.3)\"><path d=\"M-67.4,0L-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0L67.4,0\"/></g><g transform=\"translate(215,139) rotate(-35.3)\"><path d=\"M-67.4,0L-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0L67.4,0\"/></g><path d=\"M160,22L160,88\"/><circle cx=\"160\" cy=\"100\" r=\"12\"/><path d=\"M160,112L160,178\"/><path d=\"M172,40L172,72\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M172,72L168.5,65.9L175.5,65.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,100L16,100L16,212L130,212\"/><g transform=\"translate(160,212) rotate(180)\"><path d=\"M-30,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L30,0\"/></g><path d=\"M190,212L304,212L304,100L270,100\"/><path d=\"M69,98.8L89.9,84\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M89.9,84L87,90.3L82.9,84.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M69,101.2L89.9,116\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M89.9,116L82.9,115.4L87,109.7Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"92\" y=\"48\" text-anchor=\"end\">1 Ω</text><text x=\"228\" y=\"48\" text-anchor=\"start\">10 Ω</text><text x=\"92\" y=\"160\" text-anchor=\"end\">3 Ω</text><text x=\"228\" y=\"160\" text-anchor=\"start\">2 Ω</text><text x=\"160\" y=\"105\">G</text><text x=\"178\" y=\"105\" text-anchor=\"start\">4 Ω</text><text x=\"180\" y=\"62\" text-anchor=\"start\" font-style=\"italic\">I₃</text><text x=\"160\" y=\"14\">B</text><text x=\"160\" y=\"196\">D</text><text x=\"42\" y=\"92\" text-anchor=\"end\">A</text><text x=\"278\" y=\"92\" text-anchor=\"start\">C</text><text x=\"160\" y=\"236\">12 V</text><text x=\"94\" y=\"92\" text-anchor=\"start\" font-style=\"italic\">I₁</text><text x=\"94\" y=\"118\" text-anchor=\"start\" font-style=\"italic\">I₂</text></g></svg>\n<figcaption>I₁ in AB, I₂ in AD, I₃ through the galvanometer from B to D.</figcaption>\n</figure>\n\n**(a)** At balance $\\dfrac{AB}{BC}=\\dfrac{AD}{DC}$. Here\n\n$$\\frac{1}{10}\\ne\\frac{3}{2}$$\n\nso the bridge is <u>not balanced</u>.\n\n**(b)** Let $I_1$ flow in AB, $I_2$ in AD and $I_3$ from B to D. By the **junction rule**, BC carries $I_1-I_3$ and DC carries $I_2+I_3$.\n\nLoop ABDA:\n\n$$I_1+4I_3-3I_2=0$$\n\nLoop BCDB:\n\n$$10(I_1-I_3)-2(I_2+I_3)-4I_3=0$$\n\n$$5I_1-I_2-8I_3=0$$\n\nPath A–D–C and the cell:\n\n$$3I_2+2(I_2+I_3)=12$$\n\n$$5I_2+2I_3=12$$\n\nFrom the first, $I_1=3I_2-4I_3$. Put this in the second:\n\n$$14I_2=28I_3$$\n\n$$I_2=2I_3$$\n\nThen $10I_3+2I_3=12$:\n\n$$\\boxed{I_3=1.0\\ \\text{A}}$$\n\n<mark>$I_3$ is positive, so the current flows <u>from B to D</u>.</mark> Also $I_2=2.0$ A and $I_1=2.0$ A.\n\n**Check:** AB and BC together: $2\\times1+1\\times10=12$ V.\n\n**(c)** For balance\n\n$$DC=\\frac{AD\\times BC}{AB}=\\frac{3\\times10}{1}$$\n\n$$\\boxed{DC=30\\ \\Omega}$$\n\n:::tip Your answer must contain\n- the circuit with three marked currents\n- the junction rule used at B and D\n- three independent loop equations\n- size <u>and</u> direction of the galvanometer current\n:::\n\n**Marks are lost for:** using $P/Q=R/S$ in part (b); a sign slip when a loop runs against a current; no direction.",
+  "scheme": [
+   {
+    "step": "$\\frac1{10}\\ne\\frac32$, so not balanced",
+    "marks": 1
+   },
+   {
+    "step": "Circuit with currents; junction rule at B and D",
+    "marks": 0.5
+   },
+   {
+    "step": "Three correct loop equations",
+    "marks": 1.5
+   },
+   {
+    "step": "$I_3=1.0$ A",
+    "marks": 0.5
+   },
+   {
+    "step": "From B to D",
+    "marks": 0.5
+   },
+   {
+    "step": "$DC=30\\ \\Omega$",
+    "marks": 1
+   }
+  ],
+  "hint": "Mark I₁, I₂ and I₃, and use the junction rule at B and D so that only three letters are left.",
+  "topic": "Kirchhoff rules"
+ },
+ {
+  "id": "phy-03-q30",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "(a) Starting from the drift velocity, derive $\\vec j=\\sigma\\vec E$ and obtain $\\sigma$ in terms of $n$, $e$, $\\tau$ and $m$. [2]<br>(b) Silver has density $10.5\\times10^3$ kg m⁻³, molar mass 108 g mol⁻¹ and resistivity $1.6\\times10^{-8}$ Ω m. Taking one free electron per atom, find $n$ and the relaxation time. ($N_A=6.02\\times10^{23}$ mol⁻¹, $m=9.1\\times10^{-31}$ kg) [2]<br>(c) On heating, the resistivity of silver rises but that of silicon falls. Explain. [1]",
+  "model_answer": "*How much to write: about 14 lines · 10 minutes*\n\n**(a)** In a field $\\vec E$ an electron accelerates at $-e\\vec E/m$ between collisions. Averaged over all the free electrons, with <u>relaxation time</u> $\\tau$,\n\n$$\\vec v_d=-\\frac{e\\tau}{m}\\vec E$$\n\nThe <u>current density</u> is charge per unit volume × drift velocity:\n\n$$\\vec j=-ne\\,\\vec v_d$$\n\n$$\\vec j=\\frac{ne^2\\tau}{m}\\vec E$$\n\nCompare with $\\vec j=\\sigma\\vec E$:\n\n$$\\boxed{\\sigma=\\frac{ne^2\\tau}{m}}$$\n\n**(b)** One cubic metre of silver has a mass of $10.5\\times10^6$ g, and there is one free electron per atom.\n\n$$n=\\frac{10.5\\times10^6}{108}\\times6.02\\times10^{23}$$\n\n$$\\boxed{n=5.85\\times10^{28}\\ \\text{m}^{-3}}$$\n\nFrom $\\rho=\\dfrac{m}{ne^2\\tau}$:\n\n$$\\tau=\\frac{m}{ne^2\\rho}$$\n\n$$ne^2=1.50\\times10^{-9}\\ \\text{C}^2\\,\\text{m}^{-3}$$\n\n$$\\tau=\\frac{9.1\\times10^{-31}}{1.50\\times10^{-9}\\times1.6\\times10^{-8}}$$\n\n$$\\boxed{\\tau\\approx3.8\\times10^{-14}\\ \\text{s}}$$\n\n**(c)** $\\rho=\\dfrac{m}{ne^2\\tau}$. In silver $n$ stays the same, while faster shaking ions make collisions more frequent: <mark><u>$\\tau$ falls</u>, so ρ rises.</mark> In silicon many more carriers are set free: <mark><u>$n$ rises steeply</u>, which outweighs the fall in $\\tau$, so ρ falls.</mark>\n\n:::tip Your answer must contain\n- the minus sign of the electron cancelling in $\\vec j$\n- mass per m³ in grams when the molar mass is in grams\n- $n$ for silicon, $\\tau$ for silver\n:::\n\n**Marks are lost for:** forgetting to square $e$; saying \"resistance rises because electrons move faster\" without naming $\\tau$.",
+  "scheme": [
+   {
+    "step": "$\\vec v_d=-\\dfrac{e\\tau}{m}\\vec E$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\vec j=-ne\\vec v_d=\\dfrac{ne^2\\tau}{m}\\vec E$",
+    "marks": 1
+   },
+   {
+    "step": "$\\sigma=\\dfrac{ne^2\\tau}{m}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$n=5.85\\times10^{28}$ m⁻³",
+    "marks": 1
+   },
+   {
+    "step": "$\\tau\\approx3.8\\times10^{-14}$ s",
+    "marks": 1
+   },
+   {
+    "step": "Silver: $\\tau$ falls. Silicon: $n$ rises much more",
+    "marks": 1
+   }
+  ],
+  "hint": "For (b), first count the atoms in one cubic metre; then turn ρ = m/ne²τ round.",
+  "topic": "Resistivity"
+ },
+ {
+  "id": "phy-03-q31",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A thermometer without mercury.** Hospital instruments are sterilised in hot steam under pressure. The temperature is read with a platinum wire whose resistance is measured by passing a very small current. The wire has a resistance of 100.0 Ω in melting ice and 138.5 Ω in steam at 100 °C. Inside the steriliser it reads 151.6 Ω. Assume that the resistance rises uniformly with temperature.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "The temperature inside the steriliser is",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "**Assertion (A):** The resistance of a semiconductor falls as its temperature rises.<br>**Reason (R):** The relaxation time of charge carriers increases with temperature.",
     "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "Both A and R are false."
+     "51.6 °C",
+     "121 °C",
+     "134 °C",
+     "151.6 °C"
     ],
     "answer": "C",
-    "model_answer": "**(C)** A is true because the number of carriers rises sharply. R is false: the relaxation time decreases with temperature.",
-    "topic": "Temperature dependence"
-  },
-  {
-    "id": "phy-03-q07",
-    "chapter": "ch-03",
-    "type": "ar",
+    "model_answer": "**(C)** $t=\\dfrac{151.6-100.0}{138.5-100.0}\\times100=134$ °C."
+   },
+   {
+    "id": "ii",
+    "stem": "The temperature coefficient of the wire, taking 0 °C as reference, is",
     "marks": 1,
-    "stars": 1,
-    "label": "PYQ-style",
-    "stem": "**Assertion (A):** The element of an electric heater is made of nichrome.<br>**Reason (R):** Nichrome has a low temperature coefficient of resistance.",
     "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "Both A and R are false."
+     "$3.85\\times10^{-3}$ °C⁻¹",
+     "$3.85\\times10^{-1}$ °C⁻¹",
+     "$1.385$ °C⁻¹",
+     "$2.78\\times10^{-3}$ °C⁻¹"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $\\alpha=\\dfrac{38.5}{100\\times100}=3.85\\times10^{-3}$ °C⁻¹."
+   },
+   {
+    "id": "iii",
+    "stem": "Only a very small current is passed through the wire, because a larger one would",
+    "marks": 1,
+    "options": [
+     "break Ohm's law at once",
+     "heat the wire and make the reading too high",
+     "lower the relaxation time to zero",
+     "reverse the drift of the electrons"
     ],
     "answer": "B",
-    "model_answer": "**(B)** Both are true, but nichrome is used for heaters because of its high resistivity and high melting point (and it does not oxidise easily). Its low α is why it suits standard resistors.",
-    "topic": "Resistivity"
-  },
-  {
-    "id": "phy-03-q08",
-    "chapter": "ch-03",
-    "type": "case",
-    "marks": 4,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "**How fast do electrons move?** A copper wire of cross-section $2.0\\times10^{-6}$ m² carries 3.4 A. Copper has $8.5\\times10^{28}$ free electrons per m³; $e=1.6\\times10^{-19}$ C. Even so, a bulb lights the instant the switch is closed.",
-    "parts": [
-      {
-        "id": "i",
-        "stem": "The drift speed is about",
-        "marks": 1,
-        "options": [
-          "$1.25\\times10^{-4}$ m/s",
-          "$1.25\\times10^{-2}$ m/s",
-          "$3\\times10^{8}$ m/s",
-          "$2.5\\times10^{-5}$ m/s"
-        ],
-        "answer": "A",
-        "model_answer": "**(A)** $v_d=\\dfrac{I}{neA}=\\dfrac{3.4}{8.5\\times10^{28}\\times1.6\\times10^{-19}\\times2\\times10^{-6}}=1.25\\times10^{-4}$ m/s."
-      },
-      {
-        "id": "ii",
-        "stem": "The same current through a copper wire of half the cross-section gives a drift speed that is",
-        "marks": 1,
-        "options": [
-          "half",
-          "the same",
-          "double",
-          "four times"
-        ],
-        "answer": "C",
-        "model_answer": "**(C)** $v_d\\propto1/A$ at fixed $I$."
-      },
-      {
-        "id": "iii",
-        "stem": "The bulb lights at once because",
-        "marks": 1,
-        "options": [
-          "electrons move at the speed of light",
-          "the electric field is set up along the wire almost at the speed of light",
-          "the bulb stores charge",
-          "drift speed rises sharply at switch-on"
-        ],
-        "answer": "B",
-        "model_answer": "**(B)** Electrons all along the wire start drifting together as soon as the field is established."
-      },
-      {
-        "id": "iv",
-        "stem": "If the relaxation time of the electrons doubled, their mobility would",
-        "marks": 1,
-        "options": [
-          "halve",
-          "stay the same",
-          "double",
-          "become four times"
-        ],
-        "answer": "C",
-        "model_answer": "**(C)** $\\mu=e\\tau/m\\propto\\tau$."
-      }
+    "model_answer": "**(B)** Joule heating $I^2R$ would make the wire hotter than the steam around it."
+   },
+   {
+    "id": "iv",
+    "stem": "Manganin would be a poor choice for this wire because",
+    "marks": 1,
+    "options": [
+     "it melts below 134 °C",
+     "it is an insulator",
+     "its resistance hardly changes with temperature",
+     "its resistance falls with temperature"
     ],
-    "topic": "Drift velocity",
-    "hint": "v_d = I/(neA). Drift speed is tiny, yet the field travels along the wire almost at the speed of light.",
-    "model_answer": "*How much to write: 4 one-line answers: option letter + reason · 4 minutes*\n\n**(i) (A) $1.25\\times10^{-4}$ m/s.**\n\n$$v_d=\\frac{I}{neA}$$\n\nHere $neA=8.5\\times10^{28}\\times1.6\\times10^{-19}\\times2\\times10^{-6}=2.72\\times10^{4}$ C m⁻¹.\n\n$$v_d=\\frac{3.4}{2.72\\times10^{4}}$$\n\n$$v_d=1.25\\times10^{-4}\\ \\text{m s}^{-1}$$\n\n**(ii) (C) double.** At fixed I, $v_d\\propto1/A$.\n\n**(iii) (B)** <mark>the electric field is set up along the wire almost at the speed of light</mark>, so electrons everywhere start drifting together.\n\n**(iv) (C) double.** Mobility $\\mu=e\\tau/m\\propto\\tau$.\n\n:::tip Your answer must contain\n- the option letter for each part\n- a one-line reason or the working for every numerical part\n:::\n\n**Marks are lost for:** saying electrons move at the speed of light; halving in (ii)."
-  },
-  {
-    "id": "phy-03-q09",
-    "chapter": "ch-03",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "Derive the relation $I=neAv_d$ between current and drift velocity.",
-    "model_answer": "*How much to write: 3–4 lines with a small sketch of the wire · 3 minutes*\n\nTake a conductor of cross-section $A$ with $n$ free electrons per m³, drifting at $v_d$.\n\nIn time $\\Delta t$, every electron within a length $v_d\\Delta t$ behind a cross-section crosses it. Number crossing:\n\n$$N=nAv_d\\Delta t$$\n\nCharge crossing:\n\n$$\\Delta q=neAv_d\\Delta t$$\n\n$$\\boxed{I=\\frac{\\Delta q}{\\Delta t}=neAv_d}$$\n\n<mark>Current is proportional to the drift speed.</mark>\n\n:::tip Your answer must contain\n- the <u>cylinder of length $v_d\\Delta t$</u> idea\n- number of electrons, then charge, then $I=\\Delta q/\\Delta t$\n:::\n\n**Marks are lost for:** writing the result without the counting step.",
-    "scheme": [
-      {
-        "step": "Conductor of area $A$ with $n$ free electrons per m³ drifting at $v_d$. In time $\\Delta t$, electrons within a length $v_d\\Delta t$ cross a section: number $=nAv_d\\Delta t$.",
-        "marks": 1
-      },
-      {
-        "step": "Charge $\\Delta q=neAv_d\\Delta t$, so $I=\\Delta q/\\Delta t=\\boxed{neAv_d}$.",
-        "marks": 1
-      }
-    ],
-    "hint": "Count the electrons in a cylinder of length v_d Δt behind the cross-section.",
-    "topic": "Drift velocity"
-  },
-  {
-    "id": "phy-03-q10",
-    "chapter": "ch-03",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "Cells of emf 1.5 V and 2.0 V, with internal resistances 1 Ω and 2 Ω, are connected in parallel (positive to positive). Find the emf and internal resistance of the equivalent cell.",
-    "model_answer": "*How much to write: about 5 lines, two boxed answers · 3 minutes*\n\n**Given:** $\\varepsilon_1=1.5$ V, $r_1=1\\ \\Omega$; $\\varepsilon_2=2.0$ V, $r_2=2\\ \\Omega$, in parallel<br>\n**To find:** $\\varepsilon_\\text{eq}$ and $r_\\text{eq}$\n\n**Formula:**\n\n$$\\varepsilon_\\text{eq}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$$\n\n$$r_\\text{eq}=\\frac{r_1r_2}{r_1+r_2}$$\n\n**Solution:**\n\n$$\\varepsilon_\\text{eq}=\\frac{1.5\\times2+2.0\\times1}{1+2}=\\frac{5}{3}$$\n\n$$\\boxed{\\varepsilon_\\text{eq}\\approx1.67\\ \\text{V}}$$\n\n$$r_\\text{eq}=\\frac{1\\times2}{1+2}$$\n\n$$\\boxed{r_\\text{eq}\\approx0.67\\ \\Omega}$$\n\nThe equivalent emf lies <u>between</u> the two emfs, and <mark>the internal resistance is smaller than either</mark>: that is why cells are put in parallel to draw a larger current.\n\n:::tip Your answer must contain\n- both <u>formulas</u> written before the numbers\n- $\\varepsilon_\\text{eq}$ with unit V and $r_\\text{eq}$ with unit Ω\n:::\n\n**Marks are lost for:** adding the emfs (3.5 V) as if in series; writing $r_1+r_2$ for the internal resistance; dropping units.",
-    "scheme": [
-      {
-        "step": "$\\varepsilon_\\text{eq}=\\dfrac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$, $r_\\text{eq}=\\dfrac{r_1r_2}{r_1+r_2}$",
-        "marks": 1
-      },
-      {
-        "step": "$\\varepsilon_\\text{eq}=\\dfrac{1.5\\times2+2\\times1}{3}=\\boxed{1.67\\text{ V}}$",
-        "marks": 0.5
-      },
-      {
-        "step": "$r_\\text{eq}=\\dfrac{2}{3}=\\boxed{0.67\\ \\Omega}$",
-        "marks": 0.5
-      }
-    ],
-    "topic": "Combination of cells",
-    "hint": "Cells in parallel share one terminal voltage. Use the parallel-cells formulas for ε_eq and r_eq."
-  },
-  {
-    "id": "phy-03-q11",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "Three branches join junctions $A$ (top) and $B$ (bottom). Left branch: a 12 V cell and a 2 Ω resistor. Middle branch: a 4 Ω resistor. Right branch: a 6 V cell and a 2 Ω resistor. The positive terminals of both cells face $A$. Use Kirchhoff's rules to find the current in each branch. Is the 6 V cell charging or discharging?",
-    "model_answer": "*How much to write: about 8 lines with the circuit and current arrows · 6 minutes*\n\n**Assume:** $I_1$ up the 12 V branch, $I_3$ up the 6 V branch, $I_2$ down the 4 Ω branch.\n\n**Junction A:**\n\n$$I_2=I_1+I_3$$\n\n**Left loop** (12 V, 2 Ω, 4 Ω):\n\n$$12-2I_1-4I_2=0$$\n\n**Right loop** (6 V, 2 Ω, 4 Ω):\n\n$$6-2I_3-4I_2=0$$\n\n**Solving:**\n\n$$\\boxed{I_1=2.4\\ \\text{A}}$$\n\n$$\\boxed{I_2=1.8\\ \\text{A}}$$\n\n$$\\boxed{I_3=-0.6\\ \\text{A}}$$\n\n$I_3$ is negative: 0.6 A actually flows <u>down</u> through the 6 V cell, entering at its + terminal. <mark>So the 6 V cell is being charged.</mark>\n\n:::tip Your answer must contain\n- assumed directions marked on a diagram\n- one junction and two loop equations\n- the meaning of the <u>negative sign</u>\n:::\n\n**Marks are lost for:** a sign slip in a loop equation; reporting −0.6 A without saying what it means.",
-    "scheme": [
-      {
-        "step": "Let $I_1$ flow up the 12 V branch, $I_3$ up the 6 V branch and $I_2$ down the 4 Ω. Junction $A$: $I_2=I_1+I_3$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Left loop: $12-2I_1-4I_2=0$; right loop: $6-2I_3-4I_2=0$.",
-        "marks": 1
-      },
-      {
-        "step": "Solving: $I_1=2.4$ A, $I_2=1.8$ A, $I_3=-0.6$ A.",
-        "marks": 1
-      },
-      {
-        "step": "$I_3$ is negative: 0.6 A flows down through the 6 V cell, from its + to its − terminal inside it, so the 6 V cell is being **charged**.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "Guess the directions, write one junction and two loop equations, and let the signs decide.",
-    "topic": "Kirchhoff rules"
-  },
-  {
-    "id": "phy-03-q12",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "Starting from the drift velocity of electrons, show that the resistivity of a conductor is $\\rho=\\dfrac{m}{ne^2\\tau}$. How does $\\rho$ of a metal change with temperature, and why?",
-    "model_answer": "*How much to write: about 9 lines · 7 minutes*\n\nBetween collisions an electron accelerates:\n\n$$a=-\\frac{eE}{m}$$\n\nAveraged over the <u>relaxation time</u> τ, the drift velocity is\n\n$$v_d=-\\frac{eE\\tau}{m}$$\n\nCurrent through area $A$, with $E=V/l$:\n\n$$I=neA|v_d|=\\frac{ne^2A\\tau}{m}\\cdot\\frac{V}{l}$$\n\n$$V=\\left(\\frac{m}{ne^2\\tau}\\right)\\frac{l}{A}\\,I$$\n\nCompare with $V=IR$ and $R=\\rho\\,l/A$:\n\n$$\\boxed{\\rho=\\frac{m}{ne^2\\tau}}$$\n\n**Effect of temperature (metal):** $n$ hardly changes, but as T rises the ions vibrate more, collisions become more frequent, <mark>τ falls, so ρ rises</mark>.\n\n:::tip Your answer must contain\n- $v_d=eE\\tau/m$ with τ named as relaxation time\n- $I=neAv_d$ used, then comparison with $R=\\rho l/A$\n- the temperature reason in terms of τ\n:::\n\n**Marks are lost for:** saying n falls with temperature in a metal; skipping the comparison step.",
-    "scheme": [
-      {
-        "step": "Between collisions $a=-\\dfrac{eE}{m}$; averaging over the relaxation time, $v_d=-\\dfrac{eE\\tau}{m}$.",
-        "marks": 1
-      },
-      {
-        "step": "$I=neAv_d=\\dfrac{ne^2A\\tau}{m}E$ with $E=V/l$.",
-        "marks": 0.5
-      },
-      {
-        "step": "$V=\\dfrac{ml}{ne^2\\tau A}I$, so $R=\\dfrac{m}{ne^2\\tau}\\cdot\\dfrac{l}{A}$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Compare with $R=\\rho l/A$: $\\boxed{\\rho=\\dfrac{m}{ne^2\\tau}}$",
-        "marks": 0.5
-      },
-      {
-        "step": "Metal: $n$ hardly changes, but collisions become more frequent as $T$ rises, so $\\tau$ falls and $\\rho$ rises.",
-        "marks": 0.5
-      }
-    ],
-    "topic": "Resistivity",
-    "hint": "Find v_d from a = eE/m acting for a time τ, put it into I = neAv_d, and compare V = IR with R = ρl/A."
-  },
-  {
-    "id": "phy-03-q13",
-    "chapter": "ch-03",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) State Kirchhoff's two rules. Use them to derive the balance condition of a Wheatstone bridge. Draw the circuit. [3]<br>(b) A Wheatstone bridge has $P=10\\ \\Omega$, $Q=15\\ \\Omega$, $R=6\\ \\Omega$ and $S=12\\ \\Omega$. What resistance must be joined in parallel with $S$ to balance the bridge? [2]",
-    "model_answer": "*How much to write: about 14 lines with the bridge diagram · 10 minutes*\n\n**(a) Kirchhoff's rules**\n\n- **Junction rule:** the currents entering a junction add up to the currents leaving it (<u>conservation of charge</u>).\n- **Loop rule:** the algebraic sum of the potential changes round any closed loop is zero (<u>conservation of energy</u>).\n\n**Wheatstone bridge:** $P$ in AB, $Q$ in BC, $R$ in AD, $S$ in DC; galvanometer between B and D; cell across A and C.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Wheatstone bridge with resistances P, Q, R, S and galvanometer G\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100,60) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,60) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(100,130) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,130) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(150,95) rotate(90)\"><path d=\"M-70,0L-10,0\"/><circle cx=\"0\" cy=\"0\" r=\"10\"/><path d=\"M10,0L70,0\"/></g><path d=\"M50,95L18,95\"/><path d=\"M18,95L18,192\"/><path d=\"M18,192L60,192\"/><g transform=\"translate(77.5,192) rotate(0)\"><path d=\"M-17.5,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L17.5,0\"/></g><path d=\"M95,192L282,192\"/><path d=\"M282,192L282,95\"/><path d=\"M282,95L250,95\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"99\" font-size=\"11\">G</text><text x=\"42\" y=\"88\" text-anchor=\"end\">A</text><text x=\"150\" y=\"16\">B</text><text x=\"258\" y=\"88\" text-anchor=\"start\">C</text><text x=\"160\" y=\"178\" text-anchor=\"start\">D</text><text x=\"88\" y=\"52\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"212\" y=\"52\" text-anchor=\"start\" font-style=\"italic\">Q</text><text x=\"88\" y=\"144\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"212\" y=\"144\" text-anchor=\"start\" font-style=\"italic\">S</text></g></svg>\n<figcaption>Wheatstone bridge: arms P, Q, R, S, galvanometer G across BD, cell across AC.</figcaption>\n</figure>\n\nAt balance $I_g=0$, so the same $I_1$ flows through $P$ and $Q$, and the same $I_2$ through $R$ and $S$.\n\nLoop ABDA:\n\n$$-I_1P+I_2R=0$$\n\nLoop BCDB:\n\n$$-I_1Q+I_2S=0$$\n\nDividing:\n\n$$\\boxed{\\frac{P}{Q}=\\frac{R}{S}}$$\n\n**(b) Given:** $P=10\\ \\Omega$, $Q=15\\ \\Omega$, $R=6\\ \\Omega$, $S=12\\ \\Omega$<br>\n**To find:** $x$ in parallel with $S$ for balance\n\n$$S'=\\frac{RQ}{P}=\\frac{6\\times15}{10}=9\\ \\Omega$$\n\n$$\\frac{12x}{12+x}=9$$\n\n$$12x=108+9x$$\n\n$$\\boxed{x=36\\ \\Omega}$$\n\n<mark>A parallel resistor lowers S from 12 Ω to the 9 Ω needed.</mark>\n\n:::tip Your answer must contain\n- both rules with what each <u>conserves</u>\n- a labelled bridge diagram\n- $I_g=0$ stated, two loop equations, the boxed condition\n- (b) the required S′ first, then the parallel step\n:::\n\n**Marks are lost for:** no diagram; skipping \"$I_g=0$\"; adding 3 Ω in series (series raises S).",
-    "scheme": [
-      {
-        "step": "(a) Junction rule: currents entering a junction add up to the currents leaving it (charge conservation). Loop rule: the algebraic sum of potential changes round a closed loop is zero (energy conservation).",
-        "marks": 1
-      },
-      {
-        "step": "Bridge $ABCD$: $P$ in $AB$, $Q$ in $BC$, $R$ in $AD$, $S$ in $DC$; galvanometer between $B$ and $D$; cell across $A$ and $C$ (diagram).",
-        "marks": 0.5
-      },
-      {
-        "step": "At balance $I_g=0$, so $I_1$ flows through $P$ and $Q$ and $I_2$ through $R$ and $S$. Loop $ABDA$: $-I_1P+I_2R=0$; loop $BCDB$: $-I_1Q+I_2S=0$.",
-        "marks": 1
-      },
-      {
-        "step": "Dividing: $\\boxed{\\dfrac{P}{Q}=\\dfrac{R}{S}}$",
-        "marks": 0.5
-      },
-      {
-        "step": "(b) Balance needs $S'=\\dfrac{RQ}{P}=\\dfrac{6\\times15}{10}=9\\ \\Omega$.",
-        "marks": 1
-      },
-      {
-        "step": "$\\dfrac{12x}{12+x}=9\\Rightarrow12x=108+9x\\Rightarrow\\boxed{x=36\\ \\Omega}$",
-        "marks": 1
-      }
-    ],
-    "hint": "At balance no current flows through the galvanometer, so B and D are at the same potential.",
-    "topic": "Wheatstone bridge"
-  },
-  {
-    "id": "phy-03-q14",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "(a) Two cells of emfs $\\varepsilon_1$, $\\varepsilon_2$ and internal resistances $r_1$, $r_2$ are joined in parallel, positive to positive. Derive the emf and internal resistance of the single cell that can replace them. [2]<br>(b) Cells of 3 V, 1 Ω and 6 V, 2 Ω are joined this way across a resistor of $\\frac43$ Ω. Find the current in the resistor. [1]",
-    "model_answer": "*How much to write: about 10 lines with the circuit · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Two cells in parallel between B and A, joined to a load resistor R\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M50,40L50,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M290,40L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M50,40L117,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,40) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,40L187,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,40) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,40L290,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,40L256,40\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,40.0L250.0,37.3L250.0,42.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,92L117,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g transform=\"translate(120,92) rotate(0)\"><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/></g><path d=\"M123,92L187,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(200,92) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M213,92L290,92\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M236,92L256,92\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M256.0,92.0L250.0,89.3L250.0,94.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M50,148L157,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path transform=\"translate(170,148) rotate(0)\" d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M183,148L290,148\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M262,148L242,148\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M242.0,148.0L248.0,150.7L248.0,145.3Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"50\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"290\" cy=\"92\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"120\" y=\"22\" text-anchor=\"middle\">ε₁</text><text x=\"200\" y=\"26\" text-anchor=\"middle\">r₁</text><text x=\"246\" y=\"30\" text-anchor=\"middle\">I₁</text><text x=\"120\" y=\"74\" text-anchor=\"middle\">ε₂</text><text x=\"200\" y=\"78\" text-anchor=\"middle\">r₂</text><text x=\"246\" y=\"82\" text-anchor=\"middle\">I₂</text><text x=\"170\" y=\"134\" text-anchor=\"middle\">R</text><text x=\"252\" y=\"138\" text-anchor=\"middle\">I</text><text x=\"40\" y=\"96\" text-anchor=\"end\">B</text><text x=\"300\" y=\"96\" text-anchor=\"middle\">A</text></g></svg>\n<figcaption>Both + plates face A, so both cells drive current towards A.</figcaption>\n</figure>\n\n**(a)** Both cells lie between A and B, so they have the <u>same terminal voltage</u> $V$.\n\nFor each cell $V=\\varepsilon-Ir$, so\n\n$$I_1=\\frac{\\varepsilon_1-V}{r_1}$$\n\n$$I_2=\\frac{\\varepsilon_2-V}{r_2}$$\n\nAt junction A:\n\n$$I=I_1+I_2$$\n\n$$I=\\left(\\frac{\\varepsilon_1}{r_1}+\\frac{\\varepsilon_2}{r_2}\\right)-V\\left(\\frac1{r_1}+\\frac1{r_2}\\right)$$\n\nMaking $V$ the subject:\n\n$$V=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}-I\\,\\frac{r_1r_2}{r_1+r_2}$$\n\n<mark>Compare with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$:</mark>\n\n$$\\boxed{\\varepsilon_\\text{eq}=\\frac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}}$$\n\n$$\\boxed{r_\\text{eq}=\\frac{r_1r_2}{r_1+r_2}}$$\n\n**(b) Given:** 3 V, 1 Ω; 6 V, 2 Ω; $R=\\frac43$ Ω<br>\n**To find:** current $I$ in $R$\n\n$$\\varepsilon_\\text{eq}=\\frac{3\\times2+6\\times1}{1+2}=4\\ \\text{V}$$\n\n$$r_\\text{eq}=\\frac{1\\times2}{1+2}=\\tfrac23\\ \\Omega$$\n\n$$I=\\frac{\\varepsilon_\\text{eq}}{R+r_\\text{eq}}=\\frac{4}{\\frac43+\\frac23}$$\n\n$$\\boxed{I=2\\ \\text{A}}$$\n\n:::tip Your answer must contain\n- the circuit with both + plates on the <u>same side</u>\n- \"same terminal voltage\" and $I=I_1+I_2$\n- the comparison with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$\n- (b) $r_\\text{eq}$ added to $R$ before finding $I$\n:::\n\n**Marks are lost for:** writing the two results without the derivation; adding the emfs to get 9 V; leaving $r_\\text{eq}$ out of the current.",
-    "scheme": [
-      {
-        "step": "Same $V$ across both cells: $I_1=\\dfrac{\\varepsilon_1-V}{r_1}$, $I_2=\\dfrac{\\varepsilon_2-V}{r_2}$ (circuit drawn).",
-        "marks": 0.5
-      },
-      {
-        "step": "$I=I_1+I_2$, rearranged to give $V$ in terms of $I$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Compared with $V=\\varepsilon_\\text{eq}-Ir_\\text{eq}$: $\\varepsilon_\\text{eq}=\\dfrac{\\varepsilon_1r_2+\\varepsilon_2r_1}{r_1+r_2}$.",
-        "marks": 0.5
-      },
-      {
-        "step": "$r_\\text{eq}=\\dfrac{r_1r_2}{r_1+r_2}$.",
-        "marks": 0.5
-      },
-      {
-        "step": "(b) $\\varepsilon_\\text{eq}=4$ V, $r_\\text{eq}=\\frac23$ Ω.",
-        "marks": 0.5
-      },
-      {
-        "step": "$I=\\dfrac{4}{\\frac43+\\frac23}=2$ A.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "Both cells have the same voltage V across them. Write each cell's current in terms of V, add the two, and compare with V = ε − Ir.",
-    "topic": "Combination of cells"
-  },
-  {
-    "id": "phy-03-q15",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) Define drift velocity and relaxation time. [1]<br>(b) Use them to show that the resistivity of a conductor is $\\rho=\\dfrac{m}{ne^2\\tau}$. [1½]<br>(c) A wire is replaced by one of the same metal and thickness but twice as long, with the same voltage across it. How does the drift velocity change? [½]",
-    "model_answer": "*How much to write: two definitions and about 8 lines · 6 minutes*\n\n**(a) Drift velocity** $v_d$: the <u>average velocity</u> that the free electrons of a conductor gain, <u>opposite to the electric field</u>, when a voltage is applied.\n\n**Relaxation time** $\\tau$: the <u>average time between two successive collisions</u> of an electron with the ions of the conductor.\n\n**(b)** In a field $E$ an electron has acceleration $a=\\dfrac{eE}{m}$ (magnitude). It lasts for a time $\\tau$ on average, so\n\n$$v_d=\\frac{eE\\tau}{m}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"Electrons drifting through a conductor of cross-section A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"60\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><path d=\"M60,35L300,35\"/><path d=\"M60,95L300,95\"/><path d=\"M300,35 A12,30 0 0 1 300,95\"/><ellipse class=\"u\" cx=\"170\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\"/><ellipse class=\"u\" cx=\"250\" cy=\"65\" rx=\"12\" ry=\"30\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"195\" cy=\"50\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"215\" cy=\"75\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"235\" cy=\"58\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"205\" cy=\"85\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"225\" cy=\"45\" r=\"2.4\" fill=\"currentColor\"/><circle cx=\"240\" cy=\"80\" r=\"2.4\" fill=\"currentColor\"/><path d=\"M150,65L120,65\"/><path d=\"M120,65L124.6,63L124.6,67Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L250,112\"/><path d=\"M250,112L246.3,113.6L246.3,110.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,112L173.7,110.4L173.7,113.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,18L310,18\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M310,18L304.5,20.4L304.5,15.6Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"135\" y=\"58\" font-size=\"11\">e⁻ drift</text><text x=\"210\" y=\"126\" font-style=\"italic\">v<tspan font-size=\"8\" dy=\"3\">d</tspan><tspan dy=\"-3\"> Δt</tspan></text><text x=\"170\" y=\"27\">area A</text><text x=\"315\" y=\"22\" text-anchor=\"start\" font-style=\"italic\">E, I</text></g></svg>\n<figcaption>All the free electrons within a length v<sub>d</sub>Δt cross the section in time Δt.</figcaption>\n</figure>\n\nIn time $\\Delta t$ the electrons in a length $v_d\\Delta t$ cross area $A$, so\n\n$$I=neAv_d$$\n\n$$I=\\frac{ne^2\\tau A}{m}\\,E$$\n\nFor a wire of length $l$, $E=\\dfrac Vl$:\n\n$$V=\\left(\\frac{m}{ne^2\\tau}\\right)\\frac lA\\,I$$\n\nCompare with $V=IR$ and $R=\\rho\\,\\dfrac lA$:\n\n$$\\boxed{\\rho=\\frac{m}{ne^2\\tau}}$$\n\n**(c)**\n\n$$v_d=\\frac{eE\\tau}{m}=\\frac{eV\\tau}{ml}$$\n\n$V$ and $\\tau$ are unchanged, so $v_d\\propto\\dfrac1l$. <mark>Twice the length halves the field, so the drift velocity is halved.</mark>\n\n:::tip Your answer must contain\n- \"average\" in both definitions\n- $v_d=eE\\tau/m$ and $I=neAv_d$\n- $E=V/l$, then the comparison with $R=\\rho l/A$\n- (c) $v_d\\propto1/l$ at fixed $V$, not only \"it halves\"\n:::\n\n**Marks are lost for:** calling $\\tau$ the time for one collision; quoting $\\rho=m/ne^2\\tau$ without the steps; saying drift velocity does not depend on length.",
-    "scheme": [
-      {
-        "step": "Drift velocity: average velocity gained by free electrons opposite to the field.",
-        "marks": 0.5
-      },
-      {
-        "step": "Relaxation time: average time between successive collisions.",
-        "marks": 0.5
-      },
-      {
-        "step": "$v_d=\\dfrac{eE\\tau}{m}$.",
-        "marks": 0.5
-      },
-      {
-        "step": "$I=neAv_d=\\dfrac{ne^2\\tau A}{m}\\cdot\\dfrac Vl$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Compared with $V=I\\rho l/A$: $\\rho=\\dfrac{m}{ne^2\\tau}$.",
-        "marks": 0.5
-      },
-      {
-        "step": "$v_d=\\dfrac{eV\\tau}{ml}$, so it is halved.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "Between collisions an electron accelerates at eE/m for an average time τ. For the last part, ask what doubling the length does to the field E = V/l.",
-    "topic": "Drift velocity"
-  },
-  {
-    "id": "phy-03-q16",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "(a) State Kirchhoff's two rules and name the conservation law behind each. [1]<br>(b) Use them to obtain the balance condition of a Wheatstone bridge. [1½]<br>(c) The cell and the galvanometer of a balanced bridge change places. Is the bridge still balanced? [½]",
-    "model_answer": "*How much to write: two rules, the diagram and about 6 lines · 6 minutes*\n\n**(a) Junction rule:** the sum of the currents entering a junction equals the sum of the currents leaving it. It expresses <u>conservation of charge</u>.\n\n**Loop rule:** the algebraic sum of the changes in potential round any closed loop is zero. It expresses <u>conservation of energy</u>.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Wheatstone bridge with resistances P, Q, R, S and galvanometer G\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100,60) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,60) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(100,130) rotate(35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(200,130) rotate(-35)\"><path d=\"M-61,0L-13,0\"/><path d=\"M-13,0L-10.8,-5L-6.5,5L-2.2,-5L2.2,5L6.5,-5L10.8,5L13,0\"/><path d=\"M13,0L61,0\"/></g><g transform=\"translate(150,95) rotate(90)\"><path d=\"M-70,0L-10,0\"/><circle cx=\"0\" cy=\"0\" r=\"10\"/><path d=\"M10,0L70,0\"/></g><path d=\"M50,95L18,95\"/><path d=\"M18,95L18,192\"/><path d=\"M18,192L60,192\"/><g transform=\"translate(77.5,192) rotate(0)\"><path d=\"M-17.5,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L17.5,0\"/></g><path d=\"M95,192L282,192\"/><path d=\"M282,192L282,95\"/><path d=\"M282,95L250,95\"/><path d=\"M78.0,75.4L69.4,77.0L73.5,82.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,79.6L223.5,72.1L219.4,78.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M78.0,114.6L73.5,107.1L69.4,113.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M228.0,110.4L219.4,112.0L223.5,117.9Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"66\" y=\"70\" text-anchor=\"end\">I₁</text><text x=\"236\" y=\"70\" text-anchor=\"start\">I₁</text><text x=\"66\" y=\"130\" text-anchor=\"end\">I₂</text><text x=\"236\" y=\"130\" text-anchor=\"start\">I₂</text></g><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"150\" y=\"99\" font-size=\"11\">G</text><text x=\"42\" y=\"88\" text-anchor=\"end\">A</text><text x=\"150\" y=\"16\">B</text><text x=\"258\" y=\"88\" text-anchor=\"start\">C</text><text x=\"160\" y=\"178\" text-anchor=\"start\">D</text><text x=\"88\" y=\"52\" text-anchor=\"end\" font-style=\"italic\">P</text><text x=\"212\" y=\"52\" text-anchor=\"start\" font-style=\"italic\">Q</text><text x=\"88\" y=\"144\" text-anchor=\"end\" font-style=\"italic\">R</text><text x=\"212\" y=\"144\" text-anchor=\"start\" font-style=\"italic\">S</text></g></svg>\n<figcaption>At balance no current flows through G: I₁ passes through P and Q, I₂ through R and S.</figcaption>\n</figure>\n\nThe bridge is balanced when <mark>$I_g=0$</mark>. By the junction rule at B and at D, the current $I_1$ in $P$ goes on through $Q$, and $I_2$ in $R$ goes on through $S$.\n\nLoop ABDA:\n\n$$-I_1P+I_2R=0$$\n\n$$I_1P=I_2R\\quad(1)$$\n\nLoop BCDB:\n\n$$-I_1Q+I_2S=0$$\n\n$$I_1Q=I_2S\\quad(2)$$\n\nDivide (1) by (2):\n\n$$\\boxed{\\frac PQ=\\frac RS}$$\n\n**(c)** After the exchange the condition is $\\dfrac PR=\\dfrac QS$. This is the <u>same equation</u>, $PS=QR$, so the bridge <u>stays balanced</u>.\n\n:::tip Your answer must contain\n- both rules, each with its <u>conservation law</u>\n- a labelled bridge with the currents marked\n- \"$I_g=0$\" before the loop equations\n- (c) yes, with $PS=QR$ as the reason\n:::\n\n**Marks are lost for:** a diagram without currents; using $P/Q=R/S$ without the two loop equations; \"yes\" in (c) with no reason.",
-    "scheme": [
-      {
-        "step": "Junction rule, from conservation of charge.",
-        "marks": 0.5
-      },
-      {
-        "step": "Loop rule, from conservation of energy.",
-        "marks": 0.5
-      },
-      {
-        "step": "Labelled bridge; at balance $I_g=0$, so $I_1$ is in $P$ and $Q$, $I_2$ in $R$ and $S$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Loop equations: $I_1P=I_2R$ and $I_1Q=I_2S$.",
-        "marks": 0.5
-      },
-      {
-        "step": "Dividing: $\\dfrac PQ=\\dfrac RS$.",
-        "marks": 0.5
-      },
-      {
-        "step": "(c) Still balanced: the condition is again $PS=QR$.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "At balance the galvanometer current is zero, so only two different currents are left. Write one loop equation for each side of the galvanometer.",
-    "topic": "Kirchhoff rules"
-  },
-  {
-    "id": "phy-03-q17",
-    "chapter": "ch-03",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 1,
-    "label": "PYQ-style",
-    "stem": "The terminal voltage of a cell is 5.6 V when it supplies 0.4 A and 5.0 V when it supplies 1.0 A. (a) Find its emf and internal resistance. [2]<br>(b) Sketch the graph of terminal voltage against current. What do its intercept on the voltage axis and its slope give? [1]",
-    "model_answer": "*How much to write: about 6 lines and a graph · 5 minutes*\n\n**Given:** $V_1=5.6$ V at $I_1=0.4$ A; $V_2=5.0$ V at $I_2=1.0$ A<br>\n**To find:** emf $\\varepsilon$, internal resistance $r$\n\n**Formula:** $V=\\varepsilon-Ir$\n\n**(a) Solution:**\n\n$$5.6=\\varepsilon-0.4\\,r\\quad(1)$$\n\n$$5.0=\\varepsilon-1.0\\,r\\quad(2)$$\n\n(1) − (2):\n\n$$0.6=0.6\\,r$$\n\n$$\\boxed{r=1.0\\ \\Omega}$$\n\nPut this in (1):\n\n$$\\varepsilon=5.6+0.4\\times1.0$$\n\n$$\\boxed{\\varepsilon=6.0\\ \\text{V}}$$\n\n**(b)** $V=\\varepsilon-rI$ is a <u>straight line with a negative slope</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 196\" role=\"img\" aria-label=\"Terminal voltage against current: a straight line from 6.0 V, falling to zero at 6.0 A\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M55,160L310,160\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M310.0,160.0L304.0,157.3L304.0,162.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M55,160L55,10\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M55.0,10.0L52.3,16.0L57.7,16.0Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M55,28L115.8,63.2\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M115.8,63.2L283,160\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"70.2\" cy=\"36.8\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"93\" cy=\"50\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M51,28L59,28\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M283,156L283,164\" stroke=\"currentColor\" stroke-width=\"1.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"44\" y=\"14\" text-anchor=\"end\">V (V)</text><text x=\"46\" y=\"32\" text-anchor=\"end\">6.0</text><text x=\"283\" y=\"178\" text-anchor=\"middle\">6.0</text><text x=\"290\" y=\"192\" text-anchor=\"middle\">I (A)</text><text x=\"80\" y=\"37.8\" text-anchor=\"start\">(0.4 A, 5.6 V)</text><text x=\"108\" y=\"52\" text-anchor=\"start\">(1.0 A, 5.0 V)</text><text x=\"196\" y=\"92\" text-anchor=\"start\">slope = −r</text><text x=\"46\" y=\"164\" text-anchor=\"end\">0</text></g></svg>\n<figcaption>Solid: measured part. Dashed: the line carried on to V = 0.</figcaption>\n</figure>\n\n- <mark>Intercept on the $V$-axis ($I=0$) = emf = 6.0 V.</mark>\n- Slope $=-r$, so its size is the <u>internal resistance</u>, 1.0 Ω.\n\n:::tip Your answer must contain\n- $V=\\varepsilon-Ir$ written for <u>both</u> readings\n- $r$ in Ω and $\\varepsilon$ in V\n- a falling straight line that starts at $\\varepsilon$, not at the origin\n- what the intercept and the slope mean\n:::\n\n**Marks are lost for:** a line through the origin; using $V=\\varepsilon+Ir$ (that is a cell being charged); axes without names or units.",
-    "scheme": [
-      {
-        "step": "$V=\\varepsilon-Ir$ applied to both readings.",
-        "marks": 0.5
-      },
-      {
-        "step": "Subtracting the two equations.",
-        "marks": 0.5
-      },
-      {
-        "step": "$r=1.0\\ \\Omega$.",
-        "marks": 0.5
-      },
-      {
-        "step": "$\\varepsilon=6.0$ V.",
-        "marks": 0.5
-      },
-      {
-        "step": "Straight line falling from $\\varepsilon$ on the $V$-axis, axes labelled.",
-        "marks": 0.5
-      },
-      {
-        "step": "Intercept $=\\varepsilon$; slope $=-r$.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "Write V = ε − Ir once for each reading and subtract. Then read the same equation as a straight line, y = c + mx.",
-    "topic": "EMF and internal resistance"
-  },
-  {
-    "id": "phy-03-q18",
-    "chapter": "ch-03",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "Two bulbs rated 40 W, 220 V and 60 W, 220 V are joined to a 220 V supply, (a) in series, (b) in parallel. In each case find the total power and say which bulb glows brighter. Take their resistances as constant.",
-    "model_answer": "*How much to write: about 7 lines · 4 minutes*\n\n**Given:** $P_1=40$ W, $P_2=60$ W, each at $V=220$ V<br>\n**To find:** total power and the brighter bulb, in series and in parallel\n\n**Formula:** $R=\\dfrac{V^2}{P}$, so the <u>40 W bulb has the larger resistance</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Two bulbs in series and in parallel across 220 V\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,45L39,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"50\" cy=\"45\" r=\"11\"/><path d=\"M42.2,37.2L57.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M42.2,52.8L57.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M61,45L99,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"110\" cy=\"45\" r=\"11\"/><path d=\"M102.2,37.2L117.8,52.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M102.2,52.8L117.8,37.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M121,45L140,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,45L140,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M140,120L88,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M72,120L20,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M20,120L20,45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"72\" cy=\"120\" r=\"2.4\"/><circle cx=\"88\" cy=\"120\" r=\"2.4\"/><path d=\"M200,40L249,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"40\" r=\"11\"/><path d=\"M252.2,32.2L267.8,47.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,47.8L267.8,32.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,40L320,40\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,82L249,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"260\" cy=\"82\" r=\"11\"/><path d=\"M252.2,74.2L267.8,89.8\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M252.2,89.8L267.8,74.2\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M271,82L320,82\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,40L200,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M320,40L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M200,120L252,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M268,120L320,120\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"200\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"320\" cy=\"82\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"252\" cy=\"120\" r=\"2.4\"/><circle cx=\"268\" cy=\"120\" r=\"2.4\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"50\" y=\"26\" text-anchor=\"middle\">40 W</text><text x=\"110\" y=\"26\" text-anchor=\"middle\">60 W</text><text x=\"80\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"80\" y=\"160\" text-anchor=\"middle\">(a) series</text><text x=\"260\" y=\"22\" text-anchor=\"middle\">40 W</text><text x=\"260\" y=\"64\" text-anchor=\"middle\">60 W</text><text x=\"260\" y=\"142\" text-anchor=\"middle\">220 V</text><text x=\"260\" y=\"160\" text-anchor=\"middle\">(b) parallel</text></g></svg>\n<figcaption>Series: one current. Parallel: one voltage.</figcaption>\n</figure>\n\n**(a) Series:** the resistances add:\n\n$$R_s=\\frac{V^2}{P_1}+\\frac{V^2}{P_2}$$\n\n$$P_s=\\frac{V^2}{R_s}=\\frac{P_1P_2}{P_1+P_2}$$\n\n$$P_s=\\frac{40\\times60}{100}$$\n\n$$\\boxed{P_s=24\\ \\text{W}}$$\n\nThe current is the same, so $P=I^2R$ is larger for the larger $R$: <mark>the 40 W bulb glows brighter</mark>.\n\n**(b) Parallel:** each bulb gets its rated 220 V, so\n\n$$P_p=P_1+P_2$$\n\n$$\\boxed{P_p=100\\ \\text{W}}$$\n\nThe voltage is the same, so $P=\\dfrac{V^2}{R}$ is larger for the smaller $R$: the <u>60 W bulb glows brighter</u>.\n\n:::tip Your answer must contain\n- which bulb has the larger resistance, from $R=V^2/P$\n- 24 W and 100 W with their working\n- \"same current\" in series, \"same voltage\" in parallel\n:::\n\n**Marks are lost for:** adding the ratings in series; saying the 60 W bulb is always brighter; a choice of bulb with no reason.",
-    "scheme": [
-      {
-        "step": "Series: $P_s=\\dfrac{P_1P_2}{P_1+P_2}=24$ W.",
-        "marks": 0.5
-      },
-      {
-        "step": "Same current, $P=I^2R$: the 40 W bulb (larger $R$) is brighter.",
-        "marks": 0.5
-      },
-      {
-        "step": "Parallel: $P_p=P_1+P_2=100$ W.",
-        "marks": 0.5
-      },
-      {
-        "step": "Same voltage, $P=V^2/R$: the 60 W bulb is brighter.",
-        "marks": 0.5
-      }
-    ],
-    "hint": "First compare the two resistances using R = V²/P. Then choose I²R where the current is the same and V²/R where the voltage is the same.",
-    "topic": "Electrical power"
-  }
+    "answer": "C",
+    "model_answer": "**(C)** Its α is very small, so there would be almost no change to read. That is what makes it good for standard resistors."
+   }
+  ],
+  "model_answer": "*How much to write: 4 short answers: option letter + reason · 4 minutes*\n\n**(i) (C) 134 °C.**\n\n$$t=\\frac{R_t-R_0}{R_{100}-R_0}\\times100$$\n\n$$t=\\frac{51.6}{38.5}\\times100$$\n\n$$\\boxed{t=134\\ {}^\\circ\\text{C}}$$\n\n**(ii) (A) $3.85\\times10^{-3}$ °C⁻¹.**\n\n$$\\alpha=\\frac{R_{100}-R_0}{R_0\\times100}=\\frac{38.5}{10^4}$$\n\n**(iii) (B)** A larger current would <u>heat the wire itself</u> ($I^2R$), and the reading would be too high.\n\n**(iv) (C)** <mark>Manganin has a very <u>small α</u></mark>, so its resistance would hardly change.\n\n:::tip Your answer must contain\n- the option letter for each part\n- the working for (i) and (ii)\n- self-heating named in (iii)\n:::\n\n**Marks are lost for:** dividing 151.6 by 138.5; mixing up what makes a good thermometer and a good standard resistor.",
+  "hint": "The resistance rises by 38.5 Ω for 100 °C. How many degrees for 51.6 Ω?",
+  "topic": "Temperature dependence"
+ }
 ]

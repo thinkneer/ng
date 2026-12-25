@@ -9,7 +9,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 3. ★★ `Dv` $\rho=m/ne^2\tau$ from drift velocity; effect of temperature on $\rho$ of metals and semiconductors. [3]
 4. ★★ `N` emf, internal resistance and terminal voltage; cells in series and parallel. [2–3]
 5. ★★ `G` $\rho$–$T$ graphs for a metal and a semiconductor; $I$–$V$ graphs at two temperatures. [1–2]
-6. ★ `R` Why nichrome for heaters, manganin for standard resistors; stretching a wire. [1]
+6. ★★★ `R` Two bulbs in series and in parallel: which is brighter, and the total power. [1–2]
+7. ★ `R` Why a heater's current falls and then settles; its steady temperature. [2–3]
+8. ★ `R` Why nichrome for heaters, manganin for standard resistors; stretching a wire. [1]
 
 ## Must-know lines and definitions
 
@@ -25,6 +27,8 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Internal resistance:** resistance of the electrolyte and electrodes inside a cell.
 - **Junction rule:** sum of currents into a junction equals the sum out; charge conservation.
 - **Loop rule:** algebraic sum of potential changes round a closed loop is zero; energy conservation.
+- **Ohm's law fails when:** the graph bends, direction matters, or V is not unique.
+- **Steady heater temperature:** heat lost each second equals heat made each second.
 - **Balanced Wheatstone bridge:** no current through the galvanometer; $P/Q=R/S$.
 
 ## Key formulas
@@ -57,6 +61,14 @@ $\varepsilon_\text{eq}=\dfrac{\varepsilon_1r_2+\varepsilon_2r_1}{r_1+r_2}$, $r_\
 $P=VI=I^2R=V^2/R$; heat $H=I^2Rt$.
 :::
 
+:::formula Power lost in a cable
+$P_c=\dfrac{P^2R_c}{V^2}$; higher voltage, less loss.
+:::
+
+:::formula Temperature from resistance
+$T_2-T_1=\dfrac{R_2-R_1}{\alpha R_1}$ ($R_1$ at $T_1$).
+:::
+
 :::formula Wheatstone bridge
 Balance: $\dfrac PQ=\dfrac RS$.
 :::
@@ -69,6 +81,10 @@ Electrons within length $v_d\Delta t$ cross the section in $\Delta t$: number $n
 
 :::skeleton Dv · Resistivity from drift (3 marks)
 $a=eE/m$, $v_d=eE\tau/m$ [1] → $I=neAv_d=\dfrac{ne^2A\tau}{m}\dfrac Vl$ [½] → $R=\dfrac{m}{ne^2\tau}\dfrac lA$ [½] → $\rho=\dfrac{m}{ne^2\tau}$ [½] → temperature: $\tau$ falls, $\rho$ rises (metal) [½]
+:::
+
+:::skeleton Dv · Cells in parallel (3 marks)
+Same $V$: $I_1=(\varepsilon_1-V)/r_1$, $I_2=(\varepsilon_2-V)/r_2$ [1] → $I=I_1+I_2$, solve for $V$ [1] → compare with $V=\varepsilon_\text{eq}-Ir_\text{eq}$: both results [1]
 :::
 
 :::skeleton N · Kirchhoff two-loop (3 marks)
@@ -92,6 +108,12 @@ Diagram [½] → $I_g=0$: same current in P and Q, in R and S [½] → loops ABD
 - **Manganin, constantan:** very small α; used for standard resistors.
 - **Maximum current from a cell:** $\varepsilon/r$ (short circuit).
 - **Balance condition of a bridge:** independent of the cell and galvanometer resistance.
+- **Bridge with cell and galvanometer swapped:** still balanced.
+- **Bulbs in series:** the lower-watt bulb glows brighter.
+- **Two bulbs in series, total power:** $P_1P_2/(P_1+P_2)$.
+- **Cube of equal wires, opposite corners:** $R_\text{eq}=5R/6$.
+- **Series resistor in battery charging:** keeps the charging current small.
+- **Bending a wire at a junction:** changes nothing in the junction rule.
 
 ## Mark-losing traps
 
@@ -109,6 +131,10 @@ A negative answer means the current is opposite to your guess; keep the equation
 
 :::tip Loop-rule signs
 Along the current through a resistor: $-IR$. Through a cell from − to +: $+\varepsilon$.
+:::
+
+:::tip Bulb rating and resistance
+$R=V^2/P$: the lower-watt bulb has the larger resistance.
 :::
 
 :::tip Resistivity versus resistance

@@ -123,5 +123,38 @@
     "title": "What do Kirchhoff’s rules conserve?",
     "back": "\"Junction pe charge, loop pe energy\": junction rule = charge conservation; loop rule = energy conservation.",
     "svg": "ref: notes#ch03-kirchhoff"
+  },
+  {
+    "id": "bulbs-series-parallel",
+    "kind": "figure",
+    "title": "Which bulb is brighter?",
+    "svg": "ref: notes#ch03-bulbs",
+    "back": "Rated 25 W and 100 W. In series the 25 W bulb wins (larger R, same I); in parallel the 100 W bulb.",
+    "stars": 3,
+    "tags": [
+      "reason"
+    ]
+  },
+  {
+    "id": "potential-round-circuit",
+    "kind": "figure",
+    "title": "Potential round a circuit",
+    "svg": "ref: notes#ch03-profile",
+    "back": "The cell lifts by ε, loses Ir inside, and leaves V = ε − Ir for R. Back to zero.",
+    "stars": 2,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "ohms-law-limits",
+    "kind": "figure",
+    "title": "Where Ohm's law fails",
+    "svg": "ref: notes#ch03-limits",
+    "back": "Filament: not a straight line. Diode: direction matters. GaAs: one current, several voltages.",
+    "stars": 1,
+    "tags": [
+      "graph"
+    ]
   }
 ]

@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-03:** the book's *why* questions about drift (why so slow, why the bulb lights at once, why the speed stays steady) work best as a short question-and-answer section with one picture of the three speeds.
+- The setter's twist (a heater settling at one temperature) became its own section: draw heat made against heat lost; where the two lines meet is the answer.
+- For a cube of resistors, show how symmetry leaves one letter before writing any equation. For a bridge, predict which point is higher first, then calculate.
+- In an `ng-fill`, put the short hidden answer in the narrow first column. A pin on a junction covers its letter: move it along the wire.
+- Screenshots over about 32 000 px tall: cut them with Pillow, ImageMagick refuses.
 - **25 Dec 2026, Class 12 Physics ch-02 (first detailed pass of lane A):** the gaps were not in the formulas but in the *reasons*: why the zero is at infinity, why U = 0 at 90°, why ½ in ½QV, why sharp ends leak. Go through the book's proofs and Points to Ponder with "do we say why?".
 - Read the chapter's `likely.json` note first: the setter's twist (E from a V–x graph) had no section at all. It became a section, a figure, a card, a numerical and a 3-marker.
 - Put derivations that are not the core one on *Sheets*: a second `ng-derive` earlier in the file would push the slab derivation out of the paper set.
