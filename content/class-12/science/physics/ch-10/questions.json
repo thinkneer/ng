@@ -1,408 +1,879 @@
 [
-  {
-    "id": "phy-10-q01",
-    "chapter": "ch-10",
-    "type": "mcq",
+ {
+  "id": "phy-10-q01",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A Young's double-slit apparatus is immersed in water ($n=4/3$). The fringe width, which was $\\beta$ in air, becomes",
+  "options": [
+   "$\\beta$",
+   "$\\tfrac43\\beta$",
+   "$\\tfrac34\\beta$",
+   "$\\tfrac{16}{9}\\beta$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C) $\\tfrac34\\beta$** $\\lambda$ becomes $\\lambda/n$, and $\\beta\\propto\\lambda$, so $\\beta'=\\beta/n=\\tfrac34\\beta$.",
+  "topic": "YDSE",
+  "hint": "What happens to the wavelength inside water? Put it into $\\beta=\\lambda D/d$."
+ },
+ {
+  "id": "phy-10-q02",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "PYQ-style",
+  "stem": "Two coherent sources have intensities in the ratio 9 : 1. The ratio of maximum to minimum intensity in the interference pattern is",
+  "options": [
+   "4 : 1",
+   "9 : 1",
+   "16 : 1",
+   "2 : 1"
+  ],
+  "answer": "A",
+  "model_answer": "**(A) 4 : 1** Amplitudes are in the ratio 3 : 1. $\\dfrac{I_\\text{max}}{I_\\text{min}}=\\left(\\dfrac{3+1}{3-1}\\right)^2=4$.",
+  "topic": "Interference",
+  "hint": "Intensity goes as amplitude squared, so the amplitudes are 3 and 1. Add them, then subtract them."
+ },
+ {
+  "id": "phy-10-q03",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "In single-slit diffraction, if the slit is made wider, the central maximum",
+  "options": [
+   "becomes wider",
+   "becomes narrower",
+   "stays the same",
+   "disappears"
+  ],
+  "answer": "B",
+  "model_answer": "**(B) becomes narrower** Width of the central maximum $=2\\lambda D/a$, so it narrows as $a$ increases.",
+  "topic": "Diffraction",
+  "hint": "The width is $2\\lambda D/a$. Where does the slit width $a$ sit?"
+ },
+ {
+  "id": "phy-10-q04",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** In Young's experiment, if one of the two slits is covered, the interference fringes disappear.<br>**Reason (R):** A steady interference pattern needs two coherent sources.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** With one slit only, there is a single source; the screen shows just the broad single-slit diffraction pattern.",
+  "topic": "YDSE",
+  "hint": "How many sources are left when one slit is covered?"
+ },
+ {
+  "id": "phy-10-q05",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**Measuring the wavelength of light.** In a school laboratory, a student sets up Young's double slit with slit separation 0.5 mm and the screen 1.0 m away, using light of wavelength 500 nm.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "The fringe width is",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "A Young's double-slit apparatus is immersed in water ($n=4/3$). The fringe width, which was $\\beta$ in air, becomes",
     "options": [
-      "$\\beta$",
-      "$\\tfrac43\\beta$",
-      "$\\tfrac34\\beta$",
-      "$\\tfrac{16}{9}\\beta$"
+     "0.1 mm",
+     "0.5 mm",
+     "1.0 mm",
+     "2.0 mm"
     ],
     "answer": "C",
-    "model_answer": "**(C) $\\tfrac34\\beta$** $\\lambda$ becomes $\\lambda/n$, and $\\beta\\propto\\lambda$, so $\\beta'=\\beta/n=\\tfrac34\\beta$.",
-    "topic": "YDSE"
-  },
-  {
-    "id": "phy-10-q02",
-    "chapter": "ch-10",
-    "type": "mcq",
+    "model_answer": "**(C)** $\\beta=\\dfrac{\\lambda D}{d}=\\dfrac{500\\times10^{-9}\\times1}{0.5\\times10^{-3}}=1\\times10^{-3}$ m."
+   },
+   {
+    "id": "ii",
+    "stem": "The third bright fringe is at a distance from the centre of",
     "marks": 1,
-    "stars": 1,
-    "label": "PYQ-style",
-    "stem": "Two coherent sources have intensities in the ratio 9 : 1. The ratio of maximum to minimum intensity in the interference pattern is",
     "options": [
-      "4 : 1",
-      "9 : 1",
-      "16 : 1",
-      "2 : 1"
+     "1 mm",
+     "2.5 mm",
+     "3 mm",
+     "3.5 mm"
     ],
-    "answer": "A",
-    "model_answer": "**(A) 4 : 1** Amplitudes are in the ratio 3 : 1. $\\dfrac{I_\\text{max}}{I_\\text{min}}=\\left(\\dfrac{3+1}{3-1}\\right)^2=4$.",
-    "topic": "Interference"
-  },
-  {
-    "id": "phy-10-q03",
-    "chapter": "ch-10",
-    "type": "mcq",
+    "answer": "C",
+    "model_answer": "**(C)** $y_3=3\\beta=3$ mm."
+   },
+   {
+    "id": "iii",
+    "stem": "If the screen is moved to 2.0 m, the fringe width becomes",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "In single-slit diffraction, if the slit is made wider, the central maximum",
     "options": [
-      "becomes wider",
-      "becomes narrower",
-      "stays the same",
-      "disappears"
+     "0.5 mm",
+     "1 mm",
+     "2 mm",
+     "4 mm"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $\\beta\\propto D$."
+   },
+   {
+    "id": "iv",
+    "stem": "If white light is used instead, the central fringe is",
+    "marks": 1,
+    "options": [
+     "dark",
+     "white",
+     "red",
+     "violet"
     ],
     "answer": "B",
-    "model_answer": "**(B) becomes narrower** Width of the central maximum $=2\\lambda D/a$, so it narrows as $a$ increases.",
-    "topic": "Diffraction"
-  },
-  {
-    "id": "phy-10-q04",
-    "chapter": "ch-10",
-    "type": "ar",
+    "model_answer": "**(B)** Every wavelength has zero path difference at the centre, so all colours are bright there."
+   }
+  ],
+  "topic": "YDSE",
+  "hint": "β = λD/d with everything in metres. Bright fringe n sits at nβ.",
+  "model_answer": "*How much to write: 4 one-line answers: option letter + reason · 4 minutes*\n\n**(i) (C) 1.0 mm.**\n\n$$\\beta=\\frac{500\\times10^{-9}\\times1}{0.5\\times10^{-3}}$$\n\n$$\\beta=1\\times10^{-3}\\ \\text{m}$$\n\n**(ii) (C) 3 mm.** Third bright fringe: $y_3=3\\beta$.\n\n**(iii) (C) 2 mm.** $\\beta\\propto D$.\n\n**(iv) (B) white.** <mark>Every colour has zero path difference at the centre</mark>, so all are bright there.\n\n:::tip Your answer must contain\n- the option letter for each part\n- a one-line reason or the working for every numerical part\n:::\n\n**Marks are lost for:** 3.5 mm in (ii) (that is a dark fringe); \"dark\" for the central fringe."
+ },
+ {
+  "id": "phy-10-q06",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "State Huygens' principle. Draw the shape of the wavefront for light (a) from a point source nearby, (b) from a distant star.",
+  "model_answer": "*How much to write: statement and two small sketches · 3 minutes*\n\n**Huygens' principle:** every point on a wavefront acts as a source of <u>secondary wavelets</u> that spread out at the speed of the wave. The new wavefront at a later time is the <u>forward envelope</u> (common tangent) of these wavelets.\n\n**(a)** Point source nearby: <u>spherical</u> wavefronts, rays radially outward.\n\n**(b)** Distant star: <mark>plane wavefronts</mark>, rays parallel.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 180\" role=\"img\" aria-label=\"Plane and spherical wavefronts with rays perpendicular to them\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M30,30L30,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M55,30L55,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M80,30L80,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M105,30L105,150\" stroke-width=\"1.6\"/><path d=\"M18,55L130,55\"/><path d=\"M130,55L125.4,57L125.4,53Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18,90L130,90\"/><path d=\"M130,90L125.4,92L125.4,88Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18,125L130,125\"/><path d=\"M130,125L125.4,127L125.4,123Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"220\" cy=\"90\" r=\"2.2\" fill=\"currentColor\"/><path class=\"u\" d=\"M233.5,69 A25,25 0 0 1 233.5,111\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M247,47.9 A50,50 0 0 1 247,132.1\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M260.5,26.9 A75,75 0 0 1 260.5,153.1\" stroke-width=\"1.6\"/><path d=\"M220,90L289.7,18.3\"/><path d=\"M289.7,18.3L288,23L285,20.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M220,90L320,90\"/><path d=\"M320,90L315.4,92L315.4,88Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M220,90L289.7,161.7\"/><path d=\"M289.7,161.7L285,159.9L288,157Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"75\" y=\"172\" font-size=\"12.5\">plane wavefront</text><text x=\"214\" y=\"84\" text-anchor=\"end\">S</text><text x=\"265\" y=\"172\" font-size=\"12.5\">spherical wavefront</text></g></svg>\n<figcaption>Spherical and plane wavefronts; rays are always perpendicular to the wavefront.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- \"secondary wavelets\" and \"forward envelope\"\n- both sketches with rays drawn perpendicular to the wavefronts\n:::\n\n**Marks are lost for:** rays drawn along the wavefront; no envelope in the statement.",
+  "scheme": [
+   {
+    "step": "Every point on a wavefront is a source of secondary wavelets moving at the speed of the wave; the new wavefront is their forward envelope.",
+    "marks": 1
+   },
+   {
+    "step": "(a) Spherical wavefronts with radial rays; (b) plane wavefronts with parallel rays (diagrams).",
+    "marks": 1
+   }
+  ],
+  "topic": "Huygens principle",
+  "hint": "Each point on a wavefront sends out wavelets; the new wavefront is their forward envelope."
+ },
+ {
+  "id": "phy-10-q07",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Give two differences between the interference pattern of a double slit and the diffraction pattern of a single slit.",
+  "model_answer": "*How much to write: two differences, one line each, best as a table · 2 minutes*\n\n1. **Fringe width.** Interference: <u>all fringes equally wide</u>. Diffraction: the <mark>central maximum is twice as wide</mark> as the others.\n\n2. **Brightness.** Interference: all bright fringes <u>equally intense</u>. Diffraction: intensity falls fast for higher orders.\n\n(Also accepted: interference needs two coherent sources, diffraction comes from different parts of one wavefront.)\n\n:::tip Your answer must contain\n- two <u>paired</u> differences: each line says what happens in both patterns\n:::\n\n**Marks are lost for:** writing two points about one pattern only; vague words like \"clearer\" without saying width or intensity.",
+  "scheme": [
+   {
+    "step": "Interference: all fringes of equal width. Diffraction: central maximum twice as wide as the others.",
+    "marks": 1
+   },
+   {
+    "step": "Interference: all bright fringes equally intense. Diffraction: intensity falls rapidly for higher orders.",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction",
+  "hint": "Compare the two patterns on fringe width and on how bright the successive bright fringes are."
+ },
+ {
+  "id": "phy-10-q08",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Light of wavelength 600 nm falls normally on a slit of width 0.2 mm. The pattern is seen on a screen 2 m away. Find (i) the angular position of the first minimum, (ii) the linear width of the central maximum, (iii) the new width if the slit width is halved.",
+  "model_answer": "*How much to write: about 6 lines · 5 minutes*\n\n**Given:** $\\lambda=600$ nm, $a=0.2$ mm, $D=2$ m<br>\n**To find:** θ of the first minimum, width of the central maximum, width when $a$ is halved\n\n**(i)** $a\\sin\\theta=\\lambda$, θ small:\n\n$$\\theta\\approx\\frac{\\lambda}{a}=\\frac{600\\times10^{-9}}{2\\times10^{-4}}$$\n\n$$\\boxed{\\theta=3\\times10^{-3}\\ \\text{rad}}$$\n\n**(ii)**\n\n$$w=\\frac{2\\lambda D}{a}=2\\times3\\times10^{-3}\\times2$$\n\n$$\\boxed{w=1.2\\times10^{-2}\\ \\text{m}=12\\ \\text{mm}}$$\n\n**(iii)** $w\\propto1/a$:\n\n$$\\boxed{w=24\\ \\text{mm}}$$\n\n<mark>A narrower slit spreads the light more.</mark>\n\n:::tip Your answer must contain\n- $a\\sin\\theta=\\lambda$ for the first <u>minimum</u>\n- the factor 2 for the full central width\n- units rad and mm\n:::\n\n**Marks are lost for:** width λD/a (forgetting the 2); 6 mm in (iii).",
+  "scheme": [
+   {
+    "step": "(i) $a\\sin\\theta=\\lambda\\Rightarrow\\theta\\approx\\dfrac{\\lambda}{a}=\\dfrac{600\\times10^{-9}}{2\\times10^{-4}}=\\boxed{3\\times10^{-3}\\text{ rad}}$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) Width $=\\dfrac{2\\lambda D}{a}=2\\times3\\times10^{-3}\\times2=\\boxed{1.2\\times10^{-2}\\text{ m}=12\\text{ mm}}$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) Width $\\propto1/a$: $\\boxed{24\\text{ mm}}$",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction",
+  "hint": "First minimum: a sin θ = λ. Central maximum runs from −θ to +θ, so its width is 2λD/a."
+ },
+ {
+  "id": "phy-10-q09",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) Use Huygens' principle to verify Snell's law of refraction for a plane wavefront going from a rarer to a denser medium. Draw the diagram. [3]<br>(b) In Young's experiment the fringe width is 3 mm with light of wavelength 600 nm. Find the fringe width with light of 400 nm, and the distance of the second dark fringe from the centre for 600 nm. [2]",
+  "model_answer": "*How much to write: about 12 lines with the Huygens diagram · 9 minutes*\n\n**(a)** A plane wavefront AB meets the surface AC at angle $i$. In the time $\\tau$ that point B takes to reach C in medium 1, the secondary wavelet from A grows to radius $v_2\\tau$ in medium 2. The <u>tangent CE</u> from C to this wavelet is the refracted wavefront.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 200\" role=\"img\" aria-label=\"Huygens construction for refraction of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"uf\" d=\"M10,110L10,195L370,195L370,110Z\" stroke=\"none\" fill-opacity=\"0.07\"/><path d=\"M10,110L370,110\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M100,110L180,30\" stroke-width=\"2\"/><path class=\"u\" d=\"M260,110L135.5,176.5\" stroke-width=\"2\"/><path d=\"M50,60L100,110L135.5,176.5\" stroke-width=\"1.3\"/><path d=\"M50,60L100,110\" stroke-width=\"0.01\"/><path d=\"M77.1,87.1L72.5,85.3L75.3,82.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,110L135.5,176.5\" stroke-width=\"0.01\"/><path d=\"M119.2,145.9L115.2,142.8L118.8,140.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M150,0L180,30L260,110L278.9,145.3\" stroke-width=\"1.3\"/><path d=\"M150,0L180,30\" stroke-width=\"0.01\"/><path d=\"M167.1,17.1L162.5,15.3L165.3,12.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,110L278.9,145.3\" stroke-width=\"0.01\"/><path d=\"M270.8,130.3L266.9,127.2L270.5,125.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M175.4,110 A75.4,75.4 0 0 1 77.4,181.9\" stroke-dasharray=\"4 3\"/><path d=\"M100,65L100,190\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"186\" y=\"30\" text-anchor=\"start\">B</text><text x=\"88\" y=\"126\" text-anchor=\"end\">A</text><text x=\"266\" y=\"106\" text-anchor=\"start\">C</text><text x=\"142\" y=\"192\" text-anchor=\"start\">E</text><text x=\"86\" y=\"84\" font-style=\"italic\">i</text><text x=\"110\" y=\"150\" font-style=\"italic\">r</text><text x=\"225\" y=\"62\" font-style=\"italic\">v₁τ</text><text x=\"80\" y=\"160\" font-style=\"italic\">v₂τ</text><text x=\"360\" y=\"100\" text-anchor=\"end\" font-size=\"12.5\">rarer (v₁)</text><text x=\"360\" y=\"186\" text-anchor=\"end\" font-size=\"12.5\">denser (v₂)</text></g></svg>\n<figcaption>Huygens construction: incident wavefront AB, wavelet of radius v₂τ from A, refracted wavefront CE.</figcaption>\n</figure>\n\nFrom the two right triangles:\n\n$$BC=v_1\\tau=AC\\sin i$$\n\n$$AE=v_2\\tau=AC\\sin r$$\n\nDividing:\n\n$$\\boxed{\\frac{\\sin i}{\\sin r}=\\frac{v_1}{v_2}=n_{21}}$$\n\n<mark>This is Snell's law; since r < i, v₂ < v₁: light is slower in the denser medium.</mark>\n\n**(b) Given:** $\\beta=3$ mm at $\\lambda=600$ nm<br>\n**To find:** $\\beta'$ at 400 nm; position of the 2nd dark fringe at 600 nm\n\n$$\\beta=\\frac{\\lambda D}{d}\\ \\Rightarrow\\ \\beta\\propto\\lambda$$\n\n$$\\beta'=3\\times\\frac{400}{600}$$\n\n$$\\boxed{\\beta'=2\\ \\text{mm}}$$\n\nDark fringes at $y=\\left(n-\\tfrac12\\right)\\beta$; for the 2nd, $n=2$:\n\n$$y=1.5\\times3$$\n\n$$\\boxed{y=4.5\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- a labelled diagram: AB, AC, wavelet radius $v_2\\tau$, CE, angles $i$ and $r$\n- $BC=v_1\\tau$ and $AE=v_2\\tau$ written as sines\n- the boxed ratio\n- (b) β ∝ λ, and $(n-\\tfrac12)\\beta$ for dark fringes\n:::\n\n**Marks are lost for:** wavelet radius $v_1\\tau$; mixing up which triangle gives sin i; taking 2β (6 mm) for the 2nd dark fringe.",
+  "scheme": [
+   {
+    "step": "(a) Diagram: incident wavefront AB, surface AC, wavelet of radius $v_2\\tau$ centred at A, tangent CE (refracted wavefront), angles $i$, $r$.",
+    "marks": 1
+   },
+   {
+    "step": "In time $\\tau$: $BC=v_1\\tau=AC\\sin i$ and $AE=v_2\\tau=AC\\sin r$.",
+    "marks": 1
+   },
+   {
+    "step": "Dividing: $\\boxed{\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}=n_{21}}$, Snell's law (and $v_2<v_1$ in the denser medium).",
+    "marks": 1
+   },
+   {
+    "step": "(b) $\\beta\\propto\\lambda$: $\\beta'=3\\times\\dfrac{400}{600}=\\boxed{2\\text{ mm}}$",
+    "marks": 1
+   },
+   {
+    "step": "Second dark fringe: $y=\\left(1+\\tfrac12\\right)\\beta=1.5\\times3=\\boxed{4.5\\text{ mm}}$",
+    "marks": 1
+   }
+  ],
+  "topic": "Huygens principle",
+  "hint": "In the time the edge B of the wavefront reaches C, the wavelet from A grows to radius v₂τ in the denser medium."
+ },
+ {
+  "id": "phy-w20261115-10-01",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) Using the idea of path difference, explain why bright and dark fringes are formed on the screen in Young's double-slit experiment. [2]<br>(b) The slits are 0.30 mm apart and the screen is 1.5 m away. Light of wavelength 600 nm is used. Find (i) the fringe width and (ii) the distance of the 4th bright fringe from the central maximum. [2]<br>(c) The whole set-up is now immersed in water (refractive index 4/3). Find the new fringe width. [1]",
+  "hint": "Find the path difference first: d sin θ ≈ dy/D. The fringe width is λD/d, and the n-th bright fringe is n times that.",
+  "model_answer": "*How much to write: about 12 lines with one sketch: the path-difference idea, then the working in full with units · 10 minutes*\n\n**(a)** The two slits are coherent, so at a point P on the screen the waves arrive with path difference $\\Delta x = S_2P-S_1P\\approx d\\sin\\theta\\approx\\dfrac{dy}{D}$.<br>\nWhere $\\Delta x=n\\lambda$ the waves <u>reinforce</u> and P is a <mark>bright fringe</mark>; where $\\Delta x=(2n-1)\\dfrac{\\lambda}{2}$ they <u>cancel</u> and P is a dark fringe.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"Young's double slit: slits S1 and S2 and the path difference to a point P on the screen\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\">\n<path d=\"M110,15 V55 M110,65 V125 M110,135 V175\"/>\n<path d=\"M250,15 V175\"/>\n<path d=\"M118,60 L250,45\"/>\n<path d=\"M118,130 L250,45\" stroke=\"#E0B400\" stroke-width=\"2.5\"/>\n<path d=\"M118,95 H250\" stroke-dasharray=\"4 3\"/>\n<path d=\"M100,60 V130\" stroke-width=\"1\"/>\n<circle cx=\"250\" cy=\"45\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"118\" y=\"52\">S₁</text>\n<text x=\"118\" y=\"140\">S₂</text>\n<text x=\"256\" y=\"40\">P</text>\n<text x=\"84\" y=\"100\">d</text>\n<text x=\"170\" y=\"110\">D</text>\n<text x=\"140\" y=\"165\">Δx = S₂P − S₁P</text>\n</svg>\n<figcaption>Two coherent slits S₁, S₂ (separation d), screen at distance D; P is at height y above the centre.</figcaption>\n</figure>\n\n**(b) Given:** $d=0.30$ mm $=3.0\\times10^{-4}$ m, $D=1.5$ m, $\\lambda=600$ nm $=6.0\\times10^{-7}$ m<br>\n**To find:** $\\beta$ and $y_4$\n\n**(i) Formula:** $\\beta=\\dfrac{\\lambda D}{d}$\n\n$$\\beta=\\frac{6.0\\times10^{-7}\\times1.5}{3.0\\times10^{-4}}=3.0\\times10^{-3}\\ \\text{m}$$\n\n$$\\boxed{\\beta=3.0\\ \\text{mm}}$$\n\n(ii) The n-th bright fringe lies at $y_n=n\\beta$, so the 4th one, counted from the centre, is at\n\n$$\\boxed{y_4=4\\times3.0\\ \\text{mm}=12\\ \\text{mm}}$$\n\n**(c)** In water the wavelength becomes $\\lambda'=\\dfrac{\\lambda}{\\mu}=\\dfrac{600}{4/3}=450$ nm. Only $\\lambda$ changes; $D$ and $d$ stay the same.\n\n$$\\begin{aligned}\\beta'&=\\frac{\\lambda'D}{d}\\\\&=\\frac{4.5\\times10^{-7}\\times1.5}{3.0\\times10^{-4}}\\\\&=2.25\\times10^{-3}\\ \\text{m}\\end{aligned}$$\n\n$$\\boxed{\\beta'=2.25\\ \\text{mm}}$$ — the fringes come closer together.\n\n:::tip Your answer must contain\n- the <u>path difference</u> as $dy/D$, with both conditions: <u>nλ</u> for bright and <u>(2n−1)λ/2</u> for dark\n- <mark>β = λD/d</mark> with every value converted to metres first\n- $y_n=n\\beta$ for the 4th bright fringe, counted from the central maximum\n- the new wavelength $\\lambda/\\mu$, with $D$ and $d$ unchanged\n:::\n\n**Marks are lost for:** writing 3β or 4β + β for the 4th fringe; keeping λ unchanged in water; mixing mm and m in one line.",
+  "scheme": [
+   {
+    "step": "(a) Path difference $dy/D$ and the bright and dark conditions",
+    "marks": 2
+   },
+   {
+    "step": "(b)(i) $\\beta=\\lambda D/d=3.0$ mm",
+    "marks": 1
+   },
+   {
+    "step": "(b)(ii) $y_4=4\\beta=12$ mm",
+    "marks": 1
+   },
+   {
+    "step": "(c) $\\lambda'=\\lambda/\\mu=450$ nm, so $\\beta'=2.25$ mm",
+    "marks": 1
+   }
+  ],
+  "topic": "Young's double-slit fringes"
+ },
+ {
+  "id": "phy-w20261122-10-01",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "In a Young's double-slit set-up the slits are 0.3 mm apart and the screen is 1.5 m away. Light of wavelength 600 nm is used. Find (i) the fringe width, (ii) the distance of the fourth bright fringe from the central bright fringe, (iii) the new fringe width if the slit separation is doubled.",
+  "hint": "Fringe width is $\\beta=\\lambda D/d$. Bright fringes lie at whole-number multiples of $\\beta$ from the centre.",
+  "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $d=0.3$ mm, $D=1.5$ m, $\\lambda=600$ nm<br>\n**To find:** $\\beta$; the 4th bright fringe; $\\beta$ when $d$ is doubled\n\n**(i)** <u>Fringe width</u>:\n\n$$\\beta=\\frac{\\lambda D}{d}=\\frac{600\\times10^{-9}\\times1.5}{0.3\\times10^{-3}}$$\n\n$$\\boxed{\\beta=3\\ \\text{mm}}$$\n\n**(ii)** Bright fringes lie at $y_n=n\\beta$ from the centre, so for $n=4$:\n\n$$\\boxed{y_4=4\\beta=12\\ \\text{mm}}$$\n\n**(iii)** $\\beta\\propto 1/d$, so doubling $d$ halves the width:\n\n$$\\boxed{\\beta'=1.5\\ \\text{mm}}$$\n\n<mark>A wider slit separation squeezes the fringes closer together.</mark>\n\n:::tip Your answer must contain\n- $\\beta=\\lambda D/d$ with every unit converted to metres\n- $y_n=n\\beta$ for the bright fringe\n- $\\beta\\propto 1/d$ for the new value\n:::\n\n**Marks are lost for:** forgetting to convert 0.3 mm to metres; $D/\\lambda$ in place of $\\lambda D/d$; giving 6 mm in part (iii).",
+  "scheme": [
+   {
+    "step": "(i) $\\beta=\\lambda D/d=\\boxed{3\\text{ mm}}$",
+    "marks": 1
+   },
+   {
+    "step": "(ii) $y_4=4\\beta=\\boxed{12\\text{ mm}}$",
+    "marks": 1
+   },
+   {
+    "step": "(iii) $\\beta\\propto1/d\\Rightarrow\\boxed{\\beta'=1.5\\text{ mm}}$",
+    "marks": 1
+   }
+  ],
+  "topic": "Young's double slit: fringe width"
+ },
+ {
+  "id": "phy-10-q10",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) State Huygens' principle. [1]<br>(b) Use it to prove the law of reflection for a plane wavefront falling on a plane mirror. [2]<br>(c) Use it to prove Snell's law for a plane wavefront going from a rarer to a denser medium. [2]",
+  "hint": "In both proofs, compare how far the wavelet from A spreads with how far B travels in the same time. In which proof are the two distances equal?",
+  "model_answer": "*How much to write: two diagrams and about 12 lines · 10 minutes*\n\n**(a) Huygens' principle:** every point on a wavefront is a source of <u>secondary wavelets</u>, which spread out in all directions with the speed of the wave. The new wavefront at a later time is the <u>forward envelope</u> (common tangent) of these wavelets.\n\n**(b) Reflection**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Huygens construction for reflection of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16,150L344,150\" stroke-width=\"1.8\"/><path d=\"M28,150L21,158\" stroke-width=\"0.8\"/><path d=\"M42,150L35,158\" stroke-width=\"0.8\"/><path d=\"M56,150L49,158\" stroke-width=\"0.8\"/><path d=\"M70,150L63,158\" stroke-width=\"0.8\"/><path d=\"M84,150L77,158\" stroke-width=\"0.8\"/><path d=\"M98,150L91,158\" stroke-width=\"0.8\"/><path d=\"M112,150L105,158\" stroke-width=\"0.8\"/><path d=\"M126,150L119,158\" stroke-width=\"0.8\"/><path d=\"M140,150L133,158\" stroke-width=\"0.8\"/><path d=\"M154,150L147,158\" stroke-width=\"0.8\"/><path d=\"M168,150L161,158\" stroke-width=\"0.8\"/><path d=\"M182,150L175,158\" stroke-width=\"0.8\"/><path d=\"M196,150L189,158\" stroke-width=\"0.8\"/><path d=\"M210,150L203,158\" stroke-width=\"0.8\"/><path d=\"M224,150L217,158\" stroke-width=\"0.8\"/><path d=\"M238,150L231,158\" stroke-width=\"0.8\"/><path d=\"M252,150L245,158\" stroke-width=\"0.8\"/><path d=\"M266,150L259,158\" stroke-width=\"0.8\"/><path d=\"M280,150L273,158\" stroke-width=\"0.8\"/><path d=\"M294,150L287,158\" stroke-width=\"0.8\"/><path d=\"M308,150L301,158\" stroke-width=\"0.8\"/><path d=\"M322,150L315,158\" stroke-width=\"0.8\"/><path d=\"M336,150L329,158\" stroke-width=\"0.8\"/><path d=\"M35.7,73.4L100,150\"  stroke-width=\"1.3\"/><path d=\"M67.9,111.7L66.1,106L62.5,109Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M168.1,38.1L195.1,70.2L262,150\"  stroke-width=\"1.3\"/><path d=\"M182.9,55.8L181.2,50L177.6,53Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M235.2,118.1L233.5,112.4L229.9,115.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,150L166.9,70.2L193.9,38.1\" stroke=\"#E0B400\" stroke-width=\"1.3\"/><path d=\"M140.2,102.1L134.8,104.9L138.4,107.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M183.1,50.9L177.8,53.7L181.4,56.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M262,150L326.3,73.4\" stroke=\"#E0B400\" stroke-width=\"1.3\"/><path d=\"M294.1,111.7L288.8,114.4L292.4,117.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M100,150L195.1,70.2\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M262,150L166.9,70.2\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M114.5,46.9 A104.1,104.1 0 0 1 199,117.8\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M130,150 A30,30 0 0 0 123,130.7\" /><path d=\"M232,150 A30,30 0 0 1 239,130.7\" /><text x=\"141\" y=\"141\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >i</text><text x=\"221\" y=\"141\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >r</text><text x=\"98\" y=\"172\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"262\" y=\"172\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >C</text><text x=\"203.1\" y=\"67.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" >B</text><text x=\"157.9\" y=\"83.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" >E</text><text x=\"250\" y=\"102\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" >vτ</text><text x=\"112\" y=\"102\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" >vτ</text></svg>\n<figcaption>AB is the incident wavefront and CE the reflected one. While B travels to C, the wavelet from A grows to the same radius, vτ.</figcaption>\n</figure>\n\nAB is a plane wavefront meeting the mirror at angle $i$. Let B take time $\\tau$ to reach C:\n\n$$BC=v\\tau$$\n\nIn the same time the wavelet from A grows in the <u>same medium</u>, so its radius is\n\n$$AE=v\\tau$$\n\nThe tangent CE to this wavelet is the reflected wavefront. In triangles ABC and AEC:\n\n- $BC=AE=v\\tau$\n- $AC$ is common\n- $\\angle ABC=\\angle AEC=90^\\circ$\n\nThe triangles are <u>congruent</u>, so $\\angle BAC=\\angle ECA$:\n\n$$\\boxed{i=r}$$\n\n**(c) Refraction**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 200\" role=\"img\" aria-label=\"Huygens construction for refraction of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"uf\" d=\"M10,110L10,195L370,195L370,110Z\" stroke=\"none\" fill-opacity=\"0.07\"/><path d=\"M10,110L370,110\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M100,110L180,30\" stroke-width=\"2\"/><path class=\"u\" d=\"M260,110L135.5,176.5\" stroke-width=\"2\"/><path d=\"M50,60L100,110L135.5,176.5\" stroke-width=\"1.3\"/><path d=\"M50,60L100,110\" stroke-width=\"0.01\"/><path d=\"M77.1,87.1L72.5,85.3L75.3,82.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,110L135.5,176.5\" stroke-width=\"0.01\"/><path d=\"M119.2,145.9L115.2,142.8L118.8,140.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M150,0L180,30L260,110L278.9,145.3\" stroke-width=\"1.3\"/><path d=\"M150,0L180,30\" stroke-width=\"0.01\"/><path d=\"M167.1,17.1L162.5,15.3L165.3,12.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,110L278.9,145.3\" stroke-width=\"0.01\"/><path d=\"M270.8,130.3L266.9,127.2L270.5,125.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M175.4,110 A75.4,75.4 0 0 1 77.4,181.9\" stroke-dasharray=\"4 3\"/><path d=\"M100,65L100,190\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"186\" y=\"30\" text-anchor=\"start\">B</text><text x=\"88\" y=\"126\" text-anchor=\"end\">A</text><text x=\"266\" y=\"106\" text-anchor=\"start\">C</text><text x=\"142\" y=\"192\" text-anchor=\"start\">E</text><text x=\"86\" y=\"84\" font-style=\"italic\">i</text><text x=\"110\" y=\"150\" font-style=\"italic\">r</text><text x=\"225\" y=\"62\" font-style=\"italic\">v₁τ</text><text x=\"80\" y=\"160\" font-style=\"italic\">v₂τ</text><text x=\"360\" y=\"100\" text-anchor=\"end\" font-size=\"12.5\">rarer (v₁)</text><text x=\"360\" y=\"186\" text-anchor=\"end\" font-size=\"12.5\">denser (v₂)</text></g></svg>\n<figcaption>Huygens construction: incident wavefront AB, wavelet of radius v₂τ from A, refracted wavefront CE.</figcaption>\n</figure>\n\nNow the wavelet from A grows in the denser medium, where the speed is $v_2$:\n\n$$BC=v_1\\tau,\\qquad AE=v_2\\tau$$\n\nFrom the right-angled triangles ABC and AEC:\n\n$$\\sin i=\\frac{BC}{AC}=\\frac{v_1\\tau}{AC}$$\n\n$$\\sin r=\\frac{AE}{AC}=\\frac{v_2\\tau}{AC}$$\n\nDividing:\n\n$$\\boxed{\\frac{\\sin i}{\\sin r}=\\frac{v_1}{v_2}=n_{21}}$$\n\nThis is a constant for the two media, which is <u>Snell's law</u>. <mark>In the denser medium r &lt; i, so v<sub>2</sub> &lt; v<sub>1</sub>: light travels slower there.</mark>\n\n:::tip Your answer must contain\n- \"secondary wavelets\" and \"forward envelope\" in the statement\n- both diagrams with AB, CE, $i$ and $r$ marked and arrows on the rays\n- equal radii for reflection, different radii for refraction\n- the reason for congruence in (b)\n:::\n\n**Marks are lost for:** wavefronts not drawn perpendicular to the rays; the angle marked between a wavefront and the normal; stopping at $v_1/v_2$ without naming Snell's law.",
+  "scheme": [
+   {
+    "step": "(a) Every point is a source of secondary wavelets; the new wavefront is their forward envelope.",
+    "marks": 1
+   },
+   {
+    "step": "(b) Diagram of the reflected wavefront CE as the tangent to the wavelet from A.",
+    "marks": 1
+   },
+   {
+    "step": "$BC=AE=v\\tau$, triangles ABC and AEC congruent, so $i=r$.",
+    "marks": 1
+   },
+   {
+    "step": "(c) Diagram of the refracted wavefront, with $BC=v_1\\tau$ and $AE=v_2\\tau$.",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}=n_{21}$.",
+    "marks": 1
+   }
+  ],
+  "topic": "Huygens principle"
+ },
+ {
+  "id": "phy-10-q11",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "In Young's double-slit experiment the slits are 1.5 mm apart and the screen is 1 m away. Light containing two wavelengths, 600 nm and 480 nm, is used.<br>(a) Find the least distance from the central maximum at which bright fringes of both wavelengths coincide. [2]<br>(b) What happens to the fringe width of each wavelength, and to this distance, if the screen is moved to 2 m? [1]",
+  "hint": "At the common point the two path differences are equal, so one wavelength fits in a whole number of times and the other fits in a different whole number of times. Find the smallest such pair.",
+  "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $d=1.5\\times10^{-3}$ m, $D=1$ m, $\\lambda_1=600$ nm, $\\lambda_2=480$ nm<br>\n**To find:** the least $y$ at which bright fringes coincide; the effect of $D=2$ m\n\n**Formula:** the $n$th bright fringe is at\n\n$$y_n=\\frac{n\\lambda D}{d}$$\n\n**(a)** Let the $n_1$th bright fringe of 600 nm fall on the $n_2$th bright fringe of 480 nm. <u>D and d are the same</u> for both, so\n\n$$n_1\\lambda_1=n_2\\lambda_2$$\n\n$$\\frac{n_1}{n_2}=\\frac{480}{600}=\\frac45$$\n\n<mark>The smallest whole numbers are n₁ = 4 and n₂ = 5.</mark>\n\n$$y=\\frac{4\\times600\\times10^{-9}\\times1}{1.5\\times10^{-3}}$$\n\n$$\\boxed{y=1.6\\times10^{-3}\\ \\text{m}=1.6\\ \\text{mm}}$$\n\n**Check** with 480 nm:\n\n$$y=\\frac{5\\times480\\times10^{-9}\\times1}{1.5\\times10^{-3}}=1.6\\ \\text{mm}$$\n\n**(b)** <u>Fringe width</u> $\\beta=\\dfrac{\\lambda D}{d}$, so $\\beta\\propto D$. When $D$ is doubled:\n\n- 600 nm: from 0.40 mm to 0.80 mm\n- 480 nm: from 0.32 mm to 0.64 mm\n\nBoth fringe widths double, and the same two fringes now coincide at\n\n$$\\boxed{y=3.2\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- the condition $n_1\\lambda_1=n_2\\lambda_2$ with its reason\n- the ratio 4 : 5 in lowest terms\n- the answer in mm, after working in metres\n- $\\beta\\propto D$ in (b)\n:::\n\n**Marks are lost for:** taking $n_1=5$ for the longer wavelength; giving the common multiple 8 and 10, which is not the least; answering $y=0$, the centre itself.",
+  "scheme": [
+   {
+    "step": "(a) $n_1\\lambda_1=n_2\\lambda_2$, so $n_1:n_2=4:5$.",
+    "marks": 1
+   },
+   {
+    "step": "$y=\\dfrac{4\\lambda_1D}{d}=1.6$ mm.",
+    "marks": 1
+   },
+   {
+    "step": "(b) $\\beta\\propto D$: both fringe widths double, and the distance becomes 3.2 mm.",
+    "marks": 1
+   }
+  ],
+  "topic": "YDSE"
+ },
+ {
+  "id": "phy-10-q12",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) Give three differences between the interference pattern of two slits and the diffraction pattern of a single slit. Draw the intensity graph of each. [2]<br>(b) Light of wavelength 600 nm falls on a slit 0.2 mm wide. Find the width of the central maximum on a screen 1.5 m away. [1]",
+  "hint": "Compare what produces the pattern, how wide the bright bands are and how bright they are. In (b) the central maximum runs from the first dark band on one side to the first on the other.",
+  "model_answer": "*How much to write: a three-row table, two graphs and 3 lines · 6 minutes*\n\n**(a)**\n\n| Interference (two slits) | Diffraction (one slit) |\n|---|---|\n| Waves from <u>two coherent sources</u> superpose | Wavelets from <u>parts of one wavefront</u> superpose |\n| All fringes have the <u>same width</u> | Central maximum is <u>twice as wide</u> as the others |\n| All bright fringes are <u>equally bright</u> | Brightness <u>falls quickly</u> away from the centre |\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 358 172\" role=\"img\" aria-label=\"Intensity graphs: equal peaks for two-slit interference, one tall wide central peak for single-slit diffraction\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10,118L166,118\" stroke-width=\"1\"/><path d=\"M88,118L88,18\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M10,118L10.7,117.6L11.3,116.6L12,114.8L12.6,112.4L13.2,109.3L13.9,105.7L14.5,101.6L15.2,97L15.8,92.1L16.5,86.9L17.2,81.5L17.8,76L18.5,70.5L19.1,65.1L19.8,59.9L20.4,55L21,50.4L21.7,46.3L22.3,42.7L23,39.6L23.7,37.2L24.3,35.4L25,34.4L25.6,34L26.2,34.4L26.9,35.4L27.5,37.2L28.2,39.6L28.9,42.7L29.5,46.3L30.1,50.4L30.8,55L31.5,59.9L32.1,65.1L32.8,70.5L33.4,76L34,81.5L34.7,86.9L35.4,92.1L36,97L36.6,101.6L37.3,105.7L38,109.3L38.6,112.4L39.2,114.8L39.9,116.6L40.5,117.6L41.2,118L41.9,117.6L42.5,116.6L43.1,114.8L43.8,112.4L44.5,109.3L45.1,105.7L45.8,101.6L46.4,97L47,92.1L47.7,86.9L48.4,81.5L49,76L49.6,70.5L50.3,65.1L51,59.9L51.6,55L52.2,50.4L52.9,46.3L53.5,42.7L54.2,39.6L54.9,37.2L55.5,35.4L56.1,34.4L56.8,34L57.5,34.4L58.1,35.4L58.8,37.2L59.4,39.6L60,42.7L60.7,46.3L61.4,50.4L62,55L62.6,59.9L63.3,65.1L64,70.5L64.6,76L65.2,81.5L65.9,86.9L66.5,92.1L67.2,97L67.8,101.6L68.5,105.7L69.2,109.3L69.8,112.4L70.5,114.8L71.1,116.6L71.8,117.6L72.4,118L73,117.6L73.7,116.6L74.3,114.8L75,112.4L75.7,109.3L76.3,105.7L77,101.6L77.6,97L78.2,92.1L78.9,86.9L79.5,81.5L80.2,76L80.8,70.5L81.5,65.1L82.2,59.9L82.8,55L83.5,50.4L84.1,46.3L84.8,42.7L85.4,39.6L86,37.2L86.7,35.4L87.3,34.4L88,34L88.7,34.4L89.3,35.4L90,37.2L90.6,39.6L91.2,42.7L91.9,46.3L92.5,50.4L93.2,55L93.8,59.9L94.5,65.1L95.2,70.5L95.8,76L96.5,81.5L97.1,86.9L97.8,92.1L98.4,97L99,101.6L99.7,105.7L100.3,109.3L101,112.4L101.7,114.8L102.3,116.6L103,117.6L103.6,118L104.2,117.6L104.9,116.6L105.5,114.8L106.2,112.4L106.8,109.3L107.5,105.7L108.2,101.6L108.8,97L109.5,92.1L110.1,86.9L110.8,81.5L111.4,76L112,70.5L112.7,65.1L113.3,59.9L114,55L114.7,50.4L115.3,46.3L116,42.7L116.6,39.6L117.2,37.2L117.9,35.4L118.5,34.4L119.2,34L119.8,34.4L120.5,35.4L121.2,37.2L121.8,39.6L122.5,42.7L123.1,46.3L123.8,50.4L124.4,55L125,59.9L125.7,65.1L126.3,70.5L127,76L127.7,81.5L128.3,86.9L128.9,92.1L129.6,97L130.2,101.6L130.9,105.7L131.6,109.3L132.2,112.4L132.8,114.8L133.5,116.6L134.2,117.6L134.8,118L135.4,117.6L136.1,116.6L136.8,114.8L137.4,112.4L138.1,109.3L138.7,105.7L139.3,101.6L140,97L140.7,92.1L141.3,86.9L141.9,81.5L142.6,76L143.2,70.5L143.9,65.1L144.6,59.9L145.2,55L145.8,50.4L146.5,46.3L147.2,42.7L147.8,39.6L148.4,37.2L149.1,35.4L149.8,34.4L150.4,34L151.1,34.4L151.7,35.4L152.3,37.2L153,39.6L153.7,42.7L154.3,46.3L154.9,50.4L155.6,55L156.2,59.9L156.9,65.1L157.6,70.5L158.2,76L158.8,81.5L159.5,86.9L160.2,92.1L160.8,97L161.4,101.6L162.1,105.7L162.8,109.3L163.4,112.4L164.1,114.8L164.7,116.6L165.3,117.6L166,118\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M192,118L348,118\" stroke-width=\"1\"/><path d=\"M270,118L270,18\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M192,118L192.7,118L193.3,118L193.9,117.9L194.6,117.9L195.2,117.9L195.9,117.8L196.6,117.7L197.2,117.7L197.8,117.6L198.5,117.5L199.2,117.5L199.8,117.4L200.4,117.4L201.1,117.3L201.8,117.3L202.4,117.3L203.1,117.3L203.7,117.3L204.3,117.4L205,117.4L205.7,117.5L206.3,117.6L206.9,117.6L207.6,117.7L208.2,117.8L208.9,117.9L209.6,117.9L210.2,118L210.8,118L211.5,118L212.2,118L212.8,118L213.4,117.9L214.1,117.8L214.8,117.7L215.4,117.6L216.1,117.5L216.7,117.4L217.3,117.2L218,117.1L218.7,117L219.3,116.9L219.9,116.8L220.6,116.7L221.2,116.6L221.9,116.6L222.6,116.6L223.2,116.7L223.8,116.7L224.5,116.8L225.2,116.9L225.8,117.1L226.4,117.2L227.1,117.4L227.8,117.5L228.4,117.7L229.1,117.8L229.7,117.9L230.3,118L231,118L231.7,118L232.3,117.9L232.9,117.8L233.6,117.6L234.2,117.4L234.9,117.1L235.6,116.8L236.2,116.4L236.8,116.1L237.5,115.7L238.2,115.3L238.8,115L239.4,114.7L240.1,114.4L240.8,114.2L241.4,114.1L242.1,114L242.7,114.1L243.3,114.2L244,114.4L244.7,114.7L245.3,115.1L245.9,115.5L246.6,116L247.2,116.4L247.9,116.9L248.6,117.3L249.2,117.7L249.8,117.9L250.5,118L251.2,117.9L251.8,117.6L252.4,117L253.1,116.1L253.8,114.9L254.4,113.4L255.1,111.5L255.7,109.3L256.4,106.6L257,103.6L257.6,100.3L258.3,96.6L258.9,92.6L259.6,88.4L260.2,84L260.9,79.3L261.6,74.6L262.2,69.9L262.9,65.2L263.5,60.6L264.1,56.1L264.8,51.9L265.4,48L266.1,44.5L266.8,41.4L267.4,38.8L268.1,36.7L268.7,35.2L269.4,34.3L270,34L270.6,34.3L271.3,35.2L271.9,36.7L272.6,38.8L273.2,41.4L273.9,44.5L274.6,48L275.2,51.9L275.9,56.1L276.5,60.6L277.1,65.2L277.8,69.9L278.4,74.6L279.1,79.3L279.8,84L280.4,88.4L281.1,92.6L281.7,96.6L282.4,100.3L283,103.6L283.6,106.6L284.3,109.3L284.9,111.5L285.6,113.4L286.2,114.9L286.9,116.1L287.6,117L288.2,117.6L288.9,117.9L289.5,118L290.1,117.9L290.8,117.7L291.4,117.3L292.1,116.9L292.8,116.4L293.4,116L294.1,115.5L294.7,115.1L295.4,114.7L296,114.4L296.6,114.2L297.3,114.1L297.9,114L298.6,114.1L299.2,114.2L299.9,114.4L300.6,114.7L301.2,115L301.9,115.3L302.5,115.7L303.1,116.1L303.8,116.4L304.4,116.8L305.1,117.1L305.8,117.4L306.4,117.6L307.1,117.8L307.7,117.9L308.4,118L309,118L309.6,118L310.3,117.9L310.9,117.8L311.6,117.7L312.2,117.5L312.9,117.4L313.6,117.2L314.2,117.1L314.9,116.9L315.5,116.8L316.1,116.7L316.8,116.7L317.4,116.6L318.1,116.6L318.8,116.6L319.4,116.7L320.1,116.8L320.7,116.9L321.4,117L322,117.1L322.6,117.2L323.3,117.4L323.9,117.5L324.6,117.6L325.2,117.7L325.9,117.8L326.6,117.9L327.2,118L327.9,118L328.5,118L329.1,118L329.8,118L330.4,117.9L331.1,117.9L331.8,117.8L332.4,117.7L333.1,117.6L333.7,117.6L334.4,117.5L335,117.4L335.6,117.4L336.3,117.3L336.9,117.3L337.6,117.3L338.2,117.3L338.9,117.3L339.6,117.4L340.2,117.4L340.9,117.5L341.5,117.5L342.1,117.6L342.8,117.7L343.4,117.7L344.1,117.8L344.8,117.9L345.4,117.9L346.1,117.9L346.7,118L347.4,118L348,118\" class=\"u\" stroke-width=\"1.8\"/><text x=\"88\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >I</text><text x=\"270\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >I</text><path d=\"M103.6,128L134.8,128\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"119.2\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >β</text><path d=\"M250.5,128L289.5,128\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"270\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >2λD/a</text><text x=\"88\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >interference</text><text x=\"270\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >diffraction</text></svg>\n<figcaption>Two slits: peaks of the same height and width. One slit: a tall central peak, twice as wide as the small ones beside it.</figcaption>\n</figure>\n\n**(b) Given:** $\\lambda=6\\times10^{-7}$ m, $a=2\\times10^{-4}$ m, $D=1.5$ m<br>\n**To find:** width $w$ of the central maximum\n\n**Formula:** the first minimum on each side is at $\\lambda D/a$ from the centre, so\n\n$$w=\\frac{2\\lambda D}{a}$$\n\n**Solution:**\n\n$$w=\\frac{2\\times6\\times10^{-7}\\times1.5}{2\\times10^{-4}}$$\n\n$$\\boxed{w=9\\times10^{-3}\\ \\text{m}=9\\ \\text{mm}}$$\n\n<mark>The factor 2 is there because the central maximum has two halves.</mark>\n\n:::tip Your answer must contain\n- paired differences: each row says something about both patterns\n- equal peaks in one graph, one tall wide central peak in the other\n- the factor 2 in the width\n:::\n\n**Marks are lost for:** a single-slit graph with equal peaks; 4.5 mm, which is only half the central maximum; writing the two points about one pattern as two differences.",
+  "scheme": [
+   {
+    "step": "(a) Three paired differences: source of the waves, width, brightness (½ each).",
+    "marks": 1.5
+   },
+   {
+    "step": "Both intensity graphs, with the right shapes.",
+    "marks": 0.5
+   },
+   {
+    "step": "(b) $w=\\dfrac{2\\lambda D}{a}=9$ mm.",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q13",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "(a) What are coherent sources? Why can two separate sodium lamps not produce a steady interference pattern? [1]<br>(b) In Young's experiment the intensity at the central maximum is $I_\\text{max}$. Find the intensity at a point where the path difference is $\\lambda/3$. [1]",
+  "hint": "Turn the path difference into a phase difference first. The resultant of two equal waves depends on half of that angle.",
+  "model_answer": "*How much to write: about 7 lines · 3 minutes*\n\n**(a) Coherent sources** emit waves of the same frequency with a <u>constant phase difference</u>.\n\nIn a sodium lamp, huge numbers of atoms emit light at random moments. The phase difference between two lamps therefore <u>changes randomly</u>, within about $10^{-10}$ s. Bright and dark positions shift too fast to be seen, so the screen looks evenly lit.\n\n**(b) Given:** path difference $\\Delta x=\\lambda/3$<br>\n**To find:** $I$ in terms of $I_\\text{max}$\n\n$$\\phi=\\frac{2\\pi}{\\lambda}\\times\\frac{\\lambda}{3}=\\frac{2\\pi}{3}$$\n\nFor two equal coherent waves:\n\n$$I=I_\\text{max}\\cos^2\\frac{\\phi}{2}$$\n\n$$I=I_\\text{max}\\cos^2 60^\\circ$$\n\n$$\\boxed{I=\\frac{I_\\text{max}}{4}}$$\n\n<mark>Intensity follows cos² of half the phase difference.</mark>\n\n:::tip Your answer must contain\n- \"constant phase difference\", not just \"same frequency\"\n- random emission by the atoms as the reason\n- $\\phi=120^\\circ$, then half of it inside the cosine\n:::\n\n**Marks are lost for:** defining coherent as \"same colour\" or \"same amplitude\"; using $\\cos^2120^\\circ$, which also gives ¼ but by a wrong step.",
+  "scheme": [
+   {
+    "step": "(a) Constant phase difference (½); two lamps emit at random, so their phase difference keeps changing (½).",
+    "marks": 1
+   },
+   {
+    "step": "(b) $\\phi=\\dfrac{2\\pi}{3}$ and $I=I_\\text{max}\\cos^2\\dfrac{\\phi}{2}=\\dfrac{I_\\text{max}}{4}$ (½ each).",
+    "marks": 1
+   }
+  ],
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q14",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A plane wavefront passes through a thin convex lens. The part that is delayed most, and the shape of the wavefront that comes out, are",
+  "options": [
+   "the edge; a diverging sphere",
+   "the centre; a converging sphere",
+   "the centre; a plane",
+   "the edge; a converging sphere"
+  ],
+  "answer": "B",
+  "hint": "Which part crosses the most glass?",
+  "model_answer": "**(B)** The <u>centre</u> crosses the most glass, so it falls behind. The wavefront becomes part of a sphere closing in on the focus.",
+  "topic": "Wavefronts"
+ },
+ {
+  "id": "phy-10-q15",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Light travels at $2.0\\times10^8$ m s⁻¹ in medium 1 and $2.5\\times10^8$ m s⁻¹ in medium 2. For light going from 1 to 2, the sine of the critical angle is",
+  "options": [
+   "0.40",
+   "0.64",
+   "0.80",
+   "there is no critical angle"
+  ],
+  "answer": "C",
+  "hint": "At the critical angle $\\sin r=1$ in $\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}$.",
+  "model_answer": "**(C)** $\\sin i_c=\\dfrac{v_1}{v_2}=\\dfrac{2.0}{2.5}=0.80$.",
+  "topic": "Huygens principle"
+ },
+ {
+  "id": "phy-10-q16",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Two equal coherent waves give a maximum intensity $I_\\text{max}$. At a point where the path difference is $\\lambda/4$, the intensity is",
+  "options": [
+   "$I_\\text{max}/4$",
+   "$I_\\text{max}/2$",
+   "$3I_\\text{max}/4$",
+   "zero"
+  ],
+  "answer": "B",
+  "hint": "Turn $\\lambda/4$ into a phase, then use half of it.",
+  "model_answer": "**(B)** $\\phi=\\dfrac{\\pi}{2}$, so $I=I_\\text{max}\\cos^2\\dfrac{\\pi}{4}=\\dfrac{I_\\text{max}}{2}$.",
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q17",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Two separate lamps of the same colour each give intensity $I_0$ on a wall. With both lamps on, the intensity on the wall is",
+  "options": [
+   "$4I_0$ in some places and 0 in others",
+   "$2I_0$ everywhere",
+   "$4I_0$ everywhere",
+   "$I_0$ everywhere"
+  ],
+  "answer": "B",
+  "hint": "Are the two lamps coherent?",
+  "model_answer": "**(B)** The lamps are <u>incoherent</u>, so the intensities just add: $I_0+I_0=2I_0$ at every point.",
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q18",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "In a double-slit set-up each slit has width $a$ and the slits are $d=5a$ apart. The number of bright interference fringes seen inside the central maximum of the single-slit pattern is",
+  "options": [
+   "5",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": "C",
+  "hint": "Which bright fringe falls exactly on the first minimum of the single slit?",
+  "model_answer": "**(C)** The first single-slit minimum is at $\\sin\\theta=\\lambda/a=5\\lambda/d$, so the 5th bright fringe is missing. Orders 0, ±1, ±2, ±3, ±4 remain: <u>9 fringes</u>.",
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q19",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** When light enters glass from air, its speed falls but its frequency does not change.<br>**Reason (R):** A wave that slows down must lose energy.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "C",
+  "hint": "What decides the energy carried by a wave: its speed or its amplitude?",
+  "model_answer": "**(C)** A is true: the frequency is set by the source. R is false: the energy a wave carries depends on its <u>amplitude</u>, not on its speed.",
+  "topic": "Refraction"
+ },
+ {
+  "id": "phy-10-q20",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** Dark fringes in an interference pattern do not break the law of conservation of energy.<br>**Reason (R):** The light missing from the dark fringes appears in the bright fringes, and the average intensity stays the same.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "Both A and R are false."
+  ],
+  "answer": "A",
+  "hint": "Compare $4I_0$, 0 and the average of the two.",
+  "model_answer": "**(A)** Two slits alone would give $I_0+I_0=2I_0$. The pattern runs from 0 to $4I_0$, and its average is again $2I_0$. Energy is only <u>moved about</u>.",
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q21",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Red light of wavelength 633 nm in air falls on water of refractive index 1.33. Find the wavelength, frequency and speed of (a) the reflected light, (b) the refracted light. ($c=3.0\\times10^8$ m s⁻¹)",
+  "hint": "The reflected light never leaves the air. In water only two of the three quantities change.",
+  "model_answer": "*How much to write: about 7 lines · 3 minutes*\n\n**Given:** $\\lambda=633$ nm, $n=1.33$<br>\n**To find:** $\\lambda$, $\\nu$, $v$ for each beam\n\n**(a) Reflected light** stays in air:\n\n$$\\nu=\\frac{c}{\\lambda}=\\frac{3.0\\times10^8}{633\\times10^{-9}}$$\n\n$$\\nu=4.74\\times10^{14}\\ \\text{Hz}$$\n\n$\\lambda=633$ nm, $v=3.0\\times10^8$ m s⁻¹.\n\n**(b) Refracted light:** <mark>the frequency does not change</mark>, $\\nu=4.74\\times10^{14}$ Hz.\n\n$$v=\\frac cn=2.26\\times10^8\\ \\text{m s}^{-1}$$\n\n$$\\boxed{\\lambda'=\\frac{633}{1.33}=476\\ \\text{nm}}$$\n\n:::tip Your answer must contain\n- the same frequency for both beams\n- speed and wavelength both divided by 1.33\n:::\n\n**Marks are lost for:** dividing the frequency by $n$; changing the reflected wavelength.",
+  "scheme": [
+   {
+    "step": "Reflected: 633 nm, $4.74\\times10^{14}$ Hz, $3.0\\times10^8$ m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Refracted: same $\\nu$, $v=2.26\\times10^8$ m s⁻¹, $\\lambda=476$ nm",
+    "marks": 1
+   }
+  ],
+  "topic": "Refraction"
+ },
+ {
+  "id": "phy-10-q22",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Two coherent sources have intensities $I$ and $4I$. Find (a) the maximum and the minimum intensity in the pattern, (b) the average intensity.",
+  "hint": "Work with amplitudes: they are in the ratio 1 : 2.",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $I_1=I$, $I_2=4I$; amplitudes $a$ and $2a$<br>\n**To find:** $I_\\text{max}$, $I_\\text{min}$, average\n\n**(a)** <mark>Amplitudes add, not intensities.</mark>\n\nMaximum: amplitude $3a$, so\n\n$$\\boxed{I_\\text{max}=9I}$$\n\nMinimum: amplitude $a$, so\n\n$$\\boxed{I_\\text{min}=I}$$\n\n**(b)** The average of $\\cos\\phi$ over the pattern is zero, so <u>average</u> $=I_1+I_2=5I$.\n\n(It is also the mean of $9I$ and $I$.)\n\n:::tip Your answer must contain\n- amplitudes 1 : 2 from intensities 1 : 4\n- both squares: 9 and 1\n- average equal to the sum of the two intensities\n:::\n\n**Marks are lost for:** writing $5I$ and $3I$ by adding and subtracting intensities.",
+  "scheme": [
+   {
+    "step": "$I_\\text{max}=9I$, $I_\\text{min}=I$ from amplitudes $3a$ and $a$",
+    "marks": 1
+   },
+   {
+    "step": "Average $=5I$ with reason",
+    "marks": 1
+   }
+  ],
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q23",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Give reasons: (a) Light reflected from a surface and light refracted into it have the same frequency as the incident light. (b) Light slows down on entering glass, but this does not mean that it carries less energy.",
+  "hint": "(a) What sets the atoms vibrating? (b) Which property of a wave decides its energy?",
+  "model_answer": "*How much to write: 4 to 5 lines · 3 minutes*\n\n**(a)** Reflection and refraction happen because the light sets the <u>atoms of the medium</u> vibrating. The atoms are forced to vibrate at the frequency of the incoming light, and <mark>a vibrating charge sends out light of its own frequency of vibration</mark>. So both beams have the incident frequency.\n\n**(b)** The energy carried by a wave depends on its <u>amplitude</u>, not on the speed at which it travels. The fall in speed alone takes no energy from the wave.\n\n:::tip Your answer must contain\n- forced vibration of atoms at the incident frequency\n- energy depends on amplitude\n:::\n\n**Marks are lost for:** saying only \"frequency depends on the source\" with no mechanism; linking energy to speed.",
+  "scheme": [
+   {
+    "step": "Atoms vibrate at the incident frequency and emit at that frequency",
+    "marks": 1
+   },
+   {
+    "step": "Energy of a wave depends on amplitude, not speed",
+    "marks": 1
+   }
+  ],
+  "topic": "Refraction"
+ },
+ {
+  "id": "phy-10-q24",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "Light of wavelength 600 nm falls on a very narrow slit, and the first minimum is seen at 30° from the centre. (a) Find the width of the slit. (b) How many minima are there on each side?",
+  "hint": "(a) $a\\sin\\theta=\\lambda$. (b) $\\sin\\theta$ cannot be more than 1.",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\lambda=600$ nm, $\\theta_1=30^\\circ$<br>\n**To find:** $a$; number of minima on each side\n\n**Formula:** $a\\sin\\theta=n\\lambda$\n\n**(a)** With $n=1$:\n\n$$a=\\frac{600}{\\sin30^\\circ}\\ \\text{nm}$$\n\n$$\\boxed{a=1200\\ \\text{nm}=1.2\\ \\mu\\text{m}}$$\n\n**(b)** $\\sin\\theta=\\dfrac{n\\lambda}{a}=\\dfrac n2$, and <mark>$\\sin\\theta$ cannot exceed 1</mark>. For $n=2$, $\\theta=90^\\circ$: along the slit wall, off any screen.\n\nSo only <u>one minimum</u> can be seen on each side.\n\n:::tip Your answer must contain\n- $a=2\\lambda$\n- the limit $\\sin\\theta\\le1$\n:::\n\n**Marks are lost for:** using $\\theta\\approx\\sin\\theta$ with 30 in degrees.",
+  "scheme": [
+   {
+    "step": "$a=\\lambda/\\sin30^\\circ=1.2\\ \\mu$m",
+    "marks": 1
+   },
+   {
+    "step": "$\\sin\\theta\\le1$, so only the first minimum is seen on each side",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q25",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Draw the incident and the emerging wavefronts when a plane wave (a) passes through a thin prism, (b) passes through a thin convex lens, (c) is reflected by a concave mirror. Give the reason for the shape in (a) and in (b).",
+  "hint": "Ask which part of the wavefront spends the longest time in glass, or reaches the mirror last.",
+  "model_answer": "*How much to write: three small figures and one line for each · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 334\" role=\"img\" aria-label=\"Plane wavefronts tilted by a prism, turned into converging spheres by a convex lens and by a concave mirror\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M24,18L24,100\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M46,18L46,100\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M68,18L68,100\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M90,18L90,100\" stroke-width=\"1.6\"/><path d=\"M128,104L176,104L152,12Z\" class=\"uf\" fill-opacity=\"0.16\"/><path class=\"u\" d=\"M211.1,35.3L189,112.2\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M234.2,41.9L212.1,118.8\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M257.2,48.6L235.2,125.5\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M280.3,55.2L258.2,132.1\" stroke-width=\"1.6\"/><path d=\"M280,96L310.3,104.7\"/><path d=\"M318,106.9L309.4,108L311.2,101.4Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M24,130L24,214\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M46,130L46,214\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M68,130L68,214\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M90,130L90,214\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M112,130L112,214\" stroke-width=\"1.6\"/><path class=\"uf\" d=\"M152,126L153.7,130L155.2,134L156.5,138L157.7,142L158.8,146L159.7,150L160.5,154L161.1,158L161.5,162L161.8,166L162,170L162,174L161.8,178L161.5,182L161.1,186L160.5,190L159.7,194L158.8,198L157.7,202L156.5,206L155.2,210L153.7,214L152,218L152,218L150.3,214L148.8,210L147.5,206L146.3,202L145.2,198L144.3,194L143.5,190L142.9,186L142.5,182L142.2,178L142,174L142,170L142.2,166L142.5,162L142.9,158L143.5,154L144.3,150L145.2,146L146.3,142L147.5,138L148.8,134L150.3,130L152,126\" fill-opacity=\"0.16\"/><path class=\"u\" d=\"M186.9,205.5L185.7,201.4L184.7,197.3L183.9,193.1L183.2,188.9L182.7,184.7L182.3,180.5L182.1,176.2L182,172L182.1,167.8L182.3,163.5L182.7,159.3L183.2,155.1L183.9,150.9L184.7,146.7L185.7,142.6L186.9,138.5\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M211.8,198.1L210.8,194.5L209.9,190.8L209.2,187.1L208.7,183.3L208.3,179.6L208.1,175.8L208,172L208.1,168.2L208.3,164.4L208.7,160.7L209.2,156.9L209.9,153.2L210.8,149.5L211.8,145.9\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M236.7,190.7L235.9,187.7L235.2,184.6L234.7,181.5L234.3,178.3L234.1,175.2L234,172L234.1,168.8L234.3,165.7L234.7,162.5L235.2,159.4L235.9,156.3L236.7,153.3\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M261.6,183.4L261,180.9L260.5,178.4L260.2,175.8L260,173.3L260,170.7L260.2,168.2L260.5,165.6L261,163.1L261.6,160.6\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"172\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"310\" y=\"177\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">F</text><path class=\"u\" d=\"M24,242L24,326\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M46,242L46,326\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M68,242L68,326\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M90,242L90,326\" stroke-width=\"1.6\"/><path d=\"M294.4,238L295.4,242.6L296.4,247.1L297.2,251.7L298,256.2L298.6,260.8L299.1,265.5L299.5,270.1L299.8,274.7L299.9,279.4L300,284L299.9,288.6L299.8,293.3L299.5,297.9L299.1,302.5L298.6,307.2L298,311.8L297.2,316.3L296.4,320.9L295.4,325.4L294.4,330\" stroke-width=\"2.4\"/><path class=\"u\" d=\"M276.9,248.9L278.7,252.8L280.2,256.8L281.6,260.8L282.7,265L283.6,269.1L284.3,273.4L284.7,277.6L285,281.9L285,286.1L284.7,290.4L284.3,294.6L283.6,298.9L282.7,303L281.6,307.2L280.2,311.2L278.7,315.2L276.9,319.1\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M255.3,259.5L256.8,262.8L258.1,266.2L259.1,269.6L259.9,273.2L260.5,276.8L260.9,280.4L261,284L260.9,287.6L260.5,291.2L259.9,294.8L259.1,298.4L258.1,301.8L256.8,305.2L255.3,308.5\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M233.8,270L234.9,272.6L235.8,275.4L236.5,278.2L236.9,281.1L237,284L236.9,286.9L236.5,289.8L235.8,292.6L234.9,295.4L233.8,298\" stroke-width=\"1.6\"/><circle cx=\"205\" cy=\"284\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"197\" y=\"302\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">F</text><path d=\"M102,284L124,284\"/><path d=\"M132,284L124,287.4L124,280.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M110,60L114,60\"/><path d=\"M122,60L114,63.4L114,56.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,172L128,172\"/><path d=\"M136,172L128,175.4L128,168.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg>\n<figcaption>Top to bottom: prism, convex lens, concave mirror.</figcaption>\n</figure>\n\n**(a) Prism.** The lower part of the wavefront crosses the <u>thickest glass</u>. Light is slower in glass, so this part falls behind and the emerging plane wavefront is <mark>tilted</mark>.\n\n**(b) Convex lens.** The <u>centre</u> crosses the thickest glass and is delayed most. The emerging wavefront is <mark>part of a sphere converging to F</mark>.\n\n**(c) Concave mirror.** The edges meet the mirror first and turn back first. The reflected wavefront is a sphere converging to F.\n\n:::tip Your answer must contain\n- rays or an arrow perpendicular to the wavefronts\n- spheres centred on F in (b) and (c)\n- \"slower in glass, so delayed\" as the reason\n:::\n\n**Marks are lost for:** emerging wavefronts drawn bulging away from the lens; no reason given.",
+  "scheme": [
+   {
+    "step": "(a) Tilted plane wavefront, thick base delays the lower part",
+    "marks": 1
+   },
+   {
+    "step": "(b) Converging spherical wavefront, centre delayed most",
+    "marks": 1
+   },
+   {
+    "step": "(c) Converging spherical wavefront, centre F",
+    "marks": 1
+   }
+  ],
+  "topic": "Wavefronts"
+ },
+ {
+  "id": "phy-10-q26",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A plane wavefront goes from a denser medium (speed $v_1$) to a rarer medium (speed $v_2>v_1$). (a) Draw the refracted wavefront using Huygens\\' construction and show that the ray bends away from the normal. (b) Obtain the condition for the critical angle.",
+  "hint": "The wavelet from A grows faster than B travels.",
+  "model_answer": "*How much to write: one figure and about 7 lines · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 240\" role=\"img\" aria-label=\"Huygens construction for a plane wave going from a denser to a rarer medium: the refracted wavefront turns away from the normal\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"112\" width=\"328\" height=\"122\" class=\"uf\" fill-opacity=\"0.07\" stroke=\"none\"/><path d=\"M8,112L336,112\" stroke-width=\"1.8\"/><path d=\"M28.4,38.3L52.2,72.3\"/><path d=\"M56.8,78.8L49.4,74.2L55,70.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M56.2,78L80,112\"/><path d=\"M162.3,15.3L172.4,29.7\"/><path d=\"M177,36.3L169.6,31.7L175.2,27.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M176.4,35.5L180.7,41.5\"/><path d=\"M180.7,41.5L203.2,73.7\"/><path d=\"M207.8,80.3L200.4,75.7L206,71.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M207.2,79.5L230,112\"/><path d=\"M80,112L126.8,146.7\"/><path d=\"M133.2,151.5L124.7,149.4L128.8,144Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M132.4,150.9L176.7,183.8\"/><path d=\"M176.7,183.8L212.1,210\"/><path d=\"M218.5,214.8L210,212.7L214.1,207.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M230,112L287.8,154.9\"/><path d=\"M294.2,159.7L285.8,157.6L289.8,152.2Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M80,112L180.7,41.5\" stroke-width=\"2.4\"/><path d=\"M230,112L176.7,183.8\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M187.3,166.7L186,169.3L184.5,171.9L183,174.4L181.5,176.9L179.9,179.4L178.2,181.8L176.4,184.2L174.7,186.5L172.8,188.8L170.9,191\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"192.7\" y=\"39.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"242\" y=\"106\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"177.7\" y=\"204.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"112\" y=\"104\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">i</text><text x=\"196\" y=\"131\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">r</text><text x=\"222\" y=\"78\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">v₁τ</text><text x=\"104\" y=\"160\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">v₂τ</text><text x=\"332\" y=\"26\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">denser (v₁)</text><text x=\"332\" y=\"226\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">rarer (v₂)</text></svg>\n<figcaption>AB is the incident wavefront, CE the refracted one.</figcaption>\n</figure>\n\n**(a)** In time $\\tau$, B travels <u>$BC=v_1\\tau$</u> and the wavelet from A grows to <u>$AE=v_2\\tau$</u>. CE is the tangent from C.\n\n$$\\sin i=\\frac{v_1\\tau}{AC},\\quad\\sin r=\\frac{v_2\\tau}{AC}$$\n\n$$\\frac{\\sin i}{\\sin r}=\\frac{v_1}{v_2}<1$$\n\nSo $r>i$: the ray bends <u>away from the normal</u>.\n\n**(b)** As $i$ increases, $r$ reaches 90° first. Then $\\sin r=1$:\n\n$$\\boxed{\\sin i_c=\\frac{v_1}{v_2}=\\frac{n_2}{n_1}}$$\n\n<mark>For $i>i_c$ the wavelet from A has passed C, no tangent can be drawn, and there is no refracted wave</mark>: total internal reflection.\n\n:::tip Your answer must contain\n- AE drawn longer than BC\n- $r>i$ from the ratio of speeds\n- $\\sin r=1$ at the critical angle\n:::\n\n**Marks are lost for:** drawing the denser-medium figure from memory; critical angle written as $n_1/n_2$.",
+  "scheme": [
+   {
+    "step": "Correct figure with $AE>BC$",
+    "marks": 1
+   },
+   {
+    "step": "$\\sin i/\\sin r=v_1/v_2<1$, so $r>i$",
+    "marks": 1
+   },
+   {
+    "step": "$\\sin i_c=v_1/v_2=n_2/n_1$",
+    "marks": 1
+   }
+  ],
+  "topic": "Huygens principle"
+ },
+ {
+  "id": "phy-10-q27",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "In Young's experiment the slits are 0.25 mm apart and the screen is 1.2 m away. The fifth bright fringe is 1.38 cm from the central bright fringe. (a) Find the wavelength. (b) The whole set-up is put in water ($n=1.33$). Where is the fifth bright fringe now?",
+  "hint": "$y_5=5\\lambda D/d$. In water the wavelength is divided by $n$.",
+  "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**Given:** $d=0.25\\times10^{-3}$ m, $D=1.2$ m, $y_5=1.38\\times10^{-2}$ m<br>\n**To find:** $\\lambda$; new $y_5$\n\n**Formula:** $y_n=\\dfrac{n\\lambda D}{d}$\n\n**(a)**\n\n$$\\lambda=\\frac{y_5\\,d}{5D}$$\n\n$$=\\frac{1.38\\times10^{-2}\\times0.25\\times10^{-3}}{5\\times1.2}$$\n\n$$\\boxed{\\lambda=5.75\\times10^{-7}\\ \\text{m}=575\\ \\text{nm}}$$\n\n**(b)** <mark>In water $\\lambda'=\\lambda/n$, so every distance in the pattern is divided by $n$.</mark>\n\n$$y_5'=\\frac{1.38}{1.33}$$\n\n$$\\boxed{y_5'=1.04\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- cm and mm turned into metres\n- the 5 from \"fifth\" in the denominator\n- $\\lambda'=\\lambda/n$ in water\n:::\n\n**Marks are lost for:** taking 1.38 cm as one fringe width; multiplying by $n$ in (b).",
+  "scheme": [
+   {
+    "step": "$\\lambda=y_5d/5D$ with correct substitution",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda=575$ nm",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda'=\\lambda/n$, $y_5'=1.04$ cm",
+    "marks": 1
+   }
+  ],
+  "topic": "YDSE"
+ },
+ {
+  "id": "phy-10-q28",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "In Young's experiment the intensity is $K$ at a point where the path difference is $\\lambda$. Find the intensity at points where the path difference is (a) $\\lambda/6$, (b) $\\lambda/4$, (c) $\\lambda/2$.",
+  "hint": "At path difference $\\lambda$ the two waves are in step, so $K$ is the maximum.",
+  "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $I=K$ at $\\Delta x=\\lambda$<br>\n**To find:** $I$ at $\\lambda/6$, $\\lambda/4$, $\\lambda/2$\n\n**Formula:** $I=I_\\text{max}\\cos^2\\dfrac\\phi2$, with $\\phi=\\dfrac{2\\pi}{\\lambda}\\Delta x$\n\nAt $\\Delta x=\\lambda$, $\\phi=2\\pi$ and $\\cos^2\\pi=1$, so <mark>$I_\\text{max}=K$</mark>.\n\n**(a)** $\\phi=60^\\circ$:\n\n$$I=K\\cos^230^\\circ=\\boxed{\\tfrac34K}$$\n\n**(b)** $\\phi=90^\\circ$:\n\n$$I=K\\cos^245^\\circ=\\boxed{\\tfrac12K}$$\n\n**(c)** $\\phi=180^\\circ$:\n\n$$I=K\\cos^290^\\circ=\\boxed{0}$$\n\n:::tip Your answer must contain\n- $K$ named as the maximum\n- phase found first, then <u>half</u> of it in the cosine\n:::\n\n**Marks are lost for:** $\\cos^2\\phi$ in place of $\\cos^2(\\phi/2)$; taking $K=I_0$ of one slit.",
+  "scheme": [
+   {
+    "step": "$I_\\text{max}=K$ and $I=K\\cos^2(\\phi/2)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda/6$: $3K/4$; $\\lambda/4$: $K/2$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda/2$: zero",
+    "marks": 1
+   }
+  ],
+  "topic": "Interference"
+ },
+ {
+  "id": "phy-10-q29",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "(a) Light falls normally on a slit of width $a$. Explain, using Huygens' principle, why the screen is dark in the direction $a\\sin\\theta=\\lambda$. (b) Why is the first secondary maximum much weaker than the central maximum?",
+  "hint": "(a) Cut the slit into two halves and pair the points. (b) Cut it into three.",
+  "model_answer": "*How much to write: one figure and about 7 lines · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 268\" role=\"img\" aria-label=\"A slit split into two equal halves; in the direction of the first minimum each point in the upper half has a partner half a wavelength behind\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,40L70,66\" stroke-width=\"3.4\"/><path d=\"M70,238L70,262\" stroke-width=\"3.4\"/><path d=\"M70,72L203.4,23.4\" stroke-width=\"2\"/><path d=\"M211,20.7L204.6,26.6L202.3,20.2Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,152L250.4,86.3\" stroke-width=\"2\"/><path d=\"M257.9,83.6L251.6,89.5L249.3,83.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,232L288,152.7\"/><path d=\"M295.5,149.9L289.2,155.8L286.8,149.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,112L229.7,53.9\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M237.3,51.1L230.9,57.1L228.6,50.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,192L271.1,118.8\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M278.6,116.1L272.3,122L269.9,115.6Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M70,72L121.4,213.3\" stroke-width=\"2\"/><path d=\"M70,152L95.7,142.6\" stroke=\"#E0B400\" stroke-width=\"4\"/><path d=\"M70,232L121.4,213.3\" stroke=\"#E0B400\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"72\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"152\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"232\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"112\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"70\" cy=\"192\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"56\" y=\"76\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">L</text><text x=\"56\" y=\"156\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"56\" y=\"236\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"112\" y=\"166\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">λ/2</text><text x=\"134\" y=\"234\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">λ</text><text x=\"28\" y=\"120\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">a/2</text><text x=\"28\" y=\"200\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">a/2</text><text x=\"262\" y=\"40\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">to P</text></svg>\n<figcaption>L and M are half the slit width apart.</figcaption>\n</figure>\n\n**(a)** Every point of the slit sends out a wavelet, all <u>in phase</u> at the slit. Divide the slit into <u>two equal halves</u> LM and MN.\n\nEdge to edge the path difference is $a\\sin\\theta=\\lambda$, so between L and M it is $\\lambda/2$. Wavelets from L and M cancel. The same is true for the next point below L and the next below M. <mark>Every point of the upper half is cancelled by its partner in the lower half</mark>, so the intensity is zero.\n\n**(b)** At the first secondary maximum $a\\sin\\theta\\approx\\tfrac32\\lambda$. Divide the slit into <u>three equal parts</u>. Two of them cancel each other. Only one third of the slit sends light there, so the maximum is weak.\n\n:::tip Your answer must contain\n- wavelets in phase at the slit\n- partners $a/2$ apart with path difference $\\lambda/2$\n- three parts, of which two cancel\n:::\n\n**Marks are lost for:** saying \"path difference $\\lambda$ gives a bright band\", which is the rule for two slits.",
+  "scheme": [
+   {
+    "step": "Slit divided into two halves; figure or clear statement",
+    "marks": 1
+   },
+   {
+    "step": "Partners differ by $\\lambda/2$ and cancel, so dark",
+    "marks": 1
+   },
+   {
+    "step": "Three parts, two cancel, one third remains",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q30",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Two slits, each 0.10 mm wide, are 0.40 mm apart. Light of 500 nm falls on them and the screen is 1.0 m away. Find (a) the fringe width of the interference pattern, (b) the width of the central maximum due to one slit, (c) the number of bright fringes inside that central maximum.",
+  "hint": "(a) uses $d$, (b) uses $a$. In (c) check whether the fringe at the edge can be seen.",
+  "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $a=0.10$ mm, $d=0.40$ mm, $\\lambda=500$ nm, $D=1.0$ m<br>\n**To find:** $\\beta$; width of central maximum; number of bright fringes\n\n**(a)**\n\n$$\\beta=\\frac{\\lambda D}{d}=\\frac{500\\times10^{-9}\\times1.0}{0.40\\times10^{-3}}$$\n\n$$\\boxed{\\beta=1.25\\ \\text{mm}}$$\n\n**(b)**\n\n$$w=\\frac{2\\lambda D}{a}=\\frac{2\\times500\\times10^{-9}\\times1.0}{0.10\\times10^{-3}}$$\n\n$$\\boxed{w=10\\ \\text{mm}}$$\n\n**(c)** The central maximum reaches 5 mm on each side, which is <u>4 fringe widths</u>. The 4th bright fringe falls on the first minimum of the single slit, so <mark>it is missing</mark>. The orders $0,\\pm1,\\pm2,\\pm3$ are seen:\n\n$$\\boxed{7\\ \\text{bright fringes}}$$\n\n:::tip Your answer must contain\n- $d$ in (a) and $a$ in (b)\n- the missing 4th fringe\n:::\n\n**Marks are lost for:** using the slit width for the fringe width; answering 8 or 9 in (c).",
+  "scheme": [
+   {
+    "step": "$\\beta=1.25$ mm",
+    "marks": 1
+   },
+   {
+    "step": "$2\\lambda D/a=10$ mm",
+    "marks": 1
+   },
+   {
+    "step": "4th order missing; 7 bright fringes",
+    "marks": 1
+   }
+  ],
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q31",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Measuring a hair with light.** A hair stretched across a narrow laser beam throws a pattern of bright and dark bands on a wall. The dark bands lie where those of a slit of the same width would lie, so the hair can be measured like a slit. In a school laboratory a teacher uses light of 650 nm and a wall 2.0 m from the hair. The central bright band is 32.5 mm wide. (Nobody looks into the beam.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "The first dark band on either side is in the direction where",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "**Assertion (A):** In Young's experiment, if one of the two slits is covered, the interference fringes disappear.<br>**Reason (R):** A steady interference pattern needs two coherent sources.",
     "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "Both A and R are false."
+     "$a\\sin\\theta=\\lambda/2$",
+     "$a\\sin\\theta=\\lambda$",
+     "$a\\sin\\theta=3\\lambda/2$",
+     "$a\\sin\\theta=2\\lambda$"
     ],
-    "answer": "A",
-    "model_answer": "**(A)** With one slit only, there is a single source; the screen shows just the broad single-slit diffraction pattern.",
-    "topic": "YDSE"
-  },
-  {
-    "id": "phy-10-q05",
-    "chapter": "ch-10",
-    "type": "case",
-    "marks": 4,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "**Measuring the wavelength of light.** In a school laboratory, a student sets up Young's double slit with slit separation 0.5 mm and the screen 1.0 m away, using light of wavelength 500 nm.",
-    "parts": [
-      {
-        "id": "i",
-        "stem": "The fringe width is",
-        "marks": 1,
-        "options": [
-          "0.1 mm",
-          "0.5 mm",
-          "1.0 mm",
-          "2.0 mm"
-        ],
-        "answer": "C",
-        "model_answer": "**(C)** $\\beta=\\dfrac{\\lambda D}{d}=\\dfrac{500\\times10^{-9}\\times1}{0.5\\times10^{-3}}=1\\times10^{-3}$ m."
-      },
-      {
-        "id": "ii",
-        "stem": "The third bright fringe is at a distance from the centre of",
-        "marks": 1,
-        "options": [
-          "1 mm",
-          "2.5 mm",
-          "3 mm",
-          "3.5 mm"
-        ],
-        "answer": "C",
-        "model_answer": "**(C)** $y_3=3\\beta=3$ mm."
-      },
-      {
-        "id": "iii",
-        "stem": "If the screen is moved to 2.0 m, the fringe width becomes",
-        "marks": 1,
-        "options": [
-          "0.5 mm",
-          "1 mm",
-          "2 mm",
-          "4 mm"
-        ],
-        "answer": "C",
-        "model_answer": "**(C)** $\\beta\\propto D$."
-      },
-      {
-        "id": "iv",
-        "stem": "If white light is used instead, the central fringe is",
-        "marks": 1,
-        "options": [
-          "dark",
-          "white",
-          "red",
-          "violet"
-        ],
-        "answer": "B",
-        "model_answer": "**(B)** Every wavelength has zero path difference at the centre, so all colours are bright there."
-      }
+    "answer": "B",
+    "model_answer": "**(B)** For a single slit, or a hair of the same width, the first minimum is at $a\\sin\\theta=\\lambda$."
+   },
+   {
+    "id": "ii",
+    "stem": "A finer hair is put in its place. The central band becomes",
+    "marks": 1,
+    "options": [
+     "narrower",
+     "brighter and narrower",
+     "wider",
+     "unchanged"
     ],
-    "topic": "YDSE",
-    "hint": "β = λD/d with everything in metres. Bright fringe n sits at nβ.",
-    "model_answer": "*How much to write: 4 one-line answers: option letter + reason · 4 minutes*\n\n**(i) (C) 1.0 mm.**\n\n$$\\beta=\\frac{500\\times10^{-9}\\times1}{0.5\\times10^{-3}}$$\n\n$$\\beta=1\\times10^{-3}\\ \\text{m}$$\n\n**(ii) (C) 3 mm.** Third bright fringe: $y_3=3\\beta$.\n\n**(iii) (C) 2 mm.** $\\beta\\propto D$.\n\n**(iv) (B) white.** <mark>Every colour has zero path difference at the centre</mark>, so all are bright there.\n\n:::tip Your answer must contain\n- the option letter for each part\n- a one-line reason or the working for every numerical part\n:::\n\n**Marks are lost for:** 3.5 mm in (ii) (that is a dark fringe); \"dark\" for the central fringe."
-  },
-  {
-    "id": "phy-10-q06",
-    "chapter": "ch-10",
-    "type": "vsa2",
+    "answer": "C",
+    "model_answer": "**(C)** The width is $2\\lambda D/a$; a smaller $a$ gives a wider band."
+   },
+   {
+    "id": "iii",
+    "stem": "Find the thickness of the first hair.",
     "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "State Huygens' principle. Draw the shape of the wavefront for light (a) from a point source nearby, (b) from a distant star.",
-    "model_answer": "*How much to write: statement and two small sketches · 3 minutes*\n\n**Huygens' principle:** every point on a wavefront acts as a source of <u>secondary wavelets</u> that spread out at the speed of the wave. The new wavefront at a later time is the <u>forward envelope</u> (common tangent) of these wavelets.\n\n**(a)** Point source nearby: <u>spherical</u> wavefronts, rays radially outward.\n\n**(b)** Distant star: <mark>plane wavefronts</mark>, rays parallel.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 180\" role=\"img\" aria-label=\"Plane and spherical wavefronts with rays perpendicular to them\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"u\" d=\"M30,30L30,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M55,30L55,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M80,30L80,150\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M105,30L105,150\" stroke-width=\"1.6\"/><path d=\"M18,55L130,55\"/><path d=\"M130,55L125.4,57L125.4,53Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18,90L130,90\"/><path d=\"M130,90L125.4,92L125.4,88Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M18,125L130,125\"/><path d=\"M130,125L125.4,127L125.4,123Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"220\" cy=\"90\" r=\"2.2\" fill=\"currentColor\"/><path class=\"u\" d=\"M233.5,69 A25,25 0 0 1 233.5,111\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M247,47.9 A50,50 0 0 1 247,132.1\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M260.5,26.9 A75,75 0 0 1 260.5,153.1\" stroke-width=\"1.6\"/><path d=\"M220,90L289.7,18.3\"/><path d=\"M289.7,18.3L288,23L285,20.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M220,90L320,90\"/><path d=\"M320,90L315.4,92L315.4,88Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M220,90L289.7,161.7\"/><path d=\"M289.7,161.7L285,159.9L288,157Z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"75\" y=\"172\" font-size=\"12.5\">plane wavefront</text><text x=\"214\" y=\"84\" text-anchor=\"end\">S</text><text x=\"265\" y=\"172\" font-size=\"12.5\">spherical wavefront</text></g></svg>\n<figcaption>Spherical and plane wavefronts; rays are always perpendicular to the wavefront.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- \"secondary wavelets\" and \"forward envelope\"\n- both sketches with rays drawn perpendicular to the wavefronts\n:::\n\n**Marks are lost for:** rays drawn along the wavefront; no envelope in the statement.",
+    "model_answer": "$$a=\\frac{2\\lambda D}{w}$$\n\n$$a=\\frac{2\\times650\\times10^{-9}\\times2.0}{32.5\\times10^{-3}}$$\n\n$$a=8.0\\times10^{-5}\\ \\text{m}$$\n\nThe hair is **80 µm** thick.",
     "scheme": [
-      {
-        "step": "Every point on a wavefront is a source of secondary wavelets moving at the speed of the wave; the new wavefront is their forward envelope.",
-        "marks": 1
-      },
-      {
-        "step": "(a) Spherical wavefronts with radial rays; (b) plane wavefronts with parallel rays (diagrams).",
-        "marks": 1
-      }
-    ],
-    "topic": "Huygens principle",
-    "hint": "Each point on a wavefront sends out wavelets; the new wavefront is their forward envelope."
-  },
-  {
-    "id": "phy-10-q07",
-    "chapter": "ch-10",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "Give two differences between the interference pattern of a double slit and the diffraction pattern of a single slit.",
-    "model_answer": "*How much to write: two differences, one line each, best as a table · 2 minutes*\n\n1. **Fringe width.** Interference: <u>all fringes equally wide</u>. Diffraction: the <mark>central maximum is twice as wide</mark> as the others.\n\n2. **Brightness.** Interference: all bright fringes <u>equally intense</u>. Diffraction: intensity falls fast for higher orders.\n\n(Also accepted: in interference the dark fringes are perfectly dark; in diffraction the minima are not; interference needs two coherent sources, diffraction comes from different parts of one wavefront.)\n\n:::tip Your answer must contain\n- two <u>paired</u> differences: each line says what happens in both patterns\n:::\n\n**Marks are lost for:** writing two points about one pattern only; vague words like \"clearer\" without saying width or intensity.",
-    "scheme": [
-      {
-        "step": "Interference: all fringes of equal width. Diffraction: central maximum twice as wide as the others.",
-        "marks": 1
-      },
-      {
-        "step": "Interference: all bright fringes equally intense (dark ones perfectly dark). Diffraction: intensity falls rapidly for higher orders (minima not perfectly dark).",
-        "marks": 1
-      }
-    ],
-    "topic": "Diffraction",
-    "hint": "Compare the two patterns on fringe width and on how bright the successive bright fringes are."
-  },
-  {
-    "id": "phy-10-q08",
-    "chapter": "ch-10",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "Light of wavelength 600 nm falls normally on a slit of width 0.2 mm. The pattern is seen on a screen 2 m away. Find (i) the angular position of the first minimum, (ii) the linear width of the central maximum, (iii) the new width if the slit width is halved.",
-    "model_answer": "*How much to write: about 6 lines · 5 minutes*\n\n**Given:** $\\lambda=600$ nm, $a=0.2$ mm, $D=2$ m<br>\n**To find:** θ of the first minimum, width of the central maximum, width when $a$ is halved\n\n**(i)** $a\\sin\\theta=\\lambda$, θ small:\n\n$$\\theta\\approx\\frac{\\lambda}{a}=\\frac{600\\times10^{-9}}{2\\times10^{-4}}$$\n\n$$\\boxed{\\theta=3\\times10^{-3}\\ \\text{rad}}$$\n\n**(ii)**\n\n$$w=\\frac{2\\lambda D}{a}=2\\times3\\times10^{-3}\\times2$$\n\n$$\\boxed{w=1.2\\times10^{-2}\\ \\text{m}=12\\ \\text{mm}}$$\n\n**(iii)** $w\\propto1/a$:\n\n$$\\boxed{w=24\\ \\text{mm}}$$\n\n<mark>A narrower slit spreads the light more.</mark>\n\n:::tip Your answer must contain\n- $a\\sin\\theta=\\lambda$ for the first <u>minimum</u>\n- the factor 2 for the full central width\n- units rad and mm\n:::\n\n**Marks are lost for:** width λD/a (forgetting the 2); 6 mm in (iii).",
-    "scheme": [
-      {
-        "step": "(i) $a\\sin\\theta=\\lambda\\Rightarrow\\theta\\approx\\dfrac{\\lambda}{a}=\\dfrac{600\\times10^{-9}}{2\\times10^{-4}}=\\boxed{3\\times10^{-3}\\text{ rad}}$",
-        "marks": 1
-      },
-      {
-        "step": "(ii) Width $=\\dfrac{2\\lambda D}{a}=2\\times3\\times10^{-3}\\times2=\\boxed{1.2\\times10^{-2}\\text{ m}=12\\text{ mm}}$",
-        "marks": 1
-      },
-      {
-        "step": "(iii) Width $\\propto1/a$: $\\boxed{24\\text{ mm}}$",
-        "marks": 1
-      }
-    ],
-    "topic": "Diffraction",
-    "hint": "First minimum: a sin θ = λ. Central maximum runs from −θ to +θ, so its width is 2λD/a."
-  },
-  {
-    "id": "phy-10-q09",
-    "chapter": "ch-10",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) Use Huygens' principle to verify Snell's law of refraction for a plane wavefront going from a rarer to a denser medium. Draw the diagram. [3]<br>(b) In Young's experiment the fringe width is 3 mm with light of wavelength 600 nm. Find the fringe width with light of 400 nm, and the distance of the second dark fringe from the centre for 600 nm. [2]",
-    "model_answer": "*How much to write: about 12 lines with the Huygens diagram · 9 minutes*\n\n**(a)** A plane wavefront AB meets the surface AC at angle $i$. In the time $\\tau$ that point B takes to reach C in medium 1, the secondary wavelet from A grows to radius $v_2\\tau$ in medium 2. The <u>tangent CE</u> from C to this wavelet is the refracted wavefront.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 200\" role=\"img\" aria-label=\"Huygens construction for refraction of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"uf\" d=\"M10,110L10,195L370,195L370,110Z\" stroke=\"none\" fill-opacity=\"0.07\"/><path d=\"M10,110L370,110\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M100,110L180,30\" stroke-width=\"2\"/><path class=\"u\" d=\"M260,110L135.5,176.5\" stroke-width=\"2\"/><path d=\"M50,60L100,110L135.5,176.5\" stroke-width=\"1.3\"/><path d=\"M50,60L100,110\" stroke-width=\"0.01\"/><path d=\"M77.1,87.1L72.5,85.3L75.3,82.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,110L135.5,176.5\" stroke-width=\"0.01\"/><path d=\"M119.2,145.9L115.2,142.8L118.8,140.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M150,0L180,30L260,110L278.9,145.3\" stroke-width=\"1.3\"/><path d=\"M150,0L180,30\" stroke-width=\"0.01\"/><path d=\"M167.1,17.1L162.5,15.3L165.3,12.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,110L278.9,145.3\" stroke-width=\"0.01\"/><path d=\"M270.8,130.3L266.9,127.2L270.5,125.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M175.4,110 A75.4,75.4 0 0 1 77.4,181.9\" stroke-dasharray=\"4 3\"/><path d=\"M100,65L100,190\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"186\" y=\"30\" text-anchor=\"start\">B</text><text x=\"88\" y=\"126\" text-anchor=\"end\">A</text><text x=\"266\" y=\"106\" text-anchor=\"start\">C</text><text x=\"142\" y=\"192\" text-anchor=\"start\">E</text><text x=\"86\" y=\"84\" font-style=\"italic\">i</text><text x=\"110\" y=\"150\" font-style=\"italic\">r</text><text x=\"225\" y=\"62\" font-style=\"italic\">v₁τ</text><text x=\"80\" y=\"160\" font-style=\"italic\">v₂τ</text><text x=\"360\" y=\"100\" text-anchor=\"end\" font-size=\"12.5\">rarer (v₁)</text><text x=\"360\" y=\"186\" text-anchor=\"end\" font-size=\"12.5\">denser (v₂)</text></g></svg>\n<figcaption>Huygens construction: incident wavefront AB, wavelet of radius v₂τ from A, refracted wavefront CE.</figcaption>\n</figure>\n\nFrom the two right triangles:\n\n$$BC=v_1\\tau=AC\\sin i$$\n\n$$AE=v_2\\tau=AC\\sin r$$\n\nDividing:\n\n$$\\boxed{\\frac{\\sin i}{\\sin r}=\\frac{v_1}{v_2}=n_{21}}$$\n\n<mark>This is Snell's law; since r < i, v₂ < v₁: light is slower in the denser medium.</mark>\n\n**(b) Given:** $\\beta=3$ mm at $\\lambda=600$ nm<br>\n**To find:** $\\beta'$ at 400 nm; position of the 2nd dark fringe at 600 nm\n\n$$\\beta=\\frac{\\lambda D}{d}\\ \\Rightarrow\\ \\beta\\propto\\lambda$$\n\n$$\\beta'=3\\times\\frac{400}{600}$$\n\n$$\\boxed{\\beta'=2\\ \\text{mm}}$$\n\nDark fringes at $y=\\left(n-\\tfrac12\\right)\\beta$; for the 2nd, $n=2$:\n\n$$y=1.5\\times3$$\n\n$$\\boxed{y=4.5\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- a labelled diagram: AB, AC, wavelet radius $v_2\\tau$, CE, angles $i$ and $r$\n- $BC=v_1\\tau$ and $AE=v_2\\tau$ written as sines\n- the boxed ratio\n- (b) β ∝ λ, and $(n-\\tfrac12)\\beta$ for dark fringes\n:::\n\n**Marks are lost for:** wavelet radius $v_1\\tau$; mixing up which triangle gives sin i; taking 2β (6 mm) for the 2nd dark fringe.",
-    "scheme": [
-      {
-        "step": "(a) Diagram: incident wavefront AB, surface AC, wavelet of radius $v_2\\tau$ centred at A, tangent CE (refracted wavefront), angles $i$, $r$.",
-        "marks": 1
-      },
-      {
-        "step": "In time $\\tau$: $BC=v_1\\tau=AC\\sin i$ and $AE=v_2\\tau=AC\\sin r$.",
-        "marks": 1
-      },
-      {
-        "step": "Dividing: $\\boxed{\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}=n_{21}}$, Snell's law (and $v_2<v_1$ in the denser medium).",
-        "marks": 1
-      },
-      {
-        "step": "(b) $\\beta\\propto\\lambda$: $\\beta'=3\\times\\dfrac{400}{600}=\\boxed{2\\text{ mm}}$",
-        "marks": 1
-      },
-      {
-        "step": "Second dark fringe: $y=\\left(1+\\tfrac12\\right)\\beta=1.5\\times3=\\boxed{4.5\\text{ mm}}$",
-        "marks": 1
-      }
-    ],
-    "topic": "Huygens principle",
-    "hint": "In the time the edge B of the wavefront reaches C, the wavelet from A grows to radius v₂τ in the denser medium."
-  },
-  {
-    "id": "phy-w20261115-10-01",
-    "chapter": "ch-10",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) Using the idea of path difference, explain why bright and dark fringes are formed on the screen in Young's double-slit experiment. [2]<br>(b) The slits are 0.30 mm apart and the screen is 1.5 m away. Light of wavelength 600 nm is used. Find (i) the fringe width and (ii) the distance of the 4th bright fringe from the central maximum. [2]<br>(c) The whole set-up is now immersed in water (refractive index 4/3). Find the new fringe width. [1]",
-    "hint": "Find the path difference first: d sin θ ≈ dy/D. The fringe width is λD/d, and the n-th bright fringe is n times that.",
-    "model_answer": "*How much to write: about 12 lines with one sketch: the path-difference idea, then the working in full with units · 10 minutes*\n\n**(a)** The two slits are coherent, so at a point P on the screen the waves arrive with path difference $\\Delta x = S_2P-S_1P\\approx d\\sin\\theta\\approx\\dfrac{dy}{D}$.<br>\nWhere $\\Delta x=n\\lambda$ the waves <u>reinforce</u> and P is a <mark>bright fringe</mark>; where $\\Delta x=(2n-1)\\dfrac{\\lambda}{2}$ they <u>cancel</u> and P is a dark fringe.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 190\" role=\"img\" aria-label=\"Young's double slit: slits S1 and S2 and the path difference to a point P on the screen\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\">\n<path d=\"M110,15 V55 M110,65 V125 M110,135 V175\"/>\n<path d=\"M250,15 V175\"/>\n<path d=\"M118,60 L250,45\"/>\n<path d=\"M118,130 L250,45\" stroke=\"#E0B400\" stroke-width=\"2.5\"/>\n<path d=\"M118,95 H250\" stroke-dasharray=\"4 3\"/>\n<path d=\"M100,60 V130\" stroke-width=\"1\"/>\n<circle cx=\"250\" cy=\"45\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"118\" y=\"52\">S₁</text>\n<text x=\"118\" y=\"140\">S₂</text>\n<text x=\"256\" y=\"40\">P</text>\n<text x=\"84\" y=\"100\">d</text>\n<text x=\"170\" y=\"110\">D</text>\n<text x=\"140\" y=\"165\">Δx = S₂P − S₁P</text>\n</svg>\n<figcaption>Two coherent slits S₁, S₂ (separation d), screen at distance D; P is at height y above the centre.</figcaption>\n</figure>\n\n**(b) Given:** $d=0.30$ mm $=3.0\\times10^{-4}$ m, $D=1.5$ m, $\\lambda=600$ nm $=6.0\\times10^{-7}$ m<br>\n**To find:** $\\beta$ and $y_4$\n\n**(i) Formula:** $\\beta=\\dfrac{\\lambda D}{d}$\n\n$$\\beta=\\frac{6.0\\times10^{-7}\\times1.5}{3.0\\times10^{-4}}=3.0\\times10^{-3}\\ \\text{m}$$\n\n$$\\boxed{\\beta=3.0\\ \\text{mm}}$$\n\n(ii) The n-th bright fringe lies at $y_n=n\\beta$, so the 4th one, counted from the centre, is at\n\n$$\\boxed{y_4=4\\times3.0\\ \\text{mm}=12\\ \\text{mm}}$$\n\n**(c)** In water the wavelength becomes $\\lambda'=\\dfrac{\\lambda}{\\mu}=\\dfrac{600}{4/3}=450$ nm. Only $\\lambda$ changes; $D$ and $d$ stay the same.\n\n$$\\begin{aligned}\\beta'&=\\frac{\\lambda'D}{d}\\\\&=\\frac{4.5\\times10^{-7}\\times1.5}{3.0\\times10^{-4}}\\\\&=2.25\\times10^{-3}\\ \\text{m}\\end{aligned}$$\n\n$$\\boxed{\\beta'=2.25\\ \\text{mm}}$$ — the fringes come closer together.\n\n:::tip Your answer must contain\n- the <u>path difference</u> as $dy/D$, with both conditions: <u>nλ</u> for bright and <u>(2n−1)λ/2</u> for dark\n- <mark>β = λD/d</mark> with every value converted to metres first\n- $y_n=n\\beta$ for the 4th bright fringe, counted from the central maximum\n- the new wavelength $\\lambda/\\mu$, with $D$ and $d$ unchanged\n:::\n\n**Marks are lost for:** writing 3β or 4β + β for the 4th fringe; keeping λ unchanged in water; mixing mm and m in one line.",
-    "scheme": [
-      {
-        "step": "(a) Path difference $dy/D$ and the bright and dark conditions",
-        "marks": 2
-      },
-      {
-        "step": "(b)(i) $\\beta=\\lambda D/d=3.0$ mm",
-        "marks": 1
-      },
-      {
-        "step": "(b)(ii) $y_4=4\\beta=12$ mm",
-        "marks": 1
-      },
-      {
-        "step": "(c) $\\lambda'=\\lambda/\\mu=450$ nm, so $\\beta'=2.25$ mm",
-        "marks": 1
-      }
-    ],
-    "topic": "Young's double-slit fringes"
-  },
-  {
-    "id": "phy-w20261122-10-01",
-    "chapter": "ch-10",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "In a Young's double-slit set-up the slits are 0.3 mm apart and the screen is 1.5 m away. Light of wavelength 600 nm is used. Find (i) the fringe width, (ii) the distance of the fourth bright fringe from the central bright fringe, (iii) the new fringe width if the slit separation is doubled.",
-    "hint": "Fringe width is $\\beta=\\lambda D/d$. Bright fringes lie at whole-number multiples of $\\beta$ from the centre.",
-    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $d=0.3$ mm, $D=1.5$ m, $\\lambda=600$ nm<br>\n**To find:** $\\beta$; the 4th bright fringe; $\\beta$ when $d$ is doubled\n\n**(i)** <u>Fringe width</u>:\n\n$$\\beta=\\frac{\\lambda D}{d}=\\frac{600\\times10^{-9}\\times1.5}{0.3\\times10^{-3}}$$\n\n$$\\boxed{\\beta=3\\ \\text{mm}}$$\n\n**(ii)** Bright fringes lie at $y_n=n\\beta$ from the centre, so for $n=4$:\n\n$$\\boxed{y_4=4\\beta=12\\ \\text{mm}}$$\n\n**(iii)** $\\beta\\propto 1/d$, so doubling $d$ halves the width:\n\n$$\\boxed{\\beta'=1.5\\ \\text{mm}}$$\n\n<mark>A wider slit separation squeezes the fringes closer together.</mark>\n\n:::tip Your answer must contain\n- $\\beta=\\lambda D/d$ with every unit converted to metres\n- $y_n=n\\beta$ for the bright fringe\n- $\\beta\\propto 1/d$ for the new value\n:::\n\n**Marks are lost for:** forgetting to convert 0.3 mm to metres; $D/\\lambda$ in place of $\\lambda D/d$; giving 6 mm in part (iii).",
-    "scheme": [
-      {
-        "step": "(i) $\\beta=\\lambda D/d=\\boxed{3\\text{ mm}}$",
-        "marks": 1
-      },
-      {
-        "step": "(ii) $y_4=4\\beta=\\boxed{12\\text{ mm}}$",
-        "marks": 1
-      },
-      {
-        "step": "(iii) $\\beta\\propto1/d\\Rightarrow\\boxed{\\beta'=1.5\\text{ mm}}$",
-        "marks": 1
-      }
-    ],
-    "topic": "Young's double slit: fringe width"
-  },
-  {
-    "id": "phy-10-q10",
-    "chapter": "ch-10",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) State Huygens' principle. [1]<br>(b) Use it to prove the law of reflection for a plane wavefront falling on a plane mirror. [2]<br>(c) Use it to prove Snell's law for a plane wavefront going from a rarer to a denser medium. [2]",
-    "hint": "In both proofs, compare how far the wavelet from A spreads with how far B travels in the same time. In which proof are the two distances equal?",
-    "model_answer": "*How much to write: two diagrams and about 12 lines · 10 minutes*\n\n**(a) Huygens' principle:** every point on a wavefront is a source of <u>secondary wavelets</u>, which spread out in all directions with the speed of the wave. The new wavefront at a later time is the <u>forward envelope</u> (common tangent) of these wavelets.\n\n**(b) Reflection**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Huygens construction for reflection of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16,150L344,150\" stroke-width=\"1.8\"/><path d=\"M28,150L21,158\" stroke-width=\"0.8\"/><path d=\"M42,150L35,158\" stroke-width=\"0.8\"/><path d=\"M56,150L49,158\" stroke-width=\"0.8\"/><path d=\"M70,150L63,158\" stroke-width=\"0.8\"/><path d=\"M84,150L77,158\" stroke-width=\"0.8\"/><path d=\"M98,150L91,158\" stroke-width=\"0.8\"/><path d=\"M112,150L105,158\" stroke-width=\"0.8\"/><path d=\"M126,150L119,158\" stroke-width=\"0.8\"/><path d=\"M140,150L133,158\" stroke-width=\"0.8\"/><path d=\"M154,150L147,158\" stroke-width=\"0.8\"/><path d=\"M168,150L161,158\" stroke-width=\"0.8\"/><path d=\"M182,150L175,158\" stroke-width=\"0.8\"/><path d=\"M196,150L189,158\" stroke-width=\"0.8\"/><path d=\"M210,150L203,158\" stroke-width=\"0.8\"/><path d=\"M224,150L217,158\" stroke-width=\"0.8\"/><path d=\"M238,150L231,158\" stroke-width=\"0.8\"/><path d=\"M252,150L245,158\" stroke-width=\"0.8\"/><path d=\"M266,150L259,158\" stroke-width=\"0.8\"/><path d=\"M280,150L273,158\" stroke-width=\"0.8\"/><path d=\"M294,150L287,158\" stroke-width=\"0.8\"/><path d=\"M308,150L301,158\" stroke-width=\"0.8\"/><path d=\"M322,150L315,158\" stroke-width=\"0.8\"/><path d=\"M336,150L329,158\" stroke-width=\"0.8\"/><path d=\"M35.7,73.4L100,150\"  stroke-width=\"1.3\"/><path d=\"M67.9,111.7L66.1,106L62.5,109Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M168.1,38.1L195.1,70.2L262,150\"  stroke-width=\"1.3\"/><path d=\"M182.9,55.8L181.2,50L177.6,53Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M235.2,118.1L233.5,112.4L229.9,115.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,150L166.9,70.2L193.9,38.1\" stroke=\"#E0B400\" stroke-width=\"1.3\"/><path d=\"M140.2,102.1L134.8,104.9L138.4,107.9Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M183.1,50.9L177.8,53.7L181.4,56.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M262,150L326.3,73.4\" stroke=\"#E0B400\" stroke-width=\"1.3\"/><path d=\"M294.1,111.7L288.8,114.4L292.4,117.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M100,150L195.1,70.2\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M262,150L166.9,70.2\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M114.5,46.9 A104.1,104.1 0 0 1 199,117.8\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M130,150 A30,30 0 0 0 123,130.7\" /><path d=\"M232,150 A30,30 0 0 1 239,130.7\" /><text x=\"141\" y=\"141\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >i</text><text x=\"221\" y=\"141\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >r</text><text x=\"98\" y=\"172\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >A</text><text x=\"262\" y=\"172\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >C</text><text x=\"203.1\" y=\"67.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" >B</text><text x=\"157.9\" y=\"83.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" >E</text><text x=\"250\" y=\"102\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" >vτ</text><text x=\"112\" y=\"102\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" >vτ</text></svg>\n<figcaption>AB is the incident wavefront and CE the reflected one. While B travels to C, the wavelet from A grows to the same radius, vτ.</figcaption>\n</figure>\n\nAB is a plane wavefront meeting the mirror at angle $i$. Let B take time $\\tau$ to reach C:\n\n$$BC=v\\tau$$\n\nIn the same time the wavelet from A grows in the <u>same medium</u>, so its radius is\n\n$$AE=v\\tau$$\n\nThe tangent CE to this wavelet is the reflected wavefront. In triangles ABC and AEC:\n\n- $BC=AE=v\\tau$\n- $AC$ is common\n- $\\angle ABC=\\angle AEC=90^\\circ$\n\nThe triangles are <u>congruent</u>, so $\\angle BAC=\\angle ECA$:\n\n$$\\boxed{i=r}$$\n\n**(c) Refraction**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 380 200\" role=\"img\" aria-label=\"Huygens construction for refraction of a plane wavefront\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path class=\"uf\" d=\"M10,110L10,195L370,195L370,110Z\" stroke=\"none\" fill-opacity=\"0.07\"/><path d=\"M10,110L370,110\" stroke-width=\"1.6\"/><path class=\"u\" d=\"M100,110L180,30\" stroke-width=\"2\"/><path class=\"u\" d=\"M260,110L135.5,176.5\" stroke-width=\"2\"/><path d=\"M50,60L100,110L135.5,176.5\" stroke-width=\"1.3\"/><path d=\"M50,60L100,110\" stroke-width=\"0.01\"/><path d=\"M77.1,87.1L72.5,85.3L75.3,82.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M100,110L135.5,176.5\" stroke-width=\"0.01\"/><path d=\"M119.2,145.9L115.2,142.8L118.8,140.9Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M150,0L180,30L260,110L278.9,145.3\" stroke-width=\"1.3\"/><path d=\"M150,0L180,30\" stroke-width=\"0.01\"/><path d=\"M167.1,17.1L162.5,15.3L165.3,12.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M260,110L278.9,145.3\" stroke-width=\"0.01\"/><path d=\"M270.8,130.3L266.9,127.2L270.5,125.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M175.4,110 A75.4,75.4 0 0 1 77.4,181.9\" stroke-dasharray=\"4 3\"/><path d=\"M100,65L100,190\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"186\" y=\"30\" text-anchor=\"start\">B</text><text x=\"88\" y=\"126\" text-anchor=\"end\">A</text><text x=\"266\" y=\"106\" text-anchor=\"start\">C</text><text x=\"142\" y=\"192\" text-anchor=\"start\">E</text><text x=\"86\" y=\"84\" font-style=\"italic\">i</text><text x=\"110\" y=\"150\" font-style=\"italic\">r</text><text x=\"225\" y=\"62\" font-style=\"italic\">v₁τ</text><text x=\"80\" y=\"160\" font-style=\"italic\">v₂τ</text><text x=\"360\" y=\"100\" text-anchor=\"end\" font-size=\"12.5\">rarer (v₁)</text><text x=\"360\" y=\"186\" text-anchor=\"end\" font-size=\"12.5\">denser (v₂)</text></g></svg>\n<figcaption>Huygens construction: incident wavefront AB, wavelet of radius v₂τ from A, refracted wavefront CE.</figcaption>\n</figure>\n\nNow the wavelet from A grows in the denser medium, where the speed is $v_2$:\n\n$$BC=v_1\\tau,\\qquad AE=v_2\\tau$$\n\nFrom the right-angled triangles ABC and AEC:\n\n$$\\sin i=\\frac{BC}{AC}=\\frac{v_1\\tau}{AC}$$\n\n$$\\sin r=\\frac{AE}{AC}=\\frac{v_2\\tau}{AC}$$\n\nDividing:\n\n$$\\boxed{\\frac{\\sin i}{\\sin r}=\\frac{v_1}{v_2}=n_{21}}$$\n\nThis is a constant for the two media, which is <u>Snell's law</u>. <mark>In the denser medium r &lt; i, so v<sub>2</sub> &lt; v<sub>1</sub>: light travels slower there.</mark>\n\n:::tip Your answer must contain\n- \"secondary wavelets\" and \"forward envelope\" in the statement\n- both diagrams with AB, CE, $i$ and $r$ marked and arrows on the rays\n- equal radii for reflection, different radii for refraction\n- the reason for congruence in (b)\n:::\n\n**Marks are lost for:** wavefronts not drawn perpendicular to the rays; the angle marked between a wavefront and the normal; stopping at $v_1/v_2$ without naming Snell's law.",
-    "scheme": [
-      {
-        "step": "(a) Every point is a source of secondary wavelets; the new wavefront is their forward envelope.",
-        "marks": 1
-      },
-      {
-        "step": "(b) Diagram of the reflected wavefront CE as the tangent to the wavelet from A.",
-        "marks": 1
-      },
-      {
-        "step": "$BC=AE=v\\tau$, triangles ABC and AEC congruent, so $i=r$.",
-        "marks": 1
-      },
-      {
-        "step": "(c) Diagram of the refracted wavefront, with $BC=v_1\\tau$ and $AE=v_2\\tau$.",
-        "marks": 1
-      },
-      {
-        "step": "$\\dfrac{\\sin i}{\\sin r}=\\dfrac{v_1}{v_2}=n_{21}$.",
-        "marks": 1
-      }
-    ],
-    "topic": "Huygens principle"
-  },
-  {
-    "id": "phy-10-q11",
-    "chapter": "ch-10",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "In Young's double-slit experiment the slits are 1.5 mm apart and the screen is 1 m away. Light containing two wavelengths, 600 nm and 480 nm, is used.<br>(a) Find the least distance from the central maximum at which bright fringes of both wavelengths coincide. [2]<br>(b) What happens to the fringe width of each wavelength, and to this distance, if the screen is moved to 2 m? [1]",
-    "hint": "At the common point the two path differences are equal, so one wavelength fits in a whole number of times and the other fits in a different whole number of times. Find the smallest such pair.",
-    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $d=1.5\\times10^{-3}$ m, $D=1$ m, $\\lambda_1=600$ nm, $\\lambda_2=480$ nm<br>\n**To find:** the least $y$ at which bright fringes coincide; the effect of $D=2$ m\n\n**Formula:** the $n$th bright fringe is at\n\n$$y_n=\\frac{n\\lambda D}{d}$$\n\n**(a)** Let the $n_1$th bright fringe of 600 nm fall on the $n_2$th bright fringe of 480 nm. <u>D and d are the same</u> for both, so\n\n$$n_1\\lambda_1=n_2\\lambda_2$$\n\n$$\\frac{n_1}{n_2}=\\frac{480}{600}=\\frac45$$\n\n<mark>The smallest whole numbers are n₁ = 4 and n₂ = 5.</mark>\n\n$$y=\\frac{4\\times600\\times10^{-9}\\times1}{1.5\\times10^{-3}}$$\n\n$$\\boxed{y=1.6\\times10^{-3}\\ \\text{m}=1.6\\ \\text{mm}}$$\n\n**Check** with 480 nm:\n\n$$y=\\frac{5\\times480\\times10^{-9}\\times1}{1.5\\times10^{-3}}=1.6\\ \\text{mm}$$\n\n**(b)** <u>Fringe width</u> $\\beta=\\dfrac{\\lambda D}{d}$, so $\\beta\\propto D$. When $D$ is doubled:\n\n- 600 nm: from 0.40 mm to 0.80 mm\n- 480 nm: from 0.32 mm to 0.64 mm\n\nBoth fringe widths double, and the same two fringes now coincide at\n\n$$\\boxed{y=3.2\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- the condition $n_1\\lambda_1=n_2\\lambda_2$ with its reason\n- the ratio 4 : 5 in lowest terms\n- the answer in mm, after working in metres\n- $\\beta\\propto D$ in (b)\n:::\n\n**Marks are lost for:** taking $n_1=5$ for the longer wavelength; giving the common multiple 8 and 10, which is not the least; answering $y=0$, the centre itself.",
-    "scheme": [
-      {
-        "step": "(a) $n_1\\lambda_1=n_2\\lambda_2$, so $n_1:n_2=4:5$.",
-        "marks": 1
-      },
-      {
-        "step": "$y=\\dfrac{4\\lambda_1D}{d}=1.6$ mm.",
-        "marks": 1
-      },
-      {
-        "step": "(b) $\\beta\\propto D$: both fringe widths double, and the distance becomes 3.2 mm.",
-        "marks": 1
-      }
-    ],
-    "topic": "YDSE"
-  },
-  {
-    "id": "phy-10-q12",
-    "chapter": "ch-10",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "stem": "(a) Give three differences between the interference pattern of two slits and the diffraction pattern of a single slit. Draw the intensity graph of each. [2]<br>(b) Light of wavelength 600 nm falls on a slit 0.2 mm wide. Find the width of the central maximum on a screen 1.5 m away. [1]",
-    "hint": "Compare what produces the pattern, how wide the bright bands are and how bright they are. In (b) the central maximum runs from the first dark band on one side to the first on the other.",
-    "model_answer": "*How much to write: a three-row table, two graphs and 3 lines · 6 minutes*\n\n**(a)**\n\n| Interference (two slits) | Diffraction (one slit) |\n|---|---|\n| Waves from <u>two coherent sources</u> superpose | Wavelets from <u>parts of one wavefront</u> superpose |\n| All fringes have the <u>same width</u> | Central maximum is <u>twice as wide</u> as the others |\n| All bright fringes are <u>equally bright</u> | Brightness <u>falls quickly</u> away from the centre |\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 358 172\" role=\"img\" aria-label=\"Intensity graphs: equal peaks for two-slit interference, one tall wide central peak for single-slit diffraction\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10,118L166,118\" stroke-width=\"1\"/><path d=\"M88,118L88,18\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M10,118L10.7,117.6L11.3,116.6L12,114.8L12.6,112.4L13.2,109.3L13.9,105.7L14.5,101.6L15.2,97L15.8,92.1L16.5,86.9L17.2,81.5L17.8,76L18.5,70.5L19.1,65.1L19.8,59.9L20.4,55L21,50.4L21.7,46.3L22.3,42.7L23,39.6L23.7,37.2L24.3,35.4L25,34.4L25.6,34L26.2,34.4L26.9,35.4L27.5,37.2L28.2,39.6L28.9,42.7L29.5,46.3L30.1,50.4L30.8,55L31.5,59.9L32.1,65.1L32.8,70.5L33.4,76L34,81.5L34.7,86.9L35.4,92.1L36,97L36.6,101.6L37.3,105.7L38,109.3L38.6,112.4L39.2,114.8L39.9,116.6L40.5,117.6L41.2,118L41.9,117.6L42.5,116.6L43.1,114.8L43.8,112.4L44.5,109.3L45.1,105.7L45.8,101.6L46.4,97L47,92.1L47.7,86.9L48.4,81.5L49,76L49.6,70.5L50.3,65.1L51,59.9L51.6,55L52.2,50.4L52.9,46.3L53.5,42.7L54.2,39.6L54.9,37.2L55.5,35.4L56.1,34.4L56.8,34L57.5,34.4L58.1,35.4L58.8,37.2L59.4,39.6L60,42.7L60.7,46.3L61.4,50.4L62,55L62.6,59.9L63.3,65.1L64,70.5L64.6,76L65.2,81.5L65.9,86.9L66.5,92.1L67.2,97L67.8,101.6L68.5,105.7L69.2,109.3L69.8,112.4L70.5,114.8L71.1,116.6L71.8,117.6L72.4,118L73,117.6L73.7,116.6L74.3,114.8L75,112.4L75.7,109.3L76.3,105.7L77,101.6L77.6,97L78.2,92.1L78.9,86.9L79.5,81.5L80.2,76L80.8,70.5L81.5,65.1L82.2,59.9L82.8,55L83.5,50.4L84.1,46.3L84.8,42.7L85.4,39.6L86,37.2L86.7,35.4L87.3,34.4L88,34L88.7,34.4L89.3,35.4L90,37.2L90.6,39.6L91.2,42.7L91.9,46.3L92.5,50.4L93.2,55L93.8,59.9L94.5,65.1L95.2,70.5L95.8,76L96.5,81.5L97.1,86.9L97.8,92.1L98.4,97L99,101.6L99.7,105.7L100.3,109.3L101,112.4L101.7,114.8L102.3,116.6L103,117.6L103.6,118L104.2,117.6L104.9,116.6L105.5,114.8L106.2,112.4L106.8,109.3L107.5,105.7L108.2,101.6L108.8,97L109.5,92.1L110.1,86.9L110.8,81.5L111.4,76L112,70.5L112.7,65.1L113.3,59.9L114,55L114.7,50.4L115.3,46.3L116,42.7L116.6,39.6L117.2,37.2L117.9,35.4L118.5,34.4L119.2,34L119.8,34.4L120.5,35.4L121.2,37.2L121.8,39.6L122.5,42.7L123.1,46.3L123.8,50.4L124.4,55L125,59.9L125.7,65.1L126.3,70.5L127,76L127.7,81.5L128.3,86.9L128.9,92.1L129.6,97L130.2,101.6L130.9,105.7L131.6,109.3L132.2,112.4L132.8,114.8L133.5,116.6L134.2,117.6L134.8,118L135.4,117.6L136.1,116.6L136.8,114.8L137.4,112.4L138.1,109.3L138.7,105.7L139.3,101.6L140,97L140.7,92.1L141.3,86.9L141.9,81.5L142.6,76L143.2,70.5L143.9,65.1L144.6,59.9L145.2,55L145.8,50.4L146.5,46.3L147.2,42.7L147.8,39.6L148.4,37.2L149.1,35.4L149.8,34.4L150.4,34L151.1,34.4L151.7,35.4L152.3,37.2L153,39.6L153.7,42.7L154.3,46.3L154.9,50.4L155.6,55L156.2,59.9L156.9,65.1L157.6,70.5L158.2,76L158.8,81.5L159.5,86.9L160.2,92.1L160.8,97L161.4,101.6L162.1,105.7L162.8,109.3L163.4,112.4L164.1,114.8L164.7,116.6L165.3,117.6L166,118\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M192,118L348,118\" stroke-width=\"1\"/><path d=\"M270,118L270,18\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><path d=\"M192,118L192.7,118L193.3,118L193.9,117.9L194.6,117.9L195.2,117.9L195.9,117.8L196.6,117.7L197.2,117.7L197.8,117.6L198.5,117.5L199.2,117.5L199.8,117.4L200.4,117.4L201.1,117.3L201.8,117.3L202.4,117.3L203.1,117.3L203.7,117.3L204.3,117.4L205,117.4L205.7,117.5L206.3,117.6L206.9,117.6L207.6,117.7L208.2,117.8L208.9,117.9L209.6,117.9L210.2,118L210.8,118L211.5,118L212.2,118L212.8,118L213.4,117.9L214.1,117.8L214.8,117.7L215.4,117.6L216.1,117.5L216.7,117.4L217.3,117.2L218,117.1L218.7,117L219.3,116.9L219.9,116.8L220.6,116.7L221.2,116.6L221.9,116.6L222.6,116.6L223.2,116.7L223.8,116.7L224.5,116.8L225.2,116.9L225.8,117.1L226.4,117.2L227.1,117.4L227.8,117.5L228.4,117.7L229.1,117.8L229.7,117.9L230.3,118L231,118L231.7,118L232.3,117.9L232.9,117.8L233.6,117.6L234.2,117.4L234.9,117.1L235.6,116.8L236.2,116.4L236.8,116.1L237.5,115.7L238.2,115.3L238.8,115L239.4,114.7L240.1,114.4L240.8,114.2L241.4,114.1L242.1,114L242.7,114.1L243.3,114.2L244,114.4L244.7,114.7L245.3,115.1L245.9,115.5L246.6,116L247.2,116.4L247.9,116.9L248.6,117.3L249.2,117.7L249.8,117.9L250.5,118L251.2,117.9L251.8,117.6L252.4,117L253.1,116.1L253.8,114.9L254.4,113.4L255.1,111.5L255.7,109.3L256.4,106.6L257,103.6L257.6,100.3L258.3,96.6L258.9,92.6L259.6,88.4L260.2,84L260.9,79.3L261.6,74.6L262.2,69.9L262.9,65.2L263.5,60.6L264.1,56.1L264.8,51.9L265.4,48L266.1,44.5L266.8,41.4L267.4,38.8L268.1,36.7L268.7,35.2L269.4,34.3L270,34L270.6,34.3L271.3,35.2L271.9,36.7L272.6,38.8L273.2,41.4L273.9,44.5L274.6,48L275.2,51.9L275.9,56.1L276.5,60.6L277.1,65.2L277.8,69.9L278.4,74.6L279.1,79.3L279.8,84L280.4,88.4L281.1,92.6L281.7,96.6L282.4,100.3L283,103.6L283.6,106.6L284.3,109.3L284.9,111.5L285.6,113.4L286.2,114.9L286.9,116.1L287.6,117L288.2,117.6L288.9,117.9L289.5,118L290.1,117.9L290.8,117.7L291.4,117.3L292.1,116.9L292.8,116.4L293.4,116L294.1,115.5L294.7,115.1L295.4,114.7L296,114.4L296.6,114.2L297.3,114.1L297.9,114L298.6,114.1L299.2,114.2L299.9,114.4L300.6,114.7L301.2,115L301.9,115.3L302.5,115.7L303.1,116.1L303.8,116.4L304.4,116.8L305.1,117.1L305.8,117.4L306.4,117.6L307.1,117.8L307.7,117.9L308.4,118L309,118L309.6,118L310.3,117.9L310.9,117.8L311.6,117.7L312.2,117.5L312.9,117.4L313.6,117.2L314.2,117.1L314.9,116.9L315.5,116.8L316.1,116.7L316.8,116.7L317.4,116.6L318.1,116.6L318.8,116.6L319.4,116.7L320.1,116.8L320.7,116.9L321.4,117L322,117.1L322.6,117.2L323.3,117.4L323.9,117.5L324.6,117.6L325.2,117.7L325.9,117.8L326.6,117.9L327.2,118L327.9,118L328.5,118L329.1,118L329.8,118L330.4,117.9L331.1,117.9L331.8,117.8L332.4,117.7L333.1,117.6L333.7,117.6L334.4,117.5L335,117.4L335.6,117.4L336.3,117.3L336.9,117.3L337.6,117.3L338.2,117.3L338.9,117.3L339.6,117.4L340.2,117.4L340.9,117.5L341.5,117.5L342.1,117.6L342.8,117.7L343.4,117.7L344.1,117.8L344.8,117.9L345.4,117.9L346.1,117.9L346.7,118L347.4,118L348,118\" class=\"u\" stroke-width=\"1.8\"/><text x=\"88\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >I</text><text x=\"270\" y=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >I</text><path d=\"M103.6,128L134.8,128\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"119.2\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >β</text><path d=\"M250.5,128L289.5,128\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><text x=\"270\" y=\"143\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >2λD/a</text><text x=\"88\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >interference</text><text x=\"270\" y=\"164\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" >diffraction</text></svg>\n<figcaption>Two slits: peaks of the same height and width. One slit: a tall central peak, twice as wide as the small ones beside it.</figcaption>\n</figure>\n\n**(b) Given:** $\\lambda=6\\times10^{-7}$ m, $a=2\\times10^{-4}$ m, $D=1.5$ m<br>\n**To find:** width $w$ of the central maximum\n\n**Formula:** the first minimum on each side is at $\\lambda D/a$ from the centre, so\n\n$$w=\\frac{2\\lambda D}{a}$$\n\n**Solution:**\n\n$$w=\\frac{2\\times6\\times10^{-7}\\times1.5}{2\\times10^{-4}}$$\n\n$$\\boxed{w=9\\times10^{-3}\\ \\text{m}=9\\ \\text{mm}}$$\n\n<mark>The factor 2 is there because the central maximum has two halves.</mark>\n\n:::tip Your answer must contain\n- paired differences: each row says something about both patterns\n- equal peaks in one graph, one tall wide central peak in the other\n- the factor 2 in the width\n:::\n\n**Marks are lost for:** a single-slit graph with equal peaks; 4.5 mm, which is only half the central maximum; writing the two points about one pattern as two differences.",
-    "scheme": [
-      {
-        "step": "(a) Three paired differences: source of the waves, width, brightness (½ each).",
-        "marks": 1.5
-      },
-      {
-        "step": "Both intensity graphs, with the right shapes.",
-        "marks": 0.5
-      },
-      {
-        "step": "(b) $w=\\dfrac{2\\lambda D}{a}=9$ mm.",
-        "marks": 1
-      }
-    ],
-    "topic": "Diffraction"
-  },
-  {
-    "id": "phy-10-q13",
-    "chapter": "ch-10",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "stem": "(a) What are coherent sources? Why can two separate sodium lamps not produce a steady interference pattern? [1]<br>(b) In Young's experiment the intensity at the central maximum is $I_\\text{max}$. Find the intensity at a point where the path difference is $\\lambda/3$. [1]",
-    "hint": "Turn the path difference into a phase difference first. The resultant of two equal waves depends on half of that angle.",
-    "model_answer": "*How much to write: about 7 lines · 3 minutes*\n\n**(a) Coherent sources** emit waves of the same frequency with a <u>constant phase difference</u>.\n\nIn a sodium lamp, huge numbers of atoms emit light at random moments. The phase difference between two lamps therefore <u>changes randomly</u>, about $10^8$ times a second. Bright and dark positions shift too fast to be seen, so the screen looks evenly lit.\n\n**(b) Given:** path difference $\\Delta x=\\lambda/3$<br>\n**To find:** $I$ in terms of $I_\\text{max}$\n\n$$\\phi=\\frac{2\\pi}{\\lambda}\\times\\frac{\\lambda}{3}=\\frac{2\\pi}{3}$$\n\nFor two equal coherent waves:\n\n$$I=I_\\text{max}\\cos^2\\frac{\\phi}{2}$$\n\n$$I=I_\\text{max}\\cos^2 60^\\circ$$\n\n$$\\boxed{I=\\frac{I_\\text{max}}{4}}$$\n\n<mark>Intensity follows cos² of half the phase difference.</mark>\n\n:::tip Your answer must contain\n- \"constant phase difference\", not just \"same frequency\"\n- random emission by the atoms as the reason\n- $\\phi=120^\\circ$, then half of it inside the cosine\n:::\n\n**Marks are lost for:** defining coherent as \"same colour\" or \"same amplitude\"; using $\\cos^2120^\\circ$, which also gives ¼ but by a wrong step.",
-    "scheme": [
-      {
-        "step": "(a) Constant phase difference (½); two lamps emit at random, so their phase difference keeps changing (½).",
-        "marks": 1
-      },
-      {
-        "step": "(b) $\\phi=\\dfrac{2\\pi}{3}$ and $I=I_\\text{max}\\cos^2\\dfrac{\\phi}{2}=\\dfrac{I_\\text{max}}{4}$ (½ each).",
-        "marks": 1
-      }
-    ],
-    "topic": "Interference"
-  }
+     {
+      "step": "$a=2\\lambda D/w$ with values in metres",
+      "marks": 1
+     },
+     {
+      "step": "$a=80$ µm",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "hint": "The central band is $2\\lambda D/a$ wide. Here $a$ is the thickness of the hair.",
+  "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**(i)** (B) $a\\sin\\theta=\\lambda$.\n\n**(ii)** (C) wider. <mark>The narrower the obstacle, the wider the band.</mark>\n\n**(iii)** **Given:** $w=32.5\\times10^{-3}$ m, $\\lambda=650\\times10^{-9}$ m, $D=2.0$ m\n\n$$w=\\frac{2\\lambda D}{a}\\ \\Rightarrow\\ a=\\frac{2\\lambda D}{w}$$\n\n$$a=\\frac{2\\times650\\times10^{-9}\\times2.0}{32.5\\times10^{-3}}$$\n\n$$\\boxed{a=8.0\\times10^{-5}\\ \\text{m}=80\\ \\mu\\text{m}}$$\n\nThe same idea measures fibres of wool and cells in a thin film of blood.\n\n:::tip Your answer must contain\n- the factor 2 for the full central band\n- metres throughout\n- the thickness with its unit\n:::\n\n**Marks are lost for:** using $\\lambda D/a$ for the whole width, which gives half the right thickness.",
+  "topic": "Diffraction"
+ },
+ {
+  "id": "phy-10-q32",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "(a) What are coherent sources? How did Young obtain them? [1]<br>(b) Two coherent waves $y_1=a\\cos\\omega t$ and $y_2=a\\cos(\\omega t+\\phi)$ meet at a point. Find the resultant intensity in terms of the intensity $I_0$ of each. [2]<br>(c) In Young's experiment the slits are 0.30 mm apart, the screen is 1.5 m away and the light is of 600 nm. How far from the central maximum is the nearest point where the intensity is half the maximum? [2]",
+  "hint": "(b) $\\cos A+\\cos B=2\\cos\\frac{A-B}{2}\\cos\\frac{A+B}{2}$. (c) Half intensity means $\\cos^2(\\phi/2)=\\frac12$; find the path difference, then $y$.",
+  "model_answer": "*How much to write: about 15 lines · 9 minutes*\n\n**(a)** Sources that emit waves of the same frequency with a <u>constant phase difference</u> are coherent. Young let light from <u>one slit</u> fall on two close slits. Any change of phase in the source reaches both slits at the same moment.\n\n**(b)** By superposition:\n\n$$y=a\\cos\\omega t+a\\cos(\\omega t+\\phi)$$\n\n$$y=2a\\cos\\frac\\phi2\\cos\\!\\left(\\omega t+\\frac\\phi2\\right)$$\n\nThe resultant <u>amplitude</u> is $2a\\cos(\\phi/2)$. Intensity is proportional to (amplitude)², and $I_0\\propto a^2$:\n\n$$\\boxed{I=4I_0\\cos^2\\frac\\phi2}$$\n\n**(c) Given:** $d=0.30$ mm, $D=1.5$ m, $\\lambda=600$ nm<br>\n**To find:** $y$ where $I=\\tfrac12I_\\text{max}$\n\n$$\\cos^2\\frac\\phi2=\\frac12\\ \\Rightarrow\\ \\phi=\\frac\\pi2$$\n\n<mark>A phase of $\\pi/2$ is a path difference of $\\lambda/4$</mark>, that is a quarter of a fringe width.\n\n$$\\beta=\\frac{600\\times10^{-9}\\times1.5}{0.30\\times10^{-3}}$$\n\n$$\\beta=3.0\\ \\text{mm}$$\n\n$$\\boxed{y=\\frac\\beta4=0.75\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- \"constant phase difference\" in (a)\n- the amplitude written before squaring in (b)\n- $\\phi=\\pi/2$ and path difference $\\lambda/4$ in (c)\n:::\n\n**Marks are lost for:** adding the intensities in (b); answering $\\beta/2$ in (c), which is a dark fringe.",
+  "scheme": [
+   {
+    "step": "Definition; two slits lit by one source",
+    "marks": 1
+   },
+   {
+    "step": "Superposition gives amplitude $2a\\cos(\\phi/2)$",
+    "marks": 1
+   },
+   {
+    "step": "$I=4I_0\\cos^2(\\phi/2)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\phi=\\pi/2$, path difference $\\lambda/4$",
+    "marks": 1
+   },
+   {
+    "step": "$\\beta=3.0$ mm, $y=0.75$ mm",
+    "marks": 1
+   }
+  ],
+  "topic": "Interference"
+ }
 ]
