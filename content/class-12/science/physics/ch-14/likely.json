@@ -13,11 +13,12 @@
         "2026"
       ],
       "stars": 3,
-      "answer": "100 Hz"
+      "answer": "100 Hz",
+      "practice": "phy-14-q09"
     },
     {
       "id": "lk-02",
-      "ask": "Explain the two processes that form a p–n junction. Define depletion region and barrier potential. What does forward bias do to each?",
+      "ask": "Name and explain the two processes that form a p–n junction. Define depletion region and barrier potential. What does forward bias do to each?",
       "marks": "3",
       "seen": [
         "2018",
@@ -25,21 +26,25 @@
         "2023",
         "2026"
       ],
-      "stars": 2
+      "stars": 2,
+      "practice": "phy-14-q10",
+      "answer": "Diffusion and drift; forward bias makes the layer narrower and the barrier lower"
     },
     {
       "id": "lk-03",
-      "ask": "Draw the circuit and the V–I characteristics of a p–n diode in forward and reverse bias. Give two facts you can read from the curves.",
+      "ask": "Draw the circuits and the V–I characteristics of a p–n diode in forward and reverse bias. Give two facts you can read from the curves.",
       "marks": "3",
       "seen": [
         "2018",
         "2025"
       ],
-      "stars": 1
+      "stars": 1,
+      "practice": "phy-14-q11",
+      "answer": "Threshold about 0.7 V (Si), then a steep rise in mA; reverse current a few µA, almost constant until breakdown"
     },
     {
       "id": "lk-04",
-      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor, or of n-type and p-type material. Silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 4.5 × 10²² holes per m³: find the electron density.",
+      "ask": "Draw the energy bands of a metal, an insulator and a semiconductor, and explain why they conduct so differently. Silicon (nᵢ = 1.5 × 10¹⁶ m⁻³) has 4.5 × 10²² holes per m³: find the electron density. Is it n-type or p-type?",
       "marks": "2 or 3",
       "seen": [
         "2023",
@@ -47,7 +52,8 @@
         "SQP"
       ],
       "stars": 2,
-      "answer": "5 × 10⁹ m⁻³"
+      "answer": "5 × 10⁹ m⁻³; p-type",
+      "practice": "phy-14-q12"
     }
   ]
 }
