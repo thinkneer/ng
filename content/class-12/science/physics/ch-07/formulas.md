@@ -19,6 +19,10 @@ $P_\text{av}=V_\text{rms}I_\text{rms}\cos\phi$;   power factor $\cos\phi=\dfrac 
 
 - Pure L or C: $\phi=90^\circ$, $P_\text{av}=0$ (wattless current $I_\text{rms}\sin\phi$). Pure R: $\cos\phi=1$.
 
+- Reading voltmeters in series: $V=\sqrt{V_R^2+(V_L-V_C)^2}$, never $V_R+V_L+V_C$.
+- $\nu<\nu_0$: capacitive, current leads. $\nu>\nu_0$: inductive, current lags.
+- Power factor made 1 by a parallel capacitor with $V\omega C=I\sin\phi$.
+
 ## Generator and transformer
 
 :::formula Generator and transformer
@@ -33,4 +37,5 @@ Ideal transformer: $\dfrac{V_s}{V_p}=\dfrac{N_s}{N_p}=\dfrac{I_p}{I_s}$ (mutual 
 | eddy currents | laminated core |
 | hysteresis | soft-iron core |
 
+- Efficiency $\eta=\dfrac{V_sI_s}{V_pI_p}$; loss in a line of resistance $r$: $\left(\dfrac PV\right)^2r$.
 - Not in boards: LC oscillations.

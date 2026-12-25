@@ -9910,36 +9910,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 7 is usually 4–6 of them (estimate)",
-                      "summary": "rms values · R, L, C in AC · phasors · series LCR and resonance · power and power factor · AC generator · transformer",
-                      "questions": 14,
+                      "summary": "AC on a resistor · rms · phasors · coil and capacitor on AC · reactance and frequency · series LCR · resonance, tuning and metal detectors · power factor and its cure · transformer and its losses · power lines · AC generator",
+                      "questions": 33,
                       "question_types": {
-                        "mcq": 4,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 2,
-                        "sa3": 3,
-                        "la5": 3
+                        "mcq": 9,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 5,
+                        "sa3": 9,
+                        "la5": 5
                       },
                       "diagrams": [],
                       "blocks": {
-                        "video": 5,
-                        "numerical": 6,
-                        "figure": 5,
-                        "graph": 2,
+                        "figure": 16,
+                        "fill": 6,
+                        "video": 7,
+                        "numerical": 9,
+                        "explain": 3,
                         "mnemonic": 2,
-                        "fill": 2,
+                        "graph": 4,
                         "derive": 2,
                         "draw": 3,
-                        "steps": 1,
-                        "explain": 1
+                        "steps": 1
                       },
-                      "words": 2768,
-                      "read_minutes": 10,
+                      "words": 4559,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph107",
@@ -9957,11 +9962,27 @@
                         "sections": [
                           {
                             "at": "7.2 AC VOLTAGE APPLIED",
-                            "notes": "AC voltage and rms values"
+                            "notes": "A voltage that swings"
+                          },
+                          {
+                            "at": "not mean that the average power",
+                            "notes": "rms: the steady current that heats as much"
+                          },
+                          {
+                            "at": "7.3 REPRESENTATION OF AC CURRENT",
+                            "notes": "Phasors: arrows that turn"
                           },
                           {
                             "at": "7.4 AC VOLTAGE APPLIED",
-                            "notes": "Resistor, inductor and capacitor in AC"
+                            "notes": "A coil on AC: the current is late"
+                          },
+                          {
+                            "at": "7.5 AC VOLTAGE APPLIED",
+                            "notes": "A capacitor on AC: the current is early"
+                          },
+                          {
+                            "at": "Example 7.3",
+                            "notes": "Who blocks what: reactance and frequency"
                           },
                           {
                             "at": "7.6 AC VOLTAGE APPLIED",
@@ -9972,16 +9993,36 @@
                             "notes": "Resonance"
                           },
                           {
+                            "at": "Example 7.6",
+                            "notes": "The voltages that add up to too much"
+                          },
+                          {
                             "at": "7.7 POWER IN AC",
                             "notes": "Power in AC circuits and power factor"
                           },
                           {
+                            "at": "Example 7.7",
+                            "notes": "Mending a poor power factor"
+                          },
+                          {
+                            "at": "Example 7.10",
+                            "notes": "Either side of resonance, and what it is used for"
+                          },
+                          {
                             "at": "7.8 TRANSFORMERS",
                             "notes": "The transformer"
+                          },
+                          {
+                            "at": "(i) Flux Leakage",
+                            "notes": "Where a real transformer loses energy"
+                          },
+                          {
+                            "at": "The large scale transmission",
+                            "notes": "From the power station to your plug"
                           }
                         ]
                       },
-                      "cards": 13,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]

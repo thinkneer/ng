@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-07:** ask one question of every section (*are v and i in step?*); phasors, power, resonance and the power-factor cure then read as one story.
+- Order the file for the paper set: a section from another chapter of the book (the generator) can go last so that the two most asked drawings come first.
+- The book's examples that sound like riddles (voltages that add to 311 V on a 220 V supply, a coil that drops volts and stays cold) are the best openers; give them round numbers of our own (160, 120, 200).
+- Never name the unit colour "blue" in a caption: it differs by unit (Unit IV is orange). An `ng-graph` has three curve colours; a fourth repeats the first.
+- content-check does not open Sheets: test `.katex-display` for sideways scroll there yourself.
 - **25 Dec 2026, Class 12 Physics ch-06:** a chapter about change needs graphs: one flux graph with its emf graph under it answers half the board's reasoning questions. Draw the two on one time axis.
 - Look for what does *not* depend on time (induced charge, emf × time, momentum). It turns three separate results into one idea and gives a famous problem without calculus.
 - A formula in `formulas.md` with no home in the notes (here q = NΔΦ/R) marks a missing section: compare the two files first.
