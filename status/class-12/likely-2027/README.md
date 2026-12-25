@@ -36,8 +36,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 ### Chemistry (27 Feb)
 - [x] chemistry ch-01 Solutions
 - [x] chemistry ch-02 Electrochemistry
-- [ ] chemistry ch-03 Chemical Kinetics
-- [ ] chemistry ch-04 The d- and f-Block Elements
+- [x] chemistry ch-03 Chemical Kinetics
+- [x] chemistry ch-04 The d- and f-Block Elements
 - [ ] chemistry ch-05 Coordination Compounds
 - [ ] chemistry ch-06 Haloalkanes and Haloarenes
 - [ ] chemistry ch-07 Alcohols, Phenols and Ethers

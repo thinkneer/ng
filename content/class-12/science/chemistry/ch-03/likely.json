@@ -13,12 +13,13 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "about 96 minutes"
+      "answer": "about 96 minutes",
+      "practice": "chem-c03-q04"
     },
     {
       "id": "lk-02",
-      "ask": "From a table of initial rates, find the order in each reactant, the rate law and k. How does the rate change if the volume of the vessel is cut to one third?",
-      "marks": "2 or 3",
+      "ask": "Initial rates of A + B → P (mol L⁻¹ s⁻¹): 1.5 × 10⁻³ at [A] = [B] = 0.10 M; 3.0 × 10⁻³ when [A] is 0.20 M; 1.35 × 10⁻² when only [B] is raised, to 0.30 M. Find the order in each, the rate law and k. How does the rate change if the volume of the vessel is cut to one third?",
+      "marks": "3",
       "seen": [
         "2018",
         "2019",
@@ -28,11 +29,12 @@
         "2026"
       ],
       "stars": 3,
-      "answer": "for order n it becomes 3ⁿ times"
+      "answer": "Rate = k[A][B]²; k = 1.5 L² mol⁻² s⁻¹; 27 times (for order n, 3ⁿ times)",
+      "practice": "chem-c03-q05"
     },
     {
       "id": "lk-03",
-      "ask": "The rate of a reaction becomes four times when it is heated from 300 K to 320 K. Find Ea. Or find Ea from the slope of log k against 1/T.",
+      "ask": "The rate of a reaction becomes four times when it is heated from 300 K to 320 K. Find Ea. What is the slope of the graph of log k against 1/T for this reaction?",
       "marks": "3",
       "seen": [
         "2024",
@@ -40,11 +42,12 @@
         "SQP"
       ],
       "stars": 2,
-      "answer": "55.3 kJ mol⁻¹"
+      "answer": "55.3 kJ mol⁻¹; slope −Ea/2.303R = −2890 K",
+      "practice": "chem-c03-q06"
     },
     {
       "id": "lk-04",
-      "ask": "Differentiate order and molecularity. What is a pseudo first-order reaction? Give an example. What is the rate-determining step?",
+      "ask": "Write one difference between order and molecularity. What is a pseudo first-order reaction? Give an example. What is the rate-determining step?",
       "marks": "2",
       "seen": [
         "2020",
@@ -53,21 +56,25 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c03-q07",
+      "answer": "Order is measured, molecularity is counted for one step; one reactant in large excess; the slowest step"
     },
     {
       "id": "lk-05",
-      "ask": "A zero-order reaction: derive the rate law, draw concentration against time and find the half-life.",
-      "marks": "2 or 3",
+      "ask": "For a zero-order reaction, derive the integrated rate equation, draw concentration against time and derive the half-life.",
+      "marks": "3",
       "seen": [
         "2019",
         "2020"
       ],
-      "stars": 1
+      "stars": 1,
+      "practice": "chem-c03-q08",
+      "answer": "[R] = [R]₀ − kt; half-life [R]₀/2k"
     },
     {
       "id": "lk-06",
-      "ask": "A gas A → B + C starts at 0.4 atm. After 100 s the total pressure is 0.6 atm. Find k for this first-order reaction.",
+      "ask": "SO₂Cl₂ gas breaks up into SO₂ and Cl₂ by first-order kinetics at constant volume. It starts at 0.50 atm and the total pressure after 100 s is 0.60 atm. Find k.",
       "marks": "3",
       "seen": [
         "2017",
@@ -77,7 +84,8 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "6.93 × 10⁻³ s⁻¹"
+      "answer": "2.23 × 10⁻³ s⁻¹",
+      "practice": "chem-t03-q04"
     }
   ]
 }
