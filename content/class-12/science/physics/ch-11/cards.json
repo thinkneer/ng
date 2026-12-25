@@ -95,5 +95,71 @@
     "back": "\"Intensity = itne electrons; Frequency = force\": intensity changes the photocurrent, frequency changes K_max and V₀.",
     "svg": "ref: notes#ch11-iv",
     "stars": 3
+  },
+  {
+    "id": "ch11-hill",
+    "kind": "figure",
+    "title": "Why does the current stop at −V₀?",
+    "svg": "ref: notes#ch11-hill",
+    "back": "A negative collector is a hill of height eV₀. Even the fastest electron can no longer climb it.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch11-energy",
+    "kind": "figure",
+    "title": "One photon, one electron",
+    "svg": "ref: notes#ch11-energy",
+    "back": "Every photon lifts by hν. The top electron pays φ₀ and keeps hν − φ₀; deeper ones keep less.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch11-metals",
+    "kind": "figure",
+    "title": "Which light for which metal?",
+    "svg": "ref: notes#ch11-metals",
+    "back": "Alkali metals (Cs, K, Na) respond to visible light; Al, Cu, Pt need ultraviolet.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch11-beams",
+    "kind": "figure",
+    "title": "Same power: red or blue?",
+    "svg": "ref: notes#ch11-beams",
+    "back": "Red: more photons, each weaker. Blue: fewer photons, each stronger. N = P/hν.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch11-buildup",
+    "kind": "figure",
+    "title": "Electrons, one at a time",
+    "svg": "ref: notes#ch11-buildup",
+    "back": "Each lands at one point, like a particle; together they make fringes, like a wave.",
+    "stars": 1,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "xray-limit",
+    "kind": "formula",
+    "title": "Shortest X-ray wavelength",
+    "tex": "\\lambda_\\text{min}=\\dfrac{hc}{eV}",
+    "legend": [
+      "V = tube voltage"
+    ],
+    "back": "One electron gives all its energy to one photon. At 30 kV: 0.041 nm.",
+    "stars": 1
   }
 ]

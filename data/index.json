@@ -10429,34 +10429,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit VII+VIII: 12 marks together (CBSE 2026–27); Ch 11 is usually 4–5 of them (estimate)",
-                      "summary": "Photoelectric effect · Einstein's equation · photon picture · matter waves and de Broglie wavelength",
-                      "questions": 14,
+                      "summary": "Work function · photocurrent and intensity · stopping potential · threshold frequency · Einstein's equation · Planck's constant from a straight line · photons and their momentum · X-ray limit · wave–particle duality · de Broglie wavelength",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 2,
-                        "vsa2": 5,
-                        "sa3": 3
+                        "mcq": 7,
+                        "ar": 3,
+                        "case": 3,
+                        "vsa2": 9,
+                        "sa3": 7,
+                        "la5": 2
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 3,
-                        "video": 3,
-                        "fill": 2,
-                        "explain": 1,
-                        "numerical": 3,
-                        "graph": 2,
+                        "figure": 15,
+                        "fill": 7,
+                        "video": 7,
+                        "explain": 3,
+                        "draw": 2,
                         "mnemonic": 2,
+                        "numerical": 5,
                         "compare": 1,
-                        "draw": 1
+                        "derive": 1,
+                        "graph": 2
                       },
-                      "words": 2425,
-                      "read_minutes": 8,
+                      "words": 4098,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 5,
                       "book": {
                         "file": "leph203",
@@ -10473,8 +10480,24 @@
                         "maths": true,
                         "sections": [
                           {
-                            "at": "11.2 ELECTRON EMISSION",
-                            "notes": "Electron emission and the photoelectric effect"
+                            "at": "11.1 INTRODUCTION",
+                            "notes": "Getting an electron out of a metal"
+                          },
+                          {
+                            "at": "11.3 PHOTOELECTRIC EFFECT",
+                            "notes": "Light knocks electrons out: the zinc plate"
+                          },
+                          {
+                            "at": "11.4 EXPERIMENTAL STUDY OF",
+                            "notes": "The experiment, and how many electrons come out"
+                          },
+                          {
+                            "at": "11.4.2 Effect of potential",
+                            "notes": "The collector's potential: saturation and stopping"
+                          },
+                          {
+                            "at": "11.4.3 Effect of frequency",
+                            "notes": "Change the colour: threshold and no delay"
                           },
                           {
                             "at": "11.5 PHOTOELECTRIC EFFECT AND",
@@ -10485,16 +10508,36 @@
                             "notes": "Einstein's photoelectric equation"
                           },
                           {
+                            "at": "This is an important result",
+                            "notes": "The straight line that measured h"
+                          },
+                          {
                             "at": "11.7 PARTICLE NATURE OF",
-                            "notes": "Photons"
+                            "notes": "The photon as a particle"
+                          },
+                          {
+                            "at": "Example 11.1",
+                            "notes": "Counting photons"
                           },
                           {
                             "at": "11.8 WAVE NATURE OF",
+                            "notes": "Wave or particle? Ask what the experiment does"
+                          },
+                          {
+                            "at": "A natural question arises",
                             "notes": "Matter waves: the de Broglie relation"
+                          },
+                          {
+                            "at": "Clearly, from",
+                            "notes": "Comparing wavelengths: what is kept the same?"
+                          },
+                          {
+                            "at": "Example 11.3",
+                            "notes": "Why a cricket ball never bends round a corner"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]

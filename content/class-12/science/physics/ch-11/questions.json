@@ -15,7 +15,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) 500 nm** $\\lambda_0=\\dfrac{hc}{\\phi_0}=\\dfrac{1240}{2.48}$ nm $=500$ nm.",
-    "topic": "Photoelectric effect"
+    "topic": "Photoelectric effect",
+    "hint": "At the threshold a photon carries exactly the work function. Use $hc=1240$ eV nm."
   },
   {
     "id": "phy-11-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) stays the same** $eV_0=h\\nu-\\phi_0$ depends only on frequency; intensity changes the number of electrons, not their energy.",
-    "topic": "Photoelectric effect"
+    "topic": "Photoelectric effect",
+    "hint": "Which part of $eV_0=h\\nu-\\phi_0$ would intensity change?"
   },
   {
     "id": "phy-11-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) 0.123 nm** $\\lambda=\\dfrac{1.227}{\\sqrt{100}}$ nm $=0.123$ nm.",
-    "topic": "de Broglie"
+    "topic": "de Broglie",
+    "hint": "Use $\\lambda=1.227/\\sqrt V$ nm."
   },
   {
     "id": "phy-11-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** If $h\\nu<\\phi_0$ no single photon can free an electron; more photons (higher intensity) do not help.",
-    "topic": "Photoelectric effect"
+    "topic": "Photoelectric effect",
+    "hint": "Ask first whether R is true by itself, then whether it is the reason for A."
   },
   {
     "id": "phy-11-q05",
@@ -394,5 +398,435 @@
     "hint": "Two things can be read from the graph: where the current starts and where it levels off. Ask which one belongs to the energy of an electron and which to the number of electrons.",
     "model_answer": "*How much to write: option letter and one line of reason for each part · 5 minutes*\n\n**(i) Maximum kinetic energy: (B) 1.2 eV.** The current is zero at −1.2 V, so the <u>stopping potential</u> is 1.2 V and $K_\\text{max}=eV_0=1.2$ eV.\n\n**(ii) Work function: (C) 2.3 eV.** From $K_\\text{max}=h\\nu-\\phi_0$:\n\n$$\\phi_0=3.5-1.2=2.3\\ \\text{eV}$$\n\n**(iii) Intensity doubled: (A) 8 µA and 1.2 V.** <u>Twice as many photons</u> per second free twice as many electrons. Each photon still has 3.5 eV, so $V_0$ does not change.\n\n**(iv) Photon energy 4.1 eV: (D) 4 µA and 1.8 V.** The number of photons per second is the same, so the saturation current is the same. Each photon now has more energy:\n\n$$eV_0=4.1-2.3=1.8\\ \\text{eV}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Three photocurrent curves: doubled intensity doubles the saturation current with the same stopping potential; higher frequency only moves the stopping potential to minus 1.8 volts\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14,140H330\"/><path d=\"M330,140L325,137.5L325,142.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,140V12\"/><path d=\"M120,12L117.5,17L122.5,17Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M64.8,140.0L68.8,133.4L72.8,127.6L76.8,122.6L80.7,118.1L84.7,114.2L88.7,110.8L92.7,107.7L96.7,105.1L100.7,102.8L104.7,100.7L108.7,98.9L112.6,97.3L116.6,96.0L120.6,94.7L124.6,93.7L128.6,92.7L132.6,91.9L136.6,91.2L140.5,90.6L144.5,90.0L148.5,89.5L152.5,89.1L156.5,88.7L160.5,88.4L164.5,88.1L168.5,87.8L172.4,87.6L176.4,87.4L180.4,87.2L184.4,87.1L188.4,87.0L192.4,86.8L196.4,86.7L200.3,86.6L204.3,86.6L208.3,86.5L212.3,86.4L216.3,86.4L220.3,86.3L224.3,86.3L228.3,86.3L232.2,86.2L236.2,86.2L240.2,86.2L244.2,86.2L248.2,86.1L252.2,86.1L256.2,86.1L260.1,86.1L264.1,86.1L268.1,86.1L272.1,86.1L276.1,86.1L280.1,86.0L284.1,86.0L288.1,86.0L292.0,86.0L296.0,86.0L300.0,86.0L304.0,86.0\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M64.8,140.0L68.8,126.8L72.8,115.3L76.8,105.1L80.7,96.2L84.7,88.4L88.7,81.5L92.7,75.5L96.7,70.2L100.7,65.5L104.7,61.4L108.7,57.8L112.6,54.7L116.6,51.9L120.6,49.5L124.6,47.4L128.6,45.5L132.6,43.8L136.6,42.4L140.5,41.1L144.5,40.0L148.5,39.0L152.5,38.2L156.5,37.4L160.5,36.8L164.5,36.2L168.5,35.7L172.4,35.2L176.4,34.8L180.4,34.5L184.4,34.2L188.4,33.9L192.4,33.7L196.4,33.5L200.3,33.3L204.3,33.1L208.3,33.0L212.3,32.9L216.3,32.8L220.3,32.7L224.3,32.6L228.3,32.5L232.2,32.5L236.2,32.4L240.2,32.4L244.2,32.3L248.2,32.3L252.2,32.2L256.2,32.2L260.1,32.2L264.1,32.2L268.1,32.1L272.1,32.1L276.1,32.1L280.1,32.1L284.1,32.1L288.1,32.1L292.0,32.1L296.0,32.1L300.0,32.1L304.0,32.0\" stroke-width=\"1.8\"/><path d=\"M37.2,140.0L41.6,132.7L46.1,126.4L50.5,121.0L55.0,116.2L59.4,112.2L63.9,108.6L68.3,105.6L72.8,102.9L77.2,100.6L81.7,98.7L86.1,97.0L90.6,95.5L95.0,94.2L99.5,93.1L103.9,92.1L108.3,91.3L112.8,90.6L117.2,90.0L121.7,89.4L126.1,89.0L130.6,88.6L135.0,88.2L139.5,87.9L143.9,87.7L148.4,87.4L152.8,87.2L157.3,87.1L161.7,86.9L166.2,86.8L170.6,86.7L175.0,86.6L179.5,86.5L183.9,86.5L188.4,86.4L192.8,86.3L197.3,86.3L201.7,86.3L206.2,86.2L210.6,86.2L215.1,86.2L219.5,86.1L224.0,86.1L228.4,86.1L232.9,86.1L237.3,86.1L241.7,86.1L246.2,86.1L250.6,86.1L255.1,86.0L259.5,86.0L264.0,86.0L268.4,86.0L272.9,86.0L277.3,86.0L281.8,86.0L286.2,86.0L290.7,86.0L295.1,86.0L299.6,86.0L304.0,86.0\" stroke=\"#E0B400\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><text x=\"309\" y=\"90.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">4 µA</text><text x=\"309\" y=\"36.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">8 µA</text><text x=\"67.80000000000001\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1.2</text><text x=\"31.200000000000003\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1.8</text><text x=\"114\" y=\"18\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">I</text><text x=\"336\" y=\"157\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"120\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"270\" y=\"26.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2 × photons</text><text x=\"228\" y=\"110.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">given light: solid</text><text x=\"228\" y=\"126.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4.1 eV photons: dashed</text></svg>\n<figcaption>Intensity lifts the flat part and leaves the starting point alone. Frequency moves the starting point and leaves the flat part alone.</figcaption>\n</figure>\n\n<mark>Intensity decides how many electrons; frequency decides how fast.</mark>\n\n:::tip Your answer must contain\n- the option letter for each part\n- $V_0$ read from the graph as 1.2 V (its size, without the minus sign)\n- the photon reason in (iii) and (iv), not only \"it increases\"\n:::\n\n**Marks are lost for:** doubling the stopping potential when the intensity is doubled; reading 4 µA as an energy; using 3.5 eV again in (iv).",
     "topic": "Photoelectric effect: photocurrent graph"
+  },
+  {
+    "id": "phy-11-q14",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The work function of a metal is 3.8 eV. Which of these wavelengths can free electrons from it?",
+    "options": [
+      "250 nm",
+      "350 nm",
+      "450 nm",
+      "650 nm"
+    ],
+    "answer": "A",
+    "hint": "Turn each wavelength into a photon energy with $1240/\\lambda$, or find the threshold wavelength once.",
+    "model_answer": "**(A) 250 nm** The threshold is $\\lambda_0=1240/3.8=326$ nm. Only a **shorter** wavelength works; 250 nm light has photons of 4.96 eV.",
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q15",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A small lamp lights a photocell. The lamp is moved to twice its distance from the cell. The saturation current and the stopping potential become",
+    "options": [
+      "half; half",
+      "one-fourth; one-fourth",
+      "one-fourth; unchanged",
+      "unchanged; one-fourth"
+    ],
+    "answer": "C",
+    "hint": "Intensity falls as $1/d^2$. Which of the two quantities cares about intensity?",
+    "model_answer": "**(C)** The intensity falls to one-fourth, so one-fourth as many electrons are freed. The colour is the same, so $V_0$ does not change.",
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q16",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The shortest wavelength of X-rays from a tube working at 40 kV is about",
+    "options": [
+      "0.0031 nm",
+      "0.031 nm",
+      "0.31 nm",
+      "3.1 nm"
+    ],
+    "answer": "B",
+    "hint": "One electron gives all its energy $eV$ to one photon.",
+    "model_answer": "**(B) 0.031 nm** $\\lambda_\\text{min}=\\dfrac{1240}{40\\,000}$ nm $=0.031$ nm.",
+    "topic": "X-rays"
+  },
+  {
+    "id": "phy-11-q17",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The slope of the graph of **maximum kinetic energy** against frequency is",
+    "options": [
+      "$h$",
+      "$h/e$",
+      "$\\phi_0$",
+      "$e/h$"
+    ],
+    "answer": "A",
+    "hint": "Compare $K_\\text{max}=h\\nu-\\phi_0$ with $y=mx+c$. Look carefully at what is on the vertical axis.",
+    "model_answer": "**(A) $h$** The slope is $h/e$ only when the **stopping potential** is plotted.",
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q18",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** A photocell gives a small current even when the collector is at the same potential as the emitter.<br>**Reason (R):** Photoelectrons leave the emitter with kinetic energies from zero up to a maximum.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "hint": "With no potential difference nothing pulls the electrons. What carries them across?",
+    "model_answer": "**(A)** The electrons already move when they leave, so some reach the collector without any pull. That is why a **negative** potential is needed to stop the current.",
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q19",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** A beam of photons is not deflected by a magnetic field.<br>**Reason (R):** A photon of wavelength $\\lambda$ has momentum $h/\\lambda$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "B",
+    "hint": "Both may be true. Does having momentum stop a particle from being deflected?",
+    "model_answer": "**(B)** Both are true. But the photon is not deflected because it has **no charge**; an electron has momentum too, and it is deflected.",
+    "topic": "Photons"
+  },
+  {
+    "id": "phy-11-q20",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "The photocurrent in an experiment becomes zero when the collector is at $-0.91$ V. Find (a) the maximum kinetic energy of the photoelectrons in joules and (b) their maximum speed. ($m=9.1\\times10^{-31}$ kg)",
+    "hint": "$eV_0=\\frac12mv^2$. Work in joules before finding the speed.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $V_0=0.91$ V, $m=9.1\\times10^{-31}$ kg<br>\n**To find:** $K_\\text{max}$ and $v_\\text{max}$\n\n**Formula:** <mark>$K_\\text{max}=eV_0=\\tfrac12mv_\\text{max}^2$</mark>\n\n**(a)**\n\n$$K_\\text{max}=1.6\\times10^{-19}\\times0.91$$\n\n$$\\boxed{K_\\text{max}=1.46\\times10^{-19}\\ \\text{J}}$$\n\n**(b)**\n\n$$v_\\text{max}=\\sqrt{\\frac{2K_\\text{max}}{m}}$$\n\n$$=\\sqrt{\\frac{2\\times1.46\\times10^{-19}}{9.1\\times10^{-31}}}$$\n\n$$\\boxed{v_\\text{max}=5.7\\times10^5\\ \\text{m s}^{-1}}$$\n\n:::tip Your answer must contain\n- $K_\\text{max}=eV_0$\n- energy in <u>joules</u> before finding $v$\n- both units\n:::\n\n**Marks are lost for:** putting 0.91 eV straight into $\\frac12mv^2$; forgetting the square root.",
+    "scheme": [
+      {
+        "step": "$K_\\text{max}=eV_0=1.46\\times10^{-19}$ J",
+        "marks": 1
+      },
+      {
+        "step": "$v_\\text{max}=\\sqrt{2K_\\text{max}/m}=5.7\\times10^5$ m s⁻¹",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q21",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A metal has a work function of 4.0 eV. (a) Will light of 350 nm free electrons from it? (b) Which change will help: making this light ten times brighter, or using light of 280 nm? Give a reason.",
+    "hint": "Compare the energy of **one** photon with the work function.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**(a)** Energy of one photon of 350 nm:\n\n$$E=\\frac{1240}{350}=3.54\\ \\text{eV}$$\n\nThis is <u>less than the work function</u>, 4.0 eV. **No electrons come out.**\n\n**(b)** Ten times brighter light has ten times as many photons, each still of 3.54 eV. <mark>One electron takes energy from one photon only</mark>, so it does not help.\n\nFor 280 nm:\n\n$$E=\\frac{1240}{280}=4.43\\ \\text{eV}$$\n\nThis is more than 4.0 eV, so **light of 280 nm works**, with $K_\\text{max}=0.43$ eV.\n\n:::tip Your answer must contain\n- the photon energy compared with $\\phi_0$\n- one photon, one electron, as the reason that brightness fails\n:::\n\n**Marks are lost for:** saying that brighter light gives \"more energy to each electron\".",
+    "scheme": [
+      {
+        "step": "3.54 eV < 4.0 eV, so no emission",
+        "marks": 1
+      },
+      {
+        "step": "Brightness adds photons, not energy per photon; 280 nm gives 4.43 eV > 4.0 eV, so it works",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q22",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A clean, uncharged zinc plate is joined to an electroscope and ultraviolet light falls on it. (a) What happens to the leaves, and why? (b) What will be seen if a thick sheet of glass is held in front of the plate?",
+    "hint": "What leaves the zinc, and what does that leave behind? Glass lets visible light through but not this light.",
+    "model_answer": "*How much to write: 4 or 5 lines · 3 minutes*\n\n**(a)** The leaves <u>open out</u>. Ultraviolet light frees <u>photoelectrons</u> from the zinc. Losing negative charge, <mark>the plate is left positively charged</mark>, and so are the leaves, which repel each other.\n\n**(b)** The leaves do not open. Glass absorbs the <u>ultraviolet</u> light. The visible light that passes has a frequency below the threshold of zinc, so no electrons are freed.\n\n:::tip Your answer must contain\n- the sign of the charge left on the plate\n- glass absorbs ultraviolet\n- the word \"threshold\"\n:::\n\n**Marks are lost for:** saying that the light \"gives\" positive charge to the plate.",
+    "scheme": [
+      {
+        "step": "Leaves diverge; electrons leave, plate becomes positive",
+        "marks": 1
+      },
+      {
+        "step": "Glass stops ultraviolet; visible light is below the threshold, so no effect",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q23",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its photon.",
+    "hint": "Write the momentum of a photon in terms of its frequency, then use $\\lambda=h/p$.",
+    "model_answer": "*How much to write: 5 lines · 2 minutes*\n\nLet radiation have frequency $\\nu$ and wavelength $\\lambda$, so $c=\\nu\\lambda$.\n\nMomentum of its photon:\n\n$$p=\\frac Ec=\\frac{h\\nu}{c}$$\n\nde Broglie wavelength of the photon:\n\n$$\\lambda_\\text{dB}=\\frac hp=\\frac{h}{h\\nu/c}=\\frac c\\nu$$\n\nBut $\\dfrac c\\nu$ is the wavelength of the radiation, so\n\n$$\\boxed{\\lambda_\\text{dB}=\\lambda}$$\n\n<mark>The de Broglie relation holds for light as well as for matter.</mark>\n\n:::tip Your answer must contain\n- $p=h\\nu/c$ for the photon\n- $c=\\nu\\lambda$ used at the end\n:::\n\n**Marks are lost for:** using $p=mv$ with a \"mass\" for the photon.",
+    "scheme": [
+      {
+        "step": "$p=h\\nu/c$",
+        "marks": 1
+      },
+      {
+        "step": "$h/p=c/\\nu=\\lambda$",
+        "marks": 1
+      }
+    ],
+    "topic": "de Broglie"
+  },
+  {
+    "id": "phy-11-q24",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A laser pointer gives a beam of 5.2 mW at 650 nm. Find (a) the energy and momentum of each photon, (b) the number of photons reaching a wall per second, (c) the speed at which a hydrogen atom would have the same momentum as one photon. ($m_\\text{H}=1.67\\times10^{-27}$ kg)",
+    "hint": "$E=hc/\\lambda$, $p=h/\\lambda$, $N=P/E$. In (c) put $mv=p$.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $P=5.2\\times10^{-3}$ W, $\\lambda=650\\times10^{-9}$ m, $m_\\text{H}=1.67\\times10^{-27}$ kg<br>\n**To find:** $E$, $p$, $N$, $v$\n\n**(a)**\n\n$$E=\\frac{hc}{\\lambda}=\\frac{6.63\\times10^{-34}\\times3\\times10^8}{650\\times10^{-9}}$$\n\n$$\\boxed{E=3.06\\times10^{-19}\\ \\text{J}}$$\n\n$$p=\\frac h\\lambda=\\frac{6.63\\times10^{-34}}{650\\times10^{-9}}$$\n\n$$\\boxed{p=1.02\\times10^{-27}\\ \\text{kg m s}^{-1}}$$\n\n**(b)** <mark>Power = photons per second × energy of each.</mark>\n\n$$N=\\frac PE=\\frac{5.2\\times10^{-3}}{3.06\\times10^{-19}}$$\n\n$$\\boxed{N=1.7\\times10^{16}\\ \\text{s}^{-1}}$$\n\n**(c)**\n\n$$v=\\frac{p}{m_\\text{H}}=\\frac{1.02\\times10^{-27}}{1.67\\times10^{-27}}$$\n\n$$\\boxed{v=0.61\\ \\text{m s}^{-1}}$$\n\n:::tip Your answer must contain\n- milliwatts and nanometres changed to SI units\n- $p=h/\\lambda$ with its unit\n- $N=P/E$\n:::\n\n**Marks are lost for:** using $\\frac12mv^2=E$ in (c), which compares energies instead of momenta.",
+    "scheme": [
+      {
+        "step": "$E=3.06\\times10^{-19}$ J and $p=1.02\\times10^{-27}$ kg m s⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$N=P/E=1.7\\times10^{16}$ s⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$v=p/m=0.61$ m s⁻¹",
+        "marks": 1
+      }
+    ],
+    "topic": "Photons"
+  },
+  {
+    "id": "phy-11-q25",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "Light of frequency $7.5\\times10^{14}$ Hz frees electrons from a metal with a maximum speed of $5.0\\times10^5$ m s⁻¹. Find the threshold frequency and the work function in eV. ($m=9.1\\times10^{-31}$ kg)",
+    "hint": "Find $\\frac12mv^2$ and $h\\nu$ in joules. Their difference is the work function.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $\\nu=7.5\\times10^{14}$ Hz, $v_\\text{max}=5.0\\times10^5$ m s⁻¹<br>\n**To find:** $\\nu_0$ and $\\phi_0$\n\n**Formula:** <u>Einstein's equation</u>, $K_\\text{max}=h\\nu-\\phi_0$, with $\\phi_0=h\\nu_0$\n\n**Solution:**\n\n$$K_\\text{max}=\\tfrac12\\times9.1\\times10^{-31}\\times(5.0\\times10^5)^2$$\n\n$$K_\\text{max}=1.14\\times10^{-19}\\ \\text{J}$$\n\n$$h\\nu=6.63\\times10^{-34}\\times7.5\\times10^{14}$$\n\n$$h\\nu=4.97\\times10^{-19}\\ \\text{J}$$\n\n<mark>What is left after the kinetic energy is the work function:</mark>\n\n$$\\phi_0=(4.97-1.14)\\times10^{-19}$$\n\n$$\\phi_0=3.83\\times10^{-19}\\ \\text{J}$$\n\n$$\\boxed{\\phi_0=2.4\\ \\text{eV}}$$\n\n$$\\nu_0=\\frac{\\phi_0}h=\\frac{3.83\\times10^{-19}}{6.63\\times10^{-34}}$$\n\n$$\\boxed{\\nu_0=5.8\\times10^{14}\\ \\text{Hz}}$$\n\n:::tip Your answer must contain\n- $K_\\text{max}$ from the maximum speed\n- joules turned into eV at the end\n- $\\nu_0$ smaller than the given $\\nu$ (a quick check)\n:::\n\n**Marks are lost for:** adding $K_\\text{max}$ to $h\\nu$; leaving out the square of the speed.",
+    "scheme": [
+      {
+        "step": "$K_\\text{max}=1.14\\times10^{-19}$ J",
+        "marks": 1
+      },
+      {
+        "step": "$\\phi_0=h\\nu-K_\\text{max}=3.83\\times10^{-19}$ J $=2.4$ eV",
+        "marks": 1
+      },
+      {
+        "step": "$\\nu_0=\\phi_0/h=5.8\\times10^{14}$ Hz",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q26",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "On the same metal, light of 400 nm gives a stopping potential of 1.10 V and light of 500 nm gives 0.48 V. Use only these readings, $e=1.6\\times10^{-19}$ C and $c=3\\times10^8$ m s⁻¹ to find (a) Planck's constant, (b) the work function of the metal.",
+    "hint": "Write Einstein's equation twice and subtract: the work function drops out.",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**Given:** $\\lambda_1=400$ nm, $V_1=1.10$ V; $\\lambda_2=500$ nm, $V_2=0.48$ V<br>\n**To find:** $h$ and $\\phi_0$\n\n**Formula:** Einstein's equation for each colour\n\n$$eV_1=\\frac{hc}{\\lambda_1}-\\phi_0$$\n\n$$eV_2=\\frac{hc}{\\lambda_2}-\\phi_0$$\n\n**(a)** Subtract; <mark>the work function is the same and drops out</mark>:\n\n$$e(V_1-V_2)=hc\\left(\\frac1{\\lambda_1}-\\frac1{\\lambda_2}\\right)$$\n\n$$\\frac1{\\lambda_1}-\\frac1{\\lambda_2}=5\\times10^5\\ \\text{m}^{-1}$$\n\n$$h=\\frac{1.6\\times10^{-19}\\times0.62}{3\\times10^8\\times5\\times10^5}$$\n\n$$\\boxed{h=6.6\\times10^{-34}\\ \\text{J s}}$$\n\n**(b)** Energy of a 400 nm photon with this $h$:\n\n$$\\frac{hc}{\\lambda_1}=4.96\\times10^{-19}\\ \\text{J}=3.1\\ \\text{eV}$$\n\n$$\\phi_0=3.1-1.1$$\n\n$$\\boxed{\\phi_0=2.0\\ \\text{eV}}$$\n\n:::tip Your answer must contain\n- the equation written for both colours\n- $\\dfrac1{\\lambda_1}-\\dfrac1{\\lambda_2}$ worked out in m⁻¹\n- the work function with its unit\n:::\n\n**Marks are lost for:** writing $\\dfrac{1}{\\lambda_1-\\lambda_2}$; using the known value of $h$, which the question does not allow.",
+    "scheme": [
+      {
+        "step": "Two equations written and subtracted",
+        "marks": 1
+      },
+      {
+        "step": "$h=6.6\\times10^{-34}$ J s",
+        "marks": 1
+      },
+      {
+        "step": "$\\phi_0=2.0$ eV",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q27",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "A proton and an alpha particle are accelerated from rest through the same potential difference $V$. (a) Find the ratio of their de Broglie wavelengths. (b) Draw the graph of $\\lambda$ against $1/\\sqrt V$ for both on the same axes. (c) What potential difference would give the alpha particle the wavelength that the proton has at $V$?",
+    "hint": "$\\lambda=h/\\sqrt{2mqV}$. For the alpha particle, $m$ is 4 times and $q$ is 2 times that of the proton.",
+    "model_answer": "*How much to write: 6 lines and one graph · 6 minutes*\n\n**Formula:** each particle gains $K=qV$, so\n\n$$\\lambda=\\frac{h}{\\sqrt{2mqV}}$$\n\n**(a)** $m_\\alpha=4m_p$ and $q_\\alpha=2q_p$. At the <u>same V</u>:\n\n$$\\frac{\\lambda_p}{\\lambda_\\alpha}=\\sqrt{\\frac{m_\\alpha q_\\alpha}{m_pq_p}}=\\sqrt{8}$$\n\n$$\\boxed{\\lambda_p:\\lambda_\\alpha=2\\sqrt2:1}$$\n\n**(b)** $\\lambda=\\dfrac{h}{\\sqrt{2mq}}\\cdot\\dfrac1{\\sqrt V}$, so both graphs are <u>straight lines through the origin</u>. <mark>The proton has the smaller $mq$, so its line is steeper.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 190\" role=\"img\" aria-label=\"de Broglie wavelength against one over root V: two straight lines through the origin, steeper for the proton than for the alpha particle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,156L323,156\" stroke-width=\"1.6\" /><path d=\"M330,156L323,159.2L323,152.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,156L40,23\" stroke-width=\"1.6\" /><path d=\"M40,16L43.2,23L36.8,23Z\" fill=\"currentColor\" stroke=\"none\"/><path class=\"u\" d=\"M40,156L250,30\" stroke-width=\"2.4\"/><path stroke=\"#E0B400\" d=\"M40,156L310,98.7\" stroke-width=\"2.4\"/><path d=\"M180,156L180,72\" stroke-dasharray=\"3 4\" stroke-width=\"0.9\"/><circle cx=\"180\" cy=\"72\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"180\" cy=\"126.3\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"30\" y=\"20\" font-size=\"15\">λ</text><text x=\"326\" y=\"176\" text-anchor=\"end\" font-size=\"14\">1/√V</text><text x=\"262\" y=\"34\" text-anchor=\"start\">proton</text><text x=\"300\" y=\"84\">alpha</text></g></svg>\n<figcaption>Slope = h/√(2mq).</figcaption>\n</figure>\n\n**(c)** For equal wavelengths, $mqV$ must be equal:\n\n$$8\\,m_pq_pV_\\alpha=m_pq_pV$$\n\n$$\\boxed{V_\\alpha=\\frac V8}$$\n\n:::tip Your answer must contain\n- $\\sqrt8$, from mass **and** charge\n- both lines through the origin, proton steeper\n- $V/8$ in (c)\n:::\n\n**Marks are lost for:** taking only the mass, which gives 2:1; interchanging the two lines.",
+    "scheme": [
+      {
+        "step": "$\\lambda=h/\\sqrt{2mqV}$ gives ratio $2\\sqrt2:1$",
+        "marks": 1
+      },
+      {
+        "step": "Two lines through the origin, proton steeper",
+        "marks": 1
+      },
+      {
+        "step": "$V_\\alpha=V/8$",
+        "marks": 1
+      }
+    ],
+    "topic": "de Broglie"
+  },
+  {
+    "id": "phy-11-q28",
+    "chapter": "ch-11",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Seeing in the dark.** A night-vision tube collects the faint light of a night scene on a thin photosensitive layer, the photocathode. The electrons that come out are speeded up and multiplied, and they strike a screen that glows. In one such tube the photocathode has a work function of 1.4 eV. It is tested with infrared light of 800 nm, and the photocurrent from the layer itself, before any multiplying, is 3.2 nA. Take $hc=1240$ eV nm.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The longest wavelength this photocathode can detect is about",
+        "marks": 1,
+        "options": [
+          "550 nm",
+          "700 nm",
+          "886 nm",
+          "1240 nm"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $\\lambda_0=1240/1.4=886$ nm, in the near infrared."
+      },
+      {
+        "id": "ii",
+        "stem": "With light of 800 nm, the stopping potential is",
+        "marks": 1,
+        "options": [
+          "0.05 V",
+          "0.15 V",
+          "1.4 V",
+          "1.55 V"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $1240/800=1.55$ eV, and $1.55-1.4=0.15$ eV, so $V_0=0.15$ V."
+      },
+      {
+        "id": "iii",
+        "stem": "On average one photon in five frees an electron. Find the power of the 800 nm light falling on the layer.",
+        "marks": 2,
+        "model_answer": "Electrons per second: $n=\\dfrac{3.2\\times10^{-9}}{1.6\\times10^{-19}}=2\\times10^{10}$. Photons per second: $5n=10^{11}$.\n\nEach carries $1.55$ eV $=2.48\\times10^{-19}$ J, so\n\n$$P=2.5\\times10^{-8}\\ \\text{W}$$",
+        "scheme": [
+          {
+            "step": "$n=I/e=2\\times10^{10}$ and $10^{11}$ photons per second",
+            "marks": 1
+          },
+          {
+            "step": "$P=10^{11}\\times2.48\\times10^{-19}=2.5\\times10^{-8}$ W",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Compare photon energies with 1.4 eV. In (iii) go from current to electrons, then to photons, then to power.",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**(i)** (C) The threshold wavelength is $1240/1.4=886$ nm.\n\n**(ii)** (B) 0.15 V. <mark>Photon energy $1240/800=1.55$ eV, so $K_\\text{max}=0.15$ eV.</mark>\n\n**(iii)** **Given:** $I=3.2\\times10^{-9}$ A; one photon in five frees an electron<br>\n**To find:** power of the light\n\nElectrons per second:\n\n$$n=\\frac Ie=\\frac{3.2\\times10^{-9}}{1.6\\times10^{-19}}=2\\times10^{10}$$\n\nPhotons per second: $5\\times2\\times10^{10}=10^{11}$\n\nEnergy of each photon: $1.55\\ \\text{eV}=2.48\\times10^{-19}$ J\n\n$$P=10^{11}\\times2.48\\times10^{-19}$$\n\n$$\\boxed{P=2.5\\times10^{-8}\\ \\text{W}}$$\n\n:::tip Your answer must contain\n- $n=I/e$\n- five photons for each electron\n- eV changed to joules before finding the power\n:::\n\n**Marks are lost for:** dividing by 5 where you should multiply; leaving the photon energy in eV.",
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q29",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "(a) Draw a labelled diagram of the apparatus used to study the photoelectric effect. Why is its window made of quartz? [2]<br>(b) What is meant by the stopping potential? Explain why the photocurrent does not become zero as soon as the collector is made slightly negative. [1]<br>(c) Light of 248 nm falls on a metal and the stopping potential is 0.7 V. Find the work function, the threshold wavelength, and the stopping potential for light of 310 nm. ($hc=1240$ eV nm) [2]",
+    "hint": "(c) Photon energies are 1240/λ. The work function you find from the first light is used again for the second.",
+    "model_answer": "*How much to write: one diagram and about 12 lines · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 192\" role=\"img\" aria-label=\"Photoelectric effect apparatus\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"150\" cy=\"70\" rx=\"110\" ry=\"50\" fill=\"none\"/><path d=\"M70,45L70,95\" stroke-width=\"3\"/><path d=\"M230,45L230,95\" stroke-width=\"3\"/><path class=\"u\" d=\"M20,22L66,52\" stroke-width=\"1.4\"/><path class=\"uf\" d=\"M66,52L61.1,51.2L63.3,47.8Z\" stroke=\"none\"/><path class=\"u\" d=\"M20,40L66,70\" stroke-width=\"1.4\"/><path class=\"uf\" d=\"M66,70L61.1,69.2L63.3,65.8Z\" stroke=\"none\"/><path class=\"u\" d=\"M20,58L66,88\" stroke-width=\"1.4\"/><path class=\"uf\" d=\"M66,88L61.1,87.2L63.3,83.8Z\" stroke=\"none\"/><path d=\"M80,58L140,58\" stroke=\"#E0B400\" stroke-width=\"1.4\"/><path d=\"M140,58L136.3,59.6L136.3,56.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M80,82L140,82\" stroke=\"#E0B400\" stroke-width=\"1.4\"/><path d=\"M140,82L136.3,83.6L136.3,80.4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M70,120L70,165\"/><path d=\"M230,120L230,165\"/><path d=\"M70,165L110,165\"/><g transform=\"translate(130,165) rotate(0)\"><path d=\"M-20,0L-11,0\"/><circle cx=\"0\" cy=\"0\" r=\"11\"/><path d=\"M11,0L20,0\"/></g><path d=\"M150,165L175,165\"/><g transform=\"translate(190,165) rotate(0)\"><path d=\"M-15,0L-3,0\"/><path d=\"M-3,-5L-3,5\" stroke-width=\"2.6\"/><path d=\"M3,-11L3,11\"/><path d=\"M3,0L15,0\"/></g><path d=\"M205,165L230,165\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"70\" y=\"108\" font-weight=\"bold\">C</text><text x=\"70\" y=\"36\" font-size=\"12.5\">emitter</text><text x=\"230\" y=\"108\" font-weight=\"bold\">A</text><text x=\"230\" y=\"36\" font-size=\"12.5\">collector</text><text class=\"uf\" x=\"14\" y=\"18\" text-anchor=\"start\" font-size=\"12.5\">light, ν</text><text x=\"110\" y=\"72\" font-size=\"12.5\">e⁻</text><text x=\"130\" y=\"169\" font-size=\"12.5\">µA</text><text x=\"190\" y=\"186\" font-size=\"12.5\">battery: A positive or negative</text><text x=\"150\" y=\"132\" font-size=\"12.5\">evacuated tube</text></g></svg>\n<figcaption>C: emitter. A: collector. The battery can be reversed.</figcaption>\n</figure>\n\nThe window is of <u>quartz</u> because glass absorbs ultraviolet light, which many metals need.\n\n**(b)** The stopping potential is the <u>negative potential of the collector</u>, with respect to the emitter, at which the photocurrent becomes zero.\n\nPhotoelectrons have kinetic energies from zero up to a maximum. A small negative potential turns back only the slow ones. <mark>The current is zero only when even the fastest are stopped: $eV_0=K_\\text{max}$.</mark>\n\n**(c)** Photon energy at 248 nm:\n\n$$E=\\frac{1240}{248}=5.0\\ \\text{eV}$$\n\n$$\\phi_0=E-eV_0=5.0-0.7$$\n\n$$\\boxed{\\phi_0=4.3\\ \\text{eV}}$$\n\n$$\\lambda_0=\\frac{1240}{4.3}$$\n\n$$\\boxed{\\lambda_0=288\\ \\text{nm}}$$\n\nLight of 310 nm has a <u>longer</u> wavelength than 288 nm (its photons have only 4.0 eV). No electrons come out, so **there is no photocurrent to stop**.\n\n:::tip Your answer must contain\n- emitter, collector, evacuated tube, window, battery and microammeter labelled\n- \"with respect to the emitter\" in the definition\n- no emission at 310 nm, with the reason\n:::\n\n**Marks are lost for:** writing $V_0=-0.3$ V for 310 nm; leaving the diagram unlabelled.",
+    "scheme": [
+      {
+        "step": "Labelled diagram",
+        "marks": 1
+      },
+      {
+        "step": "Quartz lets ultraviolet through; glass does not",
+        "marks": 1
+      },
+      {
+        "step": "Definition; electrons have a range of energies, fastest stopped last",
+        "marks": 1
+      },
+      {
+        "step": "$\\phi_0=4.3$ eV, $\\lambda_0=288$ nm",
+        "marks": 1
+      },
+      {
+        "step": "310 nm > 288 nm, so no photoelectrons",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q30",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) State de Broglie's hypothesis. Derive the wavelength of an electron accelerated from rest through a potential difference $V$. [2]<br>(b) An electron and a photon each have a wavelength of 0.10 nm. Compare their momenta, and find the energy of each in eV. ($m=9.1\\times10^{-31}$ kg) [2]<br>(c) Why is the wave nature of a moving cricket ball never noticed? [1]",
+    "hint": "(b) Same $\\lambda$ means same $p$. But $E=pc$ for the photon and $K=p^2/2m$ for the electron.",
+    "model_answer": "*How much to write: about 15 lines · 9 minutes*\n\n**(a)** A particle of momentum $p$ has a wave associated with it, of wavelength $\\lambda=\\dfrac hp$.\n\nAn electron accelerated through $V$ gains <u>$K=eV$</u>. Since $K=\\dfrac{p^2}{2m}$,\n\n$$p=\\sqrt{2meV}$$\n\n$$\\boxed{\\lambda=\\frac{h}{\\sqrt{2meV}}}$$\n\n**(b)** <mark>Equal wavelengths mean equal momenta</mark>:\n\n$$p=\\frac h\\lambda=\\frac{6.63\\times10^{-34}}{10^{-10}}$$\n\n$$p=6.63\\times10^{-24}\\ \\text{kg m s}^{-1}$$\n\n*Photon:*\n\n$$E=\\frac{hc}\\lambda=\\frac{1240}{0.10}$$\n\n$$\\boxed{E=12\\,400\\ \\text{eV}}$$\n\n*Electron:*\n\n$$K=\\frac{p^2}{2m}=\\frac{(6.63\\times10^{-24})^2}{2\\times9.1\\times10^{-31}}$$\n\n$$K=2.4\\times10^{-17}\\ \\text{J}$$\n\n$$\\boxed{K\\approx151\\ \\text{eV}}$$\n\n**(c)** The ball has a <u>large momentum</u>, so $\\lambda=h/mv$ is about $10^{-34}$ m. This is far smaller than any slit or even a proton, so no diffraction can be seen.\n\n:::tip Your answer must contain\n- $K=eV$ and $p=\\sqrt{2mK}$ in (a)\n- the momenta stated to be equal\n- $E=pc$ for the photon but $p^2/2m$ for the electron\n- a number in (c)\n:::\n\n**Marks are lost for:** using $E=hc/\\lambda$ for the electron.",
+    "scheme": [
+      {
+        "step": "Hypothesis: $\\lambda=h/p$",
+        "marks": 1
+      },
+      {
+        "step": "$p=\\sqrt{2meV}$, so $\\lambda=h/\\sqrt{2meV}$",
+        "marks": 1
+      },
+      {
+        "step": "Equal momenta; photon 12 400 eV",
+        "marks": 1
+      },
+      {
+        "step": "Electron: $K=p^2/2m\\approx151$ eV",
+        "marks": 1
+      },
+      {
+        "step": "$\\lambda\\sim10^{-34}$ m, far too small to show diffraction",
+        "marks": 1
+      }
+    ],
+    "topic": "de Broglie"
   }
 ]
