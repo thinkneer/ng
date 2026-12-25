@@ -225,6 +225,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-10:** a chapter of two patterns holds together on one question, *do the waves arrive in step?* Wavefronts, lenses, fringes and the slit all answer it.
+- Draw the case where a construction **fails** (no tangent from inside a circle): it explains total internal reflection better than the formula.
+- Look for the small table inside a formula: cos² at 0, λ/6, λ/4, λ/3, λ/2 gives 4, 3, 2, 1, 0. One picture and one line cover a favourite question type.
+- A rule that seems to contradict an earlier one (λ is bright for two slits, dark for one) deserves its own tip box.
+- Test common "differences" tables against the book: "diffraction minima are not fully dark" was in three files and is wrong.
+- Two fraction chains in one paragraph overlap on a phone: give each its own display line.
 - **25 Dec 2026, Class 12 Physics ch-09:** a long chapter of formulas becomes readable when each instrument answers one question: *how big does it look?* Teach size as an angle first; the microscope and telescope formulas then follow in a line each.
 - The exercises hold the hard ideas (virtual object, cut lens, one lens in two places, the ray that never leaves a prism). Each got a section or figure with its own check.
 - Magnification and magnifying power are mixed up by most students: a table where one is ten and the other 2.8 settles it.

@@ -10295,37 +10295,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit V+VI: 18 marks together (CBSE 2026–27); Ch 10 is usually 5–7 of them (estimate)",
-                      "summary": "Wavefronts · Huygens' principle · reflection and refraction · coherent sources · interference and YDSE · single-slit diffraction",
-                      "questions": 15,
+                      "summary": "Wavefronts · Huygens' principle · refraction, critical angle and reflection by construction · what a lens does to a wavefront · coherence · the cos² rule · Young's double slit · two colours at once · single-slit diffraction · fringes inside the slit pattern",
+                      "questions": 34,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 1,
-                        "case": 1,
-                        "vsa2": 3,
-                        "sa3": 4,
-                        "la5": 3
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 7,
+                        "sa3": 10,
+                        "la5": 4
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 4,
-                        "video": 3,
-                        "fill": 1,
+                        "figure": 17,
+                        "video": 7,
+                        "fill": 7,
                         "steps": 1,
                         "derive": 1,
-                        "draw": 2,
-                        "numerical": 4,
-                        "graph": 2,
+                        "draw": 3,
+                        "explain": 4,
+                        "numerical": 6,
+                        "graph": 3,
                         "mnemonic": 2,
-                        "compare": 1,
-                        "explain": 1
+                        "compare": 1
                       },
-                      "words": 2376,
-                      "read_minutes": 8,
+                      "words": 4300,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph202",
@@ -10347,23 +10352,63 @@
                           },
                           {
                             "at": "10.3 REFRACTION AND REFLECTION",
-                            "notes": "Refraction and reflection by Huygens' construction"
+                            "notes": "Refraction by Huygens' construction"
+                          },
+                          {
+                            "at": "From the above equation, we",
+                            "notes": "What changes in the second medium, and what does not"
+                          },
+                          {
+                            "at": "10.3.2 Refraction at a",
+                            "notes": "Into a rarer medium: where the tangent runs out"
+                          },
+                          {
+                            "at": "10.3.3 Reflection of a",
+                            "notes": "Reflection by Huygens' construction"
+                          },
+                          {
+                            "at": "Once we have the laws",
+                            "notes": "Prisms, lenses and mirrors: the part that arrives late"
                           },
                           {
                             "at": "10.4 COHERENT AND INCOHERENT",
                             "notes": "Coherent sources and interference"
                           },
                           {
-                            "at": "10.5 INTERFERENCE OF LIGHT",
+                            "at": "Now, for any other arbitrary",
+                            "notes": "Between bright and dark: the cos² rule"
+                          },
+                          {
+                            "at": "Now if the two sources",
+                            "notes": "Why two lamps never make fringes"
+                          },
+                          {
+                            "at": "The British physicist Thomas",
                             "notes": "Young's double-slit experiment"
                           },
                           {
+                            "at": "We will have constructive interference",
+                            "notes": "Where the fringes fall"
+                          },
+                          {
                             "at": "10.6 DIFFRACTION",
+                            "notes": "Waves spread at every gap"
+                          },
+                          {
+                            "at": "10.6.1 The single",
                             "notes": "Diffraction at a single slit"
+                          },
+                          {
+                            "at": "It is observed that the",
+                            "notes": "Why the side bands are weak, and real double slits"
+                          },
+                          {
+                            "at": "There has been prolonged",
+                            "notes": "Interference or diffraction?"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]
