@@ -225,6 +225,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026, Class 12 Physics ch-13:** one question asked everywhere, *is each particle held more tightly afterwards?*, joins mass defect, the curve, Q, fission and fusion.
+- Draw energy given out as a drop between levels, to scale: the sign of Q then needs no rule.
+- Old measurements make the best famous problem: two of Chadwick's speeds, divided, weigh the neutron.
+- Pins on level lines hide the start of the label: run the line out to the left and put the pin there.
+- When a figure shows several items, put each name below it, never beside a point that takes a pin.
 - **26 Dec 2026, Class 12 Physics ch-12:** one picture used in every section (a ladder: which rung, how big a jump) turns a chapter of formulas into one method.
 - Draw levels and orbits **to scale** once: the first step being three quarters of the climb explains Lyman = ultraviolet without a formula.
 - Put two rules that look alike in one figure (a photon is all or nothing, an electron keeps the change).

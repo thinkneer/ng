@@ -710,5 +710,254 @@
       }
     ],
     "topic": "Nuclear size"
+  },
+  {
+    "id": "phy-13-q28",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Beryllium struck by alpha particles gives out a neutral radiation that knocks fast protons out of paraffin. Chadwick concluded that it was **not** made of photons because",
+    "options": [
+      "photons cannot pass through beryllium",
+      "photons would need far more energy than the alpha particles could supply",
+      "photons are bent by a magnetic field",
+      "photons knock out only neutrons"
+    ],
+    "answer": "B",
+    "topic": "Neutron",
+    "hint": "What would have to be conserved in the collision between a photon and a proton?",
+    "model_answer": "**(B)** To knock out such fast protons a photon would need far more energy than the alpha particles could supply. A neutral particle as heavy as a proton passes on its energy easily in one collision."
+  },
+  {
+    "id": "phy-13-q29",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "The total binding energies of four nuclei are given. Which nucleus is the most stable?",
+    "options": [
+      "$A=4$, 28 MeV",
+      "$A=60$, 525 MeV",
+      "$A=120$, 1020 MeV",
+      "$A=238$, 1809 MeV"
+    ],
+    "answer": "B",
+    "topic": "Binding energy per nucleon",
+    "hint": "Total binding energy is not the measure of stability. Divide first.",
+    "model_answer": "**(B)** Binding energy per nucleon: 7.0, **8.75**, 8.5 and 7.6 MeV. The largest total (D) belongs to the biggest nucleus, not to the most stable one."
+  },
+  {
+    "id": "phy-13-q30",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A nucleus of mass number 200 with binding energy 7.8 MeV per nucleon breaks into two equal nuclei, each with 8.6 MeV per nucleon. The energy released is",
+    "options": [
+      "0.8 MeV",
+      "80 MeV",
+      "160 MeV",
+      "1720 MeV"
+    ],
+    "answer": "C",
+    "topic": "Q value",
+    "hint": "Every one of the 200 nucleons gains the difference.",
+    "model_answer": "**(C) 160 MeV.** Each nucleon is held more tightly by $8.6-7.8=0.8$ MeV, and there are 200 of them: $200\\times0.8=160$ MeV."
+  },
+  {
+    "id": "phy-13-q31",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Heavy stable nuclei have more neutrons than protons.<br>**Reason (R):** Extra neutrons add nuclear attraction without adding Coulomb repulsion.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "topic": "Nuclear stability",
+    "hint": "What does a neutron add to the nucleus, and what does it not add?",
+    "model_answer": "**(A)** Both are true and R explains A. Every added proton repels all the others, so heavy nuclei need extra neutrons, about 3 for every 2 protons, to hold together."
+  },
+  {
+    "id": "phy-13-q32",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The mass of a nucleus is greater than the total mass of its separate nucleons.<br>**Reason (R):** Energy has to be supplied to bind separate nucleons into a nucleus.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "D",
+    "topic": "Mass defect",
+    "hint": "Is energy given out or taken in when nucleons bind?",
+    "model_answer": "**(D)** Both are false. Energy is *given out* when nucleons bind, and the nucleus is *lighter* by that energy divided by $c^2$."
+  },
+  {
+    "id": "phy-13-q33",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Complete the reaction and name two quantities that are the same on both sides:<br>$^1_0$n + $^{235}_{92}$U → $^{139}_{54}$Xe + $^A_Z$Sr + 3 $^1_0$n",
+    "topic": "Fission",
+    "hint": "Add up the top numbers on each side, then the bottom numbers.",
+    "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n**Mass number:** $1+235=139+A+3$\n\n$$A=94$$\n\n**Charge:** $0+92=54+Z+0$\n\n$$Z=38$$\n\n$$\\boxed{{}^{94}_{38}\\text{Sr}}$$\n\nThe same on both sides: <u>number of protons</u> (total charge) and <u>number of neutrons</u>, so also the <mark>total number of nucleons</mark>.\n\n:::tip Your answer must contain\n- both sums, not just the answer\n- $A=94$ and $Z=38$\n- two conserved quantities\n:::\n\n**Marks are lost for:** leaving out the neutron that starts the reaction; writing “mass is conserved”.",
+    "scheme": [
+      {
+        "step": "$A=94$, $Z=38$ with the sums",
+        "marks": 1
+      },
+      {
+        "step": "Protons and neutrons (or charge and nucleon number) conserved",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-13-q34",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "In old stars three helium-4 nuclei join to form one carbon-12 nucleus. Find the energy released. (Atomic masses: $^4$He $=4.002603$ u, $^{12}$C $=12.000000$ u; 1 u $=931.5$ MeV/$c^2$)",
+    "topic": "Q value",
+    "hint": "Q is the mass lost, in u, times 931.5. The electrons cancel: 6 on each side.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** 3 $^4_2$He → $^{12}_6$C<br>\n**To find:** $Q$\n\n**Formula:** $Q=(\\Sigma m_\\text{before}-\\Sigma m_\\text{after})c^2$\n\n**Solution:** <u>Mass lost</u>\n\n$$\\Delta m=3\\times4.002603-12.000000$$\n\n$$\\Delta m=0.007809\\ \\text{u}$$\n\n$$Q=0.007809\\times931.5$$\n\n$$\\boxed{Q\\approx7.27\\ \\text{MeV}}$$\n\n<mark>$Q$ is positive, so energy is released.</mark>\n\n:::tip Your answer must contain\n- all six decimal places until the subtraction\n- the unit MeV\n:::\n\n**Marks are lost for:** rounding 4.002603 to 4.00, which makes the answer zero.",
+    "scheme": [
+      {
+        "step": "$\\Delta m=0.007809$ u",
+        "marks": 1
+      },
+      {
+        "step": "$Q\\approx7.27$ MeV, released",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-13-q35",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A piece of aluminium foil has a mass of 2.7 g. Find the energy needed to pull every nucleus in it apart into separate protons and neutrons. (Take the foil as pure $^{27}_{13}$Al, atomic mass 26.981538 u; $m_\\text{H}=1.007825$ u, $m_n=1.008665$ u, $N_A=6.02\\times10^{23}$)",
+    "topic": "Binding energy",
+    "hint": "First the binding energy of one nucleus, then the number of nuclei.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** 13 protons and 14 neutrons in each nucleus<br>\n**To find:** total energy\n\n**One nucleus:** <u>mass defect</u>\n\n$$13m_\\text{H}=13.101725\\ \\text{u}$$\n\n$$14m_n=14.121310\\ \\text{u}$$\n\n$$\\Delta M=27.223035-26.981538$$\n\n$$\\Delta M=0.241497\\ \\text{u}$$\n\n$$E_b=0.241497\\times931.5$$\n\n$$E_b\\approx225\\ \\text{MeV}$$\n\n**Number of nuclei:**\n\n$$N=\\frac{2.7}{27}\\times6.02\\times10^{23}$$\n\n$$N=6.02\\times10^{22}$$\n\n**Total:**\n\n$$E=6.02\\times10^{22}\\times225$$\n\n$$E=1.35\\times10^{25}\\ \\text{MeV}$$\n\n$$\\boxed{E\\approx2.2\\times10^{12}\\ \\text{J}}$$\n\n<mark>A kitchen scrap of foil: as much energy as burning about 70 tonnes of coal.</mark>\n\n:::tip Your answer must contain\n- $\\Delta M$ with the hydrogen-atom mass\n- the number of nuclei from $N_A$\n- the final answer in joule\n:::\n\n**Marks are lost for:** stopping at one nucleus; 1 MeV taken as $1.6\\times10^{-19}$ J.",
+    "scheme": [
+      {
+        "step": "$\\Delta M=0.241497$ u and $E_b\\approx225$ MeV",
+        "marks": 1
+      },
+      {
+        "step": "$N=6.02\\times10^{22}$ nuclei",
+        "marks": 1
+      },
+      {
+        "step": "$E\\approx1.35\\times10^{25}$ MeV $\\approx2.2\\times10^{12}$ J",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-13-q36",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The core of a nuclear reactor gives out heat at a steady 1000 MW. Each fission of uranium-235 releases 200 MeV. Find (a) the number of fissions each second, (b) the mass of uranium-235 used up in one day, and (c) the mass turned into energy in one day. ($N_A=6.02\\times10^{23}$)",
+    "topic": "Fission",
+    "hint": "Power is energy per second. For (c) use E = mc², not the mass of uranium.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**Given:** $P=10^9$ W; 200 MeV $=3.2\\times10^{-11}$ J; 1 day $=86400$ s\n\n**(a)** <u>Fissions per second</u>:\n\n$$n=\\frac{10^9}{3.2\\times10^{-11}}$$\n\n$$\\boxed{n\\approx3.1\\times10^{19}\\ \\text{s}^{-1}}$$\n\n**(b)** In one day:\n\n$$N=3.125\\times10^{19}\\times86400$$\n\n$$N=2.7\\times10^{24}$$\n\n$$m=\\frac{2.7\\times10^{24}}{6.02\\times10^{23}}\\times235\\ \\text{g}$$\n\n$$\\boxed{m\\approx1.05\\ \\text{kg}}$$\n\n**(c)** Energy in one day $=10^9\\times86400=8.64\\times10^{13}$ J\n\n$$\\Delta m=\\frac{E}{c^2}=\\frac{8.64\\times10^{13}}{9\\times10^{16}}$$\n\n$$\\boxed{\\Delta m\\approx0.96\\ \\text{g}}$$\n\n<mark>Only about one-thousandth of the uranium's mass becomes energy;</mark> the rest stays as fission fragments.\n\n:::tip Your answer must contain\n- 200 MeV changed to joule\n- moles × 235 g in (b)\n- $E=mc^2$ in (c)\n:::\n\n**Marks are lost for:** saying that the whole kilogram is turned into energy.",
+    "scheme": [
+      {
+        "step": "$3.1\\times10^{19}$ fissions per second",
+        "marks": 1
+      },
+      {
+        "step": "About 1.05 kg of uranium-235 a day",
+        "marks": 1
+      },
+      {
+        "step": "About 0.96 g turned into energy",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-13-q37",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The proton–proton cycle in the Sun:<br>(i) p + p → $^2_1$H + e⁺ + ν + 0.42 MeV<br>(ii) e⁺ + e⁻ → 2γ + 1.02 MeV<br>(iii) $^2_1$H + p → $^3_2$He + γ + 5.49 MeV<br>(iv) $^3_2$He + $^3_2$He → $^4_2$He + 2p + 12.86 MeV<br>(a) Which steps must happen twice, and why? (b) Find the total energy released for each helium-4 nucleus. (c) The four hydrogen atoms used have a total mass of 4.0313 u. What percentage of it becomes energy?",
+    "topic": "Fusion",
+    "hint": "Look at step (iv): how many helium-3 nuclei does it need?",
+    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**(a)** Step (iv) needs <u>two</u> helium-3 nuclei. Each comes from one round of (i), (ii) and (iii), so <mark>those three steps happen twice.</mark>\n\n**(b)**\n\n$$E=2(0.42+1.02+5.49)+12.86$$\n\n$$E=13.86+12.86$$\n\n$$\\boxed{E\\approx26.7\\ \\text{MeV}}$$\n\n**(c)** Mass turned into energy:\n\n$$\\Delta m=\\frac{26.7}{931.5}=0.0287\\ \\text{u}$$\n\n$$\\frac{0.0287}{4.0313}\\times100$$\n\n$$\\boxed{\\approx0.7\\%}$$\n\n:::tip Your answer must contain\n- “two helium-3 nuclei are needed”\n- the factor 2 on the first three energies\n- 931.5 MeV for 1 u\n:::\n\n**Marks are lost for:** adding the four energies once each (19.8 MeV).",
+    "scheme": [
+      {
+        "step": "Steps (i)–(iii) twice, since (iv) needs two He-3",
+        "marks": 1
+      },
+      {
+        "step": "26.7 MeV",
+        "marks": 1
+      },
+      {
+        "step": "About 0.7%",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-13-q38",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**The first nucleus split by a machine.** In 1932 John Cockcroft and Ernest Walton in Cambridge used a high voltage to speed up protons and fired them at a thin layer of lithium. Bright flashes on a screen showed that alpha particles were coming out, two at a time, in opposite directions. Their energy was far greater than that of the protons sent in. A proton had entered a lithium-7 nucleus and the whole had broken into two helium-4 nuclei.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Write the balanced nuclear equation for the reaction.",
+        "marks": 1,
+        "model_answer": "$^1_1$H + $^7_3$Li → $^4_2$He + $^4_2$He. Charge: 1 + 3 = 2 + 2; nucleons: 1 + 7 = 4 + 4."
+      },
+      {
+        "id": "ii",
+        "stem": "Find the energy released. (Atomic masses: $^1$H 1.007825 u, $^7$Li 7.016003 u, $^4$He 4.002603 u; 1 u = 931.5 MeV/$c^2$)",
+        "marks": 2,
+        "model_answer": "$\\Delta m=8.023828-8.005206=0.018622$ u (1); $Q=0.018622\\times931.5\\approx17.3$ MeV (1)."
+      },
+      {
+        "id": "iii",
+        "stem": "The protons had to be fast, but the lithium atoms were at rest. Why must the protons be given a high speed at all, when the reaction itself releases energy?",
+        "marks": 1,
+        "model_answer": "Proton and lithium nucleus are both positive. The proton needs kinetic energy to come close enough, against the Coulomb repulsion, for the short-range nuclear force to act."
+      }
+    ],
+    "topic": "Q value",
+    "hint": "(i) Balance charge and nucleons. (ii) Mass lost × 931.5. (iii) Think of what stands between two positive charges.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**(i)**\n\n$${}^1_1\\text{H}+{}^7_3\\text{Li}\\rightarrow{}^4_2\\text{He}+{}^4_2\\text{He}$$\n\nCharge $1+3=2+2$; nucleons $1+7=4+4$.\n\n**(ii)** <u>Mass before</u> $=1.007825+7.016003=8.023828$ u\n\n<u>Mass after</u> $=2\\times4.002603=8.005206$ u\n\n$$\\Delta m=0.018622\\ \\text{u}$$\n\n$$Q=0.018622\\times931.5$$\n\n$$\\boxed{Q\\approx17.3\\ \\text{MeV}}$$\n\n**(iii)** Proton and lithium nucleus are both <u>positive</u>. <mark>The proton needs kinetic energy to get near enough, against the Coulomb repulsion, for the short-range nuclear force to act.</mark> The energy is released only after that.\n\n:::tip Your answer must contain\n- both balances checked in (i)\n- $\\Delta m$ before the multiplication in (ii)\n- Coulomb repulsion **and** short range in (iii)\n:::\n\n**Marks are lost for:** taking one helium mass instead of two; saying that the proton's energy is what is released."
   }
 ]
