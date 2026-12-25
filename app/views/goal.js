@@ -2,6 +2,9 @@
 // The board is laid out three times as wide as its window, so one block at scale 1 is sharp and the whole grid is scale 1/3.
 // Pinch, drag, + and −, or a tap on a block; inside a block a tap on a cell writes in it (the line above the grid).
 import { html, raw, icon, esc, toast, haptic, ensureCss, paperBox } from '../ui.js';
+import { follow } from './goal-week.js';
+import { lately, depth, idOf, planOf, monday, setStep, forget, MOST } from '../goal-week.js';
+import { store } from '../store.js';
 import { goalGrid, saveGrid, isEmpty, cellAt, textOf, setText, posOf, COLOURS, EXAMPLE, MAX } from '../goal.js';
 
 const WHOLE = 1 / 3, BLOCK = 1, CLOSE = 1.7;
@@ -34,8 +37,8 @@ export async function goal(route) {
   }).join('');
   const nine = Array.from({ length: 9 }, (_, b) => b);
   return {
-    title: 'Goal grid', tab: 'home', back: example ? '#/goal' : '#/home',
-    html: html`<div class="gg">
+    title: 'Goal grid', tab: 'home', wide: !example, back: example ? '#/goal' : '#/home',
+    html: html`<div class="${example ? '' : 'gf'}"><div class="gf__top no-print" data-top></div><div class="gg">
       <h1 class="sr-only">Goal grid</h1>
       <div class="gg__head">
         <div class="gg__hint" aria-live="polite"></div>
@@ -55,7 +58,7 @@ export async function goal(route) {
         : raw(`<button class="btn btn--ghost btn--sm" type="button" data-print>${icon('print')} Print</button><a class="btn btn--ghost btn--sm" href="#/goal/example">See an example</a><button class="btn btn--ghost btn--sm" type="button" data-clear hidden>Start again</button>`)}</div>
       <div class="no-print">${raw(paperBox('Draw the finished grid by hand on one page and put it where you study. Each morning, pick one small step from it.'))}
       <p class="t-footnote t-2 mt-4">Shohei Ohtani, the baseball player, filled in a grid like this as a schoolboy in Japan.${example ? '' : ' Your grid stays on this device. Teachers cannot see it, and Progress & backup carries it to a new phone.'}</p></div>
-    </div>`,
+    </div><div class="gf__foot no-print" data-foot></div></div>`,
     mount: (el) => mount(el, g, example),
   };
 }
@@ -64,12 +67,14 @@ function mount(el, g, example) {
   const q = (s) => el.querySelector(s), win = q('.gg__win'), board = q('.gg__board'), hint = q('.gg__hint'), form = q('.gg__edit'), input = q('#gg-in'), label = q('.gg__label');
   const cellsEl = [...el.querySelectorAll('.gg__cell')], at = (b, p) => cellsEl[b * 9 + p];
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let week = null; // the score card and the week's steps (goal-week.js); the example has none
   let W = 1, view = { s: WHOLE, x: 0, y: 0 }, sel = null, focus = [4, 4], raf = 0;
 
   /* ---------- text ---------- */
   const areaName = (i) => g.areas[i].trim() || `Part ${i + 1}`;
   function name(c) { return c.kind === 'goal' ? 'Your main goal' : c.kind === 'area' ? `It depends on · ${c.area + 1} of 8` : `${areaName(c.area)} · small step ${c.step + 1} of 8`; }
   function paint(only) {
+    const kept = example ? {} : lately(), plan = example ? {} : planOf(monday());
     for (const n of cellsEl) {
       const c = cellAt(+n.dataset.b, +n.dataset.p);
       if (only && !(c.kind === only.kind && c.area === only.area && c.step === only.step)) continue;
@@ -77,7 +82,10 @@ function mount(el, g, example) {
       n.firstChild.textContent = t;
       n.classList.toggle('is-empty', !t);
       n.style.setProperty('--k', t ? fit(t, c.kind !== 'step').toFixed(3) : 0.2);
-      n.setAttribute('aria-label', `${name(c)}: ${t || 'empty'}`);
+      const id = c.kind === 'step' ? idOf(c.area, c.step) : '', n28 = kept[id] || 0;
+      n.dataset.d = t ? depth(n28) : 0;
+      n.classList.toggle('is-week', !!plan[id]);
+      n.setAttribute('aria-label', `${name(c)}: ${t || 'empty'}${plan[id] ? ', in this week’s steps' : ''}${n28 ? `, done on ${n28} of the last 28 days` : ''}`);
     }
     for (const n of el.querySelectorAll('[data-go]')) { const c = cellAt(+n.dataset.go, 4); n.setAttribute('aria-label', c.kind === 'goal' ? 'The goal' : areaName(c.area)); }
     const clear = q('[data-clear]'); if (clear) clear.hidden = isEmpty(g);
@@ -132,6 +140,8 @@ function mount(el, g, example) {
 
   /* ---------- writing ---------- */
   function pick(b, p) {
+    if (sel?.c.kind === 'step' && !textOf(g, sel.c).trim()) { forget(idOf(sel.c.area, sel.c.step)); paint(sel.c); }
+    if (sel) { week?.render(); }
     for (const n of cellsEl) n.classList.remove('is-on');
     sel = b == null || example ? null : { b, p, c: cellAt(b, p) };
     form.hidden = !sel; hint.hidden = !!sel;
@@ -143,10 +153,17 @@ function mount(el, g, example) {
     input.placeholder = sel.c.kind === 'goal' ? 'One goal, in a few words' : sel.c.kind === 'area' ? 'e.g. sleep, maths, health' : 'e.g. one page a day';
     const toSteps = sel.c.kind === 'area' && b === 4;
     form.classList.toggle('has-go', toSteps);
-    form.querySelector('[data-steps]')?.remove();
+    form.querySelector('[data-steps]')?.remove(); weekButton();
     if (toSteps) label.insertAdjacentHTML('afterend', '<button class="gg__steps" type="button" data-steps>Its eight steps</button>');
     input.focus({ preventScroll: true });
     if (view.s >= 0.7 && view.s <= 1.3) fly(blockView(b));
+  }
+  /** In a step's square: put it in this week, or take it out. */
+  function weekButton() {
+    form.querySelector('[data-week]')?.remove();
+    if (sel?.c.kind !== 'step' || !textOf(g, sel.c).trim()) return;
+    const on = !!planOf(monday())[idOf(sel.c.area, sel.c.step)];
+    label.insertAdjacentHTML('afterend', `<button class="gg__steps" type="button" data-week aria-pressed="${on}">${on ? 'In this week ✓' : 'Do it this week'}</button>`);
   }
   /** Next square to write: the goal, then the ring around it; the centre of a block, then its steps. After the last, look at the result. */
   function next() {
@@ -155,9 +172,14 @@ function mount(el, g, example) {
     haptic('success');
     toWhole();
   }
-  input.addEventListener('input', () => { setText(g, sel.c, input.value); saveGrid(g); paint(sel.c); });
+  input.addEventListener('input', () => { setText(g, sel.c, input.value); saveGrid(g); paint(sel.c); weekButton(); });
   form.addEventListener('submit', (e) => { e.preventDefault(); next(); });
-  form.addEventListener('click', (e) => { if (e.target.closest('[data-steps]')) { const b = posOf(sel.c.area); pick(null); toBlock(b); } });
+  form.addEventListener('click', (e) => {
+    if (e.target.closest('[data-week]')) {
+      const id = idOf(sel.c.area, sel.c.step), on = !!planOf(monday())[id];
+      if (!setStep(id, on ? null : {})) return toast(`${MOST} steps are plenty for one week. Take one out first.`);
+      haptic(); weekButton(); paint(sel.c); return;
+    } if (e.target.closest('[data-steps]')) { const b = posOf(sel.c.area); pick(null); toBlock(b); } });
   input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); pick(null); at(...focus).focus({ preventScroll: true }); } });
 
   /* ---------- fingers, mouse, wheel ---------- */
@@ -237,9 +259,10 @@ function mount(el, g, example) {
   });
   q('[data-print]')?.addEventListener('click', () => { pick(null); print(); });
   q('[data-clear]')?.addEventListener('click', () => {
-    const old = structuredClone(g), put = (x) => { Object.assign(g, structuredClone(x)); saveGrid(g); paint(); tell(); };
-    pick(null); put({ goal: '', areas: Array(8).fill(''), steps: Array.from({ length: 8 }, () => Array(8).fill('')) }); toBlock(4);
-    toast('Grid cleared', { action: 'Undo', duration: 8000, onAction: () => { if (win.isConnected) { pick(null); put(old); } else saveGrid(old); } });
+    const { goal_plan, goal_log } = store.progress(), old = structuredClone(g);
+    const put = (x, track) => { Object.assign(g, structuredClone(x)); saveGrid(g); store.saveProgress(track); paint(); tell(); week.render(); };
+    pick(null); put({ goal: '', areas: Array(8).fill(''), steps: Array.from({ length: 8 }, () => Array(8).fill('')) }, { goal_plan: undefined, goal_log: undefined }); toBlock(4);
+    toast('Grid cleared', { action: 'Undo', duration: 8000, onAction: () => { if (win.isConnected) { pick(null); put(old, { goal_plan, goal_log }); } else { saveGrid(old); store.saveProgress({ goal_plan, goal_log }); } } });
   });
 
   /* ---------- size: the window is a square as wide as the page allows; a change keeps the same place in view ---------- */
@@ -255,5 +278,7 @@ function mount(el, g, example) {
   };
   const ro = new ResizeObserver(size); ro.observe(win);
   paint(); rove(); size();
+  if (!example) week = follow({ top: q('[data-top]'), foot: q('[data-foot]'), g, changed: () => paint(), open: (a) => { pick(null); toBlock(posOf(a)); win.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' }); } });
+  paint(); // again: ng may just have counted some days
   return () => { ro.disconnect(); cancelAnimationFrame(raf); clearTimeout(wheelEnd); };
 }

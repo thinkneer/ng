@@ -28,12 +28,13 @@ export function setText(g, c, text) {
   if (c.kind === 'goal') g.goal = text; else if (c.kind === 'area') g.areas[c.area] = text; else g.steps[c.area][c.step] = text;
 }
 
-/** The whole grid as a small picture for Home: a written cell is bright, an empty one faint, the goal gold. */
-export function miniGrid(g) {
+/** The whole grid as a small picture for Home: a written cell is lit, an empty one faint, the goal gold; a step turns gold as it
+ *  is kept up (`depthOf('<area>-<step>')` → 0–3, app/goal-week.js). */
+export function miniGrid(g, depthOf = () => 0) {
   let out = '';
   for (let b = 0; b < 9; b++) for (let p = 0; p < 9; p++) {
     const c = cellAt(b, p), x = (b % 3) * 31 + (p % 3) * 10, y = Math.floor(b / 3) * 31 + Math.floor(p / 3) * 10;
-    out += `<rect x="${x}" y="${y}" width="8.6" height="8.6" rx="1.6"${c.kind === 'goal' ? ' class="g"' : textOf(g, c).trim() ? ` class="${c.kind === 'area' ? 'a' : 's'}"` : ''}/>`;
+    out += `<rect x="${x}" y="${y}" width="8.6" height="8.6" rx="1.6"${c.kind === 'goal' ? ' class="g"' : textOf(g, c).trim() ? ` class="${c.kind === 'area' ? 'a' : `s d${depthOf(`${c.area}-${c.step}`)}`}"` : ''}/>`;
   }
   return `<svg viewBox="0 0 90.6 90.6" aria-hidden="true" focusable="false">${out}</svg>`;
 }

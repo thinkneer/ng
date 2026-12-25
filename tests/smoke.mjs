@@ -100,8 +100,11 @@ async function goalGrid(page) {
   await page.click('[data-b="8"][data-p="8"]'); await page.keyboard.type('One page a day'); await page.click('[data-zoom="-1"]'); await scale(1 / 3);
   await page.reload(); await page.waitForSelector('.gg__cell');
   say(await page.locator('[data-b="8"][data-p="8"]').innerText() === 'One page a day', 'a step is lost after a reload');
+  await page.click('[data-foot] [data-choose]'); await page.check('.gw__pick input[value="7-7"]'); await page.click('.gw__pick [data-d="-1"]'); await page.click('.sheet__title [data-close]'); // two days this week
+  await page.click('[data-tick="7-7"]');
+  say(/^1 of 2 points$/.test(await page.locator('.gw__score').innerText()) && await page.locator('[data-b="8"][data-p="8"]').getAttribute('data-d') === '1', 'a tick does not score a point or colour its square');
   await page.goto(BASE + '#/home'); await page.waitForSelector('.door--goal');
-  say(/Top marks/.test(await page.locator('.door--goal').innerText()) && await page.locator('.door__grid rect[class]').count() === 18, 'Home does not show the grid as written');
+  say(/Top marks/.test(await page.locator('.door--goal').innerText()) && /1 of 2 this week/.test(await page.locator('.door__score').innerText()) && await page.locator('.door__grid rect[class]').count() === 18, 'Home does not show the grid as written');
 }
 
 /** The AI road as a student: only milestone 1 shows; walking its five steps passes it; nothing names a milestone 2. */

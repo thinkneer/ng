@@ -764,6 +764,8 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .door__grid svg { width: 100%; height: auto; }
 .door__grid rect { fill: rgba(241,246,238,.15); }
 .door__grid .s { fill: rgba(241,246,238,.55); } .door__grid .a { fill: rgba(241,246,238,.9); } .door__grid .g { fill: #E8C66A; }
+.door__grid .d1 { fill: #A8955A; } .door__grid .d2 { fill: #CDAF61; } .door__grid .d3 { fill: #F0CB68; }
+.door__score { display: block; margin-top: var(--s-2); font-size: var(--fs-subhead); color: #F1F6EE; } .door__score b { font-size: 1.35rem; color: #E8C66A; }
 @media print { .door::after { display: none; } }
 .option .badge svg { width: 0.75rem; height: 0.75rem; vertical-align: -1px; }
 
