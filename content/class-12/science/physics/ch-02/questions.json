@@ -574,5 +574,307 @@
     ],
     "hint": "Charge flows until one quantity is the same on both spheres. Which one?",
     "topic": "Conductors"
+  },
+  {
+    "id": "phy-02-q19",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Six charges of $+2$ nC sit at the corners of a regular hexagon of side 6 cm. The potential at its centre is",
+    "options": [
+      "zero",
+      "300 V",
+      "1800 V",
+      "10 800 V"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** Every corner is one side length (6 cm) from the centre: $V=\\dfrac{6kq}{a}=\\dfrac{6\\times9\\times10^9\\times2\\times10^{-9}}{0.06}=1800$ V. The *field* there is zero.",
+    "hint": "How far is each corner of a regular hexagon from its centre? Potentials add as plain numbers.",
+    "topic": "Potential"
+  },
+  {
+    "id": "phy-02-q20",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "An air capacitor has a capacitance of 5 pF. The gap between its plates is doubled and then filled with a material of dielectric constant 8. The new capacitance is",
+    "options": [
+      "10 pF",
+      "20 pF",
+      "40 pF",
+      "80 pF"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $C=\\dfrac{K\\varepsilon_0A}{d}$: doubling $d$ halves it, $K=8$ makes it 8 times. $5\\times\\tfrac12\\times8=20$ pF.",
+    "hint": "Write C = Kε₀A/d and change one factor at a time.",
+    "topic": "Dielectrics"
+  },
+  {
+    "id": "phy-02-q21",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A proton and an alpha particle (four times the mass, twice the charge) start from rest and are accelerated through the same potential difference. The ratio of their speeds, proton : alpha, is",
+    "options": [
+      "1 : 1",
+      "1 : 2",
+      "2 : 1",
+      "$\\sqrt2:1$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $qV=\\tfrac12mv^2$, so $v=\\sqrt{2qV/m}$. $\\dfrac{v_p}{v_\\alpha}=\\sqrt{\\dfrac{q_p}{q_\\alpha}\\cdot\\dfrac{m_\\alpha}{m_p}}=\\sqrt{\\tfrac12\\times4}=\\sqrt2$.",
+    "hint": "Energy gained is qV. Set it equal to ½mv² for each particle.",
+    "topic": "Energy in an external field"
+  },
+  {
+    "id": "phy-02-q22",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** The potential at the centre of a charged hollow metal sphere is the same as the potential on its surface.<br>**Reason (R):** Wherever the electric field is zero, the potential must also be zero.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** A is true: no field inside, so no work is done from the surface to the centre, and $V=kQ/R$ throughout. R is false: zero field means *constant* potential, not zero potential.",
+    "hint": "Zero field tells you about the slope of V, not about V itself.",
+    "topic": "Conductors"
+  },
+  {
+    "id": "phy-02-q23",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Charges of $+6$ nC and $-2$ nC are fixed 16 cm apart. At which points on the line through them is the electric potential zero?",
+    "model_answer": "*How much to write: about 7 lines with a line sketch · 3 minutes*\n\n**Given:** $q_1=+6$ nC at A, $q_2=-2$ nC at B, AB = 16 cm<br>\n**To find:** points on the line where $V=0$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 76\" role=\"img\" aria-label=\"Line AB with zero-potential points at 12 cm and 24 cm from A\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M12,40H322\"/><circle cx=\"30\" cy=\"40\" r=\"8\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M26,40h8M30,36v8\"/><circle cx=\"206\" cy=\"40\" r=\"8\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M202,40h8\"/><circle cx=\"162\" cy=\"40\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"294\" cy=\"40\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"30\" y=\"22\">A: +6 nC</text><text x=\"206\" y=\"22\">B: −2 nC</text><text x=\"162\" y=\"64\">12 cm</text><text x=\"294\" y=\"64\">24 cm</text></g></svg>\n<figcaption>Both points are nearer to the smaller charge.</figcaption>\n</figure>\n\nLet the point be $x$ cm from A. <u>Potentials add with their signs</u>, so $\\dfrac{6}{x}$ must equal $\\dfrac{2}{\\text{distance from B}}$.\n\n**Between A and B:**\n\n$$\\frac6x=\\frac{2}{16-x}\\ \\Rightarrow\\ x=12$$\n\n**Beyond B:**\n\n$$\\frac6x=\\frac{2}{x-16}\\ \\Rightarrow\\ x=24$$\n\n$$\\boxed{x=12\\ \\text{cm and}\\ 24\\ \\text{cm from A}}$$\n\n<mark>There are two points, on either side of the smaller charge.</mark> To the left of A there is none: the larger charge is also the nearer one.\n\n:::tip Your answer must contain\n- the condition written with both distances\n- both cases, between and beyond\n- both positions, measured from a named charge\n:::\n\n**Marks are lost for:** giving only the point between the charges; working with $1/x^2$ (that is the field).",
+    "scheme": [
+      {
+        "step": "Between: $\\dfrac6x=\\dfrac2{16-x}\\Rightarrow x=12$ cm",
+        "marks": 1
+      },
+      {
+        "step": "Beyond B: $\\dfrac6x=\\dfrac2{x-16}\\Rightarrow x=24$ cm",
+        "marks": 1
+      }
+    ],
+    "hint": "The two potentials must cancel. Try a point between the charges, then a point beyond the smaller one.",
+    "topic": "Potential"
+  },
+  {
+    "id": "phy-02-q24",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Give the reason. (a) A tanker carrying petrol has a metal chain that touches the road. (b) A bird can sit on a bare high-voltage wire, but a person standing on the ground must never touch it.",
+    "model_answer": "*How much to write: 4 lines, two for each part · 3 minutes*\n\n**(a)** Friction with air, road and moving petrol charges the tanker. <u>The chain conducts this charge to the earth</u>. Without it the charge could build up until a <u>spark</u> jumps and sets fire to the vapour.\n\n**(b)** <mark>A current flows only when there is a potential difference.</mark> The bird's feet are close together on one wire, so they are at <u>almost the same potential</u> and hardly any current passes through it. The person joins the wire to the ground, which is at zero potential, so a <u>large potential difference</u> drives a fatal current through the body.\n\n:::tip Your answer must contain\n- (a) charge by friction, and earthing before a spark\n- (b) the words \"potential difference\", used for both the bird and the person\n:::\n\n**Marks are lost for:** \"birds do not conduct\"; \"the chain balances the tanker\"; explaining only the bird.",
+    "scheme": [
+      {
+        "step": "(a) Friction charges the tanker; the chain earths it, so no spark",
+        "marks": 1
+      },
+      {
+        "step": "(b) Bird: no potential difference across it; person: large potential difference between wire and ground",
+        "marks": 1
+      }
+    ],
+    "hint": "(a) What builds up by friction? (b) What must differ between two points for a current to flow?",
+    "topic": "Conductors"
+  },
+  {
+    "id": "phy-02-q25",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "The graph shows how the potential $V$ changes with distance $x$ along a line.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 142\" role=\"img\" aria-label=\"Potential against distance: 40 V at x = 0 falling to 0 at 4 cm, flat to 6 cm, rising to 60 V at 8 cm\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46,105L318,105\" /><path d=\"M318.0,105.0L312.5,102.6L312.5,107.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M46,125L46,8\" /><path d=\"M46.0,8.0L43.6,13.5L48.4,13.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,105V110\" stroke-width=\"1\" stroke-dasharray=\"2 4\" opacity=\"0.6\"/><path d=\"M232,105V110\" stroke-width=\"1\" stroke-dasharray=\"2 4\" opacity=\"0.6\"/><path d=\"M294,21V110\" stroke-width=\"1\" stroke-dasharray=\"2 4\" opacity=\"0.6\"/><path d=\"M46,21.0H294\" stroke-width=\"1\" stroke-dasharray=\"2 4\" opacity=\"0.6\"/><path d=\"M46.0,49.0L170.0,105.0L232.0,105.0L294.0,21.0\" class=\"u\" stroke-width=\"2.6\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"52\" y=\"16\" text-anchor=\"start\">V (volt)</text><text x=\"38\" y=\"53\" text-anchor=\"end\">40</text><text x=\"38\" y=\"25\" text-anchor=\"end\">60</text><text x=\"38\" y=\"109\" text-anchor=\"end\">0</text><text x=\"170\" y=\"124\">4</text><text x=\"232\" y=\"124\">6</text><text x=\"294\" y=\"124\">8</text><text x=\"318\" y=\"138\" text-anchor=\"end\">x (cm)</text></g></svg>\n<figcaption>V against x</figcaption>\n</figure>\n\n(a) Find the electric field in each of the three regions. (b) Where is the field strongest? (c) Find the force on an electron at $x=7$ cm.",
+    "model_answer": "*How much to write: about 9 lines with the E–x values listed · 5 minutes*\n\n**Given:** the V–x graph, $e=1.6\\times10^{-19}$ C<br>\n**To find:** $E$ in each region; force at 7 cm\n\n**Formula:** $E=-\\dfrac{dV}{dx}$, <u>minus the slope of the graph</u>\n\n**(a)** 0 to 4 cm: $V$ falls from 40 V to 0.\n\n$$E_1=-\\frac{0-40}{0.04}=+1000\\ \\text{V m}^{-1}$$\n\n4 to 6 cm: $V$ is constant, so $E_2=0$.\n\n6 to 8 cm: $V$ rises from 0 to 60 V.\n\n$$E_3=-\\frac{60-0}{0.02}=-3000\\ \\text{V m}^{-1}$$\n\nThe minus sign means the field points towards $-x$.\n\n**(b)** <mark>The field is strongest where the graph is steepest: 6 to 8 cm.</mark>\n\n**(c)** The point $x=7$ cm is in the third region.\n\n$$F=eE=1.6\\times10^{-19}\\times3000$$\n\n$$\\boxed{F=4.8\\times10^{-16}\\ \\text{N, towards }+x}$$\n\nThe electron is negative, so the force is <u>opposite to the field</u>: it is pulled towards higher potential.\n\n:::tip Your answer must contain\n- $E=-dV/dx$ with centimetres changed to metres\n- zero field for the flat part\n- signs or directions of the fields\n- the direction of the force on a negative charge\n:::\n\n**Marks are lost for:** reading $E$ as large where $V$ is large; forgetting the minus sign; leaving $x$ in cm.",
+    "scheme": [
+      {
+        "step": "$E=-dV/dx$: $+1000$ V m⁻¹, $0$, $-3000$ V m⁻¹",
+        "marks": 1.5
+      },
+      {
+        "step": "Strongest between 6 and 8 cm (steepest slope)",
+        "marks": 0.5
+      },
+      {
+        "step": "$F=4.8\\times10^{-16}$ N, towards $+x$",
+        "marks": 1
+      }
+    ],
+    "hint": "The field is minus the slope. Find the slope of each straight piece, in volts per metre.",
+    "topic": "Field from potential"
+  },
+  {
+    "id": "phy-02-q26",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Charges $+4\\,\\mu$C and $-1\\,\\mu$C are placed at $x=-6$ cm and $x=+6$ cm. (a) Find the electrostatic energy of the pair. (b) How much work is needed to take them infinitely far apart? (c) The pair is now placed in an external field whose potential is $V=B/r$, with $B=3\\times10^5$ V m and $r$ measured from the origin. Find the total energy.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $q_1=+4\\,\\mu$C, $q_2=-1\\,\\mu$C, $r_{12}=0.12$ m, each at $r=0.06$ m from the origin<br>\n**To find:** energy of the pair, work to separate, total energy in the field\n\n**(a)**\n\n$$U=\\frac{kq_1q_2}{r_{12}}$$\n\n$$U=\\frac{9\\times10^9\\times4\\times10^{-6}\\times(-10^{-6})}{0.12}$$\n\n$$\\boxed{U=-0.3\\ \\text{J}}$$\n\n**(b)** At infinite separation $U=0$, so\n\n$$W=0-(-0.3)=\\boxed{+0.3\\ \\text{J}}$$\n\n**(c)** The external potential at each charge is\n\n$$V=\\frac{3\\times10^5}{0.06}=5\\times10^6\\ \\text{V}$$\n\n<u>Each charge has energy $qV$ in the outside field, and the pair keeps its own energy</u>:\n\n$$U_\\text{total}=q_1V+q_2V+U$$\n\n$$U_\\text{total}=20-5-0.3$$\n\n$$\\boxed{U_\\text{total}=14.7\\ \\text{J}}$$\n\n<mark>Three terms: two with the outside field, one for the pair.</mark>\n\n:::tip Your answer must contain\n- the sign of $q_2$ kept throughout\n- $W=U_\\text{final}-U_\\text{initial}$\n- all three terms in (c)\n:::\n\n**Marks are lost for:** using 6 cm as the separation; leaving out the pair term in (c); giving $W=-0.3$ J.",
+    "scheme": [
+      {
+        "step": "(a) $U=\\dfrac{kq_1q_2}{r_{12}}=-0.3$ J",
+        "marks": 1
+      },
+      {
+        "step": "(b) $W=0-U=+0.3$ J",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) $V=5\\times10^6$ V at each charge",
+        "marks": 0.5
+      },
+      {
+        "step": "$U_\\text{total}=20-5-0.3=14.7$ J",
+        "marks": 1
+      }
+    ],
+    "hint": "For (c), each charge has energy qV in the outside field. Then add the energy of the pair itself.",
+    "topic": "Energy in an external field"
+  },
+  {
+    "id": "phy-02-q27",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The plates of an air capacitor have an area of $4\\times10^{-3}$ m² each and are 2 mm apart. (a) Find its capacitance and the charge on it at 100 V. (b) A mica sheet ($K=6$) 2 mm thick is slid in while the supply stays connected. Find the new charge. (c) Suppose the supply is removed first and the sheet slid in afterwards. Find the new voltage. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻²)",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $A=4\\times10^{-3}$ m², $d=2\\times10^{-3}$ m, $V=100$ V, $K=6$<br>\n**To find:** $C_0$, $Q_0$; $Q$ with the supply on; $V$ with the supply off\n\n**(a)**\n\n$$C_0=\\frac{\\varepsilon_0A}{d}=\\frac{8.85\\times10^{-12}\\times4\\times10^{-3}}{2\\times10^{-3}}$$\n\n$$\\boxed{C_0=17.7\\ \\text{pF}}$$\n\n$$Q_0=C_0V=\\boxed{1.77\\times10^{-9}\\ \\text{C}}$$\n\nThe mica fills the gap, so in both cases $C=KC_0=6\\times17.7=106.2$ pF.\n\n**(b)** Supply connected: <u>the voltage stays 100 V</u>.\n\n$$Q=KQ_0=\\boxed{1.06\\times10^{-8}\\ \\text{C}}$$\n\nThe supply sends in the extra charge.\n\n**(c)** Supply removed: <u>the charge stays the same</u>, as it has nowhere to go.\n\n$$V'=\\frac{Q_0}{KC_0}=\\frac{100}{6}$$\n\n$$\\boxed{V'=16.7\\ \\text{V}}$$\n\n<mark>Decide first what is held fixed: V with the supply on, Q with it off.</mark>\n\n:::tip Your answer must contain\n- $C_0=\\varepsilon_0A/d$ with SI units\n- \"V is constant\" for (b) and \"Q is constant\" for (c)\n- the three results with units\n:::\n\n**Marks are lost for:** 2 mm not changed to metres; making both $Q$ and $V$ change in one case.",
+    "scheme": [
+      {
+        "step": "(a) $C_0=17.7$ pF, $Q_0=1.77\\times10^{-9}$ C",
+        "marks": 1
+      },
+      {
+        "step": "(b) $V$ fixed: $Q=KQ_0=1.06\\times10^{-8}$ C",
+        "marks": 1
+      },
+      {
+        "step": "(c) $Q$ fixed: $V'=V/K=16.7$ V",
+        "marks": 1
+      }
+    ],
+    "hint": "With the supply on, which quantity cannot change? With it removed, which one cannot?",
+    "topic": "Dielectrics"
+  },
+  {
+    "id": "phy-02-q28",
+    "chapter": "ch-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Why must the electric field at the surface of a charged conductor be normal to the surface? Use Gauss's law to show that its size just outside is $\\sigma/\\varepsilon_0$. [3]<br>(b) Air breaks down in a field of $3\\times10^6$ V m⁻¹. Find the largest charge that a metal sphere of radius 10 cm can hold in air, and its potential then. [2]",
+    "model_answer": "*How much to write: about 14 lines with one labelled figure · 9 minutes*\n\n**(a) Direction.** Suppose the field had a <u>component along the surface</u>. Free electrons there would feel a force and move. But the charges are at rest, so there is no such component: <mark>$\\vec E$ is normal to the surface.</mark>\n\n**Size.** Take a tiny <u>pillbox</u> of face area $\\delta S$, half inside the metal and half outside.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 192\" role=\"img\" aria-label=\"Charged conductor with a cavity: field normal to the surface, charge crowded at the sharp end\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60,95C60,40 130,28 185,48C225,62 255,78 292,95C255,112 225,130 185,146C130,164 60,150 60,95Z\" class=\"uf\" fill-opacity=\"0.12\"/><path d=\"M60,95C60,40 130,28 185,48C225,62 255,78 292,95C255,112 225,130 185,146C130,164 60,150 60,95Z\" class=\"u\" stroke-width=\"2.2\"/><ellipse cx=\"130\" cy=\"97\" rx=\"46\" ry=\"29\" stroke-dasharray=\"4 3\"/><path d=\"M60,95L30,95\" /><path d=\"M30.0,95.0L35.5,97.4L35.5,92.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78,56L57.1919,37.2643\" /><path d=\"M57.2,37.3L59.6,42.7L62.9,39.1Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78,136L56.5508,153.998\" /><path d=\"M56.6,154.0L62.3,152.4L59.2,148.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M127,38L125.639,12.0356\" /><path d=\"M125.6,12.0L123.5,17.6L128.4,17.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M127,155L125.639,180.964\" /><path d=\"M125.6,181.0L128.4,175.6L123.5,175.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M292,95L328,95\" /><path d=\"M328.0,95.0L322.5,92.6L322.5,97.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M272,85L287.962,54.9798\" /><path d=\"M288.0,55.0L283.2,58.7L287.6,61.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M272,105L287.962,135.02\" /><path d=\"M288.0,135.0L287.6,129.0L283.2,131.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M69,84H75M72,81V87\" stroke-width=\"1.3\"/><path d=\"M73,112H79M76,109V115\" stroke-width=\"1.3\"/><path d=\"M95,56H101M98,53V59\" stroke-width=\"1.3\"/><path d=\"M97,140H103M100,137V143\" stroke-width=\"1.3\"/><path d=\"M147,51H153M150,48V54\" stroke-width=\"1.3\"/><path d=\"M149,150H155M152,147V153\" stroke-width=\"1.3\"/><path d=\"M197,68H203M200,65V71\" stroke-width=\"1.3\"/><path d=\"M197,126H203M200,123V129\" stroke-width=\"1.3\"/><path d=\"M229,73H235M232,70V76\" stroke-width=\"1.3\"/><path d=\"M229,118H235M232,115V121\" stroke-width=\"1.3\"/><path d=\"M247,81H253M250,78V84\" stroke-width=\"1.3\"/><path d=\"M247,110H253M250,107V113\" stroke-width=\"1.3\"/><path d=\"M261,88H267M264,85V91\" stroke-width=\"1.3\"/><path d=\"M261,103H267M264,100V106\" stroke-width=\"1.3\"/><path d=\"M273,95H279M276,92V98\" stroke-width=\"1.3\"/><g transform=\"translate(188,49) rotate(20)\"><rect x=\"-13\" y=\"-11\" width=\"26\" height=\"22\" stroke=\"#E0B400\" stroke-width=\"2.2\"/></g><path d=\"M192,38L203,8\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M203.0,8.0L197.4,13.7L203.5,16.0Z\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><text x=\"130\" y=\"101\">E = 0</text><text x=\"196\" y=\"101\">E = 0</text><text x=\"215\" y=\"16\" text-anchor=\"start\">E = σ/ε₀</text><text x=\"222\" y=\"40\" text-anchor=\"start\" font-size=\"12\">pillbox</text></g></svg>\n<figcaption>The pillbox (gold) has one face in the metal and one just outside.</figcaption>\n</figure>\n\n- Inner face: $E=0$ inside the conductor, so no flux.\n- Curved side: $\\vec E$ is parallel to it, so no flux.\n- Outer face: $\\vec E$ is along the normal, so the flux is $E\\,\\delta S$.\n\nThe charge enclosed is $\\sigma\\,\\delta S$. By <u>Gauss's law</u>\n\n$$E\\,\\delta S=\\frac{\\sigma\\,\\delta S}{\\varepsilon_0}$$\n\n$$\\boxed{E=\\frac{\\sigma}{\\varepsilon_0}}$$\n\n**(b) Given:** $R=0.10$ m, $E_\\text{max}=3\\times10^6$ V m⁻¹<br>\n**To find:** largest $Q$, and $V$\n\nAt the surface $E=\\dfrac{kQ}{R^2}$, so\n\n$$Q=\\frac{E_\\text{max}R^2}{k}=\\frac{3\\times10^6\\times0.01}{9\\times10^9}$$\n\n$$\\boxed{Q=3.3\\times10^{-6}\\ \\text{C}}$$\n\n$$V=\\frac{kQ}{R}=E_\\text{max}R$$\n\n$$\\boxed{V=3\\times10^5\\ \\text{V}}$$\n\nWith any more charge, the air next to the sphere conducts and the charge leaks away.\n\n:::tip Your answer must contain\n- the argument that charges at rest feel no sideways force\n- the pillbox drawn, with the flux through each part\n- Gauss's law and the boxed result\n- $E=kQ/R^2$ and $V=ER$ with numbers and units\n:::\n\n**Marks are lost for:** taking flux through both faces (that gives $\\sigma/2\\varepsilon_0$, the result for a plane sheet); using the diameter for $R$.",
+    "scheme": [
+      {
+        "step": "Tangential component would move charges; at rest, so E is normal",
+        "marks": 1
+      },
+      {
+        "step": "Pillbox: no flux through the inner face or the side; outer face gives $E\\,\\delta S$",
+        "marks": 1
+      },
+      {
+        "step": "Gauss's law: $E=\\sigma/\\varepsilon_0$",
+        "marks": 1
+      },
+      {
+        "step": "$Q=E_\\text{max}R^2/k=3.3\\times10^{-6}$ C",
+        "marks": 1
+      },
+      {
+        "step": "$V=E_\\text{max}R=3\\times10^5$ V",
+        "marks": 1
+      }
+    ],
+    "hint": "(a) What would free electrons do if the field had a part along the surface? Then use a pillbox. (b) At the surface E = kQ/R² and V = ER.",
+    "topic": "Conductors"
+  },
+  {
+    "id": "phy-02-q29",
+    "chapter": "ch-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**The wall of a cell.** A living cell is wrapped in a thin fatty membrane with salty, conducting water on both sides. In one simple model the membrane is a parallel-plate capacitor 7 nm thick, with a dielectric constant of 8. At rest the inside of the cell is 70 mV *below* the outside. ($\\varepsilon_0=8.85\\times10^{-12}$ C² N⁻¹ m⁻², $e=1.6\\times10^{-19}$ C)",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The electric field in the membrane is about",
+        "marks": 1,
+        "options": [
+          "$10^5$ V m⁻¹, inwards",
+          "$10^7$ V m⁻¹, outwards",
+          "$10^5$ V m⁻¹, outwards",
+          "$10^7$ V m⁻¹, inwards"
+        ],
+        "answer": "D",
+        "model_answer": "**(D)** $E=V/d=0.07/(7\\times10^{-9})=10^7$ V m⁻¹, from high (outside) to low (inside) potential."
+      },
+      {
+        "id": "ii",
+        "stem": "The capacitance of 1 cm² of the membrane is about",
+        "marks": 1,
+        "options": [
+          "1 nF",
+          "1 µF",
+          "0.1 mF",
+          "1 pF"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** $C=K\\varepsilon_0A/d\\approx1.0\\times10^{-6}$ F."
+      },
+      {
+        "id": "iii",
+        "stem": "The charge on each side of this 1 cm² is about",
+        "marks": 1,
+        "options": [
+          "70 nC",
+          "70 µC",
+          "14 nC",
+          "0.7 nC"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** $Q=CV=10^{-6}\\times0.07=7\\times10^{-8}$ C."
+      },
+      {
+        "id": "iv",
+        "stem": "A sodium ion (charge $+e$) passes from outside to inside. Its electrical potential energy",
+        "marks": 1,
+        "options": [
+          "rises by 0.07 eV",
+          "stays the same",
+          "falls by 0.07 eV",
+          "falls by 70 eV"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $\\Delta U=e\\times(-0.07\\text{ V})=-0.07$ eV."
+      }
+    ],
+    "model_answer": "*How much to write: 4 one-line answers, option letter and working · 5 minutes*\n\n**(i) (D) $10^7$ V m⁻¹, inwards.** $E=\\dfrac Vd=\\dfrac{0.07}{7\\times10^{-9}}$. The field points from <u>high to low potential</u>, so from outside to inside.\n\n**(ii) (B) 1 µF.** With $A=10^{-4}$ m²,\n\n$$C=\\frac{K\\varepsilon_0A}{d}$$\n\n$$C=\\frac{8\\times8.85\\times10^{-12}\\times10^{-4}}{7\\times10^{-9}}$$\n\n$$C\\approx1.0\\times10^{-6}\\ \\text{F}$$\n\n**(iii) (A) 70 nC.** $Q=CV=10^{-6}\\times0.07=7\\times10^{-8}$ C.\n\n**(iv) (C) falls by 0.07 eV.** $\\Delta U=q\\,\\Delta V=e\\times(-0.07\\ \\text{V})$. <mark>A positive charge loses potential energy when it moves to a lower potential.</mark>\n\n:::tip Your answer must contain\n- the option letter for each part\n- $E=V/d$ with the thickness in metres\n- the area changed from cm² to m²\n- the sign of the energy change\n:::\n\n**Marks are lost for:** the field drawn from low to high potential; 1 cm² taken as $10^{-2}$ m²; \"rises\" in (iv).",
+    "hint": "Treat the membrane as parallel plates: E = V/d, C = Kε₀A/d, Q = CV. Change nm and cm² to SI first.",
+    "topic": "Capacitance"
   }
 ]

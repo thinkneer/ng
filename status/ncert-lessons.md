@@ -209,6 +209,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-02 (first detailed pass of lane A):** the gaps were not in the formulas but in the *reasons*: why the zero is at infinity, why U = 0 at 90°, why ½ in ½QV, why sharp ends leak. Go through the book's proofs and Points to Ponder with "do we say why?".
+- Read the chapter's `likely.json` note first: the setter's twist (E from a V–x graph) had no section at all. It became a section, a figure, a card, a numerical and a 3-marker.
+- Put derivations that are not the core one on *Sheets*: a second `ng-derive` earlier in the file would push the slab derivation out of the paper set.
+- Compute equipotentials and field lines from the charges in a script (48 rays, root on each): true shapes in 20 lines of code, and the merged surface of two like charges comes out right.
+- Fill cells starting with "+ " print as bullets even in the first column: write "Plus, closer to +Q". A pin on a small slab hides the arrow it names: name the arrow in the caption instead.
 - **24 Dec 2026, Class 12 English listening, speaking and project:** follow one invented project through every page (question, dots, paragraph, report, viva). Each rule then has a case the student already knows. Label it as made up and assert its counts and word total in the script.
 - A skill needs a number too: people speak at about 130 words a minute and write 25, so *one word in five*. That single line explains why notes must be key words.
 - Listening practice without audio files: put the script in a closed `<details class="side-note">` for someone to read aloud, answers in an `ng-fill`. One answer should be worked out, one implied.

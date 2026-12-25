@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 physics ch-02 · 2026-12-25 01:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -280,7 +279,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 ## Class 12 (lane A): Science stream, detailed NCERT pass + recipe on every chapter
 Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 Mar), Biology (25 Mar) (English Core: its chapters are texts, so the pass is recipe + gaps, never the text). Status files: `status/class-12/<subject>.md`.
 - [x] physics ch-01
-- [ ] physics ch-02
+- [x] physics ch-02 (25 Dec 2026)
 - [ ] physics ch-03
 - [ ] physics ch-04
 - [ ] physics ch-05
@@ -340,6 +339,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
+- 25 Dec 2026: in Read at 390 px, an inline formula that meets the end of a line is sometimes put on a line of its own, with the comma or colon after it alone on the next line (Physics ch-02: *Taking U = 0 at θ = 90°:*, *V = Ed = Qd/Aε₀,*). `.math-wide` in `app/markdown.js` seems to be set for formulas that would fit on a fresh line.
 - 24 Dec 2026: the English Core subject page in *Book order* sorts by the number inside each unit, so units mix (Unseen passage, Notice, The Last Lesson, My Mother at Sixty-six…, all "1"). Sorting by unit first would keep each book together.
 - (15 Dec 2026, Hindi ch-01) **Ganga (Class 9 Hindi) PDFs read garbled in pdf.js**: the font's glyph-to-Unicode map puts ि and matras in the wrong place ("जदन" for दिन) and dialogue lines with the − dash are classed as equations. A reader fix (a Devanagari reorder pass for pre-base ि, and no *Equation* class for lines that are mostly Devanagari) would let every Ganga recipe map its sections.
 _(ideas a run had that need new app code; the Site chat picks them up)_
@@ -483,3 +483,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 19:29 UTC · Priority 3 · Class 12 chemistry practicals: project, record, viva bank and exam day · new ch-28 the investigatory project, ch-29 record, viva and exam day: 6 own drawings (4 with pins), 5 `ng-draw`, 1 `ng-derive`, 6 `ng-numerical`, 1 living graph (casein as water is added), 19 cards, 8 new dictionary words (+ a chemistry sense on investigatory project), 2 videos for all (Memorial University on casein, OLabs on amylase), 3 timeline events; X: not searched (lab pages); no recipe (the lab manual is not a textbook) · Chemistry practicals are done · next: maths internal assessment, the mathematics activities
 - 2026-12-24 21:40 UTC · Priority 3 · Class 12 maths internal assessment, the mathematics activities · new ch-14 relations and functions, ch-15 mirror graphs and logs, ch-16 limits, slopes and turning points, ch-17 best size and area by strips, ch-18 vectors, space and chance, ch-19 choosing ten, the file and the viva (22 activities of NCERT's manual): 24 own drawings (23 with pins), 23 `ng-draw`, 5 `ng-derive`, 18 `ng-numerical`, 3 living graphs, 49 cards, 11 new dictionary words, 3 timeline events, 4 videos for all; X: not searched (activity pages); no recipe (the lab manual is not a textbook) · next: english-core internal assessment, listening and speaking and the project
 - 2026-12-24 23:45 UTC · Class 12 · Priority 3: english-core internal assessment · 5 new chapters in a new unit (skills-listening, skills-speaking, project-plan, project-report, project-viva; no questions.json, like the practicals): three listening scripts with answers, a marked discussion, words to hear (`ng-say`), one sample project followed from question to viva with an 824-word report, 20 viva questions, 11 own figures, 40 cards, 18 new dictionary entries, timeline +3 (1917, 1918, 1936) · videos 4 for all (TED ×3, ETJ English) / 0 admin-only / 0 X cards · **Priority 3 done** · next: Class 12 lane A, physics ch-02 (detailed pass + recipe)
+- 2026-12-25 01:31 UTC · Class 12 · physics ch-02 Electrostatic Potential and Capacitance, detailed pass · NCERT map line under every section, three new sections (field from a V–x graph, charges and dipoles in an external field, a dielectric inside the capacitor), 7 new figures with pins, `ng-steps` on a slab becoming polarised, 7 new quick checks, `sheets.md` (3 derivations + *Where did half the energy go?*), questions 20 → 31, cards 11 → 14, 5 new dictionary words, 1 timeline event (Green 1828), recipe 9 → 12 sections; videos +1 for all (now 5), 0 admin-only, X: not searched again (none credible on 17 Dec); no layout map (298 blocks read back differently) · next: physics ch-03
