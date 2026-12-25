@@ -12,21 +12,25 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 
 ## Must-know lines and definitions
 
-- **Magnetic field lines:** closed loops; N to S outside, S to N inside.
+- **Magnetic field lines:** closed loops; N to S outside, S to N inside; never cross.
 - **Gauss's law for magnetism:** net magnetic flux through any closed surface is zero.
 - **Magnetic monopole:** isolated N or S pole; not found in nature.
 - **Bar magnet:** behaves like a solenoid carrying current; moment points S to N.
 - **Magnetisation M:** net magnetic moment per unit volume.
-- **Magnetic intensity H:** $H=B_0/\mu_0$; inside a solenoid $H=nI$.
+- **Magnetic intensity H:** $H=B_0/\mu_0$; inside a solenoid $H=nI$, whatever the core.
+- **Magnetising current:** extra current an empty solenoid needs for the same $B$; $I_M=\chi I$.
 - **Magnetic susceptibility:** $\chi=M/H$; dimensionless.
 - **Relative permeability:** $\mu_r=\mu/\mu_0=1+\chi$.
 - **Diamagnetic substance:** $\chi$ small negative; weakly repelled; e.g. Bi, Cu, Pb, water, N₂.
 - **Paramagnetic substance:** $\chi$ small positive; weakly attracted; e.g. Al, Na, Ca, O₂, CuCl₂.
 - **Ferromagnetic substance:** $\chi$ very large; strongly attracted; e.g. Fe, Co, Ni, Gd.
 - **Magnetic domain:** region in a ferromagnet where all atomic moments are aligned.
+- **Magnetic saturation:** all moments in line; $M$ can grow no more.
+- **Hard ferromagnet:** keeps its magnetism; alnico, lodestone; permanent magnets.
+- **Soft ferromagnet:** loses it with the field; soft iron; electromagnets.
 - **Curie temperature:** above it a ferromagnet becomes paramagnetic.
 - **Curie's law:** paramagnetic $\chi=C\mu_0/T$.
-- **Meissner effect:** superconductor expels the magnetic field; perfect diamagnet, $\chi=-1$.
+- **Meissner effect:** superconductor expels the magnetic field; perfect diamagnet, $\chi=-1$, $\mu_r=0$.
 
 ## Key formulas
 
@@ -52,6 +56,10 @@ Paramagnet: $\chi=\dfrac{C\mu_0}{T}$; ferromagnet above $T_c$: $\chi\propto\dfra
 For each: atomic moment (none / random permanent / aligned in domains) [1] → sign and size of $\chi$, $\mu_r$ and behaviour in a non-uniform field [1] → one example each and temperature effect [1]
 :::
 
+:::skeleton Num · Solenoid with a core (3 marks)
+$H=nI$ [1] → $B=\mu_r\mu_0H$ [1] → $M=(\mu_r-1)H$ [1]
+:::
+
 :::skeleton G · Sample in a uniform field (2 marks)
 Diamagnetic: lines bend away, fewer through the sample [1] → paramagnetic: lines bend in, more through the sample [1]
 :::
@@ -59,6 +67,10 @@ Diamagnetic: lines bend away, fewer through the sample [1] → paramagnetic: lin
 ## Quick 1-mark facts (MCQ, A–R)
 
 - **Cutting a bar magnet:** gives two complete magnets, each with N and S.
+- **Halving a magnet, either way:** each part has moment $m/2$.
+- **Work to reverse a magnet:** $2mB$, from along the field to against it.
+- **Axis against equator:** at the same distance, $B_\text{axis}=2B_\text{equator}$.
+- **Sure test of a magnet:** repulsion; plain iron is only ever attracted.
 - **Dia liquid in a U-tube in a field:** level falls in the arm in the field.
 - **Dia rod between poles:** sets perpendicular to the field.
 - **Para rod between poles:** sets along the field.
@@ -80,6 +92,14 @@ $\vec m$ points from S to N inside the magnet.
 
 :::tip Out of syllabus
 Earth's magnetism and hysteresis are not in boards; don't spend time on them.
+:::
+
+:::tip Zero net force
+Only in a uniform field. In a non-uniform field a magnet is also pulled: that is how a nail is attracted.
+:::
+
+:::tip Zero flux
+The net flux through a closed surface is zero, not the field $\vec B$ on it.
 :::
 
 :::tip Dipole torque angle

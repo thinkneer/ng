@@ -9652,34 +9652,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit III+IV: 17 marks together (CBSE 2026–27); Ch 5 is usually 2–4 of them (estimate)",
-                      "summary": "Bar magnet as an equivalent solenoid · field lines · dipole in a field · magnetisation, H, susceptibility · dia-, para- and ferromagnetism",
-                      "questions": 13,
+                      "summary": "Bar magnet as an equivalent solenoid · field lines · torque and energy · axis and equator · Gauss's law for magnetism · magnetisation, H, susceptibility · iron cores · dia-, para- and ferromagnetism · domains · hard and soft magnets",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 2,
-                        "case": 1,
-                        "vsa2": 4,
-                        "sa3": 3
+                        "mcq": 7,
+                        "ar": 4,
+                        "case": 2,
+                        "vsa2": 8,
+                        "sa3": 9,
+                        "la5": 1
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 2,
-                        "video": 3,
-                        "explain": 2,
-                        "fill": 2,
-                        "numerical": 2,
+                        "figure": 12,
+                        "draw": 2,
+                        "explain": 5,
+                        "fill": 7,
+                        "numerical": 3,
+                        "video": 4,
+                        "derive": 1,
                         "mnemonic": 2,
-                        "graph": 1,
-                        "steps": 1,
-                        "draw": 1
+                        "graph": 2,
+                        "steps": 1
                       },
-                      "words": 2059,
-                      "read_minutes": 7,
+                      "words": 3893,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 3,
                       "book": {
                         "file": "leph105",
@@ -9708,16 +9715,56 @@
                             "notes": "A magnet in a uniform field"
                           },
                           {
+                            "at": "Example 5.1",
+                            "notes": "When the field is not uniform"
+                          },
+                          {
+                            "at": "5.2.4 The electrostatic analog",
+                            "notes": "The field of a short magnet"
+                          },
+                          {
+                            "at": "Example 5.2",
+                            "notes": "Two needles side by side"
+                          },
+                          {
+                            "at": "5.3 MAGNETISM AND GAUSS",
+                            "notes": "Gauss's law for magnetism"
+                          },
+                          {
+                            "at": "Example 5.3",
+                            "notes": "Right or wrong field lines"
+                          },
+                          {
                             "at": "5.4 MAGNETISATION AND MAGNETIC",
                             "notes": "Magnetisation, H and susceptibility"
                           },
                           {
+                            "at": "Example 5.5",
+                            "notes": "A core inside a solenoid"
+                          },
+                          {
                             "at": "5.5 MAGNETIC PROPERTIES OF",
                             "notes": "Diamagnetism, paramagnetism and ferromagnetism"
+                          },
+                          {
+                            "at": "5.5.1 Diamagnetism",
+                            "notes": "Diamagnets: pushed out of the field"
+                          },
+                          {
+                            "at": "5.5.2 Paramagnetism",
+                            "notes": "Paramagnets: order against heat"
+                          },
+                          {
+                            "at": "5.5.3 Ferromagnetism",
+                            "notes": "Ferromagnets: domains"
+                          },
+                          {
+                            "at": "We may wonder as to",
+                            "notes": "Hard and soft magnets"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 14,
                       "mnemonics": 3
                     }
                   ]
