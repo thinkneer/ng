@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 physics ch-07 · 2026-12-25 11:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -285,7 +284,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] physics ch-04 · 25 Dec 2026
 - [x] physics ch-05 · 25 Dec 2026
 - [x] physics ch-06 · 25 Dec 2026
-- [ ] physics ch-07
+- [x] physics ch-07 · 25 Dec 2026
 - [ ] physics ch-08
 - [ ] physics ch-09 (collector's pilot is live: recipe + gaps only)
 - [ ] physics ch-10
@@ -490,3 +489,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-25 05:32 UTC · Class 12 · physics ch-04 Moving Charges and Magnetism, detailed pass · 9 → 15 sections with NCERT map lines, 11 new pinned figures, thick-wire graph, first Sheets page (torque, parallel currents, *One wire, which coil turns hardest?*), questions 14 → 31, deck 15, 6 videos for all (+3) + 1 admin-only, 4 new dictionary words, recipe 15/15 (no layout map); no timeline event added (ch-04 has three, d'Arsonval is under ch-17); X: not searched again · next: physics ch-05
 - 2026-12-25 07:33 UTC · Class 12 · physics ch-05 Magnetism and Matter, detailed pass · 5 → 15 sections with NCERT map lines, 10 new pinned figures, saturation graph, first Sheets page (*Can a magnet float a drop of water?*), questions 13 → 31, deck 9 → 14, 4 videos (+1), 4 new dictionary words, 3 timeline events, recipe 15/15 (no layout map); X: not searched · next: physics ch-06
 - 2026-12-25 09:32 UTC · Class 12 · physics ch-06 Electromagnetic Induction, detailed pass · 6 → 16 sections with NCERT map lines, 12 new pinned figures, 2 living graphs, first Sheets page (turning rod, coaxial solenoids both ways, energy, *The rod that never quite stops*), questions 15 → 31, deck 10 → 15, 6 videos (+2), 4 new dictionary words, 1 timeline event, recipe 15/15 (no layout map); X: not searched · next: physics ch-07
+- 2026-12-25 12:05 UTC · Class 12 · physics ch-07 Alternating Current, detailed pass · 7 → 17 sections with NCERT map lines, 11 new pinned figures and a redrawn generator (slip rings and brushes), 2 living graphs (power against phase, line loss), first Sheets page (pure inductor, VI cos φ, *Run a 110 V lamp on 220 V without wasting a watt*), questions 14 → 33, deck 13 → 15, 7 videos (+2), 1 new dictionary word, 2 timeline events, recipe 15/15 (no layout map); X: not searched · next: physics ch-08
