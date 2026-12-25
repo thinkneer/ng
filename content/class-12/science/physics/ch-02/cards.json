@@ -116,5 +116,42 @@
     "back": "\"Jude raho to V wahi, tod do to Q wahi\": connected keeps V fixed (C, Q, U × K); removed keeps Q fixed (V, E, U ÷ K).",
     "svg": "ref: notes#ch02-slab",
     "stars": 3
+  },
+  {
+    "id": "ch02-equipotential-pairs",
+    "kind": "figure",
+    "title": "Equipotentials of a dipole and of like charges",
+    "svg": "ref: notes#ch02-equipotential-pairs",
+    "back": "Dipole: the middle plane is V = 0. Like charges: separate near, one shared surface far away.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch02-v-x-graph",
+    "kind": "figure",
+    "title": "Field from a V–x graph",
+    "svg": "ref: notes#ch02-v-x-graph",
+    "back": "E = −slope. Rising V: E is negative. Flat V: E = 0. Falling V: E is positive.",
+    "stars": 2,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "external-field-energy",
+    "kind": "formula",
+    "title": "Two charges in an external field",
+    "tex": "\\begin{gathered}U=q_1V_1+q_2V_2\\\\+\\dfrac{kq_1q_2}{r_{12}}\\end{gathered}",
+    "legend": [
+      "V₁, V₂ = external potentials",
+      "r₁₂ = gap between the charges"
+    ],
+    "back": "Each charge with the outside field, then the pair with each other.",
+    "stars": 2,
+    "tags": [
+      "formula"
+    ]
   }
 ]

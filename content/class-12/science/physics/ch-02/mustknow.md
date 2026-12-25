@@ -18,12 +18,16 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Equipotential surface:** surface on which every point has the same potential.
 - **Field and equipotentials:** field is always perpendicular to equipotential surfaces.
 - **Electrostatic shielding:** field inside a cavity of a conductor is zero.
+- **Zero of potential:** our choice, usually infinity; only differences can be measured.
+- **Direction of the field:** from high to low potential, where it falls fastest.
+- **One electron volt:** energy an electron gains through 1 V, $1.6\times10^{-19}$ J.
 - **Inside a conductor:** $E=0$, $V$ constant, no net charge.
 - **Excess charge on a conductor:** resides on the outer surface, densest at sharp points.
 - **Polar molecule:** has a permanent dipole moment, e.g. H₂O, HCl.
 - **Non-polar molecule:** centres of + and − charge coincide, e.g. O₂, H₂.
 - **Dielectric polarisation:** dipole moment per unit volume of a dielectric.
 - **Dielectric constant:** $K=\varepsilon/\varepsilon_0$; factor by which a dielectric reduces the field.
+- **Dielectric strength:** largest field an insulator bears; $3\times10^6$ V m⁻¹ for air.
 - **Capacitance of a capacitor:** ratio of charge on a plate to the potential difference, $C=Q/V$.
 - **SI unit of capacitance:** capacitance that stores 1 C per volt.
 
@@ -47,6 +51,14 @@ $U=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1q_2}{r}$; sum over every pair for a sys
 
 :::formula Dipole energy in a uniform field
 $U=-\vec p\cdot\vec E=-pE\cos\theta$; work to turn $\theta_1\to\theta_2$: $pE(\cos\theta_1-\cos\theta_2)$.
+:::
+
+:::formula Two charges in an external field
+$U=q_1V_1+q_2V_2+\dfrac{kq_1q_2}{r_{12}}$; $V_1,V_2$ are the outside potentials only.
+:::
+
+:::formula Field just outside a conductor
+$E=\dfrac{\sigma}{\varepsilon_0}$, normal to the surface.
 :::
 
 :::formula Parallel-plate capacitor
@@ -89,12 +101,16 @@ Reduce parallel groups → reduce series → $C_\text{eq}$ [1] → $Q=C_\text{eq
 - **Equipotentials of a point charge:** concentric spheres, farther apart outward.
 - **Two equipotentials:** never intersect.
 - **Equatorial line of a dipole:** $V=0$ but $E\neq0$.
+- **Flat part of a V–x graph:** $E=0$ there, even if $V$ is large.
+- **Midpoint of two equal charges:** $E=0$ but $V\neq0$.
+- **Potential across a charged surface:** continuous, though the field jumps.
+- **Two spheres joined by a wire:** same $V$; the smaller has the stronger field.
 - **Electrostatic force:** conservative, so work round a closed path is zero.
 - **Dielectric in, battery connected:** $C$, $Q$, $U$ × K; $E$ unchanged.
 - **Dielectric in, battery removed:** $C$ × K; $V$, $E$, $U$ ÷ K.
 - **n identical capacitors:** series $C/n$, parallel $nC$; ratio $n^2$.
 - **Capacitor in a DC circuit (steady state):** no current flows through it.
-- **Metal slab filling the gap:** capacitance becomes infinite (plates shorted).
+- **Metal slab filling the gap:** it touches both plates, so they are shorted.
 
 ## Mark-losing traps
 
@@ -108,6 +124,14 @@ Three charges have 3 pairs, four charges have 6; include every pair once.
 
 :::tip Series capacitors share charge
 In series the charge is the same on each, not the voltage; split $V$ in inverse ratio of $C$.
+:::
+
+:::tip Sign of the slope
+On a V–x graph $E$ is *minus* the slope: where $V$ rises with $x$, $E$ points towards $-x$.
+:::
+
+:::tip Two zero-potential points
+Unlike, unequal charges have two on the line: one between them, one beyond the smaller charge.
 :::
 
 :::tip Units in capacitance

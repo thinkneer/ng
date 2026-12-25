@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "classes": [
     {
       "id": "9",
@@ -9279,36 +9279,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit I+II: 16 marks together (CBSE 2026–27); Ch 2 is usually 5–7 of them (estimate)",
-                      "summary": "Potential and potential energy · dipole potential · equipotentials · conductors · dielectrics · capacitors, combinations and energy",
-                      "questions": 20,
+                      "summary": "Potential and potential energy · dipole potential · equipotentials · field from a V–x graph · external field · conductors · dielectrics · capacitors, slabs, combinations and energy",
+                      "questions": 31,
                       "question_types": {
-                        "mcq": 5,
-                        "ar": 2,
-                        "case": 1,
-                        "vsa2": 3,
-                        "sa3": 7,
-                        "la5": 2
+                        "mcq": 8,
+                        "ar": 3,
+                        "case": 2,
+                        "vsa2": 5,
+                        "sa3": 10,
+                        "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
+                        "figure": 11,
                         "graph": 3,
-                        "numerical": 7,
-                        "figure": 4,
-                        "draw": 2,
-                        "video": 4,
-                        "explain": 1,
+                        "numerical": 10,
+                        "fill": 3,
+                        "draw": 3,
+                        "video": 5,
+                        "explain": 3,
                         "compare": 1,
+                        "steps": 1,
                         "derive": 1,
-                        "mnemonic": 2,
-                        "fill": 1
+                        "mnemonic": 2
                       },
-                      "words": 3050,
-                      "read_minutes": 10,
+                      "words": 4658,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 3,
+                        "problems": 1
+                      },
                       "likely": 5,
                       "book": {
                         "file": "leph102",
@@ -9330,15 +9336,23 @@
                           },
                           {
                             "at": "2.4 POTENTIAL DUE TO",
-                            "notes": "Potential of a dipole, and the link between E and V"
+                            "notes": "Potential of a dipole"
                           },
                           {
                             "at": "2.6 EQUIPOTENTIAL SURFACES",
                             "notes": "Equipotential surfaces"
                           },
                           {
+                            "at": "2.6.1 Relation between field",
+                            "notes": "Reading the field from the potential"
+                          },
+                          {
                             "at": "2.7 POTENTIAL ENERGY OF",
                             "notes": "Potential energy of a system of charges"
+                          },
+                          {
+                            "at": "2.8 POTENTIAL ENERGY IN",
+                            "notes": "Charges and dipoles in an external field"
                           },
                           {
                             "at": "2.9 ELECTROSTATICS OF CONDUCTORS",
@@ -9353,6 +9367,10 @@
                             "notes": "Capacitors and capacitance"
                           },
                           {
+                            "at": "2.13 EFFECT OF DIELECTRIC",
+                            "notes": "A dielectric inside the capacitor"
+                          },
+                          {
                             "at": "2.14 COMBINATION OF CAPACITORS",
                             "notes": "Combining capacitors"
                           },
@@ -9362,7 +9380,7 @@
                           }
                         ]
                       },
-                      "cards": 11,
+                      "cards": 14,
                       "mnemonics": 3
                     }
                   ]
