@@ -225,6 +225,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-11:** two questions asked separately, *how many?* and *how energetic?*, sort every intensity and frequency question. Look for the pair of questions a chapter keeps mixing up.
+- Draw an abstract quantity as something to climb: the stopping potential as a hill, the work function as the wall of a well. Definitions then follow from the picture.
+- An exercise with no section in the book (X-ray limit) fits best as the chapter's idea run backwards.
+- Turn "the wave theory predicts a delay" into a sum (three hours against a nanosecond): the number convinces where the sentence does not.
+- YouTube search limited to youtube.com gives ids at once; oEmbed three or four at a time or it refuses.
+- Inline maths inside a bracket or starting with "=" can drop to its own line in the reader: use plain text or reword.
 - **25 Dec 2026, Class 12 Physics ch-10:** a chapter of two patterns holds together on one question, *do the waves arrive in step?* Wavefronts, lenses, fringes and the slit all answer it.
 - Draw the case where a construction **fails** (no tangent from inside a circle): it explains total internal reflection better than the formula.
 - Look for the small table inside a formula: cos² at 0, λ/6, λ/4, λ/3, λ/2 gives 4, 3, 2, 1, 0. One picture and one line cover a favourite question type.
