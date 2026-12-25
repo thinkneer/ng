@@ -303,14 +303,88 @@
         "marks": 1
       },
       {
-        "step": "(b)(i) $n_2=2$: $lambda=\boxed{1.22\times10^{-7}\text{ m}}$",
+        "step": "(b)(i) $n_2=2$: $\\lambda=\\boxed{1.22\\times10^{-7}\\text{ m}}$",
         "marks": 1
       },
       {
-        "step": "(b)(ii) $n_2\toinfty$: $lambda=\boxed{9.12\times10^{-8}\text{ m}}$",
+        "step": "(b)(ii) $n_2\\to\\infty$: $\\lambda=\\boxed{9.12\\times10^{-8}\\text{ m}}$",
         "marks": 1
       }
     ],
     "topic": "Hydrogen spectrum: Lyman series"
+  },
+  {
+    "id": "phy-12-q10",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "State Bohr's postulates for the hydrogen atom. Use them to derive the speed and the radius of the electron in the $n$th orbit, and show that its period of revolution varies as $n^3$.",
+    "hint": "Two equations hold in every orbit: one for the force, one for the angular momentum. Dividing one by the other removes r.",
+    "model_answer": "*How much to write: 3 one-line postulates and about 9 lines of working · 6 minutes*\n\n**Bohr's postulates**\n\n1. An electron can revolve in certain <u>stable orbits without radiating</u> energy.\n2. Only those orbits are allowed in which the <u>angular momentum</u> is a whole-number multiple of $h/2\\pi$.\n3. A photon is emitted when the electron jumps to a lower orbit: $h\\nu=E_i-E_f$.\n\n**Speed.** The Coulomb force supplies the centripetal force:\n\n$$\\frac{mv^2}{r}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{e^2}{r^2}$$\n\n$$mv^2r=\\frac{e^2}{4\\pi\\varepsilon_0}\\quad\\text{…(1)}$$\n\nSecond postulate:\n\n$$mvr=\\frac{nh}{2\\pi}\\quad\\text{…(2)}$$\n\nDivide (1) by (2):\n\n$$\\boxed{v_n=\\frac{e^2}{2\\varepsilon_0nh}}$$\n\n**Radius.** Put $v_n$ in (2):\n\n$$r_n=\\frac{nh}{2\\pi mv_n}$$\n\n$$\\boxed{r_n=\\frac{n^2h^2\\varepsilon_0}{\\pi me^2}}$$\n\n**Period.** One turn is $2\\pi r_n$ long:\n\n$$T_n=\\frac{2\\pi r_n}{v_n}$$\n\n<mark>Since r ∝ n² and v ∝ 1/n,</mark>\n\n$$T_n\\propto\\frac{n^2}{1/n}$$\n\n$$\\boxed{T_n\\propto n^3}$$\n\nIn full:\n\n$$T_n=\\frac{4\\varepsilon_0^2h^3}{me^4}\\,n^3$$\n\n:::tip Your answer must contain\n- all three postulates, the second with $nh/2\\pi$\n- the force equation and the angular momentum equation, both written\n- $v_n\\propto1/n$ and $r_n\\propto n^2$\n- $T=2\\pi r/v$ before the final step\n:::\n\n**Marks are lost for:** leaving out the third postulate; writing $mvr=nh$ without $2\\pi$; stating $T\\propto n^3$ without using $r_n$ and $v_n$; $4\\pi\\varepsilon_0$ dropped halfway.",
+    "scheme": [
+      {
+        "step": "The three postulates: stable orbits, $mvr=nh/2\\pi$, $h\\nu=E_i-E_f$.",
+        "marks": 1
+      },
+      {
+        "step": "Force equation with $mvr=\\dfrac{nh}{2\\pi}$ gives $v_n=\\dfrac{e^2}{2\\varepsilon_0nh}$ (½) and $r_n=\\dfrac{n^2h^2\\varepsilon_0}{\\pi me^2}$ (½).",
+        "marks": 1
+      },
+      {
+        "step": "$T=\\dfrac{2\\pi r}{v}$ (½), so $T\\propto n^3$ (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "Bohr model"
+  },
+  {
+    "id": "phy-12-q11",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A beam of electrons of energy 12.5 eV passes through hydrogen gas whose atoms are in the ground state. (i) Which spectral lines can the gas emit? Name the series of each. (ii) Find the shortest wavelength emitted. ($R=1.097\\times10^7$ m⁻¹)",
+    "hint": "Find how much energy the atom needs to reach n = 2, 3 and 4 from the ground state, and see which is the highest it can reach with 12.5 eV.",
+    "model_answer": "*How much to write: a small level diagram and about 6 lines · 4 minutes*\n\n**Given:** energy available $=12.5$ eV, $E_n=-\\dfrac{13.6}{n^2}$ eV<br>\n**To find:** the lines emitted; the shortest $\\lambda$\n\n**(i)** Energy needed from the ground state:\n\n- to $n=2$: $13.6-3.40=10.2$ eV\n- to $n=3$: $13.6-1.51=12.09$ eV\n- to $n=4$: $13.6-0.85=12.75$ eV, more than 12.5 eV\n\n<mark>So the atoms can be raised up to n = 3, and no higher.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 190\" role=\"img\" aria-label=\"Hydrogen energy levels: atoms raised to n = 3 fall by 3 to 1, 3 to 2 and 2 to 1\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M66,176H262\"/><text x=\"58\" y=\"180\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">n = 1</text><text x=\"270\" y=\"180\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−13.6 eV</text><path d=\"M66,98H262\"/><text x=\"58\" y=\"102\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">n = 2</text><text x=\"270\" y=\"102\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−3.40 eV</text><path d=\"M66,62H262\"/><text x=\"58\" y=\"66\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">n = 3</text><text x=\"270\" y=\"66\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−1.51 eV</text><path d=\"M66,38H262\" stroke-dasharray=\"4 3\"/><text x=\"58\" y=\"42\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">n = 4</text><text x=\"270\" y=\"42\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−0.85 eV</text><path d=\"M100,62V175\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M100,176L97,170L103,170Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M150,98V175\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M150,176L147,170L153,170Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M210,62V97\" class=\"u\" stroke-width=\"1.8\"/><path d=\"M210,98L207,92L213,92Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"125\" y=\"140\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Lyman</text><text x=\"218\" y=\"85\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">Balmer</text><text x=\"164\" y=\"22\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">n = 4 is out of reach (needs 12.75 eV)</text></svg>\n<figcaption>Three possible jumps. The longest arrow (gold, 3 → 1) is the largest energy, so the shortest wavelength.</figcaption>\n</figure>\n\nComing back down, they emit <u>three lines</u>:\n\n- $3\\to1$ and $2\\to1$: **Lyman series**\n- $3\\to2$: **Balmer series**\n\n**(ii)** The shortest wavelength has the <u>largest energy jump</u>, $3\\to1$:\n\n$$\\frac1\\lambda=R\\left(\\frac1{1^2}-\\frac1{3^2}\\right)=\\frac{8R}{9}$$\n\n$$\\lambda=\\frac{9}{8\\times1.097\\times10^7}$$\n\n$$\\boxed{\\lambda=1.03\\times10^{-7}\\ \\text{m}\\approx103\\ \\text{nm}}$$\n\n:::tip Your answer must contain\n- the check that $n=4$ needs 12.75 eV\n- all three jumps, each with its series\n- the largest jump chosen for the shortest wavelength\n:::\n\n**Marks are lost for:** forgetting $2\\to1$, which follows $3\\to2$; choosing $3\\to2$ (656 nm), which is the longest of the three; saying nothing happens because 12.5 eV matches no level: an electron, unlike a photon, can give up only part of its energy.",
+    "scheme": [
+      {
+        "step": "(i) Atoms reach $n=3$ (12.09 eV) but not $n=4$ (12.75 eV) (½); lines $3\\to1$, $2\\to1$ Lyman and $3\\to2$ Balmer (½).",
+        "marks": 1
+      },
+      {
+        "step": "(ii) $\\dfrac1\\lambda=R\\left(1-\\dfrac19\\right)$ for $3\\to1$ (½); $\\lambda\\approx103$ nm (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "Hydrogen spectrum"
+  },
+  {
+    "id": "phy-12-q12",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) State two observations that Rutherford's model of the atom could not explain. [1]<br>(b) How did Bohr's postulates remove each difficulty? [1]<br>(c) The distance of closest approach of an alpha particle to a nucleus is $4.0\\times10^{-14}$ m in a head-on collision. What will it be if the speed of the alpha particle is halved? [1]",
+    "hint": "For (a), think of what an accelerated charge does. For (c), write the kinetic energy at the start equal to the potential energy at the turning point.",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**(a)** In Rutherford's model the electron moves in a circle, so it is <u>accelerated</u>, and an accelerated charge should radiate energy. Then:\n\n1. **Stability:** the electron should lose energy and <u>spiral into the nucleus</u>. Real atoms are stable.\n2. **Line spectrum:** its frequency should change smoothly, giving a <u>continuous spectrum</u>. Hydrogen gives sharp lines.\n\n**(b)** Bohr's answers:\n\n1. **Stability:** in certain allowed orbits, with $mvr=nh/2\\pi$, the electron <u>does not radiate</u>. The atom cannot shrink below $n=1$.\n2. **Line spectrum:** light comes out only when the electron <u>jumps between two fixed energies</u>:\n\n$$h\\nu=E_i-E_f$$\n\n<mark>Fixed energies give only fixed frequencies, so the spectrum is a set of lines.</mark>\n\n**(c) Given:** $r_0=4.0\\times10^{-14}$ m; the speed becomes $v/2$<br>\n**To find:** the new distance $r_0'$\n\n**Formula:** at closest approach all the kinetic energy has become potential energy:\n\n$$\\tfrac12mv^2=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{r_0}$$\n\n$$r_0\\propto\\frac1{v^2}$$\n\n**Solution:** when $v$ is halved, $v^2$ becomes one-fourth, so $r_0$ becomes <u>four times</u>:\n\n$$r_0'=4\\times4.0\\times10^{-14}$$\n\n$$\\boxed{r_0'=1.6\\times10^{-13}\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- two separate failures: stability and line spectrum\n- one Bohr postulate matched to each failure\n- $r_0\\propto1/v^2$ shown from energy conservation\n:::\n\n**Marks are lost for:** describing the gold-foil experiment instead of the failures; doubling the distance in (c), which is the answer when the kinetic energy is halved.",
+    "scheme": [
+      {
+        "step": "(a) Cannot explain the stability of the atom (½) or the line spectrum (½).",
+        "marks": 1
+      },
+      {
+        "step": "(b) Allowed orbits do not radiate (½); photon only in a jump, $h\\nu=E_i-E_f$ (½).",
+        "marks": 1
+      },
+      {
+        "step": "(c) $r_0\\propto\\dfrac1{v^2}$ (½); four times, $1.6\\times10^{-13}$ m (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "Rutherford and Bohr models"
   }
 ]

@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Write Einstein's photoelectric equation. From the graph of stopping potential against frequency, explain how to get Planck's constant and the work function. Why are the lines for two metals parallel?",
+      "ask": "Write Einstein's photoelectric equation. From the graph of stopping potential against frequency, explain how to get Planck's constant and the work function. Why are the lines for two metals parallel? The line for metal A starts at 5.0 × 10¹⁴ Hz and reaches 1.65 V at 9.0 × 10¹⁴ Hz: find h and the work function.",
       "marks": "3",
       "seen": [
         "2018",
@@ -12,7 +12,9 @@
         "2025",
         "2026"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "slope h/e is the same for every metal; h = 6.6 × 10⁻³⁴ J s, work function 3.3 × 10⁻¹⁹ J (about 2.06 eV)",
+      "practice": "phy-11-q10"
     },
     {
       "id": "lk-02",
@@ -24,7 +26,8 @@
         "2025",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "practice": "phy-11-q08"
     },
     {
       "id": "lk-03",
@@ -37,12 +40,13 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "1.63 eV; 1.63 V"
+      "answer": "1.63 eV; 1.63 V",
+      "practice": "phy-11-q11"
     },
     {
       "id": "lk-04",
-      "ask": "An electron is accelerated from rest through 100 V: find its de Broglie wavelength. Compare λ for a proton, a deuteron and an electron of equal speed.",
-      "marks": "1 or 2",
+      "ask": "An electron is accelerated from rest through 64 V: find its de Broglie wavelength. Arrange the wavelengths of a proton, a deuteron and an electron of equal speed in increasing order.",
+      "marks": "2",
       "seen": [
         "2019",
         "2020",
@@ -50,19 +54,22 @@
         "2025"
       ],
       "stars": 2,
-      "answer": "0.123 nm; the electron's is the longest"
+      "answer": "0.153 nm; deuteron < proton < electron",
+      "practice": "phy-11-q12"
     },
     {
       "id": "lk-05",
-      "ask": "What happens to the photocurrent and the stopping potential if (a) intensity is doubled, (b) frequency is raised?",
-      "marks": "1 or 4",
+      "ask": "From a graph of photocurrent against collector potential, find the greatest kinetic energy of the electrons and the work function. What happens to the saturation current and the stopping potential if (a) the intensity is doubled, (b) the frequency is raised with the same number of photons per second?",
+      "marks": "4",
       "seen": [
         "2023",
         "2025",
         "2026",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "(a) saturation current doubles, stopping potential unchanged; (b) saturation current unchanged, stopping potential rises",
+      "practice": "phy-11-q13"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "State Bohr's postulates. Derive the radius or the speed of the electron in the nth orbit, and show that its period varies as n³.",
-      "marks": "2 or 3",
+      "ask": "State Bohr's postulates. Derive the speed and the radius of the electron in the nth orbit of hydrogen, and show that its period varies as n³.",
+      "marks": "3",
       "seen": [
         "2019",
         "2020",
@@ -12,11 +12,12 @@
         "2025",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "phy-12-q10"
     },
     {
       "id": "lk-02",
-      "ask": "Electrons of energy 12.5 eV hit hydrogen in its ground state. Which lines can be emitted? Find the wavelength for n = 3 to n = 2.",
+      "ask": "Electrons of energy 12.5 eV pass through hydrogen in its ground state. Which lines can be emitted, and in which series? Find the shortest wavelength emitted.",
       "marks": "2",
       "seen": [
         "2017",
@@ -26,18 +27,20 @@
         "2024"
       ],
       "stars": 2,
-      "answer": "up to n = 3: two Lyman lines and one Balmer line; about 656 nm"
+      "answer": "up to n = 3: two Lyman lines and one Balmer line; about 103 nm (3 to 1)",
+      "practice": "phy-12-q11"
     },
     {
       "id": "lk-03",
-      "ask": "What did Rutherford's model fail to explain, and how did Bohr fix it? What happens to the distance of closest approach if the alpha particle's speed is halved?",
-      "marks": "2 or 3",
+      "ask": "What did Rutherford's model fail to explain, and how did Bohr fix it? What happens to the distance of closest approach (4.0 × 10⁻¹⁴ m) if the alpha particle's speed is halved?",
+      "marks": "3",
       "seen": [
         "2024",
         "2026"
       ],
       "stars": 1,
-      "answer": "it becomes four times"
+      "answer": "it becomes four times, 1.6 × 10⁻¹³ m",
+      "practice": "phy-12-q12"
     }
   ]
 }

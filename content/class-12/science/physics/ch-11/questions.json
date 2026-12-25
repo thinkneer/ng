@@ -254,5 +254,145 @@
       }
     ],
     "topic": "Photoelectric effect: stopping potential"
+  },
+  {
+    "id": "phy-11-q10",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Write Einstein's photoelectric equation. Explain how Planck's constant and the work function of a metal are found from its graph of stopping potential against frequency. [1½]<br>(b) Why are the lines for two metals A and B parallel? [½]<br>(c) The line for metal A meets the frequency axis at $5.0\\times10^{14}$ Hz and passes through $V_0=1.65$ V at $9.0\\times10^{14}$ Hz. Find Planck's constant and the work function of A. ($e=1.6\\times10^{-19}$ C) [1]",
+    "hint": "Write the equation with V₀ as the subject and compare it with y = mx + c. In (c) the slope needs two points, and one of them is on the frequency axis.",
+    "model_answer": "*How much to write: one equation, one graph and about 8 lines · 6 minutes*\n\n**(a)** Einstein's equation:\n\n$$K_\\text{max}=h\\nu-\\phi_0$$\n\nSince $K_\\text{max}=eV_0$,\n\n$$V_0=\\frac{h}{e}\\,\\nu-\\frac{\\phi_0}{e}$$\n\nThis is a <u>straight line</u> of $V_0$ against $\\nu$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 244\" role=\"img\" aria-label=\"Stopping potential against frequency for metals A and B: two parallel lines, A starting at a lower threshold frequency\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46,112H338\"/><path d=\"M338,112L333,109.5L333,114.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M46,236V14\"/><path d=\"M46,14L43.5,19L48.5,19Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M151,112L285.4,22.2\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M46,182.1L151,112\" class=\"u\" stroke-dasharray=\"4 3\"/><path d=\"M214,112L323.2,39.1\" stroke-width=\"2.2\"/><path d=\"M46,224.2L214,112\" stroke-dasharray=\"4 3\"/><path d=\"M235,112V55.9H46\" stroke=\"#E0B400\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"235\" cy=\"55.9\" r=\"3.2\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"40\" y=\"20\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V₀</text><text x=\"40\" y=\"60\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">1.65</text><text x=\"346\" y=\"128\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ν (10¹⁴ Hz)</text><text x=\"157\" y=\"128\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5.0</text><text x=\"235\" y=\"128\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">9.0</text><text x=\"281.4\" y=\"16.239999999999995\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"323.2\" y=\"32.06999999999999\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"40\" y=\"186.125\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">−φ₀/e</text></svg>\n<figcaption>V₀ in volts. The lines for A and B have the same slope h/e. Each starts at its own threshold frequency; carried back, it cuts the V₀-axis at −φ₀/e.</figcaption>\n</figure>\n\n- **Planck's constant:** slope $=\\dfrac{h}{e}$, so $h=e\\times$ <u>slope</u>\n- **Work function:** the line meets the ν-axis at the <u>threshold frequency</u> $\\nu_0$, so $\\phi_0=h\\nu_0$. (Or carry the line back to the $V_0$-axis, where the intercept is $-\\phi_0/e$.)\n\n**(b)** <mark>The slope h/e has only universal constants in it, so it is the same for every metal.</mark> Only the intercept depends on the metal.\n\n**(c) Given:** points $(5.0\\times10^{14}\\ \\text{Hz},\\,0)$ and $(9.0\\times10^{14}\\ \\text{Hz},\\,1.65\\ \\text{V})$<br>\n**To find:** $h$ and $\\phi_0$\n\n$$\\frac{h}{e}=\\frac{1.65-0}{(9.0-5.0)\\times10^{14}}$$\n\n$$h=\\frac{1.6\\times10^{-19}\\times1.65}{4.0\\times10^{14}}$$\n\n$$\\boxed{h=6.6\\times10^{-34}\\ \\text{J s}}$$\n\n$$\\phi_0=h\\nu_0=6.6\\times10^{-34}\\times5.0\\times10^{14}$$\n\n$$\\boxed{\\phi_0=3.3\\times10^{-19}\\ \\text{J}\\approx2.06\\ \\text{eV}}$$\n\n:::tip Your answer must contain\n- the equation rewritten with $V_0$ alone on the left\n- slope $=h/e$ and the ν-axis intercept $=\\nu_0$\n- \"universal constants\" as the reason in (b)\n- the factor $10^{14}$ read from the axis\n:::\n\n**Marks are lost for:** writing slope $=h$ (that is the graph of $K_\\text{max}$, not of $V_0$); using $1.65/9.0$ as the slope, though the line does not pass through the origin; leaving out the unit J s.",
+    "scheme": [
+      {
+        "step": "(a) $K_\\text{max}=h\\nu-\\phi_0$, written as $V_0=\\dfrac{h}{e}\\nu-\\dfrac{\\phi_0}{e}$.",
+        "marks": 0.5
+      },
+      {
+        "step": "Slope $=\\dfrac{h}{e}$ gives $h$ (½); intercept $\\nu_0$ gives $\\phi_0=h\\nu_0$, or $-\\phi_0/e$ on the $V_0$-axis (½).",
+        "marks": 1
+      },
+      {
+        "step": "(b) Slope $h/e$ is a universal constant, the same for all metals.",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) $h=6.6\\times10^{-34}$ J s (½); $\\phi_0=3.3\\times10^{-19}$ J ≈ 2.06 eV (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect: V₀–ν graph"
+  },
+  {
+    "id": "phy-11-q11",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Light of wavelength 300 nm falls on a metal of work function 2.5 eV. Find (i) the maximum kinetic energy of the photoelectrons and (ii) the stopping potential. Take $hc=1240$ eV nm.",
+    "hint": "Find the energy of one photon in eV first. Part of it is spent in leaving the metal.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\lambda=300$ nm, $\\phi_0=2.5$ eV, $hc=1240$ eV nm<br>\n**To find:** $K_\\text{max}$ and $V_0$\n\n**Formula:** <u>Einstein's photoelectric equation</u>\n\n$$K_\\text{max}=\\frac{hc}{\\lambda}-\\phi_0=eV_0$$\n\n**Solution:** energy of one photon\n\n$$E=\\frac{1240}{300}=4.13\\ \\text{eV}$$\n\n**(i)**\n\n$$K_\\text{max}=4.13-2.5$$\n\n$$\\boxed{K_\\text{max}=1.63\\ \\text{eV}}$$\n\n(that is $2.6\\times10^{-19}$ J)\n\n**(ii)** The stopping potential turns back the <u>fastest</u> electrons, so $eV_0=1.63$ eV:\n\n$$\\boxed{V_0=1.63\\ \\text{V}}$$\n\n<mark>The number is the same: K<sub>max</sub> in electron volts, V₀ in volts.</mark>\n\n:::tip Your answer must contain\n- Einstein's equation before any number\n- photon energy 4.13 eV, greater than 2.5 eV, so electrons do come out\n- eV for the energy and V for the potential\n:::\n\n**Marks are lost for:** giving the stopping potential in eV; taking away 2.5 from an energy in joules; adding the work function instead of subtracting it.",
+    "scheme": [
+      {
+        "step": "$K_\\text{max}=\\dfrac{hc}{\\lambda}-\\phi_0$ (½); $K_\\text{max}=4.13-2.5=1.63$ eV (½).",
+        "marks": 1
+      },
+      {
+        "step": "$eV_0=K_\\text{max}$ (½); $V_0=1.63$ V (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "Photoelectric effect"
+  },
+  {
+    "id": "phy-11-q12",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) An electron is accelerated from rest through 64 V. Find its de Broglie wavelength. [1]<br>(b) A proton, a deuteron and an electron move with equal speeds. Arrange their de Broglie wavelengths in increasing order, with the reason. [1]",
+    "hint": "In (b) the speed is the same, so write the momentum as mv and see what is left to compare.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**(a) Given:** $V=64$ V<br>\n**To find:** $\\lambda$\n\n**Formula:** the electron gains $K=eV$, so\n\n$$\\lambda=\\frac{h}{\\sqrt{2meV}}=\\frac{1.227}{\\sqrt V}\\ \\text{nm}$$\n\n**Solution:**\n\n$$\\lambda=\\frac{1.227}{\\sqrt{64}}=\\frac{1.227}{8}$$\n\n$$\\boxed{\\lambda=0.153\\ \\text{nm}}$$\n\n**(b)** de Broglie relation:\n\n$$\\lambda=\\frac{h}{mv}$$\n\n$h$ and $v$ are the same for all three, so $\\lambda\\propto\\dfrac1m$: only the <u>mass</u> matters.\n\nThe deuteron (one proton + one neutron) has about twice the mass of the proton, and the electron is by far the lightest: $m_d>m_p>m_e$.\n\n$$\\boxed{\\lambda_d<\\lambda_p<\\lambda_e}$$\n\n<mark>At equal speed, the lightest particle has the longest wavelength.</mark>\n\n:::tip Your answer must contain\n- the formula, then $\\sqrt{64}=8$, then nm\n- $\\lambda=h/mv$ and the words \"same speed\"\n- the masses in order before the wavelengths\n:::\n\n**Marks are lost for:** using $\\lambda\\propto1/\\sqrt m$ in (b), which is for equal kinetic energy; writing the order of the masses as the answer; an answer in metres with nm written after it.",
+    "scheme": [
+      {
+        "step": "(a) $\\lambda=\\dfrac{1.227}{\\sqrt{V}}$ nm (½) $=0.153$ nm (½).",
+        "marks": 1
+      },
+      {
+        "step": "(b) $\\lambda=\\dfrac{h}{mv}$, so $\\lambda\\propto\\dfrac1m$ at equal speed (½); $\\lambda_d<\\lambda_p<\\lambda_e$ (½).",
+        "marks": 1
+      }
+    ],
+    "topic": "de Broglie"
+  },
+  {
+    "id": "phy-11-q13",
+    "chapter": "ch-11",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Reading the photocurrent.** Light of photon energy 3.5 eV falls on the emitter of a photocell. The graph shows how the photocurrent changes with the collector potential. The light is then changed, first in intensity and later in frequency.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Photocurrent against collector potential: zero at minus 1.2 volts, levelling off at 4 microamperes\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14,140H330\"/><path d=\"M330,140L325,137.5L325,142.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,140V12\"/><path d=\"M120,12L117.5,17L122.5,17Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M64.8,140.0L68.8,133.4L72.8,127.6L76.8,122.6L80.7,118.1L84.7,114.2L88.7,110.8L92.7,107.7L96.7,105.1L100.7,102.8L104.7,100.7L108.7,98.9L112.6,97.3L116.6,96.0L120.6,94.7L124.6,93.7L128.6,92.7L132.6,91.9L136.6,91.2L140.5,90.6L144.5,90.0L148.5,89.5L152.5,89.1L156.5,88.7L160.5,88.4L164.5,88.1L168.5,87.8L172.4,87.6L176.4,87.4L180.4,87.2L184.4,87.1L188.4,87.0L192.4,86.8L196.4,86.7L200.3,86.6L204.3,86.6L208.3,86.5L212.3,86.4L216.3,86.4L220.3,86.3L224.3,86.3L228.3,86.3L232.2,86.2L236.2,86.2L240.2,86.2L244.2,86.2L248.2,86.1L252.2,86.1L256.2,86.1L260.1,86.1L264.1,86.1L268.1,86.1L272.1,86.1L276.1,86.1L280.1,86.0L284.1,86.0L288.1,86.0L292.0,86.0L296.0,86.0L300.0,86.0L304.0,86.0\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M120,86.0H300\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><text x=\"114\" y=\"90.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">4 µA</text><text x=\"64.80000000000001\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1.2 V</text><text x=\"114\" y=\"18\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">I</text><text x=\"330\" y=\"157\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"120\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text></svg>\n<figcaption>Photocurrent I against collector potential V for light of photon energy 3.5 eV.</figcaption>\n</figure>",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The maximum kinetic energy of the photoelectrons is",
+        "marks": 1,
+        "options": [
+          "0.6 eV",
+          "1.2 eV",
+          "2.3 eV",
+          "3.5 eV"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** The current stops at $-1.2$ V, so $V_0=1.2$ V and $K_\\text{max}=eV_0=1.2$ eV."
+      },
+      {
+        "id": "ii",
+        "stem": "The work function of the emitter is",
+        "marks": 1,
+        "options": [
+          "1.2 eV",
+          "1.8 eV",
+          "2.3 eV",
+          "4.7 eV"
+        ],
+        "answer": "C",
+        "model_answer": "**(C)** $\\phi_0=h\\nu-K_\\text{max}=3.5-1.2=2.3$ eV."
+      },
+      {
+        "id": "iii",
+        "stem": "The intensity is doubled at the same frequency. The saturation current and the size of the stopping potential become",
+        "marks": 1,
+        "options": [
+          "8 µA and 1.2 V",
+          "8 µA and 2.4 V",
+          "4 µA and 2.4 V",
+          "4 µA and 1.2 V"
+        ],
+        "answer": "A",
+        "model_answer": "**(A)** Twice as many photons free twice as many electrons; the energy of each photon, and so $V_0$, is unchanged."
+      },
+      {
+        "id": "iv",
+        "stem": "The first light is replaced by light of photon energy 4.1 eV with the same number of photons per second. If the same fraction of photons frees electrons, the saturation current and the size of the stopping potential become",
+        "marks": 1,
+        "options": [
+          "8 µA and 1.2 V",
+          "8 µA and 1.8 V",
+          "4 µA and 1.2 V",
+          "4 µA and 1.8 V"
+        ],
+        "answer": "D",
+        "model_answer": "**(D)** The number of electrons is the same, so 4 µA; $eV_0=4.1-2.3=1.8$ eV, so $V_0=1.8$ V."
+      }
+    ],
+    "hint": "Two things can be read from the graph: where the current starts and where it levels off. Ask which one belongs to the energy of an electron and which to the number of electrons.",
+    "model_answer": "*How much to write: option letter and one line of reason for each part · 5 minutes*\n\n**(i) Maximum kinetic energy: (B) 1.2 eV.** The current is zero at −1.2 V, so the <u>stopping potential</u> is 1.2 V and $K_\\text{max}=eV_0=1.2$ eV.\n\n**(ii) Work function: (C) 2.3 eV.** From $K_\\text{max}=h\\nu-\\phi_0$:\n\n$$\\phi_0=3.5-1.2=2.3\\ \\text{eV}$$\n\n**(iii) Intensity doubled: (A) 8 µA and 1.2 V.** <u>Twice as many photons</u> per second free twice as many electrons. Each photon still has 3.5 eV, so $V_0$ does not change.\n\n**(iv) Photon energy 4.1 eV: (D) 4 µA and 1.8 V.** The number of photons per second is the same, so the saturation current is the same. Each photon now has more energy:\n\n$$eV_0=4.1-2.3=1.8\\ \\text{eV}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 166\" role=\"img\" aria-label=\"Three photocurrent curves: doubled intensity doubles the saturation current with the same stopping potential; higher frequency only moves the stopping potential to minus 1.8 volts\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14,140H330\"/><path d=\"M330,140L325,137.5L325,142.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,140V12\"/><path d=\"M120,12L117.5,17L122.5,17Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M64.8,140.0L68.8,133.4L72.8,127.6L76.8,122.6L80.7,118.1L84.7,114.2L88.7,110.8L92.7,107.7L96.7,105.1L100.7,102.8L104.7,100.7L108.7,98.9L112.6,97.3L116.6,96.0L120.6,94.7L124.6,93.7L128.6,92.7L132.6,91.9L136.6,91.2L140.5,90.6L144.5,90.0L148.5,89.5L152.5,89.1L156.5,88.7L160.5,88.4L164.5,88.1L168.5,87.8L172.4,87.6L176.4,87.4L180.4,87.2L184.4,87.1L188.4,87.0L192.4,86.8L196.4,86.7L200.3,86.6L204.3,86.6L208.3,86.5L212.3,86.4L216.3,86.4L220.3,86.3L224.3,86.3L228.3,86.3L232.2,86.2L236.2,86.2L240.2,86.2L244.2,86.2L248.2,86.1L252.2,86.1L256.2,86.1L260.1,86.1L264.1,86.1L268.1,86.1L272.1,86.1L276.1,86.1L280.1,86.0L284.1,86.0L288.1,86.0L292.0,86.0L296.0,86.0L300.0,86.0L304.0,86.0\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M64.8,140.0L68.8,126.8L72.8,115.3L76.8,105.1L80.7,96.2L84.7,88.4L88.7,81.5L92.7,75.5L96.7,70.2L100.7,65.5L104.7,61.4L108.7,57.8L112.6,54.7L116.6,51.9L120.6,49.5L124.6,47.4L128.6,45.5L132.6,43.8L136.6,42.4L140.5,41.1L144.5,40.0L148.5,39.0L152.5,38.2L156.5,37.4L160.5,36.8L164.5,36.2L168.5,35.7L172.4,35.2L176.4,34.8L180.4,34.5L184.4,34.2L188.4,33.9L192.4,33.7L196.4,33.5L200.3,33.3L204.3,33.1L208.3,33.0L212.3,32.9L216.3,32.8L220.3,32.7L224.3,32.6L228.3,32.5L232.2,32.5L236.2,32.4L240.2,32.4L244.2,32.3L248.2,32.3L252.2,32.2L256.2,32.2L260.1,32.2L264.1,32.2L268.1,32.1L272.1,32.1L276.1,32.1L280.1,32.1L284.1,32.1L288.1,32.1L292.0,32.1L296.0,32.1L300.0,32.1L304.0,32.0\" stroke-width=\"1.8\"/><path d=\"M37.2,140.0L41.6,132.7L46.1,126.4L50.5,121.0L55.0,116.2L59.4,112.2L63.9,108.6L68.3,105.6L72.8,102.9L77.2,100.6L81.7,98.7L86.1,97.0L90.6,95.5L95.0,94.2L99.5,93.1L103.9,92.1L108.3,91.3L112.8,90.6L117.2,90.0L121.7,89.4L126.1,89.0L130.6,88.6L135.0,88.2L139.5,87.9L143.9,87.7L148.4,87.4L152.8,87.2L157.3,87.1L161.7,86.9L166.2,86.8L170.6,86.7L175.0,86.6L179.5,86.5L183.9,86.5L188.4,86.4L192.8,86.3L197.3,86.3L201.7,86.3L206.2,86.2L210.6,86.2L215.1,86.2L219.5,86.1L224.0,86.1L228.4,86.1L232.9,86.1L237.3,86.1L241.7,86.1L246.2,86.1L250.6,86.1L255.1,86.0L259.5,86.0L264.0,86.0L268.4,86.0L272.9,86.0L277.3,86.0L281.8,86.0L286.2,86.0L290.7,86.0L295.1,86.0L299.6,86.0L304.0,86.0\" stroke=\"#E0B400\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><text x=\"309\" y=\"90.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">4 µA</text><text x=\"309\" y=\"36.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">8 µA</text><text x=\"67.80000000000001\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1.2</text><text x=\"31.200000000000003\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1.8</text><text x=\"114\" y=\"18\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">I</text><text x=\"336\" y=\"157\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"120\" y=\"157\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"270\" y=\"26.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2 × photons</text><text x=\"228\" y=\"110.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">given light: solid</text><text x=\"228\" y=\"126.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4.1 eV photons: dashed</text></svg>\n<figcaption>Intensity lifts the flat part and leaves the starting point alone. Frequency moves the starting point and leaves the flat part alone.</figcaption>\n</figure>\n\n<mark>Intensity decides how many electrons; frequency decides how fast.</mark>\n\n:::tip Your answer must contain\n- the option letter for each part\n- $V_0$ read from the graph as 1.2 V (its size, without the minus sign)\n- the photon reason in (iii) and (iv), not only \"it increases\"\n:::\n\n**Marks are lost for:** doubling the stopping potential when the intensity is doubled; reading 4 µA as an energy; using 3.5 eV again in (iv).",
+    "topic": "Photoelectric effect: photocurrent graph"
   }
 ]
