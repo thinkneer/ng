@@ -209,6 +209,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _The practicals runs (physics and chemistry) were folded into Lessons on 24 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **25 Dec 2026, Class 12 Physics ch-05:** for "can this be a magnetic field?" pictures teach three tests (does a line end, do two cross, does it stop dead at an edge), then let the student judge four drawings before tapping.
+- A qualitative chapter still needs one contest: field lining moments up against heat shaking them. Curie's law, saturation and the Curie temperature all follow from it.
+- Compare the book's own numbers with each other: the domain size and its atom count do not fit. Say so in a side note.
+- A shape with `class="uf"` also needs `fill="currentColor"`, or its arrowheads vanish on Sheets and in model answers.
 - **25 Dec 2026, Class 12 Physics ch-04:** for "compare the radii" questions teach one habit, *what is the same for both?*, with a table of four rows (speed, momentum, energy, voltage). It replaces four separate tricks.
 - An idea hidden inside a worked example of the book (field inside a thick wire, the semicircle, the meter that changes the current) deserves its own section: that is where the 3-mark questions come from.
 - Ask "what is held constant?" for a famous problem: more turns give more torque in a motor and less from a fixed length of wire.
