@@ -1547,6 +1547,29 @@
    ]
   },
   {
+   "id": "emission-spectrum",
+   "word": "emission spectrum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-MISH-un SPEK-trum",
+   "short": "the bright lines a glowing thin gas gives out",
+   "senses": [
+    {
+     "meaning": "The set of wavelengths given out by excited atoms; for a thin gas, a few bright lines on a dark background.",
+     "example": "The emission spectrum of hydrogen has one strong red line.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin emittere, to send out.",
+   "related": [
+    "line-spectrum",
+    "absorption-spectrum"
+   ]
+  },
+  {
    "id": "emphasis",
    "word": "emphasis",
    "kind": "grammar",
@@ -2797,6 +2820,32 @@
    "origin": "Latin excitare, 'to rouse, call out'.",
    "related": [
     "ground-state"
+   ]
+  },
+  {
+   "id": "excited-state",
+   "word": "excited state",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-SY-tid STAYT",
+   "short": "any level of an atom above its lowest one",
+   "senses": [
+    {
+     "meaning": "A state in which an atom has more energy than in its ground state; for hydrogen, any level with n greater than 1.",
+     "example": "The first excited state of hydrogen is n = 2, at −3.4 eV.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin excitare, to rouse, call out.",
+   "opposites": [
+    "ground state"
+   ],
+   "related": [
+    "ground-state",
+    "excitation-energy"
    ]
   },
   {

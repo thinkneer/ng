@@ -50,7 +50,7 @@
     "title": "Radius of the nth orbit",
     "tex": "r_n=\\dfrac{n^2h^2\\varepsilon_0}{\\pi me^2}=0.529\\,n^2\\ \\text{Å}",
     "legend": [
-      "r_n = proportional to n²"
+      "a₀ = 0.529 Å"
     ],
     "back": "Ratio r₁ : r₂ : r₃ = 1 : 4 : 9.",
     "stars": 3
@@ -85,5 +85,69 @@
     "back": "\"Lucknow, Bareilly, Patna, Bhopal, Pune\": Lyman 1, Balmer 2, Paschen 3, Brackett 4, Pfund 5.",
     "svg": "ref: notes#ch12-levels",
     "stars": 2
+  },
+  {
+    "id": "ch12-setup-card",
+    "kind": "figure",
+    "title": "Geiger–Marsden experiment",
+    "svg": "ref: notes#ch12-setup",
+    "back": "Source in lead, slit, thin gold foil, zinc sulphide screen with a microscope that swings round; all in a vacuum.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "approach-card",
+    "kind": "figure",
+    "title": "Why the alpha particle stops",
+    "svg": "ref: notes#ch12-approach",
+    "back": "At r₀ all its kinetic energy is potential energy. Half the energy: 2r₀. Half the speed: 4r₀.",
+    "stars": 2
+  },
+  {
+    "id": "orbit-energy-ratio",
+    "kind": "formula",
+    "title": "Three energies in one orbit",
+    "tex": "K:U:E=1:-2:-1",
+    "legend": [
+      "K = kinetic",
+      "U = potential",
+      "E = total"
+    ],
+    "back": "For n = 1: K = 13.6, U = −27.2, E = −13.6 eV. True in every circular orbit.",
+    "stars": 3
+  },
+  {
+    "id": "spectra-card",
+    "kind": "compare",
+    "title": "Three kinds of spectrum",
+    "svg": "ref: notes#ch12-spectra",
+    "back": "Dense hot matter: continuous. Thin glowing gas: bright lines. White light through cooler gas: dark lines at the same places.",
+    "stars": 2
+  },
+  {
+    "id": "orbits-card",
+    "kind": "figure",
+    "title": "How orbits scale with n",
+    "svg": "ref: notes#ch12-orbits",
+    "back": "Radius ∝ n², speed ∝ 1/n, period ∝ n³, angular momentum ∝ n.",
+    "stars": 2
+  },
+  {
+    "id": "photon-or-electron",
+    "kind": "compare",
+    "title": "A photon or a knock?",
+    "svg": "ref: notes#ch12-knock",
+    "back": "A photon must match a gap exactly. An electron pays what the gap costs and keeps the rest.",
+    "stars": 2
+  },
+  {
+    "id": "standing-wave-orbit",
+    "kind": "figure",
+    "title": "Why only some orbits?",
+    "svg": "ref: notes#ch12-standing",
+    "back": "The electron wave must meet itself in step: 2πr = nλ, which gives mvr = nh/2π.",
+    "stars": 3
   }
 ]

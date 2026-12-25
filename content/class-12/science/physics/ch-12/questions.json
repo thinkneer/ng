@@ -15,7 +15,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) 4 : 9** $r_n\\propto n^2$: $4:9$.",
-    "topic": "Bohr model"
+    "topic": "Bohr model",
+    "hint": "Radius goes as n². Square both numbers."
   },
   {
     "id": "phy-12-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) 3.4 eV** $E_2=-13.6/4=-3.4$ eV, so 3.4 eV is needed to take it to zero.",
-    "topic": "Energy levels"
+    "topic": "Energy levels",
+    "hint": "Find the energy of the n = 2 level. How far is it below zero?"
   },
   {
     "id": "phy-12-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) ultraviolet region** Jumps to n = 1 release large energies: ultraviolet.",
-    "topic": "Hydrogen spectrum"
+    "topic": "Hydrogen spectrum",
+    "hint": "These jumps end on n = 1, so they release the most energy."
   },
   {
     "id": "phy-12-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** The nucleus is tiny, so most alpha particles never come close to one and pass straight through.",
-    "topic": "Alpha scattering"
+    "topic": "Alpha scattering",
+    "hint": "What must an alpha particle meet to be deflected strongly, and how large is it?"
   },
   {
     "id": "phy-12-q05",
@@ -386,5 +390,441 @@
       }
     ],
     "topic": "Rutherford and Bohr models"
+  },
+  {
+    "id": "phy-12-q13",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "In which model of the atom can the electrons be at rest in stable equilibrium?",
+    "options": [
+      "Thomson’s model",
+      "Rutherford’s model",
+      "Bohr’s model",
+      "all three"
+    ],
+    "answer": "A",
+    "topic": "Models of the atom",
+    "hint": "In a planetary atom the net force on the electron is never zero.",
+    "model_answer": "**(A) Thomson’s model.** Inside a spread-out positive charge an electron can sit where the forces on it balance. In Rutherford’s and Bohr’s models it is always being pulled towards the nucleus."
+  },
+  {
+    "id": "phy-12-q14",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "An alpha particle of kinetic energy $K$ is stopped at a distance $r_0$ from a gold nucleus in a head-on approach. A proton of the same kinetic energy would be stopped at",
+    "options": [
+      "$r_0/4$",
+      "$r_0/2$",
+      "$r_0$",
+      "$2r_0$"
+    ],
+    "answer": "B",
+    "topic": "Closest approach",
+    "hint": "Write K = potential energy at the turning point. Which quantity differs for a proton?",
+    "model_answer": "**(B) r₀/2.** $r_0=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{qZe}{K}$ is proportional to the charge $q$ of the particle. A proton has half the charge of an alpha particle."
+  },
+  {
+    "id": "phy-12-q15",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "The total energy of the electron in a certain orbit of hydrogen is −3.4 eV. Its kinetic and potential energies are",
+    "options": [
+      "−3.4 eV and 0",
+      "3.4 eV and −3.4 eV",
+      "3.4 eV and −6.8 eV",
+      "6.8 eV and −3.4 eV"
+    ],
+    "answer": "C",
+    "topic": "Energy of the orbiting electron",
+    "hint": "In every circular orbit K : U : E = 1 : −2 : −1.",
+    "model_answer": "**(C) 3.4 eV and −6.8 eV.** $K=-E$ and $U=2E$. Check: $3.4-6.8=-3.4$ eV."
+  },
+  {
+    "id": "phy-12-q16",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The time taken for one revolution in the $n=3$ orbit of hydrogen, compared with that in the $n=1$ orbit, is",
+    "options": [
+      "3 times",
+      "6 times",
+      "9 times",
+      "27 times"
+    ],
+    "answer": "D",
+    "topic": "Bohr model",
+    "hint": "Period = circumference ÷ speed. How does each depend on n?",
+    "model_answer": "**(D) 27 times.** $T=2\\pi r/v$ with $r\\propto n^2$ and $v\\propto1/n$, so $T\\propto n^3$ and $3^3=27$."
+  },
+  {
+    "id": "phy-12-q17",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Photons of energy 11 eV pass through hydrogen gas at room temperature. The atoms",
+    "options": [
+      "do not absorb them",
+      "are raised to n = 2 and keep 0.8 eV as heat",
+      "are raised to n = 3",
+      "are ionised"
+    ],
+    "answer": "A",
+    "topic": "Excitation",
+    "hint": "A photon cannot give away part of its energy. Is there a gap of exactly 11 eV?",
+    "model_answer": "**(A) do not absorb them.** From $n=1$ the gaps are 10.2 eV, 12.09 eV, 12.75 eV and so on. A photon is absorbed whole or not at all, and no gap is 11 eV."
+  },
+  {
+    "id": "phy-12-q18",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The number of de Broglie wavelengths of the electron that fit into the circumference of the $n=3$ orbit, and the wavelength in terms of the first Bohr radius $a_0$, are",
+    "options": [
+      "3 and $2\\pi a_0$",
+      "9 and $2\\pi a_0$",
+      "3 and $6\\pi a_0$",
+      "9 and $6\\pi a_0$"
+    ],
+    "answer": "C",
+    "topic": "De Broglie and Bohr",
+    "hint": "Use 2πr = nλ with r = 9a₀.",
+    "model_answer": "**(C) 3 and 6πa₀.** $2\\pi r_3=3\\lambda$ and $r_3=9a_0$, so $\\lambda=\\dfrac{18\\pi a_0}{3}=6\\pi a_0$."
+  },
+  {
+    "id": "phy-12-q19",
+    "chapter": "ch-12",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Less energy is needed to free the electron from an excited hydrogen atom than from one in its ground state.<br>**Reason (R):** The total energy of the electron increases towards zero as $n$ increases.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "topic": "Energy levels",
+    "hint": "How far below zero is the electron in each case?",
+    "model_answer": "**(A)** The energy needed is the distance up to 0 eV. In a higher level the electron is already nearer to zero, so R explains A."
+  },
+  {
+    "id": "phy-12-q20",
+    "chapter": "ch-12",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Bohr’s model cannot be applied to a neutral helium atom.<br>**Reason (R):** The nucleus of a helium atom has a charge of $+2e$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "B",
+    "topic": "Limits of Bohr’s model",
+    "hint": "Does the model work for He⁺, which has the same nucleus?",
+    "model_answer": "**(B)** Both are true. The model fails because helium has **two electrons**, which repel each other. The charge of the nucleus is no difficulty: the model works for He⁺, which has the same nucleus and one electron."
+  },
+  {
+    "id": "phy-12-q21",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "In the alpha-particle scattering experiment the gold foil is replaced by a thin sheet of solid hydrogen. What result do you expect? Give the reason.",
+    "topic": "Alpha scattering",
+    "hint": "Think of a heavy ball hitting a light one at rest. Can it bounce back?",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n<mark>No alpha particle would be scattered back through a large angle.</mark>\n\n**Reason:** the nucleus of hydrogen is a proton. An alpha particle is about <u>four times heavier</u> than a proton, so even in a <u>head-on collision</u> it moves on in the forward direction and the proton is knocked ahead. (A gold nucleus is about 50 times heavier than the alpha particle and can turn it back.)\n\n:::tip Your answer must contain\n- the comparison of <u>masses</u>, 4 : 1\n- no large-angle scattering, even head-on\n:::\n\n**Marks are lost for:** “because hydrogen has less charge” as the only reason; the mass is the main point.",
+    "scheme": [
+      {
+        "step": "No large-angle or backward scattering is seen.",
+        "marks": 1
+      },
+      {
+        "step": "The alpha particle is about 4 times heavier than the proton, so it cannot be turned back even in a head-on collision.",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q22",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Two energy levels of an atom differ by 3.0 eV. Find the frequency and the wavelength of the radiation emitted in a jump from the upper to the lower level. ($h=6.63\\times10^{-34}$ J s)",
+    "topic": "Bohr’s frequency condition",
+    "hint": "Change 3.0 eV to joule, then use hν = energy difference.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $\\Delta E=3.0$ eV $=4.8\\times10^{-19}$ J<br>\n**To find:** $\\nu$ and $\\lambda$\n\n**Formula:** <u>Bohr’s frequency condition</u>, $h\\nu=E_i-E_f$\n\n$$\\nu=\\frac{4.8\\times10^{-19}}{6.63\\times10^{-34}}$$\n\n$$\\boxed{\\nu=7.2\\times10^{14}\\ \\text{Hz}}$$\n\n$$\\lambda=\\frac c\\nu=\\frac{3\\times10^8}{7.24\\times10^{14}}$$\n\n$$\\boxed{\\lambda=4.1\\times10^{-7}\\ \\text{m}}$$\n\n<mark>About 414 nm: violet light.</mark>\n\n:::tip Your answer must contain\n- eV changed to joule\n- $h\\nu=E_i-E_f$ written first\n:::\n\n**Marks are lost for:** using 3.0 in place of $4.8\\times10^{-19}$ J.",
+    "scheme": [
+      {
+        "step": "$\\nu=\\dfrac{4.8\\times10^{-19}}{6.63\\times10^{-34}}=7.2\\times10^{14}$ Hz",
+        "marks": 1
+      },
+      {
+        "step": "$\\lambda=c/\\nu=4.1\\times10^{-7}$ m",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q23",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The electron in a hydrogen atom moves at $2.2\\times10^6$ m s⁻¹ in an orbit of radius $5.3\\times10^{-11}$ m. (i) What frequency of light should it emit according to classical theory? (ii) Why is this result a difficulty for Rutherford’s model?",
+    "topic": "Rutherford’s model",
+    "hint": "Classically, light has the frequency of the charge that sends it out: one wave for each revolution.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes*\n\n**Given:** $v=2.2\\times10^6$ m s⁻¹, $r=5.3\\times10^{-11}$ m<br>\n**To find:** the classical frequency\n\n**(i)** Classically the light has the <u>frequency of revolution</u>:\n\n$$\\nu=\\frac{v}{2\\pi r}$$\n\n$$\\nu=\\frac{2.2\\times10^6}{2\\pi\\times5.3\\times10^{-11}}$$\n\n$$\\boxed{\\nu=6.6\\times10^{15}\\ \\text{Hz}}$$\n\n**(ii)** As it radiates, the electron loses energy and <u>spirals inwards</u>, so this frequency should rise continuously. <mark>The atom should collapse and give a continuous spectrum</mark>, but real atoms are stable and give sharp lines.\n\n:::tip Your answer must contain\n- $\\nu=v/2\\pi r$\n- spiral → continuous spectrum, against the observed lines\n:::\n\n**Marks are lost for:** giving only the number and no reason.",
+    "scheme": [
+      {
+        "step": "$\\nu=v/2\\pi r=6.6\\times10^{15}$ Hz",
+        "marks": 1
+      },
+      {
+        "step": "The electron should spiral in and give a continuous spectrum; atoms are stable and give lines.",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q24",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Draw a graph of the number of alpha particles scattered against the scattering angle in the Geiger–Marsden experiment. Write one conclusion each from (i) the small-angle part and (ii) the large-angle part.",
+    "topic": "Alpha scattering",
+    "hint": "Most go nearly straight; about 1 in 8000 come back by more than 90°. Which end of the curve is high?",
+    "model_answer": "*How much to write: a labelled graph and 2 lines · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 216\" role=\"img\" aria-label=\"Number of alpha particles against scattering angle on a scale of powers of ten: over one hundred thousand at 15 degrees, about thirty at 150 degrees, never zero\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path  stroke-width=\"1.6\"  d=\"M52,172L327,172\"/><path fill=\"currentColor\" stroke=\"none\" d=\"M334,172L327,175.2L327,168.8Z\"/><path  stroke-width=\"1.6\"  d=\"M52,172L52,21\"/><path fill=\"currentColor\" stroke=\"none\" d=\"M52,14L55.2,21L48.8,21Z\"/><path  d=\"M48,172L52,172\"/><text x=\"44\" y=\"176\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">10</text><path  d=\"M48,141L52,141\"/><text x=\"44\" y=\"145\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">100</text><path  d=\"M48,110L52,110\"/><text x=\"44\" y=\"114\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">1000</text><path  d=\"M48,79L52,79\"/><text x=\"44\" y=\"83\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">10 000</text><path  d=\"M48,48L52,48\"/><text x=\"44\" y=\"52\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">100 000</text><path  d=\"M52,172L52,176\"/><text x=\"52\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">0°</text><path  d=\"M119.5,172L119.5,176\"/><text x=\"119.5\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">45°</text><path  d=\"M187,172L187,176\"/><text x=\"187\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">90°</text><path  d=\"M254.5,172L254.5,176\"/><text x=\"254.5\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">135°</text><path  d=\"M322,172L322,176\"/><text x=\"322\" y=\"190\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">180°</text><path class=\"u\" stroke-width=\"2.2\" d=\"M73.6,45.9L78.1,56L82.6,64.5L87.1,71.8L91.6,78.2L96.1,83.9L100.6,89L105.1,93.6L109.6,97.9L114.1,101.8L118.6,105.3L123.1,108.7L127.6,111.8L132.1,114.7L136.6,117.4L141.1,119.9L145.6,122.3L150.1,124.6L154.6,126.7L159.1,128.8L163.6,130.7L168.1,132.5L172.6,134.2L177.1,135.8L181.6,137.3L186.1,138.8L190.6,140.2L195.1,141.5L199.6,142.8L204.1,144L208.6,145.1L213.1,146.1L217.6,147.1L222.1,148.1L226.6,149L231.1,149.8L235.6,150.6L240.1,151.4L244.6,152.1L249.1,152.8L253.6,153.4L258.1,153.9L262.6,154.5L267.1,155L271.6,155.4L276.1,155.8L280.6,156.2L285.1,156.5L289.6,156.8L294.1,157L298.6,157.3L303.1,157.4L307.6,157.6L312.1,157.7L316.6,157.7L321.1,157.8L322,157.8\"/><circle cx=\"74.5\" cy=\"44.3\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"85.8\" cy=\"65.5\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"97\" cy=\"82.3\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"108.2\" cy=\"93.9\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"119.5\" cy=\"105.1\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"142\" cy=\"120\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"164.5\" cy=\"130.9\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"209.5\" cy=\"145.9\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"232\" cy=\"149.8\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"254.5\" cy=\"152.4\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"277\" cy=\"155.9\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"150\" y=\"26\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">number counted</text><text x=\"332\" y=\"208\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">scattering angle θ</text><path stroke-width=\"0.8\" stroke-dasharray=\"2 3\" d=\"M146,22L58,22\"/></svg>\n<figcaption>Number counted against angle. A falling curve that never reaches zero is enough in the exam.</figcaption>\n</figure>\n\n(i) The number is very large at <u>small angles</u>: most particles are hardly deflected, so <u>most of the atom is empty</u>.\n\n(ii) A few are found even near 180°: <mark>the positive charge and nearly all the mass are packed into a tiny nucleus.</mark>\n\n:::tip Your answer must contain\n- both axes named\n- a curve that falls steeply but does not touch zero\n- one conclusion for each part\n:::\n\n**Marks are lost for:** a straight line; a curve that meets the angle axis.",
+    "scheme": [
+      {
+        "step": "Graph: named axes, steep fall, small but not zero at large angles",
+        "marks": 1
+      },
+      {
+        "step": "Small angles: mostly empty space (½). Large angles: tiny, massive, positive nucleus (½).",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q25",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A hydrogen atom in its ground state absorbs a photon and is raised to the $n=5$ level. (a) Find the wavelength and the frequency of the photon. (b) How many different spectral lines can a large number of such atoms emit as they return to the ground state? ($hc=1240$ eV nm)",
+    "topic": "Excitation",
+    "hint": "Subtract the two energies. For (b), count the pairs of levels.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $E_n=-\\dfrac{13.6}{n^2}$ eV; jump $1\\to5$<br>\n**To find:** $\\lambda$, $\\nu$, number of lines\n\n**(a)** <u>Energy absorbed</u>:\n\n$$E_5-E_1=-0.54+13.6$$\n\n$$\\Delta E=13.06\\ \\text{eV}$$\n\n$$\\lambda=\\frac{hc}{\\Delta E}=\\frac{1240}{13.06}$$\n\n$$\\boxed{\\lambda\\approx95\\ \\text{nm}}$$\n\n$$\\nu=\\frac c\\lambda=\\frac{3\\times10^8}{95\\times10^{-9}}$$\n\n$$\\boxed{\\nu\\approx3.2\\times10^{15}\\ \\text{Hz}}$$\n\n**(b)** The atoms can fall by every route between the levels 5, 4, 3, 2 and 1:\n\n$$\\frac{n(n-1)}{2}=\\frac{5\\times4}{2}$$\n\n$$\\boxed{10\\ \\text{lines}}$$\n\n<mark>Four end on n = 1, three on n = 2, two on n = 3 and one on n = 4.</mark>\n\n:::tip Your answer must contain\n- $\\Delta E=E_5-E_1$ with signs\n- the wavelength in nm (ultraviolet)\n- $n(n-1)/2$ or a level diagram\n:::\n\n**Marks are lost for:** using $E_5$ alone as the photon energy; answering 4 lines, which is the most a single atom can give.",
+    "scheme": [
+      {
+        "step": "$\\Delta E=13.06$ eV",
+        "marks": 1
+      },
+      {
+        "step": "$\\lambda\\approx95$ nm (½) and $\\nu\\approx3.2\\times10^{15}$ Hz (½)",
+        "marks": 1
+      },
+      {
+        "step": "$n(n-1)/2=10$ lines",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q26",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "For the electron in the first excited state of hydrogen, calculate (a) its speed, (b) its period of revolution, and (c) the number of revolutions it makes in $10^{-8}$ s, a typical time before it falls to the ground state. ($v_1=2.19\\times10^6$ m s⁻¹, $a_0=0.53$ Å)",
+    "topic": "Bohr model",
+    "hint": "First excited state: n = 2. Radius goes as n², speed as 1/n.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** <u>first excited state means n = 2</u><br>\n**To find:** $v_2$, $T_2$, number of revolutions\n\n**(a)** $v_n\\propto\\dfrac1n$:\n\n$$v_2=\\frac{2.19\\times10^6}{2}$$\n\n$$\\boxed{v_2=1.1\\times10^6\\ \\text{m s}^{-1}}$$\n\n**(b)** $r_2=4a_0=2.12\\times10^{-10}$ m\n\n$$T_2=\\frac{2\\pi r_2}{v_2}$$\n\n$$T_2=\\frac{2\\pi\\times2.12\\times10^{-10}}{1.095\\times10^6}$$\n\n$$\\boxed{T_2=1.2\\times10^{-15}\\ \\text{s}}$$\n\n**(c)**\n\n$$N=\\frac{10^{-8}}{1.22\\times10^{-15}}$$\n\n$$\\boxed{N\\approx8\\times10^6}$$\n\n<mark>Eight million turns: on the scale of the atom, an excited state lasts a long time.</mark>\n\n:::tip Your answer must contain\n- $n=2$ stated\n- $r_2=4a_0$ and $v_2=v_1/2$\n- units at every step\n:::\n\n**Marks are lost for:** taking the first excited state as n = 1; using $a_0$ for the radius.",
+    "scheme": [
+      {
+        "step": "$v_2=v_1/2=1.1\\times10^6$ m s⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "$T_2=2\\pi(4a_0)/v_2=1.2\\times10^{-15}$ s",
+        "marks": 1
+      },
+      {
+        "step": "$N\\approx8\\times10^6$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q27",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "An alpha particle of energy 6.0 MeV approaches a nucleus head-on. (a) Find the distance of closest approach for gold ($Z=79$). (b) What would it be for silver ($Z=47$)? (c) The radius of a gold nucleus is about 7 fm. Why does (a) not give this value?",
+    "topic": "Closest approach",
+    "hint": "At the turning point all the kinetic energy is potential energy. The rest is ratio.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $K=6.0$ MeV $=9.6\\times10^{-13}$ J<br>\n**To find:** $r_0$ for gold and for silver\n\n**Formula:** <u>kinetic energy = potential energy</u> at the turning point:\n\n$$r_0=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Ze^2}{K}$$\n\n**(a)**\n\n$$r_0=\\frac{9\\times10^9\\times158\\times(1.6\\times10^{-19})^2}{9.6\\times10^{-13}}$$\n\n$$\\boxed{r_0=3.8\\times10^{-14}\\ \\text{m}}$$\n\n**(b)** $r_0\\propto Z$:\n\n$$r_0=3.8\\times10^{-14}\\times\\frac{47}{79}$$\n\n$$\\boxed{r_0=2.3\\times10^{-14}\\ \\text{m}}$$\n\n**(c)** The alpha particle is turned back by the electric force <u>before it touches</u> the nucleus. <mark>So 38 fm is only an upper limit on the radius.</mark>\n\n:::tip Your answer must contain\n- MeV changed to joule\n- $r_0\\propto Z$ used, or a full calculation\n- the words <u>upper limit</u>\n:::\n\n**Marks are lost for:** charge of the alpha particle taken as $e$; $1.6\\times10^{-19}$ not squared.",
+    "scheme": [
+      {
+        "step": "Energy conservation and $r_0=3.8\\times10^{-14}$ m for gold",
+        "marks": 1
+      },
+      {
+        "step": "Silver: $2.3\\times10^{-14}$ m",
+        "marks": 1
+      },
+      {
+        "step": "Turned back before contact, so $r_0$ is only an upper limit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q28",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Show that the total energy of an electron in a circular orbit of radius $r$ in hydrogen is $-\\dfrac{e^2}{8\\pi\\varepsilon_0r}$. (b) What does the negative sign mean? (c) It takes 13.6 eV to separate hydrogen into a proton and an electron. Find the radius of the orbit.",
+    "topic": "Energy of the orbiting electron",
+    "hint": "Multiply the force equation by r/2 to get K. The potential energy of opposite charges is negative.",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**(a)** The Coulomb force is the <u>centripetal force</u>:\n\n$$\\frac{mv^2}{r}=\\frac{1}{4\\pi\\varepsilon_0}\\frac{e^2}{r^2}$$\n\n$$K=\\tfrac12mv^2=\\frac{e^2}{8\\pi\\varepsilon_0r}$$\n\n$$U=-\\frac{e^2}{4\\pi\\varepsilon_0r}$$\n\n$$\\boxed{E=K+U=-\\frac{e^2}{8\\pi\\varepsilon_0r}}$$\n\n**(b)** <mark>The electron is bound to the nucleus:</mark> energy must be supplied to free it.\n\n**(c) Given:** $E=-13.6$ eV $=-2.18\\times10^{-18}$ J<br>\n**To find:** $r$\n\n$$r=\\frac{9\\times10^9\\times(1.6\\times10^{-19})^2}{2\\times2.18\\times10^{-18}}$$\n\n$$\\boxed{r=5.3\\times10^{-11}\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- K and U found separately, then added\n- the word <u>bound</u>\n- the energy in joule\n:::\n\n**Marks are lost for:** leaving out the factor 2 in (c); $U=+e^2/4\\pi\\varepsilon_0r$.",
+    "scheme": [
+      {
+        "step": "$K$ and $U$ in terms of $r$, added to give $E$",
+        "marks": 1
+      },
+      {
+        "step": "Negative: the electron is bound",
+        "marks": 1
+      },
+      {
+        "step": "$r=5.3\\times10^{-11}$ m",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q29",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "The Moon (mass $7.35\\times10^{22}$ kg) moves round the Earth at 1.02 km s⁻¹ in an orbit of radius $3.84\\times10^8$ m. (a) Apply Bohr’s quantum condition to find its quantum number. (b) If $r\\propto n^2$ as in hydrogen, show that a jump from $n$ to $n+1$ changes the radius by about $2r/n$, and find its size. (c) What does this tell you?",
+    "topic": "Limits of Bohr’s model",
+    "hint": "(a) Put mvr = nh/2π. (b) Expand (n + 1)² and drop the 1 beside 2n.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\n**Given:** $m=7.35\\times10^{22}$ kg, $v=1.02\\times10^3$ m s⁻¹, $r=3.84\\times10^8$ m<br>\n**To find:** $n$; the change in radius for one step\n\n**(a)** <u>Bohr’s condition</u> $mvr=\\dfrac{nh}{2\\pi}$ gives\n\n$$n=\\frac{2\\pi mvr}{h}$$\n\nHere $mvr=2.88\\times10^{34}$ J s.\n\n$$\\boxed{n\\approx2.7\\times10^{68}}$$\n\n**(b)** With $r=kn^2$:\n\n$$\\Delta r=k(n+1)^2-kn^2\\approx2kn=\\frac{2r}{n}$$\n\n$$\\Delta r=\\frac{2\\times3.84\\times10^8}{2.7\\times10^{68}}$$\n\n$$\\boxed{\\Delta r\\approx3\\times10^{-60}\\ \\text{m}}$$\n\n**(c)** <mark>The allowed orbits are so close together that the steps can never be noticed</mark>; for large bodies quantum rules agree with ordinary mechanics.\n\n:::tip Your answer must contain\n- $n=2\\pi mvr/h$\n- $(n+1)^2-n^2\\approx2n$ for large n\n- the conclusion about large bodies\n:::\n\n**Marks are lost for:** speed left in km s⁻¹.",
+    "scheme": [
+      {
+        "step": "$n=2\\pi mvr/h\\approx2.7\\times10^{68}$",
+        "marks": 1
+      },
+      {
+        "step": "$\\Delta r\\approx2r/n\\approx3\\times10^{-60}$ m",
+        "marks": 1
+      },
+      {
+        "step": "Steps too small to notice: large bodies follow classical mechanics",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q30",
+    "chapter": "ch-12",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Draw a labelled diagram of the Geiger–Marsden experiment. State its three main observations and the conclusion from each. [3]<br>(b) Define the impact parameter and the distance of closest approach. An alpha particle stops 60 fm from a nucleus in a head-on approach. How close would one with twice the speed get? [2]",
+    "topic": "Alpha scattering",
+    "hint": "(a) Pair each observation with what it tells you. (b) Which power of the speed enters the kinetic energy?",
+    "model_answer": "*How much to write: a diagram and about 12 lines · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 162\" role=\"img\" aria-label=\"Alpha particles from a source in lead pass a slit and hit a thin gold foil; a screen and microscope swing round to count them at each angle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"78\" width=\"52\" height=\"56\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\"/><rect x=\"30\" y=\"102\" width=\"34\" height=\"8\" style=\"fill:var(--bg,#fff)\" fill=\"none\" stroke-width=\"1\"/><circle cx=\"34\" cy=\"106\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"88\" y=\"78\" width=\"8\" height=\"24\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\"/><rect x=\"88\" y=\"110\" width=\"8\" height=\"24\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\"/><path stroke=\"#E0B400\" stroke-width=\"2.2\"  d=\"M66,106L169,106\"/><path fill=\"#E0B400\" stroke=\"none\" d=\"M176,106L169,109.2L169,102.8Z\"/><path stroke=\"#E0B400\" stroke-width=\"3\" d=\"M182,80L182,132\"/><path stroke=\"#E0B400\" stroke-width=\"1.8\"  d=\"M186,106L311,106\"/><path fill=\"#E0B400\" stroke=\"none\" d=\"M318,106L311,109.2L311,102.8Z\"/><path stroke-dasharray=\"3 4\" stroke-width=\"1\" d=\"M273.8,154.8L277,148.3L279.7,141.6L282,134.7L283.7,127.6L285,120.5L285.7,113.3L286,106L285.7,98.7L285,91.5L283.7,84.4L282,77.3L279.7,70.4L277,63.7L273.8,57.2L270.2,50.9L266.1,44.9L261.7,39.2L256.8,33.8L251.6,28.7L246,24L240.2,19.8L234,15.9L227.6,12.5L221,9.6L214.1,7.1L207.2,5.1L200.1,3.6L192.9,2.6L185.6,2.1L178.4,2.1L171.1,2.6L163.9,3.6L156.8,5.1L149.9,7.1L143,9.6L136.4,12.5L130,15.9L123.8,19.8L118,24L112.4,28.7L107.2,33.8\"/><path class=\"u\" stroke-width=\"1.8\"  d=\"M184.7,103L230.8,51.8\"/><path class=\"uf\" fill=\"currentColor\" stroke=\"none\" d=\"M235.5,46.5L233.2,53.9L228.5,49.6Z\"/><path stroke-width=\"3.4\" d=\"M249.2,50.8L229.9,33.4\"/><path class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\" d=\"M248.8,42.3L270.2,18.5L259.8,9.2L238.4,32.9Z\"/><path class=\"u\" stroke-width=\"1.2\"  d=\"M178,100L143.3,56.3\"/><path class=\"uf\" fill=\"currentColor\" stroke=\"none\" d=\"M138.9,50.8L145.8,54.3L140.7,58.3Z\"/><path d=\"M216,106A34,34 0 0 0 204.8,80.7\" stroke-width=\"1\"/><text x=\"226\" y=\"92\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">θ</text><text x=\"38\" y=\"152\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">source</text><text x=\"182\" y=\"152\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">gold foil</text><text x=\"262\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">most</text></svg>\n<figcaption>Source in lead, slit, gold foil, and a screen with a microscope that swings round the foil, all in a vacuum.</figcaption>\n</figure>\n\n1. Most alpha particles pass <u>undeflected</u>: <u>most of the atom is empty space</u>.\n2. A few are deflected through <u>large angles</u>: the positive charge is concentrated, since only a very strong field can do this.\n3. About 1 in 8000 turn by <u>more than 90°</u>: <mark>the positive charge and nearly all the mass are in a tiny nucleus</mark>, heavy enough to throw them back.\n\n**(b)** **Impact parameter:** the <u>perpendicular distance</u> from the centre of the nucleus to the line of the initial velocity of the alpha particle.\n\n**Distance of closest approach:** in a head-on collision, the distance from the nucleus at which the particle <u>stops for a moment</u> before turning back.\n\nAt that point $\\tfrac12mv^2=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{2Ze^2}{r_0}$, so\n\n$$r_0\\propto\\frac1{v^2}$$\n\nTwice the speed gives one-fourth of the distance:\n\n$$\\boxed{r_0'=\\frac{60}{4}=15\\ \\text{fm}}$$\n\n:::tip Your answer must contain\n- source, slit, foil, screen and microscope labelled\n- an observation joined to each conclusion\n- both definitions, with the word <u>perpendicular</u>\n- $r_0\\propto1/v^2$\n:::\n\n**Marks are lost for:** listing observations without conclusions; halving the distance in (b).",
+    "scheme": [
+      {
+        "step": "(a) Labelled diagram",
+        "marks": 1
+      },
+      {
+        "step": "(a) Three observations",
+        "marks": 1
+      },
+      {
+        "step": "(a) Conclusions: empty space; concentrated positive charge; tiny massive nucleus",
+        "marks": 1
+      },
+      {
+        "step": "(b) Two definitions (½ + ½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) $r_0\\propto1/v^2$, so 15 fm",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-12-q31",
+    "chapter": "ch-12",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Reading the light of a star.** The hot, dense interior of a star gives out light of all wavelengths. On its way out the light passes through a thinner, cooler layer of gas. When the light of one white star is spread out, dark lines are found at 656 nm and 486 nm, the same wavelengths at which hydrogen in a laboratory glows.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Why are dark lines seen at exactly these wavelengths?",
+        "marks": 1,
+        "model_answer": "Atoms in the outer gas absorb photons whose energy exactly matches a gap between two of their levels, so those wavelengths are missing."
+      },
+      {
+        "id": "ii",
+        "stem": "The 486 nm line is due to absorption by electrons in the $n=2$ level. To which level are they raised? ($hc=1240$ eV nm)",
+        "marks": 1,
+        "model_answer": "$\\dfrac{1240}{486}=2.55$ eV; $-3.40+2.55=-0.85$ eV, which is $n=4$."
+      },
+      {
+        "id": "iii",
+        "stem": "Hydrogen at room temperature is transparent to these wavelengths. Explain why, and find the energy that must first be given to an atom before it can absorb them.",
+        "marks": 2,
+        "model_answer": "At room temperature nearly all atoms are in $n=1$, and the smallest gap from there is 10.2 eV, far more than a visible photon has (1). Each atom must first be raised to $n=2$, which takes 10.2 eV (1)."
+      }
+    ],
+    "topic": "Absorption spectrum",
+    "hint": "A photon is absorbed only if its energy matches a gap. Compare the energy of visible photons (about 2 to 3 eV) with the first gap above n = 1.",
+    "model_answer": "*How much to write: about 8 lines · 6 minutes*\n\n**(i)** Atoms in the outer gas <u>absorb</u> photons whose energy <u>exactly matches</u> a gap between two of their levels. Those wavelengths are missing from the light that reaches us.\n\n**(ii)** Energy of the photon:\n\n$$\\frac{1240}{486}=2.55\\ \\text{eV}$$\n\n$$-3.40+2.55=-0.85\\ \\text{eV}$$\n\n$$\\boxed{n=4}$$\n\n**(iii)** At room temperature nearly all the atoms are in the <u>ground state</u>. The smallest gap from there is\n\n$$E_2-E_1=-3.40+13.6$$\n\n$$\\boxed{10.2\\ \\text{eV}}$$\n\nA visible photon has only about 2 to 3 eV, so it is not absorbed. <mark>The atoms must first be raised to n = 2, by 10.2 eV each</mark>, which happens in the hot gas of a star.\n\n:::tip Your answer must contain\n- “exactly matches” in (i)\n- the level found from the energy in (ii)\n- ground state and 10.2 eV in (iii)\n:::\n\n**Marks are lost for:** saying that the gas “blocks” light without naming energy levels."
   }
 ]
