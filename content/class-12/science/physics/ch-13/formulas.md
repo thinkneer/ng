@@ -16,4 +16,15 @@ Mass defect $\Delta M=[Zm_p+(A-Z)m_n]-M$;   $E_b=\Delta M\,c^2$;   $Q=(\Sigma m_
 - Fission: ${}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}\to{}^{144}_{56}\text{Ba}+{}^{89}_{36}\text{Kr}+3\,{}^{1}_{0}\text{n}+{\approx}\,200$ MeV.
 - Fusion (Sun): $4\,{}^{1}_{1}\text{H}+2e^-\to{}^{4}_{2}\text{He}+2\nu+6\gamma+26.7$ MeV.
 - $Q>0$: exothermic. $Q$ = (total BE of products) − (total BE of reactants).
-- Constants: $m_p=1.007276$ u, $m_n=1.008665$ u, $N_A=6.02\times10^{23}$ mol⁻¹. Not in boards: radioactivity and the decay law.
+- Constants: $m_p=1.007276$ u, $m_n=1.008665$ u, $N_A=6.02\times10^{23}$ mol⁻¹. Not in boards: half-life and the decay law.
+
+:::formula Barrier and temperature for fusion
+$U=\dfrac{1}{4\pi\varepsilon_0}\dfrac{Z_1Z_2e^2}{d}$;   $\dfrac32kT=U$
+
+Quick form: $U=\dfrac{1.44\,Z_1Z_2}{d\text{ in fm}}$ MeV
+:::
+
+- From atomic masses: $\Delta M=Zm_\text{H}+(A-Z)m_n-M_\text{atom}$.
+- Average atomic mass = sum of (abundance × isotope mass).
+- $m_\text{H}=1.007825$ u.
+- ${}^2_1\text{H}+{}^3_1\text{H}\to{}^4_2\text{He}+{}^1_0\text{n}+17.6$ MeV.

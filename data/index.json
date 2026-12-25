@@ -10682,35 +10682,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit VII+VIII: 12 marks together (CBSE 2026–27); Ch 13 is usually 3–4 of them (estimate)",
-                      "summary": "Size and density of the nucleus · mass–energy · mass defect and binding energy · BE per nucleon curve · nuclear force · fission and fusion",
-                      "questions": 27,
+                      "summary": "What a nucleus is made of · size and density · mass–energy · mass defect and binding energy · the binding-energy curve · nuclear force · Q-value · fission and chain reactions · fusion in the Sun and on Earth",
+                      "questions": 38,
                       "question_types": {
-                        "mcq": 7,
-                        "ar": 3,
-                        "case": 2,
-                        "vsa2": 5,
-                        "sa3": 7,
+                        "mcq": 10,
+                        "ar": 5,
+                        "case": 3,
+                        "vsa2": 7,
+                        "sa3": 10,
                         "la5": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "video": 4,
-                        "numerical": 4,
+                        "figure": 12,
+                        "mnemonic": 3,
+                        "fill": 7,
+                        "video": 7,
+                        "numerical": 9,
+                        "explain": 3,
                         "graph": 1,
-                        "mnemonic": 2,
-                        "figure": 2,
+                        "derive": 1,
                         "draw": 2,
-                        "explain": 1,
-                        "steps": 1,
+                        "steps": 2,
                         "compare": 1
                       },
-                      "words": 2167,
-                      "read_minutes": 7,
+                      "words": 4148,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 1
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph205",
@@ -10728,28 +10735,80 @@
                         "sections": [
                           {
                             "at": "13.2 ATOMIC MASSES AND",
-                            "notes": "Composition and size of the nucleus"
+                            "notes": "What a nucleus is made of"
+                          },
+                          {
+                            "at": "Accurate measurement of atomic masses",
+                            "notes": "Weighing atoms"
+                          },
+                          {
+                            "at": "Discovery of Neutron",
+                            "notes": "The missing partner: the neutron"
+                          },
+                          {
+                            "at": "13.3 SIZE OF THE",
+                            "notes": "How big is a nucleus?"
+                          },
+                          {
+                            "at": "Example 13.1",
+                            "notes": "One density for every nucleus"
                           },
                           {
                             "at": "13.4 MASS-ENERGY AND NUCLEAR",
-                            "notes": "Mass–energy and mass defect"
+                            "notes": "Mass is a form of energy"
                           },
                           {
                             "at": "13.4.2 Nuclear binding energy",
+                            "notes": "The missing mass"
+                          },
+                          {
+                            "at": "Example 13.3",
+                            "notes": "Binding energy, worked out"
+                          },
+                          {
+                            "at": "If a certain number of neutrons",
                             "notes": "Binding energy per nucleon"
+                          },
+                          {
+                            "at": "We can draw some conclusions",
+                            "notes": "Why the curve is flat, and why it falls"
                           },
                           {
                             "at": "13.5 NUCLEAR FORCE",
                             "notes": "The nuclear force"
                           },
                           {
+                            "at": "13.6 RADIOACTIVITY",
+                            "notes": "Which nuclei last?"
+                          },
+                          {
                             "at": "13.7 NUCLEAR ENERGY",
-                            "notes": "Nuclear energy: fission and fusion"
+                            "notes": "The Q-value of a reaction"
+                          },
+                          {
+                            "at": "13.7.1 Fission",
+                            "notes": "Fission: splitting the heavy"
+                          },
+                          {
+                            "at": "The disintegration energy in fission",
+                            "notes": "Keeping a chain reaction in hand"
+                          },
+                          {
+                            "at": "13.7.2 Nuclear fusion",
+                            "notes": "Fusion: climbing the barrier"
+                          },
+                          {
+                            "at": "The fusion reaction in the",
+                            "notes": "How the Sun burns hydrogen"
+                          },
+                          {
+                            "at": "13.7.3 Controlled thermonuclear fusion",
+                            "notes": "Fusion on Earth"
                           }
                         ]
                       },
-                      "cards": 8,
-                      "mnemonics": 3
+                      "cards": 15,
+                      "mnemonics": 5
                     }
                   ]
                 },

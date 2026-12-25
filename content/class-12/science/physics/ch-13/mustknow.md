@@ -25,6 +25,12 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Nuclear fusion:** joining of light nuclei into a heavier one with energy release.
 - **Chain reaction:** neutrons from one fission cause further fissions.
 - **Q-value of a reaction:** energy released in a nuclear reaction, (mass lost) × $c^2$.
+- **Isotopes, same Z:** same element, different numbers of neutrons.
+- **Isobars, same A:** different elements, same number of nucleons.
+- **Isotones, same N:** same number of neutrons, different Z.
+- **Neutron discovery (Chadwick, 1932):** neutral radiation from beryllium knocked protons out of paraffin.
+- **Thermonuclear fusion:** fusion made possible by very high temperature.
+- **Coulomb barrier:** repulsion two nuclei must overcome before they fuse.
 
 ## Key formulas
 
@@ -42,6 +48,14 @@ $E_b=\Delta M\,c^2$; 1 u ≡ 931.5 MeV.
 
 :::formula Q-value
 $Q=(\Sigma m_\text{reactants}-\Sigma m_\text{products})c^2$; $Q>0$ exothermic.
+:::
+
+:::formula Mass defect from atomic masses
+$\Delta M=Zm_\text{H}+(A-Z)m_n-M_\text{atom}$; the electrons cancel.
+:::
+
+:::formula Coulomb barrier
+$U=\dfrac{1}{4\pi\varepsilon_0}\dfrac{Z_1Z_2e^2}{d}$, $d$ = distance between centres on touching.
 :::
 
 ## Answer skeletons
@@ -68,6 +82,11 @@ Mass $Am$, volume $\frac43\pi R_0^3A$ [1] → $\rho=3m/4\pi R_0^3$, no $A$ [1]
 - **Why fusion needs ~10⁷ K:** nuclei need enough energy to overcome Coulomb repulsion.
 - **Nuclear force between n–n, p–p, n–p:** about equal.
 - **Range of nuclear force:** a few femtometres.
+- **Neutron–proton ratio:** about 1 in light stable nuclei, about 1.5 in heavy ones.
+- **Barrier for two protons:** about 400 keV.
+- **Conserved in a nuclear reaction:** number of protons and number of neutrons.
+- **Fuel of the Sun:** hydrogen; four protons become one helium nucleus.
+- **Mass turned into energy in fusion:** about 0.7% of the hydrogen.
 
 ## Mark-losing traps
 
@@ -79,8 +98,16 @@ If atomic masses are given, use the hydrogen atom mass in place of $m_p$ so the 
 Stability is judged by BE per nucleon, not total binding energy.
 :::
 
+:::tip More binding, less mass
+Binding energy has already left the nucleus: a tightly bound nucleus is lighter.
+:::
+
+:::tip Rounding too soon
+Keep six decimals in u until you have subtracted.
+:::
+
 :::tip Radioactivity is out
-Radioactive decay law, half-life and α, β, γ decay are not in the 2026–27 syllabus.
+Half-life and the decay law are not in the book or the 2026–27 syllabus. The book has one short section on α, β and γ.
 :::
 
 :::tip Unit conversion
