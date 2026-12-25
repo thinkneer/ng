@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 physics ch-04 · 2026-12-25 05:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -282,7 +281,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] physics ch-01
 - [x] physics ch-02 (25 Dec 2026)
 - [x] physics ch-03
-- [ ] physics ch-04
+- [x] physics ch-04 · 25 Dec 2026
 - [ ] physics ch-05
 - [ ] physics ch-06
 - [ ] physics ch-07
@@ -486,3 +485,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-24 23:45 UTC · Class 12 · Priority 3: english-core internal assessment · 5 new chapters in a new unit (skills-listening, skills-speaking, project-plan, project-report, project-viva; no questions.json, like the practicals): three listening scripts with answers, a marked discussion, words to hear (`ng-say`), one sample project followed from question to viva with an 824-word report, 20 viva questions, 11 own figures, 40 cards, 18 new dictionary entries, timeline +3 (1917, 1918, 1936) · videos 4 for all (TED ×3, ETJ English) / 0 admin-only / 0 X cards · **Priority 3 done** · next: Class 12 lane A, physics ch-02 (detailed pass + recipe)
 - 2026-12-25 01:31 UTC · Class 12 · physics ch-02 Electrostatic Potential and Capacitance, detailed pass · NCERT map line under every section, three new sections (field from a V–x graph, charges and dipoles in an external field, a dielectric inside the capacitor), 7 new figures with pins, `ng-steps` on a slab becoming polarised, 7 new quick checks, `sheets.md` (3 derivations + *Where did half the energy go?*), questions 20 → 31, cards 11 → 14, 5 new dictionary words, 1 timeline event (Green 1828), recipe 9 → 12 sections; videos +1 for all (now 5), 0 admin-only, X: not searched again (none credible on 17 Dec); no layout map (298 blocks read back differently) · next: physics ch-03
 - 2026-12-25 03:32 UTC · Class 12 · physics ch-03 Current Electricity, detailed pass · 7 → 13 sections with NCERT map lines, 9 pinned figures, heater-settling and out-of-balance-bridge graphs, first Sheets page, questions 18 → 31, deck 15, 5 videos, 5 new dictionary entries, recipe 13/13 (no layout map) · next: physics ch-04
+- 2026-12-25 05:32 UTC · Class 12 · physics ch-04 Moving Charges and Magnetism, detailed pass · 9 → 15 sections with NCERT map lines, 11 new pinned figures, thick-wire graph, first Sheets page (torque, parallel currents, *One wire, which coil turns hardest?*), questions 14 → 31, deck 15, 6 videos for all (+3) + 1 admin-only, 4 new dictionary words, recipe 15/15 (no layout map); no timeline event added (ch-04 has three, d'Arsonval is under ch-17); X: not searched again · next: physics ch-05

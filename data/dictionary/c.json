@@ -81,6 +81,35 @@
    ]
   },
   {
+   "id": "calibrate",
+   "word": "calibrate",
+   "kind": "word",
+   "pos": "verb",
+   "say": "KAL-ih-brayt",
+   "short": "to mark or check the scale of an instrument against known values",
+   "senses": [
+    {
+     "meaning": "To mark or correct the scale of a measuring instrument by comparing it with known values.",
+     "example": "After adding the shunt, we calibrated the scale to read amperes.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From calibre, the inside width of a gun barrel, first of the measuring of barrels.",
+   "forms": [
+    "calibrated",
+    "calibrating",
+    "calibration"
+   ],
+   "related": [
+    "galvanometer",
+    "ammeter",
+    "voltmeter"
+   ]
+  },
+  {
    "id": "calorimeter",
    "word": "calorimeter",
    "kind": "term",
@@ -5575,6 +5604,28 @@
     "electric-current",
     "drift-velocity",
     "resistivity"
+   ]
+  },
+  {
+   "id": "current-element",
+   "word": "current element",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KUR-unt EL-uh-munt",
+   "short": "a tiny length of wire times the current in it, I dl",
+   "senses": [
+    {
+     "meaning": "A very short piece dl of a wire carrying current I, treated as a vector I dl along the current; the source of field in the Biot–Savart law.",
+     "example": "Each current element of the loop is at right angles to the line joining it to the centre.",
+     "subject": "physics",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "related": [
+    "biot-savart-law",
+    "electric-current"
    ]
   },
   {
