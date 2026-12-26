@@ -59,8 +59,8 @@ export const mileHref = (id, step) => `#/ai/${id}${step ? `/${step}` : ''}`;
 /** Home's next task for a reader whose class is AI: the next step of the milestone they are on. */
 export function roadTask(road) {
   const seen = onRoad(road), m = seen[seen.length - 1], st = mileState(m.id), s = STEPS.find((x) => x.id === st.next);
-  if (!s) return { kicker: `Milestone ${m.number} passed`, title: 'Look back down the road', sub: m.can, href: '#/ai' };
-  return { kicker: `The AI road · milestone ${m.number}`, title: m.title, sub: `Next: ${s.name}. ${s.sub}.`, href: mileHref(m.id, s.id) };
+  if (!s) return { kicker: `Milestone ${m.number} passed`, title: 'Look back down the road', sub: m.can, href: '#/ai', road: true };
+  return { kicker: `The AI road · milestone ${m.number}`, title: m.title, sub: `Next: ${s.name}. ${s.sub}.`, href: mileHref(m.id, s.id), road: true };
 }
 /** mile.md → { watch: '…markdown…', … } */
 export function mileParts(src) {
