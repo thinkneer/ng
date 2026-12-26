@@ -5,6 +5,8 @@
 //   node scripts/requests.mjs article-text <id>        → the saved text of a pasted link (rows with "saved": true)
 //   node scripts/requests.mjs article <id> <notes.md>  → save our notes on a pasted link (status/articles.md); marks it done
 //   node scripts/requests.mjs article-fail <id> "<why>" → the article could not be read: nothing written, the reason shown
+//   node scripts/requests.mjs private                  → the private guide, its pages and every question (status/private-guide.md)
+//   node scripts/requests.mjs private-answer <id> <answer.md> · private-page <page.md>   → write to it
 //   node scripts/requests.mjs done <id> "<line>"       → after the PR is merged: what was built (≤ 300 characters, with its app route)
 // The run key is read from $NG_RUN_KEY or the file named by $NG_RUN_KEY_FILE (default /mnt/project-files/requests/run-key.txt,
 // the project's private folder). It is never committed: only its SHA-256 is in supabase/migrations/015_requests.sql.
@@ -36,11 +38,25 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) try {
     const rows = await rpc('requests_for_run', { p_key: key });
     // pasted links (migration 016, status/articles.md); before 016 is run there are simply none
     const links = await rpc('articles_for_run', { p_key: key }).catch((e) => { if (/PGRST202/.test(e.message)) return []; throw e; });
-    console.log(JSON.stringify([...rows, ...links.map(({ page, ...a }) => ({ ...a, saved: !!page }))].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
+    // the private guide's open questions (migration 018, status/private-guide.md): only that they exist, never their words
+    const asks = (await rpc('private_notes_for_run', { p_key: key }).catch((e) => { if (/PGRST202/.test(e.message)) return []; throw e; })).filter((n) => n.kind === 'ask' && n.status === 'open');
+    console.log(JSON.stringify([...rows, ...asks.map((a) => ({ id: a.id, kind: 'private', created_at: a.created_at })), ...links.map(({ page, ...a }) => ({ ...a, saved: !!page }))].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
   } else if (cmd === 'article-text') {
     const p = (await rpc('articles_for_run', { p_key: key })).find((a) => a.id === id)?.page;
     if (!p) throw new Error(`no saved text for ${id}`);
     console.log([p.title, [p.author, p.site, p.published].filter(Boolean).join(' · '), ...p.blocks.map((b) => (/^h/.test(b.k) ? `## ${b.t}` : b.t))].join('\n\n'));
+  } else if (cmd === 'private') {
+    console.log(JSON.stringify(await rpc('private_notes_for_run', { p_key: key }), null, 2));
+  } else if (cmd === 'private-answer' || cmd === 'private-page') {
+    const file = cmd === 'private-answer' ? line : id;
+    if (!file || !relative(ROOT, resolve(file)).startsWith('..')) throw new Error('usage: private-answer <id> <answer.md> | private-page <page.md>, with the file outside the repo (it is public), e.g. in /tmp');
+    const text = readFileSync(file, 'utf8');
+    if (cmd === 'private-answer') console.log(await rpc('private_answer_by_run', { p_key: key, p_id: id, p_body: text.trim() }) ? `answered: ${id}` : `not open (already answered or removed): ${id}`);
+    else {
+      const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]+)$/), head = m && Object.fromEntries(m[1].split('\n').map((l) => [l.slice(0, l.indexOf(':')).trim(), l.slice(l.indexOf(':') + 1).trim()]));
+      if (!head?.slug || !head.title) throw new Error('the page starts with --- slug / section / sort / title / line ---');
+      await rpc('private_page_by_run', { p_key: key, p_page: { ...head, body: m[2].trim() } }); console.log(`saved: ${head.slug}`);
+    }
   } else if (cmd === 'article' || cmd === 'article-fail') {
     if (!/^[0-9a-f-]{36}$/i.test(id || '') || !line.trim()) throw new Error(`usage: article <id> <notes.md> | article-fail <id> "<why>"`);
     let art = { result: line.slice(0, 300) };
@@ -58,7 +74,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) try {
     const ok = await rpc(cmd === 'done' ? 'request_done_by_run' : 'request_progress_by_run', { p_key: key, p_id: id, p_result: line.slice(0, 300) });
     console.log(ok ? `${cmd}: ${id}` : `not open (already done or cancelled): ${id}`);
   } else {
-    console.log('usage: node scripts/requests.mjs open | progress <id> "<line>" | done <id> "<line>" | article-text <id> | article <id> <notes.md> | article-fail <id> "<why>"');
+    console.log('usage: node scripts/requests.mjs open | progress <id> "<line>" | done <id> "<line>" | article-text <id> | article <id> <notes.md> | article-fail <id> "<why>" | private | private-answer <id> <answer.md> | private-page <page.md>');
     process.exit(1);
   }
 } catch (e) {
