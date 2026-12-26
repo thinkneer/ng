@@ -225,6 +225,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026, Class 12 Chemistry ch-01:** one question, *how many particles, and what share is solvent?*, joins concentration, Raoult's law, all four colligative properties and van't Hoff.
+- Draw the count: ten squares that split or pair give i = 1.8 and 0.6 by counting, before any formula for α.
+- Read "abnormal" facts both ways and test them: the old notes said a dimer shows half the molar mass (it is double).
+- Splitting 9 long sections into 23 short ones frees words: the first draft was 4 380, trimmed to 3 600 by dropping sentences that repeat the figure caption.
+- Pins on the wall between two containers hide nothing; pins above a crowded surface hide its label.
 - **26 Dec 2026, Class 12 Physics ch-14:** a chapter of facts became one story: too few carriers, supply them, put up a wall, lower the wall, use it as a gate.
 - A tiny fraction convinces when worked out: one atom in a million gives three million times more carriers.
 - One set of axes with three curves (no battery, forward, reverse) replaces two pages on bias; the same figure answers a 3-mark question.

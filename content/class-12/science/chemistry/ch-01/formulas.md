@@ -7,7 +7,8 @@ Mass % $=\dfrac{w_\text{component}}{w_\text{solution}}\times100$;   ppm $=\dfr
 Mole fraction $x_i=\dfrac{n_i}{\sum n}$, $x_1+x_2=1$<br>
 Molarity $M=\dfrac{n_2}{V_\text{soln}(\text{L})}$ (mol L$^{-1}$) — **changes with $T$**<br>
 Molality $m=\dfrac{n_2}{W_1(\text{kg})}=\dfrac{1000\,w_2}{M_2\,w_1(\text{g})}$ (mol kg$^{-1}$) — **$T$-independent**<br>
-$M\to m$: $m=\dfrac{1000\,M}{1000\,d-M\,M_2}$ ($d$ in g mL$^{-1}$, $M_2$ = molar mass of solute)
+$M\to m$: $m=\dfrac{1000\,M}{1000\,d-M\,M_2}$ ($d$ in g mL$^{-1}$, $M_2$ = molar mass of solute)<br>
+Dilution: $M_1V_1=M_2V_2$ (moles of solute stay the same)
 :::
 
 - Mass %, ppm, $x$, $m$ do not depend on $T$; $M$ and % (w/V) do (volume expands on heating).
@@ -88,7 +89,9 @@ $K_b=\dfrac{R\,M_1\,T_b^2}{1000\,\Delta_\text{vap}H}$,   $K_f=\dfrac{R\,M_1\,T
 :::formula
 $i=\dfrac{\text{normal molar mass}}{\text{abnormal (observed) molar mass}}=\dfrac{\text{observed colligative property}}{\text{calculated colligative property}}$<br>
 $\Delta T_b=iK_bm,\quad \Delta T_f=iK_fm,\quad \pi=iCRT,\quad \dfrac{\Delta p}{p_1^\circ}=i\dfrac{n_2}{n_1}$<br>
-Dissociation into $n$ ions: $\alpha=\dfrac{i-1}{n-1}$   Association of $n$ molecules: $\alpha=\dfrac{1-i}{1-\frac1n}$
+Dissociation into $n$ ions: $\alpha=\dfrac{i-1}{n-1}$   Association of $n$ molecules: $\alpha=\dfrac{1-i}{1-\frac1n}$<br>
+By counting one mole: $i=1-\alpha+n\alpha$ (splits), $i=1-\alpha+\dfrac{\alpha}{n}$ (joins)<br>
+Weak acid HA: $\alpha=i-1$, $K_a=\dfrac{C\alpha^2}{1-\alpha}$
 :::
 
 - Complete dissociation: KCl, NaCl $i=2$; K$_2$SO$_4$, CaCl$_2$ $i=3$; AlCl$_3$, K$_3$[Fe(CN)$_6$] $i=4$; Al$_2$(SO$_4$)$_3$, K$_4$[Fe(CN)$_6$] $i=5$; glucose, urea $i=1$.
