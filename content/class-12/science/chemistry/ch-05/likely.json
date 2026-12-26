@@ -3,8 +3,8 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Write the IUPAC names of [Co(NH₃)₅Cl]Cl₂, K₃[Fe(CN)₆] and [Pt(NH₃)₂Cl₂], and the formula of tris(ethane-1,2-diamine)chromium(III) chloride.",
-      "marks": "2 or 3",
+      "ask": "Write the IUPAC names of [Co(NH₃)₄(H₂O)Cl]Cl₂ and K₂[Ni(CN)₄], and the formulas of tris(ethane-1,2-diamine)chromium(III) chloride and diamminedichloridoplatinum(II).",
+      "marks": "3",
       "seen": [
         "2017",
         "2018",
@@ -18,7 +18,8 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "pentaamminechloridocobalt(III) chloride; potassium hexacyanidoferrate(III); diamminedichloridoplatinum(II); [Cr(en)₃]Cl₃"
+      "practice": "chem-c05-q03",
+      "answer": "tetraammineaquachloridocobalt(III) chloride; potassium tetracyanidonickelate(II); [Cr(en)₃]Cl₃; [Pt(NH₃)₂Cl₂]"
     },
     {
       "id": "lk-02",
@@ -34,12 +35,13 @@
         "2026"
       ],
       "stars": 3,
+      "practice": "chem-c05-q04",
       "answer": "dsp², square planar, diamagnetic; sp³, tetrahedral, paramagnetic; sp³d², octahedral, paramagnetic (outer orbital)"
     },
     {
       "id": "lk-03",
-      "ask": "Define crystal field splitting energy. Write the d⁴ or d⁵ configuration when Δo > P and when Δo < P. Why is [Ti(H₂O)₆]³⁺ violet?",
-      "marks": "2 or 3",
+      "ask": "Define crystal field splitting energy. Write the configuration of a d⁵ ion when Δo > P and when Δo < P. Why is [Ti(H₂O)₆]³⁺ violet?",
+      "marks": "3",
       "seen": [
         "2017",
         "2022",
@@ -49,11 +51,13 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c05-q05",
+      "answer": "t2g⁵ eg⁰ (low spin) and t2g³ eg² (high spin); the one d electron absorbs blue-green light, so violet is seen"
     },
     {
       "id": "lk-04",
-      "ask": "Name the isomerism shown by [Co(NH₃)₅(NO₂)]Cl₂, [Co(en)₃]Cl₃ and [Pt(NH₃)₂Cl₂]. Draw the isomers of one of them.",
+      "ask": "Name the isomerism shown by [Co(NH₃)₅(NO₂)]Cl₂ through its nitrite ligand and by [Pt(NH₃)₂Cl₂]. Draw the two optical isomers of [Co(en)₃]³⁺.",
       "marks": "2",
       "seen": [
         "2017",
@@ -66,7 +70,8 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "linkage (also ionisation); optical; geometrical"
+      "practice": "chem-c05-q06",
+      "answer": "linkage; geometrical (cis and trans); two mirror-image octahedra, d and l"
     },
     {
       "id": "lk-05",
@@ -77,6 +82,7 @@
         "2026"
       ],
       "stars": 1,
+      "practice": "chem-c05-q07",
       "answer": "the en complex: five-membered chelate rings"
     }
   ]

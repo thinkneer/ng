@@ -337,5 +337,127 @@
     ],
     "hint": "Count the d electrons of Fe²⁺ and Fe³⁺ first. Then ask whether the ligand is strong-field (pairs them) or weak-field (does not).",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
+  },
+  {
+    "id": "chem-c05-q03",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Write the IUPAC names of (i) $\\ce{[Co(NH3)4(H2O)Cl]Cl2}$ (ii) $\\ce{K2[Ni(CN)4]}$. [2]<br>(b) Write the formulas of (i) tris(ethane-1,2-diamine)chromium(III) chloride (ii) diamminedichloridoplatinum(II). [1]",
+    "hint": "Find the oxidation state of the metal first. Then ask which part is the complex, the cation or the anion: that decides the ending of the metal’s name.",
+    "model_answer": "*How much to write: 6 lines · 4 minutes*\n\n**(a)(i)** The complex is the <u>cation</u>, with charge $+2$.\n\nOxidation state: $x+4(0)+0+(-1)=+2$, so $x=+3$.\n\nLigands in <u>alphabetical order</u>: ammine, aqua, chlorido.\n\n**<mark>tetraammineaquachloridocobalt(III) chloride</mark>**\n\n**(a)(ii)** The complex is the <u>anion</u>, with charge $-2$, so nickel becomes <u>nickelate</u>.\n\nOxidation state: $x+4(-1)=-2$, so $x=+2$.\n\n**potassium tetracyanidonickelate(II)**\n\n**(b)(i)** Three neutral en on $\\ce{Cr^3+}$ give a $+3$ ion, so three $\\ce{Cl-}$ are needed: $\\boxed{\\ce{[Cr(en)3]Cl3}}$\n\n**(b)(ii)** $\\ce{Pt^2+}$ with two $\\ce{Cl-}$ inside is neutral, so there is no counter ion: $\\boxed{\\ce{[Pt(NH3)2Cl2]}}$\n\n:::tip Your answer must contain\n- ligands in alphabetical order; prefixes such as tetra do not count\n- <u>ammine</u> with two m’s, <u>chlorido</u> and <u>cyanido</u>\n- the oxidation state in Roman numerals\n- **-ate** only when the complex is an anion\n:::\n\n**Marks are lost for:** \"potassium tetracyanidonickel(II)\"; writing \"dipotassium\" or \"dichloride\" (counter ions are not counted in the name); leaving out the square brackets in (b).",
+    "scheme": [
+      {
+        "step": "(a)(i) tetraammineaquachloridocobalt(III) chloride",
+        "marks": 1
+      },
+      {
+        "step": "(a)(ii) potassium tetracyanidonickelate(II)",
+        "marks": 1
+      },
+      {
+        "step": "(b) [Cr(en)₃]Cl₃ (½) and [Pt(NH₃)₂Cl₂] (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Naming"
+  },
+  {
+    "id": "chem-c05-q04",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Use valence bond theory to give the hybridisation, shape and magnetic behaviour of (i) $\\ce{[Ni(CN)4]^2-}$ (ii) $\\ce{[NiCl4]^2-}$ (iii) $\\ce{[CoF6]^3-}$. Which of them is an outer-orbital complex? (Ni: Z = 28, Co: Z = 27)",
+    "hint": "Write the d configuration of the ion, then ask one question each time: is this ligand strong enough to pair the electrons?",
+    "model_answer": "*How much to write: three short parts with box diagrams · 6 minutes*\n\nOxidation states: Ni is $+2$ in both, so <u>$3d^8$</u>. Co is $+3$, so <u>$3d^6$</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 270 188\" role=\"img\" aria-label=\"Valence bond box diagrams for three complexes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<rect x=\"6\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M11.5,40 V29.5 M9.5,32 L11.5,29.5 L13.5,32 M17.5,29 V39.5 M15.5,37 L17.5,39.5 L19.5,37\" stroke-width=\"1\"/><rect x=\"23\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M28.5,40 V29.5 M26.5,32 L28.5,29.5 L30.5,32 M34.5,29 V39.5 M32.5,37 L34.5,39.5 L36.5,37\" stroke-width=\"1\"/><rect x=\"40\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M45.5,40 V29.5 M43.5,32 L45.5,29.5 L47.5,32 M51.5,29 V39.5 M49.5,37 L51.5,39.5 L53.5,37\" stroke-width=\"1\"/><rect x=\"57\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M62.5,40 V29.5 M60.5,32 L62.5,29.5 L64.5,32 M68.5,29 V39.5 M66.5,37 L68.5,39.5 L70.5,37\" stroke-width=\"1\"/><rect x=\"74\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"99\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"124\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"141\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"158\" y=\"26\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"6\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M11.5,102 V91.5 M9.5,94 L11.5,91.5 L13.5,94 M17.5,91 V101.5 M15.5,99 L17.5,101.5 L19.5,99\" stroke-width=\"1\"/><rect x=\"23\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M28.5,102 V91.5 M26.5,94 L28.5,91.5 L30.5,94 M34.5,91 V101.5 M32.5,99 L34.5,101.5 L36.5,99\" stroke-width=\"1\"/><rect x=\"40\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M45.5,102 V91.5 M43.5,94 L45.5,91.5 L47.5,94 M51.5,91 V101.5 M49.5,99 L51.5,101.5 L53.5,99\" stroke-width=\"1\"/><rect x=\"57\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M65.5,102 V91.5 M63.5,94 L65.5,91.5 L67.5,94\" stroke-width=\"1\"/><rect x=\"74\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M82.5,102 V91.5 M80.5,94 L82.5,91.5 L84.5,94\" stroke-width=\"1\"/><rect x=\"99\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"124\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"141\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"158\" y=\"88\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"6\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M11.5,164 V153.5 M9.5,156 L11.5,153.5 L13.5,156 M17.5,153 V163.5 M15.5,161 L17.5,163.5 L19.5,161\" stroke-width=\"1\"/><rect x=\"23\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M31.5,164 V153.5 M29.5,156 L31.5,153.5 L33.5,156\" stroke-width=\"1\"/><rect x=\"40\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M48.5,164 V153.5 M46.5,156 L48.5,153.5 L50.5,156\" stroke-width=\"1\"/><rect x=\"57\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M65.5,164 V153.5 M63.5,156 L65.5,153.5 L67.5,156\" stroke-width=\"1\"/><rect x=\"74\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><path d=\"M82.5,164 V153.5 M80.5,156 L82.5,153.5 L84.5,156\" stroke-width=\"1\"/><rect x=\"99\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"124\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"141\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"158\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"183\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"200\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"217\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"234\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/><rect x=\"251\" y=\"150\" width=\"17\" height=\"17\" stroke-width=\"1\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"6\" y=\"18\" text-anchor=\"start\" font-size=\"11\">[Ni(CN)₄]²⁻: dsp², 0 unpaired</text><text x=\"82.5\" y=\"38.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"48.5\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">3d</text><text x=\"107.5\" y=\"38.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"107.5\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">4s</text><text x=\"132.5\" y=\"38.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"38.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"55\" text-anchor=\"middle\" font-size=\"10\">4p</text><text x=\"6\" y=\"80\" text-anchor=\"start\" font-size=\"11\">[NiCl₄]²⁻: sp³, 2 unpaired</text><text x=\"48.5\" y=\"117\" text-anchor=\"middle\" font-size=\"10\">3d</text><text x=\"107.5\" y=\"100.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"107.5\" y=\"117\" text-anchor=\"middle\" font-size=\"10\">4s</text><text x=\"132.5\" y=\"100.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"100.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"166.5\" y=\"100.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"117\" text-anchor=\"middle\" font-size=\"10\">4p</text><text x=\"6\" y=\"142\" text-anchor=\"start\" font-size=\"11\">[CoF₆]³⁻: sp³d², 4 unpaired</text><text x=\"48.5\" y=\"179\" text-anchor=\"middle\" font-size=\"10\">3d</text><text x=\"107.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"107.5\" y=\"179\" text-anchor=\"middle\" font-size=\"10\">4s</text><text x=\"132.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"166.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"149.5\" y=\"179\" text-anchor=\"middle\" font-size=\"10\">4p</text><text x=\"191.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"208.5\" y=\"162.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:#E0B400\" font-weight=\"700\">xx</text><text x=\"225.5\" y=\"179\" text-anchor=\"middle\" font-size=\"10\">4d</text></g>\n</svg>\n<figcaption>Arrows are the metal’s own electrons; xx is a pair given by a ligand.</figcaption>\n</figure>\n\n**(i) $\\ce{[Ni(CN)4]^2-}$:** $\\ce{CN-}$ is a <u>strong-field ligand</u>. It pairs the 3d electrons and frees one 3d orbital.<br>\n**$dsp^2$, square planar, diamagnetic** (no unpaired electron).\n\n**(ii) $\\ce{[NiCl4]^2-}$:** $\\ce{Cl-}$ is a <u>weak-field ligand</u>, so there is no pairing and no free 3d orbital.<br>\n**$sp^3$, tetrahedral, paramagnetic** (2 unpaired electrons).\n\n**(iii) $\\ce{[CoF6]^3-}$:** $\\ce{F-}$ is a <u>weak-field ligand</u>, so there is no pairing. Six orbitals are needed, so two 4d orbitals are used.<br>\n**$sp^3d^2$, octahedral, paramagnetic** (4 unpaired electrons).\n\n<mark>$\\ce{[CoF6]^3-}$ is the outer-orbital complex, because it uses the outer 4d orbitals.</mark>\n\n:::tip Your answer must contain\n- the oxidation state and d configuration of each metal ion\n- strong or weak ligand, so <u>pairing or no pairing</u>\n- hybridisation, shape and magnetic behaviour for all three\n- the outer-orbital complex, with <u>4d</u> as the reason\n:::\n\n**Marks are lost for:** calling $\\ce{[Ni(CN)4]^2-}$ tetrahedral because it has four ligands; giving the magnetic behaviour without the number of unpaired electrons; calling $\\ce{[NiCl4]^2-}$ outer-orbital (it uses no d orbital).",
+    "scheme": [
+      {
+        "step": "(i) dsp², square planar, diamagnetic, because CN⁻ pairs the electrons",
+        "marks": 1
+      },
+      {
+        "step": "(ii) sp³, tetrahedral, paramagnetic with 2 unpaired electrons",
+        "marks": 1
+      },
+      {
+        "step": "(iii) sp³d², octahedral, paramagnetic with 4 unpaired electrons (½); it is the outer-orbital complex, as it uses 4d (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Valence bond theory"
+  },
+  {
+    "id": "chem-c05-q05",
+    "chapter": "ch-05",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Define crystal field splitting energy, $\\Delta_o$. [1]<br>(b) Write the electronic configuration of a $d^5$ ion in an octahedral field when (i) $\\Delta_o>P$ (ii) $\\Delta_o<P$. [1]<br>(c) Why is $\\ce{[Ti(H2O)6]^3+}$ violet? [1]",
+    "hint": "In (b), decide what costs less for the fourth and fifth electrons: pairing up below or jumping the gap. In (c), start from the number of d electrons in Ti³⁺.",
+    "model_answer": "*How much to write: 7 lines and a small level diagram · 5 minutes*\n\n**(a)** When six ligands approach a metal ion, its five d orbitals split into a lower set ($t_{2g}$) and an upper set ($e_g$). <mark>The energy difference between these two sets in an octahedral field is the crystal field splitting energy, $\\Delta_o$.</mark>\n\n**(b)** $P$ is the energy needed to <u>pair</u> two electrons in one orbital.\n\n**(i)** $\\Delta_o>P$: pairing costs less, so all five stay below: $\\boxed{t_{2g}^5\\,e_g^0}$ (low spin)\n\n**(ii)** $\\Delta_o<P$: jumping costs less, so each orbital gets one: $\\boxed{t_{2g}^3\\,e_g^2}$ (high spin)\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 304 158\" role=\"img\" aria-label=\"Filling of d5 in a strong and a weak octahedral field\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<path d=\"M45.0,42 H63.0\" stroke-width=\"2\"/><path d=\"M69.0,42 H87.0\" stroke-width=\"2\"/><path d=\"M33.0,122 H51.0\" stroke-width=\"2\"/><path d=\"M57.0,122 H75.0\" stroke-width=\"2\"/><path d=\"M81.0,122 H99.0\" stroke-width=\"2\"/><path d=\"M205.0,72 H223.0\" stroke-width=\"2\"/><path d=\"M229.0,72 H247.0\" stroke-width=\"2\"/><path d=\"M193.0,122 H211.0\" stroke-width=\"2\"/><path d=\"M217.0,122 H235.0\" stroke-width=\"2\"/><path d=\"M241.0,122 H259.0\" stroke-width=\"2\"/><path d=\"M16,44 V120 M12,49 L16,44 L20,49 M12,115 L16,120 L20,115\" stroke=\"#E0B400\" stroke-width=\"1.6\"/><path d=\"M176,74 V120 M172,79 L176,74 L180,79 M172,115 L176,120 L180,115\" stroke=\"#E0B400\" stroke-width=\"1.6\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"42.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑↓</text><text x=\"66.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑↓</text><text x=\"90.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"214.0\" y=\"68\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"238.0\" y=\"68\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"202.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"226.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"250.0\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">↑</text><text x=\"94\" y=\"46\" text-anchor=\"start\" font-size=\"12\">e<tspan dy=\"3\" font-size=\"10\">g</tspan></text><text x=\"106\" y=\"126\" text-anchor=\"start\" font-size=\"12\">t<tspan dy=\"3\" font-size=\"10\">2g</tspan></text><text x=\"254\" y=\"76\" text-anchor=\"start\" font-size=\"12\">e<tspan dy=\"3\" font-size=\"10\">g</tspan></text><text x=\"266\" y=\"126\" text-anchor=\"start\" font-size=\"12\">t<tspan dy=\"3\" font-size=\"10\">2g</tspan></text><text x=\"22\" y=\"86\" text-anchor=\"start\" font-size=\"11\">Δ<tspan dy=\"3\" font-size=\"10\">o</tspan></text><text x=\"182\" y=\"101\" text-anchor=\"start\" font-size=\"11\">Δ<tspan dy=\"3\" font-size=\"10\">o</tspan></text><text x=\"70\" y=\"14\" text-anchor=\"middle\" font-size=\"12\">Δ<tspan dy=\"3\" font-size=\"10\">o</tspan><tspan dy=\"-3\"> &gt; P</tspan></text><text x=\"230\" y=\"14\" text-anchor=\"middle\" font-size=\"12\">Δ<tspan dy=\"3\" font-size=\"10\">o</tspan><tspan dy=\"-3\"> &lt; P</tspan></text><text x=\"70\" y=\"148\" text-anchor=\"middle\" font-size=\"11\">low spin: 1 unpaired</text><text x=\"230\" y=\"148\" text-anchor=\"middle\" font-size=\"11\">high spin: 5 unpaired</text></g>\n</svg>\n<figcaption>The same five electrons in a large gap (left) and a small gap (right).</figcaption>\n</figure>\n\n**(c)** $\\ce{Ti^3+}$ is <u>$3d^1$</u>, with its one electron in $t_{2g}$. The electron absorbs <u>blue-green light</u> and jumps to $e_g$ (a <u>d–d transition</u>):\n\n$$t_{2g}^1\\,e_g^0\\rightarrow t_{2g}^0\\,e_g^1$$\n\nThe light that is left gives the <u>complementary colour, violet</u>.\n\n:::tip Your answer must contain\n- \"energy difference between $t_{2g}$ and $e_g$\"\n- both configurations with the electrons adding up to 5\n- $3d^1$, the d–d transition and the <u>colour absorbed</u>\n:::\n\n**Marks are lost for:** writing $\\Delta_o$ as the energy of $e_g$ alone; interchanging (i) and (ii); saying that the complex absorbs violet light.",
+    "scheme": [
+      {
+        "step": "(a) Energy difference between the $t_{2g}$ and $e_g$ sets when d orbitals split in an octahedral field",
+        "marks": 1
+      },
+      {
+        "step": "(b) $t_{2g}^5\\,e_g^0$ for $\\Delta_o>P$ (½) and $t_{2g}^3\\,e_g^2$ for $\\Delta_o<P$ (½)",
+        "marks": 1
+      },
+      {
+        "step": "(c) 3d¹: d–d transition absorbs blue-green light (½), so the complementary violet is seen (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Crystal field theory"
+  },
+  {
+    "id": "chem-c05-q06",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Name the type of isomerism shown by (i) $\\ce{[Co(NH3)5(NO2)]Cl2}$ through its $\\ce{NO2-}$ ligand (ii) $\\ce{[Pt(NH3)2Cl2]}$. [1]<br>(b) Draw the two optical isomers of $\\ce{[Co(en)3]^3+}$. [1]",
+    "hint": "For (a)(i), look for a ligand with two possible donor atoms. For (b), draw one octahedron, join neighbouring corners in pairs, then draw its mirror image.",
+    "model_answer": "*How much to write: 2 lines and one drawing · 3 minutes*\n\n**(a)(i)** <u>Linkage isomerism</u>: $\\ce{NO2-}$ is ambidentate and can bond through <u>N</u> ($\\ce{-NO2}$) or through <u>O</u> ($\\ce{-ONO}$).\n\n**(a)(ii)** <u>Geometrical (cis–trans) isomerism</u>: in the square plane the two Cl are next to each other or opposite.\n\n**(b)** $\\ce{[Co(en)3]^3+}$ has no plane of symmetry, so <mark>it cannot be superimposed on its mirror image</mark>:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 174\" role=\"img\" aria-label=\"The two optical isomers of tris(ethane-1,2-diamine)cobalt(III) ion\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<path d=\"M84,82 L84,38\"/><path d=\"M84,82 L110,58\" stroke-dasharray=\"3 2\"/><path d=\"M84,82 L128,82\"/><path d=\"M84,82 L84,126\"/><path d=\"M84,82 L58,106\"/><path d=\"M84,82 L40,82\"/><path class=\"u\" d=\"M84.0,20.0 Q112,16 123.2,45.8\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M146.0,82.0 Q142,140 84.0,144.0\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M44.8,118.2 Q20,118 22.0,82.0\" stroke-width=\"2.2\"/><path d=\"M256,82 L256,38\"/><path d=\"M256,82 L230,58\" stroke-dasharray=\"3 2\"/><path d=\"M256,82 L212,82\"/><path d=\"M256,82 L256,126\"/><path d=\"M256,82 L282,106\"/><path d=\"M256,82 L300,82\"/><path class=\"u\" d=\"M256.0,20.0 Q228,16 216.8,45.8\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M194.0,82.0 Q198,140 256.0,144.0\" stroke-width=\"2.2\"/><path class=\"u\" d=\"M295.2,118.2 Q320,118 318.0,82.0\" stroke-width=\"2.2\"/><path d=\"M170,14 V150\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"84.0\" y=\"32.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"117.3\" y=\"55.2\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"138.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"84.0\" y=\"140.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"50.7\" y=\"116.8\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"30.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"132\" y=\"30\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"148\" y=\"136\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"16\" y=\"116\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"76\" y=\"76\" text-anchor=\"end\" font-size=\"11\">Co</text><text x=\"256.0\" y=\"32.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"222.7\" y=\"55.2\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"202.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"256.0\" y=\"140.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"289.3\" y=\"116.8\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"310.0\" y=\"86.0\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"208\" y=\"30\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"192\" y=\"136\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"324\" y=\"116\" text-anchor=\"middle\" font-size=\"11\">en</text><text x=\"264\" y=\"76\" text-anchor=\"start\" font-size=\"11\">Co</text><text x=\"170\" y=\"166\" text-anchor=\"middle\" font-size=\"11\">mirror</text><text x=\"84\" y=\"166\" text-anchor=\"middle\" font-size=\"11\">d</text><text x=\"256\" y=\"166\" text-anchor=\"middle\" font-size=\"11\">l</text></g>\n</svg>\n<figcaption>Each curve is one en, joining two neighbouring corners. The two forms cannot be superimposed.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- the name of the isomerism with the <u>ligand or arrangement</u> that causes it\n- each en joining two <u>neighbouring</u> corners\n- a mirror line between the two drawings, labelled d and l\n:::\n\n**Marks are lost for:** drawing the same octahedron twice; joining opposite corners with en; writing \"optical\" for the square planar platinum complex, which has a plane of symmetry.",
+    "scheme": [
+      {
+        "step": "(a) (i) Linkage (½), (ii) geometrical (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) Two octahedra with three en each, drawn as mirror images (½ + ½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Isomerism"
+  },
+  {
+    "id": "chem-c05-q07",
+    "chapter": "ch-05",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "What is the chelate effect? Which is more stable, $\\ce{[Co(en)3]^3+}$ or $\\ce{[Co(NH3)6]^3+}$, and why?",
+    "hint": "Count the donor atoms on one en, and picture what an en does that a single ammonia cannot.",
+    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\n**Chelate effect:** a complex in which didentate or polydentate ligands form <u>rings</u> with the metal ion is <u>more stable</u> than a similar complex of <u>unidentate</u> ligands.\n\n**More stable:** <mark>$\\ce{[Co(en)3]^3+}$</mark>\n\n**Reason:** each en binds through <u>two nitrogen atoms</u> and closes a <u>five-membered ring</u> with cobalt, so the complex has three chelate rings. $\\ce{NH3}$ is unidentate and forms no ring. The donor atom is N in both, so the rings make the difference.\n\n**One more line for a strong answer:** three en set six $\\ce{NH3}$ free, so the number of particles goes up and <u>entropy increases</u>:\n\n$$\\begin{aligned}&\\ce{[Co(NH3)6]^3+ + 3en}\\\\&\\quad\\ce{-> [Co(en)3]^3+ + 6NH3}\\end{aligned}$$\n\n:::tip Your answer must contain\n- <u>ring formation</u> and <u>extra stability</u> in the definition\n- the complex named, not only \"the first one\"\n- en didentate, $\\ce{NH3}$ unidentate\n:::\n\n**Marks are lost for:** defining a chelate and leaving out stability; saying that en is stronger \"because it is bigger\".",
+    "scheme": [
+      {
+        "step": "Chelate effect: extra stability when a ligand forms rings with the metal ion",
+        "marks": 1
+      },
+      {
+        "step": "[Co(en)₃]³⁺ (½), because en is didentate and forms five-membered rings while NH₃ forms none (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Stability of complexes"
   }
 ]

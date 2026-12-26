@@ -38,8 +38,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] chemistry ch-02 Electrochemistry
 - [x] chemistry ch-03 Chemical Kinetics
 - [x] chemistry ch-04 The d- and f-Block Elements
-- [ ] chemistry ch-05 Coordination Compounds
-- [ ] chemistry ch-06 Haloalkanes and Haloarenes
+- [x] chemistry ch-05 Coordination Compounds
+- [x] chemistry ch-06 Haloalkanes and Haloarenes
 - [ ] chemistry ch-07 Alcohols, Phenols and Ethers
 - [ ] chemistry ch-08 Aldehydes, Ketones and Carboxylic Acids
 - [ ] chemistry ch-09 Amines
