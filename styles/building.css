@@ -127,3 +127,7 @@
 .hb__layer :has(> blockquote) + .hb__deeper { margin-top: var(--s-2); }
 .mg__door { display: block; padding: var(--s-3); margin-bottom: var(--s-4); color: var(--text); text-decoration: none; }
 .mg__door .hb-svg { max-height: 15rem; margin-bottom: var(--s-2); }
+
+/* the way from the building to the chiller path */
+.hb__next + .hb__door, .hb__art + .hb__door { margin-top: var(--s-3); }
+.hb__door { box-shadow: inset 3px 0 0 var(--unit), var(--shadow-1); }

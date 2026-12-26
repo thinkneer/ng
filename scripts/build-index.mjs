@@ -857,7 +857,7 @@ const dictIndex = wordIndex(books.get('dictionary'));
 // HVAC: content/class-hvac/building → data/hvac-building.json · Economics: content/class-economics/map → data/economics-map.json
 // Management: content/class-management/map → data/value-chain.json · content/class-management/lessons → data/management-lessons.json (no books)
 const drawnMaps = [];
-for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
+for (const { cls, root: rootId, dir: at0, index: out, gateLast } of Object.values(MAPS)) {
   const dir = join(ROOT, at0);
   if (existsSync(dir)) {
     const nodes = new Map();
@@ -920,7 +920,7 @@ for (const { cls, root: rootId, dir: at0, index: out } of Object.values(MAPS)) {
       else (parts[l.to].by ||= []).push(d.id);
     }
     const order = []; // the walk: each drawn part, then the drawn parts inside it
-    const walk = (id) => { if (order.includes(id)) return; order.push(id); for (const p of nodes.get(id).d.parts) if (!p.later && nodes.get(p.id)?.d.in === id) walk(p.id); };
+    const walk = (id) => { if (order.includes(id)) return; const after = gateLast && id !== rootId; if (!after) order.push(id); for (const p of nodes.get(id).d.parts) if (!p.later && nodes.get(p.id)?.d.in === id) walk(p.id); if (after) order.push(id); }; // gateLast: a level comes after its steps
     if (root) walk(rootId);
     drawnMaps.push([out, { order: order.slice(1), parts, sections }]);
   }
