@@ -120,6 +120,11 @@ Reactant(s) → product with reagent and condition over the arrow; name the reac
 - Boiling points for the same alkyl group: RI > RBr > RCl > RF.
 - Effect of branching on boiling point: lowers it.
 - Dipole moment order of methyl halides: $\ce{CH3Cl}$ > $\ce{CH3F}$ > $\ce{CH3Br}$ > $\ce{CH3I}$.
+- Order of dipole moment, chloromethanes: $\ce{CH2Cl2}$ > $\ce{CHCl3}$ > $\ce{CCl4}$ (zero).
+- Slowest primary bromide by S$_\text{N}$2: 1-bromo-2,2-dimethylpropane, crowded next door.
+- Acid used with KI to make R–I: phosphoric, because sulphuric acid oxidises HI.
+- Toluene and chlorine in light: benzyl chloride, not a ring product.
+- Retention of configuration: kept when no bond to the chiral carbon breaks.
 - The peroxide effect is shown only by: HBr, not HCl or HI.
 - Propene + HBr with peroxide gives: 1-bromopropane (anti-Markovnikov).
 - Chiral molecules to recognise: butan-2-ol, 2-bromobutane, 2-chlorobutane.

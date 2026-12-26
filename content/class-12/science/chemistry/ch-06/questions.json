@@ -14,6 +14,7 @@
       "$\\ce{(CH3)3CBr}$"
     ],
     "answer": "D",
+    "hint": "Which one makes the most stable carbocation?",
     "model_answer": "**(d) $\\ce{(CH3)3CBr}$.** It forms the most stable (3$^\\circ$) carbocation.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q1"
   },
@@ -32,6 +33,7 @@
       "nitroethane"
     ],
     "answer": "B",
+    "hint": "AgCN is covalent. Which atom of cyanide still has a free pair?",
     "model_answer": "**(b) ethyl isocyanide,** $\\ce{CH3CH2NC}$. AgCN is mainly covalent, so nitrogen is the donor atom.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q2"
   },
@@ -50,6 +52,7 @@
       "2-bromo-2-methylpropane"
     ],
     "answer": "B",
+    "hint": "Look for a carbon with four different groups.",
     "model_answer": "**(b) 2-bromobutane.** C-2 carries four different groups: H, Br, $\\ce{CH3}$, $\\ce{C2H5}$.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q3"
   },
@@ -68,6 +71,7 @@
       "A is false, but R is true."
     ],
     "answer": "D",
+    "hint": "Judge A first. Is chlorobenzene more or less reactive?",
     "model_answer": "**(d).** Chlorobenzene is *less* reactive; the reason given is the correct explanation of that.",
     "source_note": "Expert Q&A Sheet 3 (Organic A), Q8"
   },
@@ -236,6 +240,7 @@
       "HCl with anhydrous $\\ce{ZnCl2}$"
     ],
     "answer": "C",
+    "hint": "Which reagent leaves only gases behind besides the chloroalkane?",
     "model_answer": "**(c) $\\ce{SOCl2}$.** $\\ce{ROH + SOCl2 -> RCl + SO2 + HCl}$; both by-products escape as gases, leaving pure chloroalkane.",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -254,6 +259,7 @@
       "A is false, but R is true."
     ],
     "answer": "A",
+    "hint": "Picture the three other groups when the attack comes from behind.",
     "model_answer": "**(a).** Backside attack turns the three remaining groups inside out, like an umbrella in the wind.",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -327,6 +333,7 @@
       "2-Bromo-2-methylpropane"
     ],
     "answer": "D",
+    "hint": "The roundest molecule touches its neighbours least.",
     "model_answer": "**(d) 2-Bromo-2-methylpropane.** It is the most branched, nearly spherical, so it has the least surface contact and the weakest van der Waals forces.",
     "label": "PYQ-style",
     "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
@@ -345,6 +352,7 @@
       "Sandmeyer reaction"
     ],
     "answer": "B",
+    "hint": "Finkelstein makes iodides. Which reaction makes fluorides?",
     "model_answer": "**(b) Swarts reaction.** A metallic fluoride ($\\ce{AgF}$, $\\ce{Hg2F2}$, $\\ce{CoF2}$ or $\\ce{SbF3}$) swaps Cl or Br for F; Finkelstein uses NaI for iodides.",
     "label": "PYQ-style",
     "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
@@ -363,6 +371,7 @@
       "5"
     ],
     "answer": "C",
+    "hint": "Butane has two kinds of hydrogen. So does 2-methylpropane.",
     "model_answer": "**(c) 4.** 1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, 2-bromo-2-methylpropane. Counting the two enantiomers of 2-bromobutane would give 5.",
     "label": "PYQ-style",
     "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
@@ -381,6 +390,7 @@
       "A is false but R is true."
     ],
     "answer": "A",
+    "hint": "Boiling points are nearly equal. What does melting depend on?",
     "model_answer": "**(a).** The three isomers boil at nearly the same temperature, but the symmetrical para isomer fits the lattice better, so more energy is needed to melt it.",
     "label": "PYQ-style",
     "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
@@ -789,5 +799,359 @@
       }
     ],
     "topic": "Classification and naming"
+  },
+  {
+    "id": "chem-06-n01",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Naming",
+    "stem": "The IUPAC name of $\\ce{CH2=CH-CH(Br)-CH3}$ is",
+    "options": [
+      "3-bromobut-1-ene",
+      "2-bromobut-3-ene",
+      "3-bromobut-2-ene",
+      "1-bromo-1-methylprop-2-ene"
+    ],
+    "answer": "A",
+    "hint": "Which gets the lower number, the double bond or bromine?",
+    "model_answer": "**(a).** The double bond gets the lower number, so number from its end. Bromine is then on carbon 3."
+  },
+  {
+    "id": "chem-06-n02",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "C–X bond",
+    "stem": "Which of these has the highest dipole moment?",
+    "options": [
+      "$\\ce{CCl4}$",
+      "$\\ce{CH2Cl2}$",
+      "$\\ce{CHCl3}$",
+      "All three are equal"
+    ],
+    "answer": "B",
+    "hint": "Think of the bonds as arrows. In which molecule do they add up best?",
+    "model_answer": "**(b).** In $\\ce{CH2Cl2}$ the two C–Cl pulls add up. In $\\ce{CHCl3}$ the third partly cancels them, and in $\\ce{CCl4}$ all four cancel completely."
+  },
+  {
+    "id": "chem-06-n03",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Haloalkanes from alkanes",
+    "stem": "A hydrocarbon $\\ce{C5H10}$ does not react with chlorine in the dark. In bright sunlight it gives a single monochloride, $\\ce{C5H9Cl}$. It is",
+    "options": [
+      "pent-1-ene",
+      "2-methylbut-2-ene",
+      "cyclopentane",
+      "methylcyclobutane"
+    ],
+    "answer": "C",
+    "hint": "No reaction in the dark rules out a double bond. One product means only one kind of hydrogen.",
+    "model_answer": "**(c).** It has no double bond, so it is a ring. Only cyclopentane has all ten hydrogens alike."
+  },
+  {
+    "id": "chem-06-n04",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "SN2",
+    "stem": "Which bromide reacts most slowly with $\\ce{OH-}$ by the S$_\\text{N}$2 path?",
+    "options": [
+      "1-bromobutane",
+      "1-bromo-3-methylbutane",
+      "1-bromo-2-methylbutane",
+      "1-bromo-2,2-dimethylpropane"
+    ],
+    "answer": "D",
+    "hint": "All four are primary. Where is the crowd nearest to the carbon under attack?",
+    "model_answer": "**(d).** A tert-butyl group stands right beside the $\\ce{CH2Br}$ carbon and blocks the back, although the halide is primary."
+  },
+  {
+    "id": "chem-06-n05",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Haloalkanes from alcohols",
+    "stem": "**Assertion (A):** Sulphuric acid is not used with KI to change an alcohol into an iodoalkane.<br>**Reason (R):** Sulphuric acid oxidises the HI formed to iodine.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What happens to HI in the presence of an oxidising acid?",
+    "model_answer": "**(a).** HI is needed for the reaction. $\\ce{H2SO4}$ oxidises it to $\\ce{I2}$, so phosphoric acid is used instead."
+  },
+  {
+    "id": "chem-06-n06",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Stereochemistry",
+    "stem": "**Assertion (A):** When (−)-2-methylbutan-1-ol is changed into the chloride by heating with concentrated HCl, the product is (+), so the configuration must have been inverted.<br>**Reason (R):** No bond to the chiral carbon is broken in this reaction.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "hint": "Does the sign of rotation tell you the arrangement in space?",
+    "model_answer": "**(d).** R is true, so the arrangement is *kept* (retention). A is false: the sign of rotation belongs to each compound and does not show the configuration."
+  },
+  {
+    "id": "chem-06-n07",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "C–X bond",
+    "stem": "Give reasons:<br>(i) The dipole moment of chlorobenzene is lower than that of cyclohexyl chloride. [1]<br>(ii) Grignard reagents are made in perfectly dry apparatus. [1]",
+    "hint": "(i) Which carbon holds Cl more tightly, and where does Cl's lone pair go? (ii) What does carbon carry in R–MgX?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(i)** In chlorobenzene Cl is on an <u>$sp^2$ carbon</u>, which is more electronegative than $sp^3$ carbon. Cl's lone pair also <u>moves into the ring by resonance</u>. <mark>Both reduce the negative charge on chlorine</mark>, so the dipole moment is lower.\n\n**(ii)** The carbon in R–MgX is δ− and takes $\\ce{H+}$ from water:\n\n$\\ce{RMgX + H2O -> RH + Mg(OH)X}$\n\nThe reagent is <u>destroyed</u> and only an alkane is left.\n\n:::tip Your answer must contain\n- $sp^2$ carbon or resonance, and its effect on the charge\n- the equation with water\n:::\n\n**Marks are lost for:** \"water reacts with magnesium\" without the equation; saying chlorobenzene is non-polar.",
+    "scheme": [
+      {
+        "step": "(i) sp² carbon and resonance reduce the charge separation",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Equation with water; reagent destroyed",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n08",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "SN1",
+    "stem": "Which is hydrolysed more easily by aqueous KOH: $\\ce{C6H5CH2Cl}$ or $\\ce{C6H5CHClC6H5}$? Explain with the intermediate formed.",
+    "hint": "Write the carbocation from each. How many rings share its charge?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**$\\ce{C6H5CHClC6H5}$** is hydrolysed more easily.\n\nThe reaction goes by <u>S$_\\text{N}$1</u>, so the slow step makes a carbocation:\n\n$\\ce{C6H5CH2Cl -> C6H5CH2+ + Cl-}$\n\n$\\ce{(C6H5)2CHCl -> (C6H5)2CH+ + Cl-}$\n\n<mark>In the second cation the charge is spread over two benzene rings by resonance</mark>, in the first over only one. The more stable cation forms faster.\n\n:::tip Your answer must contain\n- the correct compound\n- both carbocations\n- two rings against one\n:::\n\n**Marks are lost for:** \"it has more benzene rings\" with no mention of the carbocation.",
+    "scheme": [
+      {
+        "step": "Correct compound; S_N1 through a carbocation",
+        "marks": 1
+      },
+      {
+        "step": "Charge spread over two rings, so the cation is more stable",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n09",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Elimination",
+    "stem": "Write all the alkenes that form when 2-chloro-2-methylbutane is heated with sodium ethoxide in ethanol. Which is the major one, and why?",
+    "hint": "Mark every carbon next door to C–Cl. Which of them carry H?",
+    "model_answer": "*How much to write: 6 lines · 3 minutes*\n\nThe β-hydrogens are on $\\ce{CH3}$ (two alike) and on $\\ce{CH2}$.\n\n**Loss of H from $\\ce{CH2}$:** $\\ce{(CH3)2C=CHCH3}$, <u>2-methylbut-2-ene</u>\n\n**Loss of H from $\\ce{CH3}$:** $\\ce{CH2=C(CH3)CH2CH3}$, <u>2-methylbut-1-ene</u>\n\n<mark>2-Methylbut-2-ene is the major product (Zaitsev's rule)</mark>. It has three alkyl groups on the double-bond carbons; the other has two.\n\n:::tip Your answer must contain\n- both structures\n- the rule and the count of alkyl groups\n:::\n\n**Marks are lost for:** a third \"isomer\" from the other $\\ce{CH3}$, which is the same compound.",
+    "scheme": [
+      {
+        "step": "Both alkenes",
+        "marks": 1
+      },
+      {
+        "step": "Major product with Zaitsev's rule",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n10",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Conversions",
+    "stem": "How will you carry out these conversions?<br>(i) 1-bromopropane to 2-bromopropane [1]<br>(ii) ethanol to propanenitrile [1]<br>(iii) toluene to benzyl alcohol [1]",
+    "hint": "For each, first decide what the middle compound is.",
+    "model_answer": "*How much to write: 6 equations · 5 minutes*\n\n**(i)** The Br moves by one carbon, so go through the <u>alkene</u>.\n\n$\\begin{gathered}\\ce{CH3CH2CH2Br}\\\\ \\ce{->[alc. KOH][heat] CH3CH=CH2}\\end{gathered}$\n\n$\\begin{gathered}\\ce{CH3CH=CH2 + HBr}\\\\ \\ce{-> CH3CHBrCH3}\\end{gathered}$\n\n**(ii)** One carbon more, so use <u>KCN</u>.\n\n$\\ce{C2H5OH ->[SOCl2] C2H5Cl}$\n\n$\\ce{C2H5Cl ->[KCN] C2H5CN}$\n\n**(iii)** <mark>Light puts Cl on the side chain, not on the ring.</mark>\n\n$\\ce{C6H5CH3 ->[Cl2][light] C6H5CH2Cl}$\n\n$\\ce{C6H5CH2Cl ->[aq. KOH] C6H5CH2OH}$\n\n:::tip Your answer must contain\n- the reagent and condition over every arrow\n- alc. KOH in (i) but aq. KOH in (iii)\n- KCN, not AgCN, in (ii)\n:::\n\n**Marks are lost for:** peroxide in (i), which gives back 1-bromopropane; $\\ce{FeCl3}$ in (iii), which puts Cl on the ring.",
+    "scheme": [
+      {
+        "step": "(i) Propene, then HBr",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Chloroethane, then KCN",
+        "marks": 1
+      },
+      {
+        "step": "(iii) Benzyl chloride by Cl₂ and light, then aq. KOH",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n11",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Grignard and Wurtz",
+    "stem": "Identify A to F:<br>(i) bromocyclohexane + Mg (dry ether) → **A**; A + $\\ce{H2O}$ → **B** [1]<br>(ii) R–Br + Mg (dry ether) → **C**; C + $\\ce{D2O}$ → $\\ce{CH3CHDCH3}$. Give **C** and R–Br. [1]<br>(iii) **E** + Na (dry ether) → 2,2,3,3-tetramethylbutane; E + Mg (dry ether), then $\\ce{H2O}$ → **F** [1]",
+    "hint": "In (ii), D sits exactly where Mg was. In (iii), cut the product into two equal halves.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(i)** **A** = cyclohexylmagnesium bromide, $\\ce{C6H11MgBr}$. **B** = <u>cyclohexane</u>, $\\ce{C6H12}$.\n\n**(ii)** <mark>D takes the place of MgBr</mark>, on the middle carbon.<br>**C** = $\\ce{(CH3)2CHMgBr}$, and R–Br is <u>2-bromopropane</u>.\n\n**(iii)** The product is $\\ce{(CH3)3C-C(CH3)3}$. Cut it in the middle: each half is a tert-butyl group.<br>**E** = <u>2-bromo-2-methylpropane</u>, $\\ce{(CH3)3CBr}$ (or the chloride).<br>**F** = $\\ce{(CH3)3CH}$, <u>2-methylpropane</u>.\n\n:::tip Your answer must contain\n- structures, not only names\n- D and Mg on the same carbon\n- the symmetrical cut in (iii)\n:::\n\n**Marks are lost for:** cyclohexanol as B (water gives $\\ce{H+}$, not $\\ce{OH}$); 1-bromopropane in (ii).",
+    "scheme": [
+      {
+        "step": "(i) A Grignard reagent; B cyclohexane",
+        "marks": 1
+      },
+      {
+        "step": "(ii) C (CH3)2CHMgBr from 2-bromopropane",
+        "marks": 1
+      },
+      {
+        "step": "(iii) E tert-butyl halide; F 2-methylpropane",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n12",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "SN1 and SN2 from data",
+    "stem": "*Two bromides, P and Q, both $\\ce{C4H9Br}$, are warmed with aqueous NaOH. The starting rate is measured three times for each. Rates are given relative to run 1.*\n\n| Run: [halide], [OH⁻] in mol L⁻¹ | P | Q |\n|---|---|---|\n| 1: 0.10, 0.10 | 1 | 1 |\n| 2: 0.10, 0.20 | 1 | 2 |\n| 3: 0.20, 0.10 | 2 | 2 |",
+    "hint": "Compare two runs in which only one concentration changes.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Which halide, P or Q, reacts by the S$_\\text{N}$1 path? Give the reason from the table.",
+        "marks": 1,
+        "model_answer": "<u>P</u>. Doubling $[\\ce{OH-}]$ <u>does not change its rate</u> (runs 1 and 2), so $\\ce{OH-}$ is not in the slow step.",
+        "scheme": [
+          {
+            "step": "P; rate independent of hydroxide",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Write the rate law for Q and state its order.",
+        "marks": 1,
+        "model_answer": "Rate $=k[\\ce{Q}][\\ce{OH-}]$: doubling either one doubles the rate. <u>Second order</u>.",
+        "scheme": [
+          {
+            "step": "Rate = k[Q][OH⁻], second order",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "P and Q are 1-bromobutane and 2-bromo-2-methylpropane. Match them and explain each choice.<br>**OR**<br>Predict the rates of P and Q, on the same scale, when both concentrations are 0.20 mol L⁻¹. Show the working.",
+        "marks": 2,
+        "model_answer": "P is <u>2-bromo-2-methylpropane</u>: it forms a stable 3° carbocation. Q is <u>1-bromobutane</u>: its back is open to attack, and a 1° cation is too unstable.\n\n**OR**\n\nP: only the halide counts, so $1\\times2=$ <u>2</u>. Q: both count, so $1\\times2\\times2=$ <u>4</u>.",
+        "scheme": [
+          {
+            "step": "P matched with reason (or: P gives 2)",
+            "marks": 1
+          },
+          {
+            "step": "Q matched with reason (or: Q gives 4)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(i)** <u>P</u>. From run 1 to run 2, $[\\ce{OH-}]$ doubles and the rate of P stays the same. <mark>Hydroxide is not in the slow step, so P reacts by S$_\\text{N}$1.</mark>\n\n**(ii)** For Q, doubling either concentration doubles the rate.\n\nRate $=k[\\ce{Q}][\\ce{OH-}]$, <u>second order</u> (S$_\\text{N}$2).\n\n**(iii)** **P is 2-bromo-2-methylpropane.** It gives a stable <u>3° carbocation</u>.<br>**Q is 1-bromobutane.** Its carbon is <u>open to attack from behind</u>, and a 1° cation is too unstable to form.\n\n**OR** Both concentrations are twice those of run 1.<br>P: $1\\times2=$ **2** (halide only)<br>Q: $1\\times2\\times2=$ **4** (both)\n\n:::tip Your answer must contain\n- the two runs compared\n- the rate law with both concentrations for Q\n- a reason for each match (or both calculations)\n:::\n\n**Marks are lost for:** \"P because it is faster\" (the table gives relative rates, not a comparison of P with Q); matching the names without a reason."
+  },
+  {
+    "id": "chem-06-n13",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Identify the compounds",
+    "stem": "A primary bromide **A**, $\\ce{C4H9Br}$, gives an alkene **B** with alcoholic KOH. B reacts with HBr to give **C**, an isomer of A. With sodium in dry ether A gives **D**, $\\ce{C8H18}$, which is not the compound formed from 1-bromobutane.<br>(a) Identify A, B, C and D, with the equation for each reaction. [4]<br>(b) Which of A and C reacts faster by S$_\\text{N}$1? Give the reason. [1]",
+    "hint": "There are only two primary bromides of this formula. Which one does the last clue reject?",
+    "model_answer": "*How much to write: about 12 lines · 9 minutes*\n\n**(a)** The primary bromides are $\\ce{CH3CH2CH2CH2Br}$ and $\\ce{(CH3)2CHCH2Br}$. The first would give octane with sodium, and D is <u>not octane</u>.\n\n**A** = $\\ce{(CH3)2CHCH2Br}$, <u>1-bromo-2-methylpropane</u>\n\nElimination gives **B**:\n\n$$\\begin{gathered}\\ce{(CH3)2CHCH2Br}\\\\ \\ce{->[alc. KOH] (CH3)2C=CH2}\\end{gathered}$$\n\n<u>2-methylpropene</u>\n\nAddition by Markovnikov's rule gives **C**:\n\n$$\\begin{gathered}\\ce{(CH3)2C=CH2 + HBr}\\\\ \\ce{-> (CH3)3CBr}\\end{gathered}$$\n\n<u>2-bromo-2-methylpropane</u>\n\nThe Wurtz reaction gives **D**:\n\n$$\\begin{gathered}\\ce{2(CH3)2CHCH2Br + 2Na}\\\\ \\ce{->[dry ether] D + 2NaBr}\\end{gathered}$$\n\nD is $\\ce{(CH3)2CHCH2CH2CH(CH3)2}$, <mark>2,5-dimethylhexane</mark>.\n\n**(b)** <u>C</u>. It forms a <u>3° carbocation</u>, which is far more stable than the 1° cation from A.\n\n:::tip Your answer must contain\n- the clue that rejects 1-bromobutane\n- four structures with names\n- alcoholic KOH and dry ether over the arrows\n- 3° carbocation in (b)\n:::\n\n**Marks are lost for:** taking A as 1-bromobutane; writing the anti-Markovnikov product for C, which would be A again.",
+    "scheme": [
+      {
+        "step": "A with the reason",
+        "marks": 1
+      },
+      {
+        "step": "B with equation",
+        "marks": 1
+      },
+      {
+        "step": "C with equation (Markovnikov)",
+        "marks": 1
+      },
+      {
+        "step": "D with equation (Wurtz)",
+        "marks": 1
+      },
+      {
+        "step": "(b) C, through a 3° carbocation",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-06-n14",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Haloarenes",
+    "stem": "(a) Draw the resonance structures of chlorobenzene. [2]<br>(b) Use them to explain why chlorobenzene (i) resists nucleophilic substitution (ii) is attacked by electrophiles at ortho and para. [2]<br>(c) Write the major product when chlorobenzene reacts with $\\ce{CH3Cl}$ and anhydrous $\\ce{AlCl3}$. [1]",
+    "hint": "Push chlorine's lone pair into the ring and follow the minus sign.",
+    "model_answer": "*How much to write: one drawing and 7 lines · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 140\" role=\"img\" aria-label=\"Chlorobenzene resonance: chlorine feeds electrons to ortho and para\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32,61L46.7,69.5L46.7,86.5L32,95L17.3,86.5L17.3,69.5Z\" stroke-width=\"1.5\"/><path d=\"M32.9,65.3L42.6,70.8\" stroke-width=\"1.5\"/><path d=\"M42.6,85.2L32.9,90.7\" stroke-width=\"1.5\"/><path d=\"M20.5,83.6L20.5,72.4\" stroke-width=\"1.5\"/><path d=\"M32,61L32,45\"/><text x=\"32\" y=\"39\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Cl</text><path d=\"M62,52L69,52\" stroke-width=\"1.2\"/><path d=\"M74,52L66.7,48.7L66.7,55.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M72,52L65,52\" stroke-width=\"1.2\"/><path d=\"M60,52L67.3,55.3L67.3,48.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M102,61L116.7,69.5L116.7,86.5L102,95L87.3,86.5L87.3,69.5Z\" stroke-width=\"1.5\"/><path d=\"M112.6,85.2L102.9,90.7\" stroke-width=\"1.5\"/><path d=\"M90.5,83.6L90.5,72.4\" stroke-width=\"1.5\"/><path d=\"M104.6,61L104.6,45\"/><path d=\"M99.4,61L99.4,45\"/><text x=\"102\" y=\"39\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Cl⁺</text><circle cx=\"116.7\" cy=\"69.5\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"128\" y=\"68\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">−</text><path d=\"M132,52L139,52\" stroke-width=\"1.2\"/><path d=\"M144,52L136.7,48.7L136.7,55.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M142,52L135,52\" stroke-width=\"1.2\"/><path d=\"M130,52L137.3,55.3L137.3,48.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M172,61L186.7,69.5L186.7,86.5L172,95L157.3,86.5L157.3,69.5Z\" stroke-width=\"1.5\"/><path d=\"M183.5,72.4L183.5,83.6\" stroke-width=\"1.5\"/><path d=\"M160.5,83.6L160.5,72.4\" stroke-width=\"1.5\"/><path d=\"M174.6,61L174.6,45\"/><path d=\"M169.4,61L169.4,45\"/><text x=\"172\" y=\"39\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Cl⁺</text><circle cx=\"172\" cy=\"95\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"172\" y=\"113\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">−</text><path d=\"M202,52L209,52\" stroke-width=\"1.2\"/><path d=\"M214,52L206.7,48.7L206.7,55.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M212,52L205,52\" stroke-width=\"1.2\"/><path d=\"M200,52L207.3,55.3L207.3,48.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M242,61L256.7,69.5L256.7,86.5L242,95L227.3,86.5L227.3,69.5Z\" stroke-width=\"1.5\"/><path d=\"M253.5,72.4L253.5,83.6\" stroke-width=\"1.5\"/><path d=\"M241.1,90.7L231.4,85.2\" stroke-width=\"1.5\"/><path d=\"M244.6,61L244.6,45\"/><path d=\"M239.4,61L239.4,45\"/><text x=\"242\" y=\"39\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Cl⁺</text><circle cx=\"227.3\" cy=\"69.5\" r=\"5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"216\" y=\"68\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">−</text><path d=\"M272,52L279,52\" stroke-width=\"1.2\"/><path d=\"M284,52L276.7,48.7L276.7,55.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M282,52L275,52\" stroke-width=\"1.2\"/><path d=\"M270,52L277.3,55.3L277.3,48.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M312,61L326.7,69.5L326.7,86.5L312,95L297.3,86.5L297.3,69.5Z\" stroke-width=\"1.5\"/><path d=\"M323.5,72.4L323.5,83.6\" stroke-width=\"1.5\"/><path d=\"M311.1,90.7L301.4,85.2\" stroke-width=\"1.5\"/><path d=\"M301.4,70.8L311.1,65.3\" stroke-width=\"1.5\"/><path d=\"M312,61L312,45\"/><text x=\"312\" y=\"39\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Cl</text><text x=\"102\" y=\"132\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ortho</text><text x=\"172\" y=\"132\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">para</text><text x=\"242\" y=\"132\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ortho</text></svg>\n<figcaption>The minus sign visits <em>ortho</em>, <em>para</em> and <em>ortho</em>.</figcaption>\n</figure>\n\n**(b) (i)** In three of the structures C–Cl is a double bond. So the real bond has <u>partial double-bond character</u>: it is <mark>shorter and harder to break</mark> than C–Cl in a chloroalkane.\n\n**(ii)** The negative charge appears only on the <u>ortho and para</u> carbons. These are richer in electrons than meta, so an electrophile goes there. (Chlorine's −I effect makes the whole ring react slowly.)\n\n**(c)** <u>1-Chloro-4-methylbenzene</u> (4-chlorotoluene), with a little of the 2-isomer.\n\n:::tip Your answer must contain\n- a positive charge on Cl and a negative charge on the ring carbon\n- the minus sign at ortho, para and ortho\n- \"partial double bond\"\n:::\n\n**Marks are lost for:** a minus sign at meta; leaving the + off chlorine; giving the ortho product as major.",
+    "scheme": [
+      {
+        "step": "(a) Structures with C=Cl⁺",
+        "marks": 1
+      },
+      {
+        "step": "Minus sign on two ortho and one para carbon",
+        "marks": 1
+      },
+      {
+        "step": "(b)(i) Partial double bond, hard to break",
+        "marks": 1
+      },
+      {
+        "step": "(b)(ii) Ortho and para are electron-rich",
+        "marks": 1
+      },
+      {
+        "step": "(c) 1-Chloro-4-methylbenzene",
+        "marks": 1
+      }
+    ]
   }
 ]
