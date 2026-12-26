@@ -94,12 +94,15 @@ async function privateGuide(page) {
   await page.goto(BASE + '#/home');
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', [
     { id: 'p0', kind: 'page', slug: 'home', section: '', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
-    { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::' },
+    { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
   await page.click('.gd__ask summary'); await page.waitForSelector('.gd__ask .prose strong');
+  await page.click('.gd__readers summary'); await page.check('.gd__reader input[value="ravi"]');
+  await page.waitForFunction(async () => (await import('./app/store.js')).store.get('guide.readers', []).join() === 'ravi');
   await page.click('.gd a[href="#/guide/one"]'); await page.waitForSelector('.gd .box--tip');
+  await page.waitForSelector('.gd .ngv__play');
   await page.fill('#gd-text', 'Second <b>question</b>'); await page.click('#gd-ask button'); await page.waitForSelector('.gd__ask');
   say(await page.locator('.gd__q').innerText() === 'Second <b>question</b>', 'a question is not kept as written on its page');
   await page.evaluate(() => { localStorage.setItem('ng.session', JSON.stringify({ ...JSON.parse(localStorage.getItem('ng.session')), db: true, role: 'student', class: '12', stream: 'science' })); });
@@ -107,6 +110,11 @@ async function privateGuide(page) {
   say(!await page.locator('.door--guide').count(), 'a student sees its door');
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.empty');
   say(!await page.locator('.gd').count(), 'a student opens it');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', true); });
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.door--guide');
+  await page.click('.door--guide'); await page.waitForSelector('.gd .prose');
+  say(!/question/i.test(await page.locator('.gd').innerText()) && !await page.locator('#gd-ask, .gd__readers, .gd__ask').count(), 'a reader sees more than the pages');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', false); });
   await page.evaluate((s) => localStorage.setItem('ng.session', s), before);
 }
 
