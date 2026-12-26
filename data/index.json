@@ -11620,37 +11620,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "9 marks (unit weightage, CBSE 2026–27)",
-                      "summary": "Galvanic cells · Nernst · conductance · Kohlrausch · electrolysis · batteries & fuel cells · corrosion",
-                      "questions": 27,
+                      "summary": "Galvanic and electrolytic cells · electrode potential and the series · Nernst equation · ΔG° and K · conductivity and molar conductivity · Kohlrausch's law · Faraday's laws · products of electrolysis · batteries · fuel cells · corrosion",
+                      "questions": 41,
                       "question_types": {
-                        "mcq": 6,
-                        "vsa2": 7,
-                        "sa3": 8,
-                        "la5": 2,
-                        "ar": 2,
-                        "case": 2
+                        "mcq": 9,
+                        "vsa2": 10,
+                        "sa3": 12,
+                        "la5": 4,
+                        "ar": 3,
+                        "case": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 1,
+                        "figure": 17,
                         "steps": 1,
-                        "compare": 1,
-                        "mnemonic": 2,
                         "draw": 2,
-                        "video": 5,
-                        "explain": 3,
-                        "fill": 2,
+                        "video": 8,
+                        "explain": 7,
+                        "compare": 2,
+                        "mnemonic": 2,
+                        "fill": 14,
                         "graph": 2,
-                        "numerical": 5,
+                        "numerical": 6,
                         "derive": 1
                       },
-                      "words": 5853,
-                      "read_minutes": 17,
+                      "words": 6684,
+                      "read_minutes": 21,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 6,
                       "book": {
                         "file": "lech102",
@@ -11664,39 +11669,103 @@
                         "sections": [
                           {
                             "at": "2.1 Electrochemical",
-                            "notes": "Two kinds of cell"
+                            "notes": "The Daniell cell: catch the electrons on the way"
+                          },
+                          {
+                            "at": "If an external opposite",
+                            "notes": "Push back harder and the cell runs in reverse"
+                          },
+                          {
+                            "at": "At each electrode-electrolyte",
+                            "notes": "Where an electrode's voltage comes from"
+                          },
+                          {
+                            "at": "The potential difference between the two",
+                            "notes": "A whole cell written in one line"
                           },
                           {
                             "at": "2.2.1",
-                            "notes": "Electrode potential and the standard hydrogen electrode"
+                            "notes": "Measuring against hydrogen"
+                          },
+                          {
+                            "at": "In view of this convention",
+                            "notes": "Cell voltage is the gap between two rungs"
+                          },
+                          {
+                            "at": "The standard electrode potentials are very",
+                            "notes": "The electrochemical series: a ladder of pull"
                           },
                           {
                             "at": "2.3Nernst",
-                            "notes": "The Nernst equation"
+                            "notes": "Concentration changes the pull"
+                          },
+                          {
+                            "at": "In Daniell cell, the electrode",
+                            "notes": "The Nernst equation for the whole cell"
+                          },
+                          {
+                            "at": "2.3.1",
+                            "notes": "A flat battery is a reaction at equilibrium"
                           },
                           {
                             "at": "2.3.2",
-                            "notes": "Cell potential, Gibbs energy and the equilibrium constant"
+                            "notes": "Voltage and Gibbs energy: the same fact in two units"
                           },
                           {
-                            "at": "2.4 Conductance",
-                            "notes": "How solutions conduct: conductivity and molar conductivity"
+                            "at": "Electrical conductance through metals",
+                            "notes": "Ions instead of electrons: how a solution conducts"
+                          },
+                          {
+                            "at": "2.4.1",
+                            "notes": "Conductivity and the cell constant"
+                          },
+                          {
+                            "at": "The conductivity of solutions of different",
+                            "notes": "Molar conductivity: compare mole for mole"
                           },
                           {
                             "at": "2.4.2",
-                            "notes": "Dilution, strong and weak electrolytes, and Kohlrausch's law"
+                            "notes": "Dilute it: one falls, the other rises"
+                          },
+                          {
+                            "at": "Strong Electrolytes",
+                            "notes": "Strong and weak electrolytes on one graph"
+                          },
+                          {
+                            "at": "Kohlrausch examined",
+                            "notes": "Kohlrausch: every ion brings its own share"
+                          },
+                          {
+                            "at": "Weak electrolytes like acetic",
+                            "notes": "Measuring how weak a weak acid is"
                           },
                           {
                             "at": "2.5 Electrolytic",
-                            "notes": "Electrolysis and Faraday's laws"
+                            "notes": "Electrolysis: electrons are a reactant"
+                          },
+                          {
+                            "at": "2.5.1",
+                            "notes": "Who is discharged first?"
                           },
                           {
                             "at": "2.6 Batteries",
-                            "notes": "Batteries"
+                            "notes": "Cells you use once"
+                          },
+                          {
+                            "at": "2.6.2",
+                            "notes": "Cells you can recharge"
                           },
                           {
                             "at": "2.7 Fuel Cells",
-                            "notes": "Fuel cells and corrosion"
+                            "notes": "Fuel cells: burn without a flame"
+                          },
+                          {
+                            "at": "2.8 Corrosion",
+                            "notes": "Rusting: a cell on a wet nail"
+                          },
+                          {
+                            "at": "Prevention of corrosion",
+                            "notes": "Stopping rust"
                           }
                         ]
                       },

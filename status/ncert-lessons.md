@@ -223,43 +223,19 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Projects and experiments:** include a sample with a known answer; do the arithmetic on a popular project before printing it; give a short experiment one visible moment to wait for; a deleted theory chapter must be taught from zero for the viva. Chemistry projects: `lelm1pr.pdf` beside `lelm101.pdf`.
 - **English listening, speaking, project:** one invented project through every page, labelled as made up; put a number on a skill (speak 130 words a minute, write 25, so note one word in five); listening scripts in a closed `<details>`.
 
+### Class 12 Physics ch-09 to ch-14 and Chemistry ch-01, ch-02, detailed pass (condensed 26 Dec 2026)
+- **One question for the whole chapter**, answered in every section: *how big does it look?* (lenses), *in step?* (waves), *how many, and how energetic?* (photons), *which rung, how big a jump?* (atoms), *held more tightly afterwards?* (nuclei), *how many particles?* (solutions). If a chapter keeps mixing two ideas, ask two questions: Electrochemistry has *who pulls electrons harder?* and *how many ions, how free?*
+- **Draw it to scale once** and rules disappear: energy levels, energy released as a drop, electrode potentials as a ladder (a cell voltage is a gap, so E° is never multiplied), blocks for Kohlrausch's subtraction.
+- **Draw abstract quantities as something to climb or count:** stopping potential as a hill, work function as a wall, ten squares that split or pair for i.
+- **Put the exam's algebra on an axis:** cell voltage against powers of ten of ions left shows why a cell seems strong, then fails. One set of axes with several curves beats several figures.
+- Draw the case where a construction fails, and put look-alike rules side by side (photon all or nothing, electron keeps the change; λ bright for two slits, dark for one).
+- **Make the number convince:** three hours against a nanosecond; one atom in a million gives three million times more carriers.
+- **Famous problems:** old measurements (Chadwick's speeds, the 1913 counts), or a book constant run backwards (conductivity of pure water gives pH 7; a current and a balance give Avogadro's number). Exercises with no section in the book often hold the hard ideas.
+- **Test the old notes by calculation and against the book:** wrong lines found so far: dimer molar mass, collapse time, "minima not fully dark", fuel-cell electrolyte.
+- **Length:** plan 20–25 sections of about 130 words. First drafts ran to 4 100–4 400; cut lines that repeat a caption, move proofs to Sheets, one-fact lines to side notes (not counted), and count after each edit.
+- **Pins:** photograph every `ng-figure` with its pins on one contact sheet, old figures too. Put a pin on empty space beside its part, on a level line run out to the left, or after a side label with a dotted leader; names go below items, never beside a pinned point.
+- **Phone:** inline maths with several "=" or starting with "=", or inside a bracket, drops to its own line: plain text in **In one breath**. Two fraction chains need two display lines.
+- Core paper set takes the first two drawings: move the others to a last section, *Drawings to have ready*. YouTube oEmbed: three or four at a time.
+
 ## Run notes (newest first)
-_Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **26 Dec 2026, Class 12 Chemistry ch-01:** one question, *how many particles, and what share is solvent?*, joins concentration, Raoult's law, all four colligative properties and van't Hoff.
-- Draw the count: ten squares that split or pair give i = 1.8 and 0.6 by counting, before any formula for α.
-- Read "abnormal" facts both ways and test them: the old notes said a dimer shows half the molar mass (it is double).
-- Splitting 9 long sections into 23 short ones frees words: the first draft was 4 380, trimmed to 3 600 by dropping sentences that repeat the figure caption.
-- Pins on the wall between two containers hide nothing; pins above a crowded surface hide its label.
-- **26 Dec 2026, Class 12 Physics ch-14:** a chapter of facts became one story: too few carriers, supply them, put up a wall, lower the wall, use it as a gate.
-- A tiny fraction convinces when worked out: one atom in a million gives three million times more carriers.
-- One set of axes with three curves (no battery, forward, reverse) replaces two pages on bias; the same figure answers a 3-mark question.
-- Pins: give each part a label at the side with a dotted leader and put the pin after the label, never on the part.
-- Move drawings that are not the top two into a last section, *Drawings to have ready*: the core paper set then holds the two that score.
-- **26 Dec 2026, Class 12 Physics ch-13:** one question asked everywhere, *is each particle held more tightly afterwards?*, joins mass defect, the curve, Q, fission and fusion.
-- Draw energy given out as a drop between levels, to scale: the sign of Q then needs no rule.
-- Old measurements make the best famous problem: two of Chadwick's speeds, divided, weigh the neutron.
-- Pins on level lines hide the start of the label: run the line out to the left and put the pin there.
-- When a figure shows several items, put each name below it, never beside a point that takes a pin.
-- **26 Dec 2026, Class 12 Physics ch-12:** one picture used in every section (a ladder: which rung, how big a jump) turns a chapter of formulas into one method.
-- Draw levels and orbits **to scale** once: the first step being three quarters of the climb explains Lyman = ultraviolet without a formula.
-- Put two rules that look alike in one figure (a photon is all or nothing, an electron keeps the change).
-- The original data are often free facts: the 1913 scattering counts on a power-of-ten scale beat a sketched curve.
-- Check repeated "textbook" numbers by calculation: the collapse time was wrong by a thousand times in our old notes.
-- Inline maths with several "=" or "∝" drops to its own line in the reader: use plain text in **In one breath** lines.
-- **25 Dec 2026, Class 12 Physics ch-11:** two questions asked separately, *how many?* and *how energetic?*, sort every intensity and frequency question. Look for the pair of questions a chapter keeps mixing up.
-- Draw an abstract quantity as something to climb: the stopping potential as a hill, the work function as the wall of a well. Definitions then follow from the picture.
-- An exercise with no section in the book (X-ray limit) fits best as the chapter's idea run backwards.
-- Turn "the wave theory predicts a delay" into a sum (three hours against a nanosecond): the number convinces where the sentence does not.
-- YouTube search limited to youtube.com gives ids at once; oEmbed three or four at a time or it refuses.
-- Inline maths inside a bracket or starting with "=" can drop to its own line in the reader: use plain text or reword.
-- **25 Dec 2026, Class 12 Physics ch-10:** a chapter of two patterns holds together on one question, *do the waves arrive in step?* Wavefronts, lenses, fringes and the slit all answer it.
-- Draw the case where a construction **fails** (no tangent from inside a circle): it explains total internal reflection better than the formula.
-- Look for the small table inside a formula: cos² at 0, λ/6, λ/4, λ/3, λ/2 gives 4, 3, 2, 1, 0. One picture and one line cover a favourite question type.
-- A rule that seems to contradict an earlier one (λ is bright for two slits, dark for one) deserves its own tip box.
-- Test common "differences" tables against the book: "diffraction minima are not fully dark" was in three files and is wrong.
-- Two fraction chains in one paragraph overlap on a phone: give each its own display line.
-- **25 Dec 2026, Class 12 Physics ch-09:** a long chapter of formulas becomes readable when each instrument answers one question: *how big does it look?* Teach size as an angle first; the microscope and telescope formulas then follow in a line each.
-- The exercises hold the hard ideas (virtual object, cut lens, one lens in two places, the ray that never leaves a prism). Each got a section or figure with its own check.
-- Magnification and magnifying power are mixed up by most students: a table where one is ten and the other 2.8 settles it.
-- A chapter already near 3 600 words grows by moving things: proofs to Sheets, repeated worked examples out, facts into side notes and blocks (not counted). Trim by script so the count is seen after each edit.
-- Photograph every `ng-figure` alone in one contact sheet with its pins: half the hidden labels were in the old figures, not the new ones.
+_Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
