@@ -12,6 +12,8 @@ Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writ
 4. Once it is your turn, finish in one go: merge your PR, post the summary, end the session. No PR subscriptions and no waiting for replies, so the next run is not held up.
 5. A run that renames its thread keeps one of the prefixes above.
 
+**Outside the rule:** the task "Nightly plan" (2:04 AM Dubai time; `status/private-guide.md`) writes only to Supabase and never touches this repo, so it neither waits nor is waited for. Its thread keeps a title without the prefixes above.
+
 ## How long runs took (thread start → last activity, 14–17 Dec 2026)
 | Task | Runs seen | Time |
 |---|---|---|
