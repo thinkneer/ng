@@ -82,7 +82,7 @@
     "kind": "compare",
     "title": "n-type vs p-type",
     "back": "n-type: pentavalent donor (P, As, Sb), electrons majority. p-type: trivalent acceptor (B, Al, Ga, In), holes majority. Both neutral.",
-    "svg": "ref: notes#ch14-bands",
+    "svg": "ref: notes#ch14-levels",
     "stars": 3
   },
   {
@@ -90,7 +90,55 @@
     "kind": "mnemonic",
     "title": "Depletion layer and bias",
     "back": "\"Forward mein patla, reverse mein mota\": forward bias thins the barrier and depletion layer; reverse bias widens them.",
-    "svg": "ref: notes#ch14-junction",
+    "svg": "ref: notes#ch14-bias",
     "stars": 3
+  },
+  {
+    "id": "hole-card",
+    "kind": "figure",
+    "title": "Where a hole comes from",
+    "svg": "ref: notes#ch14-intrinsic",
+    "back": "Heat breaks a bond: one free electron, one hole. In a pure crystal the two are always equal in number.",
+    "stars": 2
+  },
+  {
+    "id": "donor-atom-card",
+    "kind": "figure",
+    "title": "A donor atom in silicon",
+    "svg": "ref: notes#ch14-n-lattice",
+    "back": "Phosphorus has five valence electrons. Four form bonds; the fifth is free at room temperature.",
+    "stars": 2
+  },
+  {
+    "id": "barrier-heights-card",
+    "kind": "figure",
+    "title": "The barrier with a battery",
+    "svg": "ref: notes#ch14-barrier",
+    "back": "Forward: V₀ − V, thinner. Reverse: V₀ + V, wider. No battery: V₀.",
+    "stars": 3
+  },
+  {
+    "id": "iv-circuits-card",
+    "kind": "figure",
+    "title": "Circuits for the V–I curve",
+    "svg": "ref: notes#ch14-circuits",
+    "back": "Voltmeter across the diode. mA meter in forward bias, µA meter in reverse bias.",
+    "stars": 2
+  },
+  {
+    "id": "which-diode-card",
+    "kind": "figure",
+    "title": "Which diode conducts?",
+    "svg": "ref: notes#ch14-which",
+    "back": "The one whose p side is at the higher potential. Ideal: a wire when on, a break when off.",
+    "stars": 2
+  },
+  {
+    "id": "filter-card",
+    "kind": "figure",
+    "title": "Capacitor as a filter",
+    "svg": "ref: notes#ch14-filter",
+    "back": "Charges at each peak, feeds the load in between. Longer time constant, smaller ripple.",
+    "stars": 2
   }
 ]

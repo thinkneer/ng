@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 physics ch-14 · 2026-12-26 01:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -292,7 +291,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] physics ch-11 · 25 Dec 2026
 - [x] physics ch-12 · 26 Dec 2026
 - [x] physics ch-13 · 26 Dec 2026
-- [ ] physics ch-14
+- [x] physics ch-14
 - [ ] chemistry ch-01
 - [ ] chemistry ch-02
 - [ ] chemistry ch-03
@@ -497,3 +496,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-25 19:32 UTC · Class 12 · physics ch-11 Dual Nature of Radiation and Matter, detailed pass · 5 → 15 sections with NCERT map lines, 12 new pinned figures, first Sheets page (electron wavelength, h from two colours, *How far away can you see a candle?*), questions 14 → 31, deck 9 → 15, 7 videos (+4), 5 new dictionary words, 3 timeline events, recipe 14 sections linked (no layout map); X: not searched · next: physics ch-12
 - 2026-12-25 21:32 UTC · Class 12 · physics ch-12 Atoms, detailed pass · 5 → 16 sections with NCERT map lines, 10 new pinned figures, 2 living graphs, first Sheets page (Bohr's atom, closest approach, *How long would Rutherford's atom live?*), questions 14 → 33, deck 8 → 15, 7 videos (+4), 5 new dictionary words, 2 timeline events, recipe 15 sections linked (no layout map); X: not searched · next: physics ch-13
 - 2026-12-25 23:58 UTC · Class 12 · physics ch-13 Nuclei, detailed pass · 5 → 18 sections with NCERT map lines, 10 new pinned figures, 2 step drawings, first Sheets page (density, fusion barrier, *How do you weigh a particle nobody can see?*), questions 27 → 38, deck 8 → 15, 7 videos (+3), 7 new dictionary words, 3 timeline events, recipe 18 sections linked (no layout map); X: not searched · next: physics ch-14
+- 2026-12-26 01:32 UTC · Class 12 · physics ch-14 Semiconductor Electronics, detailed pass · 6 → 21 sections with NCERT map lines, 12 new pinned figures, 2 step drawings, 2 living graphs, first Sheets page (holes left after doping, filter capacitor, *The battery that is not there*, *Four diodes and no centre tap*), questions 16 → 32, deck 9 → 15, 8 videos (+4), 5 new dictionary words, 3 timeline events, recipe 19 sections linked (no layout map); X: not searched. **Physics detailed pass is complete** · next: chemistry ch-01

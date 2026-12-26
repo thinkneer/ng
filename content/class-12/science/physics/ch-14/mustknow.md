@@ -8,7 +8,9 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 2. ★★★ `G` `R` Formation of the p-n junction: diffusion, drift, depletion region, barrier potential. [2–3]
 3. ★★ `G` I–V characteristic in forward and reverse bias; dynamic resistance from a graph. [2–3]
 4. ★★ `G` `Cmp` Energy band diagrams of conductor, insulator, semiconductor; n- and p-type. [2]
-5. ★★ `MCQ` Effect of forward / reverse bias on depletion width and barrier; majority carriers in n- and p-type. [1]
+5. ★★ `N` Electron and hole densities after doping, $n_en_h=n_i^2$. [1–2]
+6. ★ `N` Which diode conducts, and the current in the circuit. [1–3]
+7. ★★ `MCQ` Effect of forward / reverse bias on depletion width and barrier; majority carriers in n- and p-type. [1]
 
 ## Must-know lines and definitions
 
@@ -25,6 +27,14 @@ Stars are estimates, not exact counts: ★★★ most years · ★★ often · �
 - **Barrier potential:** potential difference across the depletion region (Si ≈ 0.7 V, Ge ≈ 0.3 V).
 - **Forward bias:** p to +, n to −; barrier and depletion width decrease.
 - **Reverse bias:** p to −, n to +; barrier and depletion width increase.
+- **Group 13 dopants:** B, Al, Ga, In: one hole from each atom.
+- **Group 15 dopants:** P, As, Sb: one free electron from each atom.
+- **Diffusion current:** majority carriers crossing because of a difference in concentration.
+- **Drift current:** minority carriers driven across by the junction's own field.
+- **Junction in equilibrium:** diffusion and drift currents equal and opposite; no net current.
+- **Threshold voltage:** forward voltage where current starts to rise steeply (Si 0.7 V, Ge 0.2 V).
+- **Reverse saturation current:** small, nearly constant current of minority carriers.
+- **Breakdown voltage:** reverse voltage at which the current suddenly rises.
 - **Rectifier circuit:** circuit that converts AC to unidirectional (pulsating DC) current.
 
 ## Key formulas
@@ -39,6 +49,18 @@ $r_d=\dfrac{\Delta V}{\Delta I}$.
 
 :::formula Rectifier output frequency
 Half-wave $f_\text{out}=f_\text{in}$; full-wave $f_\text{out}=2f_\text{in}$.
+:::
+
+:::formula Barrier height with a battery
+Forward bias: $V_0-V$; reverse bias: $V_0+V$.
+:::
+
+:::formula Field in the depletion region
+$E=\dfrac{V_0}{d}$, directed from n to p.
+:::
+
+:::formula Current in a semiconductor
+$I=I_e+I_h$: electron and hole currents add.
 :::
 
 ## Answer skeletons
@@ -65,6 +87,11 @@ Forward: negligible current up to ≈0.7 V, then steep (mA) [1] → reverse: tin
 - **Current in reverse bias:** due to minority carriers; µA.
 - **Current in forward bias:** due to majority carriers; mA.
 - **Output frequency, 50 Hz input:** half-wave 50 Hz, full-wave 100 Hz.
+- **Gaps in order:** diamond 5.4 eV, silicon 1.1, germanium 0.7, tin 0.
+- **Metal heated:** resistance increases, because collisions become more frequent.
+- **Ideal diode, forward:** acts as a wire; in reverse, as a break.
+- **Diode symbol arrow:** points from p to n, the way current can go.
+- **Meters for a diode:** milliammeter in forward bias, microammeter in reverse.
 - **Capacitor across load:** filters (smooths) the rectified output.
 
 ## Mark-losing traps
@@ -75,6 +102,14 @@ A hole is a missing electron in a bond, not a particle; it behaves like a positi
 
 :::tip Field direction in the junction
 The barrier field points from the n side (positive ions) to the p side (negative ions).
+:::
+
+:::tip Doping changes both carriers
+Donors raise the electrons and *lower* the holes below their number in pure silicon.
+:::
+
+:::tip Half of the secondary
+In a centre-tap rectifier each diode works with half the secondary voltage.
 :::
 
 :::tip Waveforms are required
