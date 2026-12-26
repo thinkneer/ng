@@ -80,9 +80,9 @@
   },
   {
     "id": "dehydrohalogenation",
-    "kind": "formula",
+    "kind": "figure",
     "title": "β-Elimination (Zaitsev)",
-    "tex": "\\begin{gathered}\\ce{CH3CH2CHBrCH3}\\\\ \\ce{->[alc. KOH] CH3CH=CHCH3}\\end{gathered}",
+    "svg": "ref: notes#alpha-beta",
     "back": "Zaitsev: the alkene with more alkyl groups on the double bond is the major product.",
     "stars": 3,
     "tags": [
@@ -107,8 +107,8 @@
     "id": "sn1-vs-sn2",
     "kind": "compare",
     "title": "SN1 vs SN2",
-    "tex": "\\begin{gathered}\\text{S}_\\text{N}1:\\ \\text{racemisation}\\\\ \\text{S}_\\text{N}2:\\ \\text{inversion}\\end{gathered}",
-    "back": "S$_\\text{N}$1: two steps, carbocation, rate $k[\\ce{RX}]$, 3° fastest. S$_\\text{N}$2: one step, rate $k[\\ce{RX}][\\ce{Nu-}]$, methyl fastest.",
+    "svg": "ref: notes#sn-energy",
+    "back": "S$_\\text{N}$2: one hill, rate $k[\\ce{RX}][\\ce{Nu-}]$, inverted. S$_\\text{N}$1: a cation in the valley, rate $k[\\ce{RX}]$, racemic.",
     "stars": 3,
     "tags": [
       "compare",
@@ -119,8 +119,8 @@
     "id": "haloarene-resistance",
     "kind": "compare",
     "title": "Why haloarenes resist nucleophiles",
-    "tex": "\\ce{C6H5Cl}\\ \\text{vs}\\ \\ce{C2H5Cl}",
-    "back": "Resonance gives C–Cl partial double-bond character; $sp^2$ carbon; unstable phenyl cation; ring repels the nucleophile.",
+    "svg": "ref: notes#chloro-resonance",
+    "back": "Chlorine leans into the ring: C–Cl is part double bond, so it is hard to break. The minus sits at ortho and para.",
     "stars": 3,
     "tags": [
       "reason",
@@ -168,6 +168,18 @@
     "stars": 2,
     "tags": [
       "equation"
+    ]
+  },
+  {
+    "id": "back-door",
+    "kind": "figure",
+    "title": "Room at the back",
+    "svg": "ref: notes#crowding",
+    "back": "S$_\\text{N}$2 attacks from behind. Each methyl group blocks the way, so methyl > 1° > 2° > 3°.",
+    "stars": 3,
+    "tags": [
+      "reason",
+      "2-mark"
     ]
   }
 ]

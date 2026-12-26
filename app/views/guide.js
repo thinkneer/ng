@@ -1,18 +1,71 @@
-// #/guide (the admin, and readers the admin picks, who see the pages only): the front page, its drawing, the pages by section, and the admin's questions with their answers.
+// #/guide (the admin, and readers the admin picks, who see the pages only): the front page, its drawing, the next steps and the day's note, the pages by section, and the admin's questions with their answers.
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
-import { canSee, mayRead, load, ask, remove, readers, setReader } from '../guide.js';
+import { canSee, mayRead, load, ask, remove, readers, setReader, saveDay, guideName } from '../guide.js';
 
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
 const day = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+const ymd = (back = 0) => { const d = new Date(); d.setDate(d.getDate() - back); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+
+// A day's note is plain text: one "Label: a, b" line for each row of taps used, then the words.
+const write = (taps, on, words) => [...taps.map((t) => [t.label, t.options.filter((o) => on.has(`${t.label}|${o}`))]).filter(([, o]) => o.length).map(([l, o]) => `${l}: ${o.join(', ')}`), words.trim()].filter(Boolean).join('\n');
+function read(taps, text = '') {
+  const on = new Set(), words = [];
+  for (const line of text.split('\n')) {
+    const t = taps.find((x) => line.startsWith(`${x.label}: `)), picked = t && line.slice(t.label.length + 2).split(', ');
+    if (t && picked.every((o) => t.options.includes(o))) picked.forEach((o) => on.add(`${t.label}|${o}`)); else words.push(line);
+  }
+  return { on, words: words.join('\n') };
+}
+
+const dayCard = (st) => {
+  const next = st.days.find((d) => d.body), waiting = st.days[0]?.status === 'open';
+  return `${next ? `<section class="card gd__next"><h2 class="gd__h">Next steps</h2><div data-next></div>
+    <p class="t-footnote t-2">From your notes up to ${day(next.date)}.${waiting ? ' Your newest note is read on the next run.' : ''}</p></section>` : ''}
+  <form class="card gd__day" id="gd-day">
+    <div class="gd__dayhead"><h2 class="gd__h">How was the day?</h2><div class="chips" role="group" aria-label="Which day">${['Today', 'Yesterday'].map((n, i) => `<button class="chip" type="button" data-date="${ymd(i)}" aria-pressed="${!i}">${n}</button>`).join('')}</div></div>
+    ${st.taps.map((t) => `<fieldset class="gd__taps"><legend>${esc(t.label)}</legend><div class="chips">${t.options.map((o) => `<button class="chip" type="button" data-tap="${esc(`${t.label}|${o}`)}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></fieldset>`).join('')}
+    <label class="req__label t-footnote" for="gd-words">What happened? One line is enough</label>
+    <textarea id="gd-words" class="req__note" rows="2" maxlength="1500"></textarea>
+    <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save the day</button><span class="t-footnote t-2" data-saved></span></div>
+    <p class="t-footnote t-2 mt-2">Only you see this. The next run reads it with the days before and rewrites your next steps.</p>
+  </form>
+  ${st.days.length ? `<details class="card gd__days"><summary class="gd__q">Days you saved (${st.days.length})</summary>${st.days.map((d) => `<div class="gd__past" data-id="${esc(d.id)}"><b>${day(d.date)}</b><p>${esc(d.ask)}</p></div>`).join('')}</details>` : ''}`;
+};
+
+function mountDay(el, st, again) {
+  const form = el.querySelector('#gd-day'), words = form.querySelector('textarea'), saved = form.querySelector('[data-saved]'), btn = form.querySelector('[type=submit]');
+  let date = ymd(), on = new Set();
+  const show = () => {
+    const row = st.days.find((d) => d.date === date), r = read(st.taps, row?.ask);
+    on = r.on; words.value = r.words; saved.textContent = row ? 'Saved. You can add to it.' : '';
+    for (const b of form.querySelectorAll('[data-tap]')) b.setAttribute('aria-pressed', on.has(b.dataset.tap));
+    for (const b of form.querySelectorAll('[data-date]')) b.setAttribute('aria-pressed', b.dataset.date === date);
+  };
+  show();
+  form.addEventListener('click', ({ target }) => {
+    const b = target.closest('.chip'); if (!b) return;
+    if (b.dataset.date) { if (b.dataset.date !== date) { date = b.dataset.date; show(); } return; }
+    const k = b.dataset.tap; if (on.has(k)) on.delete(k); else on.add(k);
+    b.setAttribute('aria-pressed', on.has(k)); saved.textContent = 'Not saved yet';
+  });
+  words.addEventListener('input', () => { saved.textContent = 'Not saved yet'; });
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const text = write(st.taps, on, words.value);
+    if (!text) { words.focus(); return; }
+    btn.disabled = true;
+    try { await saveDay(date, text); haptic('success'); toast('Saved'); again(); } catch (err) { toast(errText(err)); btn.disabled = false; }
+  });
+}
 
 export async function guide(route) {
   const mine = canSee();
   if (!mine && !(await mayRead())) return { ...gone(''), back: '#/home' };
   const st = await load();
-  if (st.missing) return { title: 'Private guide', largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
-    html: html`${largeTitle('Private guide', { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
+  if (st.missing) return { title: guideName(), largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
+    html: html`${largeTitle(guideName(), { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
   const { renderMarkdown, cleanSvg } = await import('../markdown.js');
   const slug = route.sub || 'home', p = st.pages.find((x) => x.slug === slug);
   if (!p && route.sub) return gone('This page is not in your guide.');
@@ -21,9 +74,10 @@ export async function guide(route) {
   const list = ([name, pages]) => `<h2 class="gd__h">${esc(name)}</h2><div class="list">${pages.map((x) => `<a class="list__item" href="#/guide/${esc(x.slug)}"><span class="list__body"><span class="list__title">${esc(x.title)}</span>${x.line ? `<span class="list__sub">${esc(x.line)}</span>` : ''}</span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`).join('')}</div>`;
   const asked = home ? st.asks : st.asks.filter((a) => a.about === slug);
   return {
-    title: p?.title || 'Private guide', largeTitle: true, tab: 'home', back: home ? '#/home' : '#/guide', backLabel: home ? 'Home' : 'Guide',
-    html: html`<div class="gd">${largeTitle(p?.title || 'Private guide', { eyebrow: home ? (mine ? 'Private' : 'Shared with you · please keep it private') : p.section })}
-      ${raw(art)}<div data-body></div>
+    title: home ? guideName() : p.title, largeTitle: true, tab: 'home', back: home ? '#/home' : '#/guide', backLabel: home ? 'Home' : guideName(),
+    html: html`<div class="gd">${largeTitle(home ? guideName() : p.title, { eyebrow: home ? (mine ? 'Private' : 'Shared with you · please keep it private') : p.section })}
+      ${raw(art)}${home && mine ? raw(dayCard(st)) : ''}
+      ${home && p?.title && p.title !== guideName() ? raw(`<h2 class="gd__h">${esc(p.title)}</h2>`) : ''}<div data-body></div>
       ${raw(sections.map(list).join(''))}
       ${mine ? html`<h2 class="gd__h">Ask, or tell</h2>
       <form class="card" id="gd-ask">
@@ -38,6 +92,11 @@ export async function guide(route) {
       if (p?.body) el.querySelector('[data-body]').replaceChildren(await renderMarkdown(p.body, { eager: true }));
       if (!mine) return;
       const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
+      if (home) {
+        mountDay(el, st, again);
+        const next = st.days.find((d) => d.body);
+        if (next) el.querySelector('[data-next]').replaceChildren(await renderMarkdown(next.body, { eager: true }));
+      }
       const form = el.querySelector('#gd-ask'), text = form.querySelector('textarea'), btn = form.querySelector('button');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();

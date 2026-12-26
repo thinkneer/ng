@@ -239,6 +239,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-06:** a chapter of forty reactions reads as one story when each section asks *is the halogen pushed out, or does it leave first?*
+- A recipe anchor of only "6.3" also matches intext question 6.3, and every section after it then slips: use the heading's words. Print the unlinked sections, since `bookmap.mjs` only gives a count.
+- Long `\ce` arrows overflow a 360 px phone: stack them with `gathered`, arrow at the start of the second line.
+- Pins: 13 of 71 hid a label at first. Safe places are the gap between two columns, the end of a row, and just above an atom's label.
 - **26 Dec 2026 · Class 12 Chemistry ch-05:** isomers stop being a list when the student fixes one ligand and asks only *what sits opposite it?* That one question counts square and octahedral isomers alike.
 - Draw octahedra, en rings and orbital boxes from one small function each. The same drawing then serves the notes, the cards and the model answers, and never disagrees with itself.
 - A table that hides formulas must be two columns on a phone. Put a `<wbr>` inside a long complex name so it can break.

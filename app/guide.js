@@ -1,6 +1,6 @@
 // The private guide (#/guide: the admin, and the member or two the admin lets read its pages). The repo and the site are public, so this file holds no word of what the guide
 // says: its pages, the admin's questions and the answers live only in Supabase (supabase/migrations/018_private_notes.sql,
-// admin-only rows; 019_private_readers.sql, who else may read the pages). Nothing is kept on the phone. The local test server uses invented rows on the device.
+// admin-only rows; 019_private_readers.sql, who else may read the pages). Only the guide's title is kept on the phone, for its door on Home. The local test server uses invented rows on the device.
 import { store } from './store.js';
 import { db, enabled } from './db.js';
 
@@ -50,10 +50,41 @@ export async function load() {
     rows = data || [];
   }
   if (!canSee()) rows = rows.filter((r) => r.kind === 'page'); // the database sends a reader nothing else
+  const all = rows.filter((r) => r.kind === 'page').sort((a, b) => a.sort - b.sort), said = rows.filter((r) => r.kind === 'ask');
+  keepName(all.find((r) => r.slug === 'home')?.section);
   return {
-    pages: rows.filter((r) => r.kind === 'page').sort((a, b) => a.sort - b.sort),
-    asks: rows.filter((r) => r.kind === 'ask').sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
+    pages: all.filter((r) => r.slug !== 'day'),
+    // the taps offered in the day's note, written in the guide's own page 'day': one line a row, "Label: one | two | three"
+    taps: (all.find((r) => r.slug === 'day')?.body || '').split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) })),
+    asks: said.filter((r) => !isDay(r)).sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
+    days: said.filter(isDay).map((r) => ({ ...r, date: r.about.slice(4) })).sort((a, b) => b.date.localeCompare(a.date)),
   };
+}
+
+// The guide's own title is the 'section' of its front page, so it too stays out of the repo.
+const NAME = 'guide.name';
+const keepName = (n) => { if (n) store.set(NAME, n); return n || guideName(); };
+export const guideName = () => store.get(NAME, '') || 'Private guide';
+/** The title as it is now (Home shows the kept one first). */
+export async function freshName() {
+  if (!(await enabled())) return keepName(store.get(LOCAL, []).find((r) => r.slug === 'home')?.section);
+  const { data } = await (await db()).from('private_notes').select('section').eq('slug', 'home').maybeSingle();
+  return keepName(data?.section);
+}
+
+// The day's note: one row a date (kind 'ask', about 'day:YYYY-MM-DD'), so readers never get it. Saving again changes that
+// day's row and opens it for the next run, whose answer is the guide's "Next steps".
+const isDay = (r) => /^day:\d{4}-\d\d-\d\d$/.test(r.about || '');
+export async function saveDay(date, text) {
+  const about = `day:${date}`, row = { ask: text.trim().slice(0, 2000), status: 'open' };
+  if (!(await enabled())) {
+    const rows = store.get(LOCAL, []), old = rows.find((r) => r.about === about);
+    if (old) store.set(LOCAL, rows.map((r) => (r === old ? { ...r, ...row } : r))); else await ask(text, about);
+    return;
+  }
+  const { data, error } = await (await db()).from('private_notes').update(row).eq('kind', 'ask').eq('about', about).select('id');
+  if (error) throw error;
+  if (!data.length) await ask(text, about);
 }
 
 export async function ask(text, about = '') {
