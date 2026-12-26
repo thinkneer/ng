@@ -225,6 +225,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Physics ch-08 were folded into Lessons on 25 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026, Class 12 Physics ch-14:** a chapter of facts became one story: too few carriers, supply them, put up a wall, lower the wall, use it as a gate.
+- A tiny fraction convinces when worked out: one atom in a million gives three million times more carriers.
+- One set of axes with three curves (no battery, forward, reverse) replaces two pages on bias; the same figure answers a 3-mark question.
+- Pins: give each part a label at the side with a dotted leader and put the pin after the label, never on the part.
+- Move drawings that are not the top two into a last section, *Drawings to have ready*: the core paper set then holds the two that score.
 - **26 Dec 2026, Class 12 Physics ch-13:** one question asked everywhere, *is each particle held more tightly afterwards?*, joins mass defect, the curve, Q, fission and fusion.
 - Draw energy given out as a drop between levels, to scale: the sign of Q then needs no rule.
 - Old measurements make the best famous problem: two of Chadwick's speeds, divided, weigh the neutron.

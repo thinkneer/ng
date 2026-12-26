@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "classes": [
     {
       "id": "9",
@@ -10828,36 +10828,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "Unit IX: 7 marks (CBSE 2026–27)",
-                      "summary": "Energy bands · intrinsic and extrinsic semiconductors · p-n junction · diode in forward and reverse bias · rectifiers",
-                      "questions": 16,
+                      "summary": "Resistivity and energy bands · electrons and holes · doping, n-type and p-type · counting carriers · the p-n junction and its barrier · forward and reverse bias · V–I curve and dynamic resistance · diode circuits · half-wave and full-wave rectifiers · capacitor filter",
+                      "questions": 32,
                       "question_types": {
-                        "mcq": 3,
-                        "ar": 2,
-                        "case": 1,
-                        "vsa2": 1,
-                        "sa3": 7,
-                        "la5": 2
+                        "mcq": 8,
+                        "ar": 4,
+                        "case": 2,
+                        "vsa2": 4,
+                        "sa3": 10,
+                        "la5": 4
                       },
                       "diagrams": [],
                       "blocks": {
-                        "figure": 5,
-                        "fill": 2,
-                        "video": 4,
-                        "draw": 5,
-                        "numerical": 3,
-                        "compare": 2,
+                        "figure": 17,
+                        "fill": 10,
+                        "video": 8,
+                        "graph": 3,
+                        "explain": 7,
+                        "steps": 3,
                         "mnemonic": 2,
-                        "steps": 2,
-                        "explain": 1,
-                        "graph": 1
+                        "compare": 2,
+                        "numerical": 4,
+                        "draw": 5,
+                        "derive": 1
                       },
-                      "words": 2400,
-                      "read_minutes": 8,
+                      "words": 4850,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 4,
                       "book": {
                         "file": "leph206",
@@ -10875,6 +10881,10 @@
                         "sections": [
                           {
                             "at": "14.2 CLASSIFICATION OF METALS,",
+                            "notes": "Between a metal and an insulator"
+                          },
+                          {
+                            "at": "On the basis of energy bands",
                             "notes": "Energy bands: conductors, insulators and semiconductors"
                           },
                           {
@@ -10882,24 +10892,72 @@
                             "notes": "Intrinsic semiconductors: electrons and holes"
                           },
                           {
+                            "at": "Semiconductors posses the unique property",
+                            "notes": "How a hole moves"
+                          },
+                          {
+                            "at": "Example 14.1 C, Si",
+                            "notes": "Why the size of the gap decides everything"
+                          },
+                          {
                             "at": "14.4 EXTRINSIC SEMICONDUCTOR",
-                            "notes": "Extrinsic semiconductors: n-type and p-type"
+                            "notes": "Doping: one atom in a million"
+                          },
+                          {
+                            "at": "(i) n-type semiconductor",
+                            "notes": "n-type: one electron to spare"
+                          },
+                          {
+                            "at": "(ii) p-type semiconductor",
+                            "notes": "p-type: one bond with a gap"
+                          },
+                          {
+                            "at": "The semiconductor’s energy band structure",
+                            "notes": "Donor and acceptor levels"
+                          },
+                          {
+                            "at": "Example 14.2 Suppose a pure",
+                            "notes": "Counting electrons and holes"
                           },
                           {
                             "at": "14.5 p-n JUNCTION",
                             "notes": "The p-n junction"
                           },
                           {
-                            "at": "14.6 SEMICONDUCTOR DIODE",
-                            "notes": "The junction diode: forward and reverse bias"
+                            "at": "The loss of electrons from",
+                            "notes": "The barrier potential"
+                          },
+                          {
+                            "at": "14.6.1 p-n junction diode under",
+                            "notes": "Forward bias: lowering the barrier"
+                          },
+                          {
+                            "at": "14.6.2 p-n junction diode under",
+                            "notes": "Reverse bias: raising the barrier"
+                          },
+                          {
+                            "at": "The circuit arrangement for studying",
+                            "notes": "The V–I characteristic"
+                          },
+                          {
+                            "at": "Example 14.4 The V-I",
+                            "notes": "Dynamic resistance"
                           },
                           {
                             "at": "14.7 APPLICATION OF JUNCTION",
-                            "notes": "The diode as a rectifier"
+                            "notes": "Half-wave rectifier"
+                          },
+                          {
+                            "at": "The circuit using two diodes,",
+                            "notes": "Full-wave rectifier"
+                          },
+                          {
+                            "at": "The rectified voltage is in",
+                            "notes": "Smoothing the pulses"
                           }
                         ]
                       },
-                      "cards": 9,
+                      "cards": 15,
                       "mnemonics": 3
                     }
                   ]

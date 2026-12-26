@@ -15,7 +15,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) increases** The applied voltage adds to the barrier, pulling carriers away from the junction.",
-    "topic": "p-n junction"
+    "topic": "p-n junction",
+    "hint": "Does the battery help the barrier or work against it?"
   },
   {
     "id": "phy-14-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "B",
     "model_answer": "**(B) p-type** Indium is trivalent, an acceptor, so holes become the majority carriers.",
-    "topic": "Doping"
+    "topic": "Doping",
+    "hint": "Indium is in group 13. How many valence electrons is that?"
   },
   {
     "id": "phy-14-q03",
@@ -51,7 +53,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) 100 Hz** Both half-cycles appear at the output, so there are two pulses per input cycle.",
-    "topic": "Rectifier"
+    "topic": "Rectifier",
+    "hint": "Count the output pulses in one full cycle of the input."
   },
   {
     "id": "phy-14-q04",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(A)** The negative charge of the free electrons is balanced by the positive donor ions, so the crystal as a whole is neutral.",
-    "topic": "Doping"
+    "topic": "Doping",
+    "hint": "What is left behind when the fifth electron goes free?"
   },
   {
     "id": "phy-14-q05",
@@ -87,7 +91,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C)** A is true. R is false: forward bias makes the depletion layer thinner and lowers the barrier.",
-    "topic": "p-n junction"
+    "topic": "p-n junction",
+    "hint": "Judge R by itself first: which bias widens the depletion layer?"
   },
   {
     "id": "phy-14-q06",
@@ -426,5 +431,397 @@
       }
     ],
     "topic": "Energy bands"
+  },
+  {
+    "id": "phy-14-q13",
+    "chapter": "ch-14",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Diamond, silicon, germanium and tin have the same number of valence electrons. Their energy gaps, from largest to smallest, are in the order",
+    "options": [
+      "tin, germanium, silicon, diamond",
+      "silicon, diamond, germanium, tin",
+      "diamond, silicon, germanium, tin",
+      "diamond, germanium, silicon, tin"
+    ],
+    "answer": "C",
+    "topic": "Energy bands",
+    "hint": "The farther the outer shell is from the nucleus, the easier it is to free an electron.",
+    "model_answer": "**(C)** The outer electrons are in the 2nd, 3rd, 4th and 5th shells. The farther out they are, the less energy frees them: 5.4, 1.1, 0.7 and 0 eV."
+  },
+  {
+    "id": "phy-14-q14",
+    "chapter": "ch-14",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Pure silicon has $n_i=1.5\\times10^{16}$ m⁻³. After doping with boron, $n_h=4.5\\times10^{22}$ m⁻³. The electron density is",
+    "options": [
+      "$5\\times10^{9}$ m⁻³",
+      "$1.5\\times10^{16}$ m⁻³",
+      "$4.5\\times10^{22}$ m⁻³",
+      "$3.3\\times10^{5}$ m⁻³"
+    ],
+    "answer": "A",
+    "topic": "Counting carriers",
+    "hint": "The product of the two densities does not change.",
+    "model_answer": "**(A)** $n_e=\\dfrac{n_i^2}{n_h}=\\dfrac{2.25\\times10^{32}}{4.5\\times10^{22}}=5\\times10^9$ m⁻³."
+  },
+  {
+    "id": "phy-14-q15",
+    "chapter": "ch-14",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "With no battery connected, holes cross from the p side to the n side of a new junction because",
+    "options": [
+      "free electrons on the n side attract them",
+      "there are more holes per unit volume on the p side",
+      "the barrier potential pushes them across",
+      "the p side is positively charged"
+    ],
+    "answer": "B",
+    "topic": "p-n junction",
+    "hint": "Is anything pulling them, or is it only a matter of numbers?",
+    "model_answer": "**(B)** Diffusion needs only a difference in concentration. The field that forms afterwards pushes the holes back, not forward."
+  },
+  {
+    "id": "phy-14-q16",
+    "chapter": "ch-14",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A 5.7 V battery, a silicon diode (0.7 V drop) and a 500 Ω resistor are in series, with the n side of the diode joined to the positive terminal. The current is about",
+    "options": [
+      "10 mA",
+      "11.4 mA",
+      "1.4 mA",
+      "zero (a few µA at most)"
+    ],
+    "answer": "D",
+    "topic": "Diode circuits",
+    "hint": "Before using 0.7 V, check which way the diode is facing.",
+    "model_answer": "**(D)** The n side is at the higher potential, so the diode is reverse biased and only a few microamperes flow. The 10 mA in option A would be right with the diode turned round."
+  },
+  {
+    "id": "phy-14-q17",
+    "chapter": "ch-14",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "On the forward characteristic of a diode ($I$ on the vertical axis), point P is where the curve is steeper than at point Q. The dynamic resistance at P is",
+    "options": [
+      "greater than at Q",
+      "smaller than at Q",
+      "equal to that at Q",
+      "zero"
+    ],
+    "answer": "B",
+    "topic": "Dynamic resistance",
+    "hint": "Resistance here is ΔV ÷ ΔI. Which way up is the slope?",
+    "model_answer": "**(B)** The slope is $\\Delta I/\\Delta V$, which is $1/r_d$. A steeper curve means a smaller dynamic resistance."
+  },
+  {
+    "id": "phy-14-q18",
+    "chapter": "ch-14",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**Assertion (A):** The resistance of a pure semiconductor falls when it is heated.<br>**Reason (R):** Heating reduces the number of collisions made by the charge carriers.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "C",
+    "topic": "Heating",
+    "hint": "What does heat do to the vibrating atoms? Test R for a metal first.",
+    "model_answer": "**(C)** A is true, because heat breaks bonds and makes many more carriers. R is false: collisions become *more* frequent, but the extra carriers matter far more."
+  },
+  {
+    "id": "phy-14-q19",
+    "chapter": "ch-14",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The reverse current of a diode hardly changes when the reverse voltage is increased, up to breakdown.<br>**Reason (R):** The reverse current is limited by the number of minority carriers, not by the voltage.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "Both A and R are false."
+    ],
+    "answer": "A",
+    "topic": "Reverse bias",
+    "hint": "What makes minority carriers: the battery, or heat?",
+    "model_answer": "**(A)** Heat makes the minority carriers, and even a small voltage sweeps across all that reach the junction. More voltage cannot bring more of them, so R explains A."
+  },
+  {
+    "id": "phy-14-q20",
+    "chapter": "ch-14",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Silicon has $5\\times10^{28}$ atoms per m³. It is doped with indium, one indium atom for every $5\\times10^{7}$ silicon atoms. Find the number of holes and of electrons per m³, and name the type. ($n_i=1.5\\times10^{16}$ m⁻³)",
+    "topic": "Doping",
+    "hint": "Indium is trivalent. Which carrier does each atom supply?",
+    "model_answer": "*How much to write: Given, one formula, two short lines · 3 minutes*\n\n**Given:** indium is <u>trivalent</u>, so each atom gives one hole<br>\n**To find:** $n_h$, $n_e$\n\n**Solution:**\n\n$$n_h=\\frac{5\\times10^{28}}{5\\times10^{7}}=10^{21}\\ \\text{m}^{-3}$$\n\n$$n_en_h=n_i^2$$\n\n$$n_e=\\frac{2.25\\times10^{32}}{10^{21}}$$\n\n$$\\boxed{n_e=2.25\\times10^{11}\\ \\text{m}^{-3}}$$\n\n<mark>Holes are in the majority: p-type.</mark>\n\n:::tip Your answer must contain\n- holes = number of indium atoms\n- $n_en_h=n_i^2$ with $n_i$ squared\n- units m⁻³ and the word p-type\n:::\n\n**Marks are lost for:** taking the indium atoms as the number of electrons; leaving out the type.",
+    "scheme": [
+      {
+        "step": "$n_h=10^{21}$ m⁻³ because each trivalent atom gives one hole",
+        "marks": 1
+      },
+      {
+        "step": "$n_e=n_i^2/n_h=2.25\\times10^{11}$ m⁻³; p-type",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q21",
+    "chapter": "ch-14",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "(a) Why can a p-n junction not be made by pressing a slab of p-type silicon against a slab of n-type silicon? [1]<br>(b) How then is a junction made? [1]",
+    "topic": "p-n junction",
+    "hint": "Compare the roughness of a polished surface with the distance between atoms.",
+    "model_answer": "*How much to write: 2 or 3 lines for each part · 3 minutes*\n\n**(a)** However flat they are made, the surfaces are <u>rough on the scale of atoms</u>, whose spacing is only 2 to 3 Å. <mark>There is no continuous contact at the atomic level</mark>, so the joint is a break for the moving carriers.\n\n**(b)** In <u>one single crystal</u>: a p-type wafer is doped with a pentavalent impurity in one part, so that this part becomes n-type.\n\n:::tip Your answer must contain\n- roughness much larger than the spacing of atoms\n- no continuous contact for the carriers\n- one crystal, with two kinds of doping\n:::\n\n**Marks are lost for:** saying only that the slabs will not stick; forgetting that the junction lies inside one crystal.",
+    "scheme": [
+      {
+        "step": "(a) Surface roughness is much larger than atomic spacing, so no continuous contact",
+        "marks": 1
+      },
+      {
+        "step": "(b) One crystal, part of it doped with the opposite kind of impurity",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q22",
+    "chapter": "ch-14",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "For a silicon diode the current is 5 mA at 0.68 V and 25 mA at 0.76 V in forward bias. In reverse bias it is 2 µA at 8 V. Find its resistance in each case, and say what the comparison shows.",
+    "topic": "Dynamic resistance",
+    "hint": "Use the changes for forward bias. For reverse bias, use V ÷ I.",
+    "model_answer": "*How much to write: 2 short calculations and one line · 3 minutes*\n\n**Forward bias:**\n\n$$r_d=\\frac{\\Delta V}{\\Delta I}=\\frac{0.76-0.68}{(25-5)\\times10^{-3}}$$\n\n$$\\boxed{r_d=4\\ \\Omega}$$\n\n**Reverse bias:**\n\n$$R=\\frac{8}{2\\times10^{-6}}$$\n\n$$\\boxed{R=4\\times10^{6}\\ \\Omega}$$\n\n<mark>The reverse resistance is a million times larger, so the diode conducts well in one direction only.</mark>\n\n:::tip Your answer must contain\n- $\\Delta V$ and $\\Delta I$, not $V/I$, in forward bias\n- mA and µA changed to ampere\n- one line of comparison\n:::\n\n**Marks are lost for:** 0.76 ÷ 25 mA in forward bias; answers without Ω.",
+    "scheme": [
+      {
+        "step": "Forward $r_d=\\Delta V/\\Delta I=4$ Ω",
+        "marks": 1
+      },
+      {
+        "step": "Reverse $R=4\\times10^6$ Ω, a million times larger: one-way conduction",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q23",
+    "chapter": "ch-14",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A 6 V battery of no internal resistance feeds two parallel branches. Branch 1 has an ideal diode D₁ and 100 Ω in series; branch 2 has an ideal diode D₂ and 200 Ω in series. D₁ has its p side towards the positive terminal, D₂ has its n side towards it.<br>(a) Which diode conducts? Give the reason. [1]<br>(b) Find the current drawn from the battery. [1]<br>(c) The battery is reversed. Find the new current. [1]",
+    "topic": "Diode circuits",
+    "hint": "Replace each ideal diode by a wire or a break before calculating anything.",
+    "model_answer": "*How much to write: one circuit and three short parts · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 186\" role=\"img\" aria-label=\"A 6 volt battery feeding two branches: diode 1 points along the current, diode 2 points against it\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,30L290,30\"/><path d=\"M40,170L290,170\"/><path d=\"M40,30L40,92\"/><path d=\"M40,104L40,170\"/><path d=\"M27,92L53,92\" stroke-width=\"1.8\"/><path d=\"M33,104L47,104\" stroke-width=\"3.2\"/><text x=\"20\" y=\"90\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">+</text><text x=\"62\" y=\"103\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">6 V</text><path d=\"M180,30L180,60\"/><path d=\"M171,60L189,60L180,76Z\" stroke-width=\"1.6\" fill=\"#E0B400\" fill-opacity=\"0.9\"/><path d=\"M171,76L189,76\" stroke-width=\"2.4\"/><path d=\"M180,76L180,98\"/><path d=\"M180,98L180,102L174,105L186,111L174,117L186,123L174,129L186,135L180,138L180,142\"/><path d=\"M180,142L180,170\"/><text x=\"162\" y=\"73\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3\">1</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"166\" y=\"125\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">100 Ω</text><path d=\"M290,30L290,60\"/><path d=\"M281,76L299,76L290,60Z\" stroke-width=\"1.6\" fill=\"currentColor\" fill-opacity=\"0.15\"/><path d=\"M281,60L299,60\" stroke-width=\"2.4\"/><path d=\"M290,76L290,98\"/><path d=\"M290,98L290,102L284,105L296,111L284,117L296,123L284,129L296,135L290,138L290,142\"/><path d=\"M290,142L290,170\"/><text x=\"272\" y=\"73\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">D<tspan font-size=\"10\" dy=\"3\">2</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"276\" y=\"125\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">200 Ω</text><path d=\"M100,30L125,30\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M132,30L125,33.3L125,26.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M180,146L180,155\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M180,162L176.7,155L183.3,155Z\" fill=\"#E0B400\" stroke=\"none\"/></svg>\n<figcaption>D₁ faces the way current leaves the + terminal; D₂ faces against it.</figcaption>\n</figure>\n\n**(a)** <u>D₁ conducts</u>: its p side is at the higher potential, so it is forward biased. D₂ is reverse biased.\n\n**(b)** An ideal diode in forward bias acts as a wire; in reverse bias, as a break. Only the 100 Ω branch counts:\n\n$$I=\\frac{6}{100}=0.06\\ \\text{A}$$\n\n$$\\boxed{I=60\\ \\text{mA}}$$\n\n**(c)** Now <u>D₂ conducts</u> and D₁ is off:\n\n$$I=\\frac{6}{200}=0.03\\ \\text{A}$$\n\n$$\\boxed{I=30\\ \\text{mA}}$$\n\n<mark>The battery meets a different resistance in each direction.</mark>\n\n:::tip Your answer must contain\n- the state of each diode with a reason\n- ideal diode = wire or break\n- only one branch in each calculation\n:::\n\n**Marks are lost for:** using both resistors in parallel; adding 0.7 V for an ideal diode.",
+    "scheme": [
+      {
+        "step": "(a) D₁, because its p side is at the higher potential",
+        "marks": 1
+      },
+      {
+        "step": "(b) $I=6/100=60$ mA",
+        "marks": 1
+      },
+      {
+        "step": "(c) D₂ conducts: $I=6/200=30$ mA",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q24",
+    "chapter": "ch-14",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Draw, on one pair of axes, the potential across a p-n junction with no battery, in forward bias and in reverse bias. [1½]<br>(b) Write the height of the barrier in each case for a battery of voltage $V$. [½]<br>(c) Use the drawing to explain why the forward current is large and the reverse current small. [1]",
+    "topic": "Biasing",
+    "hint": "The battery either takes V away from the wall or adds it.",
+    "model_answer": "*How much to write: one drawing with three curves and 4 lines · 5 minutes*\n\n**(a), (b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 218\" role=\"img\" aria-label=\"Barrier across a junction: lower and narrower in forward bias, higher and wider in reverse bias\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,196L329,196\" stroke-width=\"1.6\"/><path d=\"M336,196L329,199.3L329,192.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M24,196L24,21\" stroke-width=\"1.6\"/><path d=\"M24,14L27.3,21L20.7,21Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"32\" y=\"20\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">potential</text><text x=\"336\" y=\"212\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">position</text><path d=\"M30,184L32.8,184L35.5,184L38.2,184L41,184L43.8,184L46.5,184L49.2,184L52,184L54.8,184L57.5,184L60.2,184L63,184L65.8,184L68.5,184L71.2,184L74,184L76.8,184L79.5,184L82.2,184L85,184L87.8,184L90.5,184L93.2,184L96,183.9L98.8,183.3L101.5,182.3L104.2,180.8L107,178.8L109.8,176.3L112.5,173.4L115.2,170.1L118,166.2L120.8,161.9L123.5,157.1L126.2,151.9L129,146.2L131.8,140.2L134.5,134.6L137.2,129.5L140,124.9L142.8,120.7L145.5,117L148.2,113.7L151,110.9L153.8,108.6L156.5,106.8L159.2,105.4L162,104.5L164.8,104L167.5,104L170.2,104L173,104L175.8,104L178.5,104L181.2,104L184,104L186.8,104L189.5,104L192.2,104L195,104L197.8,104L200.5,104L203.2,104L206,104L208.8,104L211.5,104L214.2,104L217,104L219.8,104L222.5,104L225.2,104L228,104L230.8,104L233.5,104L236.2,104L239,104L241.8,104L244.5,104L247.2,104L250,104\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M30,184L32.8,184L35.5,184L38.2,184L41,184L43.8,184L46.5,184L49.2,184L52,184L54.8,184L57.5,184L60.2,184L63,184L65.8,184L68.5,184L71.2,184L74,184L76.8,184L79.5,184L82.2,184L85,184L87.8,184L90.5,184L93.2,184L96,184L98.8,184L101.5,184L104.2,184L107,184L109.8,183.9L112.5,183.3L115.2,182.2L118,180.5L120.8,178.3L123.5,175.6L126.2,172.3L129,168.5L131.8,164.4L134.5,160.8L137.2,157.6L140,155.1L142.8,153L145.5,151.5L148.2,150.5L151,150L153.8,150L156.5,150L159.2,150L162,150L164.8,150L167.5,150L170.2,150L173,150L175.8,150L178.5,150L181.2,150L184,150L186.8,150L189.5,150L192.2,150L195,150L197.8,150L200.5,150L203.2,150L206,150L208.8,150L211.5,150L214.2,150L217,150L219.8,150L222.5,150L225.2,150L228,150L230.8,150L233.5,150L236.2,150L239,150L241.8,150L244.5,150L247.2,150L250,150\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M30,184L32.8,184L35.5,184L38.2,184L41,184L43.8,184L46.5,184L49.2,184L52,184L54.8,184L57.5,184L60.2,184L63,184L65.8,184L68.5,184L71.2,184L74,184L76.8,184L79.5,183.9L82.2,183.5L85,182.8L87.8,181.6L90.5,180.1L93.2,178.2L96,175.9L98.8,173.2L101.5,170.1L104.2,166.7L107,162.9L109.8,158.6L112.5,154.1L115.2,149.1L118,143.8L120.8,138L123.5,131.9L126.2,125.5L129,118.6L131.8,111.5L134.5,104.7L137.2,98.4L140,92.4L142.8,86.7L145.5,81.5L148.2,76.6L151,72.2L153.8,68.1L156.5,64.4L159.2,61L162,58.1L164.8,55.5L167.5,53.3L170.2,51.5L173,50L175.8,49L178.5,48.3L181.2,48L184,48L186.8,48L189.5,48L192.2,48L195,48L197.8,48L200.5,48L203.2,48L206,48L208.8,48L211.5,48L214.2,48L217,48L219.8,48L222.5,48L225.2,48L228,48L230.8,48L233.5,48L236.2,48L239,48L241.8,48L244.5,48L247.2,48L250,48\" class=\"u\" stroke-width=\"2.4\"/><text x=\"256\" y=\"52.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">reverse</text><text x=\"256\" y=\"68\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">V<tspan font-size=\"10\" dy=\"3\">0</tspan><tspan dy=\"-3\">&#8203;</tspan> + V</text><text x=\"256\" y=\"108.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">no battery</text><text x=\"256\" y=\"124\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">V<tspan font-size=\"10\" dy=\"3\">0</tspan><tspan dy=\"-3\">&#8203;</tspan></text><text x=\"256\" y=\"154.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">forward</text><text x=\"256\" y=\"170\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">V<tspan font-size=\"10\" dy=\"3\">0</tspan><tspan dy=\"-3\">&#8203;</tspan> − V</text><text x=\"44\" y=\"176\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">p side</text><text x=\"170\" y=\"212\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">n side</text></svg>\n<figcaption>The barrier is V₀ with no battery, V₀ − V in forward bias and V₀ + V in reverse bias.</figcaption>\n</figure>\n\n**(c)** In forward bias the wall is <u>low and thin</u>, so many majority carriers have enough energy to cross: a large current, in mA. In reverse bias it is <u>high and wide</u>, so majority carriers cannot cross. <mark>Only the few minority carriers, made by heat, are swept across</mark>: a current in µA.\n\n:::tip Your answer must contain\n- three curves with the same starting level\n- $V_0$, $V_0-V$, $V_0+V$\n- majority carriers for mA, minority for µA\n:::\n\n**Marks are lost for:** drawing all three with the same width; labels missing from the curves.",
+    "scheme": [
+      {
+        "step": "(a) Three curves: lowest and narrowest in forward bias, highest and widest in reverse",
+        "marks": 1.5
+      },
+      {
+        "step": "(b) $V_0$, $V_0-V$, $V_0+V$",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Majority carriers cross the low barrier; only minority carriers cross in reverse",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q25",
+    "chapter": "ch-14",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The secondary of a centre-tap transformer gives 12 V rms at 50 Hz from end to end. It feeds a full-wave rectifier with ideal diodes and a load of 170 Ω.<br>(a) Find the peak voltage across the load. [1½]<br>(b) Find the peak current in the load. [½]<br>(c) How many pulses reach the load in one second? Would this change if one diode failed and stopped conducting? [1]",
+    "topic": "Rectifier",
+    "hint": "Each diode sees only half of the secondary.",
+    "model_answer": "*How much to write: Given, three short parts · 5 minutes*\n\n**Given:** 12 V rms across the whole secondary, $R_L=170$ Ω, $f=50$ Hz\n\n**(a)** Each diode works with <u>half the secondary</u>: 6 V rms.\n\n$$V_m=\\sqrt2\\times6$$\n\n$$\\boxed{V_m=8.5\\ \\text{V}}$$\n\n**(b)**\n\n$$I_m=\\frac{8.5}{170}=0.05\\ \\text{A}$$\n\n$$\\boxed{I_m=50\\ \\text{mA}}$$\n\n**(c)** Two pulses in each cycle, so <u>100 pulses a second</u>. If one diode stops conducting, every second pulse is lost. <mark>The circuit becomes a half-wave rectifier with 50 pulses a second.</mark>\n\n:::tip Your answer must contain\n- 6 V, not 12 V, for each diode\n- $\\sqrt2$ to go from rms to peak\n- 100 pulses, then 50\n:::\n\n**Marks are lost for:** using the whole 12 V; giving the rms value as the peak.",
+    "scheme": [
+      {
+        "step": "(a) Half the secondary: 6 V rms",
+        "marks": 0.5
+      },
+      {
+        "step": "(a) Peak $=6\\sqrt2=8.5$ V",
+        "marks": 1
+      },
+      {
+        "step": "(b) $I_m=50$ mA",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) 100 pulses a second; 50 when one diode fails",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q26",
+    "chapter": "ch-14",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "**A pinch of impurity.** A strip of pure silicon hardly conducts. A tiny amount of another element is added, far less than one atom in a million, and the strip conducts thousands of times better. Weighed and looked at, it is the same as before. A test shows that its current is now carried almost entirely by electrons. ($n_i=1.5\\times10^{16}$ m⁻³)",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "The strip is n-type. The dopant could be",
+        "marks": 1,
+        "options": [
+          "boron",
+          "phosphorus",
+          "indium",
+          "gallium"
+        ],
+        "answer": "B",
+        "model_answer": "**(B)** Phosphorus is pentavalent and gives one free electron per atom."
+      },
+      {
+        "id": "ii",
+        "stem": "Before doping the strip had $1.5\\times10^{16}$ free electrons per m³ and after doping $3\\times10^{21}$. By what factor did this number rise?",
+        "marks": 1,
+        "model_answer": "$\\dfrac{3\\times10^{21}}{1.5\\times10^{16}}=2\\times10^5$ times."
+      },
+      {
+        "id": "iii",
+        "stem": "Find the number of holes per m³ after doping. Is it more or less than before?",
+        "marks": 2,
+        "model_answer": "$n_h=\\dfrac{2.25\\times10^{32}}{3\\times10^{21}}=7.5\\times10^{10}$ m⁻³. Before doping it was $1.5\\times10^{16}$, so it is less: with so many electrons about, holes are filled much faster."
+      }
+    ],
+    "topic": "Doping",
+    "hint": "(i) Which element has five valence electrons? (iii) The product of the two numbers is still the square of the intrinsic one.",
+    "model_answer": "*How much to write: one letter, one ratio, one short calculation with a reason · 5 minutes*\n\n**(i) (B) phosphorus.** It is <u>pentavalent</u>, so each atom gives one free electron.\n\n**(ii)**\n\n$$\\frac{3\\times10^{21}}{1.5\\times10^{16}}=\\boxed{2\\times10^{5}}$$\n\n**(iii)**\n\n$$n_h=\\frac{n_i^2}{n_e}=\\frac{2.25\\times10^{32}}{3\\times10^{21}}$$\n\n$$\\boxed{n_h=7.5\\times10^{10}\\ \\text{m}^{-3}}$$\n\nThis is <u>less than before</u> ($1.5\\times10^{16}$). <mark>With so many electrons about, holes are filled faster.</mark>\n\n:::tip Your answer must contain\n- the option letter with a reason\n- a ratio without a unit\n- $n_en_h=n_i^2$, and the word *less* with its reason\n:::\n\n**Marks are lost for:** saying that doping leaves the holes unchanged; squaring $n_e$ instead of $n_i$."
+  },
+  {
+    "id": "phy-14-q27",
+    "chapter": "ch-14",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Explain how the depletion region and the barrier potential form when a p-n junction is made. [2]<br>(b) A silicon junction has a barrier of 0.70 V across a depletion region $2.0\\times10^{-7}$ m wide. Find the average electric field in it and its direction. [1½]<br>(c) A forward bias of 0.50 V is applied. Find the new height of the barrier. What happens to the width? [1½]",
+    "topic": "p-n junction",
+    "hint": "Field is potential difference divided by width. Forward bias works against the barrier.",
+    "model_answer": "*How much to write: one sketch, 5 lines, two short numericals · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 212\" role=\"img\" aria-label=\"A p-n junction and, below it, the potential, which rises by V0 across the depletion region from p to n\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"44\" y=\"16\" width=\"256\" height=\"56\"/><rect x=\"136\" y=\"16\" width=\"72\" height=\"56\" fill=\"#E0B400\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M172,16L172,72\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"152\" y=\"34.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊖</text><text x=\"192\" y=\"34.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊕</text><text x=\"152\" y=\"50.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊖</text><text x=\"192\" y=\"50.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊕</text><text x=\"152\" y=\"66.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊖</text><text x=\"192\" y=\"66.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"14\">⊕</text><text x=\"66\" y=\"49\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">p</text><text x=\"278\" y=\"49\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">n</text><circle cx=\"86\" cy=\"30\" r=\"3.8\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"40\" r=\"3.8\" stroke-width=\"1.6\"/><circle cx=\"92\" cy=\"60\" r=\"3.8\" stroke-width=\"1.6\"/><circle cx=\"118\" cy=\"60\" r=\"3.8\" stroke-width=\"1.6\"/><circle cx=\"226\" cy=\"32\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"42\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"228\" cy=\"60\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"254\" cy=\"62\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M44,190L315,190\" stroke-width=\"1.6\"/><path d=\"M322,190L315,193.3L315,186.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M44,190L44,99\" stroke-width=\"1.6\"/><path d=\"M44,92L47.3,99L40.7,99Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"52\" y=\"100\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">potential</text><text x=\"322\" y=\"207\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">position</text><path d=\"M48,178L51.1,178L54.3,178L57.5,178L60.6,178L63.8,178L66.9,178L70,178L73.2,178L76.3,178L79.5,178L82.7,178L85.8,178L89,178L92.1,178L95.2,178L98.4,178L101.5,178L104.7,178L107.8,178L111,178L114.2,178L117.3,178L120.5,178L123.6,178L126.8,178L129.9,178L133.1,178L136.2,178L139.3,177.7L142.5,177.1L145.7,175.9L148.8,174.3L151.9,172.3L155.1,169.8L158.2,166.9L161.4,163.6L164.6,159.8L167.7,155.5L170.8,150.8L174,145.9L177.2,141.3L180.3,137.2L183.4,133.5L186.6,130.2L189.8,127.5L192.9,125.1L196.1,123.2L199.2,121.7L202.3,120.7L205.5,120.1L208.7,120L211.8,120L214.9,120L218.1,120L221.2,120L224.4,120L227.6,120L230.7,120L233.8,120L237,120L240.2,120L243.3,120L246.4,120L249.6,120L252.8,120L255.9,120L259.1,120L262.2,120L265.4,120L268.5,120L271.6,120L274.8,120L277.9,120L281.1,120L284.2,120L287.4,120L290.6,120L293.7,120L296.9,120L300,120\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M136,72L136,190\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/><path d=\"M208,72L208,190\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/><path d=\"M208,178L300,178\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/><path d=\"M262,150L262,129\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M262,122L265.3,129L258.7,129Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M262,150L262,170\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M262,177L258.7,170L265.3,170Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"272\" y=\"155\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">V<tspan font-size=\"10\" dy=\"3\">0</tspan><tspan dy=\"-3\">&#8203;</tspan></text></svg>\n<figcaption>Fixed ions near the junction, and the potential along it.</figcaption>\n</figure>\n\nHoles <u>diffuse</u> from p to n and electrons from n to p, because each is more concentrated on its own side. They leave <u>fixed ions</u>: negative on the p side, positive on the n side. This layer without mobile carriers is the <u>depletion region</u>. The field of the ions, from n to p, <mark>opposes further diffusion</mark>; the potential difference it makes is the <u>barrier potential</u>.\n\n**(b)**\n\n$$E=\\frac{V_0}{d}=\\frac{0.70}{2.0\\times10^{-7}}$$\n\n$$\\boxed{E=3.5\\times10^{6}\\ \\text{V m}^{-1}}$$\n\nDirection: <u>from the n side to the p side</u>.\n\n**(c)** The battery works against the barrier:\n\n$$V_0-V=0.70-0.50$$\n\n$$\\boxed{0.20\\ \\text{V}}$$\n\nThe depletion region becomes <u>narrower</u>, and more majority carriers can cross.\n\n:::tip Your answer must contain\n- diffusion, then fixed ions, then field, in that order\n- the direction of the field\n- $V_0-V$, not $V_0+V$\n- narrower, with its effect\n:::\n\n**Marks are lost for:** saying the ions move; a field from p to n; no unit for the field.",
+    "scheme": [
+      {
+        "step": "(a) Diffusion of carriers leaves fixed ions: the depletion region",
+        "marks": 1
+      },
+      {
+        "step": "(a) The field of the ions opposes diffusion and gives the barrier potential",
+        "marks": 1
+      },
+      {
+        "step": "(b) $E=V_0/d=3.5\\times10^6$ V m⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "(b) From n to p",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Barrier $=0.20$ V",
+        "marks": 1
+      },
+      {
+        "step": "(c) Width decreases",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "phy-14-q28",
+    "chapter": "ch-14",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Name the property of a diode that makes rectification possible. [½]<br>(b) Draw the output of a half-wave and of a full-wave rectifier for the same 50 Hz input, one under the other. [1½]<br>(c) Explain how a capacitor across the load smooths the output, with a drawing. [2]<br>(d) The same capacitor and load are used with both rectifiers. Which output has the smaller ripple, and why? [1]",
+    "topic": "Rectifier",
+    "hint": "For (d), count the milliseconds between one peak and the next in each case.",
+    "model_answer": "*How much to write: one line, two drawings and 6 lines · 9 minutes*\n\n**(a)** A diode has a low resistance in forward bias and a very high one in reverse, so it <u>conducts in one direction only</u>.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 212\" role=\"img\" aria-label=\"Input wave, half-wave output and full-wave output on one time axis\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80,38L329,38\" stroke-width=\"1.6\"/><path d=\"M336,38L329,41.3L329,34.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M84,38L86,35.3L88,32.6L90,30L92,27.4L94,25L96,22.7L98,20.6L100,18.7L102,17L104,15.5L106,14.2L108,13.3L110,12.6L112,12.1L114,12L116,12.1L118,12.6L120,13.3L122,14.2L124,15.5L126,17L128,18.7L130,20.6L132,22.7L134,25L136,27.4L138,30L140,32.6L142,35.3L144,38L146,40.7L148,43.4L150,46L152,48.6L154,51L156,53.3L158,55.4L160,57.3L162,59L164,60.5L166,61.8L168,62.7L170,63.4L172,63.9L174,64L176,63.9L178,63.4L180,62.7L182,61.8L184,60.5L186,59L188,57.3L190,55.4L192,53.3L194,51L196,48.6L198,46L200,43.4L202,40.7L204,38L206,35.3L208,32.6L210,30L212,27.4L214,25L216,22.7L218,20.6L220,18.7L222,17L224,15.5L226,14.2L228,13.3L230,12.6L232,12.1L234,12L236,12.1L238,12.6L240,13.3L242,14.2L244,15.5L246,17L248,18.7L250,20.6L252,22.7L254,25L256,27.4L258,30L260,32.6L262,35.3L264,38L266,40.7L268,43.4L270,46L272,48.6L274,51L276,53.3L278,55.4L280,57.3L282,59L284,60.5L286,61.8L288,62.7L290,63.4L292,63.9L294,64L296,63.9L298,63.4L300,62.7L302,61.8L304,60.5L306,59L308,57.3L310,55.4L312,53.3L314,51L316,48.6L318,46L320,43.4L322,40.7L324,38\" stroke-width=\"2.2\"/><text x=\"6\" y=\"42\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">input</text><path d=\"M80,108L329,108\" stroke-width=\"1.6\"/><path d=\"M336,108L329,111.3L329,104.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M84,108L86,105.3L88,102.6L90,100L92,97.4L94,95L96,92.7L98,90.6L100,88.7L102,87L104,85.5L106,84.2L108,83.3L110,82.6L112,82.1L114,82L116,82.1L118,82.6L120,83.3L122,84.2L124,85.5L126,87L128,88.7L130,90.6L132,92.7L134,95L136,97.4L138,100L140,102.6L142,105.3L144,108L146,108L148,108L150,108L152,108L154,108L156,108L158,108L160,108L162,108L164,108L166,108L168,108L170,108L172,108L174,108L176,108L178,108L180,108L182,108L184,108L186,108L188,108L190,108L192,108L194,108L196,108L198,108L200,108L202,108L204,108L206,105.3L208,102.6L210,100L212,97.4L214,95L216,92.7L218,90.6L220,88.7L222,87L224,85.5L226,84.2L228,83.3L230,82.6L232,82.1L234,82L236,82.1L238,82.6L240,83.3L242,84.2L244,85.5L246,87L248,88.7L250,90.6L252,92.7L254,95L256,97.4L258,100L260,102.6L262,105.3L264,108L266,108L268,108L270,108L272,108L274,108L276,108L278,108L280,108L282,108L284,108L286,108L288,108L290,108L292,108L294,108L296,108L298,108L300,108L302,108L304,108L306,108L308,108L310,108L312,108L314,108L316,108L318,108L320,108L322,108L324,108\" class=\"u\" stroke-width=\"2.2\"/><text x=\"6\" y=\"112\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">half-wave</text><path d=\"M80,168L329,168\" stroke-width=\"1.6\"/><path d=\"M336,168L329,171.3L329,164.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M84,168L86,165.3L88,162.6L90,160L92,157.4L94,155L96,152.7L98,150.6L100,148.7L102,147L104,145.5L106,144.2L108,143.3L110,142.6L112,142.1L114,142L116,142.1L118,142.6L120,143.3L122,144.2L124,145.5L126,147L128,148.7L130,150.6L132,152.7L134,155L136,157.4L138,160L140,162.6L142,165.3L144,168L146,165.3L148,162.6L150,160L152,157.4L154,155L156,152.7L158,150.6L160,148.7L162,147L164,145.5L166,144.2L168,143.3L170,142.6L172,142.1L174,142L176,142.1L178,142.6L180,143.3L182,144.2L184,145.5L186,147L188,148.7L190,150.6L192,152.7L194,155L196,157.4L198,160L200,162.6L202,165.3L204,168L206,165.3L208,162.6L210,160L212,157.4L214,155L216,152.7L218,150.6L220,148.7L222,147L224,145.5L226,144.2L228,143.3L230,142.6L232,142.1L234,142L236,142.1L238,142.6L240,143.3L242,144.2L244,145.5L246,147L248,148.7L250,150.6L252,152.7L254,155L256,157.4L258,160L260,162.6L262,165.3L264,168L266,165.3L268,162.6L270,160L272,157.4L274,155L276,152.7L278,150.6L280,148.7L282,147L284,145.5L286,144.2L288,143.3L290,142.6L292,142.1L294,142L296,142.1L298,142.6L300,143.3L302,144.2L304,145.5L306,147L308,148.7L310,150.6L312,152.7L314,155L316,157.4L318,160L320,162.6L322,165.3L324,168\" class=\"u\" stroke-width=\"2.2\"/><text x=\"6\" y=\"172\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">full-wave</text><path d=\"M84,174L84,200\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><path d=\"M144,174L144,200\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"114\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">10 ms</text><text x=\"336\" y=\"186\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">time</text></svg>\n<figcaption>Half-wave: one pulse in 20 ms (50 Hz). Full-wave: one pulse in 10 ms (100 Hz).</figcaption>\n</figure>\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 144\" role=\"img\" aria-label=\"Pulses of a full-wave rectifier, dashed, and the nearly steady output when a capacitor is added\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,120L331,120\" stroke-width=\"1.6\"/><path d=\"M338,120L331,123.3L331,116.7Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M34,120L34,25\" stroke-width=\"1.6\"/><path d=\"M34,18L37.3,25L30.7,25Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"24\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">output voltage</text><text x=\"338\" y=\"137\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">time</text><path d=\"M34,120L36,114.1L38,108.2L40,102.4L42,96.7L44,91.2L46,85.9L48,80.8L50,76L52,71.6L54,67.5L56,63.7L58,60.4L60,57.5L62,55L64,53.1L66,51.6L68,50.6L70,50.1L72,50.1L74,50.6L76,51.6L78,53.1L80,55L82,57.5L84,60.4L86,63.7L88,67.5L90,71.6L92,76L94,80.8L96,85.9L98,91.2L100,96.7L102,102.4L104,108.2L106,114.1L108,120L110,114.1L112,108.2L114,102.4L116,96.7L118,91.2L120,85.9L122,80.8L124,76L126,71.6L128,67.5L130,63.7L132,60.4L134,57.5L136,55L138,53.1L140,51.6L142,50.6L144,50.1L146,50.1L148,50.6L150,51.6L152,53.1L154,55L156,57.5L158,60.4L160,63.7L162,67.5L164,71.6L166,76L168,80.8L170,85.9L172,91.2L174,96.7L176,102.4L178,108.2L180,114.1L182,120L184,114.1L186,108.2L188,102.4L190,96.7L192,91.2L194,85.9L196,80.8L198,76L200,71.6L202,67.5L204,63.7L206,60.4L208,57.5L210,55L212,53.1L214,51.6L216,50.6L218,50.1L220,50.1L222,50.6L224,51.6L226,53.1L228,55L230,57.5L232,60.4L234,63.7L236,67.5L238,71.6L240,76L242,80.8L244,85.9L246,91.2L248,96.7L250,102.4L252,108.2L254,114.1L256,120L258,114.1L260,108.2L262,102.4L264,96.7L266,91.2L268,85.9L270,80.8L272,76L274,71.6L276,67.5L278,63.7L280,60.4L282,57.5L284,55L286,53.1L288,51.6L290,50.6L292,50.1L294,50.1L296,50.6L298,51.6L300,53.1L302,55L304,57.5L306,60.4L308,63.7L310,67.5L312,71.6L314,76L316,80.8L318,85.9L320,91.2L322,96.7L324,102.4L326,108.2L328,114.1L330,120\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><path d=\"M72,50.1L74,50.6L76,51.6L78,52.9L80,53.8L82,54.6L84,55.4L86,56.2L88,56.9L90,57.7L92,58.5L94,59.2L96,60L98,60.7L100,61.4L102,62.1L104,62.8L106,63.5L108,64.2L110,64.9L112,65.6L114,66.2L116,66.9L118,67.6L120,68.2L122,68.8L124,69.5L126,70.1L128,67.5L130,63.7L132,60.4L134,57.5L136,55L138,53.1L140,51.6L142,50.6L144,50.1L146,50.1L148,50.6L150,51.6L152,52.9L154,53.8L156,54.6L158,55.4L160,56.2L162,56.9L164,57.7L166,58.5L168,59.2L170,60L172,60.7L174,61.4L176,62.1L178,62.8L180,63.5L182,64.2L184,64.9L186,65.6L188,66.2L190,66.9L192,67.6L194,68.2L196,68.8L198,69.5L200,70.1L202,67.5L204,63.7L206,60.4L208,57.5L210,55L212,53.1L214,51.6L216,50.6L218,50.1L220,50.1L222,50.6L224,51.6L226,52.9L228,53.8L230,54.6L232,55.4L234,56.2L236,56.9L238,57.7L240,58.5L242,59.2L244,60L246,60.7L248,61.4L250,62.1L252,62.8L254,63.5L256,64.2L258,64.9L260,65.6L262,66.2L264,66.9L266,67.6L268,68.2L270,68.8L272,69.5L274,70.1L276,67.5L278,63.7L280,60.4L282,57.5L284,55L286,53.1L288,51.6L290,50.6L292,50.1L294,50.1L296,50.6L298,51.6L300,52.9L302,53.8L304,54.6L306,55.4L308,56.2L310,56.9L312,57.7L314,58.5L316,59.2L318,60L320,60.7L322,61.4L324,62.1L326,62.8L328,63.5L330,64.2\" class=\"u\" stroke-width=\"2.6\"/><path d=\"M71,50L326.3,50\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/></svg>\n<figcaption>Dashed: pulses alone. Solid: with the capacitor.</figcaption>\n</figure>\n\nWhile the voltage rises the capacitor <u>charges to the peak</u>. When the pulse falls, the diodes switch off and the capacitor <u>discharges slowly through the load</u>, until the next pulse charges it again. If $R_LC$ is much longer than the time between peaks, the voltage hardly falls. <mark>The output is nearly steady DC.</mark>\n\n**(d)** The <u>full-wave</u> output. Its peaks are 10 ms apart, not 20 ms. The capacitor discharges for about half as long, so the voltage falls about half as much.\n\n:::tip Your answer must contain\n- conducts one way only\n- both outputs under the input on one time axis\n- charging to the peak, then slow discharge\n- 10 ms against 20 ms\n:::\n\n**Marks are lost for:** half-wave pulses drawn without gaps; saying the capacitor turns AC into DC; an answer to (d) with no reason.",
+    "scheme": [
+      {
+        "step": "(a) It conducts in one direction only (low forward, very high reverse resistance)",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) Half-wave: one pulse every 20 ms; full-wave: one every 10 ms, all of one sign",
+        "marks": 1.5
+      },
+      {
+        "step": "(c) Capacitor charges to the peak, then feeds the load while the pulse falls",
+        "marks": 1
+      },
+      {
+        "step": "(c) Drawing: pulses with the nearly steady output above them",
+        "marks": 1
+      },
+      {
+        "step": "(d) Full-wave: half the time between peaks, so the capacitor discharges less",
+        "marks": 1
+      }
+    ]
   }
 ]
