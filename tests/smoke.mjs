@@ -96,22 +96,40 @@ async function privateGuide(page) {
     { id: 'p0', kind: 'page', slug: 'home', section: 'My title', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
     { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
     { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad' },
-    { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: 'Take an **umbrella**.', status: 'done', created_at: '2026-01-02T00:00:00Z' },
+    { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: '', status: 'done', created_at: '2026-01-02T00:00:00Z' },
+    { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
+    { id: 'p4', kind: 'page', slug: 'start', section: '', sort: 2, title: 'Start', body: 'Coat: do you have one?\nBoots: which colour?' },
+    { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: 'Take an **umbrella**.\n\n### Walk\nTen minutes.\n\n### Paint\nOne page.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
   say(await page.locator('.gd h1').innerText() === 'My title' && await page.locator('.gd .list__item').count() === 1, 'its own title is missing, or the page of taps is listed');
-  await page.waitForSelector('.gd__next strong');
-  for (const [tap, words] of [['Sun', 'A walk'], ['Wind', 'A walk: far']]) { // the second save changes the same day
-    await page.click(`#gd-day [data-tap="Weather|${tap}"]`); await page.fill('#gd-words', words); await page.click('#gd-day [type=submit]');
-    await page.waitForFunction((w) => document.querySelector('#gd-words')?.value === w && /^Saved/.test(document.querySelector('[data-saved]').textContent), words);
-  }
-  const days = await page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
-  say(JSON.stringify(days) === JSON.stringify([['Weather: Rain\nOld words', 'done'], ['Weather: Sun, Wind\nA walk: far', 'open']]), `the day's note is kept as ${JSON.stringify(days)}`);
-  await page.click('#gd-day [data-date]:nth-child(2)'); say(await page.inputValue('#gd-words') === '' && !await page.locator('#gd-day [data-tap][aria-pressed="true"]').count(), "yesterday shows today's note");
+  // today: the plan of the newest day read, one activity open at a time; a tap saves, folds it and opens the next
+  const kept = () => page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
+  const saves = (n, text) => page.waitForFunction(async ([i, t]) => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about))[i]?.ask === t, [n, text]);
+  const open = () => page.locator('.gd__act[open] b').allInnerTexts();
+  await page.waitForSelector('[data-intro] strong'); await page.waitForSelector('[data-act="0"][open] .prose');
+  // the first questions: a pasted note and any answers; then the weekly check, a week later
+  say(!await page.locator('#gd-week').count(), 'the weekly check comes before the start');
+  await page.fill('#gd-note', 'My note\n## not a label'); await page.fill('#gd-q1', 'Red'); await page.click('#gd-start [type=submit]'); await page.waitForSelector('.gd__start:not([open])');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); const r = store.get('guide.local'), x = r.find((y) => y.about === 'start'); if (x.ask !== 'My note\n## not a label\n\n## Boots\nRed') throw new Error(x.ask); x.created_at = '2026-01-01T00:00:00Z'; store.set('guide.local', r); });
+  await page.goto(BASE + '#/guide/one'); await page.goto(BASE + '#/guide'); await page.waitForSelector('#gd-week');
+  say(await page.inputValue('#gd-note') === 'My note\n## not a label' && await page.inputValue('#gd-q1') === 'Red', 'the first answers do not come back as written');
+  await page.click('#gd-week [data-tap="Rain|Better"]'); await page.click('#gd-week [data-tap="Rain|Same"]'); await page.click('#gd-week [type=submit]'); await page.waitForFunction(() => !document.querySelector('#gd-week') && document.querySelector('[data-act="0"][open] .prose'));
+  say(await page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').find((r) => /^week:/.test(r.about))?.ask) === 'Rain: Same', 'the weekly check is not kept as one answer');
+  say((await open()).join() === 'Walk', 'today does not open on its first activity');
+  await page.click('[data-tap="Walk|Loved it"]'); await saves(1, 'Walk: Loved it');
+  say((await open()).join() === 'Paint', 'the next activity does not open');
+  await page.click('[data-tap="Paint|Too hard"]'); await page.click('[data-tap="Weather|Sun"]'); await page.click('[data-tap="Weather|Wind"]');
+  await page.fill('#gd-words', 'So: windy'); await page.click('#gd-day [type=submit]');
+  await saves(1, 'Walk: Loved it\nPaint: Too hard\nWeather: Sun, Wind\nSo: windy');
+  await page.click('.gd__act summary'); await page.click('[data-tap="Walk|It was okay"]'); await saves(1, 'Walk: It was okay\nPaint: Too hard\nWeather: Sun, Wind\nSo: windy');
+  say((await kept()).length === 2 && (await kept())[1][1] === 'open', "the day's note is not one open row");
+  await page.click('[data-today] [data-date]:nth-child(2)'); await page.waitForFunction(() => document.querySelector('[data-date]:nth-child(2)').getAttribute('aria-pressed') === 'true');
+  say(await page.inputValue('#gd-words') === '' && !await page.locator('[data-tap][aria-pressed="true"]').count(), "yesterday shows today's note");
   await page.click('.gd__ask summary'); await page.waitForSelector('.gd__ask .prose strong');
-  await page.click('.gd__readers summary'); await page.check('.gd__reader input[value="ravi"]');
-  await page.waitForFunction(async () => (await import('./app/store.js')).store.get('guide.readers', []).join() === 'ravi');
+  await page.click('.gd__readers summary'); await page.selectOption('.gd__reader select[data-id="ravi"]', 'help');
+  await page.waitForFunction(async () => (await import('./app/store.js')).store.get('guide.readers', {}).ravi === 'help');
   await page.click('.gd a[href="#/guide/one"]'); await page.waitForSelector('.gd .box--tip');
   await page.waitForSelector('.gd .ngv__play');
   await page.fill('#gd-text', 'Second <b>question</b>'); await page.click('#gd-ask button'); await page.waitForSelector('.gd__ask');
@@ -124,8 +142,11 @@ async function privateGuide(page) {
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', true); });
   await page.goto(BASE + '#/home'); await page.waitForSelector('.door--guide');
   await page.click('.door--guide'); await page.waitForSelector('.gd .prose');
-  say(!/question/i.test(await page.locator('.gd').innerText()) && !await page.locator('#gd-ask, #gd-day, .gd__next, .gd__days, .gd__readers, .gd__ask').count(), 'a reader sees more than the pages');
-  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', false); });
+  say(!/question/i.test(await page.locator('.gd').innerText()) && !await page.locator('#gd-ask, [data-today], .gd__days, .gd__readers, .gd__ask').count(), 'a reader sees more than the pages');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.helper', true); });
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.doors > .door--guide:first-child'); await page.click('.door--guide'); await page.waitForSelector('[data-act="1"] .prose', { state: 'attached' });
+  say(/It was okay/.test(await page.locator('[data-act="0"]').innerText()) && !await page.locator('#gd-ask, .gd__readers, .gd__ask').count(), 'the helper does not see the day, or sees more');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', false); store.set('guide.helper', false); });
   await page.evaluate((s) => localStorage.setItem('ng.session', s), before);
 }
 

@@ -1,6 +1,6 @@
 // The private guide (#/guide: the admin, and the member or two the admin lets read its pages). The repo and the site are public, so this file holds no word of what the guide
 // says: its pages, the admin's questions and the answers live only in Supabase (supabase/migrations/018_private_notes.sql,
-// admin-only rows; 019_private_readers.sql, who else may read the pages). Only the guide's title is kept on the phone, for its door on Home. The local test server uses invented rows on the device.
+// admin-only rows; 019_private_readers.sql, who else may read the pages; 020_private_helper.sql, who also keeps the days). Only the guide's title is kept on the phone, for its door on Home. The local test server uses invented rows on the device.
 import { store } from './store.js';
 import { db, enabled } from './db.js';
 
@@ -20,25 +20,41 @@ export async function mayRead() {
   return asked.ok;
 }
 
-/** For the admin: { members: approved members with reads: true/false }, or { missing } before 019 is run. */
+/** May this member keep the days too (the admin's daily helper)? */
+let helping = null;
+export async function mayHelp() {
+  if (canSee()) return true;
+  if (!(await enabled())) return !!store.get('guide.helper', false);
+  const id = store.get('session', null)?.id || '';
+  if (helping?.id !== id) helping = { id, ok: (async () => {
+    const { data, error } = await (await db()).rpc('helps_private');
+    if (error) { if (isMissing(error)) return false; throw error; } // before 020 is run nobody helps
+    return data === true;
+  })().catch(() => { helping = null; return false; }) };
+  return helping.ok;
+}
+
+/** For the admin: { members: approved members with may: '' | 'read' | 'help' }, or { missing } before 020 is run. */
 export async function readers() {
-  if (!(await enabled())) { const on = store.get('guide.readers', []); return { members: ['asha', 'ravi'].map((n) => ({ id: n, nickname: n, reads: on.includes(n) })) }; }
+  if (!(await enabled())) { const on = store.get('guide.readers', {}); return { members: ['asha', 'ravi'].map((n) => ({ id: n, nickname: n, may: on[n] || '' })) }; }
   const c = await db();
-  const [r, m] = await Promise.all([c.from('private_readers').select('user_id'), c.from('members').select('id, nickname, role').order('nickname')]);
+  const [r, m] = await Promise.all([c.from('private_readers').select('user_id, helps'), c.from('members').select('id, nickname, role').order('nickname')]);
   if (r.error) { if (isMissing(r.error)) return { missing: true, members: [] }; throw r.error; }
   if (m.error) throw m.error;
-  const on = new Set(r.data.map((x) => x.user_id));
-  return { members: m.data.filter((x) => x.role !== 'admin').map((x) => ({ ...x, reads: on.has(x.id) })) };
+  const on = new Map(r.data.map((x) => [x.user_id, x.helps ? 'help' : 'read']));
+  return { members: m.data.filter((x) => x.role !== 'admin').map((x) => ({ ...x, may: on.get(x.id) || '' })) };
 }
-export async function setReader(id, reads) {
-  if (!(await enabled())) { store.set('guide.readers', [...store.get('guide.readers', []).filter((x) => x !== id), ...(reads ? [id] : [])]); return; }
+export async function setReader(id, may) {
+  if (!(await enabled())) { store.set('guide.readers', { ...store.get('guide.readers', {}), [id]: may }); return; }
   const t = (await db()).from('private_readers');
-  const { error } = reads ? await t.insert({ user_id: id }) : await t.delete().eq('user_id', id);
-  if (error && error.code !== '23505') throw error;
+  if (!may) { const { error } = await t.delete().eq('user_id', id); if (error) throw error; return; }
+  const { data, error } = await t.update({ helps: may === 'help' }).eq('user_id', id).select('user_id');
+  if (error) throw error;
+  if (!data.length) { const r = await (await db()).from('private_readers').insert({ user_id: id, helps: may === 'help' }); if (r.error) throw r.error; }
 }
 
 const LOCAL = 'guide.local';
-const isMissing = (e) => /PGRST20[245]|42P01|could not find the table/i.test(`${e?.code || ''} ${e?.message || ''}`);
+const isMissing = (e) => /PGRST20[245]|42P01|42703|could not find the table/i.test(`${e?.code || ''} ${e?.message || ''}`);
 
 /** The pages in reading order and the admin's questions, newest first: { pages, asks, missing } (missing = 018 has not been run yet). */
 export async function load() {
@@ -49,17 +65,28 @@ export async function load() {
     if (error) { if (isMissing(error)) return { pages: [], asks: [], missing: true }; throw error; }
     rows = data || [];
   }
-  if (!canSee()) rows = rows.filter((r) => r.kind === 'page'); // the database sends a reader nothing else
+  const helper = !canSee() && await mayHelp();
+  if (!canSee()) rows = rows.filter((r) => r.kind === 'page' || (helper && isDaily(r))); // the database sends them nothing else
   const all = rows.filter((r) => r.kind === 'page').sort((a, b) => a.sort - b.sort), said = rows.filter((r) => r.kind === 'ask');
   keepName(all.find((r) => r.slug === 'home')?.section);
+  const words = (slug) => all.find((r) => r.slug === slug)?.body || '';
+  const dated = (k) => said.filter((r) => isDaily(r) && r.about.startsWith(`${k}:`)).map((r) => ({ ...r, date: r.about.slice(k.length + 1) })).sort((a, b) => b.date.localeCompare(a.date));
   return {
-    pages: all.filter((r) => r.slug !== 'day'),
-    // the taps offered in the day's note, written in the guide's own page 'day': one line a row, "Label: one | two | three"
-    taps: (all.find((r) => r.slug === 'day')?.body || '').split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) })),
-    asks: said.filter((r) => !isDay(r)).sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
-    days: said.filter(isDay).map((r) => ({ ...r, date: r.about.slice(4) })).sort((a, b) => b.date.localeCompare(a.date)),
+    helper,
+    pages: all.filter((r) => !FORMS.includes(r.slug)),
+    starter: words('today'), // the plan before the first nightly run
+    taps: rowsOf(words('day')), check: rowsOf(words('week')),
+    startTitle: all.find((r) => r.slug === 'start')?.title || 'Your notes',
+    questions: words('start').split('\n').map((l) => l.match(/^([^:]+):\s*(.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), text: m[2].trim() })),
+    asks: said.filter((r) => !isDaily(r)).sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
+    start: said.find((r) => r.about === 'start') || null, days: dated('day'), weeks: dated('week'), plans: dated('plan'),
   };
 }
+
+// Pages that are not read but give the front page its words, so they stay out of the repo: 'today' (a plan), 'day' and 'week'
+// (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question").
+const FORMS = ['today', 'day', 'week', 'start'];
+const rowsOf = (t) => t.split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) }));
 
 // The guide's own title is the 'section' of its front page, so it too stays out of the repo.
 const NAME = 'guide.name';
@@ -72,19 +99,26 @@ export async function freshName() {
   return keepName(data?.section);
 }
 
-// The day's note: one row a date (kind 'ask', about 'day:YYYY-MM-DD'), so readers never get it. Saving again changes that
-// day's row and opens it for the next run, whose answer is the guide's "Next steps".
-const isDay = (r) => /^day:\d{4}-\d\d-\d\d$/.test(r.about || '');
-export async function saveDay(date, text) {
-  const about = `day:${date}`, row = { ask: text.trim().slice(0, 2000), status: 'open' };
+// What the days are made of (020): one row (kind 'ask') for each 'about', so plain readers never get it: 'start' (the first
+// answers), 'day:<date>', 'week:<date>', and 'plan:<date>', which only the nightly run writes. Saving again changes the row.
+const isDaily = (r) => /^(start|(day|week|plan):\d{4}-\d\d-\d\d)$/.test(r.about || '');
+let last = Promise.resolve(); // one save after another, so two quick taps never cross
+export const saveNote = (about, text) => (last = last.catch(() => {}).then(async () => {
+  text = text.trim().slice(0, 20000);
   if (!(await enabled())) {
     const rows = store.get(LOCAL, []), old = rows.find((r) => r.about === about);
-    if (old) store.set(LOCAL, rows.map((r) => (r === old ? { ...r, ...row } : r))); else await ask(text, about);
+    if (old) store.set(LOCAL, rows.map((r) => (r === old ? { ...r, ask: text, status: 'open' } : r)));
+    else store.set(LOCAL, [...rows, { id: crypto.randomUUID(), kind: 'ask', about, ask: text, body: '', status: 'open', created_at: new Date().toISOString() }]);
     return;
   }
-  const { data, error } = await (await db()).from('private_notes').update(row).eq('kind', 'ask').eq('about', about).select('id');
-  if (error) throw error;
-  if (!data.length) await ask(text, about);
+  const { error } = await (await db()).rpc('private_note_save', { p_about: about, p_text: text });
+  if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
+}));
+
+/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body }] } */
+export function planFor(st, date) {
+  const row = st.plans.find((d) => d.date <= date), [intro, ...acts] = (row?.body || st.starter).split(/^### /m);
+  return { date: row?.date || '', intro: intro.trim(), acts: acts.map((a) => { const i = `${a}\n`.indexOf('\n'); return { name: a.slice(0, i).replace(/[:|]/g, '').trim(), body: a.slice(i).trim() }; }).filter((a) => a.name) };
 }
 
 export async function ask(text, about = '') {

@@ -1,12 +1,18 @@
-// #/guide (the admin, and readers the admin picks, who see the pages only): the front page, its drawing, the next steps and the day's note, the pages by section, and the admin's questions with their answers.
+// #/guide: the front page opens on Today for the admin and the daily helper the admin picks (the day's few activities, how each
+// went, a line about the day); then its drawing, the pages by section (all a plain reader sees), and the admin's own questions.
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
-import { canSee, mayRead, load, ask, remove, readers, setReader, saveDay, guideName } from '../guide.js';
+import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName } from '../guide.js';
 
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
+const dated = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
 const day = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-const ymd = (back = 0) => { const d = new Date(); d.setDate(d.getDate() - back); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const ymd = (back = 0) => { const d = new Date(Date.now() - 4 * 3600e3); d.setDate(d.getDate() - back); // a day ends at 4 AM: a note after midnight still belongs to it
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+
+const NOTHING = 'Nothing noted.'; // a day whose taps were all taken back
+const WENT = ['Loved it', 'It was okay', 'Too hard', 'Not today'];
 
 // A day's note is plain text: one "Label: a, b" line for each row of taps used, then the words.
 const write = (taps, on, words) => [...taps.map((t) => [t.label, t.options.filter((o) => on.has(`${t.label}|${o}`))]).filter(([, o]) => o.length).map(([l, o]) => `${l}: ${o.join(', ')}`), words.trim()].filter(Boolean).join('\n');
@@ -16,48 +22,105 @@ function read(taps, text = '') {
     const t = taps.find((x) => line.startsWith(`${x.label}: `)), picked = t && line.slice(t.label.length + 2).split(', ');
     if (t && picked.every((o) => t.options.includes(o))) picked.forEach((o) => on.add(`${t.label}|${o}`)); else words.push(line);
   }
-  return { on, words: words.join('\n') };
+  return { on, words: words.join('\n').replace(NOTHING, '') };
 }
 
-const dayCard = (st) => {
-  const next = st.days.find((d) => d.body), waiting = st.days[0]?.status === 'open';
-  return `${next ? `<section class="card gd__next"><h2 class="gd__h">Next steps</h2><div data-next></div>
-    <p class="t-footnote t-2">From your notes up to ${day(next.date)}.${waiting ? ' Your newest note is read on the next run.' : ''}</p></section>` : ''}
-  <form class="card gd__day" id="gd-day">
-    <div class="gd__dayhead"><h2 class="gd__h">How was the day?</h2><div class="chips" role="group" aria-label="Which day">${['Today', 'Yesterday'].map((n, i) => `<button class="chip" type="button" data-date="${ymd(i)}" aria-pressed="${!i}">${n}</button>`).join('')}</div></div>
-    ${st.taps.map((t) => `<fieldset class="gd__taps"><legend>${esc(t.label)}</legend><div class="chips">${t.options.map((o) => `<button class="chip" type="button" data-tap="${esc(`${t.label}|${o}`)}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></fieldset>`).join('')}
-    <label class="req__label t-footnote" for="gd-words">What happened? One line is enough</label>
-    <textarea id="gd-words" class="req__note" rows="2" maxlength="1500"></textarea>
-    <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save the day</button><span class="t-footnote t-2" data-saved></span></div>
-    <p class="t-footnote t-2 mt-2">Only you see this. The next run reads it with the days before and rewrites your next steps.</p>
-  </form>
-  ${st.days.length ? `<details class="card gd__days"><summary class="gd__q">Days you saved (${st.days.length})</summary>${st.days.map((d) => `<div class="gd__past" data-id="${esc(d.id)}"><b>${day(d.date)}</b><p>${esc(d.ask)}</p></div>`).join('')}</details>` : ''}`;
+// The first answers are plain text too: a pasted note, then "## Label" and the answer for each question answered.
+const writeStart = (qs, note, answers) => [note.trim(), ...qs.map((q, i) => (answers[i].trim() ? `## ${q.label}\n${answers[i].trim()}` : ''))].filter(Boolean).join('\n\n');
+function readStart(qs, text = '') {
+  const got = new Map(), note = [];
+  let into = note;
+  for (const line of text.split('\n')) { const q = qs.find((x) => line === `## ${x.label}`); if (q) got.set(q.label, into = []); else into.push(line); }
+  return { note: note.join('\n').trim(), answers: qs.map((q) => (got.get(q.label) || []).join('\n').trim()) };
+}
+const startCard = (st) => {
+  const { note, answers } = readStart(st.questions, st.start?.ask);
+  return `<details class="card gd__start" ${st.start ? '' : 'open'}><summary class="gd__q">${st.start ? esc(st.startTitle) : 'Before you begin'}</summary><form id="gd-start">
+    <p>${st.start ? 'Change or add anything. The next plan is made from it.' : 'Tell what you know so far, and the plan starts from there. Paste a note you already have, or answer any of these in a few words. Skip what you like.'}</p>
+    <label class="req__label" for="gd-note">Paste a note you already have</label><textarea id="gd-note" class="req__note" rows="4" maxlength="14000">${esc(note)}</textarea>
+    ${st.questions.map((q, i) => `<label class="req__label" for="gd-q${i}"><b>${esc(q.label)}.</b> ${esc(q.text)}</label><textarea id="gd-q${i}" data-q class="req__note" rows="2" maxlength="800">${esc(answers[i])}</textarea>`).join('')}
+    <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save</button></div><p class="t-footnote t-2 mt-2">Leave names out.</p></form></details>`;
 };
 
-function mountDay(el, st, again) {
-  const form = el.querySelector('#gd-day'), words = form.querySelector('textarea'), saved = form.querySelector('[data-saved]'), btn = form.querySelector('[type=submit]');
-  let date = ymd(), on = new Set();
-  const show = () => {
-    const row = st.days.find((d) => d.date === date), r = read(st.taps, row?.ask);
-    on = r.on; words.value = r.words; saved.textContent = row ? 'Saved. You can add to it.' : '';
-    for (const b of form.querySelectorAll('[data-tap]')) b.setAttribute('aria-pressed', on.has(b.dataset.tap));
-    for (const b of form.querySelectorAll('[data-date]')) b.setAttribute('aria-pressed', b.dataset.date === date);
+// Today, one small thing at a time: the first activity not yet marked is open; a tap on how it went saves, folds it and opens
+// the next. Yesterday can still be filled in, on the plan it had.
+function mountDay(box, st, renderMarkdown, again) {
+  let date = ymd();
+  // the weekly check comes a week after the start and a week after the last one, and stays until it is done
+  const since = (iso) => (Date.now() - new Date(iso)) / 864e5;
+  const weekly = st.check.length && st.start && since(st.start.created_at) >= 7 && !(st.weeks[0] && since(st.weeks[0].date) < 7);
+  const show = async () => {
+    const plan = planFor(st, date), old = st.days.find((d) => d.date === date), isToday = date === ymd(), when = date;
+    const taps = [...plan.acts.map((a) => ({ label: a.name, options: WENT, one: true })), ...st.taps];
+    const now = read(taps, old?.ask), on = now.on, checked = new Set();
+    const went = (n) => WENT.find((o) => on.has(`${n}|${o}`)) || '';
+    const chips = (t) => `<div class="chips" role="group" aria-label="${esc(t.label)}">${t.options.map((o) => `<button class="chip" type="button" data-tap="${esc(`${t.label}|${o}`)}" aria-pressed="${on.has(`${t.label}|${o}`)}">${esc(o)}</button>`).join('')}</div>`;
+    const first = plan.acts.findIndex((a) => !went(a.name));
+    box.innerHTML = `<div class="gd__dayhead"><h2 class="gd__h">${dated(date)}</h2><div class="chips" role="group" aria-label="Which day">${['Today', 'Yesterday'].map((n, i) => `<button class="chip" type="button" data-date="${ymd(i)}" aria-pressed="${date === ymd(i)}">${n}</button>`).join('')}</div></div>
+      ${isToday && !st.start && st.questions.length ? startCard(st) : ''}
+      <div class="gd__intro" data-intro></div>
+      ${plan.acts.map((a, i) => `<details class="card gd__act" data-act="${i}" ${i === first ? 'open' : ''}><summary><span class="gd__num">${went(a.name) ? icon('check', { size: 18 }) : i + 1}</span><span><b>${esc(a.name)}</b><span class="gd__went">${esc(went(a.name))}</span></span></summary><div data-how></div><p class="gd__ask-went">How did it go?</p>${chips(taps[i])}</details>`).join('')}
+      <form class="card gd__day" id="gd-day"><h3 class="gd__h">The day</h3>
+        ${st.taps.map((t) => `<div class="gd__taps"><p>${esc(t.label)}</p>${chips(t)}</div>`).join('')}
+        <label class="req__label t-footnote" for="gd-words">One line about the day</label>
+        <textarea id="gd-words" class="req__note" rows="2" maxlength="1500"></textarea>
+        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save</button><span class="t-footnote t-2" data-saved role="status">${old ? 'Saved. You can add to it.' : ''}</span></div>
+        <p class="t-footnote t-2 mt-2">Taps save by themselves. Each night at 2 the coming days are planned from this. A missed or hard day is fine.</p></form>
+      ${isToday && weekly ? `<form class="card gd__week" id="gd-week"><h3 class="gd__h">A short check, once a week</h3><p>Next to how it was at the start, how is it now? <b>Same is fine.</b> Change comes slowly and unevenly.</p>
+        ${st.check.map((t) => `<div class="gd__taps"><p>${esc(t.label)}</p>${chips(t)}</div>`).join('')}
+        <label class="req__label t-footnote" for="gd-week-words">One line, if you like</label><textarea id="gd-week-words" class="req__note" rows="2" maxlength="800"></textarea>
+        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save the check</button></div></form>` : ''}
+      ${st.days.length ? `<details class="card gd__days"><summary class="gd__q">Days before (${st.days.length})</summary>${[...st.days, ...st.weeks.map((w) => ({ ...w, week: true }))].sort((a, b) => b.date.localeCompare(a.date)).map((d) => `<div class="gd__past"><b>${day(d.date)}${d.week ? ' · weekly check' : ''}</b><p>${esc(d.ask)}</p></div>`).join('')}</details>` : ''}
+      ${isToday && st.start && st.questions.length ? startCard(st) : ''}`;
+    const words = box.querySelector('#gd-words'), saved = box.querySelector('[data-saved]');
+    words.value = now.words;
+    const save = async () => {
+      const text = write(taps, on, words.value) || NOTHING;
+      saved.textContent = 'Saving…';
+      try {
+        await saveNote(`day:${when}`, text);
+        const row = st.days.find((d) => d.date === when);
+        if (row) row.ask = text; else st.days = [{ date: when, ask: text, body: '' }, ...st.days].sort((a, b) => b.date.localeCompare(a.date));
+        saved.textContent = 'Saved';
+        return true;
+      } catch (err) { saved.textContent = 'Not saved. Try again.'; toast(errText(err)); return false; }
+    };
+    box.onclick = ({ target }) => {
+      const b = target.closest('.chip'); if (!b) return;
+      if (b.dataset.date) { if (b.dataset.date !== date) { date = b.dataset.date; show(); } return; }
+      const k = b.dataset.tap, week = b.closest('#gd-week'), t = [...(week ? st.check.map((x) => ({ ...x, one: true })) : taps)].find((x) => k.startsWith(`${x.label}|`)), on = week ? checked : now.on, was = on.has(k);
+      if (t.one) for (const o of t.options) on.delete(`${t.label}|${o}`);
+      if (was) on.delete(k); else on.add(k);
+      for (const c of b.parentElement.children) c.setAttribute('aria-pressed', on.has(c.dataset.tap));
+      const act = b.closest('.gd__act');
+      if (act) {
+        const i = +act.dataset.act;
+        act.querySelector('.gd__num').innerHTML = was ? i + 1 : icon('check', { size: 18 });
+        act.querySelector('.gd__went').textContent = went(t.label);
+        if (!was) {
+          act.open = false;
+          const after = plan.acts.findIndex((a) => !went(a.name));
+          if (after >= 0) box.querySelector(`[data-act="${after}"]`).open = true;
+        }
+      }
+      haptic('success'); if (!week) save();
+    };
+    words.oninput = () => { saved.textContent = 'Not saved yet'; };
+    words.onchange = save;
+    box.querySelector('#gd-day').onsubmit = async (e) => { e.preventDefault(); if (await save()) toast('Saved'); };
+    const form = (sel, run) => box.querySelector(sel)?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = e.target, b = f.querySelector('[type=submit]');
+      b.disabled = true;
+      try { if (await run(f)) { haptic('success'); toast('Saved'); again(); } } catch (err) { toast(errText(err)); }
+      b.disabled = false;
+    });
+    form('#gd-start', async (f) => { const t = writeStart(st.questions, f.querySelector('#gd-note').value, [...f.querySelectorAll('[data-q]')].map((x) => x.value)); if (!t) { toast('Write or paste something first'); return false; } await saveNote('start', t); return true; });
+    form('#gd-week', async (f) => { const t = write(st.check, checked, f.querySelector('textarea').value); if (!t) { toast('Tap at least one'); return false; } await saveNote(`week:${ymd()}`, t); return true; });
+    if (plan.intro) box.querySelector('[data-intro]').replaceChildren(await renderMarkdown(plan.intro, { eager: true }));
+    for (const [i, a] of plan.acts.entries()) { const how = await renderMarkdown(a.body, { eager: true }); if (when === date) box.querySelector(`[data-act="${i}"] [data-how]`)?.replaceChildren(how); }
   };
-  show();
-  form.addEventListener('click', ({ target }) => {
-    const b = target.closest('.chip'); if (!b) return;
-    if (b.dataset.date) { if (b.dataset.date !== date) { date = b.dataset.date; show(); } return; }
-    const k = b.dataset.tap; if (on.has(k)) on.delete(k); else on.add(k);
-    b.setAttribute('aria-pressed', on.has(k)); saved.textContent = 'Not saved yet';
-  });
-  words.addEventListener('input', () => { saved.textContent = 'Not saved yet'; });
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const text = write(st.taps, on, words.value);
-    if (!text) { words.focus(); return; }
-    btn.disabled = true;
-    try { await saveDay(date, text); haptic('success'); toast('Saved'); again(); } catch (err) { toast(errText(err)); btn.disabled = false; }
-  });
+  return show();
 }
 
 export async function guide(route) {
@@ -66,6 +129,7 @@ export async function guide(route) {
   const st = await load();
   if (st.missing) return { title: guideName(), largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
     html: html`${largeTitle(guideName(), { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
+  const daily = mine || st.helper;
   const { renderMarkdown, cleanSvg } = await import('../markdown.js');
   const slug = route.sub || 'home', p = st.pages.find((x) => x.slug === slug);
   if (!p && route.sub) return gone('This page is not in your guide.');
@@ -76,7 +140,7 @@ export async function guide(route) {
   return {
     title: home ? guideName() : p.title, largeTitle: true, tab: 'home', back: home ? '#/home' : '#/guide', backLabel: home ? 'Home' : guideName(),
     html: html`<div class="gd">${largeTitle(home ? guideName() : p.title, { eyebrow: home ? (mine ? 'Private' : 'Shared with you · please keep it private') : p.section })}
-      ${raw(art)}${home && mine ? raw(dayCard(st)) : ''}
+      ${home && daily ? raw('<section class="gd__today" data-today aria-label="Today"></section>') : ''}${raw(art)}
       ${home && p?.title && p.title !== guideName() ? raw(`<h2 class="gd__h">${esc(p.title)}</h2>`) : ''}<div data-body></div>
       ${raw(sections.map(list).join(''))}
       ${mine ? html`<h2 class="gd__h">Ask, or tell</h2>
@@ -87,16 +151,13 @@ export async function guide(route) {
         <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save</button></div>
       </form>
       <div class="gd__asks">${raw(asked.map((a) => `<details class="card gd__ask" data-id="${esc(a.id)}"><summary><span class="gd__q">${esc(a.ask)}</span><span class="t-footnote t-2">${day(a.created_at)} · ${a.status === 'done' ? 'answered' : 'answer on the way'}</span></summary><div data-answer></div><button class="btn btn--plain btn--sm" type="button" data-remove>Remove</button></details>`).join(''))}</div>
-      ${home ? html`<details class="card gd__readers"><summary class="gd__q">Who else can read this</summary><div data-readers class="mt-3"><p class="t-footnote t-2">Loading…</p></div></details>` : ''}` : ''}</div>`,
+      ${home ? html`<details class="card gd__readers"><summary class="gd__q">Who else can open this</summary><div data-readers class="mt-3"><p class="t-footnote t-2">Loading…</p></div></details>` : ''}` : ''}</div>`,
     async mount(el) {
+      const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
+      const today = el.querySelector('[data-today]');
+      if (today) await mountDay(today, st, renderMarkdown, again);
       if (p?.body) el.querySelector('[data-body]').replaceChildren(await renderMarkdown(p.body, { eager: true }));
       if (!mine) return;
-      const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
-      if (home) {
-        mountDay(el, st, again);
-        const next = st.days.find((d) => d.body);
-        if (next) el.querySelector('[data-next]').replaceChildren(await renderMarkdown(next.body, { eager: true }));
-      }
       const form = el.querySelector('#gd-ask'), text = form.querySelector('textarea'), btn = form.querySelector('button');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -109,11 +170,12 @@ export async function guide(route) {
         try {
           const r = await readers();
           if (r.missing) { box.textContent = 'Run the newest private guide setup file in the Supabase SQL editor first.'; return; }
-          box.innerHTML = `<p class="t-footnote t-2">They read the pages only, never your questions, notes or answers. Untick to stop it.</p>${r.members.map((m) => `<label class="gd__reader"><input type="checkbox" value="${esc(m.id)}" ${m.reads ? 'checked' : ''}><span>${esc(m.nickname)}</span></label>`).join('') || '<p>No approved members yet.</p>'}`;
+          box.innerHTML = `<p class="t-footnote t-2"><b>Reads the pages</b>: the pages only. <b>Daily helper</b>: also Today and the days' notes, and saves them. Nobody but you sees what you ask here, or the answers.</p>${r.members.map((m) => `<label class="gd__reader"><span>${esc(m.nickname)}</span><select data-id="${esc(m.id)}">${[['', 'No'], ['read', 'Reads the pages'], ['help', 'Daily helper']].map(([v, n]) => `<option value="${v}" ${m.may === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label>`).join('') || '<p>No approved members yet.</p>'}`;
+          for (const x of box.querySelectorAll('select')) x.dataset.was = x.value;
         } catch (err) { box.textContent = errText(err); }
         box.addEventListener('change', async ({ target: t }) => {
           t.disabled = true;
-          try { await setReader(t.value, t.checked); toast(t.checked ? 'Can read the guide now' : 'Can no longer read it'); } catch (err) { t.checked = !t.checked; toast(errText(err)); }
+          try { await setReader(t.dataset.id, t.value); t.dataset.was = t.value; toast({ '': 'Can no longer open it', read: 'Can read the pages now', help: 'Is the daily helper now' }[t.value]); } catch (err) { t.value = t.dataset.was; toast(errText(err)); }
           t.disabled = false;
         });
       }, { once: true });
