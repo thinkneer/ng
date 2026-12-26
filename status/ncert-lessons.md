@@ -239,6 +239,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-04:** a "list of facts" chapter holds together when every section asks the same thing: *how many d electrons, and how many are alone?*
+- Turn a "give reason" into a sum: ΔaH + IE − hydration for each metal against hydrogen's 878 predicts E° within about 0.3 V for most of the row and shows why copper fails.
+- Count exchange pairs as lines between dots: d⁶ → d⁵ loses none, d⁵ → d⁴ loses four. It explains every ionisation peak at once.
+- Notes over 3600 words: move comparison tables into `ng-compare` / `ng-fill` and long worked steps into Sheets before cutting explanation.
+- Photograph figures **with** pins (collect `.ngf` boxes into one page after `_renderAll()`; the test server's address ends in `/ng/`): 8 of 20 pins hid a label the first time.
 - **26 Dec 2026 · Class 12 Chemistry ch-03:** one question again carried the chapter: *what is holding the reaction back?* (too few molecules, a full surface, one slow step, a high hill, the wrong side).
 - Put a real count behind a fraction: e^(−Ea/RT) became "about 5 in ten billion collisions, 10 after a 10 K rise", drawn as gold dots. It explains the doubling better than two humped curves.
 - One set of data (0.80, 0.40, 0.20, 0.10) used for average rate, tangent, straight line and k lets each section check the one before.

@@ -24,7 +24,7 @@
 ## General properties & trends (3d series)
 
 - **Metallic character**: hard, high m.p./b.p., high enthalpy of atomisation — strong metallic bonding from $(n-1)d$ + $ns$ electrons. Maximum near the middle (most unpaired d electrons). Mn and Zn lower; Hg is liquid. 4d/5d metals have higher $\Delta_aH$ than 3d (frequent metal–metal bonding in heavier metals).
-- **Radii**: decrease across the series, then stay nearly constant (added d electrons shield poorly). 4d and 5d radii almost equal (Zr 160 pm, Hf 159 pm) — lanthanoid contraction. Density rises Ti → Cu.
+- **Radii**: decrease across the series, then stay nearly constant (the added d electrons shield the outer ones from most of the growing nuclear charge). 4d and 5d radii almost equal (Zr 160 pm, Hf 159 pm) — lanthanoid contraction. Density rises Ti → Cu.
 - **Ionisation enthalpy**: rises gradually and irregularly. IE$_2$ high for Cr and Cu (would break $d^5$/$d^{10}$); IE$_3$ high for Mn and Zn (from $d^5$/$d^{10}$).
 - **Oxidation states**: variable because $(n-1)d$ and $ns$ energies are close; differ by one unit (Fe$^{2+}$/Fe$^{3+}$). Max OS rises to Mn (+7) and then falls. Mn shows the most OS. Highest OS appear in oxides/oxoanions ($\ce{MnO4-}$, $\ce{Cr2O7^2-}$) and fluorides; low/zero OS with $\pi$-acceptor ligands ($\ce{Ni(CO)4}$, $\ce{Fe(CO)5}$). Heavier members: higher OS more stable (Mo(VI), W(VI) vs oxidising Cr(VI)).
 - Highest Mn fluoride is MnF$_4$ but highest oxide Mn$_2$O$_7$ (+7): O forms multiple bonds with the metal.
@@ -103,7 +103,7 @@ Balance redox quickly: $\ce{MnO4-}$ takes 5 e$^-$ (acid), 3 e$^-$ (neutral); $\c
 - **Lanthanoid contraction**: steady decrease in atomic and ionic radii from La to Lu, due to imperfect shielding of one 4f electron by another as nuclear charge rises.
 - Consequences: (i) 4d and 5d radii nearly equal — Zr/Hf, Nb/Ta, Mo/W very similar, occur together, hard to separate; (ii) basicity of Ln(OH)$_3$ decreases La → Lu; (iii) lanthanoids themselves are hard to separate.
 - Reactions: burn in O$_2$ → Ln$_2$O$_3$; with C → carbides; with H$_2$ on heating; liberate H$_2$ from dilute acids; Ln(OH)$_3$ basic. Colour from f–f transitions (La$^{3+}$, Lu$^{3+}$ colourless). **Mischmetall**: $\approx$95% lanthanoid + $\approx$5% Fe + traces S, C, Ca, Al — Mg alloy for bullets, shells, lighter flint.
-- Actinoids $[\text{Rn}]5f^{1-14}6d^{0-1}7s^2$: all radioactive; wider range of OS (U up to +6, Np/Pu up to +7) because 5f, 6d, 7s are close in energy; actinoid contraction greater (5f shields even more poorly).
+- Actinoids $[\text{Rn}]5f^{0-14}6d^{0-2}7s^2$: all radioactive; wider range of OS (U up to +6, Np/Pu up to +7) because 5f, 6d, 7s are close in energy; actinoid contraction greater (5f shields even more poorly).
 
 | | **Lanthanoids** | **Actinoids** |
 |---|---|---|

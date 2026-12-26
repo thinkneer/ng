@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 chemistry ch-04 · 2026-12-26 09:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -296,7 +295,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] chemistry ch-01 · 26 Dec 2026
 - [x] chemistry ch-02 · 26 Dec 2026
 - [x] chemistry ch-03 · 26 Dec 2026
-- [ ] chemistry ch-04 (NCERT pass done: recipe + innovation only)
+- [x] chemistry ch-04 · 26 Dec 2026
 - [ ] chemistry ch-05 (NCERT pass done: recipe + innovation only)
 - [ ] chemistry ch-06
 - [ ] chemistry ch-07
@@ -501,3 +500,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-26 03:34 UTC · Class 12 · chemistry ch-01 Solutions, detailed pass · 9 → 23 sections with NCERT map lines, 13 new pinned figures, first Sheets page (molar mass from vapour pressure, the two formulas for α, *The beaker that fills itself*, *How much gas hides in a diver's blood?*), questions 23 → 37, deck stays 15 (one picture better), 6 videos (+3), 3 new dictionary words, 3 timeline events, recipe 23 sections linked (no layout map); corrected: a dimer shows double the molar mass, not half; X: not searched · next: chemistry ch-02
 - 2026-12-26 05:32 UTC · Class 12 · chemistry ch-02 Electrochemistry, detailed pass · 9 → 25 sections with NCERT map lines, 17 new figures, first Sheets page (K from E°, Ka from conductivity, *One split molecule in half a billion*, *Count the atoms in a mole with a battery*), questions 27 → 41, deck stays 15 (rusting card now a drawing), 8 videos (+3), 5 new dictionary words, 4 timeline events, recipe 25 sections linked (no layout map); X: not searched · next: chemistry ch-03
 - 2026-12-26 07:33 UTC · Class 12 · chemistry ch-03 Chemical Kinetics (detailed pass) · 9 → 25 sections, 15 new drawings, 2 derivation sheets + 2 famous problems, 22 → 37 questions, 6 videos (+3: radioactive decay, catalysts, TED-Ed on collisions; none admin-only), 4 new dictionary terms, 3 timeline events, recipe lech103 now links 22 of 22 sections · no X card (one search, nothing credible) · next: chemistry ch-04 (recipe + gaps)
+- 2026-12-26 09:38 UTC · Class 12 · chemistry ch-04 The d- and f-Block Elements (detailed pass) · 12 → 28 sections, 20 pinned drawings, first Sheets page (2 derivations, *Why copper will not fizz*, *How much iron is in an iron tablet?*), 20 → 35 questions, 5 videos (+2, none admin-only), 5 new dictionary terms, 3 timeline events, recipe lech104 links 24 sections (no layout map) · X: not searched · next: chemistry ch-05
