@@ -4,18 +4,18 @@
 
 - C=O: sp$^2$ C, trigonal planar ($\approx$120$^\circ$), polar (C$^{\delta+}$, O$^{\delta-}$) → nucleophiles attack C.
 
-:::formula
+:::formula Making aldehydes and ketones
 **Aldehydes**: 1$^\circ$ alcohol + PCC; Cu/573 K; ozonolysis (O$_3$ then Zn/H$_2$O); ethyne + H$_2$O (HgSO$_4$/dil. H$_2$SO$_4$) → ethanal;<br>
 **Rosenmund** (RCOCl + H$_2$, Pd/BaSO$_4$); **Stephen** (RCN, SnCl$_2$/HCl, H$_3$O$^+$); RCN or ester + DIBAL-H, then H$_2$O;<br>
 toluene → benzaldehyde: **Etard** (CrO$_2$Cl$_2$); CrO$_3$/(CH$_3$CO)$_2$O → benzylidene diacetate → H$_3$O$^+$; Cl$_2$/h$\nu$ → benzal chloride → H$_2$O, 373 K;<br>
 benzene → benzaldehyde: **Gatterman–Koch** (CO + HCl, anhyd. AlCl$_3$/CuCl)<br>
 **Ketones**: 2$^\circ$ alcohol + K$_2$Cr$_2$O$_7$/H$^+$; alkynes (other than ethyne) + HgSO$_4$/H$_2$SO$_4$;<br>
-$\begin{gathered}\ce{2RCOCl + R{'}2Cd}\\ \ce{-> 2RCOR{'} + CdCl2}\end{gathered}$; nitrile + Grignard then H$_3$O$^+$ ($\ce{CH3CH2CN + C6H5MgBr}$ → propiophenone); Friedel–Crafts acylation ($\ce{C6H6 + RCOCl ->[anhyd. AlCl3] C6H5COR}$)
+$\begin{gathered}\ce{2RCOCl + R{'}2Cd}\\ \ce{-> 2RCOR{'} + CdCl2}\end{gathered}$; nitrile + Grignard then H$_3$O$^+$ ($\ce{CH3CH2CN + C6H5MgBr}$ → propiophenone); Friedel–Crafts acylation ($\ce{C6H6 + RCOCl ->[\text{anhyd. }AlCl3] C6H5COR}$)
 :::
 
 - b.p.: between hydrocarbons/ethers and alcohols of similar mass (dipole–dipole, no intermolecular H-bonding). Methanal, ethanal, propanone mix with water (H-bond with water).
 
-## Nucleophilic addition (aldehydes $>$ ketones)
+## Nucleophilic addition: aldehydes before ketones
 
 - **Mechanism**: Nu$^-$ attacks the carbonyl C (perpendicular to the plane) → sp$^3$ tetrahedral alkoxide intermediate → takes H$^+$ → product.
 - Aldehydes more reactive: one alkyl group (less steric hindrance; less +I reduction of C$^{\delta+}$). HCHO $>$ CH$_3$CHO $>$ CH$_3$COCH$_3$. Benzaldehyde $<$ propanal (resonance with ring lowers C$^{\delta+}$).
@@ -49,13 +49,13 @@ $\begin{gathered}\ce{2RCOCl + R{'}2Cd}\\ \ce{-> 2RCOR{'} + CdCl2}\end{gathered}$
 - α-H is acidic: C=O withdraws electrons and the enolate is resonance-stabilised.
 - **Aldol**: carbonyls **with** α-H + dil. NaOH → β-hydroxy aldehyde/ketone → heat → α,β-unsaturated product. $\ce{2CH3CHO}$ → 3-hydroxybutanal → but-2-enal. $\ce{2CH3COCH3 ->[Ba(OH)2]}$ 4-hydroxy-4-methylpentan-2-one → 4-methylpent-3-en-2-one.
 - **Cross aldol**: two different carbonyls both with α-H → 4 products. One without α-H (benzaldehyde + acetophenone) → mainly benzalacetophenone.
-- **Cannizzaro**: aldehydes **without** α-H (HCHO, C$_6$H$_5$CHO) + conc. alkali → alcohol + carboxylate salt. $\begin{gathered}\ce{2HCHO}\\ \ce{->[conc. KOH] CH3OH}\\ \text{+ }\ce{HCOOK}\end{gathered}$; $\begin{gathered}\ce{2C6H5CHO}\\ \ce{->[conc. NaOH] C6H5CH2OH}\\ \text{+ }\ce{C6H5COONa}\end{gathered}$.
+- **Cannizzaro**: aldehydes **without** α-H (HCHO, C$_6$H$_5$CHO) + conc. alkali → alcohol + carboxylate salt. $\begin{gathered}\ce{2HCHO}\\ \ce{->[\text{conc. KOH}] CH3OH}\\ \text{+ }\ce{HCOOK}\end{gathered}$; $\begin{gathered}\ce{2C6H5CHO}\\ \ce{->[\text{conc. NaOH}] C6H5CH2OH}\\ \text{+ }\ce{C6H5COONa}\end{gathered}$.
 - Ring: –CHO/–CO– deactivating, **meta**: benzaldehyde + HNO$_3$/H$_2$SO$_4$ (273–283 K) → 3-nitrobenzaldehyde.
 - **Uses**: formalin ($\approx$40% HCHO) preserves specimens; HCHO for bakelite, urea–formaldehyde resins; ethanal → ethanoic acid, ethyl ethanoate; propanone, butanone as solvents; benzaldehyde, vanillin etc. in perfumes and flavours.
 
 ## Carboxylic acids
 
-:::formula
+:::formula Making carboxylic acids
 **Preparation**: 1$^\circ$ alcohol/aldehyde + KMnO$_4$ or K$_2$Cr$_2$O$_7$/H$^+$; alkylbenzene + alk. KMnO$_4$ → benzoic acid (whole side chain → –COOH; 3$^\circ$ alkyl not oxidised);<br>
 nitrile/amide + H$^+$ or OH$^-$ (hydrolysis); $\ce{RMgX + CO2 (dry ice)}$ then H$_3$O$^+$ → RCOOH (**+1 C**); acyl halides, anhydrides, esters + water (esters + NaOH = saponification)
 :::
@@ -66,7 +66,7 @@ nitrile/amide + H$^+$ or OH$^-$ (hydrolysis); $\ce{RMgX + CO2 (dry ice)}$ then H
 
 **NCERT acidity order:** CF$_3$COOH $>$ CCl$_3$COOH $>$ CHCl$_2$COOH $>$ NO$_2$CH$_2$COOH $>$ NCCH$_2$COOH $>$ FCH$_2$COOH $>$ ClCH$_2$COOH $>$ BrCH$_2$COOH $>$ HCOOH $>$ ClCH$_2$CH$_2$COOH $>$ C$_6$H$_5$COOH $>$ C$_6$H$_5$CH$_2$COOH $>$ CH$_3$COOH $>$ CH$_3$CH$_2$COOH.
 
-:::formula
+:::formula Reactions of carboxylic acids
 **Reactions**: 2RCOOH $\xrightarrow{\text{H}^+,\ \text{P}_2\text{O}_5,\ \Delta}$ anhydride;   esterification (H$^+$, reversible);<br>
 $\begin{gathered}\ce{RCOOH + SOCl2}\\ \ce{-> RCOCl + SO2 + HCl}\end{gathered}$ (also PCl$_5$, PCl$_3$);   $\begin{gathered}\ce{RCOOH + NH3}\\ \ce{-> RCOONH4}\\ \ce{->[\Delta] RCONH2}\end{gathered}$ (phthalic acid → phthalimide);<br>
 LiAlH$_4$ or B$_2$H$_6$ → RCH$_2$OH (NaBH$_4$ does not reduce –COOH; B$_2$H$_6$ leaves ester, nitro, halo groups alone);<br>
@@ -76,16 +76,26 @@ LiAlH$_4$ or B$_2$H$_6$ → RCH$_2$OH (NaBH$_4$ does not reduce –COOH; B$_2$H$
 
 - Uses: HCOOH (rubber, textile, dyeing, leather, electroplating); CH$_3$COOH (vinegar, solvent); hexanedioic acid (nylon-6,6); benzoate esters (perfumery); sodium benzoate (food preservative); higher fatty acids (soaps, detergents).
 
+:::formula Ionised or whole
+$\dfrac{[\ce{A-}]}{[\ce{HA}]}=10^{\,pH-pK_a}$<br>
+At pH = p$K_a$ half is ionised. A difference of 1 in p$K_a$ is a factor of 10 in strength.
+:::
+
+:::formula Rings and double bonds 
+For $C_nH_mO_x$: $n+1-\dfrac{m}{2}$<br>
+4 or more usually means a benzene ring. Oxygen is not counted.
+:::
+
 ## Named reactions — reagents, conditions, product
 
 | Name | Equation / conditions |
 |---|---|
 | **Etard** | toluene $\ce{->[CrO2Cl2, CS2]}$ chromium complex $\ce{->[H3O+]}$ benzaldehyde |
-| **Gatterman–Koch** | $\ce{C6H6 + CO + HCl ->[anhyd. AlCl3 / CuCl] C6H5CHO}$ |
-| **Clemmensen** | $\ce{{>}C=O ->[Zn-Hg, conc. HCl] {>}CH2 + H2O}$ |
+| **Gatterman–Koch** | $\ce{C6H6 + CO + HCl ->[\text{anhyd. }AlCl3 / CuCl] C6H5CHO}$ |
+| **Clemmensen** | $\ce{{>}C=O ->[Zn-Hg, \text{conc. }HCl] {>}CH2 + H2O}$ |
 | **Wolff–Kishner** | $\ce{{>}C=O ->[NH2NH2] {>}C=NNH2 ->[KOH / ethylene glycol][\Delta] {>}CH2 + N2}$ |
-| **Aldol** | $\ce{2CH3CHO ->[dil. NaOH] CH3CH(OH)CH2CHO ->[\Delta] CH3CH=CHCHO + H2O}$ |
-| **Cannizzaro** | $\ce{2HCHO ->[conc. KOH] CH3OH + HCOOK}$ (no α-H) |
+| **Aldol** | $\ce{2CH3CHO ->[\text{dil. NaOH}] CH3CH(OH)CH2CHO ->[\Delta] CH3CH=CHCHO + H2O}$ |
+| **Cannizzaro** | $\ce{2HCHO ->[\text{conc. KOH}] CH3OH + HCOOK}$ (no α-H) |
 | **HVZ** | $\ce{RCH2COOH ->[(i) X2 / red P][(ii) H2O] RCH(X)COOH}$ |
 | **Kolbe electrolysis** | $\ce{2RCOO^- Na+ + 2H2O ->[electrolysis] R-R + 2CO2 + H2 + 2NaOH}$ |
 | **Decarboxylation** | $\ce{RCOONa ->[NaOH + CaO][\Delta] R-H + Na2CO3}$ |
@@ -147,7 +157,7 @@ These tables cover all five organic chapters together, exactly as on page 4 of t
 - Benzoic acid → benzaldehyde: SOCl$_2$ → Rosenmund. Benzene → acetophenone: CH$_3$COCl/AlCl$_3$. Acetophenone → benzoic acid: NaOI (haloform) → H$^+$.
 - Bromomethane → propanone: Mg/ether → CH$_3$MgBr + CH$_3$CN → H$_3$O$^+$.
 - Ethanal → but-2-enal: dil. NaOH (aldol), heat. Ethanol → 3-hydroxybutanal: PCC → ethanal → dil. NaOH.
-- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 300 atm → H$^+$.
+- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 320 atm → H$^+$.
 - Ethanol → propanenitrile: PCl$_5$ → KCN. Toluene → benzoic acid: alk. KMnO$_4$ → H$^+$.
 
 ### Top "give reason" answers

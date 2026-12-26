@@ -239,6 +239,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-08:** aldehydes, ketones and acids are one story when each section asks *who attacks the carbonyl carbon, and what happens next?* In the first two the attacker stays; in acids –OH is pushed out.
+- `\ce{CH3CO-}` prints an ion, not an open bond. Write `\ce{CH3CO\bond{-}}`. And `\ce{->[dil. NaOH]}` prints "dil · NaOH": put the words in `\text{…}`. No check catches either, so look at the page.
+- Every `ng-figure` needs two pins or the build fails: plan both while drawing.
+- A labelled atom (oxygen-18) settles a mechanism better than a paragraph, and gives a sheet, a case question and a timeline event from one true experiment.
+- To see a whole chapter at once, open the reader in a very tall window: it scrolls inside its own box, so a full-page picture shows only the first screen.
 - **26 Dec 2026 · Class 12 Chemistry ch-07:** alcohols, phenols and ethers become one chapter when every reaction answers *which bond breaks, O–H or C–O?* Acidity, esters and Williamson sit on one side, Lucas, dehydration and HI on the other.
 - Check every number inside a drawing by computation too. A Sheets label said 4 in a thousand million where the sum gives 35, and no script reads labels.
 - `content-check` does not open Sheets. Open the page signed in (`/ng/?autologin#…/sheets`) and look: a long inline `\ce{…}` is cut at the edge without any warning.

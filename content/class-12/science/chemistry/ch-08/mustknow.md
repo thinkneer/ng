@@ -45,7 +45,7 @@ Chromyl chloride oxidises the methyl group only as far as the aldehyde.
 :::
 
 :::formula Gatterman–Koch reaction
-$\begin{gathered}\ce{C6H6 + CO + HCl}\\ \ce{->[anhyd. AlCl3/CuCl] C6H5CHO}\end{gathered}$<br>
+$\begin{gathered}\ce{C6H6 + CO + HCl}\\ \ce{->[\text{anhyd. }AlCl3/CuCl] C6H5CHO}\end{gathered}$<br>
 Benzene to benzaldehyde.
 :::
 
@@ -60,12 +60,12 @@ Carbonyl to methylene, in base.
 :::
 
 :::formula Aldol condensation of ethanal
-$\begin{gathered}\ce{2CH3CHO}\\ \ce{->[dil. NaOH] CH3CH(OH)CH2CHO}\\ \ce{->[heat] CH3CH=CHCHO}\end{gathered}$<br>
+$\begin{gathered}\ce{2CH3CHO}\\ \ce{->[\text{dil. NaOH}] CH3CH(OH)CH2CHO}\\ \ce{->[heat] CH3CH=CHCHO}\end{gathered}$<br>
 Needs α-hydrogen. Slip: forgetting the β-OH, or dehydrating without "heat".
 :::
 
 :::formula Cannizzaro reaction
-$\begin{gathered}\ce{2HCHO + KOH(conc.)}\\ \ce{-> CH3OH + HCOOK}\end{gathered}$<br>
+$\begin{gathered}\ce{2HCHO + KOH(\text{conc.})}\\ \ce{-> CH3OH + HCOOK}\end{gathered}$<br>
 No α-hydrogen. Benzaldehyde gives benzyl alcohol + sodium benzoate.
 :::
 
@@ -82,7 +82,7 @@ The hydrocarbon has one carbon fewer.
 :::formula Tests for carbonyl compounds and acids
 2,4-DNP: orange precipitate, any C=O · Tollens': silver mirror, all aldehydes<br>
 Fehling's: red-brown $\ce{Cu2O}$, aliphatic aldehydes only · $\ce{NaHCO3}$: $\ce{CO2}$, carboxylic acids<br>
-Iodoform ($\ce{I2}$/NaOH): yellow $\ce{CHI3}$, for $\ce{CH3CO-}$ and $\ce{CH3CH(OH)-}$
+Iodoform ($\ce{I2}$/NaOH): yellow $\ce{CHI3}$, for $\ce{CH3CO\bond{-}}$ and $\ce{CH3CH(OH)\bond{-}}$
 :::
 
 ## Answer skeletons
@@ -143,6 +143,11 @@ Ethanol $\xrightarrow{\text{PCC}}$ ethanal $\xrightarrow{\text{dil. NaOH}}$ 3-hy
 - –CHO and –COOH on a benzene ring are: deactivating and meta-directing.
 - Benzoic acid: no Friedel–Crafts, as the ring is deactivated and $\ce{AlCl3}$ binds –COOH.
 - Product of an aldehyde with HCN: cyanohydrin.
+- Carbon change with KCN, or with RMgX and $\ce{CO2}$: one carbon more.
+- Oxygen in the water from esterification comes from: the acid's –OH.
+- Silver atoms from one –CHO in Tollens' test: two.
+- What diborane leaves untouched: ester, nitro and halo groups.
+- Boiling-point order, similar mass: alkane < ether < aldehyde or ketone < alcohol < acid.
 
 ## Mark-losing traps
 

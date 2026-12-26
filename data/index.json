@@ -12664,35 +12664,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "8 marks (unit weightage, CBSE 2026–27)",
-                      "summary": "Preparation · nucleophilic addition · NH$_2$–Z derivatives · reductions · tests · α-H reactions · acids: acidity & reactions",
-                      "questions": 25,
+                      "summary": "Who attacks the carbonyl carbon, and what happens next · making aldehydes, ketones and acids · nucleophilic addition · tests · aldol and Cannizzaro · why –COOH is acidic · esters and the α-carbon",
+                      "questions": 40,
                       "question_types": {
-                        "mcq": 6,
-                        "ar": 2,
-                        "vsa2": 5,
-                        "sa3": 7,
-                        "case": 1,
-                        "la5": 4
+                        "mcq": 10,
+                        "ar": 4,
+                        "vsa2": 7,
+                        "sa3": 11,
+                        "case": 2,
+                        "la5": 6
                       },
                       "diagrams": [],
                       "blocks": {
-                        "fill": 7,
-                        "mnemonic": 3,
-                        "figure": 2,
+                        "figure": 32,
+                        "fill": 18,
+                        "explain": 8,
+                        "mnemonic": 4,
+                        "numerical": 7,
                         "steps": 4,
                         "draw": 2,
-                        "video": 3,
+                        "video": 6,
+                        "derive": 2,
                         "compare": 2,
-                        "explain": 1,
-                        "numerical": 1
+                        "graph": 2
                       },
-                      "words": 6089,
-                      "read_minutes": 14,
+                      "words": 7189,
+                      "read_minutes": 19,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 6,
                       "book": {
                         "file": "lech203",
@@ -12706,40 +12713,140 @@
                         "sections": [
                           {
                             "at": "8.1 Nomenclature and Structure",
-                            "notes": "The carbonyl group"
+                            "notes": "Naming aldehydes and ketones"
+                          },
+                          {
+                            "at": "8.1.2 Structure of",
+                            "notes": "The flat, hungry carbon"
                           },
                           {
                             "at": "8.2 Preparation of",
-                            "notes": "Making aldehydes and ketones"
+                            "notes": "C=O from alcohols and alkenes"
+                          },
+                          {
+                            "at": "8.2.2",
+                            "notes": "Aldehydes: the art of stopping halfway"
+                          },
+                          {
+                            "at": "3. From hydrocarbons",
+                            "notes": "Four roads to benzaldehyde"
+                          },
+                          {
+                            "at": "8.2.3",
+                            "notes": "Three roads to ketones"
+                          },
+                          {
+                            "at": "8.3 Physical",
+                            "notes": "Why they boil in the middle"
                           },
                           {
                             "at": "8.4 Chemical",
-                            "notes": "Nucleophilic addition: the central reaction"
+                            "notes": "The attack: nucleophilic addition"
                           },
                           {
-                            "at": "Reduction",
-                            "notes": "Reduction, oxidation and the tests that tell them apart"
+                            "at": "(ii) Reactivity",
+                            "notes": "Aldehydes before ketones"
                           },
                           {
-                            "at": "Reactions due to",
-                            "notes": "The α-hydrogen: aldol and Cannizzaro"
+                            "at": "(a) Addition of hydrogen cyanide",
+                            "notes": "Cyanide: one carbon more"
+                          },
+                          {
+                            "at": "(b) Addition of sodium",
+                            "notes": "A salt that purifies"
+                          },
+                          {
+                            "at": "(d) Addition of alcohols",
+                            "notes": "Alcohols: hemiacetals and acetals"
+                          },
+                          {
+                            "at": "(e) Addition of ammonia",
+                            "notes": "Ammonia's family: C=O becomes C=N"
+                          },
+                          {
+                            "at": "2. Reduction",
+                            "notes": "Reduction: how far down?"
+                          },
+                          {
+                            "at": "3. Oxidation",
+                            "notes": "Silver mirror, red powder"
+                          },
+                          {
+                            "at": "(iii) Oxidation of methyl",
+                            "notes": "The methyl that leaves: iodoform"
+                          },
+                          {
+                            "at": "An organic compound (A)",
+                            "notes": "Name the unknown"
+                          },
+                          {
+                            "at": "Acidity of α-hydrogens",
+                            "notes": "The hydrogen next door"
+                          },
+                          {
+                            "at": "(i) Aldol condensation",
+                            "notes": "Aldol: the molecule attacks its twin"
+                          },
+                          {
+                            "at": "(ii) Cross aldol",
+                            "notes": "Crossed aldol: four products or one"
+                          },
+                          {
+                            "at": "(i) Cannizzaro reaction",
+                            "notes": "No α-hydrogen: Cannizzaro"
+                          },
+                          {
+                            "at": "(ii) Electrophilic substitution",
+                            "notes": "The ring says meta, and where they are used"
+                          },
+                          {
+                            "at": "8.6 Nomenclature",
+                            "notes": "Acids: old names, new names"
+                          },
+                          {
+                            "at": "8.6.2",
+                            "notes": "An acid's carbon is less hungry"
                           },
                           {
                             "at": "8.7 Methods of",
-                            "notes": "Making carboxylic acids"
+                            "notes": "Making acids by oxidation"
+                          },
+                          {
+                            "at": "3. From nitriles",
+                            "notes": "Making acids: add a carbon, or unwrap one"
+                          },
+                          {
+                            "at": "8.8 Physical",
+                            "notes": "Molecules in pairs"
                           },
                           {
                             "at": "8.9 Chemical Reactions",
-                            "notes": "Why carboxylic acids are acidic"
+                            "notes": "Why –COOH lets its proton go"
+                          },
+                          {
+                            "at": "Effect of substituents",
+                            "notes": "Groups that pull, groups that push"
                           },
                           {
                             "at": "8.9.2",
-                            "notes": "Reactions of carboxylic acids"
+                            "notes": "Chlorides, anhydrides and amides"
+                          },
+                          {
+                            "at": "2. Esterification",
+                            "notes": "The attacker comes, the –OH goes: esters"
+                          },
+                          {
+                            "at": "8.9.3",
+                            "notes": "Reduce the group, or lose it"
+                          },
+                          {
+                            "at": "8.9.4",
+                            "notes": "The α-carbon and the ring"
                           }
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 3
+                      "mnemonics": 4
                     }
                   ]
                 },
