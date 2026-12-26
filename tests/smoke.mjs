@@ -12,7 +12,7 @@ const PHYSICS_CHAPTERS = require('../content/class-12/science/physics/subject.js
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/topics', '/goal', '/goal/example',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/guide', '/topics', '/goal', '/goal/example',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/management', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],
@@ -66,7 +66,7 @@ async function homeAndDoors(page) {
   const missed = await seen({}), did = await seen({ '2026-12-22': { morning: 'done' } });
   say(!/Done for today/.test(missed.task) && /Continue reading/i.test(missed.task), `a session that passed without work shows: ${missed.task}`);
   say(/Done for today/.test(did.task) && !did.under, `a kept day shows: ${did.task}${did.under ? ' + Continue reading' : ''}`);
-  say(did.doors === '#/school #/library #/career #/goal', `doors on Home: ${did.doors}`);
+  say(did.doors === '#/school #/library #/career #/goal #/guide', `doors on Home: ${did.doors}`);
   const list = async (route) => { await page.goto(BASE + '#' + route); await page.waitForSelector('.option, .career-row'); await page.waitForTimeout(300); return page.locator('#view').innerText(); };
   say(/HVAC/.test(await list('/career')), 'the admin does not see HVAC on Career');
   say(!/HVAC|AI\b|IELTS|Feynman/.test(await list('/school')), 'School still lists a class after Class 12');
@@ -85,6 +85,29 @@ async function homeAndDoors(page) {
   say(/#\/library\/read\//.test(theirs.href) && !await page.locator('#art-add').count() && await page.locator('.topic').count() === 6 && !/pasted link|unsorted|only you|Paste/i.test(shared + theirs.text), 'a student sees one of the admin’s pasted links');
   const asStudent = await list('/career') + await list('/classes');
   say(/IELTS/.test(asStudent) && !/HVAC|cooling|Management/i.test(asStudent), 'a student sees HVAC or Management on Career or in the class picker');
+}
+
+/** The private guide with invented rows: pages, a question and its answer for the admin; no door and no page for anyone else. */
+async function privateGuide(page) {
+  const say = (ok, msg) => { if (!ok) problems.push(`guide: ${msg}`); };
+  const before = await page.evaluate(() => { const v = localStorage.getItem('ng.session'); localStorage.setItem('ng.session', JSON.stringify({ ...JSON.parse(v), db: false, role: 'admin' })); return v; });
+  await page.goto(BASE + '#/home');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', [
+    { id: 'p0', kind: 'page', slug: 'home', section: '', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
+    { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::' },
+    { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
+  say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
+  await page.click('.gd__ask summary'); await page.waitForSelector('.gd__ask .prose strong');
+  await page.click('.gd a[href="#/guide/one"]'); await page.waitForSelector('.gd .box--tip');
+  await page.fill('#gd-text', 'Second <b>question</b>'); await page.click('#gd-ask button'); await page.waitForSelector('.gd__ask');
+  say(await page.locator('.gd__q').innerText() === 'Second <b>question</b>', 'a question is not kept as written on its page');
+  await page.evaluate(() => { localStorage.setItem('ng.session', JSON.stringify({ ...JSON.parse(localStorage.getItem('ng.session')), db: true, role: 'student', class: '12', stream: 'science' })); });
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.door--goal');
+  say(!await page.locator('.door--guide').count(), 'a student sees its door');
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.empty');
+  say(!await page.locator('.gd').count(), 'a student opens it');
+  await page.evaluate((s) => localStorage.setItem('ng.session', s), before);
 }
 
 /** The goal grid: write the goal and its eight parts, go into a block, zoom out; it is still there on Home and after a reload. */
@@ -208,7 +231,7 @@ for (const [who, routes] of Object.entries(AS).filter(([w]) => !process.argv[3] 
     if (r !== '/no-such-page' && /That page does not exist/.test(text)) problems.push(`${who} ${r}: shows "not found"`);
     if (!text.trim()) problems.push(`${who} ${r}: blank page`);
   }
-  if (who === '12|science') { at = 'vectors'; await vectorArrows(page); at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); at = 'goal'; await goalGrid(page); }
+  if (who === '12|science') { at = 'vectors'; await vectorArrows(page); at = 'lists'; await listAndSteps(page); at = 'pile'; await dailyPile(page); at = 'doors'; await homeAndDoors(page); at = 'guide'; await privateGuide(page); at = 'road'; await aiRoad(page); at = 'walk'; await walkChapter(page); at = 'goal'; await goalGrid(page); }
   await ctx.close();
 }
 await browser.close();

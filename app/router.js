@@ -49,7 +49,7 @@ export function parseHash(hash = location.hash) {
     return { name: 'chapter', classId, streamId, subjectId, chapterId, tab: tab || null, extra, seg };
   }
   if (top === 'more') return { name: 'more', sub: seg[1] || null, seg };
-  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests', 'articles', 'topics', 'goal'].includes(top)) return { name: top, sub: seg[1] || null, seg };
+  if (['school', 'career', 'subjects', 'classes', 'practice', 'progress', 'about', 'request', 'access', 'login', 'awaiting', 'reset', 'admin', 'search', 'recall', 'signin', 'cards', 'timetable', 'mind', 'students', 'dictionary', 'glossary', 'library', 'books', 'write', 'requests', 'articles', 'topics', 'goal', 'guide'].includes(top)) return { name: top, sub: seg[1] || null, seg };
   return { name: 'not-found', seg };
 }
 
