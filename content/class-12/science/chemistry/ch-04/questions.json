@@ -15,7 +15,8 @@
     ],
     "answer": "C",
     "model_answer": "**(c) Mn$^{2+}$.** $3d^5$: 5 unpaired (Ti$^{3+}$ 1, Cr$^{3+}$ 3, Ni$^{2+}$ 2).",
-    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q1"
+    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q1",
+    "hint": "Write the 3d configuration of each ion, then count the single electrons."
   },
   {
     "id": "chem-s2-q02",
@@ -33,7 +34,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a) Sc$^{3+}$.** $3d^0$: no d–d transition possible.",
-    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q2"
+    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q2",
+    "hint": "A d–d jump needs at least one d electron and one space."
   },
   {
     "id": "chem-s2-q06",
@@ -51,7 +53,8 @@
     ],
     "answer": "C",
     "model_answer": "**(c) 5.** $\\ce{MnO4- + 5Fe^2+ + 8H+}$ $\\ce{-> Mn^2+ + 5Fe^3+ + 4H2O}$.",
-    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q6"
+    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q6",
+    "hint": "Count the electrons one permanganate ion takes in acid."
   },
   {
     "id": "chem-s2-q07",
@@ -69,7 +72,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a).**",
-    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q7"
+    "source_note": "Expert Q&A Sheet 2 (Inorganic), Q7",
+    "hint": "Ask what lies between La and Hf in the periodic table."
   },
   {
     "id": "chem-s2-q09",
@@ -79,7 +83,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Give reasons: (i) zinc is not regarded as a transition element; (ii) $\\ce{Cr^2+}$ is a strong reducing agent.",
-    "model_answer": "(i) Zn is [Ar]$3d^{10}4s^2$; its d subshell is completely filled in the atom and in $\\ce{Zn^2+}$ ($3d^{10}$), so it has no partly filled d orbitals in any common oxidation state. [1]<br>\n(ii) $\\ce{Cr^2+}$ ($3d^4$) changes to $\\ce{Cr^3+}$ ($3d^3$), which has the stable half-filled $t_{2g}^3$ configuration; hence $E^\\circ_{\\ce{Cr^3+/Cr^2+}}$ is negative ($-0.41$ V) and $\\ce{Cr^2+}$ readily loses an electron. [1]",
+    "model_answer": "*How much to write: two reasons, 2–3 lines each · 3 minutes*\n\n**(i)** Zinc is $[\\text{Ar}]\\,3d^{10}\\,4s^2$. Its d subshell is <u>completely filled in the atom and in $\\ce{Zn^2+}$</u> ($3d^{10}$).<br>So it has <mark>no incomplete d subshell in the atom or in its ion</mark>, and it is not a transition element.\n\n**(ii)** $\\ce{Cr^2+}$ is $3d^4$. By losing one electron it becomes $\\ce{Cr^3+}$, $3d^3$, which has the stable <u>half-filled $t_{2g}^3$</u> set.<br>So $E^\\circ$ of $\\ce{Cr^3+/Cr^2+}$ is negative ($-0.41$ V), and <mark>$\\ce{Cr^2+}$ readily gives up an electron</mark>.\n\n:::tip Your answer must contain\n- both the atom and the ion of zinc\n- the change $3d^4\\to3d^3$\n- the words \"half-filled $t_{2g}$\"\n:::\n\n**Marks are lost for:** mentioning only the zinc atom; saying that $3d^3$ is half-filled without naming $t_{2g}$.",
     "scheme": [
       {
         "step": "(i) Zn is [Ar]$3d^{10}4s^2$; its d subshell is completely filled in the atom and in $\\ce{Zn^2+}$ ($3d^{10}$), so it has no partly filled d orbitals in any common oxidation state.",
@@ -101,7 +105,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Complete and balance (acidic medium):<br>\n(i) $\\ce{MnO4- + C2O4^2- + H+ ->}$   (ii) $\\ce{Cr2O7^2- + Fe^2+ + H+ ->}$",
-    "model_answer": "(i) $\\ce{2MnO4- + 5C2O4^2-}$ $\\ce{+ 16H+}$ $\\ce{-> 2Mn^2+ + 10CO2}$ $\\ce{+ 8H2O}$ [1]<br>\n(ii) $\\ce{Cr2O7^2- + 6Fe^2+ + 14H+}$ $\\ce{-> 2Cr^3+ + 6Fe^3+}$ $\\ce{+ 7H2O}$ [1]",
+    "model_answer": "*How much to write: two equations with their electron count · 4 minutes*\n\n**(i)** $\\ce{MnO4-}$ takes <u>5 electrons</u>, $\\ce{C2O4^2-}$ gives <u>2</u>. So the ratio is 2 : 5.\n\n$$\\begin{aligned}&\\ce{2MnO4- + 5C2O4^2- + 16H+}\\\\&\\quad\\ce{-> 2Mn^2+ + 10CO2}\\\\&\\quad\\ \\ce{+ 8H2O}\\end{aligned}$$\n\n**(ii)** $\\ce{Cr2O7^2-}$ takes <u>6 electrons</u>, $\\ce{Fe^2+}$ gives <u>1</u>. So the ratio is 1 : 6.\n\n$$\\begin{aligned}&\\ce{Cr2O7^2- + 6Fe^2+ + 14H+}\\\\&\\quad\\ce{-> 2Cr^3+ + 6Fe^3+}\\\\&\\quad\\ \\ce{+ 7H2O}\\end{aligned}$$\n\n<mark>Charge check: (i) +4 = +4; (ii) +24 = +24.</mark>\n\n:::tip Your answer must contain\n- the ratios 2 : 5 and 1 : 6\n- $\\ce{H+}$ and water on the right sides\n- equal charge on both sides\n:::\n\n**Marks are lost for:** balancing atoms but not charge; leaving out water.",
     "scheme": [
       {
         "step": "(i) $\\ce{2MnO4- + 5C2O4^2-}$ $\\ce{+ 16H+}$ $\\ce{-> 2Mn^2+ + 10CO2}$ $\\ce{+ 8H2O}$",
@@ -123,7 +127,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "What is lanthanoid contraction? State its cause and two consequences.",
-    "model_answer": "**Lanthanoid contraction** is the steady decrease in atomic and ionic radii of the lanthanoids from La to Lu. [1]<br>\n**Cause:** the 4f electrons shield one another from the nucleus very poorly, so the effective nuclear charge rises with atomic number. [1]<br>\n**Consequences:** (i) 4d and 5d elements of a group have almost the same radii (Zr 160 pm, Hf 159 pm), so they occur together and are hard to separate; (ii) basic strength of the hydroxides decreases from $\\ce{La(OH)3}$ to $\\ce{Lu(OH)3}$. [½ + ½]",
+    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Lanthanoid contraction** is the <u>steady decrease in atomic and ionic radii</u> of the lanthanoids from La to Lu.\n\n**Cause:** with each step one proton and one 4f electron are added. <mark>4f electrons shield one another very poorly, so the effective nuclear charge rises</mark> and the atom shrinks.\n\n**Consequences:**\n\n1. The 4d and 5d metals of a group have <u>almost the same radius</u> (Zr 160 pm, Hf 159 pm). They occur together and are hard to separate.\n2. The hydroxides become <u>less basic</u> from $\\ce{La(OH)3}$ to $\\ce{Lu(OH)3}$.\n\n:::tip Your answer must contain\n- the word \"steady\" or \"regular\"\n- poor shielding by **4f** electrons\n- two consequences, one with an example\n:::\n\n**Marks are lost for:** blaming 5d electrons; writing only \"atoms become smaller\" with no cause.",
     "scheme": [
       {
         "step": "**Lanthanoid contraction** is the steady decrease in atomic and ionic radii of the lanthanoids from La to Lu.",
@@ -149,7 +153,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Give reasons:<br>\n(i) Transition metals form coloured compounds.<br>\n(ii) $E^\\circ$ for $\\ce{Mn^3+/Mn^2+}$ (+1.57 V) is much more positive than for $\\ce{Fe^3+/Fe^2+}$ (+0.77 V).<br>\n(iii) Actinoids show a wider range of oxidation states than lanthanoids.",
-    "model_answer": "(i) Their ions have partly filled d orbitals; visible light is absorbed for d–d transitions and the complementary colour is seen. [1]<br>\n(ii) $\\ce{Mn^2+}$ is $3d^5$ (half-filled, extra stable), so $\\ce{Mn^3+}$ ($3d^4$) is easily reduced to it. $\\ce{Fe^3+}$ is itself $3d^5$, so it is much less ready to be reduced to $\\ce{Fe^2+}$ ($3d^6$). [1]<br>\n(iii) In actinoids the 5f, 6d and 7s levels have comparable energies, so more electrons can take part in bonding. [1]",
+    "model_answer": "*How much to write: three reasons of 2 lines · 5 minutes*\n\n**(i)** Their ions have <u>partly filled d orbitals</u>. An electron jumps from a lower to a higher d orbital by absorbing visible light (a <u>d–d transition</u>), and <mark>the complementary colour is seen</mark>.\n\n**(ii)** $\\ce{Mn^3+}$ ($3d^4$) gains an electron to become $\\ce{Mn^2+}$, a stable <u>half-filled $3d^5$</u> ion, so it is easily reduced. $\\ce{Fe^3+}$ is <mark>already $3d^5$</mark> and has less reason to change.\n\n**(iii)** In actinoids the <u>5f, 6d and 7s levels have similar energies</u>, so more electrons can take part in bonding. In lanthanoids the 4f electrons are buried.\n\n:::tip Your answer must contain\n- d–d transition and complementary colour\n- the configurations of both Mn and Fe ions\n- the three levels 5f, 6d, 7s\n:::\n\n**Marks are lost for:** explaining only the manganese half of (ii).",
     "scheme": [
       {
         "step": "(i) Their ions have partly filled d orbitals; visible light is absorbed for d–d transitions and the complementary colour is seen.",
@@ -175,7 +179,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "(a) Describe, with equations, the preparation of $\\ce{KMnO4}$ from pyrolusite ore ($\\ce{MnO2}$). [2]<br>\n(b) Calculate the spin-only magnetic moment of $\\ce{Cr^3+}$ (Z = 24). [1]<br>\n(c) Give reasons: (i) $\\ce{Cu+}$ is unstable in aqueous solution; (ii) the highest oxidation state of a transition metal is shown in its oxides and oxoanions. [2]",
-    "model_answer": "(a) $\\ce{MnO2}$ is fused with KOH in the presence of air (or an oxidising agent such as $\\ce{KNO3}$) to give green potassium manganate:<br>\n$\\ce{2MnO2 + 4KOH + O2}$ $\\ce{-> 2K2MnO4 + 2H2O}$ [1]<br>\nManganate disproportionates in neutral or acidic solution to give purple permanganate:<br>\n$\\ce{3MnO4^2- + 4H+}$ $\\ce{-> 2MnO4- + MnO2}$ $\\ce{+ 2H2O}$ [1]<br>\n(b) $\\ce{Cr^3+}$: [Ar]$3d^3$, $n=3$; $\\mu=\\sqrt{n(n+2)}=\\sqrt{15}=\\boxed{3.87\\text{ BM}}$ [1]<br>\n(c)(i) $\\ce{Cu+}$ disproportionates: $\\ce{2Cu+(aq)}$ $\\ce{-> Cu^2+(aq) + Cu(s)}$. The much more negative hydration enthalpy of $\\ce{Cu^2+}$ more than compensates for the second ionisation enthalpy of Cu. [1]<br>\n(ii) Oxygen is small and highly electronegative and can form multiple bonds with the metal, which stabilises high oxidation states (e.g. Mn(VII) in $\\ce{MnO4-}$). [1]",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** Pyrolusite is <u>fused with KOH in air</u> (or with $\\ce{KNO3}$). Green potassium manganate forms:\n\n$$\\begin{aligned}&\\ce{2MnO2 + 4KOH + O2}\\\\&\\quad\\ce{-> 2K2MnO4 + 2H2O}\\end{aligned}$$\n\nIn neutral or acidic solution the <u>manganate disproportionates</u> to purple permanganate:\n\n$$\\begin{aligned}&\\ce{3MnO4^2- + 4H+}\\\\&\\quad\\ce{-> 2MnO4- + MnO2 + 2H2O}\\end{aligned}$$\n\n**(b)** $\\ce{Cr^3+}$ is $[\\text{Ar}]\\,3d^3$, so $n=3$.\n\n$$\\mu=\\sqrt{n(n+2)}=\\sqrt{15}$$\n\n$$\\boxed{\\mu=3.87\\ \\text{BM}}$$\n\n**(c)(i)** $\\ce{Cu+}$ <u>disproportionates</u>: $\\ce{2Cu+ -> Cu^2+ + Cu}$. <mark>The much more negative hydration enthalpy of $\\ce{Cu^2+}$ more than repays the second ionisation enthalpy.</mark>\n\n**(c)(ii)** Oxygen is small and very electronegative, and it can form <u>multiple bonds</u> with the metal. This steadies high states, such as Mn(VII) in $\\ce{MnO4-}$.\n\n:::tip Your answer must contain\n- the green colour and the name manganate\n- both balanced equations\n- $n=3$ before the formula\n- hydration enthalpy in (c)(i)\n:::\n\n**Marks are lost for:** missing $\\ce{MnO2}$ in the second equation; giving electronegativity but not multiple bonds.",
     "scheme": [
       {
         "step": "(a) $\\ce{MnO2}$ is fused with KOH in the presence of air (or an oxidising agent such as $\\ce{KNO3}$) to give green potassium manganate: $\\ce{2MnO2 + 4KOH + O2}$ $\\ce{-> 2K2MnO4 + 2H2O}$",
@@ -217,7 +221,8 @@
     ],
     "answer": "B",
     "model_answer": "**(b).** Mn(VII) is $d^0$, so there is no d–d transition; the colour comes from ligand-to-metal charge transfer.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "What is the d configuration of Mn(VII)?"
   },
   {
     "id": "chem-c04-q02",
@@ -235,7 +240,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a).** $\\ce{Zn^2+}$ is $3d^{10}$; $\\ce{Cu^2+}$ is $3d^9$ with one unpaired electron that can undergo a d–d transition.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "Check whether R is the very reason for A."
   },
   {
     "id": "chem-c04-q03",
@@ -250,7 +256,7 @@
         "id": "i",
         "stem": "Why is no indicator added in this titration?",
         "marks": 1,
-        "model_answer": "$\\ce{KMnO4}$ is its own indicator: the purple $\\ce{MnO4-}$ is reduced to almost colourless $\\ce{Mn^2+}$, so the first excess drop gives a pink colour. [1]",
+        "model_answer": "$\\ce{KMnO4}$ is its own indicator: the purple $\\ce{MnO4-}$ is reduced to almost colourless $\\ce{Mn^2+}$, so the first excess drop gives a pink colour.",
         "scheme": [
           {
             "step": "$\\ce{KMnO4}$ is its own indicator: the purple $\\ce{MnO4-}$ is reduced to almost colourless $\\ce{Mn^2+}$, so the first excess drop gives a pink colour.",
@@ -262,7 +268,7 @@
         "id": "ii",
         "stem": "Why is dilute sulphuric acid used, and not hydrochloric acid?",
         "marks": 1,
-        "model_answer": "Permanganate oxidises HCl to chlorine, so some $\\ce{KMnO4}$ would be used up by the acid and the result would be too high. [1]",
+        "model_answer": "Permanganate oxidises HCl to chlorine, so some $\\ce{KMnO4}$ would be used up by the acid and the result would be too high.",
         "scheme": [
           {
             "step": "Permanganate oxidises HCl to chlorine, so some $\\ce{KMnO4}$ would be used up by the acid and the result would be too high.",
@@ -274,7 +280,7 @@
         "id": "iii",
         "stem": "Write the balanced ionic equation for the reaction. How many moles of oxalate ion are oxidised by one mole of $\\ce{MnO4-}$?",
         "marks": 2,
-        "model_answer": "$\\ce{2MnO4- + 5C2O4^2-}$ $\\ce{+ 16H+}$ $\\ce{-> 2Mn^2+ + 10CO2}$ $\\ce{+ 8H2O}$ [1] 5 mol of oxalate for 2 mol of permanganate, so **2.5 mol** per mole of $\\ce{MnO4-}$. [1]",
+        "model_answer": "$\\ce{2MnO4- + 5C2O4^2-}$ $\\ce{+ 16H+}$ $\\ce{-> 2Mn^2+ + 10CO2}$ $\\ce{+ 8H2O}$ 5 mol of oxalate for 2 mol of permanganate, so **2.5 mol** per mole of $\\ce{MnO4-}$.",
         "scheme": [
           {
             "step": "$\\ce{2MnO4- + 5C2O4^2-}$ $\\ce{+ 16H+}$ $\\ce{-> 2Mn^2+ + 10CO2}$ $\\ce{+ 8H2O}$",
@@ -288,7 +294,8 @@
       }
     ],
     "hint": "Count electrons: each $\\ce{MnO4-}$ takes 5 in acid and each oxalate ion gives 2.",
-    "source_note": "Added Nov 2026 (from the old case-based angles)"
+    "source_note": "Added Nov 2026 (from the old case-based angles)",
+    "model_answer": "*How much to write: one or two lines each for (i) and (ii); an equation and one line for (iii) · 6 minutes*\n\n**(i)** $\\ce{KMnO4}$ is a <u>self-indicator</u>. Purple $\\ce{MnO4-}$ is reduced to almost colourless $\\ce{Mn^2+}$, so <mark>the first drop in excess leaves a pale pink</mark>.\n\n**(ii)** Permanganate <u>oxidises HCl to chlorine</u>. Some of it would be used up by the acid, and the result would be too high.\n\n**(iii)**\n\n$$\\begin{aligned}&\\ce{2MnO4- + 5C2O4^2- + 16H+}\\\\&\\quad\\ce{-> 2Mn^2+ + 10CO2}\\\\&\\quad\\ \\ce{+ 8H2O}\\end{aligned}$$\n\n5 mol of oxalate react with 2 mol of permanganate:\n\n$$\\boxed{2.5\\text{ mol of oxalate per mol of }\\ce{MnO4-}}$$\n\n:::tip Your answer must contain\n- the word self-indicator\n- chlorine as the product from HCl\n- the ratio 5 : 2\n:::\n\n**Marks are lost for:** saying HCl is \"too weak\"; giving the ratio upside down."
   },
   {
     "id": "chem-w20261115-ch04-01",
@@ -336,7 +343,8 @@
     ],
     "answer": "C",
     "model_answer": "**(C) 4.90 BM.** Fe²⁺ is 3d⁶. Water is a weak-field ligand, so the complex is high spin with 4 unpaired electrons: $\\mu=\\sqrt{4(4+2)}=\\sqrt{24}=4.90$ BM.",
-    "source_note": "Weekly refresh 2026-11-22 (own wording)"
+    "source_note": "Weekly refresh 2026-11-22 (own wording)",
+    "hint": "Find the d configuration of Fe²⁺ and count its single electrons."
   },
   {
     "id": "chem-w20261122-ch04-02",
@@ -489,5 +497,385 @@
       }
     ],
     "topic": "Magnetic moment"
+  },
+  {
+    "id": "chem-04-n01",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Configuration of ions",
+    "stem": "Which pair of ions has the same number of d electrons?",
+    "options": [
+      "$\\ce{Fe^2+}$ and $\\ce{Fe^3+}$",
+      "$\\ce{Mn^2+}$ and $\\ce{Fe^3+}$",
+      "$\\ce{Cr^3+}$ and $\\ce{Mn^2+}$",
+      "$\\ce{Cu+}$ and $\\ce{Cu^2+}$"
+    ],
+    "answer": "B",
+    "hint": "Remove the 4s electrons first, then count what is left in 3d.",
+    "model_answer": "**(b).** $\\ce{Mn^2+}$ (25 − 2) and $\\ce{Fe^3+}$ (26 − 3) both have 23 electrons: $3d^5$."
+  },
+  {
+    "id": "chem-04-n02",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ionisation enthalpy",
+    "stem": "Which of these metals has the highest **third** ionisation enthalpy?",
+    "options": [
+      "V",
+      "Cr",
+      "Mn",
+      "Fe"
+    ],
+    "answer": "C",
+    "hint": "Write the configuration of each M²⁺ ion. Which one is a half-filled set?",
+    "model_answer": "**(c) Mn.** The third electron must leave $\\ce{Mn^2+}$, a stable half-filled $3d^5$ ion."
+  },
+  {
+    "id": "chem-04-n03",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Chromate and dichromate",
+    "stem": "Sodium hydroxide is added to an orange solution of potassium dichromate. The solution",
+    "options": [
+      "turns yellow, with chromium still +6",
+      "turns green, with chromium now +3",
+      "turns yellow, with chromium now +3",
+      "stays orange"
+    ],
+    "answer": "A",
+    "hint": "Alkali removes H⁺. Which way does the equilibrium move?",
+    "model_answer": "**(a).** Alkali shifts $\\ce{2CrO4^2- + 2H+ <=> Cr2O7^2- + H2O}$ to the left. Yellow chromate forms, and chromium stays +6."
+  },
+  {
+    "id": "chem-04-n04",
+    "chapter": "ch-04",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Nature of oxides",
+    "stem": "The most acidic oxide of manganese is",
+    "options": [
+      "$\\ce{MnO}$",
+      "$\\ce{Mn2O3}$",
+      "$\\ce{MnO2}$",
+      "$\\ce{Mn2O7}$"
+    ],
+    "answer": "D",
+    "hint": "Look for the highest oxidation state.",
+    "model_answer": "**(d) $\\ce{Mn2O7}$.** Manganese is +7, the bonds are covalent, and with water it gives $\\ce{HMnO4}$."
+  },
+  {
+    "id": "chem-04-n05",
+    "chapter": "ch-04",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Copper(II) iodide",
+    "stem": "**Assertion (A):** Copper(II) iodide is not known.<br>**Reason (R):** $\\ce{Cu^2+}$ oxidises iodide ions to iodine.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What happens to each ion when copper(II) sulphate meets potassium iodide?",
+    "model_answer": "**(a).** $\\ce{2Cu^2+ + 4I- -> Cu2I2 + I2}$. White copper(I) iodide and iodine form instead."
+  },
+  {
+    "id": "chem-04-n06",
+    "chapter": "ch-04",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Lanthanoid oxidation states",
+    "stem": "**Assertion (A):** $\\ce{Ce^4+}$ is a good oxidising agent.<br>**Reason (R):** $\\ce{Ce^4+}$ has a half-filled 4f subshell.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "Cerium is element 58. Take away four electrons.",
+    "model_answer": "**(c).** A is true: $\\ce{Ce^4+}$ tends to return to the common +3 state. R is false: $\\ce{Ce^4+}$ is $4f^0$, an empty subshell."
+  },
+  {
+    "id": "chem-04-n07",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Colour of ions",
+    "stem": "Which of these ions are coloured in water: $\\ce{V^3+}$, $\\ce{Cu+}$, $\\ce{Ni^2+}$, $\\ce{Zn^2+}$? Give the reason. (Z: V 23, Ni 28, Cu 29, Zn 30)",
+    "hint": "Write four d configurations and look for d⁰ and d¹⁰.",
+    "model_answer": "*How much to write: one line for each ion · 3 minutes*\n\n**Configurations:**\n\n- $\\ce{V^3+}$: $3d^2$\n- $\\ce{Ni^2+}$: $3d^8$\n- $\\ce{Cu+}$ and $\\ce{Zn^2+}$: $3d^{10}$\n\n<mark>$\\ce{V^3+}$ and $\\ce{Ni^2+}$ are coloured</mark> (both green). Their d subshell is <u>partly filled</u>, so an electron can make a <u>d–d transition</u> by absorbing visible light.\n\n$\\ce{Cu+}$ and $\\ce{Zn^2+}$ are colourless: their d orbitals are <u>full</u>, so there is no space to jump into.\n\n:::tip Your answer must contain\n- the four configurations\n- d–d transition\n- the full $3d^{10}$ set for the colourless ions\n:::\n\n**Marks are lost for:** using the configuration of the atom; saying \"no unpaired electrons\" without naming the d–d transition.",
+    "scheme": [
+      {
+        "step": "$\\ce{V^3+}$ ($3d^2$) and $\\ce{Ni^2+}$ ($3d^8$) are coloured: partly filled, d–d transition",
+        "marks": 1
+      },
+      {
+        "step": "$\\ce{Cu+}$ and $\\ce{Zn^2+}$ are $3d^{10}$: no d–d transition, colourless",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n08",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Reading magnetic moments",
+    "stem": "The magnetic moments of two compounds of manganese(II) are 5.9 BM and 2.2 BM. How many unpaired electrons does each have? What does this tell you about the arrangement of the five d electrons? (Mn: Z = 25)",
+    "hint": "Compare each value with 1.73, 2.83, 3.87, 4.90 and 5.92 BM.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes*\n\n**Formula:** $\\mu=\\sqrt{n(n+2)}$ BM. It gives 1.73 for $n=1$ and 5.92 for $n=5$.\n\n$\\ce{Mn^2+}$ is <u>$3d^5$</u> in both compounds.\n\n- **5.9 BM** is close to 5.92, so $n=5$: <u>all five electrons are single</u>.\n- **2.2 BM** is nearest to 1.73, so $n=1$: <u>four electrons have paired up</u> and one is left.\n\n<mark>The same ion can hold its d electrons spread out or paired. The groups around it decide.</mark>\n\n:::tip Your answer must contain\n- $3d^5$ for the ion\n- $n=5$ and $n=1$\n- single in one compound, paired in the other\n:::\n\n**Marks are lost for:** solving for $n$ as a decimal and leaving it; forgetting that both are the same ion.",
+    "scheme": [
+      {
+        "step": "n = 5 and n = 1, by comparison with the spin-only values",
+        "marks": 1
+      },
+      {
+        "step": "Five single electrons in one; two pairs and one single electron in the other",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n09",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Highest oxidation states",
+    "stem": "The highest fluoride of manganese is $\\ce{MnF4}$, but its highest oxide is $\\ce{Mn2O7}$. Give the reason, and state the shape around each Mn atom in $\\ce{Mn2O7}$.",
+    "hint": "How many bonds can one oxygen atom make to a metal? How many can one fluorine make?",
+    "model_answer": "*How much to write: about 4 lines · 3 minutes*\n\nBoth O and F are small and strongly electronegative, so both steady high states.\n\nFluorine forms only <u>single bonds</u>. Seven F atoms cannot fit round one small Mn atom. <mark>Oxygen forms multiple bonds with the metal</mark>, so four O atoms are enough to reach +7.\n\nIn $\\ce{Mn2O7}$ each Mn is <u>tetrahedral</u>, and the two tetrahedra share one oxygen (an Mn–O–Mn bridge).\n\n:::tip Your answer must contain\n- multiple bonding by oxygen\n- tetrahedral, with a bridging oxygen\n:::\n\n**Marks are lost for:** giving only electronegativity as the reason: fluorine is more electronegative than oxygen.",
+    "scheme": [
+      {
+        "step": "Oxygen can form multiple bonds with the metal; fluorine cannot",
+        "marks": 1
+      },
+      {
+        "step": "Each Mn is tetrahedral, with an Mn–O–Mn bridge",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n10",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Reading electrode potentials",
+    "stem": "Use these values to answer the questions.\n\n| $E^\\circ$ (V) | M²⁺/M | M³⁺/M²⁺ |\n|---|---|---|\n| Cr | −0.90 | −0.41 |\n| Mn | −1.18 | +1.57 |\n| Fe | −0.44 | +0.77 |\n\n(i) Arrange $\\ce{Cr^3+}$, $\\ce{Mn^3+}$ and $\\ce{Fe^3+}$ in order of stability in acid.<br>(ii) Which of the three metals is oxidised to $\\ce{M^2+}$ least easily?<br>(iii) Which ion in the table can release hydrogen from dilute acid?",
+    "hint": "A high M³⁺/M²⁺ value means that M³⁺ is keen to gain an electron.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**(i)** The higher the $\\ce{M^3+/M^2+}$ value, the more easily $\\ce{M^3+}$ is reduced, and the <u>less stable</u> it is.\n\n$$\\boxed{\\ce{Cr^3+} > \\ce{Fe^3+} > \\ce{Mn^3+}}$$\n\n$\\ce{Mn^3+}$ changes at once to stable $3d^5$ $\\ce{Mn^2+}$.\n\n**(ii)** The least negative $\\ce{M^2+/M}$ value belongs to iron ($-0.44$ V). So <mark>iron is oxidised least easily</mark>, and manganese most easily.\n\n**(iii)** $\\ce{Cr^2+}$. The value for $\\ce{Cr^3+/Cr^2+}$ is <u>below zero</u>, so $\\ce{H+}$ can take its electron:\n\n$$\\ce{2Cr^2+ + 2H+ -> 2Cr^3+ + H2}$$\n\n:::tip Your answer must contain\n- the link between a high value and easy reduction\n- the order in (i) with a reason\n- the comparison with 0 V for hydrogen in (iii)\n:::\n\n**Marks are lost for:** reversing the order in (i); naming chromium metal instead of the ion in (iii).",
+    "scheme": [
+      {
+        "step": "Cr³⁺ > Fe³⁺ > Mn³⁺, because a high value means easy reduction",
+        "marks": 1
+      },
+      {
+        "step": "Iron: its M²⁺/M value is the least negative",
+        "marks": 1
+      },
+      {
+        "step": "Cr²⁺: its potential is below that of hydrogen",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n11",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Permanganate titration",
+    "stem": "A 0.150 g piece of impure iron wire is dissolved in dilute sulphuric acid, so that all the iron becomes $\\ce{Fe^2+}$. The solution needs 24.0 mL of 0.0200 M $\\ce{KMnO4}$. Find the percentage of iron in the wire. (Fe = 56 g mol⁻¹)",
+    "hint": "First find the moles of permanganate. Each one oxidises five iron(II) ions.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes*\n\n**Given:** $V=24.0$ mL, $c=0.0200$ M, mass of wire = 0.150 g<br>\n**To find:** percentage of iron\n\n**Equation:** <u>1 mol of $\\ce{MnO4-}$ oxidises 5 mol of $\\ce{Fe^2+}$</u>.\n\n$$\\begin{aligned}&\\ce{MnO4- + 5Fe^2+ + 8H+}\\\\&\\quad\\ce{-> Mn^2+ + 5Fe^3+ + 4H2O}\\end{aligned}$$\n\n**Solution:**\n\n$$n(\\ce{MnO4-})=0.0240\\times0.0200$$\n\n$$=4.80\\times10^{-4}\\text{ mol}$$\n\n$$n(\\ce{Fe^2+})=5\\times4.80\\times10^{-4}$$\n\n$$=2.40\\times10^{-3}\\text{ mol}$$\n\n$$\\text{mass}=2.40\\times10^{-3}\\times56=0.134\\text{ g}$$\n\n$$\\%\\,\\text{Fe}=\\frac{0.1344}{0.150}\\times100$$\n\n$$\\boxed{89.6\\%}$$\n\n:::tip Your answer must contain\n- the 1 : 5 ratio from the equation\n- volume changed to litres\n- the final percentage\n:::\n\n**Marks are lost for:** forgetting the factor 5; dividing by 5 instead of multiplying.",
+    "scheme": [
+      {
+        "step": "Moles of MnO₄⁻ = 4.80 × 10⁻⁴",
+        "marks": 1
+      },
+      {
+        "step": "Moles of Fe²⁺ = 2.40 × 10⁻³ (ratio 1 : 5)",
+        "marks": 1
+      },
+      {
+        "step": "Mass 0.134 g, so 89.6 % iron",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n12",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Disproportionation",
+    "stem": "(i) What is meant by disproportionation? (ii) Write one example from copper and one from manganese, and give the oxidation states. (iii) Show with $E^\\circ_{\\ce{Cu+/Cu}}=0.52$ V and $E^\\circ_{\\ce{Cu^2+/Cu+}}=0.15$ V that the copper example happens on its own.",
+    "hint": "One ion goes up and its twin goes down.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes*\n\n**(i)** A change in which <u>one oxidation state becomes both a higher and a lower one</u>.\n\n**(ii)** Copper goes from +1 to +2 and 0:\n\n$$\\ce{2Cu+ -> Cu^2+ + Cu}$$\n\nManganese goes from +6 to +7 and +4, in acid:\n\n$$\\begin{aligned}&\\ce{3MnO4^2- + 4H+}\\\\&\\quad\\ce{-> 2MnO4- + MnO2 + 2H2O}\\end{aligned}$$\n\n**(iii)** $\\ce{Cu+}$ is reduced at the cathode (0.52 V) and oxidised at the anode (0.15 V).\n\n$$E^\\circ_\\text{cell}=0.52-0.15$$\n\n$$\\boxed{E^\\circ_\\text{cell}=+0.37\\text{ V}}$$\n\n<mark>A positive cell potential means $\\Delta G^\\circ$ is negative</mark>, so the change is spontaneous.\n\n:::tip Your answer must contain\n- \"higher and lower\" in the definition\n- oxidation states under both examples\n- cathode minus anode\n:::\n\n**Marks are lost for:** an example in which only one of the two changes is shown; adding the two potentials.",
+    "scheme": [
+      {
+        "step": "Definition: one state changes into a higher and a lower one",
+        "marks": 1
+      },
+      {
+        "step": "Both equations with oxidation states (½ each)",
+        "marks": 1
+      },
+      {
+        "step": "E°cell = +0.37 V, positive, so spontaneous",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n13",
+    "chapter": "ch-04",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Dichromate at the roadside",
+    "stem": "*One of the first roadside breath tests used the colour of dichromate. The driver blew through a tube packed with crystals of potassium dichromate and sulphuric acid. Alcohol in the breath, $\\ce{C2H5OH}$, was oxidised to ethanoic acid, and the orange crystals changed colour along part of the tube. The longer the changed band, the more alcohol there was. The overall equation is*\n\n$$\\begin{aligned}&\\ce{2Cr2O7^2- + 3C2H5OH + 16H+}\\\\&\\quad\\ce{-> 4Cr^3+ + 3CH3COOH}\\\\&\\quad\\ \\ce{+ 11H2O}\\end{aligned}$$",
+    "hint": "Two dichromate ions oxidise three molecules of ethanol.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "What happens to the oxidation state of chromium, and what colour change is seen?",
+        "marks": 1,
+        "model_answer": "+6 to +3; orange to green.",
+        "scheme": [
+          {
+            "step": "+6 to +3, orange to green",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Why is sulphuric acid packed in the tube?",
+        "marks": 1,
+        "model_answer": "Each dichromate ion needs 14 $\\ce{H+}$ to be reduced to $\\ce{Cr^3+}$.",
+        "scheme": [
+          {
+            "step": "H⁺ is a reactant in the reduction of dichromate",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "What mass of ethanol turns 0.50 mg of $\\ce{K2Cr2O7}$ green? (Molar masses: $\\ce{K2Cr2O7}$ 294, ethanol 46 g mol⁻¹) **OR** Write the two half-reactions and show how many electrons cancel.",
+        "marks": 2,
+        "model_answer": "$1.70\\times10^{-6}$ mol of dichromate needs $2.55\\times10^{-6}$ mol of ethanol, which is 0.117 mg. **OR** dichromate gains 6 electrons and ethanol loses 4, so 12 cancel.",
+        "scheme": [
+          {
+            "step": "Moles of dichromate and the ratio 3 : 2 (or: both half-reactions)",
+            "marks": 1
+          },
+          {
+            "step": "0.117 mg (or: 2 × 6 = 3 × 4 = 12 electrons)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line each for (i) and (ii); working for (iii) · 7 minutes*\n\n**(i)** Chromium goes from <u>+6 to +3</u>, and the colour from <mark>orange to green</mark>.\n\n**(ii)** The half-reaction uses up <u>14 $\\ce{H+}$ for each dichromate ion</u>. Without acid it cannot act as a strong oxidising agent; in alkali it would only turn into chromate.\n\n**(iii)**\n\n$$n(\\ce{K2Cr2O7})=\\frac{0.50\\times10^{-3}}{294}$$\n\n$$=1.70\\times10^{-6}\\text{ mol}$$\n\n3 mol of ethanol react with 2 mol of dichromate:\n\n$$n=1.5\\times1.70\\times10^{-6}=2.55\\times10^{-6}$$\n\n$$m=2.55\\times10^{-6}\\times46$$\n\n$$\\boxed{1.17\\times10^{-4}\\text{ g}=0.117\\text{ mg}}$$\n\n**OR** Dichromate: $\\ce{Cr2O7^2- + 14H+ + 6e-}$ $\\ce{-> 2Cr^3+ + 7H2O}$<br>\nEthanol: $\\ce{C2H5OH + H2O}$ $\\ce{-> CH3COOH + 4H+ + 4e-}$<br>\nMultiply by 2 and by 3: <u>12 electrons</u> cancel.\n\n:::tip Your answer must contain\n- both oxidation states and both colours\n- $\\ce{H+}$ as a reactant\n- the ratio 3 : 2\n:::\n\n**Marks are lost for:** writing the colour change backwards; using the ratio 2 : 3 upside down."
+  },
+  {
+    "id": "chem-04-n14",
+    "chapter": "ch-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Potassium dichromate",
+    "stem": "(a) Write the three equations for making $\\ce{K2Cr2O7}$ from chromite ore. [2]<br>(b) What happens when the pH of its solution is raised? Write the equation. [1]<br>(c) Draw the structure of the dichromate ion and mark the bridge angle. [1]<br>(d) Write the ionic equation for its reaction with $\\ce{H2S}$ in acid. [1]",
+    "hint": "In (d), each H₂S gives two electrons and becomes sulphur.",
+    "model_answer": "*How much to write: about 14 lines and a drawing · 10 minutes*\n\n**(a)** Chromite is <u>fused with sodium carbonate in air</u>; yellow sodium chromate forms:\n\n$$\\begin{aligned}&\\ce{4FeCr2O4 + 8Na2CO3 + 7O2}\\\\&\\quad\\ce{-> 8Na2CrO4 + 2Fe2O3}\\\\&\\quad\\ \\ce{+ 8CO2}\\end{aligned}$$\n\nSulphuric acid turns it into orange dichromate:\n\n$$\\begin{aligned}&\\ce{2Na2CrO4 + 2H+}\\\\&\\quad\\ce{-> Na2Cr2O7 + 2Na+ + H2O}\\end{aligned}$$\n\nPotassium chloride gives the <u>less soluble</u> potassium salt, which crystallises:\n\n$$\\begin{aligned}&\\ce{Na2Cr2O7 + 2KCl}\\\\&\\quad\\ce{-> K2Cr2O7 + 2NaCl}\\end{aligned}$$\n\n**(b)** The solution turns from <mark>orange to yellow</mark>, because dichromate changes into chromate. Chromium stays +6.\n\n$$\\begin{aligned}&\\ce{Cr2O7^2- + 2OH-}\\\\&\\quad\\ce{-> 2CrO4^2- + H2O}\\end{aligned}$$\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 190\" role=\"img\" aria-label=\"Structure of the dichromate ion: two tetrahedra sharing one oxygen\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"104\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">Cr</text><path d=\"M94.1,91.2L68.6,75.7\"/><path d=\"M91.6,95.3L66.1,79.8\"/><text x=\"58\" y=\"77\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><path d=\"M96.3,110.5L76.5,137.2\"/><text x=\"68\" y=\"152\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O⁻</text><path d=\"M104,113.2L109.6,143.6\"/><path d=\"M108.7,112.3L114.4,142.7\"/><text x=\"114\" y=\"159\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><path d=\"M115.5,93.9L162.3,69.1\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">Cr</text><path d=\"M252.4,95.3L277.9,79.8\"/><path d=\"M249.9,91.2L275.4,75.7\"/><text x=\"286\" y=\"77\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><path d=\"M247.7,110.5L267.5,137.2\"/><text x=\"276\" y=\"152\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O⁻</text><path d=\"M235.3,112.3L229.6,142.7\"/><path d=\"M240,113.2L234.4,143.6\"/><text x=\"230\" y=\"159\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><path d=\"M228.5,93.9L181.7,69.1\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><text x=\"172\" y=\"69\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">O</text><path d=\"M156,76Q172,90 188,76\" stroke-width=\"1.1\"/><text x=\"172\" y=\"108\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">126°</text></svg>\n<figcaption>Two tetrahedra sharing one oxygen; the Cr–O–Cr angle is 126°.</figcaption>\n</figure>\n\n**(d)** <u>6 electrons</u> are needed, so 3 $\\ce{H2S}$:\n\n$$\\begin{aligned}&\\ce{Cr2O7^2- + 3H2S + 8H+}\\\\&\\quad\\ce{-> 2Cr^3+ + 3S + 7H2O}\\end{aligned}$$\n\n:::tip Your answer must contain\n- three balanced equations in the right order\n- orange to yellow, with no change in oxidation state\n- one shared oxygen and 126°\n- 8 $\\ce{H+}$, not 14, in (d)\n:::\n\n**Marks are lost for:** leaving out KCl; writing 14 $\\ce{H+}$ in (d), although $\\ce{H2S}$ itself supplies six.",
+    "scheme": [
+      {
+        "step": "Fusion with sodium carbonate in air to give chromate, balanced",
+        "marks": 1
+      },
+      {
+        "step": "Acid to dichromate, then KCl to the potassium salt",
+        "marks": 1
+      },
+      {
+        "step": "Orange to yellow; chromate equation",
+        "marks": 1
+      },
+      {
+        "step": "Two tetrahedra sharing one O, 126°",
+        "marks": 1
+      },
+      {
+        "step": "Cr₂O₇²⁻ + 3H₂S + 8H⁺ → 2Cr³⁺ + 3S + 7H₂O",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-04-n15",
+    "chapter": "ch-04",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Lanthanoids and actinoids",
+    "stem": "(a) Compare lanthanoids and actinoids in electronic configuration, oxidation states and reactivity. [3]<br>(b) Write the configuration of $\\ce{Ce^3+}$ (Z = 58) and find its spin-only magnetic moment. [1]<br>(c) Name the last actinoid and write its configuration. Which oxidation state do you expect for it, and why? [1]",
+    "hint": "For (c), count the electrons left in the f subshell after three have gone.",
+    "model_answer": "*How much to write: three pairs of points and about 7 lines · 10 minutes*\n\n**(a)**\n\n*Electronic configuration*\n\n- Lanthanoids: <u>4f fills</u>, $4f^{1-14}\\,5d^{0-1}\\,6s^2$.\n- Actinoids: <u>5f fills</u>, $5f^{0-14}\\,6d^{0-2}\\,7s^2$.\n\n*Oxidation states*\n\n- Lanthanoids: mostly <u>+3</u>, a few +2 and +4.\n- Actinoids: +3 and many more, <u>up to +7</u>.\n\n*Reactivity*\n\n- Lanthanoids: early ones react like calcium, later ones like aluminium.\n- Actinoids: very reactive, above all as powder; all are <u>radioactive</u>.\n\n<mark>The reason: 5f electrons are less buried than 4f, and 5f, 6d and 7s are close in energy.</mark>\n\n**(b)** Ce is $[\\text{Xe}]\\,4f^1\\,5d^1\\,6s^2$, so $\\ce{Ce^3+}$ is $[\\text{Xe}]\\,4f^1$ and $n=1$.\n\n$$\\mu=\\sqrt{1(1+2)}=\\sqrt3$$\n\n$$\\boxed{\\mu=1.73\\ \\text{BM}}$$\n\n**(c)** <u>Lawrencium</u>, Lr (Z = 103): $[\\text{Rn}]\\,5f^{14}\\,6d^1\\,7s^2$. It should show only <u>+3</u>: losing three electrons leaves a full $5f^{14}$ set.\n\n:::tip Your answer must contain\n- 4f against 5f\n- the reason for many oxidation states\n- $4f^1$ for $\\ce{Ce^3+}$\n- the full $5f^{14}$ set\n:::\n\n**Marks are lost for:** a comparison with only one side filled in; taking 4f and 6s electrons out in the wrong order.",
+    "scheme": [
+      {
+        "step": "Configurations: 4f against 5f",
+        "marks": 1
+      },
+      {
+        "step": "Oxidation states: mainly +3 against many, with the reason",
+        "marks": 1
+      },
+      {
+        "step": "Reactivity compared",
+        "marks": 1
+      },
+      {
+        "step": "Ce³⁺ is 4f¹; 1.73 BM",
+        "marks": 1
+      },
+      {
+        "step": "Lawrencium, 5f¹⁴ 6d¹ 7s², +3 because 5f¹⁴ is full",
+        "marks": 1
+      }
+    ]
   }
 ]
