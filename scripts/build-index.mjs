@@ -371,7 +371,7 @@ if (classes) {
                 chapterIds.add(ch.id);
                 counts.chapters++;
                 const chDir = join(dir, ch.id);
-                const outCh = { id: ch.id, number: perUnit ? chIdx + 1 : ch.number, title: ch.title, unit: unit.id, items: {}, marks_hint: null, summary: null, questions: 0, question_types: {} };
+                const outCh = { id: ch.id, number: perUnit ? chIdx + (unit.chapters[0].number === 0 ? 0 : 1) : ch.number, title: ch.title, unit: unit.id, items: {}, marks_hint: null, summary: null, questions: 0, question_types: {} };
                 if (existsSync(chDir) && statSync(chDir).isDirectory()) {
                   const chJsonPath = join(chDir, 'chapter.json');
                   let fullMeta = null;

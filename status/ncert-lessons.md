@@ -253,3 +253,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+**27 Dec 2026 · English Core about-flamingo**
+- A book-name page works when one true fact carries it (a flamingo is grey until its food colours it). Then sort the texts by the object's own features and give the groups a count (4 + 3 + 2 + 4 = 13): the page becomes a revision map, not a preface.
+- Say that the sorting is ours and that a text may fit two groups; ask the student to argue it.
+- The useful questions are 5-mark answers that join two texts (Franz and the peddler, Douglas and Gandhi), not questions about the title.
+- Check the word's origin in two dictionaries: they disagree here (flame or Fleming), and one side note says so. The prelims file (`lefl1ps`) gives the book's own aims and the kinds of prose.
+- `scripts/art/flamingo-about.py` shows a clean way to draw an animal: join smooth shapes with shapely, tint, outline, a few brush feathers. Needs `pip install shapely`.
