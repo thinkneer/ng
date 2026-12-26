@@ -463,5 +463,173 @@
     ],
     "hint": "Propanal has α-hydrogens: aldol addition first, then loss of water on heating.",
     "source_note": "Expert Q&A Sheet 4 (Organic B), Q19"
+  },
+  {
+    "id": "chem-c08-q01",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "An organic compound A ($\\ce{C5H10O}$) gives an orange precipitate with 2,4-DNP and a yellow precipitate with iodine and NaOH, but it does not reduce Tollens’ reagent. $\\ce{NaBH4}$ reduces A to B. On heating with conc. $\\ce{H2SO4}$, B gives mainly an alkene C. Ozonolysis of C (followed by $\\ce{Zn/H2O}$) gives propanone and ethanal.<br>(a) Identify A, B and C, giving your reasoning. [3]<br>(b) Write the equations for A with iodine and NaOH, for A to B and for B to C. [2]",
+    "hint": "Two structures fit the three tests. Start from the end: join the two ozonolysis products at their C=O carbons to get C.",
+    "model_answer": "*How much to write: 15 lines · 9 minutes*\n\n**(a) What each clue says**\n\n- 2,4-DNP positive: A has a <u>carbonyl group</u>.\n- Tollens’ negative: A is a <u>ketone</u>, not an aldehyde.\n- Yellow precipitate ($\\ce{CHI3}$): A is a <u>methyl ketone</u>, $\\ce{CH3CO-}$.\n\nSo A is pentan-2-one or 3-methylbutan-2-one. The chain is still to be decided.\n\n**Ozonolysis decides it.** Remove the two O atoms and join the carbons:\n\n$$\\begin{aligned}&\\ce{(CH3)2C=O + O=CHCH3}\\\\&\\Rightarrow\\ \\ce{(CH3)2C=CHCH3}\\end{aligned}$$\n\n<mark>C is 2-methylbut-2-ene, so the carbon chain is branched.</mark>\n\n**A** = <u>3-methylbutan-2-one</u>, $\\ce{(CH3)2CHCOCH3}$\n\n**B** = <u>3-methylbutan-2-ol</u>, $\\ce{(CH3)2CHCH(OH)CH3}$\n\n**C** = <u>2-methylbut-2-ene</u>, $\\ce{(CH3)2C=CHCH3}$\n\n(Pentan-2-one would lead to pent-2-ene, which gives ethanal and propanal.)\n\n**(b) Equations**\n\nIodoform reaction of A:\n\n$$\\begin{aligned}&\\ce{(CH3)2CHCOCH3 + 3I2 + 4NaOH}\\\\&\\ce{-> (CH3)2CHCOONa + CHI3 v}\\\\&\\ce{+ 3NaI + 3H2O}\\end{aligned}$$\n\nA to B:\n\n$$\\begin{aligned}&\\ce{(CH3)2CHCOCH3}\\\\&\\xrightarrow{\\ce{NaBH4}}\\\\&\\ce{(CH3)2CHCH(OH)CH3}\\end{aligned}$$\n\nB to C:\n\n$$\\begin{aligned}&\\ce{(CH3)2CHCH(OH)CH3}\\\\&\\xrightarrow[\\Delta]{\\text{conc. }\\ce{H2SO4}}\\\\&\\ce{(CH3)2C=CHCH3 + H2O}\\end{aligned}$$\n\nThe more substituted alkene is the main product (<u>Saytzeff rule</u>).\n\n:::tip Your answer must contain\n- one line of meaning for each test\n- the step from <u>ozonolysis products to C</u>\n- structure **and** name of A, B and C\n- three equations with reagents\n:::\n\n**Marks are lost for:** choosing pentan-2-one without using the ozonolysis clue; names without structures; 3-methylbut-1-ene as C; leaving $\\ce{CHI3}$ out of the iodoform equation.",
+    "scheme": [
+      {
+        "step": "(a) Tests read correctly: carbonyl, ketone, CH₃CO– group",
+        "marks": 1
+      },
+      {
+        "step": "(a) C = 2-methylbut-2-ene, from the ozonolysis products",
+        "marks": 1
+      },
+      {
+        "step": "(a) A = 3-methylbutan-2-one (½), B = 3-methylbutan-2-ol (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) Iodoform equation",
+        "marks": 1
+      },
+      {
+        "step": "(b) A to B with NaBH₄ (½); B to C with conc. H₂SO₄ (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Word problems"
+  },
+  {
+    "id": "chem-c08-q02",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Give one chemical test to distinguish between the compounds in each pair. Write what you would see with each compound.<br>(a) ethanal and propanal<br>(b) benzaldehyde and acetophenone<br>(c) benzoic acid and ethyl benzoate",
+    "hint": "Find the one group that only one compound of the pair has: $\\ce{CH3CO-}$, –CHO or –COOH.",
+    "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**(a) <u>Iodoform test</u>:** warm each with $\\ce{I2}$ and NaOH solution.\n\n- Ethanal: <mark>yellow precipitate</mark> of $\\ce{CHI3}$, because it has a $\\ce{CH3CO-}$ group.\n- Propanal: no yellow precipitate.\n\n$$\\begin{aligned}&\\ce{CH3CHO + 3I2 + 4NaOH}\\\\&\\ce{-> HCOONa + CHI3 v}\\\\&\\ce{+ 3NaI + 3H2O}\\end{aligned}$$\n\n**(b) <u>Tollens’ test</u>:** warm each with ammoniacal $\\ce{AgNO3}$.\n\n- Benzaldehyde: a <u>silver mirror</u>, because it is an aldehyde.\n- Acetophenone: no silver mirror, because it is a ketone.\n\n$$\\begin{aligned}&\\ce{C6H5CHO + 2[Ag(NH3)2]+ + 3OH-}\\\\&\\ce{-> C6H5COO- + 2Ag v}\\\\&\\ce{+ 2H2O + 4NH3}\\end{aligned}$$\n\n(The iodoform test also works: here acetophenone gives the yellow precipitate.)\n\n**(c) <u>Sodium hydrogencarbonate test</u>:** add $\\ce{NaHCO3}$ solution.\n\n- Benzoic acid: <u>brisk effervescence</u> of $\\ce{CO2}$.\n- Ethyl benzoate: no effervescence.\n\n$$\\begin{aligned}&\\ce{C6H5COOH + NaHCO3}\\\\&\\ce{-> C6H5COONa + CO2 ^ + H2O}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the name of the test or the reagent\n- what is <u>seen</u> with one compound **and** with the other\n- one test for each pair, not two\n:::\n\n**Marks are lost for:** Tollens’ or Fehling’s test in (a), where both respond; Fehling’s test in (b), where neither responds; “gives a positive test” without the colour or the gas.",
+    "scheme": [
+      {
+        "step": "(a) Iodoform test (½); yellow precipitate with ethanal only (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) Tollens’ test, or iodoform test (½); silver mirror with benzaldehyde only, or yellow precipitate with acetophenone only (½)",
+        "marks": 1
+      },
+      {
+        "step": "(c) NaHCO₃ (½); brisk effervescence with benzoic acid only (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Distinction tests"
+  },
+  {
+    "id": "chem-c08-q03",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Write the chemical equation, with reagents and conditions, for **any five** of the following reactions, using one example for each:<br>(i) Cannizzaro reaction<br>(ii) aldol condensation<br>(iii) Clemmensen reduction<br>(iv) Wolff–Kishner reduction<br>(v) Rosenmund reduction<br>(vi) Etard reaction<br>(vii) Hell–Volhard–Zelinsky reaction<br>(viii) Stephen reaction",
+    "hint": "Sort them first: three make an aldehyde, two turn C=O into $\\ce{CH2}$, two depend on the α-hydrogen, and one needs an aldehyde without it.",
+    "model_answer": "*How much to write: five equations, one mark each · 8 minutes*\n\nAll eight are answered here. In the exam write only five.\n\n**(i) Cannizzaro reaction** (<u>no α-hydrogen, concentrated alkali</u>)\n\n$$\\begin{aligned}&\\ce{2C6H5CHO + NaOH}\\\\&\\xrightarrow{\\text{conc.}}\\ce{C6H5CH2OH + C6H5COONa}\\end{aligned}$$\n\nBenzyl alcohol and sodium benzoate.\n\n**(ii) Aldol condensation** (<u>α-hydrogen, dilute alkali</u>)\n\n$$\\begin{aligned}&\\ce{2CH3CHO}\\\\&\\xrightarrow{\\text{dil. NaOH}}\\ce{CH3CH(OH)CH2CHO}\\\\&\\xrightarrow[-\\ce{H2O}]{\\Delta}\\ce{CH3CH=CHCHO}\\end{aligned}$$\n\n3-Hydroxybutanal, then but-2-enal.\n\n**(iii) Clemmensen reduction** (<u>acidic</u>)\n\n$$\\begin{aligned}&\\ce{C6H5COCH3 + 4[H]}\\\\&\\xrightarrow{\\text{Zn-Hg, conc. HCl}}\\\\&\\ce{C6H5CH2CH3 + H2O}\\end{aligned}$$\n\nEthylbenzene.\n\n**(iv) Wolff–Kishner reduction** (<u>basic</u>)\n\n$$\\begin{aligned}&\\ce{CH3COC2H5 + NH2NH2}\\\\&\\xrightarrow{-\\ce{H2O}}\\ce{CH3C(=NNH2)C2H5}\\\\&\\xrightarrow[\\text{ethylene glycol},\\,\\Delta]{\\text{KOH}}\\\\&\\ce{CH3CH2CH2CH3 + N2}\\end{aligned}$$\n\nButane.\n\n**(v) Rosenmund reduction**\n\n$$\\begin{aligned}&\\ce{CH3COCl + H2}\\\\&\\xrightarrow{\\ce{Pd-BaSO4}}\\\\&\\ce{CH3CHO + HCl}\\end{aligned}$$\n\nEthanal. <mark>$\\ce{BaSO4}$ weakens the palladium, so the reduction stops at the aldehyde.</mark>\n\n**(vi) Etard reaction**\n\n$$\\begin{aligned}&\\ce{C6H5CH3}\\\\&\\xrightarrow[\\text{(ii) }\\ce{H3O+}]{\\text{(i) }\\ce{CrO2Cl2, CS2}}\\\\&\\ce{C6H5CHO}\\end{aligned}$$\n\nBenzaldehyde, through a brown chromium complex.\n\n**(vii) Hell–Volhard–Zelinsky reaction**\n\n$$\\begin{aligned}&\\ce{CH3CH2CH2COOH}\\\\&\\xrightarrow[\\text{(ii) }\\ce{H2O}]{\\text{(i) }\\ce{Br2}\\text{, red P}}\\\\&\\ce{CH3CH2CH(Br)COOH}\\end{aligned}$$\n\n2-Bromobutanoic acid. The halogen goes to the <u>α-carbon</u>.\n\n**(viii) Stephen reaction**\n\n$$\\begin{aligned}&\\ce{C2H5CN}\\\\&\\xrightarrow{\\ce{SnCl2, HCl}}\\ce{C2H5CH=NH}\\\\&\\xrightarrow{\\ce{H3O+}}\\ce{C2H5CHO}\\end{aligned}$$\n\nPropanal.\n\n:::tip Your answer must contain\n- a real compound, not R–, as the example\n- the <u>reagent and condition</u> on every arrow\n- <u>dil.</u> or <u>conc.</u> before NaOH in (i) and (ii)\n- exactly five answers, clearly numbered\n:::\n\n**Marks are lost for:** an aldehyde with α-hydrogen, such as ethanal, in (i); stopping at the aldol when condensation is asked; mixing up the reagents of (iii) and (iv); bromine on the wrong carbon in (vii).",
+    "scheme": [
+      {
+        "step": "First reaction: starting compound with reagents and conditions (½), correct product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Second reaction: starting compound with reagents and conditions (½), correct product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Third reaction: starting compound with reagents and conditions (½), correct product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Fourth reaction: starting compound with reagents and conditions (½), correct product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Fifth reaction: starting compound with reagents and conditions (½), correct product (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Named reactions"
+  },
+  {
+    "id": "chem-c08-q04",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Give reasons:<br>(a) Propanal is more reactive towards HCN than propanone and also than benzaldehyde.<br>(b) The α-hydrogen atoms of aldehydes and ketones are acidic.<br>(c) Carboxylic acids do not give the usual addition reactions of the carbonyl group.",
+    "hint": "HCN looks for an open, positive carbon. For (b) and (c), draw where the electrons can move by resonance.",
+    "model_answer": "*How much to write: 8 lines and one drawing · 5 minutes*\n\n**(a)** $\\ce{CN-}$ attacks the <u>partly positive carbonyl carbon</u>.\n\n- **Propanone** has two alkyl groups. They crowd the carbon (<u>steric hindrance</u>) and release electrons to it (<u>+I effect</u>). Propanal has only one.\n- **Benzaldehyde:** the ring gives electrons to the C=O group by <u>resonance</u>, so its carbon is less positive.\n\n**(b)** The C=O group <u>withdraws electrons</u> from the α-carbon and weakens the C–H bond. When $\\ce{H+}$ leaves, <mark>the carbanion (enolate ion) is stabilised by resonance</mark>: the charge moves on to oxygen.\n\n**(c)** A lone pair of the –OH oxygen is shared with the C=O group by <u>resonance</u>. The carbonyl carbon is then <u>less electrophilic</u>, so nucleophiles do not add to it easily.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 212\" role=\"img\" aria-label=\"Resonance in the enolate ion and in a carboxylic acid\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<path d=\"M56,52 H74\"/><path d=\"M95,45 L108,33 M98,49 L111,37\"/><path d=\"M150,52 H178 M156,47.5 L150,52 L156,56.5 M172,47.5 L178,52 L172,56.5\" stroke-width=\"1.2\"/><path d=\"M226,50 H242 M226,54 H242\"/><path d=\"M263,45 L276,33\"/><path d=\"M4,100 H326\" stroke-width=\"0.6\"/><path d=\"M36,160 H52\"/><path d=\"M63,153 L76,141 M66,157 L79,145\"/><path d=\"M64,166 L77,178\"/><path d=\"M150,160 H178 M156,155.5 L150,160 L156,164.5 M172,155.5 L178,160 L172,164.5\" stroke-width=\"1.2\"/><path d=\"M212,160 H228\"/><path d=\"M240,154 L253,142\"/><path d=\"M242,163 L255,175 M238,167 L251,179\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"6\" y=\"16\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\">Enolate ion: charge shared with O</text><text x=\"40\" y=\"56\" text-anchor=\"middle\" font-size=\"11\">CH₂</text><text x=\"24\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" style=\"fill:#E0B400\" font-weight=\"700\">−</text><text x=\"86\" y=\"56\" text-anchor=\"middle\" font-size=\"11\">CH</text><text x=\"119\" y=\"34\" text-anchor=\"middle\" font-size=\"11\">O</text><text x=\"210\" y=\"56\" text-anchor=\"middle\" font-size=\"11\">CH₂</text><text x=\"254\" y=\"56\" text-anchor=\"middle\" font-size=\"11\">CH</text><text x=\"286\" y=\"34\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:#E0B400\" font-weight=\"700\">O⁻</text><text x=\"6\" y=\"120\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\">Acid: carbonyl C less positive</text><text x=\"28\" y=\"164\" text-anchor=\"middle\" font-size=\"11\">R</text><text x=\"58\" y=\"164\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"86\" y=\"142\" text-anchor=\"middle\" font-size=\"11\">O</text><text x=\"79\" y=\"190\" text-anchor=\"start\" font-size=\"11\">OH</text><text x=\"204\" y=\"164\" text-anchor=\"middle\" font-size=\"11\">R</text><text x=\"234\" y=\"164\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"263\" y=\"142\" text-anchor=\"middle\" font-size=\"11\">O⁻</text><text x=\"257\" y=\"190\" text-anchor=\"start\" font-size=\"11\">OH</text><text x=\"276\" y=\"182\" text-anchor=\"start\" font-size=\"11\" style=\"fill:#E0B400\" font-weight=\"700\">+</text></g>\n</svg>\n<figcaption>Top: why the α-hydrogen is acidic. Bottom: why –COOH does not behave like an aldehyde.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- both effects, <u>steric</u> and <u>+I</u>, for propanone\n- <u>resonance</u> with the ring for benzaldehyde\n- the <u>enolate ion</u> named or drawn in (b)\n- the lone pair on –OH in (c)\n:::\n\n**Marks are lost for:** comparing propanal with only one of the two in (a); saying only “C=O is electron withdrawing” in (b) without the stable ion; “acids have no carbonyl group” in (c).",
+    "scheme": [
+      {
+        "step": "(a) Propanone: steric hindrance and +I effect (½); benzaldehyde: resonance with the ring (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) C=O withdraws electrons (½); enolate ion stabilised by resonance (½)",
+        "marks": 1
+      },
+      {
+        "step": "(c) Lone pair on –OH shared by resonance (½); carbonyl carbon less electrophilic (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Reasoning"
+  },
+  {
+    "id": "chem-c08-q05",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Carry out **any three** of these conversions in not more than two steps:<br>(i) propanoic acid to propanal<br>(ii) ethanal to but-2-enal<br>(iii) ethylbenzene to benzoic acid<br>(iv) butanone to but-2-ene",
+    "hint": "Count the carbons first. In (i), no common reagent stops at the aldehyde directly, so go through a more reactive acid derivative.",
+    "model_answer": "*How much to write: three conversions, two arrows each · 5 minutes*\n\nAll four are answered here. In the exam write only three.\n\n**(i) Propanoic acid to propanal**\n\n$$\\begin{aligned}&\\ce{CH3CH2COOH}\\\\&\\xrightarrow{\\ce{SOCl2}}\\ce{CH3CH2COCl}\\\\&\\xrightarrow[\\text{Pd-}\\ce{BaSO4}]{\\ce{H2}}\\ce{CH3CH2CHO}\\end{aligned}$$\n\n<mark>Acid chloride first, then <u>Rosenmund reduction</u>.</mark> The same two steps turn benzoic acid into benzaldehyde.\n\n**(ii) Ethanal to but-2-enal**\n\n$$\\begin{aligned}&\\ce{2CH3CHO}\\\\&\\xrightarrow{\\text{dil. NaOH}}\\ce{CH3CH(OH)CH2CHO}\\\\&\\xrightarrow[-\\ce{H2O}]{\\Delta}\\ce{CH3CH=CHCHO}\\end{aligned}$$\n\n<u>Aldol condensation</u>.\n\n**(iii) Ethylbenzene to benzoic acid**\n\n$$\\begin{aligned}&\\ce{C6H5CH2CH3}\\\\&\\xrightarrow[\\Delta]{\\ce{KMnO4}\\text{, KOH}}\\ce{C6H5COOK}\\\\&\\xrightarrow{\\ce{H3O+}}\\ce{C6H5COOH}\\end{aligned}$$\n\nThe <u>whole side chain</u> is oxidised to one –COOH group.\n\n**(iv) Butanone to but-2-ene**\n\n$$\\begin{aligned}&\\ce{CH3COCH2CH3}\\\\&\\xrightarrow{\\ce{NaBH4}}\\ce{CH3CH(OH)CH2CH3}\\\\&\\xrightarrow[\\Delta]{\\text{conc. }\\ce{H2SO4}}\\ce{CH3CH=CHCH3}\\end{aligned}$$\n\nBut-2-ene is the major alkene by <u>Saytzeff rule</u>.\n\n:::tip Your answer must contain\n- the compound formed after the first step\n- the reagent on each arrow, with $\\Delta$ where heat is needed\n- not more than two steps\n- exactly three answers, clearly numbered\n:::\n\n**Marks are lost for:** $\\ce{LiAlH4}$ in (i), which gives propan-1-ol; no heating in (ii); phenylethanoic acid in (iii); Clemmensen reduction in (iv), which gives butane.",
+    "scheme": [
+      {
+        "step": "First conversion: first step with reagent (½), second step with reagent and product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Second conversion: first step with reagent (½), second step with reagent and product (½)",
+        "marks": 1
+      },
+      {
+        "step": "Third conversion: first step with reagent (½), second step with reagent and product (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Conversions"
+  },
+  {
+    "id": "chem-c08-q06",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Arrange in decreasing order of acid strength and give reasons for the order: $\\ce{CH3COOH}$, $\\ce{ClCH2COOH}$, $\\ce{FCH2COOH}$, $\\ce{HCOOH}$.",
+    "hint": "Compare the ions left after $\\ce{H+}$ has gone. Which group pulls the negative charge away, and which one pushes more towards it?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Order (strongest first):**\n\n$$\\begin{aligned}&\\ce{FCH2COOH > ClCH2COOH}\\\\&\\ce{> HCOOH > CH3COOH}\\end{aligned}$$\n\n**Reasons:** an acid is stronger when its <u>carboxylate ion</u> is more stable.\n\n- **F and Cl** <u>withdraw electrons (−I effect)</u>. They spread the negative charge of $\\ce{-COO^-}$ and stabilise the ion.\n- <mark>F is more electronegative than Cl, so its −I effect is stronger.</mark>\n- **The $\\ce{-CH3}$ group** of ethanoic acid <u>releases electrons (+I effect)</u>. The charge on $\\ce{-COO^-}$ grows and the ion is less stable. Methanoic acid has only H here, so it is stronger than ethanoic acid.\n\n:::tip Your answer must contain\n- the order with > signs, strongest first\n- <u>−I effect</u> and why F beats Cl\n- <u>+I effect</u> of $\\ce{-CH3}$\n- the words <u>carboxylate ion</u> and <u>stable</u>\n:::\n\n**Marks are lost for:** writing the increasing order; an order without reasons; placing methanoic acid below ethanoic acid.",
+    "scheme": [
+      {
+        "step": "Correct order: FCH₂COOH > ClCH₂COOH > HCOOH > CH₃COOH",
+        "marks": 1
+      },
+      {
+        "step": "–I effect of F and Cl, F stronger (½); +I effect of –CH₃ makes ethanoic acid weakest (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Acid strength"
   }
 ]

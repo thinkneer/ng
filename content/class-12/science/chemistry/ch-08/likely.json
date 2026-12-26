@@ -3,8 +3,8 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "A compound C₅H₁₀O gives a 2,4-DNP derivative and a positive iodoform test but does not reduce Tollens' reagent. Find its structure, and write the reactions.",
-      "marks": "3 or 5",
+      "ask": "A (C₅H₁₀O) gives 2,4-DNP and iodoform tests but does not reduce Tollens’ reagent. NaBH₄ turns A into B; hot conc. H₂SO₄ turns B into C; ozonolysis of C gives propanone and ethanal. Find A, B and C, and write the reactions.",
+      "marks": "5",
       "seen": [
         "2019",
         "2022",
@@ -14,12 +14,13 @@
         "2026"
       ],
       "stars": 3,
-      "answer": "pentan-2-one or 3-methylbutan-2-one; the chain clue in the question decides"
+      "practice": "chem-c08-q01",
+      "answer": "A 3-methylbutan-2-one, B 3-methylbutan-2-ol, C 2-methylbut-2-ene; the ozonolysis products fix the chain"
     },
     {
       "id": "lk-02",
-      "ask": "Give one chemical test to tell apart: ethanal and propanal; propanal and propanone; benzoic acid and ethyl benzoate; benzaldehyde and acetophenone.",
-      "marks": "2",
+      "ask": "Give one chemical test to tell apart: ethanal and propanal; benzaldehyde and acetophenone; benzoic acid and ethyl benzoate.",
+      "marks": "3",
       "seen": [
         "2017",
         "2018",
@@ -28,12 +29,14 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c08-q02",
+      "answer": "iodoform test; Tollens’ test; NaHCO₃ solution"
     },
     {
       "id": "lk-03",
-      "ask": "Write equations: Cannizzaro, aldol, Clemmensen, Wolff–Kishner, Rosenmund, Etard, Hell–Volhard–Zelinsky, Stephen reduction.",
-      "marks": "3 or 5",
+      "ask": "Write equations (any five): Cannizzaro, aldol condensation, Clemmensen, Wolff–Kishner, Rosenmund, Etard, Hell–Volhard–Zelinsky, Stephen.",
+      "marks": "5",
       "seen": [
         "2017",
         "2018",
@@ -43,12 +46,14 @@
         "2025",
         "2026"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c08-q03",
+      "answer": "one real example each, with the reagent and condition on the arrow"
     },
     {
       "id": "lk-04",
-      "ask": "Give reasons: propanal is more reactive than propanone or benzaldehyde to HCN; α-hydrogens of aldehydes are acidic; carboxylic acids do not give the usual carbonyl reactions.",
-      "marks": "2 or 3",
+      "ask": "Give reasons: propanal is more reactive to HCN than propanone or benzaldehyde; α-hydrogens of aldehydes and ketones are acidic; carboxylic acids do not give the usual carbonyl addition reactions.",
+      "marks": "3",
       "seen": [
         "2018",
         "2022",
@@ -57,12 +62,14 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c08-q04",
+      "answer": "crowding, +I effect and ring resonance; the enolate ion is stabilised by resonance; the –OH lone pair makes the carbon less electrophilic"
     },
     {
       "id": "lk-05",
-      "ask": "Convert in two steps or fewer: benzoic acid → benzaldehyde; ethanal → but-2-enal; toluene → benzoic acid; propanone → propene.",
-      "marks": "2 or 3",
+      "ask": "Convert in two steps or fewer (any three): propanoic acid → propanal; ethanal → but-2-enal; ethylbenzene → benzoic acid; butanone → but-2-ene.",
+      "marks": "3",
       "seen": [
         "2017",
         "2018",
@@ -72,18 +79,21 @@
         "2025",
         "2026"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "chem-c08-q05",
+      "answer": "SOCl₂ then H₂/Pd–BaSO₄; dil. NaOH then heat; alkaline KMnO₄ then H₃O⁺; NaBH₄ then conc. H₂SO₄"
     },
     {
       "id": "lk-06",
-      "ask": "Arrange by acid strength: CH₃COOH, ClCH₂COOH, FCH₂COOH, HCOOH.",
-      "marks": "1 or 2",
+      "ask": "Arrange in decreasing order of acid strength, with reasons: CH₃COOH, ClCH₂COOH, FCH₂COOH, HCOOH.",
+      "marks": "2",
       "seen": [
         "2018",
         "2023",
         "2024"
       ],
       "stars": 2,
+      "practice": "chem-c08-q06",
       "answer": "FCH₂COOH > ClCH₂COOH > HCOOH > CH₃COOH"
     }
   ]
