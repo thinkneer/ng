@@ -46,10 +46,11 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] chemistry ch-10 Biomolecules
 
 ### English Core (5 Mar)
-- [ ] english-core flamingo-01
-- [ ] english-core flamingo-02
-- [ ] english-core flamingo-03
-- [ ] english-core flamingo-04
+_Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on Vistas, 120–150 words); six marks is the old pattern, so a "2 or 6" still left in a text below becomes "2 or 5". The 5-mark answer is linked and `answer` holds the key points for 2 marks._
+- [x] english-core flamingo-01
+- [x] english-core flamingo-02
+- [x] english-core flamingo-03
+- [x] english-core flamingo-04
 - [ ] english-core flamingo-05
 - [ ] english-core flamingo-06
 - [ ] english-core flamingo-07
