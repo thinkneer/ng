@@ -801,5 +801,422 @@
       }
     ],
     "topic": "Physical properties"
+  },
+  {
+    "id": "chem-c07-q22",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The IUPAC name of $\\ce{ClCH2CH2CH(C2H5)CH2OH}$ is",
+    "options": [
+      "1-chloro-3-ethylbutan-4-ol",
+      "4-chloro-3-ethylbutan-1-ol",
+      "4-chloro-2-ethylbutan-1-ol",
+      "2-(2-chloroethyl)butan-1-ol"
+    ],
+    "answer": "C",
+    "hint": "Which carbon must be number 1?",
+    "model_answer": "**(c) 4-Chloro-2-ethylbutan-1-ol.** The longest chain that holds –OH has four carbons. Number from the –OH end: –OH is on C1, ethyl on C2 and chlorine on C4.",
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q23",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "How many of the isomeric alcohols of formula C₅H₁₂O are primary?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "C",
+    "hint": "Write the C₅ skeletons first, then place –OH on an end carbon each time.",
+    "model_answer": "**(c) 4.** Pentan-1-ol, 2-methylbutan-1-ol, 3-methylbutan-1-ol and 2,2-dimethylpropan-1-ol. Of the other four isomers, three are secondary and one is tertiary.",
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q24",
+    "chapter": "ch-07",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Which of these alcohols is *allylic*?",
+    "options": [
+      "$\\ce{CH2=C(OH)CH3}$",
+      "$\\ce{CH2=CHCH(OH)CH3}$",
+      "$\\ce{C6H5CH2OH}$",
+      "$\\ce{CH2=CHCH2CH2OH}$"
+    ],
+    "answer": "B",
+    "hint": "Allylic means next to the double bond, not on it.",
+    "model_answer": "**(b).** In $\\ce{CH2=CHCH(OH)CH3}$ the carbon that holds –OH is $sp^3$ and sits next to the C=C. In (a) it is part of the C=C (vinylic), in (c) it is next to a ring (benzylic), and in (d) it is one carbon too far.",
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q25",
+    "chapter": "ch-07",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Sodium ethoxide is a stronger base than sodium hydroxide.<br>**Reason (R):** Water is a stronger acid than ethanol.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "Compare each base with the acid it came from.",
+    "model_answer": "**(a).** The weaker the acid, the stronger its conjugate base. Ethanol is a weaker acid than water, so $\\ce{C2H5O-}$ takes a proton from water: $\\ce{C2H5O- + H2O -> C2H5OH + OH-}$.",
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q26",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "o-Nitrophenol is a stronger acid than o-methoxyphenol. Explain.",
+    "topic": "Acidity of phenols",
+    "hint": "Remove the proton first. Which ion is happier?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nAcid strength depends on how stable the <u>phenoxide ion</u> is.\n\n**–NO₂** is <u>electron-withdrawing</u>. From the *ortho* position <mark>it spreads the negative charge onto its own oxygen atoms</mark>, so the ion is more stable and $\\ce{H+}$ leaves easily.\n\n**–OCH₃** is <u>electron-releasing</u> by resonance. It pushes electrons into a ring that already carries a negative charge. The ion is less stable, so the acid is weaker.\n\n:::tip Your answer must contain\n- the phenoxide ion named as the thing to compare\n- –NO₂ withdraws and stabilises\n- –OCH₃ releases and destabilises\n:::\n\n**Marks are lost for** comparing the phenols and never mentioning the ion.",
+    "scheme": [
+      {
+        "step": "–NO₂ withdraws electrons and stabilises the phenoxide ion",
+        "marks": 1
+      },
+      {
+        "step": "–OCH₃ releases electrons and makes the ion less stable",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q27",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Heating ethanol and methanol together with conc. H₂SO₄ at 413 K is a poor way to make methoxyethane. Give the reason, and write one better reaction.",
+    "topic": "Preparation of ethers",
+    "hint": "Count how many pairs of alcohol molecules can meet.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nEither alcohol can be protonated and either can attack. So <mark>three ethers form together</mark>: methoxymethane, <u>methoxyethane</u> and ethoxyethane. The mixture is hard to separate.\n\n**Better:** <u>Williamson synthesis</u>.\n\n$$\\begin{gathered}\\ce{C2H5ONa + CH3I}\\\\ \\ce{-> C2H5-O-CH3 + NaI}\\end{gathered}$$\n\n:::tip Your answer must contain\n- a mixture of three ethers\n- a correct alkoxide and halide pair\n:::\n\n**Marks are lost for** saying only \"low yield\" without naming the mixture.",
+    "scheme": [
+      {
+        "step": "A mixture of three ethers is formed",
+        "marks": 1
+      },
+      {
+        "step": "Correct Williamson equation",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q28",
+    "chapter": "ch-07",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "How will you prepare (a) 1-phenylethanol from a suitable alkene, (b) cyclohexylmethanol from a suitable alkyl halide by an S<sub>N</sub>2 reaction? Write the equations.",
+    "topic": "Preparation of alcohols",
+    "hint": "Find the carbon that holds –OH in each product, and ask what was there before.",
+    "model_answer": "*How much to write: 2 equations · 3 minutes*\n\n**(a)** <u>Acid-catalysed hydration of phenylethene</u> (Markovnikov):\n\n$$\\begin{gathered}\\ce{C6H5CH=CH2 + H2O}\\\\ \\ce{->[H+] C6H5CH(OH)CH3}\\end{gathered}$$\n\nThe cation forms next to the ring, where it is most stable.\n\n**(b)** <u>(Bromomethyl)cyclohexane</u> with aqueous NaOH:\n\n$$\\begin{gathered}\\ce{C6H11CH2Br + OH-}\\\\ \\ce{-> C6H11CH2OH + Br-}\\end{gathered}$$\n\n<mark>The halide is primary, so S<sub>N</sub>2 works well.</mark>\n\n:::tip Your answer must contain\n- the right alkene with acid and water\n- a primary halide with aqueous alkali\n:::\n\n**Marks are lost for** starting (b) from bromocyclohexane, which has one carbon too few.",
+    "scheme": [
+      {
+        "step": "Phenylethene + water with acid",
+        "marks": 1
+      },
+      {
+        "step": "Primary halide with aqueous NaOH or KOH",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q29",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "3-Methylbutan-2-ol reacts with HBr to give mainly 2-bromo-2-methylbutane. Write the mechanism.",
+    "topic": "Mechanisms of alcohols",
+    "hint": "The first cation is secondary. Is there a better place for the charge next door?",
+    "model_answer": "*How much to write: 4 steps and one drawing · 5 minutes*\n\n**Step 1.** Protonation, then loss of water:\n\n$$\\begin{gathered}\\ce{(CH3)2CHCH(OH)CH3 + H+}\\\\ \\ce{-> (CH3)2CHC+HCH3 + H2O}\\end{gathered}$$\n\nThis is a <u>secondary</u> carbocation.\n\n**Step 2.** <mark>A hydride ion shifts from C3 to C2</mark> and leaves a more stable <u>tertiary</u> carbocation:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 126\" role=\"img\" aria-label=\"A hydride ion moves to turn a secondary cation into a tertiary one\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"86\" y=\"18.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">2° cation</text><text x=\"262\" y=\"18.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">3° cation</text><text x=\"24\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><path d=\"M39,72L54,72\"/><text x=\"62\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C</text><path d=\"M62,63L62,52\"/><text x=\"62\" y=\"40.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><path d=\"M62,81L62,94\"/><text x=\"62\" y=\"114.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">H</text><circle cx=\"62\" cy=\"110\" r=\"10\" fill=\"#E0B400\" fill-opacity=\"0.4\" stroke=\"#E0B400\"/><path d=\"M70,72L96,72\"/><text x=\"104\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"113\" y=\"67.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\" font-weight=\"700\">+</text><path d=\"M104,81L104,94\"/><text x=\"104\" y=\"114.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">H</text><path d=\"M113,72L127,72\"/><text x=\"146\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><path d=\"M72,102Q86,90 92.6,84\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M97,80L93.5,88L88.7,82.7Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M164,72L186,72\" stroke-width=\"1.6\"/><path d=\"M192,72L184,75.6L184,68.4Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"210\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><path d=\"M225,72L238,72\"/><text x=\"246\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"254\" y=\"66.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\" font-weight=\"700\">+</text><path d=\"M246,63L246,52\"/><text x=\"246\" y=\"40.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><path d=\"M255,72L270,72\"/><text x=\"292\" y=\"76.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₂</text><circle cx=\"292\" cy=\"72\" r=\"15\" fill=\"#E0B400\" fill-opacity=\"0.3\" stroke=\"#E0B400\"/><path d=\"M306,78L316,82\"/><text x=\"326\" y=\"92.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"246\" y=\"110.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">then Br⁻ or loss of H⁺</text></svg>\n</figure>\n\n**Step 3.** Bromide attacks the tertiary carbon:\n\n$$\\begin{gathered}\\ce{(CH3)2C+CH2CH3 + Br-}\\\\ \\ce{-> (CH3)2CBrCH2CH3}\\end{gathered}$$\n\n:::tip Your answer must contain\n- protonation and loss of water\n- the 1,2-hydride shift, with the reason\n- attack of bromide on the 3° cation\n:::\n\n**Marks are lost for** moving $\\ce{H+}$ instead of $\\ce{H-}$, or giving no reason for the shift.",
+    "scheme": [
+      {
+        "step": "Protonation and loss of water to give the 2° carbocation",
+        "marks": 1
+      },
+      {
+        "step": "Hydride shift to the more stable 3° carbocation",
+        "marks": 1
+      },
+      {
+        "step": "Attack of Br⁻ to give 2-bromo-2-methylbutane",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q30",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Write the mechanism of the reaction of HI with methoxymethane. [2]<br>(b) What are the products of HI with 1-methoxypropane, and why? [1]",
+    "topic": "Reactions of ethers",
+    "hint": "A neutral alcohol is a better leaving group than an alkoxide. What must happen first?",
+    "model_answer": "*How much to write: 3 equations and 2 lines · 5 minutes*\n\n**(a) Step 1.** Protonation (fast) gives an <u>oxonium ion</u>:\n\n$$\\ce{CH3-O-CH3 + H+ -> (CH3)2OH+}$$\n\n**Step 2.** Iodide attacks one methyl carbon (<u>S<sub>N</sub>2</u>) and methanol leaves:\n\n$$\\ce{I- + (CH3)2OH+ -> CH3I + CH3OH}$$\n\nWith excess hot HI, methanol also becomes $\\ce{CH3I}$.\n\n**(b)** <mark>Iodomethane and propan-1-ol.</mark>\n\n$$\\begin{gathered}\\ce{CH3-O-CH2CH2CH3 + HI}\\\\ \\ce{-> CH3I + CH3CH2CH2OH}\\end{gathered}$$\n\nIodide attacks the <u>less crowded</u> carbon, the methyl.\n\n:::tip Your answer must contain\n- the oxonium ion\n- S<sub>N</sub>2 attack by iodide\n- both products in (b) with the reason\n:::\n\n**Marks are lost for** attacking the ether before it is protonated.",
+    "scheme": [
+      {
+        "step": "Protonation to the oxonium ion",
+        "marks": 1
+      },
+      {
+        "step": "SN2 attack of I⁻ giving CH₃I and CH₃OH",
+        "marks": 1
+      },
+      {
+        "step": "CH₃I and propan-1-ol: attack on the less hindered carbon",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q31",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Write equations, with conditions, for the preparation of phenol from (a) benzene, using oleum and NaOH, (b) aniline, (c) cumene.",
+    "topic": "Preparation of phenol",
+    "hint": "In (a) the product after the melt is a salt. What frees the phenol?",
+    "model_answer": "*How much to write: 3 sets of equations · 5 minutes*\n\n**(a)** <u>Sulphonation, then fusion with alkali</u>:\n\n$$\\begin{gathered}\\ce{C6H6 ->[oleum] C6H5SO3H}\\\\ \\ce{->[molten NaOH] C6H5ONa}\\\\ \\ce{->[H+] C6H5OH}\\end{gathered}$$\n\n**(b)** <u>Diazotisation, then warming with water</u>:\n\n$$\\begin{gathered}\\ce{C6H5NH2 ->[NaNO2, HCl][273-278 K] C6H5N2+Cl-}\\\\ \\ce{->[H2O][warm] C6H5OH + N2 + HCl}\\end{gathered}$$\n\n**(c)** <u>Air oxidation, then dilute acid</u>:\n\n$$\\begin{gathered}\\ce{C6H5CH(CH3)2 ->[O2]}\\\\ \\ce{C6H5C(CH3)2-O-OH}\\\\ \\ce{->[H+][H2O] C6H5OH + (CH3)2CO}\\end{gathered}$$\n\n<mark>Propanone is the useful by-product in (c).</mark>\n\n:::tip Your answer must contain\n- acidification at the end of (a)\n- 273–278 K for diazotisation in (b)\n- cumene hydroperoxide in (c)\n:::\n\n**Marks are lost for** leaving out the final acid step or the hydroperoxide.",
+    "scheme": [
+      {
+        "step": "Benzene → sulphonic acid → phenoxide → phenol",
+        "marks": 1
+      },
+      {
+        "step": "Aniline → diazonium salt → phenol with conditions",
+        "marks": 1
+      },
+      {
+        "step": "Cumene → hydroperoxide → phenol + propanone",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q32",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A distillery ferments 171 kg of sucrose completely. (a) Write the two equations with the enzymes. (b) Find the mass of ethanol and the volume of CO₂ at STP. (C = 12, H = 1, O = 16; molar volume 22.4 L mol⁻¹) (c) Why does the liquid never get stronger than about 14 % alcohol?",
+    "topic": "Commercially important alcohols",
+    "hint": "One sucrose gives two simple sugars. How many ethanol molecules is that in all?",
+    "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**(a)**\n\n$$\\begin{gathered}\\ce{C12H22O11 + H2O}\\\\ \\ce{->[invertase] C6H12O6 + C6H12O6}\\end{gathered}$$\n\n$$\\ce{C6H12O6 ->[zymase] 2C2H5OH + 2CO2}$$\n\n**(b) Given:** sucrose 171 kg, $M$ = 342 g mol⁻¹<br>**To find:** mass of ethanol, volume of $\\ce{CO2}$\n\n$$n(\\text{sucrose})=\\frac{171000}{342}=500\\ \\text{mol}$$\n\nOne mole of sucrose gives <u>4 mol of ethanol and 4 mol of $\\ce{CO2}$</u>, so 2000 mol of each.\n\n$$m=2000\\times46\\ \\text{g}=\\boxed{92\\ \\text{kg}}$$\n\n$$V=2000\\times22.4\\ \\text{L}=\\boxed{4.48\\times10^4\\ \\text{L}}$$\n\n**(c)** <mark>Above about 14 % ethanol the enzyme zymase stops working.</mark> Stronger alcohol needs distillation.\n\n:::tip Your answer must contain\n- both enzymes\n- the ratio 1 : 4\n- the 14 % limit\n:::\n\n**Marks are lost for** using 2 mol of ethanol for each sucrose instead of 4.",
+    "scheme": [
+      {
+        "step": "Both equations with enzymes",
+        "marks": 1
+      },
+      {
+        "step": "92 kg of ethanol",
+        "marks": 0.5
+      },
+      {
+        "step": "4.48 × 10⁴ L of CO₂",
+        "marks": 0.5
+      },
+      {
+        "step": "Zymase is inhibited above about 14 % alcohol",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q33",
+    "chapter": "ch-07",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "*A student is given p$K_a$ values of some compounds. P, Q and R are, in some order, 4-methylphenol, 3-nitrophenol and 4-nitrophenol.*\n\n| Compound | p$K_a$ |\n|---|---|\n| Phenol | 10.0 |\n| P | 7.1 |\n| Q | 8.3 |\n| R | 10.2 |\n| Ethanol | 15.9 |",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Identify P, Q and R.",
+        "marks": 1,
+        "model_answer": "P: 4-nitrophenol; Q: 3-nitrophenol; R: 4-methylphenol.",
+        "scheme": [
+          {
+            "step": "All three identified",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "About how many times stronger an acid is phenol than ethanol?",
+        "marks": 1,
+        "model_answer": "$10^{15.9-10.0}=10^{5.9}\\approx8\\times10^5$ times.",
+        "scheme": [
+          {
+            "step": "10^5.9, about 8 × 10⁵ (nearly a million)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "P and Q have the same groups. Why is P the stronger acid?",
+        "marks": 2,
+        "model_answer": "From para, the negative charge of the ion is shared with the nitro group by resonance. From meta it is not; only the inductive effect works.",
+        "scheme": [
+          {
+            "step": "Para: charge delocalised onto the nitro oxygens",
+            "marks": 1
+          },
+          {
+            "step": "Meta: only the inductive effect",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Acidity of phenols",
+    "hint": "A smaller number is a stronger acid, and each unit is a factor of ten.",
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(i)** <u>P is 4-nitrophenol, Q is 3-nitrophenol, R is 4-methylphenol.</u>\n\n**(ii)** Difference in p$K_a$ = 15.9 − 10.0 = 5.9, so phenol is\n\n$$10^{5.9}\\approx\\boxed{8\\times10^5\\ \\text{times}}$$\n\nas strong an acid as ethanol.\n\n**(iii)** In both ions –NO₂ withdraws electrons. From the <u>para</u> position <mark>the charge of the phenoxide ion reaches the carbon that holds –NO₂ and spreads onto the nitro oxygens</mark>. From the <u>meta</u> position it never lands on that carbon, so –NO₂ helps only through the bonds (inductive effect). The *para* ion is more stable.\n\n:::tip Your answer must contain\n- P, Q and R named\n- a power of ten from the difference\n- resonance at para, only induction at meta\n:::\n\n**Marks are lost for** dividing 15.9 by 10.0. p$K_a$ is a logarithm.",
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q34",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "P, Q and R are isomers of formula C₇H₈O, each with a benzene ring.<br>P dissolves in NaOH and gives a violet colour with neutral FeCl₃. Its methyl group is *para* to the other group.<br>Q does not dissolve in NaOH but gives hydrogen with sodium. It turns Lucas reagent cloudy at once.<br>R does not react with sodium. Heated with HI it gives a compound S that turns FeCl₃ violet, and T.<br>(a) Identify P, Q, R, S and T, with reasons. [3]<br>(b) Why is Q so fast with Lucas reagent, although it is a primary alcohol? [1]<br>(c) What mass of T forms from 5.4 g of R? (C = 12, H = 1, O = 16, I = 127) [1]",
+    "topic": "Alcohols, phenols and ethers: problem solving",
+    "hint": "NaOH finds the phenol, sodium finds any –OH, and what is left must be an ether.",
+    "model_answer": "*How much to write: 12 lines and a drawing · 9 minutes*\n\n**(a)** **P** is a <u>phenol</u>: soluble in NaOH, violet with $\\ce{FeCl3}$. With $\\ce{CH3}$ at *para* it is <u>4-methylphenol</u> (*p*-cresol).\n\n**Q** has –OH (hydrogen with sodium) but is no phenol. It is <u>benzyl alcohol</u>, $\\ce{C6H5CH2OH}$.\n\n**R** has no –OH, so it is an ether: <u>anisole</u>, $\\ce{C6H5OCH3}$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 106\" role=\"img\" aria-label=\"Structures of 4-methylphenol, benzyl alcohol and anisole\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M58,32L75.3,42L75.3,62L58,72L40.7,62L40.7,42Z\"/><path d=\"M59.4,37.2L70.2,43.4\"/><path d=\"M70.2,60.6L59.4,66.8\"/><path d=\"M44.5,58.2L44.5,45.8\"/><path d=\"M58,32L58,24\"/><text x=\"58\" y=\"19.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OH</text><path d=\"M58,72L58,78\"/><text x=\"58\" y=\"91.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₃</text><text x=\"24\" y=\"56.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P</text><path d=\"M168,38L185.3,48L185.3,68L168,78L150.7,68L150.7,48Z\"/><path d=\"M169.4,43.2L180.2,49.4\"/><path d=\"M180.2,66.6L169.4,72.8\"/><path d=\"M154.5,64.2L154.5,51.8\"/><path d=\"M168,38L168,30\"/><text x=\"168\" y=\"25.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CH₂OH</text><text x=\"134\" y=\"62.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Q</text><path d=\"M280,38L297.3,48L297.3,68L280,78L262.7,68L262.7,48Z\"/><path d=\"M281.4,43.2L292.2,49.4\"/><path d=\"M292.2,66.6L281.4,72.8\"/><path d=\"M266.5,64.2L266.5,51.8\"/><path d=\"M280,38L280,30\"/><text x=\"280\" y=\"25.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><text x=\"246\" y=\"62.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">R</text></svg>\n</figure>\n\n$$\\begin{gathered}\\ce{C6H5OCH3 + HI}\\\\ \\ce{-> C6H5OH + CH3I}\\end{gathered}$$\n\n**S** is <u>phenol</u> and **T** is <u>iodomethane</u>.\n\n**(b)** Q forms $\\ce{C6H5CH2+}$. <mark>This benzylic cation is stabilised by resonance with the ring</mark>, so it forms as easily as a 3° cation.\n\n**(c)**\n\n$$n(\\ce{R})=\\frac{5.4}{108}=0.050\\ \\text{mol}$$\n\n$$m(\\ce{CH3I})=0.050\\times142=\\boxed{7.1\\ \\text{g}}$$\n\n:::tip Your answer must contain\n- one test used as the reason for each isomer\n- S and T with the equation\n- the benzylic cation\n- 7.1 g with unit\n:::\n\n**Marks are lost for** writing iodobenzene and methanol as S and T.",
+    "scheme": [
+      {
+        "step": "P = 4-methylphenol, with reason",
+        "marks": 0.5
+      },
+      {
+        "step": "Q = benzyl alcohol, with reason",
+        "marks": 1
+      },
+      {
+        "step": "R = anisole, with reason",
+        "marks": 0.5
+      },
+      {
+        "step": "S = phenol and T = CH₃I, with the equation",
+        "marks": 1
+      },
+      {
+        "step": "Benzylic cation stabilised by resonance",
+        "marks": 1
+      },
+      {
+        "step": "0.050 mol; 7.1 g of CH₃I",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q35",
+    "chapter": "ch-07",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "How will you carry out these conversions? Write reagents and conditions. (any five) [1 each]<br>(i) Propene to propan-1-ol<br>(ii) Ethanol to ethanal<br>(iii) Phenol to aspirin<br>(iv) Benzyl chloride to benzoic acid<br>(v) Propanone to 2-methylpropene<br>(vi) Phenol to 4-methoxyacetophenone",
+    "topic": "Conversions",
+    "hint": "Count carbons first. If the number grows, you need a Grignard reagent, CO₂ or an acyl group.",
+    "model_answer": "*How much to write: 5 short chains · 9 minutes*\n\n**(i)** <u>Hydroboration–oxidation</u>:\n\n$$\\begin{gathered}\\ce{CH3CH=CH2 ->[B2H6]}\\\\ \\ce{->[H2O2, OH-] CH3CH2CH2OH}\\end{gathered}$$\n\n**(ii)** $\\ce{C2H5OH ->[PCC] CH3CHO}$ (or Cu at 573 K)\n\n**(iii)** <u>Kolbe, then acetylation</u>: phenol + NaOH → sodium phenoxide; $\\ce{CO2}$ at 400 K and 4–7 atm, then $\\ce{H+}$ → salicylic acid; $\\ce{(CH3CO)2O}$ with a little acid → <mark>aspirin</mark>.\n\n**(iv)** $\\begin{gathered}\\ce{C6H5CH2Cl ->[aq. NaOH] C6H5CH2OH}\\\\ \\ce{->[KMnO4][then H+] C6H5COOH}\\end{gathered}$\n\n**(v)** <u>Grignard, then dehydration</u>:\n\n$$\\begin{gathered}\\ce{(CH3)2CO ->[CH3MgBr][H3O+] (CH3)3COH}\\\\ \\ce{->[20\\% H3PO4][358 K] (CH3)2C=CH2}\\end{gathered}$$\n\n**(vi)** <u>Williamson, then Friedel–Crafts acylation</u>: phenol + NaOH, then $\\ce{CH3I}$ → anisole; $\\ce{CH3COCl}$ with anhydrous $\\ce{AlCl3}$ → 4-methoxyacetophenone (main product).\n\n:::tip Your answer must contain\n- reagent over every arrow\n- the intermediate in each two-step route\n- conditions where they decide the product\n:::\n\n**Marks are lost for** using $\\ce{KMnO4}$ in (ii), which goes on to the acid.",
+    "scheme": [
+      {
+        "step": "First conversion with reagents",
+        "marks": 1
+      },
+      {
+        "step": "Second conversion with reagents",
+        "marks": 1
+      },
+      {
+        "step": "Third conversion with reagents",
+        "marks": 1
+      },
+      {
+        "step": "Fourth conversion with reagents",
+        "marks": 1
+      },
+      {
+        "step": "Fifth conversion with reagents",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c07-q36",
+    "chapter": "ch-07",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Anisole reacts with bromine in ethanoic acid without any FeBr₃, but benzene does not. Why? [1]<br>(b) Name the main product when anisole reacts with (i) bromine in ethanoic acid, (ii) CH₃COCl and anhydrous AlCl₃. Why is it *para* and not *ortho*? [2]",
+    "topic": "Reactions of ethers",
+    "hint": "What does the oxygen do with its lone pair?",
+    "model_answer": "*How much to write: 6 lines and a drawing · 4 minutes*\n\n**(a)** A lone pair on the oxygen of –OCH₃ is shared with the ring. <mark>The ring becomes electron-rich at *ortho* and *para*</mark>, rich enough to <u>polarise bromine by itself</u>.\n\n**(b)** (i) <u>4-Bromoanisole</u> (about 90 %). (ii) <u>4-Methoxyacetophenone</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 112\" role=\"img\" aria-label=\"4-bromoanisole and 4-methoxyacetophenone\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,36L87.3,46L87.3,66L70,76L52.7,66L52.7,46Z\"/><path d=\"M71.4,41.2L82.2,47.4\"/><path d=\"M82.2,64.6L71.4,70.8\"/><path d=\"M56.5,62.2L56.5,49.8\"/><path d=\"M70,36L70,28\"/><text x=\"70\" y=\"23.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><path d=\"M70,76L70,84\"/><text x=\"70\" y=\"97.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Br</text><path d=\"M220,36L237.3,46L237.3,66L220,76L202.7,66L202.7,46Z\"/><path d=\"M221.4,41.2L232.2,47.4\"/><path d=\"M232.2,64.6L221.4,70.8\"/><path d=\"M206.5,62.2L206.5,49.8\"/><path d=\"M220,36L220,28\"/><text x=\"220\" y=\"23.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OCH₃</text><path d=\"M220,76L220,84\"/><text x=\"220\" y=\"97.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">COCH₃</text></svg>\n</figure>\n\nThe *ortho* positions are <u>crowded</u> by the –OCH₃ group beside them. The *para* position is open.\n\n:::tip Your answer must contain\n- resonance from –OCH₃\n- both products named\n- steric crowding at ortho\n:::\n\n**Marks are lost for** saying –OCH₃ \"attracts\" bromine.",
+    "scheme": [
+      {
+        "step": "–OCH₃ activates the ring by resonance, so it polarises Br₂",
+        "marks": 1
+      },
+      {
+        "step": "4-Bromoanisole",
+        "marks": 0.5
+      },
+      {
+        "step": "4-Methoxyacetophenone",
+        "marks": 0.5
+      },
+      {
+        "step": "Ortho is sterically hindered",
+        "marks": 1
+      }
+    ],
+    "source_note": "Detailed NCERT pass 2026-12-26 (own wording, NCERT-based)"
   }
 ]

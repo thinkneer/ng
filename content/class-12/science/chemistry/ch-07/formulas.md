@@ -15,7 +15,7 @@
 
 ## Preparation of phenols
 
-- Chlorobenzene + NaOH (623 K, 300 atm) → sodium phenoxide → H$^+$ → phenol.
+- Chlorobenzene + NaOH (623 K, 320 atm) → sodium phenoxide → H$^+$ → phenol.
 - Benzenesulphonic acid + fused NaOH → sodium phenoxide → H$^+$ → phenol.
 - Diazonium salt + warm water: $\begin{gathered}\ce{C6H5N2+Cl- + H2O}\\ \ce{-> C6H5OH + N2 + HCl}\end{gathered}$.
 - **Cumene** (isopropylbenzene) + O$_2$ → cumene hydroperoxide → H$^+$/H$_2$O → phenol + **acetone** (by-product).
@@ -24,8 +24,8 @@
 
 - b.p.: alcohols/phenols $\gg$ hydrocarbons, ethers, haloalkanes of similar mass (intermolecular H-bonding). b.p. rises with C atoms, falls with branching. Solubility in water (H-bonds with water) falls as the alkyl group grows.
 - Alcohols: $\ce{2R-OH + 2Na -> 2R-ONa + H2}$. Acidity 1$^\circ$ $>$ 2$^\circ$ $>$ 3$^\circ$ (+I of alkyl groups). Alcohols are *weaker* acids than water: $\ce{RO- + H2O -> ROH + OH-}$.
-- **Phenol more acidic than alcohols**: phenoxide ion is resonance-stabilised (negative charge spread over ring); phenol's O on sp$^2$ C. Phenol reacts with NaOH; neither phenol nor alcohol reacts with NaHCO$_3$.
-- –NO$_2$ (EWG) at o/p raises acidity; –CH$_3$ (EDG) lowers it. pK$_a$: 2,4,6-trinitrophenol 0.5 $<$ p-nitrophenol 7.1 $<$ o-nitrophenol 7.2 $<$ m-nitrophenol 8.3 $<$ phenol 10.0 $<$ cresols $\approx$10.2 $<$ ethanol 15.9.
+- **Phenol more acidic than alcohols**: phenoxide ion is resonance-stabilised (negative charge spread over ring); phenol's O on sp$^2$ C. Phenol reacts with NaOH; neither phenol nor alcohol reacts with NaHCO$_3$ (picric acid does).
+- –NO$_2$ (EWG) at o/p raises acidity; –CH$_3$ (EDG) lowers it. pK$_a$: 2,4,6-trinitrophenol (strongest) $<$ p-nitrophenol 7.1 $<$ o-nitrophenol 7.2 $<$ m-nitrophenol 8.3 $<$ phenol 10.0 $<$ cresols $\approx$10.2 $<$ ethanol 15.9.
 
 ## Reactions of alcohols
 
@@ -38,6 +38,7 @@
 :::
 
 - With HX/PCl$_3$/PCl$_5$/SOCl$_2$ → R–X. **Lucas test** (conc. HCl + ZnCl$_2$): 3$^\circ$ turbid at once; 2$^\circ$ within minutes; 1$^\circ$ no turbidity at room temperature.
+- **Rearrangement**: a 2$^\circ$ cation beside a branched carbon takes a hydride (or methyl) shift to become 3$^\circ$: 3-methylbutan-2-ol + HBr → 2-bromo-2-methylbutane.
 - **Dehydration mechanism**: (1) protonation of –OH (fast); (2) loss of H$_2$O → carbocation (slow, rate-determining); (3) loss of H$^+$ from β-C → alkene.
 
 ## Reactions of phenol (–OH activates, o/p)
@@ -126,7 +127,7 @@ These tables cover all five organic chapters together, exactly as on page 4 of t
 - Benzoic acid → benzaldehyde: SOCl$_2$ → Rosenmund. Benzene → acetophenone: CH$_3$COCl/AlCl$_3$. Acetophenone → benzoic acid: NaOI (haloform) → H$^+$.
 - Bromomethane → propanone: Mg/ether → CH$_3$MgBr + CH$_3$CN → H$_3$O$^+$.
 - Ethanal → but-2-enal: dil. NaOH (aldol), heat. Ethanol → 3-hydroxybutanal: PCC → ethanal → dil. NaOH.
-- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 300 atm → H$^+$.
+- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 320 atm → H$^+$.
 - Ethanol → propanenitrile: PCl$_5$ → KCN. Toluene → benzoic acid: alk. KMnO$_4$ → H$^+$.
 
 ### Top "give reason" answers

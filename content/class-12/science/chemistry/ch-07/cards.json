@@ -53,13 +53,10 @@
   },
   {
     "id": "williamson",
-    "kind": "formula",
-    "title": "Williamson synthesis",
-    "tex": "\\begin{gathered}\\ce{R-X + R{'}-ONa}\\\\ \\ce{-> R-O-R{'} + NaX}\\end{gathered}",
-    "legend": [
-      "\\ce{R-X} = primary (SN2)"
-    ],
-    "back": "A tertiary halide gives an alkene instead. Put the bulky group on the alkoxide.",
+    "kind": "figure",
+    "title": "Williamson synthesis: where to cut",
+    "svg": "ref: notes#where-to-cut",
+    "back": "Halide small, alkoxide bulky. A tertiary halide gives only an alkene.",
     "stars": 3,
     "tags": [
       "named"
@@ -81,10 +78,10 @@
   },
   {
     "id": "ether-hi",
-    "kind": "formula",
-    "title": "Anisole + HI",
-    "tex": "\\begin{gathered}\\ce{C6H5OCH3 + HI}\\\\ \\ce{-> C6H5OH + CH3I}\\end{gathered}",
-    "back": "The O–aryl bond has partial double-bond character and never breaks, so iodobenzene is never formed.",
+    "kind": "figure",
+    "title": "Ether + HI: which bond breaks?",
+    "svg": "ref: notes#where-iodide-lands",
+    "back": "Small group: SN2. Tertiary group: SN1. A ring never lets go, so anisole gives phenol and CH₃I.",
     "stars": 3,
     "tags": [
       "equation"
@@ -92,14 +89,10 @@
   },
   {
     "id": "acid-order",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Acid strength order",
-    "tex": "\\begin{gathered}\\text{picric}>\\text{nitrophenols}\\\\ >\\ce{C6H5OH}>\\text{cresols}\\\\ >\\ce{H2O}>\\ce{C2H5OH}\\end{gathered}",
-    "legend": [
-      "\\ce{-NO2} = raises acidity",
-      "\\ce{-CH3} = lowers acidity"
-    ],
-    "back": "Phenol dissolves in NaOH but does not release $\\ce{CO2}$ from $\\ce{NaHCO3}$.",
+    "svg": "ref: notes#pka-ladder",
+    "back": "Nitro groups pull phenol to stronger acid; methyl nudges it weaker. Ethanol is a million times weaker.",
     "stars": 3,
     "tags": [
       "order"
@@ -131,7 +124,7 @@
     "id": "lucas-twinkle",
     "kind": "mnemonic",
     "title": "Lucas test",
-    "tex": "\\begin{gathered}3^\\circ:\\ \\text{at once}\\\\ 2^\\circ:\\ \\text{about 5 min}\\\\ 1^\\circ:\\ \\text{none}\\end{gathered}",
+    "svg": "ref: notes#lucas-tubes",
     "back": "Tertiary in a Twinkle, Secondary in Some minutes, Primary Plays dead.",
     "tags": [
       "mnemonic"
@@ -140,9 +133,9 @@
   {
     "id": "alcohol-vs-ether-bp",
     "kind": "compare",
-    "title": "Why ethanol boils higher than its ether isomer",
-    "tex": "\\begin{gathered}\\ce{C2H5OH}:\\ 351\\text{ K}\\\\ \\ce{CH3OCH3}:\\ 248\\text{ K}\\end{gathered}",
-    "back": "Alcohols form intermolecular hydrogen bonds through O–H; ethers cannot. Both still dissolve in water about equally.",
+    "title": "Why alcohols boil high",
+    "svg": "ref: notes#boiling-gap",
+    "back": "Same mass, higher boiling point: O–H···O bonds must break first. The gap narrows as the chain grows.",
     "stars": 2,
     "tags": [
       "reason"
@@ -152,8 +145,8 @@
     "id": "o-nitrophenol",
     "kind": "compare",
     "title": "ortho- vs para-nitrophenol",
-    "tex": "\\begin{gathered}\\text{ortho: H-bond inside}\\\\ \\text{para: H-bond between}\\end{gathered}",
-    "back": "Intramolecular H-bonding makes o-nitrophenol volatile in steam, so the isomers are separated by steam distillation.",
+    "svg": "ref: notes#nitrophenol-bonds",
+    "back": "Ortho: bond inside, so it is steam volatile. Para: bonds between molecules, so it stays behind.",
     "stars": 2,
     "tags": [
       "reason"
@@ -168,6 +161,17 @@
     "stars": 2,
     "tags": [
       "process"
+    ]
+  },
+  {
+    "id": "oxidation-count",
+    "kind": "figure",
+    "title": "What does oxidation give?",
+    "svg": "ref: notes#count-the-h",
+    "back": "Count H on the –OH carbon: two give aldehyde then acid, one gives a ketone, none gives no reaction.",
+    "stars": 3,
+    "tags": [
+      "reason"
     ]
   }
 ]
