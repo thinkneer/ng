@@ -246,7 +246,7 @@
     "marks": 1,
     "stars": 3,
     "label": "PYQ-style",
-    "stem": "**Assertion (A):** An optically active haloalkane gives a product with inverted configuration in an S$_\\text{N}$2 reaction.<br>**Reason (R):** In the S$_\text{N}$2 mechanism the nucleophile attacks the carbon from the side opposite to the leaving group.",
+    "stem": "**Assertion (A):** An optically active haloalkane gives a product with inverted configuration in an S$_\\text{N}$2 reaction.<br>**Reason (R):** In the S$_\\text{N}$2 mechanism the nucleophile attacks the carbon from the side opposite to the leaving group.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
@@ -671,5 +671,123 @@
     "topic": "Preparation from alcohols",
     "label": "PYQ-style",
     "source_note": "Question-bank run 2026-12-14 (own wording, NCERT-based)"
+  },
+  {
+    "id": "chem-c06-q16",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Consider 1-bromobutane, 2-bromobutane and 2-bromo-2-methylpropane.<br>(a) Arrange them in increasing order of S$_\\text{N}$1 reactivity, with the reason. [1]<br>(b) Arrange them in increasing order of S$_\\text{N}$2 reactivity, with the reason. [1]<br>(c) Which one is optically active? Give the reason. [1]",
+    "hint": "Mark each halide 1°, 2° or 3°. One mechanism depends on how stable the cation is, the other on how open the carbon is.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n1-Bromobutane is <u>1°</u>, 2-bromobutane is <u>2°</u> and 2-bromo-2-methylpropane is <u>3°</u>.\n\n**(a) S$_\\text{N}$1, increasing:**\n\n1-bromobutane < 2-bromobutane < 2-bromo-2-methylpropane\n\n**Reason:** the slow step forms a <u>carbocation</u>. Alkyl groups release electrons and spread the charge, so <u>stability is 3° > 2° > 1°</u>.\n\n**(b) S$_\\text{N}$2, increasing:**\n\n2-bromo-2-methylpropane < 2-bromobutane < 1-bromobutane\n\n**Reason:** the nucleophile attacks the carbon <u>from the back</u>. More alkyl groups mean more <u>steric hindrance</u>, so the 3° halide is slowest.\n\n<mark>The two orders are exactly opposite.</mark>\n\n**(c)** <u>2-Bromobutane</u>. Its C-2 carries <u>four different groups</u>: H, Br, $\\ce{CH3}$ and $\\ce{C2H5}$. So the molecule is chiral and is not superimposable on its mirror image.\n\n:::tip Your answer must contain\n- 1°, 2° and 3° marked on the three halides\n- <u>carbocation stability</u> for S$_\\text{N}$1 and <u>steric hindrance</u> for S$_\\text{N}$2\n- the four groups on C-2 written out in (c)\n:::\n\n**Marks are lost for:** writing the order without a reason; giving a decreasing order when increasing is asked; saying only \"it has a chiral carbon\" in (c).",
+    "scheme": [
+      {
+        "step": "(a) 1-bromobutane < 2-bromobutane < 2-bromo-2-methylpropane (½); carbocation stability (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) 2-bromo-2-methylpropane < 2-bromobutane < 1-bromobutane (½); steric hindrance (½)",
+        "marks": 1
+      },
+      {
+        "step": "(c) 2-Bromobutane (½); four different groups on C-2 (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "SN1 and SN2"
+  },
+  {
+    "id": "chem-c06-q17",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Optically active 2-bromopentane reacts with $\\ce{OH-}$. Draw what happens at the carbon atom, and explain why the product is (i) inverted by the S$_\\text{N}$2 path (ii) racemic by the S$_\\text{N}$1 path.",
+    "hint": "Think about the sides from which the nucleophile can reach the carbon: only one in the first case, two in the second.",
+    "model_answer": "*How much to write: 4 lines and two drawings · 4 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 318\" role=\"img\" aria-label=\"SN2 gives inversion; SN1 gives both mirror-image alcohols\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<path d=\"M119,57 L111,39\"/><path d=\"M120,71 L117,91 L110,89 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M115,68 L95,77\" stroke-dasharray=\"3 2\"/><path d=\"M129,64 L146,64\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M36,58 L108,58 M102.0,61.6 L108,58 L102.0,54.4\" stroke-width=\"1.2\"/><path d=\"M178,64 L204,64 M198.0,67.6 L204,64 L198.0,60.4\" stroke-width=\"1.2\"/><path d=\"M259,57 L267,39\"/><path d=\"M258,71 L261,91 L268,89 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M263,68 L283,77\" stroke-dasharray=\"3 2\"/><path d=\"M249,64 L232,64\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M6,130 H334\" stroke-width=\"0.6\"/><path d=\"M86,212 V192\"/><path d=\"M83,227 L73,247 L80,250 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M90,227 L100,245\" stroke-dasharray=\"3 2\"/><path d=\"M34,220 L72,220 M66.0,223.6 L72,220 L66.0,216.4\" stroke-width=\"1.2\"/><path d=\"M140,220 L102,220 M108.0,216.4 L102,220 L108.0,223.6\" stroke-width=\"1.2\"/><path d=\"M166,208 L192,190 M189.1,196.4 L192,190 L185.0,190.4\" stroke-width=\"1.2\"/><path d=\"M168,234 L194,262 M187.3,260.1 L194,262 L192.6,255.1\" stroke-width=\"1.2\"/><path d=\"M247,171 L255,153\"/><path d=\"M246,185 L249,205 L256,203 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M251,182 L271,191\" stroke-dasharray=\"3 2\"/><path d=\"M237,178 L220,178\" stroke=\"#E0B400\" stroke-width=\"2.2\"/><path d=\"M265,267 L257,249\"/><path d=\"M266,281 L263,301 L256,299 Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M261,278 L241,287\" stroke-dasharray=\"3 2\"/><path d=\"M275,274 L292,274\" stroke=\"#E0B400\" stroke-width=\"2.2\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"6\" y=\"14\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\">SN2: attack from the back</text><text x=\"122\" y=\"68\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"109\" y=\"34\" text-anchor=\"middle\" font-size=\"11\">CH₃</text><text x=\"112\" y=\"102\" text-anchor=\"middle\" font-size=\"11\">H</text><text x=\"92\" y=\"84\" text-anchor=\"end\" font-size=\"11\">C₃H₇</text><text x=\"149\" y=\"68\" text-anchor=\"start\" font-size=\"11\">Br</text><text x=\"20\" y=\"62\" text-anchor=\"middle\" font-size=\"11\">HO⁻</text><text x=\"256\" y=\"68\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"269\" y=\"34\" text-anchor=\"middle\" font-size=\"11\">CH₃</text><text x=\"266\" y=\"102\" text-anchor=\"middle\" font-size=\"11\">H</text><text x=\"286\" y=\"84\" text-anchor=\"start\" font-size=\"11\">C₃H₇</text><text x=\"229\" y=\"68\" text-anchor=\"end\" font-size=\"11\">HO</text><text x=\"262\" y=\"118\" text-anchor=\"middle\" font-size=\"11\">inverted</text><text x=\"6\" y=\"148\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\">SN1: flat carbocation</text><text x=\"86\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">C⁺</text><text x=\"86\" y=\"187\" text-anchor=\"middle\" font-size=\"11\">CH₃</text><text x=\"72\" y=\"262\" text-anchor=\"middle\" font-size=\"11\">H</text><text x=\"106\" y=\"258\" text-anchor=\"middle\" font-size=\"11\">C₃H₇</text><text x=\"20\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">a</text><text x=\"152\" y=\"224\" text-anchor=\"middle\" font-size=\"11\">b</text><text x=\"86\" y=\"282\" text-anchor=\"middle\" font-size=\"11\">HO⁻ from side a or b</text><text x=\"244\" y=\"182\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"257\" y=\"148\" text-anchor=\"middle\" font-size=\"11\">CH₃</text><text x=\"254\" y=\"216\" text-anchor=\"middle\" font-size=\"11\">H</text><text x=\"274\" y=\"198\" text-anchor=\"start\" font-size=\"11\">C₃H₇</text><text x=\"217\" y=\"182\" text-anchor=\"end\" font-size=\"11\">HO</text><text x=\"268\" y=\"278\" text-anchor=\"middle\" font-size=\"11\">C</text><text x=\"255\" y=\"244\" text-anchor=\"middle\" font-size=\"11\">CH₃</text><text x=\"258\" y=\"312\" text-anchor=\"middle\" font-size=\"11\">H</text><text x=\"238\" y=\"294\" text-anchor=\"end\" font-size=\"11\">C₃H₇</text><text x=\"295\" y=\"278\" text-anchor=\"start\" font-size=\"11\">OH</text><text x=\"334\" y=\"164\" text-anchor=\"end\" font-size=\"11\">a: 50%</text><text x=\"334\" y=\"256\" text-anchor=\"end\" font-size=\"11\">b: 50%</text></g>\n</svg>\n<figcaption>Top: one product, turned inside out. Bottom: two mirror-image products in equal amounts.</figcaption>\n</figure>\n\n**(i) S$_\\text{N}$2, inversion:** $\\ce{OH-}$ attacks <u>from the side opposite to Br</u> while Br leaves, in <u>one step</u>. The other three groups are pushed over, like an umbrella in the wind. So <mark>only the inverted pentan-2-ol forms</mark>.\n\n**(ii) S$_\\text{N}$1, racemisation:** the C–Br bond breaks first and gives a <u>planar ($sp^2$) carbocation</u>. $\\ce{OH-}$ attacks <u>either face with equal ease</u>, so the two mirror-image alcohols form in equal amounts. Their rotations cancel, and the product is <u>optically inactive</u>.\n\n:::tip Your answer must contain\n- attack from the <u>back</u>, in one step, for S$_\\text{N}$2\n- the <u>planar carbocation</u> attacked from both faces for S$_\\text{N}$1\n- the three groups shown turned over in the drawing for (i)\n- both alcohols drawn for (ii)\n:::\n\n**Marks are lost for:** drawing the S$_\\text{N}$2 product with –OH where Br was; writing \"racemic\" without equal amounts; drawing a pyramidal carbocation.",
+    "scheme": [
+      {
+        "step": "S$_\\text{N}$2: backside attack in one step (½), inverted product drawn (½)",
+        "marks": 1
+      },
+      {
+        "step": "S$_\\text{N}$1: planar carbocation attacked from both faces (½), two enantiomers in equal amounts drawn (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Stereochemistry"
+  },
+  {
+    "id": "chem-c06-q18",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Write the structure and name of the major organic product in **any three** of the following:<br>(i) 2-bromo-2-methylbutane is heated with alcoholic KOH<br>(ii) but-1-ene is treated with HBr in the presence of a peroxide<br>(iii) chlorobenzene is treated with $\\ce{CH3COCl}$ and anhydrous $\\ce{AlCl3}$<br>(iv) 1-bromopropane is treated with AgCN",
+    "hint": "Each part has one word that decides the answer: alcoholic, peroxide, chlorobenzene (where does Cl direct?), Ag instead of K.",
+    "model_answer": "*How much to write: three equations with one line each · 5 minutes*\n\nAll four are answered here. In the exam write only three.\n\n**(i)** <u>2-Methylbut-2-ene</u>\n\n$$\\begin{aligned}&\\ce{(CH3)2C(Br)CH2CH3}\\\\&\\xrightarrow[\\Delta]{\\text{alc. KOH}}\\ce{(CH3)2C=CHCH3}\\end{aligned}$$\n\nElimination of HBr. By <u>Saytzeff (Zaitsev) rule</u> the more substituted alkene is the major product.\n\n**(ii)** <u>1-Bromobutane</u>\n\n$$\\begin{aligned}&\\ce{CH3CH2CH=CH2 + HBr}\\\\&\\ce{->[peroxide] CH3CH2CH2CH2Br}\\end{aligned}$$\n\n<mark>With a peroxide, HBr adds against Markovnikov's rule</mark>, so Br goes to the end carbon.\n\n**(iii)** <u>4-Chloroacetophenone</u>, 1-(4-chlorophenyl)ethanone\n\n$$\\begin{aligned}&\\ce{C6H5Cl + CH3COCl}\\\\&\\xrightarrow{\\text{anhyd. }\\ce{AlCl3}}\\\\&\\ce{p-ClC6H4COCH3 + HCl}\\end{aligned}$$\n\nFriedel–Crafts acylation. Cl is <u>ortho- and para-directing</u>, and the para product is the major one.\n\n**(iv)** <u>Propyl isocyanide</u>\n\n$$\\begin{aligned}&\\ce{CH3CH2CH2Br + AgCN}\\\\&\\ce{-> CH3CH2CH2NC + AgBr}\\end{aligned}$$\n\nAgCN is mainly <u>covalent</u>, so only the lone pair on <u>nitrogen</u> is free to attack.\n\n:::tip Your answer must contain\n- a structure **and** a name for each product\n- the reagent and condition on the arrow\n- the rule or reason in a few words\n- exactly three answers, clearly numbered\n:::\n\n**Marks are lost for:** 2-methylbut-1-ene in (i); 2-bromobutane in (ii); the meta product in (iii); butanenitrile in (iv), which is the product with KCN.",
+    "scheme": [
+      {
+        "step": "First product: structure (½) and name (½)",
+        "marks": 1
+      },
+      {
+        "step": "Second product: structure (½) and name (½)",
+        "marks": 1
+      },
+      {
+        "step": "Third product: structure (½) and name (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Reactions and products"
+  },
+  {
+    "id": "chem-c06-q19",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "(a) Give two reasons why haloarenes are less reactive than haloalkanes towards nucleophilic substitution. [1]<br>(b) Why does a nitro group at the para position make the reaction easier? Show it with a resonance structure. [1]",
+    "hint": "For (b), let OH⁻ add to the carbon that carries Cl, then follow where the negative charge goes in the ring.",
+    "model_answer": "*How much to write: 5 lines and one drawing · 4 minutes*\n\n**(a)** (i) <u>Resonance:</u> a lone pair of the halogen is shared with the ring, so the C–X bond has <u>partial double-bond character</u> and is harder to break.\n\n(ii) <u>Hybridisation:</u> the carbon of C–X is <u>$sp^2$</u>, which holds the bonding pair more tightly than an $sp^3$ carbon. The bond is shorter and stronger.\n\n**(b)** $\\ce{OH-}$ first adds to the carbon carrying Cl and gives a <u>carbanion</u>. Its negative charge is spread over the ortho and para carbons.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 312 172\" role=\"img\" aria-label=\"The negative charge moves from the para carbon on to the nitro group\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" font-size=\"11\">\n<path d=\"M76.0,50.0 L102.0,65.0 L102.0,95.0 L76.0,110.0 L50.0,95.0 L50.0,65.0 Z\"/><path d=\"M96.8,71.0 L96.8,89.0\"/><path d=\"M55.2,89.0 L55.2,71.0\"/><path d=\"M76,50 L58,32 M76,50 L94,32\"/><path d=\"M76,110 V130\"/><path d=\"M71,141 L55,153 M73,145 L58,157 M81,142 L97,154\"/><path d=\"M236.0,50.0 L262.0,65.0 L262.0,95.0 L236.0,110.0 L210.0,95.0 L210.0,65.0 Z\"/><path d=\"M256.8,71.0 L256.8,89.0\"/><path d=\"M215.2,89.0 L215.2,71.0\"/><path d=\"M236,50 L218,32 M236,50 L254,32\"/><path d=\"M236,110 V130\"/><path d=\"M240,110 V130\"/><path d=\"M232,142 L216,154 M244,142 L260,154\"/><path d=\"M134,80 H178 M141,75.5 L134,80 L141,84.5 M171,75.5 L178,80 L171,84.5\" stroke-width=\"1.2\"/>\n<g fill=\"currentColor\" stroke=\"none\"><text x=\"54\" y=\"28\" text-anchor=\"end\" font-size=\"11\">HO</text><text x=\"97\" y=\"28\" text-anchor=\"start\" font-size=\"11\">Cl</text><text x=\"76\" y=\"142\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"85\" y=\"136\" text-anchor=\"start\" font-size=\"11\">+</text><text x=\"52\" y=\"164\" text-anchor=\"end\" font-size=\"11\">O</text><text x=\"100\" y=\"164\" text-anchor=\"start\" font-size=\"11\">O⁻</text><text x=\"64\" y=\"126\" text-anchor=\"middle\" font-size=\"17\" style=\"fill:#E0B400\" font-weight=\"700\">−</text><text x=\"214\" y=\"28\" text-anchor=\"end\" font-size=\"11\">HO</text><text x=\"257\" y=\"28\" text-anchor=\"start\" font-size=\"11\">Cl</text><text x=\"238\" y=\"142\" text-anchor=\"middle\" font-size=\"11\">N</text><text x=\"245\" y=\"136\" text-anchor=\"start\" font-size=\"11\">+</text><text x=\"212\" y=\"164\" text-anchor=\"end\" font-size=\"11\" style=\"fill:#E0B400\" font-weight=\"700\">⁻O</text><text x=\"262\" y=\"164\" text-anchor=\"start\" font-size=\"11\" style=\"fill:#E0B400\" font-weight=\"700\">O⁻</text></g>\n</svg>\n<figcaption>After OH⁻ adds, the charge at the para carbon passes on to an oxygen of the nitro group.</figcaption>\n</figure>\n\n<mark>A nitro group at the para (or ortho) position takes this negative charge on to its oxygen atoms.</mark> The carbanion is more stable, so it forms more easily and the reaction is faster.\n\n:::tip Your answer must contain\n- two separate reasons in (a), each with its effect on the <u>C–X bond</u>\n- the word <u>carbanion</u> (not carbocation) in (b)\n- one structure with the negative charge on the nitro group\n:::\n\n**Marks are lost for:** \"the ring is stable\" as a reason in (a); saying only \"$\\ce{NO2}$ withdraws electrons\" without the carbanion.",
+    "scheme": [
+      {
+        "step": "(a) Partial double-bond character by resonance (½); sp² carbon, shorter and stronger bond (½). Also accepted: unstable phenyl cation, repulsion by the ring",
+        "marks": 1
+      },
+      {
+        "step": "(b) Carbanion stabilised by the nitro group (½); structure with the charge on the nitro oxygen (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Haloarenes"
+  },
+  {
+    "id": "chem-c06-q20",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Three halides are given:<br>P: $\\ce{CH3CH=CHCH(Br)CH3}$<br>Q: $\\ce{C6H5CH(Cl)CH3}$<br>R: $\\ce{CH3CH=CHCl}$<br>(a) Which is the allylic, which the benzylic and which the vinylic halide? [1]<br>(b) Write the IUPAC names of P and R. [1]",
+    "hint": "Look at the carbon that carries the halogen. Is it part of the double bond, or next to a double bond or a ring?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(a)** Look at the carbon bonded to the halogen.\n\n- **P is allylic:** Br is on an <u>$sp^3$ carbon next to C=C</u>.\n- **Q is benzylic:** Cl is on an <u>$sp^3$ carbon next to the benzene ring</u>.\n- **R is vinylic:** Cl is on an <mark>$sp^2$ carbon of the double bond itself</mark>.\n\n**(b)** Number the chain so that the <u>double bond gets the lower number</u>.\n\nP: $\\overset{1}{\\ce{C}}\\ce{H3}\\overset{2}{\\ce{C}}\\ce{H=}\\overset{3}{\\ce{C}}\\ce{H}\\overset{4}{\\ce{C}}\\ce{H(Br)}\\overset{5}{\\ce{C}}\\ce{H3}$\n\n**P is 4-bromopent-2-ene.**\n\nR: the carbon with Cl is C-1, and the double bond starts there.\n\n**R is 1-chloroprop-1-ene.**\n\n:::tip Your answer must contain\n- all three matched, each with the position of the halogen\n- the double bond numbered first, then the halogen\n- both numbers in each name\n:::\n\n**Marks are lost for:** calling R allylic because it contains a double bond; \"2-bromopent-3-ene\", numbered from the wrong end; leaving out the number of the double bond.",
+    "scheme": [
+      {
+        "step": "(a) P allylic, Q benzylic, R vinylic (½ if only one is right)",
+        "marks": 1
+      },
+      {
+        "step": "(b) 4-Bromopent-2-ene (½) and 1-chloroprop-1-ene (½)",
+        "marks": 1
+      }
+    ],
+    "topic": "Classification and naming"
   }
 ]
