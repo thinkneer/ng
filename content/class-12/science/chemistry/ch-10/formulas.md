@@ -14,7 +14,7 @@
 | Acetic anhydride | glucose pentaacetate → **five –OH** groups on different C |
 | Nitric acid | saccharic acid (dicarboxylic) → a **1$^\circ$ alcohol** group present |
 
-- **Open chain fails to explain**: no 2,4-DNP or Schiff's test and no NaHSO$_3$ adduct; pentaacetate does not react with NH$_2$OH; two forms α (m.p. 419 K) and β (423 K).
+- **Open chain fails to explain**: no Schiff's test and no NaHSO$_3$ adduct; pentaacetate does not react with NH$_2$OH; two forms α (m.p. 419 K) and β (423 K).
 - **Cyclic**: C5–OH adds to –CHO → six-membered **pyranose** ring (hemiacetal). α and β differ only at C1 — **anomers**; C1 = anomeric carbon. Haworth projection.
 - D/L: configuration relative to glyceraldehyde (–OH on right at the lowest chiral C = D); (+)/($-$) = direction of rotation. Glucose: D-(+); fructose: D-($-$), five-membered **furanose** ring (C5–OH + C2 carbonyl).
 - **Glycosidic linkage**: oxide link joining two monosaccharide units.
