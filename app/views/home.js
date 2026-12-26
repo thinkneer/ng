@@ -124,7 +124,7 @@ export async function home() {
     title: 'Home', largeTitle: true, tab: 'home', noTopbar: true,
     html: html`${largeTitle(greeting(), { eyebrow: fmtDate(t0, { weekday: 'long', day: 'numeric', month: 'long' }) })}
       <button class="home-search pressable" type="button" data-search data-search-all>${raw(icon('search'))}<span>Search chapters, books and words</span><span class="kbd hide-phone">/</span></button>
-      ${raw(`<a class="card card--hero pressable home-task ${task.done ? 'home-task--done' : ''}" href="${esc(task.href)}" ${task.colour ? `style="--unit:#${esc(task.colour)}"` : ''}>
+      ${raw(`<a class="card card--hero pressable home-task ${task.done ? 'home-task--done' : ''} ${task.road ? 'home-task--road' : ''}" href="${esc(task.href)}" ${task.colour ? `style="--unit:#${esc(task.colour)}"` : ''}>
         ${task.kicker ? `<span class="home-task__kicker">${esc(task.kicker)}</span>` : ''}
         <span class="home-task__title">${esc(task.title)}</span>
         <span class="home-task__sub">${esc(task.sub)}</span>

@@ -1,34 +1,31 @@
-// The AI road (#/ai): a drawn road with a kilometre stone at each milestone, and the milestone the reader is on.
-// #/ai/<mile> = its five steps, #/ai/<mile>/<step> = one step. Rules and state: app/road.js. The drawing (scripts/art/ai-road.py): the
-// horizon, then one stretch per milestone, the newest nearest the horizon, and the traveller on the latest one.
+// The AI road (#/ai): the milestone the reader is on, and a picture they dive into, one colour per step (./dive.js).
+// #/ai/<mile> = its five steps, #/ai/<mile>/<step> = one step. Rules and state: app/road.js.
 import { html, raw, icon, largeTitle, esc, haptic, emptyState } from '../ui.js';
 import { store } from '../store.js';
 import { classLocked } from '../access.js';
 import { ROAD, STEPS, loadRoad, mileState, onRoad, ahead, finish, setTicks, ask, mileHref, mileParts } from '../road.js';
+import { dive, LEVELS } from './dive.js';
 
 const UNIT = '1B7A43';
 const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
 const text = (path) => fetch(path, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(`${r.status} ${path}`); return r.text(); });
-const art = (name) => text(`${ROAD}/art/${name}.svg`).catch(() => ''); // without the drawing the page still works
 
-/** A painted kilometre stone: the gold cap of an Indian highway, the milestone's number, a tick once it is passed. */
-function stone(m, here) {
-  const st = mileState(m.id);
-  return `<a class="road__stone pressable" href="${mileHref(m.id)}" aria-label="Milestone ${m.number}: ${esc(m.title)}${st.passed ? ', passed' : here ? ', you are here' : ''}">
-    <svg viewBox="0 0 64 84" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-      <path class="road__face" d="M9 78 C8.300 60 8.600 44 9 30 C10 12 20 5 32 5 C44 5 54 12 55 30 C55.600 46 55.500 62 55 78 Z"/>
-      <path class="road__cap" d="M9 32 C10 12 20 5 32 5 C44 5 54 12 55 32 C40 34 24 34 9 32 Z"/>
-      <path d="M3 79 C20 77.500 44 80 61 78.500"/><path stroke-width="1" d="M50 40 V72 M46.500 44 V70 M43 58 V72"/>
-      <text x="${st.passed ? 32 : 30}" y="25" class="road__ai">AI</text><text x="29" y="62" class="road__n">${m.number}</text></svg>
-    ${st.passed ? `<span class="road__tag road__tag--done">${icon('check', { size: 14 })} Passed</span>` : here ? '<span class="road__tag">You are here</span>' : ''}</a>`;
+/** The marker in the picture's quiet corner: the milestone, the step this colour stands for, and where the reader is. */
+function marker(l) {
+  const st = mileState(l.m.id), open = isOpen(st, l.s), i = STEPS.indexOf(l.s);
+  const tag = st.passed ? `<span class="road__tag road__tag--done">${icon('check', { size: 14 })} Passed</span>` : l.s.id === st.next ? '<span class="road__tag">You are here</span>' : st.done[l.s.id] ? `<span class="road__tag road__tag--done">${icon('check', { size: 14 })} Done</span>` : `<span class="road__tag road__tag--later">After ${esc(STEPS[i - 1].name)}</span>`;
+  return `<a class="road__stone pressable" href="${mileHref(l.m.id, open ? l.s.id : null)}" aria-label="Milestone ${l.m.number}: ${esc(l.m.title)}, ${esc(l.s.name)}">
+    <span class="road__n">${l.m.number}</span><span class="road__step">${esc(l.s.name)}</span>${tag}</a>`;
 }
+const isOpen = (st, s) => st.passed || st.done[s.id] || s.id === st.next;
+let lastAt = null; // the level the reader last stood on in this visit: coming back after a step flies on from there
 
 export async function road() {
   const r = await loadRoad();
   const seen = onRoad(r), cur = seen[seen.length - 1], st = mileState(cur.id), next = ahead(r);
-  const scenes = [...new Set(seen.map((m) => m.scene))];
-  const [horizon, walker, ...tiles] = await Promise.all([art('horizon'), art('traveller'), ...scenes.map(art)]);
-  const tile = (m) => `<div class="road__tile">${tiles[scenes.indexOf(m.scene)]}${m === cur ? `<span class="road__walker" aria-hidden="true">${walker}</span>` : ''}${stone(m, m === cur && !st.passed)}</div>`;
+  // one level of the dive per step, milestone after milestone: the gold gate of one leads into the green of the next
+  const levels = seen.flatMap((m) => STEPS.map((s) => ({ m, s })));
+  const here = (seen.length - 1) * STEPS.length + (st.passed ? STEPS.length - 1 : STEPS.findIndex((s) => s.id === st.next));
   const step = STEPS.find((s) => s.id === st.next), begun = STEPS.some((s) => st.done[s.id]);
   const passed = seen.filter((m) => mileState(m.id).passed);
   const mine = store.settings.class === 'ai';
@@ -40,17 +37,35 @@ export async function road() {
         <span class="home-task__kicker">Milestone ${cur.number}</span><span class="home-task__title">${esc(cur.title)}</span>
         <span class="home-task__sub">${begun ? `Go on with: ${step.name}. ${step.sub}.` : esc(cur.line)}</span><span class="home-task__go">${icon('arrowRight', { size: 24 })}</span></a>`) : ''}
       ${next ? raw('<div data-ahead></div>') : ''}
-      <div class="road mt-4" style="--unit:#${UNIT}">${raw(horizon ? `<div class="road__tile">${horizon}</div>` : '')}${raw([...seen].reverse().map(tile).join(''))}</div>
-      ${passed.length ? raw(`<div class="section-head"><h2>What you can do now</h2></div><ul class="road-can">${passed.map((m) => `<li>${icon('check', { size: 18 })}<span>${esc(m.can)}</span></li>`).join('')}</ul>`) : ''}
+      <div class="road mt-4"><div class="dive" data-dive><div data-marker>${raw(marker(levels[here]))}</div></div>
+        <div class="road__bar" role="group" aria-label="The five steps: fly to one">${raw(STEPS.map((s, i) => `<button type="button" data-level="${i}" style="--lv:${LEVELS[i].code}">${esc(s.name)}</button>`).join(''))}</div></div>
+      <p class="t-2 t-footnote mt-3 road__hint">Tap the door, or pinch, to go in. Each colour is one step; tap its name in the picture to open it.</p>
+      ${passed.length ? raw(`<div class="section-head"><h2>What you can do now</h2></div><ul class="road-can">${passed.map((m) => `<li>${icon('check', { size: 18 })}<a href="${mileHref(m.id)}">${esc(m.can)}</a></li>`).join('')}</ul>`) : ''}
       ${!mine && !classLocked() ? raw(`<p class="mt-6"><button class="btn btn--ghost btn--sm" type="button" data-choose>Make AI my class</button></p>`) : ''}
       <div data-admin></div>`,
     mount(el) {
-      setTimeout(() => el.querySelector('.road')?.classList.add('is-still'), 40000); // the rain settles: a picture, not a loop
       el.querySelector('[data-choose]')?.addEventListener('click', () => { store.setSettings({ class: 'ai', stream: 'general', subjects: [] }); haptic('success'); again(); });
       if (next) aheadBox(el.querySelector('[data-ahead]'), next);
       adminTools(el.querySelector('[data-admin]'), cur);
+      scene(el, levels, here);
     },
   };
+}
+
+/** The picture, its marker and the five buttons under it. Without the picture the buttons still move the marker. */
+async function scene(el, levels, here) {
+  const host = el.querySelector('[data-dive]'), mark = el.querySelector('[data-marker]'), bar = [...el.querySelectorAll('[data-level]')], n = STEPS.length;
+  const from = lastAt !== null && lastAt < here ? lastAt : here;
+  let at = from, flight = null;
+  const show = (i) => {
+    at = lastAt = i; mark.innerHTML = marker(levels[i]);
+    host.parentElement.style.setProperty('--lv', LEVELS[i % n].code);
+    bar.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i % n)));
+  };
+  show(from);
+  const go = (i) => { haptic(); if (flight) flight.go(i); else show(i); };
+  bar.forEach((b, k) => b.addEventListener('click', () => go(at - (at % n) + k)));
+  flight = await dive(host, { count: levels.length, start: here, from, onLevel: show, onMove: (m) => host.classList.toggle('is-flying', m), onDoor: () => mark.querySelector('a')?.click() }).catch(() => null);
 }
 
 /** After the last milestone is passed: ask for the next one. Built already → it joins the road; not built → the admin's
@@ -79,7 +94,7 @@ export async function mile(route) {
   const r = await loadRoad(), m = onRoad(r).find((x) => x.id === route.mile);
   if (!m) return { title: 'AI', tab: 'career', back: '#/ai', html: emptyState({ icon: 'route', title: 'Not on your road yet', text: 'Each milestone appears after you pass the one before it and ask for the next.', action: '<a class="btn btn--secondary" href="#/ai">Back to the road</a>' }) };
   const st = mileState(m.id), i = STEPS.findIndex((s) => s.id === route.step);
-  const open = (s) => st.passed || st.done[s.id] || s.id === st.next;
+  const open = (s) => isOpen(st, s);
   if (i < 0 || !open(STEPS[i])) return mileSteps(m, st, open);
   return mileStep(m, STEPS[i], st);
 }

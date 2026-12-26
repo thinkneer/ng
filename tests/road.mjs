@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 const mem = new Map();
 globalThis.localStorage = { getItem: (k) => (mem.has(k) ? mem.get(k) : null), setItem: (k, v) => mem.set(k, String(v)), removeItem: (k) => mem.delete(k) };
 const { STEPS, mileState, onRoad, ahead, finish, ask, roadTask, mileParts } = await import('../app/road.js');
-const mile = (n) => ({ id: `mile-${n}`, number: n, title: `M${n}`, can: 'I can', scene: 'room' });
+const mile = (n) => ({ id: `mile-${n}`, number: n, title: `M${n}`, can: 'I can' });
 const one = { miles: [mile(1)] }, three = { miles: [mile(1), mile(2), mile(3)] };
 const ids = (r) => onRoad(r).map((m) => m.id).join();
 const pass = (id) => { for (const s of STEPS) finish(id, s.id); };

@@ -793,9 +793,9 @@ const dictIndex = wordIndex(books.get('dictionary'));
   const dir = join(ROOT, 'content', 'class-ai', 'road'), path = join(dir, 'road.json');
   const r = readJSON(path);
   if (validate('road', path, r)) {
+    if (!existsSync(join(dir, 'art', 'door.webp'))) err(path, 'the picture art/door.webp is missing (app/views/dive.js)');
     r.miles.forEach((m, i) => {
       if (m.number !== i + 1 || m.id !== `mile-${i + 1}`) err(path, `milestone ${i + 1} must have number ${i + 1} and id "mile-${i + 1}"`);
-      if (!existsSync(join(dir, 'art', `${m.scene}.svg`))) err(path, `${m.id}: no drawing art/${m.scene}.svg`);
       const md = join(dir, m.id, 'mile.md');
       if (!existsSync(md)) { err(path, `${m.id}: ${m.id}/mile.md is missing`); return; }
       const src = readFileSync(md, 'utf8'), heads = [...src.replace(/^```[\s\S]*?^```/gm, '').matchAll(/^## (.+)$/gm)].map((x) => x[1].trim());
