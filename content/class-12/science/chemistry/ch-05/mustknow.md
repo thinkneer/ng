@@ -15,7 +15,7 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 
 - **Werner conductivity evidence:** $\ce{[Co(NH3)6]Cl3}$ behaves as a 1:3 electrolyte.
 - **Coordination number counting rule:** only σ bonds count, never π bonds.
-- **Five-coordinate hybridisation:** $sp^3d$ gives trigonal bipyramidal, as in $\ce{[Fe(CO)5]}$.
+- **Five-coordinate hybridisation:** $sp^3d$, trigonal bipyramidal: $\ce{[Fe(CO)5]}$.
 - **Primary valency (Werner):** ionisable; equals the oxidation state; satisfied by negative ions.
 - **Secondary valency (Werner):** non-ionisable; equals the coordination number; directional, so it fixes the shape.
 - **Coordination entity:** central metal atom or ion bonded to a fixed number of ligands.
@@ -32,6 +32,7 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 - **Spectrochemical series:** ligands arranged in order of increasing field strength, that is increasing $\Delta_o$.
 - **Low-spin complex:** $\Delta_o>P$; electrons pair in $t_{2g}$ (strong-field ligand).
 - **High-spin complex:** $\Delta_o<P$; electrons enter $e_g$ before pairing (weak-field ligand).
+- **Pairing energy:** energy needed to put two electrons in one orbital.
 - **Synergic bonding:** σ donation from CO plus π back-donation to CO; each strengthens the other.
 
 ## Key formulas
@@ -68,7 +69,7 @@ $\ce{[Co(NH3)6]Cl3}$: 4 ions, 3 AgCl. $\ce{[CoCl(NH3)5]Cl2}$: 3 ions, 2 AgCl. $\
 
 ## Answer skeletons
 
-Step marks in square brackets are the usual CBSE split (estimates).
+Step marks in brackets are estimates.
 
 :::skeleton VBT for a complex (3 marks)
 *e.g. $\ce{[Fe(CN)6]^3-}$.*<br>
@@ -108,7 +109,8 @@ Draw the octahedron: **trans** (Cl at 180$^\circ$) — has a plane of symmetry, 
 9. **trans-$\ce{[CoCl2(en)2]+}$ is optically inactive.**<br>→ It has a plane of symmetry; its mirror image is superimposable.
 10. **Tetrahedral complexes show no geometrical isomerism.**<br>→ All four positions are adjacent to each other.
 11. **M–C bond in carbonyls has double-bond character.**<br>→ Synergic bonding: $\sigma$ donation + $\pi$ back-donation into CO $\pi^*$.
-12. **CFT limitation.**<br>→ Treats ligands as point charges, so anionic ligands should split most, yet they lie at the weak end of the series; covalent character ignored.
+12. **$\ce{[Ni(NH3)6]^2+}$ is outer orbital.**<br>→ $3d^8$ cannot empty two 3d orbitals.
+13. **CFT limitation.**<br>→ Treats ligands as point charges, so anionic ligands should split most, yet they lie at the weak end of the series; covalent character ignored.
 
 ## Quick 1-mark facts (MCQ, A–R)
 
@@ -118,17 +120,16 @@ Draw the octahedron: **trans** (Cl at 180$^\circ$) — has a plane of symmetry, 
 - Oxidation state of Co in $\ce{[CoCl2(en)2]+}$: +3 (en is neutral).
 - Shape and hybridisation of $\ce{[Ni(CN)4]^2-}$: square planar, $dsp^2$, diamagnetic.
 - Shape and hybridisation of $\ce{[NiCl4]^2-}$: tetrahedral, $sp^3$, paramagnetic.
-- Shape of $\ce{[Fe(CO)5]}$: trigonal bipyramidal.
 - Magnetic moment of $\ce{[Fe(CN)6]^3-}$: 1.73 BM (one unpaired electron).
 - Magnetic moment of $\ce{[CoF6]^3-}$: 4.90 BM (four unpaired electrons).
 - Magnetic moment of $\ce{[Co(NH3)6]^3+}$: zero; it is diamagnetic.
 - Spectrochemical order of common ligands: $\ce{I-}$ < $\ce{Cl-}$ < $\ce{F-}$ < $\ce{H2O}$ < $\ce{NH3}$ < en < $\ce{CN-}$ < CO.
-- Geometrical isomers of square planar $\ce{[MA2B2]}$: two, cis and trans.
-- Geometrical isomers of octahedral $\ce{[MA3B3]}$: two, fac and mer.
-- Isomers of $\ce{[M(AA)2B2]}$: three; trans, and a cis pair of optical isomers.
+- Geometrical isomers of square planar $\ce{[MA2B2]}$: cis and trans.
+- Geometrical isomers of octahedral $\ce{[MA3B3]}$: fac and mer.
+- Isomers of $\ce{[M(AA)2B2]}$: three; trans, and a cis optical pair.
 - Test for ionisation isomers $\ce{[Co(NH3)5Br]SO4}$ and $\ce{[Co(NH3)5SO4]Br}$: $\ce{BaCl2}$ gives white precipitate with the first.
 - Linkage isomerism needs: an ambidentate ligand.
-- cis-Platin drug: cis-$\ce{[Pt(NH3)2Cl2]}$, anticancer drug.
+- cis-Platin drug: cis-$\ce{[Pt(NH3)2Cl2]}$, anticancer.
 - Wilkinson's catalyst: $\ce{[RhCl(PPh3)3]}$, for hydrogenation of alkenes.
 - Metals in haemoglobin, chlorophyll, vitamin $\ce{B12}$: Fe, Mg, Co.
 - Test for $\ce{Ni^2+}$: red precipitate with dimethylglyoxime (DMG).
@@ -137,7 +138,7 @@ Draw the octahedron: **trans** (Cl at 180$^\circ$) — has a plane of symmetry, 
 ## Mark-losing traps
 
 :::tip Coordination number with chelating ligands
-Counting CN as the number of ligands when en/ox/EDTA are present.
+Counting ligands, not donor atoms.
 :::
 
 :::tip Naming slips
