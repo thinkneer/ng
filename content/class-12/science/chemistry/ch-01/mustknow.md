@@ -6,7 +6,7 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 
 1. ★★★ Find molar mass of solute (or new f.p./b.p.) from $\Delta T_f$ or $\Delta T_b$; often an electrolyte with $i$. [3]
 2. ★★★ State Raoult's law. What are positive and negative deviations? Give one example each and the type of azeotrope. [2–3]
-3. ★★★ What is the van't Hoff factor? Why does ethanoic acid show half its molar mass in benzene? Find $i$ / % dissociation from observed data. [1–3]
+3. ★★★ What is the van't Hoff factor? Why does ethanoic acid show about double its molar mass in benzene? Find $i$ / % dissociation from observed data. [1–3]
 4. ★★ Why is osmotic pressure preferred for molar mass of proteins/polymers? Calculate $\pi$ or $M_2$. [2–3]
 5. ★★ State Henry's law; effect of $T$ on $K_H$ and solubility; two applications. [1–2]
 6. ★★ Isotonic, hypertonic, hypotonic; what happens to blood cells in 0.5% / 1.5% NaCl; reverse osmosis and its use. [1–2]
@@ -25,6 +25,8 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 - **Osmotic pressure:** extra pressure applied on the solution that just stops osmosis.
 - **Reverse osmosis:** pressure greater than $\pi$ pushes pure solvent out of the solution through the membrane.
 - **Isotonic solutions:** solutions with the same osmotic pressure at the same temperature.
+- **Hypertonic solution:** higher osmotic pressure than the cell; the cell shrinks.
+- **Hypotonic solution:** lower osmotic pressure than the cell; the cell swells.
 - **$K_b$ (molal elevation constant):** elevation in boiling point of a 1 molal solution.
 - **$K_f$ (molal depression constant):** depression in freezing point of a 1 molal solution.
 - **Abnormal molar mass:** measured molar mass differs from the expected value because solute associates or dissociates.
