@@ -93,11 +93,22 @@ async function privateGuide(page) {
   const before = await page.evaluate(() => { const v = localStorage.getItem('ng.session'); localStorage.setItem('ng.session', JSON.stringify({ ...JSON.parse(v), db: false, role: 'admin' })); return v; });
   await page.goto(BASE + '#/home');
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', [
-    { id: 'p0', kind: 'page', slug: 'home', section: '', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
+    { id: 'p0', kind: 'page', slug: 'home', section: 'My title', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
     { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
+    { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad' },
+    { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: 'Take an **umbrella**.', status: 'done', created_at: '2026-01-02T00:00:00Z' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
+  say(await page.locator('.gd h1').innerText() === 'My title' && await page.locator('.gd .list__item').count() === 1, 'its own title is missing, or the page of taps is listed');
+  await page.waitForSelector('.gd__next strong');
+  for (const [tap, words] of [['Sun', 'A walk'], ['Wind', 'A walk: far']]) { // the second save changes the same day
+    await page.click(`#gd-day [data-tap="Weather|${tap}"]`); await page.fill('#gd-words', words); await page.click('#gd-day [type=submit]');
+    await page.waitForFunction((w) => document.querySelector('#gd-words')?.value === w && /^Saved/.test(document.querySelector('[data-saved]').textContent), words);
+  }
+  const days = await page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
+  say(JSON.stringify(days) === JSON.stringify([['Weather: Rain\nOld words', 'done'], ['Weather: Sun, Wind\nA walk: far', 'open']]), `the day's note is kept as ${JSON.stringify(days)}`);
+  await page.click('#gd-day [data-date]:nth-child(2)'); say(await page.inputValue('#gd-words') === '' && !await page.locator('#gd-day [data-tap][aria-pressed="true"]').count(), "yesterday shows today's note");
   await page.click('.gd__ask summary'); await page.waitForSelector('.gd__ask .prose strong');
   await page.click('.gd__readers summary'); await page.check('.gd__reader input[value="ravi"]');
   await page.waitForFunction(async () => (await import('./app/store.js')).store.get('guide.readers', []).join() === 'ravi');
@@ -113,7 +124,7 @@ async function privateGuide(page) {
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', true); });
   await page.goto(BASE + '#/home'); await page.waitForSelector('.door--guide');
   await page.click('.door--guide'); await page.waitForSelector('.gd .prose');
-  say(!/question/i.test(await page.locator('.gd').innerText()) && !await page.locator('#gd-ask, .gd__readers, .gd__ask').count(), 'a reader sees more than the pages');
+  say(!/question/i.test(await page.locator('.gd').innerText()) && !await page.locator('#gd-ask, #gd-day, .gd__next, .gd__days, .gd__readers, .gd__ask').count(), 'a reader sees more than the pages');
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.reader', false); });
   await page.evaluate((s) => localStorage.setItem('ng.session', s), before);
 }

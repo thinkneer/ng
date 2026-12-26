@@ -778,6 +778,12 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .gd__h { margin: var(--s-6) 0 var(--s-3); font-size: 1.15rem; }
 .gd__asks { display: grid; gap: var(--s-3); margin-top: var(--s-3); }
 .gd__ask summary { display: grid; gap: var(--s-1); cursor: pointer; list-style: none; } .gd__ask summary::-webkit-details-marker { display: none; }
+/* the next steps and the day's note: a few taps and a line */
+.gd__next, .gd__day, .gd__days { margin-bottom: var(--s-4); } .gd__next .gd__h, .gd__day .gd__h { margin: 0; }
+.gd__next { border-left: 4px solid var(--accent); } .gd__next .prose { margin: var(--s-2) 0; }
+.gd__dayhead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.gd__taps { margin: var(--s-4) 0 0; padding: 0; border: 0; } .gd__taps legend { margin-bottom: var(--s-2); padding: 0; font-size: var(--fs-subhead); color: var(--text-2); }
+.gd__days summary { cursor: pointer; } .gd__past { margin-top: var(--s-4); } .gd__past p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .gd__readers { margin-top: var(--s-6); } .gd__readers summary { cursor: pointer; }
 .gd__reader { display: flex; align-items: center; gap: var(--s-3); min-height: 44px; } .gd__reader input { width: 1.25rem; height: 1.25rem; }
 .gd__q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; }

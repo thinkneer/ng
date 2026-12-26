@@ -40,7 +40,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) try {
     const links = await rpc('articles_for_run', { p_key: key }).catch((e) => { if (/PGRST202/.test(e.message)) return []; throw e; });
     // the private guide's open questions (migration 018, status/private-guide.md): only that they exist, never their words
     const asks = (await rpc('private_notes_for_run', { p_key: key }).catch((e) => { if (/PGRST202/.test(e.message)) return []; throw e; })).filter((n) => n.kind === 'ask' && n.status === 'open');
-    console.log(JSON.stringify([...rows, ...asks.map((a) => ({ id: a.id, kind: 'private', created_at: a.created_at })), ...links.map(({ page, ...a }) => ({ ...a, saved: !!page }))].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
+    console.log(JSON.stringify([...rows, ...asks.map((a) => ({ id: a.id, kind: 'private', ...(/^day:/.test(a.about) ? { day: a.about.slice(4) } : {}), created_at: a.created_at })), ...links.map(({ page, ...a }) => ({ ...a, saved: !!page }))].sort((a, b) => a.created_at.localeCompare(b.created_at)), null, 2));
   } else if (cmd === 'article-text') {
     const p = (await rpc('articles_for_run', { p_key: key })).find((a) => a.id === id)?.page;
     if (!p) throw new Error(`no saved text for ${id}`);
