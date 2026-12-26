@@ -237,38 +237,19 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Phone:** inline maths with several "=" or starting with "=", or inside a bracket, drops to its own line: plain text in **In one breath**. Two fraction chains need two display lines.
 - Core paper set takes the first two drawings: move the others to a last section, *Drawings to have ready*. YouTube oEmbed: three or four at a time.
 
+### Class 12 Chemistry ch-03 to ch-10, detailed pass (condensed 27 Dec 2026)
+- **One question carries a chapter of facts.** Ask it in every section: *what holds the reaction back?* (kinetics), *how many d electrons, how many alone?* (d-block), *what sits opposite this ligand?* (isomers), *pushed out, or leaves first?* (haloalkanes), *which bond breaks, O–H or C–O?* (alcohols), *who attacks the carbon, and what next?* (carbonyls), *where is the lone pair?* (amines), *which units, which link?* (biomolecules).
+- **One colour for one thing** all through a chapter: the lone pair, or the link, is gold in every drawing.
+- **Turn a "give reason" into a sum or a count:** exchange pairs as lines between dots, ΔaH + IE − hydration against hydrogen's, Δ against P. One data set used for rate, tangent, line and k lets each section check the one before.
+- **A plain picture beats a rule:** the anomeric –OH as a hand, free or held, sorts reducing sugars without a list.
+- **Famous problems come from true history** (labelled oxygen, Sandmeyer's surprise, Sanger's overlapping pieces). The real clue is already a fair puzzle, and it also gives a question and a timeline event.
+- **Draw with a small helper** that measures labels and reports overlaps and pins on words. It cannot see a pin lying on a label inside a ring, so still photograph every figure **with** pins. Safe places: between columns, the end of a row, under an edge. Every `ng-figure` needs two pins.
+- **Reuse:** one function per octahedron, ring or orbital box serves notes, cards and model answers. A formula card often says more as a drawing (`ref: notes#…`).
+- **Recipe anchors:** a bare "6.3" also matches intext question 6.3, and side-column headings are not in the text flow. Use the first words of the paragraph; with that, all 29 sections of ch-10 linked. Print the unlinked ones.
+- **`\ce` traps no check catches:** `CH3CO-` prints an ion (`\bond{-}`), "dil." in an arrow needs `\text{…}`, long arrows need stacking with `gathered`.
+- **Look yourself:** `content-check` does not open Sheets and no script reads numbers inside a drawing; compute those too. The reader scrolls inside its own box, so use a very tall window and photograph it in parts (a long chapter passes 70 000 px).
+- **Check old notes against the current book**, not only new ones: 2,4-DNP, 300 atm and TiX₄ were all left from older editions. Where the book's number is odd, quote it for the exam and give the measured one in a side note.
+- **Over 3 600 words:** move comparisons into `ng-compare` / `ng-fill` and long working into Sheets before cutting explanation.
+
 ## Run notes (newest first)
-_Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **26 Dec 2026 · Class 12 Chemistry ch-09:** amines become one story when each section asks *where is the lone pair, and is it free?* Keep one colour for one thing: the pair is gold in every drawing.
-- Draw figures through a small helper that measures its own labels. It reports overlaps, labels outside the box and pins on words before any browser opens.
-- A side-column heading (9.6 (a), 9.10) is not in the book's text flow, so it cannot be a recipe anchor. Use the first words of the paragraph beside it.
-- One real failure told honestly (Sandmeyer wanted something else) makes a better famous problem than a harder sum.
-- **26 Dec 2026 · Class 12 Chemistry ch-08:** aldehydes, ketones and acids are one story when each section asks *who attacks the carbonyl carbon, and what happens next?* In the first two the attacker stays; in acids –OH is pushed out.
-- `\ce{CH3CO-}` prints an ion, not an open bond. Write `\ce{CH3CO\bond{-}}`. And `\ce{->[dil. NaOH]}` prints "dil · NaOH": put the words in `\text{…}`. No check catches either, so look at the page.
-- Every `ng-figure` needs two pins or the build fails: plan both while drawing.
-- A labelled atom (oxygen-18) settles a mechanism better than a paragraph, and gives a sheet, a case question and a timeline event from one true experiment.
-- To see a whole chapter at once, open the reader in a very tall window: it scrolls inside its own box, so a full-page picture shows only the first screen.
-- **26 Dec 2026 · Class 12 Chemistry ch-07:** alcohols, phenols and ethers become one chapter when every reaction answers *which bond breaks, O–H or C–O?* Acidity, esters and Williamson sit on one side, Lucas, dehydration and HI on the other.
-- Check every number inside a drawing by computation too. A Sheets label said 4 in a thousand million where the sum gives 35, and no script reads labels.
-- `content-check` does not open Sheets. Open the page signed in (`/ng/?autologin#…/sheets`) and look: a long inline `\ce{…}` is cut at the edge without any warning.
-- A formula card often says more as a drawing from the notes (`ref: notes#…`): the Lucas tubes, the p$K_a$ ladder, where to cut an ether.
-- **26 Dec 2026 · Class 12 Chemistry ch-06:** a chapter of forty reactions reads as one story when each section asks *is the halogen pushed out, or does it leave first?*
-- A recipe anchor of only "6.3" also matches intext question 6.3, and every section after it then slips: use the heading's words. Print the unlinked sections, since `bookmap.mjs` only gives a count.
-- Long `\ce` arrows overflow a 360 px phone: stack them with `gathered`, arrow at the start of the second line.
-- Pins: 13 of 71 hid a label at first. Safe places are the gap between two columns, the end of a row, and just above an atom's label.
-- **26 Dec 2026 · Class 12 Chemistry ch-05:** isomers stop being a list when the student fixes one ligand and asks only *what sits opposite it?* That one question counts square and octahedral isomers alike.
-- Draw octahedra, en rings and orbital boxes from one small function each. The same drawing then serves the notes, the cards and the model answers, and never disagrees with itself.
-- A table that hides formulas must be two columns on a phone. Put a `<wbr>` inside a long complex name so it can break.
-- Prove a level diagram with numbers: Δ and P for two cobalt complexes decide high or low spin without memorising the ligand.
-- A health problem worked from one ratio (carbon monoxide holds 210 times tighter) shows why the bonding matters better than a side note does.
-- **26 Dec 2026 · Class 12 Chemistry ch-04:** a "list of facts" chapter holds together when every section asks the same thing: *how many d electrons, and how many are alone?*
-- Turn a "give reason" into a sum: ΔaH + IE − hydration for each metal against hydrogen's 878 predicts E° within about 0.3 V for most of the row and shows why copper fails.
-- Count exchange pairs as lines between dots: d⁶ → d⁵ loses none, d⁵ → d⁴ loses four. It explains every ionisation peak at once.
-- Notes over 3600 words: move comparison tables into `ng-compare` / `ng-fill` and long worked steps into Sheets before cutting explanation.
-- Photograph figures **with** pins (collect `.ngf` boxes into one page after `_renderAll()`; the test server's address ends in `/ng/`): 8 of 20 pins hid a label the first time.
-- **26 Dec 2026 · Class 12 Chemistry ch-03:** one question again carried the chapter: *what is holding the reaction back?* (too few molecules, a full surface, one slow step, a high hill, the wrong side).
-- Put a real count behind a fraction: e^(−Ea/RT) became "about 5 in ten billion collisions, 10 after a 10 K rise", drawn as gold dots. It explains the doubling better than two humped curves.
-- One set of data (0.80, 0.40, 0.20, 0.10) used for average rate, tangent, straight line and k lets each section check the one before.
-- Kitchen and garden numbers make good Arrhenius sheets: dal in Leh (88 °C) against a pressure cooker, and Dolbear's crickets (Ea about 48 kJ/mol).
-- Old figures with 9 px labels hide them under pins: redraw at font 13 on a 344-wide box with pins beside the parts.
-- A figure written by one small Python file (axes, arrows, curves from the formula) can be reused as the sketch in a model answer.
+_Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._

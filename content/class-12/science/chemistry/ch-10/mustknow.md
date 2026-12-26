@@ -30,6 +30,8 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 - **Vitamins in diet:** organic compounds needed in small amounts in the diet for specific biological functions.
 - **Nucleotide unit:** pentose sugar + nitrogenous base + phosphate.
 - **Nucleoside unit:** pentose sugar + nitrogenous base only.
+- **Phosphodiester linkage:** joins C5′ of one sugar to C3′ of the next nucleotide.
+- **Test for a reducing disaccharide:** a free –OH on an anomeric carbon, so the ring can open.
 - **Hormones in the body:** chemical messengers produced by endocrine glands and carried in the blood.
 
 ## Key formulas
@@ -124,6 +126,9 @@ Primary: amino acid sequence · Secondary: α-helix (intramolecular H-bonds) or 
 - Hormones controlling blood glucose: insulin lowers it, glucagon raises it.
 - Hormone containing iodine: thyroxine; its deficiency causes hypothyroidism.
 - Chemical nature of hormones: steroids, polypeptides (insulin), amino acid derivatives (adrenaline, thyroxine).
+- Where the water of a boiled egg goes: trapped in the net of denatured protein.
+- Ten essential amino acids: PVT TIM HALL (Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys).
+- Three types of RNA: m-RNA message, r-RNA ribosome, t-RNA brings amino acids.
 - Everyday examples of denaturation: boiling an egg, curdling of milk.
 - Humans cannot digest cellulose because: we lack the enzyme that breaks the β-glycosidic linkage.
 

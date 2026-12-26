@@ -35,15 +35,10 @@
   },
   {
     "id": "glucose-evidence",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Open-chain glucose",
-    "tex": "\\ce{CHO-(CHOH)4-CH2OH}",
-    "legend": [
-      "\\ce{HI} = n-hexane: straight chain",
-      "\\ce{Br2} = water gives gluconic acid: –CHO",
-      "\\ce{Ac2O} = pentaacetate: five –OH"
-    ],
-    "back": "Nitric acid gives saccharic acid (primary –CH₂OH); oxime and cyanohydrin show the carbonyl.",
+    "svg": "ref: notes#evidence-map",
+    "back": "HI: six C in a row. Oxime, cyanohydrin: C=O. Br₂ water: –CHO. Acetylation: five –OH. HNO₃: primary –CH₂OH.",
     "stars": 3,
     "tags": [
       "structure",
@@ -52,9 +47,9 @@
   },
   {
     "id": "why-cyclic",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Why glucose must be cyclic",
-    "tex": "\\begin{gathered}\\text{no Schiff test}\\\\ \\text{no }\\ce{NaHSO3}\\text{ adduct}\\\\ \\alpha\\text{ and }\\beta\\text{ forms}\\end{gathered}",
+    "svg": "ref: notes#sugar-in-water",
     "back": "Explained by a ring: the C5–OH adds to C1 to form a hemiacetal. The pentaacetate also does not react with hydroxylamine: no free –CHO.",
     "stars": 2,
     "tags": [
@@ -65,7 +60,7 @@
     "id": "disaccharides",
     "kind": "compare",
     "title": "Sucrose, maltose, lactose",
-    "tex": "\\begin{gathered}\\text{sucrose: non-reducing}\\\\ \\text{maltose, lactose: reducing}\\end{gathered}",
+    "svg": "ref: notes#hands-held",
     "back": "Sucrose: glucose C1–fructose C2. Maltose: 2 α-glucose C1–C4. Lactose: galactose + glucose C1–C4. Sucrose hydrolysis gives invert sugar.",
     "stars": 3,
     "tags": [
@@ -76,8 +71,8 @@
     "id": "starch-vs-cellulose",
     "kind": "compare",
     "title": "Starch vs cellulose",
-    "tex": "\\alpha\\text{-glucose}\\ \\text{vs}\\ \\beta\\text{-glucose}",
-    "back": "Starch = amylose (unbranched) + amylopectin (branched); cellulose = straight β-chains; glycogen = more branched animal starch.",
+    "svg": "ref: notes#one-link-flipped",
+    "back": "Starch: α links, the chain curls, we digest it. Cellulose: β links, straight chains, fibres, no enzyme for it.",
     "stars": 2,
     "tags": [
       "compare"
@@ -85,12 +80,9 @@
   },
   {
     "id": "zwitterion",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Zwitterion",
-    "tex": "\\ce{H3N+-CHR-COO-}",
-    "legend": [
-      "R = side chain"
-    ],
+    "svg": "ref: notes#zwitterion-forms",
     "back": "Makes amino acids salt-like, high-melting and amphoteric. All except glycine are optically active.",
     "stars": 2,
     "tags": [
@@ -99,13 +91,10 @@
   },
   {
     "id": "peptide-bond",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Peptide bond",
-    "tex": "\\ce{-CO-NH-}",
-    "legend": [
-      "\\ce{H2O} = lost when –COOH meets –NH₂"
-    ],
-    "back": "Primary structure = sequence of amino acids joined by peptide bonds.",
+    "svg": "ref: notes#peptide-forms",
+    "back": "–COOH + –NH₂ lose water and give –CO–NH–. A chain of n units has n − 1 peptide bonds.",
     "stars": 2,
     "tags": [
       "definition"
@@ -115,8 +104,8 @@
     "id": "denaturation",
     "kind": "process",
     "title": "Denaturation",
-    "tex": "\\begin{gathered}2^\\circ,\\ 3^\\circ\\ \\text{structure lost}\\\\ 1^\\circ\\ \\text{structure kept}\\end{gathered}",
-    "back": "Heat or pH breaks H-bonds; activity is lost. Examples: boiled egg, curdled milk.",
+    "svg": "ref: notes#egg-water",
+    "back": "Heat or pH breaks H-bonds; 2° and 3° structure and activity are lost, 1° stays. The water is trapped in the net.",
     "stars": 3,
     "tags": [
       "concept"
@@ -140,8 +129,8 @@
     "id": "dna-vs-rna",
     "kind": "compare",
     "title": "DNA vs RNA",
-    "tex": "\\begin{gathered}\\text{DNA: deoxyribose, T, double}\\\\ \\text{RNA: ribose, U, single}\\end{gathered}",
-    "back": "DNA stores information; RNA (m, r, t) carries out protein synthesis.",
+    "svg": "ref: notes#two-sugars",
+    "back": "DNA: 2-deoxyribose, thymine, double helix. RNA: ribose, uracil, single strand (m, r, t).",
     "stars": 3,
     "tags": [
       "compare",
@@ -152,7 +141,7 @@
     "id": "adek-deck",
     "kind": "mnemonic",
     "title": "ADEK = a deck",
-    "tex": "\\begin{gathered}\\text{A, D, E, K:}\\\\ \\text{fat-soluble}\\end{gathered}",
+    "svg": "ref: notes#vitamin-tanks",
     "back": "Stored in fat (a deck kept in the drawer); B and C are water-soluble and excreted.",
     "tags": [
       "mnemonic"
@@ -162,8 +151,8 @@
     "id": "nucleoside-nucleotide",
     "kind": "compare",
     "title": "Nucleoside vs nucleotide",
-    "tex": "\\begin{gathered}\\text{nucleoside: sugar + base}\\\\ \\text{nucleotide: + phosphate}\\end{gathered}",
-    "back": "Nucleotides join by phosphodiester links between C5′ and C3′ of the sugars to make nucleic acids.",
+    "svg": "ref: notes#nucleotide-parts",
+    "back": "Nucleoside = sugar + base (C1′). Add phosphate at C5′: nucleotide. Phosphodiester links join C5′ to C3′.",
     "stars": 2,
     "tags": [
       "definition"
@@ -171,9 +160,9 @@
   },
   {
     "id": "blood-glucose-hormones",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Hormones and blood glucose",
-    "tex": "\\begin{gathered}\\text{insulin}:\\ \\text{glucose}\\downarrow\\\\ \\text{glucagon}:\\ \\text{glucose}\\uparrow\\end{gathered}",
+    "svg": "ref: notes#glucose-balance",
     "back": "Both from the pancreas. Thyroxine contains iodine; its shortage causes hypothyroidism and goitre.",
     "stars": 2,
     "tags": [
