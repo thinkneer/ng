@@ -147,6 +147,8 @@ Overall: $\begin{gathered}\ce{Pb + PbO2 + 2H2SO4}\\ \ce{-> 2PbSO4 + 2H2O}\end{ga
 - Electrolyte in the $\ce{H2}$–$\ce{O2}$ fuel cell: concentrated aqueous NaOH.
 - Formula of rust: $\ce{Fe2O3.xH2O}$.
 - Sacrificial metals used to protect iron: Zn and Mg.
+- Hydrogen electrode in a solution of known pH: $E=-0.059\times$ pH.
+- Daniell cell opposed by more than 1.10 V: copper dissolves, zinc is deposited.
 
 ## Mark-losing traps
 

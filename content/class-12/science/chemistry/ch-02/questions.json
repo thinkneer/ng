@@ -14,6 +14,7 @@
       "7 F"
     ],
     "answer": "C",
+    "hint": "Find the change in oxidation number of manganese.",
     "model_answer": "**(c) 5 F.** Mn goes from +7 to +2: $\\begin{gathered}\\ce{MnO4- + 8H+ + 5e-}\\\\ \\ce{-> Mn^2+ + 4H2O}\\end{gathered}$.",
     "source_note": "Expert Q&A Sheet 1 (Physical), Q3"
   },
@@ -32,6 +33,7 @@
       "both decrease"
     ],
     "answer": "B",
+    "hint": "One counts ions per cubic centimetre, the other follows one whole mole.",
     "model_answer": "**(b).** Fewer ions per unit volume, so $\\kappa$ falls; ions from one mole are freer (or more of them, for weak electrolytes), so $\\Lambda_m$ rises.",
     "source_note": "Expert Q&A Sheet 1 (Physical), Q5"
   },
@@ -226,6 +228,7 @@
       "$\\Omega$ cm"
     ],
     "answer": "B",
+    "hint": "It is a length divided by an area.",
     "model_answer": "**(b) cm$^{-1}$.** $G^*=l/A$, a length divided by an area.",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -244,6 +247,7 @@
       "stop the cell reaction when the cell is not in use"
     ],
     "answer": "B",
+    "hint": "Think what would build up in each beaker without it.",
     "model_answer": "**(b).** Its ions move into the two half-cells to balance the charge that builds up; electrons travel only through the wire.",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -262,6 +266,7 @@
       "A is false, but R is true."
     ],
     "answer": "A",
+    "hint": "Ask what happens to the number of ions from one mole.",
     "model_answer": "**(a).** More molecules ionise as the solution is diluted, so one mole of the acid supplies many more ions.",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -280,6 +285,7 @@
       "A is false, but R is true."
     ],
     "answer": "C",
+    "hint": "Compare the two reduction potentials: which metal is lower?",
     "model_answer": "**(c).** A is true: zinc displaces copper, $\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$. R is false: $E^\\circ$ of $\\ce{Zn^2+/Zn}$ ($-0.76$ V) is *lower* than that of $\\ce{Cu^2+/Cu}$ (+0.34 V).",
     "source_note": "Added Nov 2026 (objective top-up for live quiz)"
   },
@@ -542,6 +548,7 @@
       "−21.2 kJ mol$^{-1}$"
     ],
     "answer": "B",
+    "hint": "Use ΔG° = −nFE° and change joules to kilojoules.",
     "model_answer": "**(B) −212 kJ mol$^{-1}$.** $\\Delta_rG^\\circ=-nFE^\\circ_\\text{cell}=-2\\times96500\\times1.10=-2.12\\times10^{5}$ J mol$^{-1}$. A positive $E^\\circ$ always gives a negative $\\Delta_rG^\\circ$. The −106 option uses n = 1.",
     "source_note": "Weekly refresh 2026-11-15 (own wording)"
   },
@@ -560,6 +567,7 @@
       "48250 C"
     ],
     "answer": "C",
+    "hint": "One mole of Al³⁺ needs how many moles of electrons?",
     "model_answer": "**(C) 289500 C.** $\\ce{Al^3+ + 3e- -> Al}$: one mole of Al needs 3 mol of electrons, so the charge is $3\\times96500=2.895\\times10^5$ C.",
     "source_note": "Weekly refresh 2026-11-22 (own wording)"
   },
@@ -734,5 +742,377 @@
       }
     ],
     "topic": "Products of electrolysis"
+  },
+  {
+    "id": "chem-02-n01",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Galvanic and electrolytic cells",
+    "stem": "An outside voltage of 1.5 V is applied to a Daniell cell ($E^\\circ=1.10$ V) so that it opposes the cell. What happens?",
+    "options": [
+      "Zinc dissolves faster than before",
+      "No current flows",
+      "Copper dissolves and zinc is deposited",
+      "Zinc and copper both dissolve"
+    ],
+    "answer": "C",
+    "hint": "Which is larger, the push of the cell or the push of the source?",
+    "model_answer": "**(c).** The source pushes harder than the cell, so the reaction runs backwards: copper dissolves and zinc is deposited. The cell now works as an electrolytic cell."
+  },
+  {
+    "id": "chem-02-n02",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Nernst equation, one electrode",
+    "stem": "The potential of a hydrogen electrode ($\\ce{H2}$ at 1 bar) dipping in a solution of pH 4 at 298 K is",
+    "options": [
+      "0.00 V",
+      "−0.236 V",
+      "+0.236 V",
+      "−0.590 V"
+    ],
+    "answer": "B",
+    "hint": "For this electrode E = −0.059 × pH.",
+    "model_answer": "**(b) −0.236 V.** $E=0-0.059\\log\\dfrac{1}{[\\ce{H+}]}=-0.059\\times4=-0.236$ V. Fewer $\\ce{H+}$ ions than 1 M means a weaker pull on electrons, so the value is negative."
+  },
+  {
+    "id": "chem-02-n03",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Kohlrausch's law",
+    "stem": "Given $\\lambda^\\circ$ in S cm$^2$ mol$^{-1}$: $\\ce{K+}$ 73.5 and $\\ce{SO4^2-}$ 160.0. The value of $\\Lambda_m^\\circ$ for $\\ce{K2SO4}$ is",
+    "options": [
+      "233.5",
+      "393.5",
+      "307.0",
+      "467.0"
+    ],
+    "answer": "C",
+    "hint": "How many potassium ions does one formula unit give?",
+    "model_answer": "**(c) 307.0.** $\\Lambda_m^\\circ=2\\lambda^\\circ(\\ce{K+})+\\lambda^\\circ(\\ce{SO4^2-})=147.0+160.0=307.0$ S cm$^2$ mol$^{-1}$. 233.5 is what you get if you forget the 2."
+  },
+  {
+    "id": "chem-02-n04",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Intensive and extensive quantities",
+    "stem": "**Assertion (A):** When every coefficient in a cell reaction is doubled, $\\Delta_rG^\\circ$ doubles but $E^\\circ_\\text{cell}$ does not change.<br>**Reason (R):** $E^\\circ_\\text{cell}$ is an intensive property, while $\\Delta_rG^\\circ$ is extensive.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What happens to n in ΔG° = −nFE°?",
+    "model_answer": "**(a).** Doubling the equation doubles $n$, so $\\Delta_rG^\\circ=-nFE^\\circ_\\text{cell}$ doubles. The voltage does not depend on the amount, and R says exactly why."
+  },
+  {
+    "id": "chem-02-n05",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Feasibility from E°",
+    "stem": "Predict, with a calculation for each, whether $\\ce{Fe^3+}$ ions can oxidise (i) $\\ce{I-}$ and (ii) $\\ce{Br-}$ under standard conditions.<br>($E^\\circ$: $\\ce{Fe^3+/Fe^2+}$ 0.77 V, $\\ce{I2/I-}$ 0.54 V, $\\ce{Br2/Br-}$ 1.09 V)",
+    "hint": "In both cases iron(III) gains electrons, so it is the cathode.",
+    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\n$\\ce{Fe^3+}$ would be <u>reduced</u>, so it is the cathode in both.\n\n**(i) With iodide:**\n\n$$E^\\circ_\\text{cell}=0.77-0.54=+0.23\\text{ V}$$\n\nThe value is <u>positive</u>, so <mark>the reaction takes place</mark>: $\\ce{2Fe^3+ + 2I- -> 2Fe^2+ + I2}$.\n\n**(ii) With bromide:**\n\n$$E^\\circ_\\text{cell}=0.77-1.09=-0.32\\text{ V}$$\n\nThe value is <u>negative</u>, so <mark>the reaction does not take place</mark>.\n\n:::tip Your answer must contain\n- $E^\\circ_\\text{cell}$ worked out for each pair\n- positive means feasible, negative means not feasible\n:::\n\n**Marks are lost for:** a yes or no with no calculation; subtracting the wrong way round.",
+    "scheme": [
+      {
+        "step": "Iodide: +0.23 V, feasible",
+        "marks": 1
+      },
+      {
+        "step": "Bromide: −0.32 V, not feasible",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n06",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Standard hydrogen electrode",
+    "stem": "How would you determine the standard electrode potential of the system $\\ce{Mg^2+ | Mg}$? Write the cell and say what the reading means.",
+    "hint": "Only a difference can be measured, so choose the reference first.",
+    "model_answer": "*How much to write: the cell and 3 lines · 3 minutes*\n\nCouple the magnesium half-cell with a <u>standard hydrogen electrode</u>, whose potential is taken as zero:\n\n$$\\begin{gathered}\\ce{Pt(s) | H2(g, 1 bar) | H+(1 M)}\\\\ \\ce{|| Mg^2+(1 M) | Mg(s)}\\end{gathered}$$\n\nMeasure the emf at 298 K with no current flowing.\n\n$$\\begin{aligned}E^\\circ_\\text{cell}&=E^\\circ_{\\ce{Mg^2+/Mg}}-0\\\\ &=E^\\circ_{\\ce{Mg^2+/Mg}}\\end{aligned}$$\n\nSo <mark>the reading is the standard electrode potential itself</mark>. It is −2.36 V; the minus sign shows that magnesium loses electrons more easily than hydrogen does.\n\n:::tip Your answer must contain\n- the SHE as reference, taken as 0 V\n- unit concentrations and 1 bar\n- the cell with SHE on the left\n:::\n\n**Marks are lost for:** leaving out the conditions (1 M, 1 bar, 298 K).",
+    "scheme": [
+      {
+        "step": "Cell with SHE and the standard conditions",
+        "marks": 1
+      },
+      {
+        "step": "emf of the cell equals E° of Mg²⁺/Mg",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n07",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Recharging the lead storage battery",
+    "stem": "Write the reactions at the two plates and the overall reaction when a lead storage battery is being recharged. Name the substance that is used up on both plates.",
+    "hint": "Write the discharge reactions and turn the arrows round.",
+    "model_answer": "*How much to write: 3 equations and 1 line · 4 minutes*\n\nOn recharging, current is passed in the <u>opposite direction</u> and each reaction is reversed.\n\n**At the lead plate** (reduction):\n\n$$\\begin{gathered}\\ce{PbSO4 + 2e-}\\\\ \\ce{-> Pb + SO4^2-}\\end{gathered}$$\n\n**At the lead dioxide plate** (oxidation):\n\n$$\\begin{gathered}\\ce{PbSO4 + 2H2O}\\\\ \\ce{-> PbO2 + SO4^2-}\\\\ \\ce{+ 4H+ + 2e-}\\end{gathered}$$\n\n**Overall:**\n\n$$\\begin{gathered}\\ce{2PbSO4 + 2H2O}\\\\ \\ce{-> Pb + PbO2 + 2H2SO4}\\end{gathered}$$\n\n<mark>Lead sulphate</mark> is used up on both plates.\n\n:::tip Your answer must contain\n- both half-reactions, balanced\n- the overall reaction\n- lead sulphate named\n:::\n\n**Marks are lost for:** writing the discharge reactions instead.",
+    "scheme": [
+      {
+        "step": "Both plate reactions",
+        "marks": 1
+      },
+      {
+        "step": "Overall reaction and PbSO₄ named",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n08",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Faraday's second law",
+    "stem": "Three cells containing $\\ce{AgNO3}$, $\\ce{CuSO4}$ and $\\ce{ZnSO4}$ solutions are connected in series. A steady current of 1.93 A is passed until 2.16 g of silver is deposited. Find (a) how long the current flowed and (b) the masses of copper and zinc deposited.<br>(Ag = 108, Cu = 63.5, Zn = 65.4 g mol$^{-1}$; $F$ = 96500 C mol$^{-1}$)",
+    "hint": "In series the same charge passes through every cell. Turn the silver into moles of electrons first.",
+    "model_answer": "*How much to write: 8–9 lines · 6 minutes*\n\n**Given:** $m_{\\ce{Ag}}=2.16$ g, $I=1.93$ A<br>\n**To find:** $t$, $m_{\\ce{Cu}}$, $m_{\\ce{Zn}}$\n\n**Moles of electrons** (one for each $\\ce{Ag+}$):\n\n$$\\frac{2.16}{108}=0.020\\text{ mol}$$\n\n**(a) Time**\n\n$$Q=0.020\\times96500=1930\\text{ C}$$\n\n$$t=\\frac{Q}{I}=\\frac{1930}{1.93}$$\n\n$$\\boxed{t=1000\\text{ s}}$$\n\n**(b) Masses.** The cells are in series, so <mark>the same 0.020 mol of electrons</mark> passes through each. $\\ce{Cu^2+}$ and $\\ce{Zn^2+}$ need <u>two</u> electrons, so 0.010 mol of each metal is deposited.\n\n$$\\boxed{m_{\\ce{Cu}}=0.010\\times63.5=0.635\\text{ g}}$$\n\n$$\\boxed{m_{\\ce{Zn}}=0.010\\times65.4=0.654\\text{ g}}$$\n\n:::tip Your answer must contain\n- charge from the mass of silver\n- the words <u>same charge in series</u>\n- two electrons for each Cu²⁺ and Zn²⁺\n:::\n\n**Marks are lost for:** using one electron for copper or zinc; time without a unit.",
+    "scheme": [
+      {
+        "step": "Moles of electrons and charge, 1930 C",
+        "marks": 1
+      },
+      {
+        "step": "Time = 1000 s",
+        "marks": 0.5
+      },
+      {
+        "step": "Same charge in series; 2 electrons per ion",
+        "marks": 0.5
+      },
+      {
+        "step": "Cu 0.635 g and Zn 0.654 g",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n09",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Conductivity of a column of solution",
+    "stem": "A tube of 0.10 mol L$^{-1}$ $\\ce{NaOH}$ solution is 40 cm long and has a diameter of 1.0 cm. Its electrical resistance is $2.30\\times10^{3}\\ \\Omega$. Calculate its resistivity, conductivity and molar conductivity.",
+    "hint": "Find the area of cross-section from the diameter, then use R = ρl/A.",
+    "model_answer": "*How much to write: 8–9 lines · 6 minutes*\n\n**Given:** $l=40$ cm, radius $=0.50$ cm, $R=2300\\ \\Omega$, $c=0.10$ M\n\n**Area:**\n\n$$A=\\pi r^2=3.14\\times(0.50)^2=0.785\\text{ cm}^2$$\n\n**Resistivity:**\n\n$$\\rho=\\frac{RA}{l}=\\frac{2300\\times0.785}{40}$$\n\n$$\\boxed{\\rho=45.1\\ \\Omega\\text{ cm}}$$\n\n**Conductivity:**\n\n$$\\kappa=\\frac1\\rho=\\frac{1}{45.1}$$\n\n$$\\boxed{\\kappa=0.0222\\text{ S cm}^{-1}}$$\n\n**Molar conductivity:**\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{M}=\\frac{1000\\times0.0222}{0.10}$$\n\n$$\\boxed{\\Lambda_m=222\\text{ S cm}^2\\text{ mol}^{-1}}$$\n\n:::tip Your answer must contain\n- area from the <u>radius</u>, not the diameter\n- three answers with three different units\n:::\n\n**Marks are lost for:** using 1.0 cm as the radius; writing S cm⁻¹ for molar conductivity.",
+    "scheme": [
+      {
+        "step": "Area and ρ = 45.1 Ω cm",
+        "marks": 1
+      },
+      {
+        "step": "κ = 0.0222 S cm⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "Λm = 222 S cm² mol⁻¹",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n10",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Products of electrolysis",
+    "stem": "Predict the products at the cathode and the anode when each is electrolysed. Give one reason for each anode product.<br>(i) Aqueous $\\ce{AgNO3}$ with silver electrodes<br>(ii) Aqueous $\\ce{AgNO3}$ with platinum electrodes<br>(iii) Dilute $\\ce{H2SO4}$ with platinum electrodes",
+    "hint": "First ask whether the anode itself can dissolve.",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\n**(i) Silver electrodes**<br>\nCathode: <mark>Ag</mark>, $\\ce{Ag+ + e- -> Ag}$<br>\nAnode: <mark>silver dissolves</mark>, $\\ce{Ag -> Ag+ + e-}$. The electrode is <u>reactive</u>, and silver is oxidised more easily than water.\n\n**(ii) Platinum electrodes**<br>\nCathode: <mark>Ag</mark><br>\nAnode: <mark>$\\ce{O2}$</mark>. Platinum is <u>inert</u> and nitrate is not oxidised, so water is:\n\n$$\\ce{2H2O -> O2 + 4H+ + 4e-}$$\n\n**(iii) Dilute sulphuric acid**<br>\nCathode: <mark>$\\ce{H2}$</mark>, $\\ce{2H+ + 2e- -> H2}$<br>\nAnode: <mark>$\\ce{O2}$</mark>, from water, which is oxidised more easily than $\\ce{SO4^2-}$ in dilute acid.\n\n:::tip Your answer must contain\n- both products in each case\n- reactive or inert electrode mentioned\n:::\n\n**Marks are lost for:** giving $\\ce{NO2}$ or $\\ce{SO2}$ at the anode; forgetting that a silver anode dissolves.",
+    "scheme": [
+      {
+        "step": "(i) Ag at the cathode; the silver anode dissolves",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Ag and O₂",
+        "marks": 1
+      },
+      {
+        "step": "(iii) H₂ and O₂",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n11",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "E°, ΔG° and K",
+    "stem": "For the cell reaction $\\begin{gathered}\\ce{2Al(s) + 3Fe^2+(aq)}\\\\ \\ce{-> 2Al^3+(aq) + 3Fe(s)}\\end{gathered}$ calculate at 298 K (a) $E^\\circ_\\text{cell}$, (b) $\\Delta_rG^\\circ$ and (c) $\\log K_c$.<br>($E^\\circ_{\\ce{Al^3+/Al}}=-1.66$ V, $E^\\circ_{\\ce{Fe^2+/Fe}}=-0.44$ V, $F$ = 96500 C mol$^{-1}$)",
+    "hint": "Count the electrons in the balanced equation: two Al atoms lose three each.",
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Electrons:** $\\ce{2Al -> 2Al^3+ + 6e-}$, so <mark>$n=6$</mark>\n\n**(a)** Aluminium is oxidised (anode); iron is deposited (cathode).\n\n$$E^\\circ_\\text{cell}=-0.44-(-1.66)$$\n\n$$\\boxed{E^\\circ_\\text{cell}=1.22\\text{ V}}$$\n\n**(b)**\n\n$$\\begin{aligned}\\Delta_rG^\\circ&=-nFE^\\circ_\\text{cell}\\\\ &=-6\\times96500\\times1.22\\\\ &=-706380\\text{ J mol}^{-1}\\end{aligned}$$\n\n$$\\boxed{\\Delta_rG^\\circ=-706.4\\text{ kJ mol}^{-1}}$$\n\n**(c)**\n\n$$\\log K_c=\\frac{nE^\\circ_\\text{cell}}{0.059}=\\frac{6\\times1.22}{0.059}$$\n\n$$\\boxed{\\log K_c=124.1}$$\n\nThe reaction goes <u>practically to completion</u>.\n\n:::tip Your answer must contain\n- $n=6$ from the balanced equation\n- kJ mol⁻¹ with a minus sign\n:::\n\n**Marks are lost for:** taking $n$ as 2 or 3; multiplying $E^\\circ$ by the coefficients.",
+    "scheme": [
+      {
+        "step": "E°cell = 1.22 V",
+        "marks": 1
+      },
+      {
+        "step": "n = 6 and ΔG° = −706.4 kJ mol⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "log Kc = 124.1",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n12",
+    "chapter": "ch-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Conductivity as a water test",
+    "stem": "*Water used in a dialysis machine must be almost free of dissolved salts, because it meets the patient's blood through a thin membrane. A probe in the pipe measures its conductivity all day. Pure water at 298 K reads about $5.5\\times10^{-8}$ S cm$^{-1}$; tap water reads several thousand times more. One morning a technician tests a sample of slightly salty water and the probe reads $1.264\\times10^{-4}$ S cm$^{-1}$.*",
+    "hint": "For very dilute NaCl, take Λm as equal to Λm°.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Why does pure water have such a low conductivity compared with tap water?",
+        "marks": 1,
+        "model_answer": "Pure water has very few ions (10⁻⁷ mol L⁻¹ of H⁺ and OH⁻); tap water has dissolved salts.",
+        "scheme": [
+          {
+            "step": "Very few ions in pure water",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Why is alternating current used in the probe?",
+        "marks": 1,
+        "model_answer": "Direct current would electrolyse the solution and change its composition.",
+        "scheme": [
+          {
+            "step": "DC would cause electrolysis and change the composition",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Taking the salt to be NaCl ($\\Lambda_m^\\circ=126.4$ S cm$^2$ mol$^{-1}$, $M=58.5$ g mol$^{-1}$), find its concentration in mol L$^{-1}$ and in mg per litre. **OR** The cell constant of the probe is 0.50 cm$^{-1}$. What resistance did it measure in the salty sample?",
+        "marks": 2,
+        "model_answer": "$M=\\dfrac{1000\\times1.264\\times10^{-4}}{126.4}=1.0\\times10^{-3}$ mol L$^{-1}$, which is 58.5 mg L$^{-1}$. **OR** $R=\\dfrac{0.50}{1.264\\times10^{-4}}=3.96\\times10^{3}\\ \\Omega$.",
+        "scheme": [
+          {
+            "step": "Correct formula and substitution",
+            "marks": 1
+          },
+          {
+            "step": "1.0 × 10⁻³ M, 58.5 mg per litre (or: 3.96 × 10³ Ω)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one or two lines each for (i) and (ii); full working for (iii) · 7 minutes*\n\n**(i)** Pure water has <mark>very few ions</mark>: only $10^{-7}$ mol L⁻¹ each of $\\ce{H+}$ and $\\ce{OH-}$. Tap water carries <u>dissolved salts</u>, whose ions carry the current.\n\n**(ii)** Direct current would <mark>electrolyse the solution</mark> and change its composition near the plates. With <u>alternating current</u> this does not build up.\n\n**(iii)** The solution is very dilute, so $\\Lambda_m\\approx\\Lambda_m^\\circ=126.4$ S cm² mol⁻¹.\n\n$$\\Lambda_m=\\frac{1000\\,\\kappa}{M}\\ \\Rightarrow\\ M=\\frac{1000\\,\\kappa}{\\Lambda_m}$$\n\n$$M=\\frac{1000\\times1.264\\times10^{-4}}{126.4}$$\n\n$$\\boxed{M=1.0\\times10^{-3}\\text{ mol L}^{-1}}$$\n\nIn mass: $1.0\\times10^{-3}\\times58.5=0.0585$ g, or <u>58.5 mg of salt in each litre</u>.\n\n**OR** \n\n$$R=\\frac{G^*}{\\kappa}=\\frac{0.50}{1.264\\times10^{-4}}$$\n\n$$\\boxed{R=3.96\\times10^{3}\\ \\Omega}$$\n\n:::tip Your answer must contain\n- few ions in pure water\n- electrolysis as the reason for AC\n- the 1000 in the formula and the unit of the answer\n:::\n\n**Marks are lost for:** leaving out the 1000; saying that pure water has no ions at all."
+  },
+  {
+    "id": "chem-02-n13",
+    "chapter": "ch-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Unknown concentration, ΔG° and K",
+    "stem": "The cell $\\begin{gathered}\\ce{Cu(s) | Cu^2+(0.10 M)}\\\\ \\ce{|| Ag+(x M) | Ag(s)}\\end{gathered}$ has an emf of 0.401 V at 298 K. ($E^\\circ_{\\ce{Cu^2+/Cu}}=0.34$ V, $E^\\circ_{\\ce{Ag+/Ag}}=0.80$ V, $F$ = 96500 C mol$^{-1}$)<br>(a) Write the electrode reactions and the cell reaction. [1]<br>(b) Find $x$. [2]<br>(c) Calculate $\\Delta_rG^\\circ$ and $\\log K_c$. [1]<br>(d) The $\\ce{Ag+}$ solution is now diluted. Does the emf rise or fall? Why? [1]",
+    "hint": "In (b) find log Q first. Remember that the silver concentration is squared.",
+    "model_answer": "*How much to write: about one page · 10 minutes*\n\n**(a)** Anode: $\\ce{Cu -> Cu^2+ + 2e-}$<br>\nCathode: $\\ce{2Ag+ + 2e- -> 2Ag}$<br>\nCell reaction: $\\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$, so <mark>$n=2$</mark>\n\n**(b)**\n\n$$E^\\circ_\\text{cell}=0.80-0.34=0.46\\text{ V}$$\n\n$$E_\\text{cell}=E^\\circ_\\text{cell}-\\frac{0.059}{2}\\log\\frac{[\\ce{Cu^2+}]}{[\\ce{Ag+}]^2}$$\n\n$$0.401=0.46-0.0295\\log\\frac{0.10}{x^2}$$\n\n$$\\log\\frac{0.10}{x^2}=\\frac{0.059}{0.0295}=2$$\n\n$$\\frac{0.10}{x^2}=100\\ \\Rightarrow\\ x^2=1.0\\times10^{-3}$$\n\n$$\\boxed{x=0.032\\text{ mol L}^{-1}}$$\n\n**(c)**\n\n$$\\begin{aligned}\\Delta_rG^\\circ&=-2\\times96500\\times0.46\\\\ &=-88780\\text{ J mol}^{-1}\\end{aligned}$$\n\n$$\\boxed{\\Delta_rG^\\circ=-88.8\\text{ kJ mol}^{-1}}$$\n\n$$\\boxed{\\log K_c=\\frac{2\\times0.46}{0.059}=15.6}$$\n\n**(d)** The emf <mark>falls</mark>. $\\ce{Ag+}$ is a <u>reactant</u>. Less of it makes $Q$ larger, so $\\dfrac{0.059}{2}\\log Q$ grows and is subtracted from $E^\\circ$.\n\n:::tip Your answer must contain\n- $n=2$ and $[\\ce{Ag+}]^2$ in $Q$\n- the value of $\\log Q$ before the last step\n- a reason through $Q$ in part (d)\n:::\n\n**Marks are lost for:** not squaring $[\\ce{Ag+}]$; forgetting the square root at the end; using $E$ in place of $E^\\circ$ in (c).",
+    "scheme": [
+      {
+        "step": "Electrode reactions and cell reaction",
+        "marks": 1
+      },
+      {
+        "step": "Nernst equation with correct Q and E° = 0.46 V",
+        "marks": 1
+      },
+      {
+        "step": "x = 0.032 M",
+        "marks": 1
+      },
+      {
+        "step": "ΔG° = −88.8 kJ mol⁻¹ and log K = 15.6",
+        "marks": 1
+      },
+      {
+        "step": "Emf falls, with the reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-02-n14",
+    "chapter": "ch-02",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Corrosion as a cell",
+    "stem": "(a) Explain rusting of iron as an electrochemical process, with a labelled sketch and the reactions at the two spots. Find $E^\\circ_\\text{cell}$. ($E^\\circ$: $\\ce{Fe^2+/Fe}$ −0.44 V; $\\ce{O2, H+/H2O}$ 1.23 V) [3]<br>(b) A zinc-coated bucket and a tin-coated can are both scratched down to the iron. Which rusts, and why? ($E^\\circ$: $\\ce{Zn^2+/Zn}$ −0.76 V; $\\ce{Sn^2+/Sn}$ −0.14 V) [2]",
+    "hint": "In (b) ask which metal of each pair has the lower reduction potential.",
+    "model_answer": "*How much to write: a sketch, 3 equations and 6 lines · 10 minutes*\n\n**(a)** A wet iron surface acts as many tiny <u>galvanic cells</u>. The iron is the wire and the water film is the electrolyte.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 214\" role=\"img\" aria-label=\"Rusting under a drop of water: iron dissolves at one spot and oxygen is reduced at another\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"14\" y=\"132\" width=\"316\" height=\"62\" fill=\"currentColor\" fill-opacity=\"0.16\"/><path d=\"M52,132C70,46 270,46 296,132Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.14\"/><path d=\"M118,132q22,26 46,0\" fill=\"currentColor\" fill-opacity=\"0.55\"/><path d=\"M141,126L141.0,103.0\"/><path d=\"M141,96L144.4,103.0L137.6,103.0Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"141\" y=\"88\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Fe²⁺</text><path d=\"M166,152L233.0,152.0\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M240,152L233.0,155.4L233.0,148.6Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"203\" y=\"170\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11\">electrons through iron</text><path d=\"M262,34L250.9,115.1\"/><path d=\"M250,122L247.6,114.6L254.3,115.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"262\" y=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O₂ from air</text><text x=\"228\" y=\"106\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">H⁺</text><text x=\"70\" y=\"184\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">anode</text><path d=\"M88,170L112.4,152.1\" stroke-width=\"1\"/><path d=\"M118,148L114.4,154.9L110.3,149.4Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"290\" y=\"184\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">cathode</text><path d=\"M284,170L267.5,142.0\" stroke-width=\"1\"/><path d=\"M264,136L270.5,140.3L264.6,143.8Z\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"56\" cy=\"127\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"64\" cy=\"127\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"72\" cy=\"127\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"34\" y=\"92\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">rust</text><path d=\"M42,98L58,122\" stroke-dasharray=\"2 3\" stroke-width=\"1\"/><text x=\"30\" y=\"152\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">iron</text></svg>\n<figcaption>Iron dissolves at the anode spot; electrons travel through the metal; oxygen is reduced at the cathode spot.</figcaption>\n</figure>\n\n**Anode spot** (oxidation): $\\ce{2Fe -> 2Fe^2+ + 4e-}$\n\n**Cathode spot** (reduction): $\\ce{O2 + 4H+ + 4e- -> 2H2O}$\n\nThe $\\ce{H+}$ comes from carbon dioxide dissolved in the water.\n\n$$\\begin{aligned}E^\\circ_\\text{cell}&=1.23-(-0.44)\\\\ &=\\boxed{1.67\\text{ V}}\\end{aligned}$$\n\nIt is positive, so rusting is spontaneous. Air then oxidises $\\ce{Fe^2+}$, and <mark>hydrated iron(III) oxide</mark>, $\\ce{Fe2O3.xH2O}$, comes out as rust.\n\n**(b)** **The tin-coated can rusts.** The metal with the <u>lower reduction potential</u> becomes the anode.\n\n- Zinc (−0.76 V) is lower than iron (−0.44 V), so <mark>zinc is oxidised</mark> and protects the iron: sacrificial protection.\n- Tin (−0.14 V) is higher than iron, so <mark>iron is oxidised</mark>, even faster than bare iron.\n\n:::tip Your answer must contain\n- both electrode reactions\n- rust named with its formula\n- the comparison of $E^\\circ$ values in (b)\n:::\n\n**Marks are lost for:** a sketch with no labels; saying that tin protects a scratched can.",
+    "scheme": [
+      {
+        "step": "Labelled sketch: anode spot, cathode spot, electron path",
+        "marks": 1
+      },
+      {
+        "step": "Both reactions and the rust formula",
+        "marks": 1
+      },
+      {
+        "step": "E°cell = 1.67 V",
+        "marks": 1
+      },
+      {
+        "step": "Zinc lower than iron: zinc is oxidised",
+        "marks": 1
+      },
+      {
+        "step": "Tin higher than iron: iron is oxidised",
+        "marks": 1
+      }
+    ]
   }
 ]

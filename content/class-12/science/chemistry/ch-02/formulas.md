@@ -5,6 +5,7 @@
 - Chemical energy of a spontaneous redox reaction → electrical energy. **Anode: oxidation, negative; cathode: reduction, positive.**
 - Daniell cell: $\ce{Zn(s) | Zn^2+(aq) || Cu^2+(aq) | Cu(s)}$, $E^\circ=1.10$ V. Anode on the left, cathode on the right; $\|$ = salt bridge.
 - Salt bridge (KCl/KNO$_3$ in agar): completes the circuit and keeps both solutions electrically neutral.
+- Outside voltage opposing a Daniell cell: below 1.10 V the cell runs forward; at 1.10 V nothing happens; above it, copper dissolves and zinc is deposited (electrolytic cell).
 - SHE: $\ce{Pt(s) | H2(g, 1 bar) | H+(aq, 1 M)}$, $E^\circ=0.00$ V by convention.
 
 :::formula
@@ -12,6 +13,7 @@ $E^\circ_\text{cell}=E^\circ_\text{cathode}-E^\circ_\text{anode}=E^\circ_\text{r
 **Nernst** (298 K): $E_\text{cell}=E^\circ_\text{cell}-\dfrac{0.059}{n}\log\dfrac{[\text{products}]}{[\text{reactants}]}$ (general: $E=E^\circ-\dfrac{RT}{nF}\ln Q$)<br>
 Single electrode $\ce{M^n+ + ne- -> M}$: $E=E^\circ-\dfrac{0.059}{n}\log\dfrac{1}{[\ce{M^n+}]}$<br>
 $\Delta_rG^\circ=-nFE^\circ_\text{cell}$;   $\Delta_rG=-nFE_\text{cell}$;   $\Delta_rG^\circ=-2.303RT\log K_c$<br>
+Hydrogen electrode ($\ce{H2}$ at 1 bar): $E=-0.059\times\text{pH}$<br>
 Equilibrium ($E_\text{cell}=0$): $\log K_c=\dfrac{nE^\circ_\text{cell}}{0.059}$
 :::
 
@@ -38,6 +40,7 @@ Molar conductivity $\Lambda_m=\dfrac{\kappa}{c}$:   $\Lambda_m(\text{S cm}^2\t
 Strong electrolyte (Debye–Hückel–Onsager): $\Lambda_m=\Lambda_m^\circ-A\sqrt c$<br>
 **Kohlrausch**: $\Lambda_m^\circ=\nu_+\lambda_+^\circ+\nu_-\lambda_-^\circ$<br>
 e.g. $\Lambda^\circ_{\ce{CH3COOH}}=\Lambda^\circ_{\ce{CH3COONa}}+\Lambda^\circ_{\ce{HCl}}-\Lambda^\circ_{\ce{NaCl}}$<br>
+Water: $\Lambda^\circ_{\ce{HCl}}+\Lambda^\circ_{\ce{NaOH}}-\Lambda^\circ_{\ce{NaCl}}=548.7$<br>
 Weak electrolyte: $\alpha=\dfrac{\Lambda_m}{\Lambda_m^\circ}$;   $K_a=\dfrac{c\,\alpha^2}{1-\alpha}$
 :::
 
@@ -69,6 +72,9 @@ Charge to discharge 1 mol $\ce{M^n+}$ $=nF$ (e.g. $\ce{Al^3+}$: $3F$; metal from
 | Aqueous NaCl | H$_2$ (water reduced: $-0.83>-2.71$) | Cl$_2$ (O$_2$ has overpotential) |
 | Aq. CuSO$_4$, Cu electrodes | Cu deposited | Cu dissolves ($\ce{Cu -> Cu^2+}$) |
 | Aq. CuSO$_4$, Pt electrodes | Cu deposited | O$_2$ |
+| Aq. AgNO$_3$, Ag electrodes | Ag deposited | Ag dissolves |
+| Aq. AgNO$_3$, Pt electrodes | Ag deposited | O$_2$ |
+| Aq. CuCl$_2$, Pt electrodes | Cu deposited | Cl$_2$ |
 | Dilute H$_2$SO$_4$ | H$_2$ | O$_2$ |
 | Conc. H$_2$SO$_4$ | H$_2$ | $\ce{S2O8^2-}$ (peroxodisulphate) |
 
@@ -76,7 +82,7 @@ Charge to discharge 1 mol $\ce{M^n+}$ $=nF$ (e.g. $\ce{Al^3+}$: $3F$; metal from
 
 - **Dry (Leclanché) cell** — primary, $\approx$1.5 V. Anode Zn container; cathode graphite rod in MnO$_2$ + C; paste of NH$_4$Cl + ZnCl$_2$.<br>Anode: $\ce{Zn -> Zn^2+ + 2e-}$; Cathode: $\begin{gathered}\ce{MnO2 + NH4+ + e-}\\ \ce{-> MnO(OH) + NH3}\end{gathered}$
 - **Mercury cell** — primary, 1.35 V, constant (no ions in overall reaction); hearing aids, watches.<br>Anode: $\begin{gathered}\ce{Zn(Hg) + 2OH-}\\ \ce{-> ZnO + H2O + 2e-}\end{gathered}$; Cathode: $\ce{HgO + H2O + 2e- -> Hg + 2OH-}$<br>Overall: $\ce{Zn(Hg) + HgO -> ZnO + Hg}$
-- **Lead storage battery** — secondary; anode Pb, cathode PbO$_2$ grid, electrolyte 38% H$_2$SO$_4$ `SQP 26–27`.<br>Anode: $\ce{Pb + SO4^2- -> PbSO4 + 2e-}$; Cathode: $\begin{gathered}\ce{PbO2 + SO4^2- + 4H+}\\ \text{+ }\ce{2e-}\\ \ce{-> PbSO4 + 2H2O}\end{gathered}$<br>Overall (discharge): $\begin{gathered}\ce{Pb + PbO2 + 2H2SO4}\\ \ce{-> 2PbSO4 + 2H2O}\end{gathered}$; charging reverses it. Ni–Cd: longer life, costlier.
+- **Lead storage battery** — secondary; anode Pb, cathode PbO$_2$ grid, electrolyte 38% H$_2$SO$_4$ `SQP 26–27`.<br>Anode: $\ce{Pb + SO4^2- -> PbSO4 + 2e-}$; Cathode: $\begin{gathered}\ce{PbO2 + SO4^2- + 4H+}\\ \text{+ }\ce{2e-}\\ \ce{-> PbSO4 + 2H2O}\end{gathered}$<br>Overall (discharge): $\begin{gathered}\ce{Pb + PbO2 + 2H2SO4}\\ \ce{-> 2PbSO4 + 2H2O}\end{gathered}$; charging reverses it. Ni–Cd: longer life, costlier; $\begin{gathered}\ce{Cd + 2Ni(OH)3}\\ \ce{-> CdO + 2Ni(OH)2 + H2O}\end{gathered}$
 - **H$_2$–O$_2$ fuel cell** `SQP 26–27` — porous carbon electrodes with Pt/Pd, conc. NaOH.<br>Cathode: $\ce{O2 + 2H2O + 4e- -> 4OH-}$; Anode: $\ce{2H2 + 4OH- -> 4H2O + 4e-}$; Overall: $\ce{2H2 + O2 -> 2H2O}$<br>About 70% efficient (thermal plant $\approx$40%), no pollution, continuous supply of reactants; used in Apollo missions.
 
 ## Corrosion (rusting is electrochemical)
@@ -86,6 +92,7 @@ Anode: $\ce{2Fe -> 2Fe^2+ + 4e-}$ ($E^\circ_{\ce{Fe^2+/Fe}}=-0.44$ V)   Cathod
 Overall: $\ce{2Fe + O2 + 4H+ -> 2Fe^2+ + 2H2O}$, $E^\circ_\text{cell}=1.67$ V; $\ce{Fe^2+}$ → rust $\ce{Fe2O3.xH2O}$
 :::
 
+- Scratched zinc coat: zinc ($-0.76$ V) is lower than iron and is oxidised. Scratched tin coat: tin ($-0.14$ V) is higher, so iron rusts faster.
 - H$^+$ from $\ce{H2CO3}$ (CO$_2$ + water); salt water speeds it up. Prevention: barrier (paint, grease); sacrificial/galvanic protection with more active Zn or Mg (galvanising) `SQP 26–27`; anti-rust chemicals.
 
 :::tip
