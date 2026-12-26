@@ -107,6 +107,7 @@ content/<class>/<stream>/<subject>/<chapter-id>/
     formulas.md      the chapter's formula / facts sheet section (stitched into the subject formula page)
     questions.json   question bank (schemas/questions.schema.json)
     cards.json       swipe deck: 8–15 picture cards (schemas/cards.schema.json, see §4c)
+    class.json       optional: the chapter taught on a TV (§4j)
     likely.json      optional: the chapter's likely board questions (§4i)
     fulltext.md      optional: the whole original work, public domain only (see §4f), pictures in art/
 content/library/<work-id>/fulltext.md   full texts of free Library works that are not chapters (§4g)
@@ -392,6 +393,11 @@ The ornate collector's look (plates, frames, drop caps, paintings) is **for lite
 ### 4i. Likely board questions (admin request, 23 Dec 2026; Class 12 Science)
 - Each chapter keeps its own `likely.json` beside its notes (`schemas/likely.schema.json`): `note` (one line from the setter's side) and `questions[]` = `id` (`lk-01`, never renamed), `ask`, `marks`, `seen` (years the **topic** came in the papers read, `SQP` = the sample paper), `stars` (1–3, an estimate), `answer` (the key point or final value), `practice` (id of the bank question with the full-marks answer). Plain text only, our own wording, nothing out of the syllabus, never called a PYQ.
 - build-index gathers them into `data/likely.json`. Pages (`app/views/likely.js`): `…/<chapter>/likely` (tile under *More in this chapter*), `…/<subject>/likely`, and every subject at once on `#/12/science/likely` (card on School and on the stream page), with a ★★★ filter and print. Method, limits and the run that links full answers: `status/class-12/likely-2027/README.md`.
+
+### 4j. Class view: a chapter taught on a TV (admin request, 26 Dec 2026; first try, Class 12 Physics ch 9 only)
+- Route `…/<chapter>/class[/<lesson>]` (`app/views/class.js`, `styles/class.css`), full screen, always dark, read from the back row. **One beam of light in a dark room**, one idea a screen, one colour a lesson. OK = the next thing (answer, formula, next idea), ▲ ▼ move the light live, ◀ one step back, ▶ next idea; a pointer, a clicker, taps and drags work too. Every lesson ends *On paper* with a quiet clock, then the answer. Nothing is saved.
+- Words: the chapter's `class.json` (`schemas/class.schema.json`: a question the class answers first, steps of one short line, a paper task with its answer). Drawings: scenes in `app/class-optics.js`, traced from the laws of physics, checked by `tests/class.mjs`. An answer on paper never uses the numbers already on screen.
+- The *Class view, for the TV* button on the chapter page shows to teachers and the admin (`teaches()`); the page opens for any member. **No other chapter gets one until Niyaz asks.** A chapter outside optics needs its own drawings (app code).
 
 ## 5. questions.json (see schemas/questions.schema.json)
 `type`: mcq | ar | case | vsa2 | sa3 | la5. A–R uses the standard four options; Maths option D is "A is false but R is true". Case questions have `parts[]`, each with its own marks. Written answers need `model_answer` + `scheme[]` whose marks add up to `marks`. Every written and case question has a `hint` (one nudge, not the answer).

@@ -2,6 +2,7 @@ import { html, raw, icon, esc, emptyState, skeletonList, toast, haptic, openShee
 import { data, routeFor, unitTag, depthFirst, LEVELS, hindiBook } from '../data.js';
 import { store } from '../store.js';
 import { preloadMarkdown } from '../markdown.js';
+import { teaches } from '../access.js';
 import { locked, lockedPage, memberEnd } from '../locks.js';
 import { chapterSteps, state } from '../steps.js';
 import { adminFold, chTile, extras, firstLine, foldStories, mountShowAll, mountSteps, readEnd, showAllLink, stepWords, stepsList } from './steps.js';
@@ -37,6 +38,7 @@ export async function chapter(route) {
   if (route.tab === 'text' && ch.items?.fulltext) { const { reader } = await import('./reader.js'); return reader({ cls, stream, sub, unit, ch, text: true, whole: route.extra }); }
   if (route.tab === 'sheets' && ch.items?.sheets) { const { chapterSheets } = await import('./extras.js'); return chapterSheets({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'likely' && ch.items?.likely) { const { likelyChapter } = await import('./likely.js'); return likelyChapter({ cls, stream, sub, unit, ch }); }
+  if (route.tab === 'class' && ch.items?.class) { const { classView } = await import('./class.js'); return classView({ cls, stream, sub, ch, lesson: route.extra }); }
   if (route.tab === 'paper') { const { paperChapter } = await import('./paper.js'); return paperChapter({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'cards') { const { chapterDeck } = await import('./cards.js'); return chapterDeck({ cls, stream, sub, unit, ch }); }
   if (route.tab === 'recall') { const { recallChapter } = await import('./recall.js'); return recallChapter({ cls, stream, sub, unit, ch, quick: route.extra === 'quick' }); }
@@ -62,6 +64,7 @@ export async function chapter(route) {
     html: html`
       ${raw(unitBar(unit, { href: unit.chapters.some((c) => c.items?.cards) ? routeFor(cls.id, stream.id, sub.id, 'cards', unit.id) : null, label: `${esc(sub.name)} · ${esc(unitTag(unit))}${esc(unit.name)}`, ...(deep || sub.verbatim ? { marks: '' } : {}), style: 'margin-top:var(--s-3)' }))}
       <h1 class="t-title" style="margin:var(--s-2) 0 var(--s-3)"><span class="t-2" style="font-weight:600">${ch.number}.</span> ${ch.title}</h1>
+      ${home && ch.items?.class && teaches() ? raw(`<p style="margin:0 0 var(--s-3)"><a class="chip chip--outline" href="${base}/class">${icon('play', { size: 16 })} Class view, for the TV</a></p>`) : ''}
       ${!home && tab !== 'notes' ? raw(`<p class="t-headline" style="color:color-mix(in srgb, #${unit.colour} 68%, var(--text))">${label}</p>`) : ''}
       <div class="with-rail mt-4">
         <section id="tab-content" aria-label="${label}" style="--unit:#${unit.colour};min-height:100vh">${skeletonList(3)}</section>

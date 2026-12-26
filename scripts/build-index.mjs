@@ -16,6 +16,7 @@ import { refId, resolveRef, svgProblems, extractBlocks, validate as validateBloc
 import addFormats from 'ajv-formats';
 import { STEPS as ROAD_STEPS, mileParts } from '../app/road.js';
 import { MAPS } from '../app/maps.js';
+import { SCENES, LAYERS } from '../app/class-optics.js';
 import { extract } from '../app/extract.js';
 import { rights as libraryRights, QUOTE_LIMITS, quoteWords } from '../app/library-rights.js';
 
@@ -407,6 +408,9 @@ if (classes) {
                   // Sheets (technical extras, 10 Dec 2026): derivation sheets + famous problems, printable, no blocks
                   const shPath = join(chDir, 'sheets.md');
                   if (existsSync(shPath)) { outCh.items.sheets = true; outCh.sheets = checkSheets(shPath); }
+                  // Class view (CLAUDE.md §4j): the chapter taught on a TV
+                  const cvPath = join(chDir, 'class.json');
+                  if (existsSync(cvPath)) { const cv = readJSON(cvPath); if (cv && validate('class', cvPath, cv)) { checkClass(cvPath, cv); outCh.items.class = true; } }
                   // Likely board questions (CLAUDE.md §4i): kept with the chapter, gathered into data/likely.json
                   const lkPath = join(chDir, 'likely.json');
                   if (existsSync(lkPath)) {
@@ -669,6 +673,24 @@ function checkLikely(path, lk, chDir) {
     seen.add(q.id);
     if (/\$|\*\*|\\ce|<[a-z]/i.test(`${q.ask} ${q.answer || ''} ${lk.note || ''}`)) err(path, `${q.id}: plain text only (no $…$, Markdown or HTML)`);
     if (q.practice && !ids.has(q.practice)) err(path, `${q.id}: practice "${q.practice}" is not in questions.json`);
+  }
+}
+
+/** class.json: lessons once each, drawings and layers that exist, and positions inside each drawing's own range. */
+function checkClass(path, cv) {
+  const seen = new Set();
+  for (const l of cv.lessons) {
+    if (seen.has(l.id)) err(path, `${l.id}: duplicate lesson id`);
+    seen.add(l.id);
+    const look = (where, scene, at, show, say) => {
+      const S = SCENES[scene];
+      if (!S) { err(path, `${where}: no drawing called "${scene}" in app/class-optics.js`); return; }
+      if (at !== undefined && (at < S.min || at > S.max)) err(path, `${where}: ${at} is outside ${S.min}–${S.max}`);
+      for (const x of show || []) if (!LAYERS.includes(x)) err(path, `${where}: no layer called "${x}"`);
+      if (((say || '').match(/\$/g) || []).length % 2) err(path, `${where}: unclosed $`);
+    };
+    l.screens.forEach((s, i) => { const w = `${l.id} screen ${i + 1}`; look(w, s.scene, s.start); s.steps.forEach((t, j) => look(`${w} step ${j + 1}`, s.scene, t.set, t.show, t.say)); });
+    look(`${l.id} answer`, l.paper.answer.scene, l.paper.answer.at, l.paper.answer.show, l.paper.answer.say);
   }
 }
 
