@@ -1,5 +1,6 @@
 // The drawn maps: a subject opened as one picture whose places open into their own parts, with no fixed bottom.
 //   HVAC (#/hvac, admin only) = a building cut open · Economics (#/economics, every member) = one economy on a page ·
+//   HVAC also has the chiller path (#/hvac/chiller, Niyaz, 26 Dec 2026: "zero to hero"), one machine in six levels ·
 //   Management (#/management, admin only since 23 Dec 2026) = two maps: Porter's value chain, one topic to mastery, and one
 //   working day in seventeen business books. No books of its own and not a class in data/classes.json: Career lists it.
 // One page draws them all (app/views/building.js); what differs is here. Data per map: <dir><part>.json + .svg, and an
@@ -12,10 +13,23 @@ export const MAPS = {
     title: 'HVAC', name: 'HVAC building', eyebrow: 'The building, cut open', it: 'the building', rest: 'The rest of the building', later: 'Later: water-cooled',
     books: { 'hvac-mastery': ['Mastery', '1F6FB2'], 'rac-iitkgp': ['IIT KGP', '8E2B1E'], 'hvac-history': ['History', '8A5A2B'], 'ahu-book': ['AHU', '1F6FB2'], 'chiller-book': ['Chillers', '0E7C66'], 'ashrae-companion': ['ASHRAE notes', '1F5F99'] },
     also: [['#/hvac/books', 'See as books', 'The six books on their shelf, as before', 'book'], ['#/glossary', 'HVAC glossary', 'Every term, in one place', 'note']],
+    door: { to: 'chiller', on: ['building', 'roof'], title: 'Become a chiller expert', line: 'Six levels up one thermometer, from a 25 °C morning to the review room.' },
     pencil: true, // a part nobody has asked for yet is drawn in pencil
     foot: 'A part fills with colour once you have drawn and explained it on paper. The gold frame shows where to go next. Our own drawings, not to scale.',
     partNote: 'its own drawing, the parts inside it, how it works, what fails on site and what it connects to', partHint: 'e.g. materials on the Gulf market, how to size it',
     moreHint: 'e.g. a part that is missing here, another layer on how it is made, how to choose one for a coastal job',
+  },
+  chiller: {
+    cls: 'hvac', root: 'path', dir: 'content/class-hvac/chiller/', index: 'data/chiller-path.json', content: 'content/class-hvac/general/',
+    base: '#/hvac/chiller', home: '#/hvac/chiller', up: ['#/hvac', 'HVAC'], progress: 'chiller', ref: 'chiller/', colour: '0E7C86', wordBook: 'hvac',
+    title: 'Air-cooled chiller', name: 'Chiller path', eyebrow: 'From zero to the review room', it: 'the path', rest: 'The way up', later: 'Later',
+    books: { 'hvac-mastery': ['Mastery', '1F6FB2'], 'rac-iitkgp': ['IIT KGP', '8E2B1E'], 'chiller-book': ['Chillers', '0E7C66'] },
+    also: [['#/hvac/chiller-book', 'The chiller book', 'The same machine, component by component', 'book'], ['#/hvac/building/roof', 'The chiller in the building', 'Its parts, and what it connects to', 'home']],
+    pencil: true, gateLast: true, // a level is walked step by step; its own gate comes after its steps
+    rootHead: 'The plan', solveHead: 'Asked on the job', solveNote: 'Answer on paper first. Then open the check.',
+    foot: 'The thermometer fills as you pass levels. The hospital is imagined; its numbers come from our own cycle model for R-134a. Real projects and rules name their source. On a job, only the maker’s selection counts.',
+    partNote: 'its steps, the drawings, a real Gulf project, the questions asked on the job and the gate', partHint: 'e.g. I already know this, go straight to the hard cases',
+    moreHint: 'e.g. a question a client asked me, a harder reading to diagnose, one more real project',
   },
   economics: {
     cls: 'economics', root: 'economy', dir: 'content/class-economics/map/', index: 'data/economics-map.json', content: 'content/class-economics/general/',

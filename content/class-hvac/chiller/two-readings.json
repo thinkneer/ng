@@ -1,0 +1,64 @@
+{
+ "id": "two-readings",
+ "in": "level-1",
+ "title": "Two thermometers",
+ "line": "Superheat and subcooling: the two gaps that tell you if the machine is healthy.",
+ "layers": [
+  {
+   "id": "super",
+   "title": "Superheat protects the compressor",
+   "text": "The refrigerant boils at 4 °C. The pipe leaving the evaporator reads 9 °C. The gap, **5 K, is superheat**. The last drop has boiled and the vapour has warmed a little more.\n\nNo gap means liquid may be on its way to the compressor. A very big gap means the evaporator is starved: too little liquid, too early gone."
+  },
+  {
+   "id": "sub",
+   "title": "Subcooling protects the valve",
+   "text": "The refrigerant condenses at 60 °C. The pipe leaving the condenser reads 55 °C. The gap, **5 K, is subcooling**. All of it is liquid, with a little to spare.\n\nNo gap means bubbles may reach the expansion valve, and a valve fed with bubbles cannot feed the evaporator."
+  },
+  {
+   "id": "table",
+   "title": "Read them together",
+   "text": "| Superheat | Subcooling | First suspect |\n|---|---|---|\n| high | low | short of refrigerant |\n| high | high | liquid held back: blocked drier, valve too closed |\n| low | high | too much refrigerant |\n| low | low | expansion valve too open |\n\nThese are **first suspects, not proof**. Read at steady full load, and compare with the maker’s figures for that machine."
+  },
+  {
+   "id": "trap",
+   "title": "Two traps on modern machines",
+   "text": "**An electronic valve hides a small leak.** It opens further and holds the superheat where it should be. Subcooling falls first, so watch that one.\n\n**A flooded evaporator has almost no superheat by design.** There, a low number is not a fault. Read the plate and the manual before you judge."
+  },
+  {
+   "id": "project",
+   "title": "On Gulf roofs",
+   "text": "A four-star hotel in Riyadh runs on two air-cooled screw chillers, 1,700 kW in total. The maker’s own story names the enemies there: high ambient temperature and dust. ([Daikin Applied](https://www.daikinapplied.eu/case-studies/high-energy-efficiency-for-comfort-cooling-in-middle-east-conditions))\n\nDust on a coil lifts the condensing temperature. It does not look like a leak: the pressure is **high**, and the subcooling does not collapse. Two thermometers separate “clean it” from “find the leak”."
+  }
+ ],
+ "solve": [
+  {
+   "id": "q-compute",
+   "title": "Four numbers, two answers",
+   "q": "R-134a. Suction gauge 2.4 bar, suction pipe 10 °C. Discharge gauge 15.8 bar, liquid pipe 54 °C. Find superheat and subcooling. Healthy?",
+   "check": "2.4 bar on the gauge is 4 °C: superheat = 10 − 4 = **6 K**.\n\n15.8 bar on the gauge is 60 °C: subcooling = 60 − 54 = **6 K**.\n\nBoth close to the 5 K of our model. Nothing here says leak or overcharge."
+  },
+  {
+   "id": "q-bubbles",
+   "title": "“I see bubbles, I will add refrigerant”",
+   "q": "A technician sees bubbles in the sight glass after the filter drier. You measure 9 K of subcooling before the drier. What do you say?",
+   "check": "Stop. 9 K at the condenser says there is **plenty of liquid**. The bubbles appear after the drier because the pressure falls there: it is partly blocked.\n\nFeel or measure the pipe on both sides. A drop in temperature across the drier proves it. Change the drier. More refrigerant would only raise the discharge pressure."
+  },
+  {
+   "id": "q-low-sub",
+   "title": "The quiet sign",
+   "q": "Superheat has been 5 K all year. Subcooling was 6 K in March, 4 K in May and 2 K in July, always read at full load. The chiller still makes 6 °C water. Do you act?",
+   "check": "Yes. The electronic valve is holding the superheat, but the liquid reserve is shrinking: a **slow leak** is the first suspect.\n\nSearch for it now, while the plant still copes. In August the same leak is a trip on low pressure, on the hottest day."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00#The cycle in four steps",
+  "hvac-mastery/ch-37#Faults you will meet in a Gulf summer"
+ ],
+ "links": [
+  {
+   "to": "gauges",
+   "why": "turn the pressure into a temperature first"
+  }
+ ],
+ "paper": "Make the four-row table again from memory, and beside each row write what you would measure next to prove it."
+}

@@ -4,7 +4,7 @@
 //   #/<class>                        class 9–10, hvac, feynman, ielts, languages and economics → subject list; 11–12 → stream picker
 //   #/ai                             the AI road; #/ai/mile-<n>[/watch|read|paper|build|gate] = one milestone
 //   #/economics = #/economics/map[/<part>]  one economy on a page, place inside place   #/economics/books  its book
-//   #/hvac = #/hvac/building[/<part>]  the building cut open, part inside part (admin only)   #/hvac/books  its books on a shelf
+//   #/hvac = #/hvac/building[/<part>]  the building cut open, part inside part (admin only)   #/hvac/chiller[/<step>]  the air-cooled chiller path, six levels   #/hvac/books  its books on a shelf
 //   #/<class>/<stream>               subject list (11–12)
 //   #/<class>/<stream>/likely        likely board questions, every subject on one page (…/<subject>/likely = one subject, …/<chapter>/likely = one chapter)
 //   #/<class>/<language>             11–12: English / Hindi … page, every course's books by name (Flamingo, Vistas, Kaleidoscope)
@@ -29,6 +29,7 @@ export function parseHash(hash = location.hash) {
     // HVAC and Economics open as a drawn map (app/maps.js); their books stand on …/books and keep their own routes.
     const place = { hvac: 'building', economics: 'map' }[classId];
     if (place && (!seg[1] || seg[1] === place)) return { name: 'building', classId, part: seg[2] || null, seg };
+    if (classId === 'hvac' && seg[1] === 'chiller') return { name: 'building', classId, map: 'chiller', part: seg[2] || null, seg };
     if (place && seg[1] === 'books') return { name: 'subjects-of', classId, streamId: 'general', seg };
     let i = 1;
     let streamId = 'general';

@@ -1,5 +1,6 @@
 // The drawn maps (app/maps.js): #/hvac[/building/<part>] = the HVAC building cut open (admin decision, 22 Dec 2026), and
 // #/economics[/map/<part>] = one economy on a page (Niyaz, 22 Dec 2026: "like map, macro micro shares … a wholesome view").
+// #/hvac/chiller[/<step>] = the air-cooled chiller path, one machine in six levels (Niyaz, 26 Dec 2026: "zero to hero").
 // #/management/chain[/<part>] = Porter's value chain (Niyaz, 22 Dec 2026: "only one topic but must make me master"), and
 // #/management/lessons[/<book>] = one working day, seventeen business books (Niyaz, 23 Dec 2026: "not just theory").
 // A system, not a road: tap or pinch a place and it opens as its own drawing, then its parts, with no fixed bottom.
@@ -97,11 +98,12 @@ export async function building(route) {
       <p class="t-2">${me.l}</p>
       <div class="hb__art" role="group" aria-label="${esc(node ? `${me.t}${parts.length ? ': tap a part to open it' : ''}` : `Where ${me.t} sits`)}"><div class="hb__zoom">${raw(art)}</div>${node ? '' : raw(`<p class="hb__peeknote">Its place in: ${esc(map.parts[parent].t)}. Not drawn on its own yet.</p>`)}</div>
       ${next && root ? raw(nextBox) : ''}
+      ${M.door?.on.includes(id) ? raw(`<a class="hb__next hb__door pressable" href="${MAPS[M.door.to].base}">${icon('layers', { size: 22 })}<span class="grow"><b>${esc(M.door.title)}</b><span class="t-footnote t-2">${esc(M.door.line)}</span></span>${icon('chevronRight', { class: 'chev', size: 18 })}</a>`) : ''}
       ${node?.ripples ? raw(rippleHtml(node.ripples, M)) : ''}
       ${me.w && !node ? raw('<div class="hb__layer mt-4" data-word hidden></div>') : ''}
       ${node ? '' : raw('<div class="hb__ask" data-ask></div>')}
       ${node?.layers?.length ? raw(`<div class="section-head mt-6"><h2>${(root && M.rootHead) || M.layersHead || 'Layer by layer'}</h2></div>${node.layers.map((l) => `<section class="hb__layer"><h3>${esc(l.title)}</h3><div data-md="${esc(l.text)}"></div>${canRequest() ? `<button class="btn btn--plain btn--sm hb__deeper" type="button" data-deeper="${esc(l.title)}">Go deeper on this</button>` : ''}</section>`).join('')}`) : ''}
-      ${node?.solve ? raw(`<div class="section-head mt-6"><h2>Solve on paper</h2></div>${node.solve.map((s) => `<section class="hb__layer hb__solve"><h3>${esc(s.title)}</h3><div data-md="${esc(s.q)}"></div><details><summary>Check your working</summary><div data-md="${esc(s.check)}"></div></details></section>`).join('')}`) : ''}
+      ${node?.solve ? raw(`<div class="section-head mt-6"><h2>${M.solveHead || 'Solve on paper'}</h2></div>${M.solveNote ? `<p class="t-footnote t-2 mb-2">${M.solveNote}</p>` : ''}${node.solve.map((s) => `<section class="hb__layer hb__solve"><h3>${esc(s.title)}</h3><div data-md="${esc(s.q)}"></div><details><summary>Check your working</summary><div data-md="${esc(s.check)}"></div></details></section>`).join('')}`) : ''}
       ${raw(groups.map(([h, l]) => (l.length ? `<div class="section-head mt-6"><h2>${h}</h2></div><div class="list">${l.join('')}</div>` : '')).join(''))}
       ${raw(list('Read about it', own.map((r) => readRow(r))))}
       ${raw(list('Read around it', borrowed.map((r) => readRow(r)), `These sections cover ${esc(map.parts[parent]?.t || '')}, the part it sits in.`))}

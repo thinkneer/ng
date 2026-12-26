@@ -1,0 +1,58 @@
+{
+ "id": "ph-chart",
+ "in": "level-1",
+ "title": "The chart",
+ "line": "The whole machine as four lines on one chart. Experts think on it.",
+ "layers": [
+  {
+   "id": "axes",
+   "title": "What the two directions mean",
+   "text": "**Up** is pressure. **Right** is heat carried by each kilogram of refrigerant. Under the dome the refrigerant is a boiling mix. Left of it is liquid, right of it is vapour.\n\nEvery line you draw is one component doing its job."
+  },
+  {
+   "id": "walk",
+   "title": "Walk it once",
+   "text": "**4 → 1, evaporator.** It moves right at low pressure. Each kilogram boils and picks up 126 kJ from the water.\n\n**1 → 2, compressor.** Up and to the right: 49 kJ of work, and the gas leaves at about 82 °C.\n\n**2 → 3, condenser.** It moves left at high pressure and gives away 175 kJ. That is 126 + 49.\n\n**3 → 4, valve.** Straight down. No heat, no work, only a fall in pressure. About 38 % of the liquid flashes to vapour on the way and will do no cooling."
+  },
+  {
+   "id": "lengths",
+   "title": "The lengths are the business",
+   "text": "Bottom line long, compressor line short: a good machine. COP = 126 ÷ 49 = **2.6**.\n\nEvery question about a chiller becomes “what happens to these two lengths?” A dirty coil lifts the top line. Colder water lowers the bottom line. Both make the work longer and the cooling shorter."
+  },
+  {
+   "id": "flow",
+   "title": "From one kilogram to the whole chiller",
+   "text": "1,200 kW ÷ 126 kJ/kg = **9.5 kg** of refrigerant every second. Then 9.5 × 49 = 466 kW of compressor power.\n\nThat is how a selection program thinks. You can now check one with a pencil."
+  }
+ ],
+ "solve": [
+  {
+   "id": "q-flash",
+   "title": "“Why does the valve waste a third of it?”",
+   "q": "At the valve about 38 % of the liquid becomes vapour before it reaches the evaporator. Is that a fault? What would make it smaller?",
+   "check": "No fault. Liquid at 55 °C must cool to 4 °C, and it does so by boiling part of itself.\n\nIt gets smaller if the liquid arrives colder: more **subcooling**, an **economiser**, or a cooler day."
+  },
+  {
+   "id": "q-subcool",
+   "title": "What 5 K more subcooling is worth",
+   "q": "With 5 K of subcooling each kilogram cools 126 kJ. With 10 K it cools 134 kJ. The compressor’s work is the same. What is the gain, and what is it worth on 1,200 kW?",
+   "check": "134 ÷ 126 = 1.06, so about **6 % more cooling** for the same compressor power: about 75 kW.\n\nThat is why makers use part of the condenser coil only to cool the liquid, and why taking refrigerant out of a healthy machine costs capacity."
+  },
+  {
+   "id": "q-colder",
+   "title": "“Just set the water to 2 °C lower”",
+   "q": "A client wants 4 °C water instead of 6, from the same chiller. Say it on the chart, without numbers.",
+   "check": "The bottom line drops. The compressor must lift further, so the work line gets longer. The vapour is also thinner, so the same compressor moves fewer kilograms.\n\nLess cooling and a worse COP, with the freeze limit closer. Ask why they need it first: often it is a coil or airflow problem."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00#The cycle in four steps"
+ ],
+ "links": [
+  {
+   "to": "hot-afternoon",
+   "why": "the same chart on two different days"
+  }
+ ],
+ "paper": "Draw the dome and the cycle. Write 126, 49 and 175 on the right lines. Then draw, in another colour, the cycle with a dirty coil."
+}

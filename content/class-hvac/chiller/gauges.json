@@ -1,0 +1,59 @@
+{
+ "id": "gauges",
+ "in": "level-1",
+ "title": "Read a gauge",
+ "line": "Inside a chiller, a pressure is a temperature in disguise.",
+ "layers": [
+  {
+   "id": "idea",
+   "title": "One curve rules the machine",
+   "text": "Where liquid and vapour sit together, the refrigerant can have only one temperature for each pressure. Squeeze it and it boils hotter. Let go and it boils colder.\n\nSo a technician never reads “15.8 bar”. They read “**condensing at 60 °C**”. The numbers on the curve belong to R-134a. Every refrigerant has its own."
+  },
+  {
+   "id": "gauge",
+   "title": "The one-bar trap",
+   "text": "A gauge shows zero in open air, so it reads about **1 bar less** than the tables. Add 1 before you use the curve.\n\nGauge 2.4 → 3.4 bar → **4 °C**, boiling.\n\nGauge 15.8 → 16.8 bar → **60 °C**, condensing."
+  },
+  {
+   "id": "stopped",
+   "title": "A stopped chiller is a thermometer",
+   "text": "Switch it off and wait. Liquid and vapour settle to the temperature around them, and the gauge follows the weather: about 5.6 bar on a 25 °C morning, about **10.9 bar at 46 °C**.\n\nBoth are normal. A stopped pressure says nothing about how much refrigerant is inside, as long as some liquid is left."
+  },
+  {
+   "id": "project",
+   "title": "On a real site: a mosque in Al Ain",
+   "text": "Old chillers there kept breaking down because of **leaks**. They were replaced by air-cooled screw units on R-134a, 800 kW in total, with a corrosion-resistant coil alloy, plus new valves and pipework. ([Daikin Applied, 2024](https://blog.daikinapplied.eu/news-center/supplying-chillers-for-a-mosque-in-al-ain))\n\nThe lesson for reading gauges: a slow leak does not show on a stopped machine. The gauge stays normal until the last liquid has gone. You catch a leak **running**, with the two readings of step 4."
+  }
+ ],
+ "solve": [
+  {
+   "id": "q-normal",
+   "title": "“6.7 bar. Is that normal?”",
+   "q": "A chiller has been off all night. It is 30 °C on the roof and an R-134a gauge reads 6.7 bar. Is it normal? Does it prove the charge is right?",
+   "check": "6.7 + 1 = 7.7 bar, which is 30 °C. **Normal.**\n\nIt does not prove the charge. The reading would be the same with half of the refrigerant gone, as long as some liquid remains."
+  },
+  {
+   "id": "q-which",
+   "title": "The question to ask first",
+   "q": "On the next roof the stopped gauges read 7.2 bar at the same 30 °C. Overcharged?",
+   "check": "Ask **which refrigerant** first. R-513A sits at about 7.2 bar on the gauge at 30 °C, against 6.7 for R-134a. R-1234ze(E) sits at only about 4.8.\n\nThe plate comes before the gauge, every time."
+  },
+  {
+   "id": "q-approach",
+   "title": "From gauge to suspicion",
+   "q": "46 °C air, R-134a, full load. The discharge gauge reads 17.0 bar. On the design sheet the condensing temperature is 14 K above the air. What do you say?",
+   "check": "17.0 + 1 = 18.0 bar, about **63 °C**. That is 17 K above the air instead of 14.\n\nThe coil is finding it harder to lose heat. First suspects: dirt on the coil, a stopped fan, or hot air coming back. Measure the air at the coil face, not in the shade."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00#Boiling depends on pressure",
+  "chiller-book/ch-00#Project file: the hospital plant in numbers"
+ ],
+ "links": [
+  {
+   "to": "two-readings",
+   "why": "a gauge and a pipe thermometer together"
+  }
+ ],
+ "paper": "Draw the curve from memory with four points: 4, 25, 46 and 60 °C. Write the gauge reading beside each, then check."
+}

@@ -1,0 +1,93 @@
+{
+ "id": "path",
+ "title": "Air-cooled chiller",
+ "line": "One machine on one Gulf roof. As the day heats up, you go deeper, until you can defend it in front of anyone.",
+ "layers": [
+  {
+   "id": "how",
+   "title": "How the climb works",
+   "text": "Every level is a hotter day for the same machine: four 1,200 kW air-cooled chillers on the roof of an imagined coastal hospital. Each step has one drawing, a little theory, a real Gulf project and the questions people will ask you.\n\nEach level ends in a **gate**: five tasks on paper, no notes. Four right out of five and the level is yours.\n\n**Already work with chillers?** Go to Level 1 and try its gate first. If you pass, tick it and ask for Level 2."
+  },
+  {
+   "id": "plan-1",
+   "title": "25 °C · Level 1: Read the machine",
+   "text": "**You learn:** the heat flow, pressure as temperature, the pressure–enthalpy chart, superheat and subcooling, and what a hot afternoon does to all of them.\n\n**The Gulf trouble:** a stopped chiller shows 11 bar and someone takes refrigerant out.\n\n**The gate:** from six readings, say what the machine is doing and what is wrong with it."
+  },
+  {
+   "id": "plan-2",
+   "title": "35 °C · Level 2: Know every part",
+   "text": "**You learn:** each component down to its materials: evaporator, compressor, coil, fans, expansion valve, refrigerant, panel. What the market offers, and what salt, sand and sun do to each.\n\n**The Gulf trouble:** two summers by the sea, and the coil’s fins crumble under a thumb.\n\n**Asked on the job:** Microchannel or copper tube with aluminium fins? Which coating? Scroll, screw or oil-free? What replaces R-134a?\n\n**The gate:** a coastal data sheet with six weak choices in it. Find them and write the better one."
+  },
+  {
+   "id": "plan-3",
+   "title": "46 °C · Level 3: Select it",
+   "text": "**You learn:** capacity at site conditions, part load, water flow and pressure drop, sound at the boundary, spacing and hot air coming back, standby units.\n\n**The Gulf trouble:** two offers both say 1,200 kW, and only one means it.\n\n**Asked on the job:** What is it at 46 °C? Why not one big unit? Is the oversizing helping or hurting?\n\n**The gate:** size the hospital plant by hand, then compare three offers on one page."
+  },
+  {
+   "id": "plan-4",
+   "title": "48.8 °C · Level 4: Run it",
+   "text": "**You learn:** leaving-water control, staging, minimum flow, buffer volume, head-pressure control, drives, starting current, safeties and the BMS points.\n\n**The Gulf trouble:** the plant starts and stops all night in January, and hunts all afternoon in July.\n\n**Asked on the job:** Why is it short-cycling? Series or parallel? What must the BMS see, and what must it never control?\n\n**The gate:** write the sequence for three duty chillers and one standby, with the fault cases."
+  },
+  {
+   "id": "plan-5",
+   "title": "52 °C · Level 5: Save it",
+   "text": "**You learn:** start-up and commissioning, reading a log, and fault finding in a fixed order: symptom, readings, first suspects, proof, repair.\n\n**The Gulf trouble:** it trips on high pressure at 3 pm and runs perfectly at 9 pm.\n\n**Asked on the job:** Dirty coil, dead fan, hot air returning, or too much refrigerant? How do you tell them apart in ten minutes?\n\n**The gate:** eight logs from a Gulf summer. Name the fault and the one reading that proves it."
+  },
+  {
+   "id": "plan-6",
+   "title": "The review room · Level 6: Defend it",
+   "text": "**You learn:** the standards and how to read them, the factory test, life-cycle cost, comparing offers fairly, the refrigerant phase-down, and thinking like the owner of a product range.\n\n**The Gulf trouble:** the cheapest offer is 12 % lower, and the client asks you why not take it.\n\n**Asked on the job:** the consultant’s ten questions, the contractor’s five and the product manager’s three.\n\n**The gate:** a full technical review on paper, then aloud, in fifteen minutes."
+  }
+ ],
+ "parts": [
+  {
+   "id": "level-1",
+   "title": "Level 1 · Read the machine",
+   "line": "On a mild morning, follow the heat and read any chiller from its gauges and two thermometers."
+  },
+  {
+   "id": "level-2",
+   "title": "Level 2 · Know every part",
+   "line": "Every component down to its materials, and what salt, sand and sun do to it.",
+   "read": [
+    "chiller-book/ch-01#The family, sorted by compressor",
+    "hvac-mastery/ch-37#The compressors: scroll, screw, centrifugal",
+    "hvac-mastery/ch-37#Refrigerants: what a chiller will run on for twenty years"
+   ]
+  },
+  {
+   "id": "level-3",
+   "title": "Level 3 · Select it",
+   "line": "Which chiller really gives 1,200 kW at 46 °C, and how to prove it on paper.",
+   "read": [
+    "chiller-book/ch-01#Capacity is a pair: a number and its conditions",
+    "hvac-mastery/ch-37#Selecting a chiller for a Gulf project"
+   ]
+  },
+  {
+   "id": "level-4",
+   "title": "Level 4 · Run it",
+   "line": "Staging, flow, head pressure, drives and the BMS: keep it steady when the day is not.",
+   "read": [
+    "chiller-book/ch-01#Fixed speed, inverter and steps of capacity"
+   ]
+  },
+  {
+   "id": "level-5",
+   "title": "Level 5 · Save it",
+   "line": "It tripped at 3 pm. Read the log, find the fault, prove it and put it right.",
+   "read": [
+    "hvac-mastery/ch-37#Faults you will meet in a Gulf summer"
+   ]
+  },
+  {
+   "id": "level-6",
+   "title": "Level 6 · Defend it",
+   "line": "Win the technical review: standards, factory test, life-cycle cost and the hard questions.",
+   "read": [
+    "hvac-mastery/ch-37#What a chiller data sheet is telling you"
+   ]
+  }
+ ],
+ "paper": "Before you start, draw an air-cooled chiller from memory and name every part you know. Keep the page: you will draw it again at the review room."
+}

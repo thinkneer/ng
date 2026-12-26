@@ -51,3 +51,5 @@ Thin ink lines, one colour family per kind of thing, gold only for *where to go 
 
 ## Next
 Only what Niyaz requests. Natural candidates: the chiller on the roof (from `chiller-book`), the fan coil's drain tray, the control valve.
+
+The chiller on the roof also has its own path to expertise, `#/hvac/chiller`: `chiller-path.md`.
