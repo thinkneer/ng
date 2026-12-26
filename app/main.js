@@ -110,7 +110,7 @@ async function render(route) {
   }
   // Admin-only classes (HVAC), their glossary and the admin's writing space do not exist for anyone else
   if ((route.classId && !classVisible(route.classId)) || (route.name === 'glossary' && !classVisible('hvac'))
-    || (['write', 'requests', 'articles', 'guide'].includes(route.name) && store.get('session', null)?.role !== 'admin')) route = { name: 'not-found', seg: route.seg };
+    || (['write', 'requests', 'articles'].includes(route.name) && store.get('session', null)?.role !== 'admin')) route = { name: 'not-found', seg: route.seg };
   // Class and subject access set by the admin (db mode; admins are never limited)
   else if (route.classId && !PUBLIC_ROUTES.has(route.name)
     && (!classAllowed(route.classId, route.streamId) || (route.subjectId && !subjectAllowed(route.classId, route.streamId, route.subjectId)))) {

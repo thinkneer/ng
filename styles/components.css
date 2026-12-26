@@ -778,6 +778,8 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .gd__h { margin: var(--s-6) 0 var(--s-3); font-size: 1.15rem; }
 .gd__asks { display: grid; gap: var(--s-3); margin-top: var(--s-3); }
 .gd__ask summary { display: grid; gap: var(--s-1); cursor: pointer; list-style: none; } .gd__ask summary::-webkit-details-marker { display: none; }
+.gd__readers { margin-top: var(--s-6); } .gd__readers summary { cursor: pointer; }
+.gd__reader { display: flex; align-items: center; gap: var(--s-3); min-height: 44px; } .gd__reader input { width: 1.25rem; height: 1.25rem; }
 .gd__q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; }
 .gd__ask [data-answer]:not(:empty) { margin-top: var(--s-3); }
 @media print { .door::after { display: none; } }
