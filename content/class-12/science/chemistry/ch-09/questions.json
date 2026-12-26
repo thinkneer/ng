@@ -14,8 +14,9 @@
       "$\\ce{(CH3)3N}$"
     ],
     "answer": "C",
-    "model_answer": "**(c) $\\ce{(CH3)2NH}$.** Best balance of +I effect, solvation and steric factors.",
-    "source_note": "Expert Q&A Sheet 5 (Organic C), Q1"
+    "model_answer": "**(c) $\\ce{(CH3)2NH}$.** The secondary amine has the best balance of +I effect, solvation of its cation and low crowding.",
+    "source_note": "Expert Q&A Sheet 5 (Organic C), Q1",
+    "hint": "Push, water and crowding: which class has the best balance?"
   },
   {
     "id": "chem-s5-q02",
@@ -32,8 +33,9 @@
       "diethylamine"
     ],
     "answer": "A",
-    "model_answer": "**(a) aniline.** Only primary amines give the test.",
-    "source_note": "Expert Q&A Sheet 5 (Organic C), Q2"
+    "model_answer": "**(a) aniline.** It is the only primary amine here, and only primary amines form an isocyanide.",
+    "source_note": "Expert Q&A Sheet 5 (Organic C), Q2",
+    "hint": "The test needs two H atoms on nitrogen."
   },
   {
     "id": "chem-s5-q03",
@@ -50,8 +52,9 @@
       "propanenitrile"
     ],
     "answer": "B",
-    "model_answer": "**(b) ethanamine.** Hoffmann bromamide gives an amine with one carbon less.",
-    "source_note": "Expert Q&A Sheet 5 (Organic C), Q3"
+    "model_answer": "**(b) ethanamine.** Hoffmann bromamide degradation: the C=O carbon leaves as carbonate, so three carbons become two.",
+    "source_note": "Expert Q&A Sheet 5 (Organic C), Q3",
+    "hint": "Count the carbons: one leaves as carbonate."
   },
   {
     "id": "chem-s5-q07",
@@ -68,8 +71,9 @@
       "A is false, but R is true."
     ],
     "answer": "A",
-    "model_answer": "**(a).**",
-    "source_note": "Expert Q&A Sheet 5 (Organic C), Q7"
+    "model_answer": "**(a).** Aniline gives its lone pair to $\\ce{AlCl3}$. Nitrogen becomes positive, the ring is strongly deactivated, and no substitution follows. R explains A.",
+    "source_note": "Expert Q&A Sheet 5 (Organic C), Q7",
+    "hint": "What does a base do when it meets a Lewis acid?"
   },
   {
     "id": "chem-s5-q09",
@@ -79,7 +83,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Write the reactions for (i) Gabriel phthalimide synthesis of ethanamine, (ii) coupling of benzenediazonium chloride with phenol.",
-    "model_answer": "(i) Phthalimide $\\ce{->[alc. KOH]}$ potassium phthalimide $\\ce{->[C2H5Br]}$ N-ethylphthalimide $\\ce{->[NaOH(aq)]}$ $\\ce{C2H5NH2}$ + sodium phthalate [1]<br>\n(ii) $\\begin{gathered}\\ce{C6H5N2+Cl- + C6H5OH}\\\\ \\ce{->[OH-]}\\end{gathered}$<br>\n$\\ce{HO-C6H4-N=N-C6H5 + HCl}$ — p-hydroxyazobenzene (orange dye) [1]",
+    "model_answer": "*How much to write: two reactions, 7 lines · 3 minutes*\n\n**(i) Gabriel synthesis of ethanamine**\n\n$$\\begin{aligned}&\\text{phthalimide}\\xrightarrow{\\text{alc. KOH}}\\\\&\\text{potassium phthalimide}\\\\&\\xrightarrow[\\Delta]{\\ce{C2H5Br}}\\text{N-ethylphthalimide}\\\\&\\xrightarrow{\\ce{NaOH(aq)}}\\ce{C2H5NH2}\\end{aligned}$$\n\n<mark>Nitrogen can take only one ethyl group</mark>, so the amine is <u>purely primary</u>.\n\n**(ii) Coupling with phenol**\n\n$$\\begin{aligned}&\\ce{C6H5N2+Cl- + C6H5OH}\\\\&\\ce{->[OH-][273-278 K]}\\\\&\\ce{HO-C6H4-N=N-C6H5 + HCl}\\end{aligned}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 170\" role=\"img\" aria-label=\"4-Hydroxyazobenzene, two rings joined by an azo link\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M94,80L79,106L49,106L34,80L49,54L79,54Z\" fill=\"#E0B400\" fill-opacity=\"0.25\"/><path d=\"M86.7,81.3L76.5,99\"/><path d=\"M51.6,99L41.3,81.3\"/><path d=\"M53.8,59.7L74.2,59.7\"/><path d=\"M260,80L245,106L215,106L200,80L215,54L245,54Z\" fill=\"#E0B400\" fill-opacity=\"0.25\"/><path d=\"M252.7,81.3L242.4,99\"/><path d=\"M217.6,99L207.3,81.3\"/><path d=\"M219.8,59.7L240.2,59.7\"/><text x=\"122\" y=\"86\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">N</text><text x=\"172\" y=\"86\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">N</text><path d=\"M94,80L113,80\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M131,77.6L163,77.6\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M131,82.4L163,82.4\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M181,80L200,80\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M260,80L284,80\"/><text x=\"290\" y=\"85.6\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">OH</text><text x=\"64\" y=\"140.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">from the salt</text><text x=\"230\" y=\"140.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">from phenol</text><text x=\"147\" y=\"50.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">azo link</text><text x=\"172\" y=\"164.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">one unbroken path of double bonds: orange</text></svg>\n<figcaption>4-Hydroxyazobenzene: the link forms at the para position.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- all three steps in (i), with reagents\n- the <u>para</u> product in (ii), named or drawn\n- weakly alkaline medium in (ii)\n:::\n\n**Marks are lost for:** an aryl halide in (i); –N=N– drawn at meta; losing a nitrogen in the azo product.",
     "scheme": [
       {
         "step": "(i) Phthalimide $\\ce{->[alc. KOH]}$ potassium phthalimide $\\ce{->[C2H5Br]}$ N-ethylphthalimide $\\ce{->[NaOH(aq)]}$ $\\ce{C2H5NH2}$ + sodium phthalate",
@@ -101,7 +105,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Arrange as directed:<br>\n(i) $\\ce{C2H5NH2}$, $\\ce{(C2H5)2NH}$, $\\ce{(C2H5)3N}$, $\\ce{NH3}$ (increasing basic strength in water)<br>\n(ii) $\\ce{C2H5OH}$, $\\ce{(CH3)2NH}$, $\\ce{C2H5NH2}$ (increasing boiling point)",
-    "model_answer": "(i) $\\ce{NH3}$ $<$ $\\ce{C2H5NH2}$ $<$ $\\ce{(C2H5)3N}$ $<$ $\\ce{(C2H5)2NH}$ [1]<br>\n(ii) $\\ce{(CH3)2NH}$ $<$ $\\ce{C2H5NH2}$ $<$ $\\ce{C2H5OH}$ [1]",
+    "model_answer": "*How much to write: two orders and one reason each · 3 minutes*\n\n**(i) Basic strength in water, increasing:**\n\n$$\\begin{aligned}&\\ce{NH3}<\\ce{C2H5NH2}\\\\&<\\ce{(C2H5)3N}<\\ce{(C2H5)2NH}\\end{aligned}$$\n\nEthyl groups push electrons (<u>+I effect</u>). In water the cation must also be <u>solvated</u>, and three ethyl groups crowd it. <mark>The 2° amine has the best balance.</mark>\n\n**(ii) Boiling point, increasing:**\n\n$$\\begin{aligned}&\\ce{(CH3)2NH}<\\ce{C2H5NH2}\\\\&<\\ce{C2H5OH}\\end{aligned}$$\n\nOne N–H bond, then two N–H bonds, then an O–H bond, whose <u>hydrogen bonds are the strongest</u>.\n\n:::tip Your answer must contain\n- both orders written with < signs\n- +I and solvation in (i)\n- hydrogen bonding in (ii)\n:::\n\n**Marks are lost for:** the gas-phase order in (i); writing a decreasing order when increasing is asked.",
     "scheme": [
       {
         "step": "(i) $\\ce{NH3}$ $<$ $\\ce{C2H5NH2}$ $<$ $\\ce{(C2H5)3N}$ $<$ $\\ce{(C2H5)2NH}$",
@@ -123,7 +127,7 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "Give reasons: (i) aromatic diazonium salts are more stable than aliphatic diazonium salts; (ii) the p$K_b$ of aniline is higher than that of methylamine.",
-    "model_answer": "(i) The positive charge of the arenediazonium ion is delocalised over the benzene ring by resonance; an alkyldiazonium ion has no such stabilisation. [1]<br>\n(ii) In aniline the lone pair on N is delocalised into the ring and is less available for protonation; in methylamine the +I effect of $\\ce{-CH3}$ increases electron density on N. Aniline is the weaker base, so its p$K_b$ is higher. [1]",
+    "model_answer": "*How much to write: 6 lines and one drawing · 3 minutes*\n\n**(i)** In the arenediazonium ion the positive charge is <u>delocalised over the benzene ring by resonance</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 170\" role=\"img\" aria-label=\"The positive charge of the diazonium ion spreads into the ring\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60,100L46,124.2L18,124.2L4,100L18,75.8L46,75.8Z\"/><path d=\"M53.1,101.3L43.7,117.6\"/><path d=\"M20.3,117.6L10.9,101.3\"/><path d=\"M22.6,81.1L41.4,81.1\"/><path d=\"M60,100L81,100\"/><text x=\"91\" y=\"105.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">N⁺</text><path d=\"M103,96L123,96\"/><path d=\"M103,100L123,100\"/><path d=\"M103,104L123,104\"/><text x=\"132\" y=\"105.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">N</text><path d=\"M258,100L244,124.2L216,124.2L202,100L216,75.8L244,75.8Z\"/><path d=\"M239.4,118.9L220.6,118.9\"/><path d=\"M220.6,81.1L239.4,81.1\"/><path d=\"M258,97.6L277,97.6\"/><path d=\"M258,102.4L277,102.4\"/><text x=\"287\" y=\"105.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">N⁺</text><path d=\"M299,97.6L316,97.6\"/><path d=\"M299,102.4L316,102.4\"/><text x=\"327\" y=\"105.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">N⁻</text><circle cx=\"189\" cy=\"100\" r=\"8\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"#E0B400\"/><text x=\"189\" y=\"104.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">+</text><path d=\"M150,100L170,100\"/><path d=\"M175,100L167,103.6L167,96.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M145,100L153,96.4L153,103.6Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"80\" y=\"36.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">charge on N</text><text x=\"250\" y=\"36.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">charge shared by the ring</text><text x=\"172\" y=\"160.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">an alkyl group has no ring to share with</text></svg>\n<figcaption>The ring carries part of the charge.</figcaption>\n</figure>\n\nAn alkyl group has no such ring, so an alkyldiazonium ion loses $\\ce{N2}$ at once.\n\n**(ii)** <mark>In aniline the lone pair on nitrogen is shared with the ring</mark>, so it is less available for $\\ce{H+}$. In methylamine the +I effect of $\\ce{-CH3}$ makes it <u>more</u> available. Aniline is the weaker base, and a weaker base has the <u>larger p$K_b$</u> (9.38 against 3.38).\n\n:::tip Your answer must contain\n- resonance of the charge in (i)\n- lone pair in the ring for aniline, +I for methylamine\n- the link: weaker base, larger p$K_b$\n:::\n\n**Marks are lost for:** saying aniline is a stronger base because its p$K_b$ is larger; explaining only one of the two amines.",
     "scheme": [
       {
         "step": "(i) The positive charge of the arenediazonium ion is delocalised over the benzene ring by resonance; an alkyldiazonium ion has no such stabilisation.",
@@ -145,7 +149,7 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "How will you carry out these conversions?<br>\n(i) aniline to 4-bromoaniline   (ii) benzoic acid to aniline   (iii) aniline to iodobenzene",
-    "model_answer": "(i) Aniline $\\ce{->[(CH3CO)2O][pyridine]}$ acetanilide $\\ce{->[Br2][CH3COOH]}$ 4-bromoacetanilide $\\ce{->[H+ or OH-][H2O]}$ 4-bromoaniline [1]<br>\n(ii) $\\begin{gathered}\\ce{C6H5COOH}\\\\ \\ce{->[NH3][\\Delta] C6H5CONH2}\\\\ \\ce{->[Br2 + NaOH] C6H5NH2}\\end{gathered}$ [1]<br>\n(iii) $\\begin{gathered}\\ce{C6H5NH2}\\\\ \\ce{->[NaNO2 + HCl][273-278 K]}\\\\ \\ce{C6H5N2+Cl-}\\\\ \\ce{->[KI] C6H5I + N2 + KCl}\\end{gathered}$ [1]",
+    "model_answer": "*How much to write: three conversions with reagents on every arrow · 5 minutes*\n\n**(i) Aniline to 4-bromoaniline:** cover, react, uncover.\n\n$$\\begin{aligned}&\\ce{C6H5NH2}\\\\&\\xrightarrow[\\text{pyridine}]{\\ce{(CH3CO)2O}}\\ce{C6H5NHCOCH3}\\\\&\\xrightarrow[\\ce{CH3COOH}]{\\ce{Br2}}\\ce{p-BrC6H4NHCOCH3}\\\\&\\xrightarrow{\\ce{H3O+}}\\ce{p-BrC6H4NH2}\\end{aligned}$$\n\n<mark>Acetylation stops the ring taking three bromines.</mark>\n\n**(ii) Benzoic acid to aniline:** one carbon must go.\n\n$$\\begin{aligned}&\\ce{C6H5COOH}\\xrightarrow[\\Delta]{\\ce{NH3}}\\ce{C6H5CONH2}\\\\&\\xrightarrow{\\ce{Br2/NaOH}}\\ce{C6H5NH2}\\end{aligned}$$\n\n**(iii) Aniline to iodobenzene:** through the <u>diazonium salt</u>.\n\n$$\\begin{aligned}&\\ce{C6H5NH2}\\xrightarrow[\\text{273–278 K}]{\\ce{NaNO2/HCl}}\\ce{C6H5N2+Cl-}\\\\&\\xrightarrow{\\ce{KI}}\\ce{C6H5I + N2 + KCl}\\end{aligned}$$\n\n:::tip Your answer must contain\n- acetylation and hydrolysis in (i)\n- the amide in (ii)\n- 273–278 K in (iii)\n:::\n\n**Marks are lost for:** brominating aniline directly; copper salts with KI, which needs none; leaving out the temperature.",
     "scheme": [
       {
         "step": "(i) Aniline $\\ce{->[(CH3CO)2O][pyridine]}$ acetanilide $\\ce{->[Br2][CH3COOH]}$ 4-bromoacetanilide $\\ce{->[H+ or OH-][H2O]}$ 4-bromoaniline",
@@ -171,7 +175,7 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "Identify A, B and C:<br>\n$\\begin{gathered}\\ce{CH3CH2I}\\\\ \\ce{->[NaCN] A}\\\\ \\ce{->[OH-][partial hydrolysis] B}\\\\ \\ce{->[NaOH + Br2] C}\\end{gathered}$",
-    "model_answer": "**A = propanenitrile**, $\\ce{CH3CH2CN}$ [1]<br>\n**B = propanamide**, $\\ce{CH3CH2CONH2}$ [1]<br>\n**C = ethanamine**, $\\ce{CH3CH2NH2}$ (Hoffmann bromamide degradation) [1]",
+    "model_answer": "*How much to write: three structures with names, one reason each · 4 minutes*\n\n**A:** $\\ce{NaCN}$ replaces iodine by –CN.\n\n$$\\ce{CH3CH2CN}$$\n\n<u>Propanenitrile</u> (one carbon more).\n\n**B:** partial hydrolysis stops at the amide.\n\n$$\\ce{CH3CH2CONH2}$$\n\n<u>Propanamide</u>\n\n**C:** <u>Hoffmann bromamide degradation</u>.\n\n$$\\begin{aligned}&\\ce{CH3CH2CONH2 + Br2}\\\\&\\ce{+ 4NaOH -> CH3CH2NH2}\\\\&\\ce{+ Na2CO3 + 2NaBr + 2H2O}\\end{aligned}$$\n\n<mark>C is ethanamine</mark>: the carbon gained in A is lost again in C.\n\n:::tip Your answer must contain\n- structure and name of A, B and C\n- the name of the last reaction\n:::\n\n**Marks are lost for:** taking B as the acid (that is complete hydrolysis); giving propan-1-amine for C.",
     "scheme": [
       {
         "step": "**A = propanenitrile**, $\\ce{CH3CH2CN}$",
@@ -197,7 +201,7 @@
     "stars": 3,
     "label": "PYQ-style",
     "stem": "Describe the Hinsberg test for distinguishing primary, secondary and tertiary amines.",
-    "model_answer": "The amine is shaken with benzenesulphonyl chloride ($\\ce{C6H5SO2Cl}$, Hinsberg's reagent) in the presence of alkali.<br>\n**Primary amine:** forms N-alkylbenzenesulphonamide, which is *soluble in alkali* because the H on nitrogen is acidic. [1]<br>\n**Secondary amine:** forms N,N-dialkylbenzenesulphonamide, which has no H on nitrogen and is *insoluble in alkali*. [1]<br>\n**Tertiary amine:** does not react. [1]",
+    "model_answer": "*How much to write: 8 lines and one drawing · 5 minutes*\n\n**Reagent:** benzenesulphonyl chloride, $\\ce{C6H5SO2Cl}$ (<u>Hinsberg’s reagent</u>). Shake with the amine and aqueous KOH.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 216\" role=\"img\" aria-label=\"Three test tubes after Hinsberg reagent and alkali\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M42,26V122Q42,142 60,142Q78,142 78,122V26\"/><path d=\"M42,62H78V122Q78,142 60,142Q42,142 42,122Z\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"0.08\"/><text x=\"60\" y=\"17.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\" font-weight=\"700\">1°</text><text x=\"60\" y=\"166.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">dissolves</text><text x=\"60\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">acidic N–H left</text><path d=\"M154,26V122Q154,142 172,142Q190,142 190,122V26\"/><path d=\"M154,62H190V122Q190,142 172,142Q154,142 154,122Z\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"0.08\"/><text x=\"172\" y=\"17.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\" font-weight=\"700\">2°</text><text x=\"172\" y=\"166.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">solid stays</text><text x=\"172\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">no H left on N</text><circle cx=\"163\" cy=\"130\" r=\"4\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"#E0B400\"/><circle cx=\"172\" cy=\"134\" r=\"4\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"#E0B400\"/><circle cx=\"181\" cy=\"130\" r=\"4\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"#E0B400\"/><circle cx=\"167\" cy=\"123\" r=\"4\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"#E0B400\"/><circle cx=\"178\" cy=\"122\" r=\"4\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"#E0B400\"/><path d=\"M266,26V122Q266,142 284,142Q302,142 302,122V26\"/><path d=\"M266,62H302V122Q302,142 284,142Q266,142 266,122Z\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"0.08\"/><text x=\"284\" y=\"17.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\" font-weight=\"700\">3°</text><text x=\"284\" y=\"166.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">no reaction</text><text x=\"284\" y=\"186\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\">no H to replace</text><path d=\"M266,62H302V82H266Z\" stroke=\"#E0B400\" stroke-width=\"1.2\" fill=\"#E0B400\" fill-opacity=\"0.55\"/><text x=\"172\" y=\"208.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">C₆H₅SO₂Cl, then KOH solution</text></svg>\n<figcaption>What each tube looks like.</figcaption>\n</figure>\n\n**Primary:** the product <u>dissolves in alkali</u>.\n\n$$\\begin{aligned}&\\ce{C6H5SO2Cl + RNH2}\\\\&\\ce{-> C6H5SO2NHR + HCl}\\end{aligned}$$\n\n<mark>The H left on nitrogen is acidic, because $\\ce{-SO2-}$ pulls electrons strongly.</mark>\n\n**Secondary:** the product is <u>insoluble in alkali</u>; no H is left on nitrogen.\n\n$$\\begin{aligned}&\\ce{C6H5SO2Cl + R2NH}\\\\&\\ce{-> C6H5SO2NR2 + HCl}\\end{aligned}$$\n\n**Tertiary:** <u>no reaction</u>; there is no H on nitrogen to replace.\n\n:::tip Your answer must contain\n- reagent named and formula given\n- soluble, insoluble, no reaction\n- the acidic N–H as the reason\n:::\n\n**Marks are lost for:** swapping the 1° and 2° results; “soluble in water” for “soluble in alkali”.",
     "scheme": [
       {
         "step": "The amine is shaken with benzenesulphonyl chloride ($\\ce{C6H5SO2Cl}$, Hinsberg's reagent) in the presence of alkali. **Primary amine:** forms N-alkylbenzenesulphonamide, which is *soluble in alkali* because the H on nitrogen is acidic.",
@@ -223,7 +227,7 @@
     "stars": 2,
     "label": "PYQ-style",
     "stem": "(a) Give reasons: (i) direct nitration of aniline gives a substantial amount of m-nitroaniline; (ii) aromatic primary amines cannot be prepared by Gabriel phthalimide synthesis; (iii) $\\ce{(CH3)2NH}$ is a stronger base than $\\ce{(CH3)3N}$ in aqueous solution. [3]<br>\n(b) Give one chemical test each to distinguish (i) aniline and N-methylaniline, (ii) ethanamine and aniline. [2]",
-    "model_answer": "(a)(i) In the strongly acidic nitrating mixture aniline is protonated to the anilinium ion, which is meta-directing. [1]<br>\n(ii) Aryl halides do not undergo nucleophilic substitution with the phthalimide anion (the C–X bond has partial double-bond character). [1]<br>\n(iii) The protonated secondary amine is better stabilised by hydrogen bonding with water (two N–H) and is less crowded than the protonated tertiary amine (one N–H); this outweighs the extra +I effect in the tertiary amine. [1]<br>\n(b)(i) **Carbylamine test:** on heating with $\\ce{CHCl3}$ and alcoholic KOH, aniline gives a foul-smelling isocyanide; N-methylaniline (a secondary amine) does not. [1]<br>\n(ii) **Azo dye test:** treat with $\\ce{NaNO2}$ + HCl at 273–278 K, then add alkaline $\\beta$-naphthol. Aniline gives an orange-red dye; ethanamine gives off $\\ce{N2}$ bubbles and no dye. [1]",
+    "model_answer": "*How much to write: 14 lines · 9 minutes*\n\n**(a)(i)** In the strongly acidic mixture aniline is protonated to the <u>anilinium ion</u>, $\\ce{C6H5NH3+}$. It has no lone pair to give and is <mark>meta-directing</mark>.\n\n**(a)(ii)** The method needs phthalimide’s anion to displace a halide. <u>Aryl halides do not undergo nucleophilic substitution</u>, because the C–X bond has partial double-bond character.\n\n**(a)(iii)** In water, $\\ce{(CH3)2NH2+}$ has <u>two N–H bonds</u> for hydrogen bonding; $\\ce{(CH3)3NH+}$ has <u>one</u> and is more crowded. Poorer <u>solvation</u> outweighs the extra +I effect.\n\n**(b)(i) Carbylamine test:** warm with $\\ce{CHCl3}$ and alcoholic KOH. Aniline (1°) gives a <u>foul smell</u>; N-methylaniline (2°) does not.\n\n$$\\begin{aligned}&\\ce{C6H5NH2 + CHCl3 + 3KOH}\\\\&\\ce{->[\\Delta] C6H5NC + 3KCl}\\\\&\\ce{+ 3H2O}\\end{aligned}$$\n\n**(b)(ii) Azo dye test:** $\\ce{NaNO2}$ + HCl at 273–278 K, then alkaline 2-naphthol. Aniline gives an <u>orange-red dye</u>; ethanamine only bubbles of $\\ce{N2}$.\n\n:::tip Your answer must contain\n- anilinium ion and <u>meta-directing</u>\n- no substitution on aryl halides\n- solvation, with the number of N–H bonds\n- what is seen with <u>both</u> compounds in (b)\n:::\n\n**Marks are lost for:** saying –NH₂ is meta-directing; carbylamine in (b)(ii), which both amines give.",
     "scheme": [
       {
         "step": "(a)(i) In the strongly acidic nitrating mixture aniline is protonated to the anilinium ion, which is meta-directing.",
@@ -265,7 +269,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a).** The diazonium ion couples at the para position of phenol to give p-hydroxyazobenzene (orange).",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "Coupling keeps both nitrogen atoms."
   },
   {
     "id": "chem-c09-q02",
@@ -283,7 +288,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a).** Protection prevents oxidation and formation of the meta-directing anilinium ion, and gives mainly the para product.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "Where can the lone pair of acetanilide go besides the ring?"
   },
   {
     "id": "chem-c09-q03",
@@ -298,7 +304,7 @@
         "id": "i",
         "stem": "Write the equation for the reaction of aniline with sodium nitrite and hydrochloric acid in the cold.",
         "marks": 1,
-        "model_answer": "$\\begin{gathered}\\ce{C6H5NH2 + NaNO2 + 2HCl}\\\\ \\ce{->[273-278 K] C6H5N2+Cl-}\\\\ \\text{+ }\\ce{NaCl + 2H2O}\\end{gathered}$ [1]",
+        "model_answer": "$\\begin{gathered}\\ce{C6H5NH2 + NaNO2 + 2HCl}\\\\ \\ce{->[273-278 K] C6H5N2+Cl-}\\\\ \\text{+ }\\ce{NaCl + 2H2O}\\end{gathered}$",
         "scheme": [
           {
             "step": "$\\begin{gathered}\\ce{C6H5NH2 + NaNO2 + 2HCl}\\\\ \\ce{->[273-278 K] C6H5N2+Cl-}\\\\ \\text{+ }\\ce{NaCl + 2H2O}\\end{gathered}$",
@@ -310,7 +316,7 @@
         "id": "ii",
         "stem": "Why must the mixture be kept in ice and the product used at once?",
         "marks": 1,
-        "model_answer": "The diazonium salt is unstable: above about 278 K it decomposes, reacting with water to give phenol and nitrogen. [1]",
+        "model_answer": "The diazonium salt is unstable: above about 278 K it decomposes, reacting with water to give phenol and nitrogen.",
         "scheme": [
           {
             "step": "The diazonium salt is unstable: above about 278 K it decomposes, reacting with water to give phenol and nitrogen.",
@@ -322,7 +328,7 @@
         "id": "iii",
         "stem": "Name the product and its colour when the cold solution is added to phenol in alkaline medium. Why are such compounds coloured?",
         "marks": 2,
-        "model_answer": "p-Hydroxyazobenzene (4-hydroxyazobenzene), an orange dye, formed by coupling at the para position. [1] The two rings joined through –N=N– form an extended conjugated system that absorbs visible light. [1]",
+        "model_answer": "p-Hydroxyazobenzene (4-hydroxyazobenzene), an orange dye, formed by coupling at the para position. The two rings joined through –N=N– form an extended conjugated system that absorbs visible light.",
         "scheme": [
           {
             "step": "p-Hydroxyazobenzene (4-hydroxyazobenzene), an orange dye, formed by coupling at the para position.",
@@ -336,7 +342,8 @@
       }
     ],
     "hint": "The first step is diazotisation; the second is coupling. Ask what the diazonium salt does if it warms up.",
-    "source_note": "Added Nov 2026 (from the old case-based angles)"
+    "source_note": "Added Nov 2026 (from the old case-based angles)",
+    "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(i)** <u>Diazotisation</u>:\n\n$$\\begin{aligned}&\\ce{C6H5NH2 + NaNO2 + 2HCl}\\\\&\\ce{->[273-278 K]}\\\\&\\ce{C6H5N2+Cl- + NaCl + 2H2O}\\end{aligned}$$\n\n**(ii)** The diazonium salt is <u>unstable</u>. If it warms up it reacts with water and gives <u>phenol</u> and nitrogen.\n\n**(iii)** <mark>4-Hydroxyazobenzene, an orange dye</mark>, formed by coupling at the <u>para</u> position. The two rings and the –N=N– bridge form one long <u>conjugated system</u>, which absorbs visible light.\n\n:::tip Your answer must contain\n- 273–278 K in (i)\n- phenol as the product of warming\n- name, colour and conjugation in (iii)\n:::\n\n**Marks are lost for:** a missing temperature; “it is coloured because of nitrogen” with no mention of conjugation."
   },
   {
     "id": "chem-c09-q04",
@@ -485,5 +492,411 @@
       }
     ],
     "topic": "Physical properties"
+  },
+  {
+    "id": "chem-c09-q10",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "How many **primary** amines have the formula $\\ce{C4H11N}$?",
+    "topic": "Isomers",
+    "hint": "Put –NH₂ on every different carbon of butane, then of 2-methylpropane.",
+    "model_answer": "**(c) 4.** Butan-1-amine, butan-2-amine, 2-methylpropan-1-amine and 2-methylpropan-2-amine. (Three more are 2° and one is 3°: eight in all.)",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "chem-c09-q11",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The IUPAC name of $\\ce{(CH3CH2)2NCH3}$ is",
+    "topic": "Naming",
+    "hint": "The parent is the longest carbon chain; the other two groups wear an N.",
+    "model_answer": "**(b).** The longest chain is ethane. One ethyl and one methyl group sit on nitrogen, in alphabetical order.",
+    "options": [
+      "N,N-diethylmethanamine",
+      "N-ethyl-N-methylethanamine",
+      "pentan-3-amine",
+      "N-methyldiethanamine"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "chem-c09-q12",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Which of these has the **largest** p$K_b$ in water?",
+    "topic": "Basicity",
+    "hint": "Largest pKb means weakest base.",
+    "model_answer": "**(d) aniline**, 9.38. Its lone pair is shared with the ring. N-Methylaniline is just a little stronger (9.30), and both ethylamines are far stronger.",
+    "options": [
+      "$\\ce{(C2H5)2NH}$",
+      "$\\ce{C2H5NH2}$",
+      "$\\ce{C6H5NHCH3}$",
+      "$\\ce{C6H5NH2}$"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "chem-c09-q13",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Benzenediazonium chloride is treated with $\\ce{HBF4}$, and the solid is heated with aqueous $\\ce{NaNO2}$ and copper. The product is",
+    "topic": "Diazonium salts",
+    "hint": "Heating the dry solid alone gives fluorobenzene. Here another group is on offer.",
+    "model_answer": "**(a) nitrobenzene.** The diazonium group is replaced by –NO₂. Heating the fluoroborate alone would give fluorobenzene.",
+    "options": [
+      "nitrobenzene",
+      "fluorobenzene",
+      "aniline",
+      "phenol"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "chem-c09-q14",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Methanamine in water precipitates hydrated iron(III) oxide from ferric chloride solution.<br>**Reason (R):** Methanamine takes a proton from water and sets $\\ce{OH-}$ ions free.",
+    "topic": "Basicity",
+    "hint": "What does iron(III) do when it meets hydroxide ions?",
+    "model_answer": "**(a).** Methanamine takes $\\ce{H+}$ from water and leaves $\\ce{OH-}$. The $\\ce{OH-}$ ions precipitate iron(III) as the brown hydrated oxide, so R explains A.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "chem-c09-q15",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Aniline cannot be made by the Gabriel phthalimide synthesis.<br>**Reason (R):** Phthalimide does not react with potassium hydroxide.",
+    "topic": "Preparation",
+    "hint": "Check each step of the method. Which one fails with a benzene ring?",
+    "model_answer": "**(c).** A is true, because aryl halides do not undergo nucleophilic substitution. R is false: the N–H of phthalimide is acidic and KOH removes it easily.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "chem-c09-q16",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Give one chemical test to distinguish between (i) aniline and benzylamine, (ii) methylamine and dimethylamine.",
+    "topic": "Tests",
+    "hint": "In (i) both are primary, so ask about the ring. In (ii) ask about the class.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(i) <u>Azo dye test</u>:** add $\\ce{NaNO2}$ and dilute HCl at <u>273–278 K</u>, then alkaline 2-naphthol. Aniline gives an <u>orange-red dye</u>. Benzylamine gives bubbles of nitrogen and no dye, <mark>because its –NH₂ is not on the ring</mark>.\n\n**(ii) <u>Carbylamine test</u>:** warm with $\\ce{CHCl3}$ and alcoholic KOH. Methylamine (1°) gives a <u>foul-smelling isocyanide</u>. Dimethylamine (2°) gives none.\n\n:::tip Your answer must contain\n- reagents and conditions\n- what is seen with both compounds\n:::\n\n**Marks are lost for:** using carbylamine in (i), where both give it; naming the test with no observation.",
+    "scheme": [
+      {
+        "step": "(i) Azo dye test with reagents (½); dye with aniline only (½)",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Carbylamine test with reagents (½); smell with methylamine only (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q17",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Aniline is warmed with excess methyl iodide in the presence of sodium carbonate solution. (a) Name the final organic ion and write its formula. (b) Why does the reaction not stop at N-methylaniline?",
+    "topic": "Alkylation",
+    "hint": "After each step, look at nitrogen. Does it still have a lone pair?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(a)** $\\ce{C6H5N(CH3)3+}$, the <u>N,N,N-trimethylanilinium ion</u>.\n\n$$\\begin{aligned}&\\ce{C6H5NH2 + 3CH3I}\\\\&\\ce{->[Na2CO3]}\\\\&\\ce{C6H5N(CH3)3+ I- + 2HI}\\end{aligned}$$\n\n(The carbonate takes up the HI.)\n\n**(b)** <mark>N-Methylaniline still has a lone pair on nitrogen</mark>, so it is a <u>nucleophile</u> and attacks another $\\ce{CH3I}$. The process stops only when nitrogen carries four groups and <u>no lone pair</u>.\n\n:::tip Your answer must contain\n- the quaternary ion with its + charge\n- lone pair and nucleophile in (b)\n:::\n\n**Marks are lost for:** stopping at N,N-dimethylaniline; leaving out the positive charge.",
+    "scheme": [
+      {
+        "step": "(a) Formula with charge (½) and name (½)",
+        "marks": 1
+      },
+      {
+        "step": "(b) Lone pair remains, so the product is still a nucleophile (½); ends at the quaternary ion (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q18",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Give reasons: (i) ethanamine is soluble in water but aniline is almost insoluble; (ii) amines are less acidic than alcohols of similar molar mass.",
+    "topic": "Properties",
+    "hint": "(i) Compare the size of the carbon part. (ii) Compare the ions left after H⁺ goes.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(i)** Ethanamine forms <u>hydrogen bonds with water</u>, and its carbon part is small. In aniline the <mark>large hydrophobic benzene ring</mark> keeps water away.\n\n**(ii)** Losing $\\ce{H+}$ leaves $\\ce{RNH-}$ from an amine and $\\ce{RO-}$ from an alcohol. <u>Oxygen is more electronegative than nitrogen</u>, so $\\ce{RO-}$ holds the negative charge better and forms more easily.\n\n:::tip Your answer must contain\n- hydrogen bonding and the size of the carbon part\n- the two ions and electronegativity\n:::\n\n**Marks are lost for:** saying only “aniline is organic”; confusing acidic with basic strength.",
+    "scheme": [
+      {
+        "step": "(i) H-bonding of ethanamine (½); large hydrophobic ring in aniline (½)",
+        "marks": 1
+      },
+      {
+        "step": "(ii) RO⁻ is more stable than RNH⁻ (½) because O is more electronegative (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q19",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "How will you carry out these conversions? (i) nitrobenzene to 3-bromophenol (ii) benzamide to fluorobenzene (iii) nitromethane to dimethylamine",
+    "topic": "Conversions",
+    "hint": "(i) Bromine must go in while the meta director is still there. (ii) Amide to amine first. (iii) Reduce, make the isocyanide, reduce again.",
+    "model_answer": "*How much to write: three conversions with reagents · 5 minutes*\n\n**(i)** <mark>Brominate first, while –NO₂ still directs meta.</mark>\n\n$$\\begin{aligned}&\\ce{C6H5NO2}\\xrightarrow{\\ce{Br2/Fe}}\\ce{m-BrC6H4NO2}\\\\&\\xrightarrow{\\ce{Sn/HCl}}\\ce{m-BrC6H4NH2}\\\\&\\xrightarrow[\\text{273–278 K}]{\\ce{NaNO2/HCl}}\\ce{m-BrC6H4N2+Cl-}\\\\&\\xrightarrow[\\text{warm}]{\\ce{H2O}}\\ce{m-BrC6H4OH}\\end{aligned}$$\n\n**(ii)**\n\n$$\\begin{aligned}&\\ce{C6H5CONH2}\\xrightarrow{\\ce{Br2/NaOH}}\\ce{C6H5NH2}\\\\&\\xrightarrow[\\text{273–278 K}]{\\ce{NaNO2/HCl}}\\ce{C6H5N2+Cl-}\\\\&\\xrightarrow{\\ce{HBF4}}\\ce{C6H5N2+BF4-}\\xrightarrow{\\Delta}\\ce{C6H5F}\\end{aligned}$$\n\n**(iii)**\n\n$$\\begin{aligned}&\\ce{CH3NO2}\\xrightarrow{\\ce{Sn/HCl}}\\ce{CH3NH2}\\\\&\\xrightarrow[\\Delta]{\\ce{CHCl3/KOH}}\\ce{CH3NC}\\\\&\\xrightarrow{\\ce{H2/Ni}}\\ce{CH3NHCH3}\\end{aligned}$$\n\n:::tip Your answer must contain\n- bromination before reduction in (i)\n- the fluoroborate in (ii)\n- the isocyanide in (iii)\n:::\n\n**Marks are lost for:** reducing first in (i), which sends bromine to ortho and para; HF in place of $\\ce{HBF4}$ in (ii).",
+    "scheme": [
+      {
+        "step": "(i) m-bromonitrobenzene (½), then amine, diazonium salt and warm water (½)",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Hoffmann to aniline (½); diazonium salt, HBF₄ and heat (½)",
+        "marks": 1
+      },
+      {
+        "step": "(iii) CH₃NH₂, then CH₃NC (½), reduced to (CH₃)₂NH (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q20",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A student has an ether solution of aniline, phenol and nitrobenzene. Using only dilute HCl, NaOH solution and ether, describe how to obtain each one separately, and explain why the plan works.",
+    "topic": "Separation",
+    "hint": "One is a base, one is an acid and one is neither. A charge moves a molecule into water.",
+    "model_answer": "*How much to write: three steps and the reason · 5 minutes*\n\n**Idea:** <mark>a molecule that becomes an ion moves from ether into water.</mark>\n\n**Step 1.** Shake with <u>dilute HCl</u>. Only aniline is a base:\n\n$$\\ce{C6H5NH2 + H+ -> C6H5NH3+}$$\n\nRun off the water layer. Add NaOH until alkaline: aniline separates. Extract it with fresh ether.\n\n**Step 2.** Shake the remaining ether with <u>NaOH solution</u>. Only phenol is an acid:\n\n$$\\ce{C6H5OH + OH- -> C6H5O- + H2O}$$\n\nRun off the water layer and add HCl: phenol comes back.\n\n**Step 3.** <u>Nitrobenzene</u> is neither acid nor base. It stays in the ether; evaporate the ether to get it.\n\n:::tip Your answer must contain\n- the base with acid, the acid with alkali\n- how each one is recovered\n- the reason: ions prefer water\n:::\n\n**Marks are lost for:** forgetting to recover the free aniline and phenol; adding acid and alkali together.",
+    "scheme": [
+      {
+        "step": "Dilute HCl extracts aniline as its salt; NaOH frees it",
+        "marks": 1
+      },
+      {
+        "step": "NaOH extracts phenol as phenoxide; HCl frees it",
+        "marks": 1
+      },
+      {
+        "step": "Nitrobenzene stays in ether (½); reason: only ions move to water (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q21",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Calculate the pH at 298 K of 0.10 mol L⁻¹ solutions of (a) aniline, p$K_b$ = 9.38, and (b) trimethylamine, p$K_b$ = 4.22. (c) Which is the stronger base, and by what factor? (Take $[\\ce{OH-}]\\approx\\sqrt{K_bc}$.)",
+    "topic": "Basicity",
+    "hint": "Turn pKb into Kb, find [OH⁻], then pOH, then pH.",
+    "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Given:** $c$ = 0.10 mol L⁻¹; p$K_b$ = 9.38 and 4.22<br>\n**To find:** pH of each, and the ratio of $K_b$<br>\n**Formula:** $[\\ce{OH-}]=\\sqrt{K_bc}$, pH = 14 − pOH\n\n**(a) Aniline:** $K_b=10^{-9.38}=4.17\\times10^{-10}$\n\n$$\\begin{aligned}&[\\ce{OH-}]=\\sqrt{4.17\\times10^{-11}}\\\\&=6.46\\times10^{-6}\\ \\text{mol L}^{-1}\\\\&\\text{pOH}=5.19\\end{aligned}$$\n\n$$\\boxed{\\text{pH}=8.81}$$\n\n**(b) Trimethylamine:** $K_b=10^{-4.22}=6.03\\times10^{-5}$\n\n$$\\begin{aligned}&[\\ce{OH-}]=\\sqrt{6.03\\times10^{-6}}\\\\&=2.45\\times10^{-3}\\ \\text{mol L}^{-1}\\\\&\\text{pOH}=2.61\\end{aligned}$$\n\n$$\\boxed{\\text{pH}=11.39}$$\n\n**(c)** <mark>Trimethylamine is stronger</mark>, by\n\n$$10^{9.38-4.22}=10^{5.16}\\approx1.4\\times10^{5}$$\n\nIts lone pair is <u>free</u>; aniline’s is shared with the ring.\n\n:::tip Your answer must contain\n- $K_b$ from p$K_b$\n- pOH before pH\n- the ratio as a power of ten\n:::\n\n**Marks are lost for:** giving pOH as the pH; dividing the two p$K_b$ values.",
+    "scheme": [
+      {
+        "step": "(a) [OH⁻] = 6.46 × 10⁻⁶ mol L⁻¹, pH 8.81",
+        "marks": 1
+      },
+      {
+        "step": "(b) [OH⁻] = 2.45 × 10⁻³ mol L⁻¹, pH 11.39",
+        "marks": 1
+      },
+      {
+        "step": "(c) Trimethylamine (½), by about 1.4 × 10⁵ (½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q22",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "0.59 g of an amine X, $\\ce{C3H9N}$, reacts with nitrous acid and gives 224 mL of nitrogen at STP (22.4 L mol⁻¹). The alcohol formed gives a yellow precipitate with iodine and alkali. (a) Show that X has one primary –NH₂ group. (b) Identify X. (c) Write the equations for its reaction with nitrous acid and with $\\ce{CHCl3}$ and alcoholic KOH.",
+    "topic": "Word problems",
+    "hint": "Compare moles of gas with moles of amine. Then ask which C₃ alcohol gives iodoform.",
+    "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**(a)** Moles of X $=\\dfrac{0.59}{59}=0.010$; moles of $\\ce{N2}=\\dfrac{224}{22400}=0.010$\n\nOne mole of X gives <u>one mole of nitrogen</u>. Only a primary aliphatic amine does this, so X has one –NH₂ group.\n\n**(b)** The alcohol gives <u>iodoform</u>, so it contains $\\ce{CH3CH(OH)-}$: it is propan-2-ol.\n\n<mark>X is propan-2-amine</mark>, $\\ce{(CH3)2CHNH2}$.\n\n**(c)**\n\n$$\\begin{aligned}&\\ce{(CH3)2CHNH2 + HNO2}\\\\&\\ce{-> (CH3)2CHOH + N2 + H2O}\\end{aligned}$$\n\n$$\\begin{aligned}&\\ce{(CH3)2CHNH2 + CHCl3}\\\\&\\ce{+ 3KOH ->[\\Delta] (CH3)2CHNC}\\\\&\\ce{+ 3KCl + 3H2O}\\end{aligned}$$\n\n:::tip Your answer must contain\n- the mole ratio 1 : 1\n- iodoform used to choose between the two alcohols\n- two balanced equations\n:::\n\n**Marks are lost for:** choosing propan-1-amine, whose alcohol gives no iodoform; RCN in place of RNC.",
+    "scheme": [
+      {
+        "step": "(a) 0.010 mol of each, so one –NH₂ group",
+        "marks": 1
+      },
+      {
+        "step": "(b) Iodoform means propan-2-ol, so X is propan-2-amine",
+        "marks": 1
+      },
+      {
+        "step": "(c) Two equations (½ + ½)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q23",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "*A dentist’s injection carries a local anaesthetic such as lidocaine, a tertiary amine. It is supplied as its hydrochloride. Near the nerve, only the free amine B can cross the fatty membrane; the ion $\\ce{BH+}$ cannot. The p$K_a$ of $\\ce{BH+}$ is 7.9. Healthy tissue has a pH of 7.4. Inflamed gum can be more acidic, say pH 6.4.*",
+    "topic": "Amine salts",
+    "hint": "Use [B]/[BH⁺] = 10^(pH − pKa), then turn the ratio into a share of the total.",
+    "model_answer": "*How much to write: 9 lines · 7 minutes*\n\n**(i)** The salt is <u>ionic</u>, so it dissolves in water; the free amine is oily and hardly dissolves.\n\n**(ii)** $\\dfrac{[\\ce{B}]}{[\\ce{BH+}]}=10^{7.4-7.9}=10^{-0.5}=0.316$\n\n$$\\text{share of B}=\\frac{0.316}{1.316}=\\boxed{24\\ \\%}$$\n\n**(iii)** $\\dfrac{[\\ce{B}]}{[\\ce{BH+}]}=10^{6.4-7.9}=10^{-1.5}=0.0316$\n\n$$\\text{share of B}=\\frac{0.0316}{1.0316}=\\boxed{3.1\\ \\%}$$\n\n<mark>About eight times less free amine reaches the nerve</mark>, so the injection works poorly.\n\n**OR** No precipitate forms. A <u>tertiary</u> amine has no H on nitrogen to replace, so it does not react with Hinsberg’s reagent. It also gives no foul smell with $\\ce{CHCl3}$ and alcoholic KOH, because only <u>primary</u> amines form isocyanides.\n\n:::tip Your answer must contain\n- ionic salt, soluble in water\n- the ratio as a power of ten, then the <u>share</u>\n- a comparison in (iii)\n:::\n\n**Marks are lost for:** giving the ratio 0.316 as the share; using p$K_a$ − pH, which turns the answer upside down.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Why is the anaesthetic supplied as its hydrochloride and not as the free amine?",
+        "marks": 1,
+        "model_answer": "The hydrochloride is ionic and dissolves in water; the free amine is almost insoluble.",
+        "scheme": [
+          {
+            "step": "Ionic salt, soluble in water",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "What percentage is present as the free amine at pH 7.4?",
+        "marks": 1,
+        "model_answer": "$[\\ce{B}]/[\\ce{BH+}]=10^{-0.5}=0.316$, so the share is 0.316/1.316 = 24 %.",
+        "scheme": [
+          {
+            "step": "Ratio 0.316, share 24 %",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the percentage of free amine at pH 6.4 and say what it means for the patient. **OR** What do you expect when lidocaine’s tertiary amine group meets (a) Hinsberg’s reagent and (b) $\\ce{CHCl3}$ with alcoholic KOH? Give reasons.",
+        "marks": 2,
+        "model_answer": "Ratio $10^{-1.5}=0.0316$, share 3.1 %. About eight times less free amine crosses the membrane, so the gum is hard to numb. **OR** (a) No reaction: no H on nitrogen. (b) No foul smell: only primary amines form isocyanides.",
+        "scheme": [
+          {
+            "step": "Share 3.1 % (or: no reaction with Hinsberg’s reagent, no H on N)",
+            "marks": 1
+          },
+          {
+            "step": "About eight times less crosses, so numbing is poor (or: no isocyanide, it is not a primary amine)",
+            "marks": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q24",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "An aromatic compound A, $\\ce{C7H7NO}$, reacts with bromine and KOH to give B, $\\ce{C6H7N}$. With $\\ce{NaNO2}$ and HCl at 273–278 K, B gives C. C gives an orange dye D with alkaline phenol. With CuCN, C gives E, which on acidic hydrolysis gives F, $\\ce{C7H6O2}$.<br>(a) Identify A to F. [3]<br>(b) Write the equation for A → B. [1]<br>(c) 12.1 g of A gave 7.44 g of B. Find the percentage yield. [1]",
+    "topic": "Word problems",
+    "hint": "The step with bromine and KOH removes one carbon. The step with CuCN brings one back.",
+    "model_answer": "*How much to write: 14 lines and one drawing · 9 minutes*\n\n**(a)** Bromine and KOH turn an amide into an amine with one carbon fewer: <u>Hoffmann bromamide degradation</u>. B, $\\ce{C6H7N}$, is aromatic, so it is aniline.\n\n- **A** = benzamide, $\\ce{C6H5CONH2}$\n- **B** = aniline, $\\ce{C6H5NH2}$\n- **C** = benzenediazonium chloride, $\\ce{C6H5N2+Cl-}$\n- **D** = 4-hydroxyazobenzene\n- **E** = benzonitrile, $\\ce{C6H5CN}$\n- **F** = benzoic acid, $\\ce{C6H5COOH}$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 170\" role=\"img\" aria-label=\"4-Hydroxyazobenzene, two rings joined by an azo link\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M94,80L79,106L49,106L34,80L49,54L79,54Z\" fill=\"#E0B400\" fill-opacity=\"0.25\"/><path d=\"M86.7,81.3L76.5,99\"/><path d=\"M51.6,99L41.3,81.3\"/><path d=\"M53.8,59.7L74.2,59.7\"/><path d=\"M260,80L245,106L215,106L200,80L215,54L245,54Z\" fill=\"#E0B400\" fill-opacity=\"0.25\"/><path d=\"M252.7,81.3L242.4,99\"/><path d=\"M217.6,99L207.3,81.3\"/><path d=\"M219.8,59.7L240.2,59.7\"/><text x=\"122\" y=\"86\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">N</text><text x=\"172\" y=\"86\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"17\" font-weight=\"700\">N</text><path d=\"M94,80L113,80\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M131,77.6L163,77.6\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M131,82.4L163,82.4\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M181,80L200,80\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M260,80L284,80\"/><text x=\"290\" y=\"85.6\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">OH</text><text x=\"64\" y=\"140.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">from the salt</text><text x=\"230\" y=\"140.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">from phenol</text><text x=\"147\" y=\"50.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">azo link</text><text x=\"172\" y=\"164.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">one unbroken path of double bonds: orange</text></svg>\n<figcaption>D, the orange dye.</figcaption>\n</figure>\n\n**(b)**\n\n$$\\begin{aligned}&\\ce{C6H5CONH2 + Br2}\\\\&\\ce{+ 4KOH -> C6H5NH2}\\\\&\\ce{+ K2CO3 + 2KBr + 2H2O}\\end{aligned}$$\n\n**(c)** Moles of A $=\\dfrac{12.1}{121}=0.100$. One mole of A gives one mole of B.\n\nMass expected $=0.100\\times93=9.30$ g\n\n$$\\text{yield}=\\frac{7.44}{9.30}\\times100=\\boxed{80\\ \\%}$$\n\n<mark>The carbon lost from A to B is regained from C to E.</mark>\n\n:::tip Your answer must contain\n- a name or structure for all six\n- 4 KOH in (b)\n- the 1 : 1 mole ratio in (c)\n:::\n\n**Marks are lost for:** taking A as an amine; an unbalanced Hoffmann equation; 7.44/12.1 as the yield.",
+    "scheme": [
+      {
+        "step": "(a) A and B, with the Hoffmann reaction named",
+        "marks": 1
+      },
+      {
+        "step": "(a) C and D",
+        "marks": 1
+      },
+      {
+        "step": "(a) E and F",
+        "marks": 1
+      },
+      {
+        "step": "(b) Balanced equation with 4 KOH",
+        "marks": 1
+      },
+      {
+        "step": "(c) 9.30 g expected; yield 80 %",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-c09-q25",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "(a) Show how you would convert (i) methanamine into ethanamine and (ii) ethanamine into methanamine. [2 + 2]<br>(b) In which step is the carbon gained, and in which is it lost? [1]",
+    "topic": "Conversions",
+    "hint": "Going up needs cyanide. Coming down needs an amide.",
+    "model_answer": "*How much to write: 12 lines, or one drawing with all reagents · 9 minutes*\n\n**(a)(i) One carbon up**\n\n$$\\begin{aligned}&\\ce{CH3NH2}\\xrightarrow{\\ce{HNO2}}\\ce{CH3OH}\\\\&\\xrightarrow{\\ce{PCl5}}\\ce{CH3Cl}\\xrightarrow{\\ce{KCN}}\\ce{CH3CN}\\\\&\\xrightarrow{\\ce{LiAlH4}}\\ce{CH3CH2NH2}\\end{aligned}$$\n\n**(a)(ii) One carbon down**\n\n$$\\begin{aligned}&\\ce{C2H5NH2}\\xrightarrow{\\ce{HNO2}}\\ce{C2H5OH}\\\\&\\xrightarrow{\\ce{K2Cr2O7/H+}}\\ce{CH3COOH}\\\\&\\xrightarrow[\\Delta]{\\ce{NH3}}\\ce{CH3CONH2}\\\\&\\xrightarrow{\\ce{Br2/NaOH}}\\ce{CH3NH2}\\end{aligned}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 300\" role=\"img\" aria-label=\"A loop from methanamine to ethanamine and back\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"112\" y=\"8\" width=\"120\" height=\"34\" rx=\"8\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"#E0B400\"/><text x=\"172\" y=\"30.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">C₂H₅NH₂</text><rect x=\"112\" y=\"258\" width=\"120\" height=\"34\" rx=\"8\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"#E0B400\"/><text x=\"172\" y=\"280.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"16\" font-weight=\"700\">CH₃NH₂</text><text x=\"58\" y=\"209.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">CH₃OH</text><text x=\"58\" y=\"145.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">CH₃Cl</text><text x=\"58\" y=\"81.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">CH₃CN</text><text x=\"286\" y=\"81.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">C₂H₅OH</text><text x=\"286\" y=\"145.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">CH₃COOH</text><text x=\"286\" y=\"209.2\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"15\">CH₃CONH₂</text><path d=\"M110,268L70,222.5\" stroke-width=\"1.6\"/><path d=\"M66,218L74,221.6L68.6,226.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M58,190L58,160\" stroke-width=\"1.6\"/><path d=\"M58,154L61.6,162L54.4,162Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M58,126L58,96\" stroke-width=\"1.6\"/><path d=\"M58,90L61.6,98L54.4,98Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M66,64L105.1,35.5\" stroke-width=\"1.6\"/><path d=\"M110,32L105.6,39.6L101.4,33.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M234,32L273.1,60.5\" stroke-width=\"1.6\"/><path d=\"M278,64L269.4,62.2L273.6,56.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M286,90L286,120\" stroke-width=\"1.6\"/><path d=\"M286,126L282.4,118L289.6,118Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M286,154L286,184\" stroke-width=\"1.6\"/><path d=\"M286,190L282.4,182L289.6,182Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M278,218L238,263.5\" stroke-width=\"1.6\"/><path d=\"M234,268L236.6,259.6L242,264.4Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"104\" y=\"238.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">HNO₂</text><text x=\"68\" y=\"176.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">PCl₅</text><text x=\"68\" y=\"112.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">KCN</text><text x=\"102\" y=\"64.2\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">LiAlH₄</text><text x=\"242\" y=\"64.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">HNO₂</text><text x=\"276\" y=\"112.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">[O]</text><text x=\"276\" y=\"176.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">NH₃, heat</text><text x=\"240\" y=\"238.2\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">Br₂/NaOH</text></svg>\n<figcaption>The same two routes as one loop.</figcaption>\n</figure>\n\n**(b)** The carbon is <u>gained</u> when <mark>$\\ce{CN-}$ replaces chlorine</mark>. It is <u>lost</u> in the <mark>Hoffmann bromamide step</mark>, as carbonate.\n\n:::tip Your answer must contain\n- every intermediate, with a reagent on every arrow\n- the nitrile going up, the amide coming down\n- both steps named in (b)\n:::\n\n**Marks are lost for:** $\\ce{CH3Cl + NH3}$, which adds no carbon; reducing the amide with $\\ce{LiAlH4}$, which keeps the carbon.",
+    "scheme": [
+      {
+        "step": "(a)(i) CH₃OH and CH₃Cl with reagents",
+        "marks": 1
+      },
+      {
+        "step": "(a)(i) CH₃CN, then LiAlH₄",
+        "marks": 1
+      },
+      {
+        "step": "(a)(ii) C₂H₅OH and CH₃COOH with reagents",
+        "marks": 1
+      },
+      {
+        "step": "(a)(ii) CH₃CONH₂, then Br₂/NaOH",
+        "marks": 1
+      },
+      {
+        "step": "(b) Gained with KCN (½); lost in the Hoffmann step (½)",
+        "marks": 1
+      }
+    ]
   }
 ]

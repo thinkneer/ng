@@ -239,6 +239,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-09:** amines become one story when each section asks *where is the lone pair, and is it free?* Keep one colour for one thing: the pair is gold in every drawing.
+- Draw figures through a small helper that measures its own labels. It reports overlaps, labels outside the box and pins on words before any browser opens.
+- A side-column heading (9.6 (a), 9.10) is not in the book's text flow, so it cannot be a recipe anchor. Use the first words of the paragraph beside it.
+- One real failure told honestly (Sandmeyer wanted something else) makes a better famous problem than a harder sum.
 - **26 Dec 2026 · Class 12 Chemistry ch-08:** aldehydes, ketones and acids are one story when each section asks *who attacks the carbonyl carbon, and what happens next?* In the first two the attacker stays; in acids –OH is pushed out.
 - `\ce{CH3CO-}` prints an ion, not an open bond. Write `\ce{CH3CO\bond{-}}`. And `\ce{->[dil. NaOH]}` prints "dil · NaOH": put the words in `\text{…}`. No check catches either, so look at the page.
 - Every `ng-figure` needs two pins or the build fails: plan both while drawing.
