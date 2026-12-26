@@ -1,0 +1,54 @@
+{
+ "id": "two-loops",
+ "in": "level-1",
+ "title": "Follow the heat",
+ "line": "Where 1,200 kW comes from, where it goes, and why more leaves than came in.",
+ "layers": [
+  {
+   "id": "idea",
+   "title": "A chiller does not make cold",
+   "text": "It moves heat. Water comes back from the building at 13 °C, and the chiller takes heat out of it until it leaves at 6 °C. That heat must go somewhere, so it goes into the air above the roof.\n\nHeat does not climb from cold water to hot air by itself. The compressors push it, and their electricity turns into heat as well. So the air receives **both**: 1,200 kW from the water and about 465 kW from the compressors."
+  },
+  {
+   "id": "two-numbers",
+   "title": "Two sums you will do for life",
+   "text": "**Water:** kW = litres a second × 4.19 × temperature drop. For 1,200 kW and 7 degrees: 1,200 ÷ (4.19 × 7) = **41 L/s**.\n\n**Air:** kW out = kW cooled + kW of power. 1,200 + 465 = **1,665 kW**.\n\nThe ratio 1,200 ÷ 465 = 2.6 is the COP of the compressors on a 46 °C day. The fans take a little more on top."
+  },
+  {
+   "id": "project",
+   "title": "On a real tower: Burj Khalifa",
+   "text": "The tower is cooled by a district cooling plant, but **four air-cooled chillers stand on its 155th and 159th floors**. They are standby cooling for the data centres. ([Gulf News, 2009](https://gulfnews.com/amp/story/uae%2Fcool-job-air-conditioning-burj-dubai-1.559999))\n\nOur reading of the choice: an air-cooled chiller needs only power, a small water loop and open air. It can back up a critical room when everything below it stops. That independence is what you sell when you sell this machine."
+  }
+ ],
+ "solve": [
+  {
+   "id": "q-more-out",
+   "title": "“Why does it blow out more heat than it cools?”",
+   "q": "A client reads 1,200 kW on the plate and 1,665 kW in your ventilation note, and thinks one of them is a mistake. Answer in two sentences.",
+   "check": "Everything that enters must leave: the heat from the water, plus the electricity the compressors use. 1,200 + 465 = 1,665 kW, and all of it goes into the air above the roof."
+  },
+  {
+   "id": "q-dubai",
+   "title": "Two chillers for a residential building",
+   "q": "A residential building in Dubai’s airport area was given two air-cooled inverter screw chillers, 1,610 kW in total ([Daikin Applied](https://www.daikinapplied.eu/case-studies/chiller-solution-middle-estern-building)). Say they share it equally, with a 7 K water range (our assumption). What is the flow through each?",
+   "check": "1,610 ÷ 2 = 805 kW each. 805 ÷ (4.19 × 7) = **27.4 L/s** each.\n\nWith a 5 K range it would be 38.4 L/s: 40 % more water, for the same cooling. Bigger pipes and pumps, for the life of the building."
+  },
+  {
+   "id": "q-low-dt",
+   "title": "“The chiller is only giving half”",
+   "q": "The hospital chiller runs with 41 L/s. Water leaves at 6 °C but comes back at only 9 °C. The operator says the chiller is weak. Is it?",
+   "check": "41 × 4.19 × 3 = **515 kW**. It is giving everything the building sends it.\n\nThe water comes back cold because it passed through the building without picking up heat: open bypasses, three-way valves, or coils with too much flow. Look there, not at the chiller."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00#Water carries the heat",
+  "chiller-book/ch-00#Heat in, heat out, and the price of lift"
+ ],
+ "links": [
+  {
+   "to": "hot-afternoon",
+   "why": "the same sums when the air is hotter"
+  }
+ ],
+ "paper": "Draw the heat flow with band widths to scale (1 cm = 200 kW) for a 600 kW chiller at a COP of 3. Label every band."
+}

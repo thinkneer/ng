@@ -1,0 +1,81 @@
+{
+ "id": "level-1",
+ "in": "path",
+ "title": "Level 1 · Read the machine",
+ "line": "On a mild morning, follow the heat and read any chiller from its gauges and two thermometers.",
+ "parts": [
+  {
+   "id": "two-loops",
+   "title": "Follow the heat",
+   "line": "Where 1,200 kW comes from, where it goes, and why more leaves than came in."
+  },
+  {
+   "id": "gauges",
+   "title": "Read a gauge",
+   "line": "Inside a chiller, a pressure is a temperature in disguise."
+  },
+  {
+   "id": "ph-chart",
+   "title": "The chart",
+   "line": "The whole machine as four lines on one chart. Experts think on it."
+  },
+  {
+   "id": "two-readings",
+   "title": "Two thermometers",
+   "line": "Superheat and subcooling: the two gaps that tell you if the machine is healthy."
+  },
+  {
+   "id": "hot-afternoon",
+   "title": "The hot afternoon",
+   "line": "What 52 °C does to capacity, power and pressure, all at once."
+  }
+ ],
+ "layers": [
+  {
+   "id": "order",
+   "title": "Five steps, then the gate",
+   "text": "Walk the steps in order, one or two in a sitting. Each ends with something drawn or worked out on paper.\n\nThen come back here for the gate below. No notes, no phone, about 40 minutes. **Four right out of five passes the level.**"
+  }
+ ],
+ "solve": [
+  {
+   "id": "gate-loop",
+   "title": "Gate 1 · The loop from memory",
+   "q": "A 46 °C day at the hospital, R-134a. Draw the refrigerant loop with its four parts. Write on it the water temperatures, the evaporating and condensing temperatures, and the two gauge pressures.",
+   "check": "Water 13 °C in, 6 °C out. Evaporating about **4 °C**, gauge about **2.4 bar**. Condensing about **60 °C**, gauge about **15.8 bar**.\n\nOrder round the loop: evaporator, compressor, condenser, expansion valve. Right if all four parts are in order and the pressures are within half a bar."
+  },
+  {
+   "id": "gate-heat",
+   "title": "Gate 2 · Numbers for a hotel",
+   "q": "A hotel has two chillers of 850 kW each. Water is 12 °C in and 7 °C out. Take a compressor COP of 2.6. For one chiller find the water flow, the compressor power and the heat thrown into the air.",
+   "check": "Flow = 850 ÷ (4.19 × 5) = **40.6 L/s**.\n\nPower = 850 ÷ 2.6 = **327 kW**.\n\nHeat to the air = 850 + 327 = **1,177 kW**."
+  },
+  {
+   "id": "gate-diagnose",
+   "title": "Gate 3 · Six readings",
+   "q": "R-134a, 46 °C air, full load, a chiller whose evaporator should leave about 5 K of superheat. Suction gauge 1.9 bar, suction pipe 12 °C. Discharge gauge 15.0 bar, liquid pipe 57 °C. Water leaves at 8 °C instead of 6. What are the superheat and subcooling, and what do you suspect first?",
+   "check": "1.9 bar on the gauge is about 0 °C, so superheat = 12 − 0 = **12 K**. High.\n\n15.0 bar on the gauge is about 58 °C, so subcooling = 58 − 57 = **1 K**. Low.\n\nHigh superheat with low subcooling: **short of refrigerant**. Look for the leak first. Then repair it, weigh in the charge on the plate, and check both readings again."
+  },
+  {
+   "id": "gate-client",
+   "title": "Gate 4 · The client’s question",
+   "q": "“The catalogue says 1,360 kW. Your selection says 1,200 kW. Where did my 160 kW go?” Answer in five lines a client can follow.",
+   "check": "A good answer says: the catalogue number is for a **35 °C** day. Your roof is designed for **46 °C**. On a hotter day the refrigerant has to be squeezed harder, so each kilogram cools less. Same machine, same water: about 12 % less cooling. The honest number is the one at your conditions, and that is what you are buying.\n\nIt loses a mark if it says “losses”, or blames the machine."
+  },
+  {
+   "id": "gate-recirculate",
+   "title": "Gate 5 · Its own breath",
+   "q": "The weather is 46 °C, but a new screen wall sends hot air back and the coils breathe 52 °C. The hospital needs three chillers at 1,200 kW each. What happens, and what do you ask for?",
+   "check": "The chiller feels a 52 °C day. In our model each gives about **1,110 kW** and takes about 9 % more power.\n\nThree give about 3,330 kW against 3,600 needed: **270 kW short**. The water drifts up, unless the standby starts.\n\nAsk for: the air temperature measured at the coil face, the maker’s clearance drawing, and an opening in the wall. Setting the water colder or adding refrigerant makes it worse."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00",
+  "chiller-book/ch-01"
+ ],
+ "problems": [
+  "chiller-book/ch-00",
+  "chiller-book/ch-01"
+ ],
+ "paper": "The gate is the paper task: five answers, no notes. Mark yourself with the checks, then rewrite the one you got most wrong."
+}

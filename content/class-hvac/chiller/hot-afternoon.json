@@ -1,0 +1,69 @@
+{
+ "id": "hot-afternoon",
+ "in": "level-1",
+ "title": "The hot afternoon",
+ "line": "What 52 °C does to capacity, power and pressure, all at once.",
+ "layers": [
+  {
+   "id": "idea",
+   "title": "The air sets the top line",
+   "text": "The condenser must be hotter than the air, by about 14 K in our model. So when the air goes from 35 to 52 °C, condensing goes from 49 to 66 °C. The top line of the chart climbs, and the machine pays twice: **less cooling, more work**."
+  },
+  {
+   "id": "table",
+   "title": "One machine, four days",
+   "text": "| Air | Condensing | Gauge | Cooling | Power |\n|---|---|---|---|---|\n| 25° | 39° | 8.9 | 1,500 | 310 |\n| 35° | 49° | 11.8 | 1,360 | 390 |\n| 46° | 60° | 15.8 | 1,200 | 465 |\n| 52° | 66° | 18.3 | 1,110 | 505 |\n\nGauge in bar, cooling and compressor power in kW, always 6 °C water. Our cycle model for R-134a. A real machine differs, but it bends the same way."
+  },
+  {
+   "id": "dirty",
+   "title": "A dirty coil is a hotter day",
+   "text": "Let sand lift the gap from 14 K to 20 K on a 46 °C day. Condensing goes to 66 °C. Look at the table: **that is the 52 °C day**, though the weather has not changed.\n\nThis is the sentence to remember in August. Clean the coil, and you cool the weather by six degrees."
+  },
+  {
+   "id": "codes",
+   "title": "Which temperature do you design for?",
+   "text": "It is a decision, and authorities word it differently.\n\n**Dubai hospitals:** loads at 46 °C dry bulb, but 47.6 °C is recommended for selecting air-cooled equipment, to allow for the coming 20 years. More than 100 tons means screw compressors. N+1 is the normal level. ([Dubai Health Authority, health facility guidelines, Part E](https://services.dha.gov.ae/tahpi-app/HealthFacilityGuidelines/Guidelines/FileContent/Preview/DHAHFG/Part%20E_2%20-%20Mechanical%20(HVAC)%20Engineering%20Design))\n\n**Abu Dhabi:** 46.1 °C in the city and 48.8 °C in Al Ain. ([Abu Dhabi Department of Energy, Cooling Load Manual, May 2026](https://www.doe.gov.ae/-/media/Project/DOE/Department-Of-Energy/Media-Center-Publications/2026/July/CoolingLoadManual-eng.pdf))\n\nAlways check the edition that applies to your project."
+  },
+  {
+   "id": "squeeze",
+   "title": "The squeeze, in one real example",
+   "text": "The Abu Dhabi manual takes a sample office. At 45.1 °C it needs 822 kW. At 52 °C it needs **873 kW, about 6 % more**. ([Abu Dhabi Department of Energy, Cooling Load Manual, May 2026](https://www.doe.gov.ae/-/media/Project/DOE/Department-Of-Energy/Media-Center-Publications/2026/July/CoolingLoadManual-eng.pdf))\n\nOver the same rise our model chiller gives about **9 % less**. Need goes up while capacity goes down. That is why a plant that is fine at 45 °C can fail at 52.\n\nThe manual’s own lesson is the other side: do not design for 52 °C out of habit. Oversized plants run badly for the rest of the year."
+  }
+ ],
+ "solve": [
+  {
+   "id": "q-operates",
+   "title": "“It operates to 52 °C, the brochure says so”",
+   "q": "The tender asks for 1,200 kW at 46 °C and operation to 52 °C. A bidder writes “complies, operates to 52 °C”. What do you ask?",
+   "check": "“Operates” only says it does not trip. Ask for the **capacity and power at 52 °C**, with the same water temperatures, from the selection software.\n\nAsk also **how** it stays running. Many controllers unload compressors to hold the pressure down, so it can be running at part of its capacity."
+  },
+  {
+   "id": "q-3pm",
+   "title": "Trips at 3 pm, perfect at 9 pm",
+   "q": "A chiller trips on high pressure every afternoon and restarts by itself at night without trouble. The contractor wants to change the compressor. What do you check first?",
+   "check": "A bad compressor does not get better in the evening. The **air side** does.\n\nCheck in this order: air temperature at the coil face against the shade, coil dirt, every fan running and in the right direction, then subcooling for overcharge. Compare condensing temperature minus air temperature with the maker’s figure."
+  },
+  {
+   "id": "q-oversize",
+   "title": "“Add 25 % to be safe”",
+   "q": "Your 3,600 kW hospital plant already has three duty chillers and one standby. The client wants every chiller 25 % bigger. Give one reason for and two against.",
+   "check": "**For:** it covers a wrong load estimate or dirty coils.\n\n**Against:** at night and in winter bigger machines reach their lowest step sooner, then stop and start. The money, the roof load and the electrical supply grow for hours that almost never come. And the standby already covers a failure.\n\nBetter: check the load, select at the right temperature, and keep the coils clean."
+  }
+ ],
+ "read": [
+  "chiller-book/ch-00#The air carries the heat away",
+  "chiller-book/ch-01#Capacity is a pair: a number and its conditions",
+  "hvac-mastery/ch-37#Air-cooled or water-cooled in the Gulf"
+ ],
+ "links": [
+  {
+   "to": "ph-chart",
+   "why": "where the two lengths come from"
+  },
+  {
+   "to": "two-readings",
+   "why": "tell a dirty coil from a leak"
+  }
+ ],
+ "paper": "Plot cooling and power against air temperature from the table. Read both at 40 °C, and write what you would tell a client in one line."
+}
