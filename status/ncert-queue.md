@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 chemistry ch-07 · 2026-12-26 15:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -299,7 +298,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] chemistry ch-04 · 26 Dec 2026
 - [x] chemistry ch-05 · 26 Dec 2026
 - [x] chemistry ch-06 · 26 Dec 2026
-- [ ] chemistry ch-07
+- [x] chemistry ch-07 · 26 Dec 2026
 - [ ] chemistry ch-08
 - [ ] chemistry ch-09
 - [ ] chemistry ch-10
@@ -504,3 +503,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-26 09:38 UTC · Class 12 · chemistry ch-04 The d- and f-Block Elements (detailed pass) · 12 → 28 sections, 20 pinned drawings, first Sheets page (2 derivations, *Why copper will not fizz*, *How much iron is in an iron tablet?*), 20 → 35 questions, 5 videos (+2, none admin-only), 5 new dictionary terms, 3 timeline events, recipe lech104 links 24 sections (no layout map) · X: not searched · next: chemistry ch-05
 - 2026-12-26 11:38 UTC · Class 12 · chemistry ch-05 Coordination Compounds (detailed pass) · 10 → 31 sections, 24 pinned drawings, first Sheets page (2 derivations, *How do you see a shape you cannot see?*, *How little carbon monoxide is too much?*), 19 → 34 questions, 5 videos (+2, none admin-only), 4 new dictionary terms, 3 timeline events, recipe 28 sections linked (no layout map) · next: chemistry ch-06
 - 2026-12-26 13:37 UTC · Class 12 · chemistry ch-06 Haloalkanes and Haloarenes (detailed pass) · 10 → 31 sections, 27 pinned drawings, first Sheets page (2 derivations, *How do you watch a molecule turn inside out?*, *How much ozone can one old refrigerator destroy?*), 31 → 45 questions, deck 14 → 15, 6 videos (+1, none admin-only), 5 new dictionary terms, 3 timeline events, recipe 29 sections linked (no layout map) · X: not searched · next: chemistry ch-07
+- 2026-12-26 15:35 UTC · Class 12 · chemistry ch-07 Alcohols, Phenols and Ethers (detailed pass) · 10 → 33 sections, 27 pinned drawings, first Sheets page (2 derivations, *The ether that came out wrong*, *Buying time with half-lives*), 31 → 46 questions, deck 14 → 15 with six formula faces redrawn as pictures, 6 videos (+3, none admin-only), 7 new dictionary terms, 3 timeline events, recipe 28 sections linked (no layout map) · X: not searched · next: chemistry ch-08

@@ -26,6 +26,9 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 - **Denatured alcohol:** ethanol made unfit to drink by adding $\ce{CuSO4}$ and pyridine.
 - **Enzymes in fermentation:** invertase (sucrose to glucose + fructose), zymase (glucose to ethanol + $\ce{CO2}$).
 - **Why o-nitrophenol is steam-volatile:** intramolecular hydrogen bonding; the para isomer bonds between molecules.
+- **Hydride shift:** H moves with its electron pair to make a more stable cation.
+- **Allylic alcohol:** –OH on the $sp^3$ carbon next to a C=C.
+- **Limit of fermentation:** zymase stops above about 14 % alcohol.
 - **PCC (pyridinium chlorochromate):** oxidises a primary alcohol to the aldehyde and stops there.
 
 ## Key formulas
@@ -124,6 +127,8 @@ For tert-butyl methyl ether use $\ce{(CH3)3C-ONa + CH3Br}$ (1$^\circ$ halide, S$
 - Acidity of alcohols: 1° > 2° > 3°.
 - Alcohol vapour over Cu at 573 K: 1° gives aldehyde, 2° gives ketone, 3° gives alkene.
 - Phenol does not react with: $\ce{NaHCO3}$ (it does dissolve in NaOH).
+- Phenol from chlorobenzene needs: NaOH at 623 K and 320 atm, then acid.
+- Product of ethanol with conc. $\ce{H2SO4}$ at 413 K: ethoxyethane; at 443 K: ethene.
 - By-product of the cumene process: acetone.
 - Chemical name of aspirin: acetylsalicylic acid, from salicylic acid and acetic anhydride.
 - Phenol heated with zinc dust gives: benzene.
@@ -137,7 +142,7 @@ For tert-butyl methyl ether use $\ce{(CH3)3C-ONa + CH3Br}$ (1$^\circ$ halide, S$
 ## Mark-losing traps
 
 :::tip Phenol and sodium hydrogencarbonate
-Saying “phenol reacts with NaHCO$_3$” — it does not.
+Phenol does not release $\ce{CO2}$ from $\ce{NaHCO3}$. Only NaOH or sodium dissolves it.
 :::
 
 :::tip Kolbe or Reimer–Tiemann
@@ -145,7 +150,7 @@ Kolbe's reaction product is salicylic acid, Reimer–Tiemann gives salicylaldehy
 :::
 
 :::tip Halide in Williamson synthesis
-Using a 3$^\circ$ halide in Williamson synthesis.
+Never a 3$^\circ$ halide: it gives an alkene. Put the bulky group on the alkoxide.
 :::
 
 :::tip Markovnikov or anti-Markovnikov alcohol
@@ -153,9 +158,9 @@ Hydroboration gives anti-Markovnikov alcohol; acid hydration gives Markovnikov.
 :::
 
 :::tip Mechanism steps
-In mechanisms, missing the rate-determining step or the carbocation.
+Show the carbocation and mark the slow step: loss of water.
 :::
 
 :::tip Phenol with bromine water
-Writing the bromine-water product of phenol as monobromo.
+Bromine water gives 2,4,6-tribromophenol. Only $\ce{CS2}$ in the cold gives monobromo.
 :::

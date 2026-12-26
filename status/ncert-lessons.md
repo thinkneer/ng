@@ -239,6 +239,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-07:** alcohols, phenols and ethers become one chapter when every reaction answers *which bond breaks, O–H or C–O?* Acidity, esters and Williamson sit on one side, Lucas, dehydration and HI on the other.
+- Check every number inside a drawing by computation too. A Sheets label said 4 in a thousand million where the sum gives 35, and no script reads labels.
+- `content-check` does not open Sheets. Open the page signed in (`/ng/?autologin#…/sheets`) and look: a long inline `\ce{…}` is cut at the edge without any warning.
+- A formula card often says more as a drawing from the notes (`ref: notes#…`): the Lucas tubes, the p$K_a$ ladder, where to cut an ether.
 - **26 Dec 2026 · Class 12 Chemistry ch-06:** a chapter of forty reactions reads as one story when each section asks *is the halogen pushed out, or does it leave first?*
 - A recipe anchor of only "6.3" also matches intext question 6.3, and every section after it then slips: use the heading's words. Print the unlinked sections, since `bookmap.mjs` only gives a count.
 - Long `\ce` arrows overflow a 360 px phone: stack them with `gathered`, arrow at the start of the second line.
