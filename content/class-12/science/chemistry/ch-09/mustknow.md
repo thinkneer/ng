@@ -13,12 +13,15 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 
 ## Must-know lines and definitions
 
+- **Structure at nitrogen in amines:** sp³, pyramidal, with one lone pair.
 - **Why amines are basic:** the lone pair on nitrogen accepts a proton.
 - **p$K_b$ and base strength:** smaller p$K_b$ (larger $K_b$) means a stronger base.
 - **Why alkylamines are stronger bases than ammonia:** alkyl groups release electrons and stabilise the ammonium ion.
 - **Why aniline is a weaker base than ammonia:** its lone pair is delocalised into the benzene ring.
 - **Factors deciding basicity in water:** inductive effect, solvation of the cation by hydrogen bonding, steric hindrance.
 - **Classification of amines:** by the number of carbon groups on nitrogen (1°, 2°, 3°).
+- **p$K_a$ of the ion and p$K_b$ of its amine:** they add up to 14 at 298 K.
+- **Getting an amine back from its salt:** add NaOH; the free amine separates.
 - **Gabriel phthalimide synthesis:** gives pure primary aliphatic amines; cannot make aniline.
 - **Hoffmann bromamide degradation:** amide + $\ce{Br2}$ + NaOH gives a primary amine with one carbon fewer.
 - **Carbylamine reaction:** primary amine + $\ce{CHCl3}$ + alcoholic KOH gives a foul-smelling isocyanide.
@@ -62,7 +65,8 @@ Gattermann: copper powder with HCl or HBr gives ArCl or ArBr.
 :::
 
 :::formula Other replacements of the diazonium group
-KI → ArI · $\ce{HBF4}$ then heat → ArF · warm $\ce{H2O}$ → ArOH · $\ce{H3PO2}$ (or ethanol) → ArH<br>
+KI → ArI · $\ce{HBF4}$ then heat → ArF · $\ce{H2O}$ at 283 K → ArOH<br>
+$\ce{H3PO2}$ (or ethanol) → ArH · $\ce{HBF4}$, then $\ce{NaNO2/Cu}$ → $\ce{ArNO2}$<br>
 Nitrogen gas is lost in every case.
 :::
 
@@ -146,7 +150,7 @@ Hinsberg solubility swapped (1$^\circ$ soluble in alkali).
 :::
 
 :::tip Temperature of diazotisation
-Diazotisation at room temperature — phenol forms instead.
+Diazotisation at room temperature: phenol forms instead.
 :::
 
 :::tip Hoffmann equation

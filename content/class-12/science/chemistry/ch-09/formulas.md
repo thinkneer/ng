@@ -3,9 +3,9 @@
 ## Structure, naming, preparation
 
 - N is sp$^3$, pyramidal (lone pair); C–N–C in trimethylamine 108$^\circ$. 1$^\circ$ RNH$_2$, 2$^\circ$ R$_2$NH, 3$^\circ$ R$_3$N, quaternary R$_4$N$^+$X$^-$.
-- IUPAC: ethanamine; N-methylmethanamine; N,N-dimethylmethanamine; benzenamine (aniline); prop-2-en-1-amine; hexane-1,6-diamine.
+- IUPAC: ethanamine; N-methylmethanamine; N-ethyl-N-methylethanamine; N,N-dimethylmethanamine; benzenamine (aniline); prop-2-en-1-amine; hexane-1,6-diamine.
 
-:::formula
+:::formula Making amines
 Nitro → amine: H$_2$/Ni, Pd or Pt; Sn/HCl or **Fe/HCl** (preferred: FeCl$_2$ hydrolyses and regenerates HCl, so little acid needed)<br>
 Ammonolysis: $\ce{RX + NH3 ->[ethanol][373 K, sealed tube]}$ $\ce{RNH3+X-}$ → 1$^\circ$, 2$^\circ$, 3$^\circ$ amines + quaternary salt (**mixture**; excess NH$_3$ favours 1$^\circ$). RI $>$ RBr $>$ RCl<br>
 $\begin{gathered}\ce{RC#N}\\ \ce{->[LiAlH4 / H2-Ni / Na(Hg)-C2H5OH]}\\ \ce{RCH2NH2}\end{gathered}$ (**+1 C**);   $\ce{RCONH2 ->[LiAlH4][H2O] RCH2NH2}$<br>
@@ -22,6 +22,7 @@ $\begin{gathered}\ce{RC#N}\\ \ce{->[LiAlH4 / H2-Ni / Na(Hg)-C2H5OH]}\\ \ce{RCH2N
 - Gas phase: 3$^\circ$ $>$ 2$^\circ$ $>$ 1$^\circ$ $>$ NH$_3$ (+I only).
 - Water (+I, solvation by H-bonding, steric): **(CH$_3$)$_2$NH $>$ CH$_3$NH$_2$ $>$ (CH$_3$)$_3$N $>$ NH$_3$**; **(C$_2$H$_5$)$_2$NH $>$ (C$_2$H$_5$)$_3$N $>$ C$_2$H$_5$NH$_2$ $>$ NH$_3$**.
 - p$K_b$: (C$_2$H$_5$)$_2$NH 3.00, (CH$_3$)$_2$NH 3.27, C$_2$H$_5$NH$_2$ 3.29, CH$_3$NH$_2$ 3.38, NH$_3$ 4.75, benzylamine 4.70, aniline 9.38.
+- For an amine and its ion: $K_a\times K_b=K_w$, so p$K_a$ + p$K_b$ = 14 (298 K). Share present as the ion: ratio $10^{\,pK_a-pH}$.
 - Substituted anilines: EDG (–CH$_3$, –OCH$_3$) raise basicity; EWG (–NO$_2$, –COOH, –SO$_3$H, –X) lower it. p-toluidine $>$ aniline $>$ p-nitroaniline. Benzylamine $>$ aniline (N not attached to ring).
 
 ## Reactions of amines
@@ -37,7 +38,7 @@ $\begin{gathered}\ce{RC#N}\\ \ce{->[LiAlH4 / H2-Ni / Na(Hg)-C2H5OH]}\\ \ce{RCH2N
 
 ## Diazonium salts
 
-:::formula
+:::formula Diazotisation and stability
 Diazotisation: $\begin{gathered}\ce{C6H5NH2 + NaNO2 + 2HCl}\\ \ce{->[273-278 K] C6H5N2+Cl-}\\ \text{+ }\ce{NaCl + 2H2O}\end{gathered}$<br>
 Aryl diazonium salts are stable at low $T$ (resonance); used at once. Alkyl diazonium salts decompose immediately. $\ce{C6H5N2+BF4-}$ is stable at room temperature.
 :::
@@ -50,7 +51,7 @@ Aryl diazonium salts are stable at low $T$ (resonance); used at once. Alkyl diaz
 | KI | ArI |
 | HBF$_4$, then heat | ArF (+ BF$_3$ + N$_2$) |
 | H$_3$PO$_2$ or CH$_3$CH$_2$OH | ArH (benzene) |
-| H$_2$O, warm | ArOH (phenol) |
+| H$_2$O, 283 K | ArOH (phenol) |
 | HBF$_4$, then NaNO$_2$/Cu, heat | ArNO$_2$ |
 | **Coupling (N retained)** | |
 | phenol, alkaline (pH 9–10) | p-hydroxyazobenzene (**orange** dye) |
@@ -58,7 +59,7 @@ Aryl diazonium salts are stable at low $T$ (resonance); used at once. Alkyl diaz
 
 - **Importance**: F, I, CN, OH can be put on the ring this way, which direct halogenation/substitution cannot do (ArF, ArI, ArCN, 1,3,5-tribromobenzene via aniline).
 
-:::tip
+:::tip Four slips to avoid
 Aniline is *o/p*-directing, but anilinium (in acid) is *meta*-directing. Carbylamine = test for 1$^\circ$ amines only. Hoffmann bromamide removes a C; nitrile reduction adds a C. Diazonium salts: 0–5 $^\circ$C (273–278 K).
 :::
 
@@ -126,7 +127,7 @@ These tables cover all five organic chapters together, exactly as on page 4 of t
 - Benzoic acid → benzaldehyde: SOCl$_2$ → Rosenmund. Benzene → acetophenone: CH$_3$COCl/AlCl$_3$. Acetophenone → benzoic acid: NaOI (haloform) → H$^+$.
 - Bromomethane → propanone: Mg/ether → CH$_3$MgBr + CH$_3$CN → H$_3$O$^+$.
 - Ethanal → but-2-enal: dil. NaOH (aldol), heat. Ethanol → 3-hydroxybutanal: PCC → ethanal → dil. NaOH.
-- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 300 atm → H$^+$.
+- Phenol → aspirin: Kolbe → salicylic acid → (CH$_3$CO)$_2$O. Phenol → anisole: NaOH → CH$_3$I. Chlorobenzene → phenol: NaOH, 623 K, 320 atm → H$^+$.
 - Ethanol → propanenitrile: PCl$_5$ → KCN. Toluene → benzoic acid: alk. KMnO$_4$ → H$^+$.
 
 ### Top "give reason" answers
