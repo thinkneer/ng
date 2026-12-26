@@ -1,0 +1,100 @@
+/* Class view (app/views/class.js): a dark room and one beam of light, read from the back row.
+   1em = 10 units of the 1600 × 900 board (set by the script), so everything grows with the TV. The colours are the room's own:
+   it is always dark, whatever the app's theme. */
+.cv { --beam: #FFD84A; --room: #05070C; --chalk: #F2F4F8; --soft: #9BA6B8; position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: center; background: var(--room); color: var(--chalk); overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+.cv.is-quiet { cursor: none; }
+.cv__room { position: relative; flex: none; }
+.cv__room p, .cv__room h1 { margin: 0; }
+.cv__stage { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; }
+.cv__ask { position: absolute; left: 5em; top: 4.2em; width: 88em; }
+.cv__ask p { font-size: 5.2em; line-height: 1.14; font-weight: 650; letter-spacing: -0.012em; }
+.cv__read { position: absolute; right: 5em; top: 4.6em; width: 58em; text-align: right; }
+.cv__read b { display: block; font-size: 4.2em; line-height: 1.15; font-weight: 650; color: var(--beam); font-variant-numeric: tabular-nums; white-space: pre; }
+.cv__read span { display: block; margin-top: 0.25em; font-size: 3.2em; line-height: 1.2; color: var(--chalk); }
+.cv__say { position: absolute; left: 5em; right: 5em; bottom: 3em; height: 15em; display: flex; align-items: center; justify-content: center; text-align: center; }
+.cv__say p { font-size: 4.8em; line-height: 1.25; animation: cv-in 0.5s ease-out; }
+.cv__say .katex { font-size: 1.08em; }
+.cv__dots { position: absolute; left: 0; right: 0; bottom: 1.3em; text-align: center; font-size: 1em; line-height: 0; }
+.cv__dots i { display: inline-block; width: 1em; height: 1em; margin: 0 0.7em; border-radius: 50%; background: #2B3444; }
+.cv__dots i.is-done { background: #5D6A80; }
+.cv__dots i.is-on { background: var(--beam); }
+@keyframes cv-in { from { opacity: 0; transform: translateY(0.25em); } }
+
+/* the opening: six lessons, and the light of the one chosen */
+.cv__kicker { font-size: 3em; color: var(--soft); }
+.cv__menu { position: absolute; left: 7em; top: 9em; width: 60em; }
+.cv__menu h1 { font-size: 9em; line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; color: var(--chalk); }
+.cv__menu ol { list-style: none; margin: 4em 0 0; padding: 0; }
+.cv__menu li { margin: 0; }
+.cv__menu button { display: block; border: 0; background: none; color: var(--soft); font: inherit; font-size: 4.8em; font-weight: 600; line-height: 1.5; padding: 0; text-align: left; cursor: pointer; transition: color 0.25s; }
+.cv__menu button[aria-current="true"] { color: var(--beam); }
+.cv[data-mode="menu"] .cv__stage { left: 41%; top: 22%; width: 57%; height: 57%; }
+.cv[data-mode="menu"] .cl-text { display: none; }
+.cv:not([data-mode="menu"]) .cv__menu, .cv[data-mode="menu"] .cv__read, .cv[data-mode="paper"] .cv__read, .cv[data-mode="paper"] .cv__stage { display: none; }
+
+/* paper: the task, a quiet clock, nothing else */
+.cv__paper { display: none; position: absolute; left: 9em; right: 9em; top: 15em; }
+.cv[data-mode="paper"] .cv__paper { display: block; }
+.cv__paper .cv__kicker { color: var(--beam); font-weight: 650; }
+.cv__paper .cv__task { margin-top: 0.35em; font-size: 7em; line-height: 1.18; font-weight: 650; letter-spacing: -0.015em; }
+.cv__paper .cv__clock { margin-top: 0.7em; font-size: 7em; line-height: 1; color: var(--soft); font-variant-numeric: tabular-nums; }
+.cv__bar { margin-top: 2.4em; height: 0.8em; border-radius: 1em; background: #1A212D; overflow: hidden; }
+.cv__bar i { display: block; height: 100%; border-radius: 1em; background: var(--beam); }
+
+/* the keys on the screen */
+.cv__keys { position: absolute; right: 2em; bottom: 1.4em; display: flex; align-items: center; padding: 0.6em; border-radius: 4em; background: rgba(20, 27, 39, 0.94); opacity: 1; transition: opacity 0.4s; }
+.cv.is-quiet .cv__keys:not(:focus-within) { opacity: 0; pointer-events: none; }
+.cv__keys button { border: 0; border-radius: 4em; background: none; color: var(--chalk); font: inherit; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.cv__keys button.is-ok { background: var(--beam); color: #05070C; font-weight: 700; padding: 0 1.2em; }
+.cv__keys button:hover { background: #2B3444; }
+.cv__keys button.is-ok:hover { background: var(--beam); }
+.cv__keys button, .cv__keys span { font-size: max(16px, 2em); }
+.cv__keys button { min-width: 2.6em; height: 2.6em; }
+.cv__keys span:empty { display: none; }
+.cv__keys span { color: var(--soft); padding: 0 0.3em; white-space: nowrap; }
+.cv__keys svg { width: 1.4em; height: 1.4em; }
+.cv button:focus-visible { outline: 3px solid var(--chalk); outline-offset: 3px; }
+.cv__turn { display: none; position: absolute; left: 1rem; right: 1rem; top: 14%; margin: 0; text-align: center; color: var(--soft); }
+@media (orientation: portrait) { .cv__keys span { display: none; } .cv__turn { display: block; } .cv__keys { left: 50%; right: auto; transform: translateX(-50%); bottom: calc(1.4em + env(safe-area-inset-bottom, 0px)); } }
+
+/* the light */
+.cv__stage polyline, .cv__stage line, .cv__stage path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.cb-glow { stroke: var(--beam); stroke-width: 24; opacity: 0.14; }
+.cb-body { stroke: var(--beam); stroke-width: 9; opacity: 0.8; }
+.cb-core { stroke: #FFFFFF; stroke-width: 2.6; opacity: 0.9; }
+.cv__stage .cb-head { fill: var(--beam); stroke: var(--room); stroke-width: 3; }
+.cb-back { stroke: var(--beam); stroke-width: 4; stroke-dasharray: 4 14; opacity: 0.75; }
+.is-white { --beam: #EEF2FA; }
+/* what the light meets */
+.cl-thin { stroke: #4A566B; stroke-width: 3; }
+.cl-normal { stroke: #6F7C92; stroke-width: 3; stroke-dasharray: 14 12; }
+.cl-edge { stroke: #7FA6BD; stroke-width: 4; }
+.cl-block, .cl-core { fill: #16303F; }
+.cl-clad { fill: #0E1D28; }
+.cv__stage .cl-glass { fill: rgba(120, 180, 210, 0.2); stroke: #8FB9CE; stroke-width: 4; }
+.cl-water { fill: #12405A; }
+.cl-tank { stroke: #8FB9CE; stroke-width: 6; }
+.cl-mirror { stroke: #DCE6F0; stroke-width: 8; }
+.cl-hatch { stroke: #5D6A80; stroke-width: 4; }
+.cl-dot { fill: #9BA6B8; }
+.cl-arc { stroke: var(--chalk); stroke-width: 4; }
+.cl-measure { stroke: #9BA6B8; stroke-width: 4; }
+.cl-object line { stroke: var(--chalk); stroke-width: 9; }
+.cv__stage .cl-object path { fill: var(--chalk); }
+.cl-image line { stroke: var(--beam); stroke-width: 9; }
+.cv__stage .cl-image path { fill: var(--beam); }
+.cl-image.is-virtual line { stroke-dasharray: 2 17; }
+.cl-coin { fill: #D9B45A; }
+.cl-ghost { fill: none; stroke: var(--beam); stroke-width: 5; stroke-dasharray: 2 11; }
+.cl-eye { stroke: var(--chalk); stroke-width: 6; }
+.cl-iris { fill: var(--chalk); }
+.cl-moon { fill: #E9E4D4; }
+.cl-pit { fill: #B8B2A0; }
+.cl-panel { fill: #0E141E; }
+.cl-axis { stroke: #6F7C92; stroke-width: 3; }
+.cl-curve { stroke: var(--soft); stroke-width: 5; }
+.cl-here { fill: var(--beam); }
+.cl-text { fill: var(--chalk); font-size: 38px; font-weight: 600; paint-order: stroke; stroke: var(--room); stroke-width: 9px; stroke-linejoin: round; }
+.cl-text.is-soft { fill: var(--soft); font-weight: 500; stroke: none; }
+.cl-text.is-beam { fill: var(--beam); }
+@media (prefers-reduced-motion: reduce) { .cv__say p { animation: none; } }

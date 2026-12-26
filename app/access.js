@@ -47,3 +47,9 @@ export function seesXLinks() {
   const s = store.get('session', null) || {};
   return !s.db || s.role === 'admin';
 }
+
+/** Teaching tools (the Class view button, CLAUDE.md §4j) are offered to teachers and the admin; the page itself opens for any member. */
+export function teaches() {
+  const s = store.get('session', null) || {};
+  return !s.db || s.role === 'admin' || s.role === 'teacher';
+}

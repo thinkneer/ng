@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../../../schemas/class.schema.json",
+  "title": "Ray Optics",
+  "lessons": [
+    {
+      "id": "mirrors", "title": "Mirrors", "colour": "FF6A5E",
+      "screens": [
+        { "scene": "concave-mirror", "start": 30, "ask": "Walk the object towards the mirror. Where does the image go?",
+          "steps": [
+            { "set": 20, "say": "At C: the image is at C too. Same size, upside down." },
+            { "set": 15, "say": "Between C and F: the image runs out beyond C and grows." },
+            { "set": 10, "say": "At F: the rays leave parallel. They never meet." },
+            { "set": 5, "say": "Inside F: upright, twice as tall, behind the mirror. A shaving mirror." },
+            { "set": 15, "say": "$\\dfrac1v+\\dfrac1u=\\dfrac1f \\qquad m=-\\dfrac vu$" },
+            { "say": "On paper: $u=-14$ cm, $f=-10$ cm. Find $v$ and $m$." },
+            { "set": 14, "say": "$\\dfrac1v=-\\dfrac1{10}+\\dfrac1{14}=-\\dfrac1{35}$, so $v=-35$ cm and $m=-2.5$." }
+          ] },
+        { "scene": "convex-mirror", "start": 30, "ask": "Can this mirror ever make a big image?",
+          "steps": [
+            { "set": 5, "say": "Never. Always small, upright and behind the mirror." },
+            { "say": "Small images leave room for a wide view: the side mirror of a car." }
+          ] }
+      ],
+      "paper": { "task": "Draw a concave mirror with the object beyond C. Two rays from its tip. Mark C, F, P and the image.", "minutes": 4,
+        "answer": { "scene": "concave-mirror", "at": 30, "show": ["names"], "say": "Image between C and F: real, upside down, smaller." } }
+    },
+    {
+      "id": "bending", "title": "Bending", "colour": "FF9F45",
+      "screens": [
+        { "scene": "into-glass", "start": 0, "ask": "Straight in, nothing bends. Now tilt the ray.",
+          "steps": [
+            { "set": 45, "say": "It turns towards the normal. Light is slower in glass." },
+            { "say": "$n_1\\sin i=n_2\\sin r \\qquad n=\\dfrac cv$" },
+            { "say": "On paper: $i=60°$, glass $n=1.5$. Find $r$." },
+            { "set": 60, "say": "$\\sin r=\\dfrac{0.866}{1.5}=0.577$, so $r=35.3°$." }
+          ] },
+        { "scene": "pool", "start": 0, "ask": "A coin in an empty tank. Pour in water. What does the eye see?",
+          "steps": [
+            { "set": 36, "say": "The coin has not moved, yet it looks 9 cm higher." },
+            { "say": "apparent depth $=\\dfrac{\\text{real depth}}{n}$" },
+            { "say": "A pool is always deeper than it looks." }
+          ] }
+      ],
+      "paper": { "task": "A coin lies under 20 cm of water, n = 4/3. How deep does it look? How far has it risen? Draw two rays to the eye.", "minutes": 4,
+        "answer": { "scene": "pool", "at": 20, "say": "$\\dfrac{20}{4/3}=15$ cm deep, so it has risen $20-15=5$ cm." } }
+    },
+    {
+      "id": "trapped", "title": "Trapped light", "colour": "FFD84A",
+      "screens": [
+        { "scene": "out-of-glass", "start": 20, "ask": "From glass into air. Keep tilting. Does the ray always get out?",
+          "steps": [
+            { "set": 41.8103, "say": "At 41.8° it only skims the surface. This is the critical angle, $c$." },
+            { "set": 55, "say": "Beyond $c$ nothing gets out. All of it reflects." },
+            { "say": "$\\sin c=\\dfrac1n$, only from denser to rarer." },
+            { "say": "Diamond has $n=2.42$. Is its $c$ larger or smaller than glass?" },
+            { "say": "Smaller: $\\sin c=\\dfrac1{2.42}$, so $c=24.4°$. Trapped light is the sparkle." }
+          ] },
+        { "scene": "fibre", "start": 12, "ask": "Light enters a glass fibre. How far can you tilt it before it leaks?",
+          "steps": [
+            { "set": 36, "say": "Up to 36° for this fibre. Every bounce is total." },
+            { "set": 52, "say": "Too steep: most of it leaks out at the first bounce." },
+            { "set": 30, "say": "Widest ray from air: $\\sin i=\\sqrt{n_1^2-n_2^2}$" }
+          ] }
+      ],
+      "paper": { "task": "Draw three rays going from glass into air: below, at and beyond the critical angle.", "minutes": 4,
+        "answer": { "scene": "three-rays", "at": 0, "say": "Bent away · along the surface · reflected at an equal angle." } }
+    },
+    {
+      "id": "lenses", "title": "Lenses", "colour": "58E08C",
+      "screens": [
+        { "scene": "convex-lens", "start": 30, "ask": "The same walk, now towards a lens. Where does the image go?",
+          "steps": [
+            { "set": 20, "say": "At 2F: the image is at the other 2F. Same size, upside down." },
+            { "set": 15, "say": "Between 2F and F: farther away and larger. A projector." },
+            { "set": 10, "say": "At F: the rays leave parallel. A torch." },
+            { "set": 5, "say": "Inside F: upright and twice as tall. A magnifying glass." },
+            { "set": 15, "say": "$\\dfrac1v-\\dfrac1u=\\dfrac1f \\qquad m=\\dfrac vu$" },
+            { "say": "Mirror: plus, then minus in $m$. Lens: minus, then plus in $m$." }
+          ] },
+        { "scene": "concave-lens", "start": 30, "ask": "This lens spreads light. Can it put an image on a screen?",
+          "steps": [
+            { "set": 12, "say": "Not of a real object. Always virtual, upright and small." },
+            { "say": "Power $P=\\dfrac1f$ with $f$ in metres: $f=-10$ cm gives $P=-10$ D." }
+          ] }
+      ],
+      "paper": { "task": "An object stands 35 cm from a convex lens of focal length 10 cm. Find v and m. Then draw it.", "minutes": 5,
+        "answer": { "scene": "convex-lens", "at": 35, "show": ["names"], "say": "$\\dfrac1v=\\dfrac1{10}-\\dfrac1{35}=\\dfrac1{14}$, so $v=+14$ cm and $m=\\dfrac{14}{-35}=-0.4$." } }
+    },
+    {
+      "id": "prism", "title": "The prism", "colour": "62BDFF",
+      "screens": [
+        { "scene": "prism", "start": 72, "ask": "Turn the ray slowly. Can you make the prism bend it less?",
+          "steps": [
+            { "set": 48.6, "say": "37.2° is the least it can do. The path is symmetric: $i=e$." },
+            { "set": 34, "show": ["curve"], "say": "Go on turning and the bend grows again." },
+            { "set": 48.6, "show": ["curve"], "say": "The bottom of the curve is the minimum deviation, $\\delta_m$." },
+            { "show": ["names"], "say": "$r_1+r_2=A \\qquad i+e=A+\\delta$" },
+            { "show": ["names"], "say": "$n=\\dfrac{\\sin\\,(A+\\delta_m)/2}{\\sin\\,A/2}$" },
+            { "say": "On paper: $A=60°$, $\\delta_m=30°$. Find $n$." },
+            { "say": "$n=\\dfrac{\\sin45°}{\\sin30°}=1.41$" },
+            { "set": 52, "show": ["white"], "say": "Now let white light in. Violet bends most, red least." }
+          ] }
+      ],
+      "paper": { "task": "Draw a ray through a prism. Mark i, r₁, r₂, e and δ.", "minutes": 4,
+        "answer": { "scene": "prism", "at": 55, "show": ["names"], "say": "Both bends are towards the base. δ: from the old line to the new." } }
+    },
+    {
+      "id": "far-and-small", "title": "Far and small", "colour": "B9A0FF",
+      "screens": [
+        { "scene": "telescope", "start": 8, "ask": "Two lenses and the Moon. What does a shorter eyepiece do?",
+          "steps": [
+            { "show": ["names"], "say": "The objective makes a small real image at its focus." },
+            { "show": ["view"], "say": "The eyepiece widens the angle: bigger, and upside down." },
+            { "set": 4, "show": ["view"], "say": "Half the $f_e$, twice the size: $m=\\dfrac{f_o}{f_e}$" },
+            { "show": ["names"], "say": "Length of the tube, relaxed eye: $f_o+f_e$" }
+          ] },
+        { "scene": "microscope", "start": 5, "ask": "Now something tiny and near. Which lens should be short?",
+          "steps": [
+            { "show": ["names"], "say": "Both. The short objective makes a real image, already 4× as tall." },
+            { "set": 2.5, "show": ["names"], "say": "The eyepiece magnifies it again: $m=\\dfrac L{f_o}\\times\\dfrac D{f_e}$" },
+            { "show": ["names"], "say": "$\\dfrac82\\times\\dfrac{25}{2.5}=40$" }
+          ] }
+      ],
+      "paper": { "task": "Draw an astronomical telescope for a relaxed eye. Mark both lenses, fₒ, fₑ and the image.", "minutes": 5,
+        "answer": { "scene": "telescope", "at": 8, "show": ["names"], "say": "The image sits at both foci. The rays come out parallel." } }
+    }
+  ]
+}

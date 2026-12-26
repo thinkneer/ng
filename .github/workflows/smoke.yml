@@ -3,10 +3,10 @@ name: Smoke test (every page opens)
 on:
   workflow_dispatch:
   pull_request:
-    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs', 'tests/steps.mjs', 'tests/road.mjs', 'tests/goal.mjs', 'content/class-ai/road/**']
+    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs', 'tests/steps.mjs', 'tests/road.mjs', 'tests/goal.mjs', 'tests/class.mjs', 'content/**/class.json', 'content/class-ai/road/**']
   push:
     branches: [main]
-    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs', 'tests/steps.mjs', 'tests/road.mjs', 'tests/goal.mjs', 'content/class-ai/road/**']
+    paths: ['app/**', 'styles/**', 'index.html', 'sw.js', 'data/**', 'tests/smoke.mjs', 'tests/steps.mjs', 'tests/road.mjs', 'tests/goal.mjs', 'tests/class.mjs', 'content/**/class.json', 'content/class-ai/road/**']
 
 permissions:
   contents: read
@@ -22,7 +22,7 @@ jobs:
       - run: npm install --no-save playwright@1.49.1
       - run: node scripts/build-index.mjs
       - name: Chapter steps (Read, Cards, Paper, Done)
-        run: node tests/steps.mjs && node tests/road.mjs && node tests/goal.mjs
+        run: node tests/steps.mjs && node tests/road.mjs && node tests/goal.mjs && node tests/class.mjs
       - name: Open every route as Class 9, Class 12 and HVAC
         run: |
           node scripts/serve.mjs 4173 --test & sleep 1
