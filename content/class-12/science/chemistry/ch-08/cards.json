@@ -53,13 +53,10 @@
   },
   {
     "id": "etard-gk",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Etard and Gatterman–Koch",
-    "tex": "\\begin{gathered}\\ce{C6H5CH3 ->[CrO2Cl2][H3O+] C6H5CHO}\\\\ \\ce{C6H6 + CO + HCl}\\\\ \\ce{->[AlCl3/CuCl] C6H5CHO}\\end{gathered}",
-    "legend": [
-      "\\ce{Cr} = in chromyl chloride, the Etard reagent"
-    ],
-    "back": "Two routes to benzaldehyde: from toluene (Etard) and from benzene (Gatterman–Koch).",
+    "svg": "ref: notes#benzaldehyde-roads",
+    "back": "Etard: toluene + CrO₂Cl₂. Gatterman–Koch: benzene + CO + HCl. Each stops at –CHO.",
     "stars": 2,
     "tags": [
       "named"
@@ -82,12 +79,9 @@
   },
   {
     "id": "aldol",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Aldol condensation",
-    "tex": "\\begin{gathered}\\ce{2CH3CHO}\\\\ \\ce{->[dil. NaOH] CH3CH(OH)CH2CHO}\\\\ \\ce{->[heat] CH3CH=CHCHO}\\end{gathered}",
-    "legend": [
-      "\\alpha\\text{-H} = needed"
-    ],
+    "svg": "ref: notes#aldol-join",
     "back": "3-Hydroxybutanal, then but-2-enal on heating.",
     "stars": 3,
     "tags": [
@@ -96,12 +90,9 @@
   },
   {
     "id": "cannizzaro",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Cannizzaro reaction",
-    "tex": "\\begin{gathered}\\ce{2HCHO + KOH(conc.)}\\\\ \\ce{-> CH3OH + HCOOK}\\end{gathered}",
-    "legend": [
-      "\\alpha\\text{-H} = must be absent"
-    ],
+    "svg": "ref: notes#hydride-jump",
     "back": "Self oxidation–reduction: one molecule to the alcohol, one to the acid salt. Benzaldehyde does it too.",
     "stars": 3,
     "tags": [
@@ -110,12 +101,9 @@
   },
   {
     "id": "hvz",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Hell–Volhard–Zelinsky",
-    "tex": "\\begin{gathered}\\ce{RCH2COOH}\\\\ \\ce{->[X2/red P][H2O] RCH(X)COOH}\\end{gathered}",
-    "legend": [
-      "X = Cl or Br"
-    ],
+    "svg": "ref: notes#alpha-only",
     "back": "Halogenates the α-carbon of an acid that has an α-hydrogen.",
     "stars": 2,
     "tags": [
@@ -124,10 +112,10 @@
   },
   {
     "id": "acid-orders",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Acid strength",
-    "tex": "\\begin{gathered}\\ce{Cl3CCOOH}>\\ce{Cl2CHCOOH}\\\\ >\\ce{ClCH2COOH}>\\ce{CH3COOH}\\end{gathered}",
-    "back": "More, and closer, electron-withdrawing groups make a stronger acid; HCOOH > CH₃COOH.",
+    "svg": "ref: notes#distance-fades",
+    "back": "Cl closer to –COOH, stronger acid: 91, 6, then 2 times butanoic acid. More Cl also helps: Cl₃CCOOH is strongest.",
     "stars": 3,
     "tags": [
       "order"
@@ -137,8 +125,8 @@
     "id": "carbonyl-tests",
     "kind": "compare",
     "title": "Tollens' vs Fehling's",
-    "tex": "\\begin{gathered}\\text{Tollens': all aldehydes}\\\\ \\text{Fehling's: aliphatic only}\\end{gathered}",
-    "back": "Benzaldehyde gives Tollens' but not Fehling's; ketones give neither. Iodoform needs $\\ce{CH3CO-}$.",
+    "svg": "ref: notes#mirror-and-red",
+    "back": "Benzaldehyde gives Tollens' but not Fehling's; ketones give neither. Iodoform needs $\\ce{CH3CO\\bond{-}}$.",
     "stars": 3,
     "tags": [
       "compare",
@@ -157,9 +145,9 @@
   },
   {
     "id": "addition-reactivity",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Reactivity towards nucleophiles",
-    "tex": "\\begin{gathered}\\ce{HCHO}>\\ce{CH3CHO}\\\\ >\\ce{CH3COCH3}\\end{gathered}",
+    "svg": "ref: notes#crowded-carbon",
     "back": "Aldehydes beat ketones: less crowding and fewer electron-releasing alkyl groups on the carbonyl carbon.",
     "stars": 3,
     "tags": [
@@ -168,9 +156,9 @@
   },
   {
     "id": "nh2z",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Ammonia derivatives",
-    "tex": "\\begin{gathered}\\ce{{>}C=O + H2N-Z}\\\\ \\ce{-> {>}C=N-Z + H2O}\\end{gathered}",
+    "svg": "ref: notes#oxygen-out-nitrogen-in",
     "back": "Hydroxylamine → oxime; hydrazine → hydrazone; semicarbazide → semicarbazone; 2,4-DNP → orange precipitate.",
     "stars": 2,
     "tags": [
@@ -179,9 +167,9 @@
   },
   {
     "id": "iodoform",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Iodoform test",
-    "tex": "\\begin{gathered}\\ce{CH3CO-}\\ \\text{or}\\ \\ce{CH3CH(OH)-}\\\\ \\xrightarrow{\\ce{I2}/\\text{NaOH}}\\ \\ce{CHI3}\\ (\\text{yellow})\\end{gathered}",
+    "svg": "ref: notes#haloform-cut",
     "back": "Positive: ethanal, ethanol, propanone, acetophenone, propan-2-ol. Negative: methanal, propanal, pentan-3-one, benzaldehyde.",
     "stars": 3,
     "tags": [
