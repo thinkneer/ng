@@ -239,6 +239,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-05:** isomers stop being a list when the student fixes one ligand and asks only *what sits opposite it?* That one question counts square and octahedral isomers alike.
+- Draw octahedra, en rings and orbital boxes from one small function each. The same drawing then serves the notes, the cards and the model answers, and never disagrees with itself.
+- A table that hides formulas must be two columns on a phone. Put a `<wbr>` inside a long complex name so it can break.
+- Prove a level diagram with numbers: Δ and P for two cobalt complexes decide high or low spin without memorising the ligand.
+- A health problem worked from one ratio (carbon monoxide holds 210 times tighter) shows why the bonding matters better than a side note does.
 - **26 Dec 2026 · Class 12 Chemistry ch-04:** a "list of facts" chapter holds together when every section asks the same thing: *how many d electrons, and how many are alone?*
 - Turn a "give reason" into a sum: ΔaH + IE − hydration for each metal against hydrogen's 878 predicts E° within about 0.3 V for most of the row and shows why copper fails.
 - Count exchange pairs as lines between dots: d⁶ → d⁵ loses none, d⁵ → d⁴ loses four. It explains every ionisation peak at once.
