@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- 12 english-core about-flamingo · 2026-12-26 23:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -303,7 +302,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] chemistry ch-08 · 26 Dec 2026
 - [x] chemistry ch-09 · 26 Dec 2026
 - [x] chemistry ch-10 · 27 Dec 2026
-- [ ] about-flamingo (Class 12 English Core, book-name page, backfill)
+- [x] about-flamingo (Class 12 English Core, book-name page, backfill) · 27 Dec 2026
 - [ ] about-vistas (Class 12 English Core, book-name page, backfill)
 - [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
 - [ ] maths ch-01
@@ -348,6 +347,7 @@ _(ideas a run had that need new app code; the Site chat picks them up)_
 - 2026-12-10 · Sheets: allow a third heading kind, `## Diagram sheet:` (draw-from-memory list + "marks examiners look for"), for biology and earth-science chapters whose 5-markers are diagrams (carbon and nitrogen cycles, ch-13), not derivations. build-index now rejects it.
 - 2026-12-10 · Reader (`app/bookflow.js`): (1) `readPages` joins a margin-panel line and the main-column line beside it into one segment when they share a baseline (Exploration Science pp. with *Meet a Scientist* / *Pause and Ponder* panels, iesc101 pp. 2 and 4), so neither the recipe nor a layout map can separate them; split a line at a gap wider than about 3 × the font size. (2) Section matching moves past the whole block after a match (`from = i + 2`), so a second anchor inside the same paragraph is never found (iesc101 *Mathematics*); search the rest of the marked block once more before moving on. Check every earlier recipe before and after.
 - 2026-12-12 · Dictionary: `nucleus` has only the atom's sense for Class 9 science, so the Cell chapter could not link it. Site chat: let a link pick a sense (e.g. `[[nucleus|nucleus#cell]]`), or add a separate entry.
+- **English Core list in "Book order"** (27 Dec 2026): chapters are numbered inside each unit, so the list mixes units (every unit's 1, then every unit's 2). For subjects with named chapter ids, open on *By unit and marks* or keep the units together.
 
 ## Run log
 _(one line per run: UTC time · lane · item · what was added · what the next run takes)_
@@ -508,3 +508,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-26 17:39 UTC · Class 12 · chemistry ch-08 Aldehydes, Ketones and Carboxylic Acids (detailed pass) · 8 → 35 sections, 32 pinned drawings, 2 living graphs, first Sheets page (2 derivations, *Which oxygen leaves?*, *How little silver makes a mirror?*), 25 → 40 questions, 11 old answers in script style, deck 15 with nine faces redrawn as pictures, 7 videos (+3, 1 admin-only), 6 new dictionary terms, 3 timeline events, recipe 33 sections linked (no layout map) · X: not searched · next: chemistry ch-09
 - 2026-12-26 19:40 UTC · Class 12 · chemistry ch-09 Amines (detailed pass) · 8 → 31 sections, 26 pinned drawings, 2 living graphs, first Sheets page (2 derivations, *Why will the tooth not go numb?*, *What was in Sandmeyer's flask?*), 20 → 36 questions, 8 old answers in script style, deck 14 with nine faces redrawn as pictures, 6 videos (+3, none admin-only), 5 new dictionary terms, 3 timeline events, recipe 24 sections linked (no layout map) · X: searched, nothing credible · next: chemistry ch-10
 - 2026-12-26 21:36 UTC · Class 12 · chemistry ch-10 Biomolecules (detailed pass) · 11 → 34 sections, 29 pinned drawings, 3 living graphs, first Sheets page (2 derivations, *Can you read a protein you cannot see?*, *Which of sixteen sugars is glucose?*), 30 → 44 questions, deck 15 with eleven faces redrawn as pictures, 7 videos (+3, 1 admin-only), 7 new dictionary terms, 3 timeline events, recipe 29 sections linked (no layout map) · X: searched, nothing credible · **Chemistry detailed pass is complete** · next: about-flamingo
+- 2026-12-26 23:35 UTC · Class 12 · english-core about-flamingo (book-name page) · 5 sections on one picture (a grey chick coloured by its food), 13 texts sorted by colour, leg, wing and bill, 6 own drawings (`scripts/art/flamingo-about.py`), 10 questions (2 five-mark theme answers across two texts), deck 8, 2 new dictionary words, 2 timeline events · no videos or recipe needed · build-index: an *About the book* page now counts as 0, so The Last Lesson is 1 again · next: about-vistas
