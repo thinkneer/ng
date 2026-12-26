@@ -17,6 +17,7 @@ Units of $k$: $(\text{mol L}^{-1})^{1-n}\,\text{s}^{-1}$ → zero: mol L$^{-1}$s
 | Found by | experiment | theory / mechanism |
 
 - Complex reaction: the **slowest step decides the rate** (rate-determining step). Molecularity $>3$ is rare (simultaneous collision unlikely).
+- **Intermediate**: made in one step and used in a later one ($\ce{IO-}$); a catalyst is used and then given back ($\ce{I-}$).
 - Factors: concentration, temperature, catalyst, nature of reactants, surface area.
 
 ## Integrated rate equations
@@ -32,10 +33,10 @@ Units of $k$: $(\text{mol L}^{-1})^{1-n}\,\text{s}^{-1}$ → zero: mol L$^{-1}$s
 
 :::formula
 First-order gas reaction $\ce{A(g) -> B(g) + C(g)}$ (total pressure $p_t$, initial $p_i$): $k=\dfrac{2.303}{t}\log\dfrac{p_i}{2p_i-p_t}$<br>
-First order: $t_{75\%}=2t_{1/2}$ `SQP 26–27`; $t_{90\%}=\dfrac{2.303}{k}=3.32\,t_{1/2}$; $t_{99.9\%}=\dfrac{6.909}{k}\approx10\,t_{1/2}$; after $n$ half-lives $[R]=[R]_0/2^n$
+First order: $t_{75\%}=2t_{1/2}$; $t_{90\%}=\dfrac{2.303}{k}=3.32\,t_{1/2}$; $t_{99.9\%}=\dfrac{6.909}{k}\approx10\,t_{1/2}$; $t_{99\%}=2\,t_{90\%}$; after $n$ half-lives $[R]=[R]_0/2^n$
 :::
 
-- **Pseudo first order**: second order overall but one reactant in large excess (water): acid hydrolysis of ethyl acetate; inversion of cane sugar $\begin{gathered}\ce{C12H22O11 + H2O}\\ \ce{->[H+] C6H12O6 (glucose)}\\ \text{+ }\ce{C6H12O6 (fructose)}\end{gathered}$; hydrolysis of acetyl chloride `SQP 26–27`. Rate $=k'[\text{ester}]$, $k'=k[\ce{H2O}]$.
+- **Pseudo first order**: second order overall but one reactant in large excess (water): acid hydrolysis of ethyl acetate; inversion of cane sugar $\begin{gathered}\ce{C12H22O11 + H2O}\\ \ce{->[H+] C6H12O6 (glucose)}\\ \text{+ }\ce{C6H12O6 (fructose)}\end{gathered}$; hydrolysis of acetyl chloride. Rate $=k'[\text{ester}]$, $k'=k[\ce{H2O}]$.
 
 <figure class="fig">
 <svg viewBox="0 0 340 290" role="img" aria-label="Four kinetics plots: zero order, first order (two forms) and the Arrhenius plot" fill="none" stroke="currentColor" stroke-width="1.5" font-size="11">
@@ -70,6 +71,7 @@ $e^{-E_a/RT}$ = fraction of molecules with energy $\ge E_a$;   10 K rise rough
 </figure>
 
 - Area beyond $E_a$ (molecules able to react) roughly doubles for a 10 K rise. Peak shifts right and flattens; total area stays the same.
+- Hill from both sides: $\Delta H=E_a(\text{forward})-E_a(\text{backward})$.
 - **Catalyst**: gives an alternative path with lower $E_a$; speeds forward and backward reactions equally; does not change $\Delta G$ or $K$; unchanged at the end.
 
 ## Collision theory
@@ -93,8 +95,8 @@ For first order, any concentration unit (or pressure, or mass) works in the rati
 **(1) Time for first order.** $k=1.15\times10^{-3}$ s$^{-1}$, 5 g → 3 g: $t=\dfrac{2.303}{1.15\times10^{-3}}\log\dfrac53=2003\times0.2218=\boxed{444\text{ s}}$<br>
 **(2) 99.9% = 10 half-lives.** $t_{99.9\%}=\dfrac{2.303}{k}\log1000=\dfrac{6.909}{k}$; ratio to $\dfrac{0.693}{k}$ is $\approx10$.<br>
 **(3) $E_a$ from two temperatures.** $k$ doubles from 298 K to 308 K: $0.3010=\dfrac{E_a}{2.303\times8.314}\cdot\dfrac{10}{298\times308}$ ⇒ $E_a=\boxed{52.9\text{ kJ mol}^{-1}}$<br>
-**(4) $E_a$ from a $\log k$ vs $1/T$ plot** `SQP 26–27`: slope $=-\dfrac{E_a}{2.303R}$ ⇒ $E_a=-2.303R\times\text{slope}$.<br>
-**(5) Zero order** `SQP 26–27`: rate constant = rate (mol L$^{-1}$s$^{-1}$); $t_{1/2}=[R]_0/2k$; time to finish $=[R]_0/k$.
+**(4) $E_a$ from a $\log k$ vs $1/T$ plot**: slope $=-\dfrac{E_a}{2.303R}$ ⇒ $E_a=-2.303R\times\text{slope}$.<br>
+**(5) Zero order**: rate constant = rate (mol L$^{-1}$s$^{-1}$); $t_{1/2}=[R]_0/2k$; time to finish $=[R]_0/k$.
 :::
 
 ## Constants and conversions (Physical Chemistry)

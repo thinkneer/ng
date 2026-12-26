@@ -239,3 +239,9 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-02 were folded into Lessons on 26 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **26 Dec 2026 · Class 12 Chemistry ch-03:** one question again carried the chapter: *what is holding the reaction back?* (too few molecules, a full surface, one slow step, a high hill, the wrong side).
+- Put a real count behind a fraction: e^(−Ea/RT) became "about 5 in ten billion collisions, 10 after a 10 K rise", drawn as gold dots. It explains the doubling better than two humped curves.
+- One set of data (0.80, 0.40, 0.20, 0.10) used for average rate, tangent, straight line and k lets each section check the one before.
+- Kitchen and garden numbers make good Arrhenius sheets: dal in Leh (88 °C) against a pressure cooker, and Dolbear's crickets (Ea about 48 kJ/mol).
+- Old figures with 9 px labels hide them under pins: redraw at font 13 on a 344-wide box with pins beside the parts.
+- A figure written by one small Python file (axes, arrows, curves from the formula) can be reused as the sketch in a model answer.
