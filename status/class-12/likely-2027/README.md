@@ -42,8 +42,8 @@ One run takes the next **two** unticked chapters below (English literature: **fo
 - [x] chemistry ch-06 Haloalkanes and Haloarenes
 - [x] chemistry ch-07 Alcohols, Phenols and Ethers
 - [x] chemistry ch-08 Aldehydes, Ketones and Carboxylic Acids
-- [ ] chemistry ch-09 Amines
-- [ ] chemistry ch-10 Biomolecules
+- [x] chemistry ch-09 Amines
+- [x] chemistry ch-10 Biomolecules
 
 ### English Core (5 Mar)
 - [ ] english-core flamingo-01
