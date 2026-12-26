@@ -4,7 +4,7 @@
     "kind": "figure",
     "title": "Concentration against time",
     "svg": "ref: notes#conc-time",
-    "back": "Chord slope = average rate; tangent slope = instantaneous rate. Rate falls as the reactant is used up.",
+    "back": "Dashed chord: average rate. Gold tangent: rate at that instant. The rate falls as R is used up.",
     "stars": 1,
     "tags": [
       "diagram"
@@ -57,18 +57,14 @@
   },
   {
     "id": "rate-law",
-    "kind": "formula",
-    "title": "Rate law and order",
-    "tex": "\\begin{gathered}\\text{rate}=k[\\ce{A}]^x[\\ce{B}]^y\\\\ \\text{order}=x+y\\end{gathered}",
-    "legend": [
-      "x, y = found by experiment",
-      "k = rate constant"
-    ],
-    "back": "Units of $k$: (mol L⁻¹)$^{1-n}$ s⁻¹. Never take $x,y$ from the balanced equation.",
+    "kind": "figure",
+    "title": "Order: what doubling does",
+    "back": "Double [A]: rate ×1 means order 0, ×2 order 1, ×4 order 2. Order comes from experiment, never from the equation.",
     "stars": 3,
     "tags": [
       "formula"
-    ]
+    ],
+    "svg": "ref: notes#order-bars"
   },
   {
     "id": "zero-order",
@@ -79,7 +75,7 @@
       "[R]_0 = initial concentration",
       "k = mol L⁻¹ s⁻¹"
     ],
-    "back": "Constant rate; [R] against t is a straight line of slope $-k$.",
+    "back": "Constant rate, usually because a surface or enzyme is full. [R] against t is a straight line.",
     "stars": 2,
     "tags": [
       "formula"
@@ -120,18 +116,14 @@
   },
   {
     "id": "collision-rate",
-    "kind": "formula",
-    "title": "Rate from collision theory",
-    "tex": "\\text{rate}=P\\,Z_{AB}\\,e^{-E_a/RT}",
-    "legend": [
-      "Z_{AB} = collision frequency",
-      "P = orientation (steric) factor"
-    ],
-    "back": "Effective collision = enough energy + proper orientation.",
+    "kind": "figure",
+    "title": "An effective collision",
+    "back": "An effective collision has enough energy and the right orientation. Rate = P × Z × the fraction with enough energy.",
     "stars": 1,
     "tags": [
       "formula"
-    ]
+    ],
+    "svg": "ref: notes#right-way-round"
   },
   {
     "id": "order-vs-molecularity",
@@ -171,18 +163,14 @@
   },
   {
     "id": "gas-phase-first-order",
-    "kind": "formula",
+    "kind": "figure",
     "title": "First order, from pressures",
-    "tex": "k=\\dfrac{2.303}{t}\\log\\dfrac{p_i}{2p_i-p_t}",
-    "legend": [
-      "p_i = initial pressure",
-      "p_t = total pressure at t"
-    ],
-    "back": "For A(g) → B(g) + C(g) at constant volume.",
+    "back": "A loses x, B and C gain x each. So A left = 2pᵢ − pₜ. Put that in the first-order equation.",
     "stars": 2,
     "tags": [
       "formula"
-    ]
+    ],
+    "svg": "ref: notes#pressure-split"
   },
   {
     "id": "units-of-k",

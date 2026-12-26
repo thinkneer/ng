@@ -15,7 +15,8 @@
     ],
     "answer": "C",
     "model_answer": "**(c) L mol$^{-1}$s$^{-1}$.** Units of $k$ = (mol L$^{-1}$)$^{1-n}$s$^{-1}$ with $n=2$.",
-    "source_note": "Expert Q&A Sheet 1 (Physical), Q4"
+    "source_note": "Expert Q&A Sheet 1 (Physical), Q4",
+    "hint": "Put n = 2 into (mol L⁻¹)¹⁻ⁿ s⁻¹."
   },
   {
     "id": "chem-s1-q06",
@@ -33,7 +34,8 @@
     ],
     "answer": "B",
     "model_answer": "**(b) 30 min.** 75% complete = two half-lives; $2t_{1/2}=60$ min.",
-    "source_note": "Expert Q&A Sheet 1 (Physical), Q6"
+    "source_note": "Expert Q&A Sheet 1 (Physical), Q6",
+    "hint": "How many times is the amount halved to go from 100% to 25%?"
   },
   {
     "id": "chem-s1-q08",
@@ -51,7 +53,8 @@
     ],
     "answer": "D",
     "model_answer": "**(d).** They are equal only for elementary reactions; e.g. order can be zero or fractional, molecularity cannot.",
-    "source_note": "Expert Q&A Sheet 1 (Physical), Q8"
+    "source_note": "Expert Q&A Sheet 1 (Physical), Q8",
+    "hint": "Can the order of a reaction be zero? Can its molecularity?"
   },
   {
     "id": "chem-s1-q11",
@@ -197,7 +200,8 @@
     ],
     "answer": "B",
     "model_answer": "**(b).** $[R]=[R]_0-kt$: a straight line of slope $-k$ and intercept $[R]_0$.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "Compare [R] = [R]₀ − kt with y = c + mx."
   },
   {
     "id": "chem-c03-q02",
@@ -215,7 +219,8 @@
     ],
     "answer": "B",
     "model_answer": "**(b).** It provides a new path with lower $E_a$; $\\Delta G$, $\\Delta H$ and $K$ are unchanged.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "What happens to the energy hill?"
   },
   {
     "id": "chem-c03-q03",
@@ -233,7 +238,8 @@
     ],
     "answer": "A",
     "model_answer": "**(a).** The expression contains only $k$, so $t_{1/2}$ is the same whatever $[R]_0$ is.",
-    "source_note": "Added Nov 2026 (objective top-up for live quiz)"
+    "source_note": "Added Nov 2026 (objective top-up for live quiz)",
+    "hint": "Is there a concentration in the formula of the reason?"
   },
   {
     "id": "chem-t03-q01",
@@ -584,5 +590,392 @@
       }
     ],
     "topic": "Zero-order reactions"
+  },
+  {
+    "id": "chem-03-n01",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Rate from stoichiometry",
+    "stem": "For the reaction $\\ce{2A -> 3B}$, A disappears at $4.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$. B is formed at",
+    "options": [
+      "$2.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$",
+      "$4.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$",
+      "$6.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$",
+      "$12.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$"
+    ],
+    "answer": "C",
+    "hint": "Divide each rate by its own coefficient and set the two equal.",
+    "model_answer": "**(c).** $\\dfrac12\\times4.0\\times10^{-3}=\\dfrac13\\times$ rate of formation of B, so it is $6.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$."
+  },
+  {
+    "id": "chem-03-n02",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Rate law",
+    "stem": "The rate of a reaction is $k[\\ce A]^2[\\ce B]$. If [A] is doubled at the same temperature, the rate constant",
+    "options": [
+      "stays the same",
+      "is doubled",
+      "becomes 4 times",
+      "is halved"
+    ],
+    "answer": "A",
+    "hint": "What does k depend on?",
+    "model_answer": "**(a).** The *rate* becomes 4 times, but $k$ depends only on temperature and catalyst, so it does not change."
+  },
+  {
+    "id": "chem-03-n03",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "First-order plots",
+    "stem": "For a first-order reaction, a graph of $\\log[R]$ against time has a slope of $-0.0200$ min$^{-1}$. The rate constant is",
+    "options": [
+      "0.0087 min$^{-1}$",
+      "0.0200 min$^{-1}$",
+      "0.0301 min$^{-1}$",
+      "0.0461 min$^{-1}$"
+    ],
+    "answer": "D",
+    "hint": "The slope of a log graph contains 2.303.",
+    "model_answer": "**(d).** Slope $=-\\dfrac{k}{2.303}$, so $k=2.303\\times0.0200=0.0461$ min$^{-1}$."
+  },
+  {
+    "id": "chem-03-n04",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Reaction mechanism",
+    "stem": "**Assertion (A):** In the breakdown of $\\ce{H2O2}$ catalysed by iodide ions, $\\ce{IO-}$ does not appear in the overall equation.<br>**Reason (R):** $\\ce{IO-}$ is formed in the first step and used up in the second.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "Add the two steps and see what cancels.",
+    "model_answer": "**(a).** $\\ce{IO-}$ is an intermediate. It is made and then used, so it cancels when the steps are added."
+  },
+  {
+    "id": "chem-03-n05",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Catalyst and equilibrium",
+    "stem": "**Assertion (A):** A catalyst does not change the equilibrium constant of a reaction.<br>**Reason (R):** A catalyst lowers the activation energy of the forward reaction only.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "Is the hill lower from one side or from both?",
+    "model_answer": "**(c).** A is true. R is false: the hill is lowered by the same amount from both sides, so both reactions speed up equally."
+  },
+  {
+    "id": "chem-03-n06",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Rate from stoichiometry",
+    "stem": "For the reaction $\\ce{5Br- + BrO3- + 6H+}$ $\\ce{-> 3Br2 + 3H2O}$, bromide ions disappear at $2.0\\times10^{-3}$ mol L$^{-1}$ s$^{-1}$. Find (i) the rate of reaction, (ii) the rate of formation of $\\ce{Br2}$.",
+    "hint": "The coefficient of bromide is 5, and that of bromine is 3.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n$$\\begin{aligned}\\text{rate}&=-\\frac15\\frac{\\Delta[\\ce{Br-}]}{\\Delta t}\\\\ &=+\\frac13\\frac{\\Delta[\\ce{Br2}]}{\\Delta t}\\end{aligned}$$\n\n**(i)**\n\n$$\\frac{2.0\\times10^{-3}}{5}=\\boxed{4.0\\times10^{-4}}$$\n\nin mol L⁻¹ s⁻¹: the <mark>rate of reaction</mark>.\n\n**(ii)** $\\ce{Br2}$ forms at <u>3 times</u> the rate of reaction:\n\n$$3\\times4.0\\times10^{-4}=\\boxed{1.2\\times10^{-3}}$$\n\nin mol L⁻¹ s⁻¹.\n\n:::tip Your answer must contain\n- the rate expression with 1/5 and 1/3\n- both answers with units\n:::\n\n**Marks are lost for:** taking the rate of loss of bromide as the rate of reaction.",
+    "scheme": [
+      {
+        "step": "Rate = 4.0 × 10⁻⁴ mol L⁻¹ s⁻¹ with the expression",
+        "marks": 1
+      },
+      {
+        "step": "Rate of formation of Br₂ = 1.2 × 10⁻³ mol L⁻¹ s⁻¹",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n07",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Arrhenius equation",
+    "stem": "The rate constant of a reaction is given by $k=(6.0\\times10^{12}\\ \\text{s}^{-1})\\,e^{-24000\\,\\text{K}/T}$. (i) Find its activation energy. (ii) What is its order? Give a reason. ($R=8.314$ J K$^{-1}$ mol$^{-1}$)",
+    "hint": "Compare the equation with the Arrhenius equation, term by term.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(i)** Compare with $k=A\\,e^{-E_a/RT}$:\n\n$$\\frac{E_a}{R}=24000\\text{ K}$$\n\n$$\\begin{aligned}E_a&=24000\\times8.314\\\\ &=199536\\text{ J mol}^{-1}\\end{aligned}$$\n\n$$\\boxed{E_a=199.5\\text{ kJ mol}^{-1}}$$\n\n**(ii)** <mark>First order</mark>. $A$ has the <u>same unit as $k$</u>, and its unit here is s⁻¹.\n\n:::tip Your answer must contain\n- the comparison with the Arrhenius equation\n- the change from J to kJ\n- the unit s⁻¹ as the reason\n:::\n\n**Marks are lost for:** leaving out $R$ and writing 24 000 as the activation energy.",
+    "scheme": [
+      {
+        "step": "Eₐ/R = 24000 K, so Eₐ = 199.5 kJ mol⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "First order, because the unit is s⁻¹",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n08",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Reaction mechanism",
+    "stem": "The reaction $\\ce{2NO2 + F2 -> 2NO2F}$ goes in two steps:\n\n(1) $\\ce{NO2 + F2 -> NO2F + F}$ (slow)\n\n(2) $\\ce{NO2 + F -> NO2F}$ (fast)\n\n(i) Write the rate law. (ii) Name the intermediate and give the molecularity of the slow step.",
+    "hint": "Only the particles in the slow step appear in the rate law.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(i)** The <u>slow step decides the rate</u>. One $\\ce{NO2}$ and one $\\ce{F2}$ take part in it:\n\n$$\\boxed{\\text{rate}=k[\\ce{NO2}][\\ce{F2}]}$$\n\n**(ii)** The intermediate is the <mark>fluorine atom, F</mark>: formed in step 1 and used in step 2.\n\nTwo particles collide in the slow step, so its molecularity is <mark>2</mark> (bimolecular).\n\n:::tip Your answer must contain\n- the slow step named as rate-determining\n- F, not F₂, as the intermediate\n- molecularity 2\n:::\n\n**Marks are lost for:** writing $[\\ce{NO2}]^2$ from the overall equation.",
+    "scheme": [
+      {
+        "step": "Rate = k[NO₂][F₂] from the slow step",
+        "marks": 1
+      },
+      {
+        "step": "Intermediate F; molecularity 2",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n09",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Order from initial rates",
+    "stem": "Initial rates were measured for $\\ce{A + B -> P}$:\n\n| Expt | [A], [B] (mol L⁻¹) | Rate (mol L⁻¹ s⁻¹) |\n|---|---|---|\n| 1 | 0.10, 0.30 | $2.0\\times10^{-4}$ |\n| 2 | 0.10, 0.10 | $2.0\\times10^{-4}$ |\n| 3 | 0.40, 0.10 | $1.6\\times10^{-3}$ |\n\nFind the order in A and in B, and the rate constant with its unit.",
+    "hint": "The order in A is not a whole number. Take logs.",
+    "model_answer": "*How much to write: about 9 lines · 6 minutes*\n\nLet rate $=k[\\ce A]^x[\\ce B]^y$.\n\n**Experiments 1 and 2** ([A] the same): [B] changes 3 times but the rate does not change. So <u>$y=0$</u>.\n\n**Experiments 2 and 3** ([B] the same):\n\n$$\\frac{1.6\\times10^{-3}}{2.0\\times10^{-4}}=\\left(\\frac{0.40}{0.10}\\right)^x$$\n\n$$8=4^x$$\n\n$$x=\\frac{\\log8}{\\log4}=\\boxed{1.5}$$\n\nSo <mark>rate $=k[\\ce A]^{3/2}$</mark>.\n\n**Rate constant** from experiment 2, with $(0.10)^{3/2}=0.0316$:\n\n$$k=\\frac{2.0\\times10^{-4}}{0.0316}$$\n\n$$\\boxed{k=6.3\\times10^{-3}}$$\n\nUnit: $(\\text{mol L}^{-1})^{1-3/2}\\,\\text{s}^{-1}$ = L$^{1/2}$ mol$^{-1/2}$ s$^{-1}$.\n\n:::tip Your answer must contain\n- which two experiments are compared, and what is constant\n- order 0 in B and 1.5 in A\n- k with its unit\n:::\n\n**Marks are lost for:** rounding 1.5 to a whole number; leaving out the unit of $k$.",
+    "scheme": [
+      {
+        "step": "Order in B = 0, with reason",
+        "marks": 1
+      },
+      {
+        "step": "Order in A = 1.5",
+        "marks": 1
+      },
+      {
+        "step": "k = 6.3 × 10⁻³ with unit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n10",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Gas reaction and total pressure",
+    "stem": "The first-order gas reaction $\\ce{A(g) -> B(g) + C(g)}$ is carried out at constant volume. The pressure is 40.0 mm Hg at the start and 52.0 mm Hg after 200 s. Find (i) the rate constant, (ii) the half-life, (iii) the total pressure when half of A has reacted. ($\\log\\tfrac{10}{7}=0.1549$)",
+    "hint": "The rise in total pressure equals the pressure lost by A.",
+    "model_answer": "*How much to write: about 10 lines · 6 minutes*\n\n**Given:** $p_i=40.0$ mm, $p_t=52.0$ mm at $t=200$ s<br>\n**To find:** $k$, $t_{1/2}$ and the total pressure at half-life\n\nIf A loses $x$, then $p_t=p_i+x$, so $x=12.0$ mm.\n\n$$p_A=40.0-12.0=\\underline{28.0\\text{ mm}}$$\n\n**(i)**\n\n$$\\begin{aligned}k&=\\frac{2.303}{t}\\log\\frac{p_i}{p_A}\\\\ &=\\frac{2.303}{200}\\log\\frac{40.0}{28.0}\\end{aligned}$$\n\n$$\\boxed{k=1.78\\times10^{-3}\\text{ s}^{-1}}$$\n\n**(ii)**\n\n$$t_{1/2}=\\frac{0.693}{1.78\\times10^{-3}}$$\n\n$$\\boxed{t_{1/2}=389\\text{ s}}$$\n\n**(iii)** Half of A gone: $x=20.0$ mm.\n\n$$p_t=40.0+20.0=\\boxed{60.0\\text{ mm Hg}}$$\n\n:::tip Your answer must contain\n- the pressure of A alone, 28.0 mm\n- the first-order equation with pressures\n- units in all three answers\n:::\n\n**Marks are lost for:** putting the total pressure, 52.0 mm, in place of the pressure of A.",
+    "scheme": [
+      {
+        "step": "Pressure of A = 28.0 mm",
+        "marks": 1
+      },
+      {
+        "step": "k = 1.78 × 10⁻³ s⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "Half-life 389 s; total pressure 60.0 mm Hg",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n11",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Radioactive decay",
+    "stem": "A wooden bowl found at a dig has 70% of the carbon-14 found in living wood. (i) Estimate its age. (ii) Why can this method not be used for a stone tool? ($t_{1/2}=5730$ years, $\\log\\tfrac{10}{7}=0.1549$)",
+    "hint": "All radioactive decay is first order. Find k from the half-life first.",
+    "model_answer": "*How much to write: about 7 lines · 5 minutes*\n\n**Given:** $t_{1/2}=5730$ years; $[R]=0.70\\,[R]_0$<br>\n**To find:** $t$\n\nRadioactive decay is <u>first order</u>:\n\n$$\\begin{aligned}k&=\\frac{0.693}{5730}\\\\ &=1.209\\times10^{-4}\\text{ year}^{-1}\\end{aligned}$$\n\n$$\\begin{aligned}t&=\\frac{2.303}{k}\\log\\frac{100}{70}\\\\ &=\\frac{2.303\\times0.1549}{1.209\\times10^{-4}}\\end{aligned}$$\n\n$$\\boxed{t\\approx2950\\text{ years}}$$\n\n**(ii)** The clock starts when a <mark>living thing dies and stops taking in carbon</mark>. A stone was never alive.\n\n:::tip Your answer must contain\n- k from the half-life\n- 100/70 in the log, not 100/30\n- the reason about living things\n:::\n\n**Marks are lost for:** using 30 in place of 70.",
+    "scheme": [
+      {
+        "step": "k = 1.209 × 10⁻⁴ year⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "Age ≈ 2950 years",
+        "marks": 1
+      },
+      {
+        "step": "Only once-living things take in carbon-14",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n12",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Arrhenius equation",
+    "stem": "The rate constant of a first-order reaction follows $\\log k=13.6-\\dfrac{1.20\\times10^4\\,\\text{K}}{T}$, with $k$ in s$^{-1}$. (i) Find $E_a$. (ii) At what temperature is its half-life 200 minutes? ($R=8.314$ J K$^{-1}$ mol$^{-1}$, $\\log5.775=0.7616$)",
+    "hint": "Compare with the log form of the Arrhenius equation. For (ii), change minutes to seconds first.",
+    "model_answer": "*How much to write: about 10 lines · 7 minutes*\n\n**(i)** Compare with $\\log k=\\log A-\\dfrac{E_a}{2.303\\,RT}$:\n\n$$\\frac{E_a}{2.303\\,R}=1.20\\times10^4\\text{ K}$$\n\n$$E_a=1.20\\times10^4\\times2.303\\times8.314$$\n\n$$\\boxed{E_a=229.8\\text{ kJ mol}^{-1}}$$\n\n**(ii)** 200 min $=\\underline{12000\\text{ s}}$, because $k$ is in s⁻¹.\n\n$$\\begin{aligned}k&=\\frac{0.693}{12000}\\\\ &=5.775\\times10^{-5}\\text{ s}^{-1}\\end{aligned}$$\n\n$$\\log k=0.7616-5=-4.238$$\n\n$$\\begin{aligned}\\frac{1.20\\times10^4}{T}&=13.6+4.238\\\\ &=17.838\\end{aligned}$$\n\n$$\\boxed{T=673\\text{ K}}$$\n\n:::tip Your answer must contain\n- the comparison with the log form, 2.303 included\n- the half-life in seconds\n- the correct sign of log k\n:::\n\n**Marks are lost for:** leaving the half-life in minutes; writing $\\log k=+4.238$.",
+    "scheme": [
+      {
+        "step": "Eₐ = 229.8 kJ mol⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "k = 5.775 × 10⁻⁵ s⁻¹ from the half-life in seconds",
+        "marks": 1
+      },
+      {
+        "step": "T = 673 K",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n13",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Half-life in medicine",
+    "stem": "*Most medicines leave the blood by first-order kinetics. After a 400 mg dose of one medicine has been taken up, the amount in the body halves every 6 hours. It works well while at least 100 mg is in the body. Doctors choose the gap between doses from the half-life, and patients with weak kidneys are often given doses further apart.*",
+    "hint": "Count half-lives before you reach for logs.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Why does the half-life of this medicine not depend on the dose?",
+        "marks": 1,
+        "model_answer": "For first order $t_{1/2}=0.693/k$, which has no concentration term.",
+        "scheme": [
+          {
+            "step": "No concentration term in the half-life",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "For how long after the peak does one dose keep working?",
+        "marks": 1,
+        "model_answer": "400 → 200 → 100 mg is two half-lives: 12 hours.",
+        "scheme": [
+          {
+            "step": "12 hours",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the time in which 90% of the medicine leaves the body. **OR** How much of the 400 mg is left after 9 hours?",
+        "marks": 2,
+        "model_answer": "$k=0.1155$ h$^{-1}$; $t=\\dfrac{2.303}{0.1155}\\log10=19.9$ h. **OR** 1.5 half-lives: $\\dfrac{400}{2^{1.5}}=141$ mg.",
+        "scheme": [
+          {
+            "step": "k = 0.1155 h⁻¹ (or: 1.5 half-lives)",
+            "marks": 1
+          },
+          {
+            "step": "19.9 hours (or: 141 mg)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one or two lines each for (i) and (ii); full working for (iii) · 7 minutes*\n\n**(i)** For a first-order process $t_{1/2}=\\dfrac{0.693}{k}$. It contains <mark>no concentration term</mark>, so it is the same for every dose.\n\n**(ii)** 400 → 200 → 100 mg is <u>two half-lives</u>:\n\n$$2\\times6=\\boxed{12\\text{ hours}}$$\n\n**(iii)**\n\n$$k=\\frac{0.693}{6}=0.1155\\text{ h}^{-1}$$\n\n10% is left, so $\\dfrac{[R]_0}{[R]}=10$ and $\\log10=1$:\n\n$$t=\\frac{2.303}{0.1155}\\times1$$\n\n$$\\boxed{t=19.9\\text{ hours}}$$\n\n**OR** After 9 hours, 1.5 half-lives have passed:\n\n$$\\frac{400}{2^{1.5}}=\\frac{400}{2.83}$$\n\n$$\\boxed{141\\text{ mg}}$$\n\n:::tip Your answer must contain\n- the first-order half-life formula in (i)\n- two half-lives in (ii)\n- k with its unit h⁻¹ in (iii)\n:::\n\n**Marks are lost for:** taking 90% as the amount left; saying that half the time removes half the amount."
+  },
+  {
+    "id": "chem-03-n14",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Order and k from a graph",
+    "stem": "The concentration of R was followed at a fixed temperature:\n\n| Time (s) | [R] (mol L⁻¹) | log [R] |\n|---|---|---|\n| 0 | 1.00 | 0 |\n| 200 | 0.78 | −0.108 |\n| 400 | 0.61 | −0.215 |\n| 600 | 0.47 | −0.328 |\n| 800 | 0.37 | −0.432 |\n\n(a) Plot $\\log[R]$ against time and show that the reaction is first order. [2]<br>(b) Find the rate constant from the slope. [1]<br>(c) Find the half-life. [1]<br>(d) What is the rate when [R] = 0.50 mol L$^{-1}$? [1]",
+    "hint": "For first order, log [R] against time is a straight line of slope −k/2.303.",
+    "model_answer": "*How much to write: a graph and about 10 lines · 11 minutes*\n\n**(a)** For a first-order reaction\n\n$$\\log[R]=\\log[R]_0-\\frac{k}{2.303}\\,t$$\n\nso $\\log[R]$ against $t$ must be a straight line.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 204\" role=\"img\" aria-label=\"Graph of log concentration against time: a straight line falling from 0 to minus 0.43 at 800 seconds\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M56,34L323,34\"/><path d=\"M330.0,34.0L322.0,37.6L322.0,30.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M56,34L56,169\"/><path d=\"M56.0,176.0L52.4,168.0L59.6,168.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M56,34L316.4,151.936\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><circle cx=\"56\" cy=\"34\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"118\" cy=\"62.0554\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"180\" cy=\"89.8142\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"242\" cy=\"119.255\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"304\" cy=\"146.268\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"118.0\" y=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">200</text><text x=\"180.0\" y=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">400</text><text x=\"242.0\" y=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">600</text><text x=\"304.0\" y=\"24\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">800</text><text x=\"50\" y=\"38\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">0</text><text x=\"50\" y=\"90.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">−0.2</text><text x=\"50\" y=\"142.0\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">−0.4</text><path d=\"M52,86L56,86\"/><path d=\"M52,138L56,138\"/><text x=\"250\" y=\"66\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">time (s)</text><text x=\"14\" y=\"110\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" transform=\"rotate(-90 14 110)\">log [R]</text><text x=\"130\" y=\"142\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">slope = −5.4 × 10⁻⁴</text></svg>\n<figcaption>All five points lie on one straight line.</figcaption>\n</figure>\n\nThe points lie on <mark>a straight line</mark>, so the reaction is <u>first order</u>.\n\n**(b)** Slope, from the first and last points:\n\n$$\\frac{-0.432-0}{800-0}=-5.4\\times10^{-4}\\text{ s}^{-1}$$\n\n$$\\begin{aligned}k&=-2.303\\times\\text{slope}\\\\ &=2.303\\times5.4\\times10^{-4}\\end{aligned}$$\n\n$$\\boxed{k=1.24\\times10^{-3}\\text{ s}^{-1}}$$\n\n**(c)**\n\n$$t_{1/2}=\\frac{0.693}{1.24\\times10^{-3}}$$\n\n$$\\boxed{t_{1/2}=559\\text{ s}}$$\n\nThis fits the table: [R] passes 0.50 between 400 s and 600 s.\n\n**(d)**\n\n$$\\begin{aligned}\\text{rate}&=k[R]\\\\ &=1.24\\times10^{-3}\\times0.50\\end{aligned}$$\n\n$$\\boxed{6.2\\times10^{-4}\\text{ mol L}^{-1}\\text{ s}^{-1}}$$\n\n:::tip Your answer must contain\n- both axes labelled with units\n- the straight line given as the reason for first order\n- 2.303 between slope and k\n:::\n\n**Marks are lost for:** joining the points with a zigzag; taking the slope itself as $k$.",
+    "scheme": [
+      {
+        "step": "Graph with labelled axes and correct points",
+        "marks": 1
+      },
+      {
+        "step": "Straight line, so first order",
+        "marks": 1
+      },
+      {
+        "step": "k = 1.24 × 10⁻³ s⁻¹ from the slope",
+        "marks": 1
+      },
+      {
+        "step": "Half-life 559 s",
+        "marks": 1
+      },
+      {
+        "step": "Rate 6.2 × 10⁻⁴ mol L⁻¹ s⁻¹",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem-03-n15",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Catalyst and activation energy",
+    "stem": "(a) Draw the energy profile of an exothermic reaction with and without a catalyst. Mark both activation energies and $\\Delta H$. [2]<br>(b) A catalyst lowers the activation energy from 75 to 50 kJ mol$^{-1}$. How many times faster is the reaction at 298 K, if $A$ does not change? ($R=8.314$ J K$^{-1}$ mol$^{-1}$, antilog 4.382 = 24 100) [2]<br>(c) Why does the catalyst not change the equilibrium constant? [1]",
+    "hint": "In (b), write the Arrhenius equation twice and divide. A cancels.",
+    "model_answer": "*How much to write: a labelled sketch and about 8 lines · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 220\" role=\"img\" aria-label=\"Energy profile without and with a catalyst, both activation energies and the enthalpy change marked\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L34,19\"/><path d=\"M34.0,12.0L37.6,20.0L30.4,20.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M34,184L327,184\"/><path d=\"M334.0,184.0L326.0,187.6L326.0,180.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M50,122C107,122 119,34 176,34C228,34 240,156 292,156\" stroke-width=\"2.4\"/><path d=\"M50,122C107,122 119,76 176,76C228,76 240,156 292,156\" stroke=\"#E0B400\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><path d=\"M66,34L176,34\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M66,122L308,122\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M80,113L80,43\"/><path d=\"M80.0,36.0L83.6,44.0L76.4,44.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M80.0,120.0L76.4,112.0L83.6,112.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M176,113L176,85\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M176.0,78.0L179.6,86.0L172.4,86.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M176.0,120.0L172.4,112.0L179.6,112.0Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M302,148L302,130\" stroke-width=\"1.2\"/><path d=\"M302.0,123.0L305.6,131.0L298.4,131.0Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M302.0,155.0L298.4,147.0L305.6,147.0Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"72\" y=\"74\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">75</text><text x=\"184\" y=\"106\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">50</text><text x=\"310\" y=\"143\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">ΔH</text><text x=\"64\" y=\"142\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">reactants</text><text x=\"284\" y=\"174\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">products</text><text x=\"214\" y=\"30\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\">no catalyst</text><path d=\"M188,34L210,27\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text x=\"182\" y=\"208\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">reaction coordinate</text><text x=\"16\" y=\"98\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"12\" transform=\"rotate(-90 16 98)\">potential energy</text></svg>\n<figcaption>Solid line: no catalyst, 75 kJ mol⁻¹. Dashed gold line: with catalyst, 50 kJ mol⁻¹. ΔH is the same.</figcaption>\n</figure>\n\n**(b)** At the same temperature and with the same $A$:\n\n$$\\log\\frac{k_\\text{cat}}{k}=\\frac{E_a-E_a'}{2.303\\,RT}$$\n\n$$\\begin{aligned}&=\\frac{75000-50000}{2.303\\times8.314\\times298}\\\\ &=4.382\\end{aligned}$$\n\n$$\\boxed{\\frac{k_\\text{cat}}{k}\\approx2.4\\times10^4}$$\n\nThe reaction is about <mark>24 000 times faster</mark>.\n\n**(c)** The catalyst lowers the hill <u>by the same amount for the forward and the backward reaction</u>. Both speed up equally, so <mark>$K$ stays the same</mark>; equilibrium is only reached sooner.\n\n:::tip Your answer must contain\n- axes named: potential energy and reaction coordinate\n- the same start and end levels for both curves\n- activation energy in joules in (b)\n:::\n\n**Marks are lost for:** drawing the products at a different level for the catalysed path; using kJ with $R=8.314$.",
+    "scheme": [
+      {
+        "step": "Two curves with the same reactant and product levels",
+        "marks": 1
+      },
+      {
+        "step": "Both activation energies and ΔH marked, axes named",
+        "marks": 1
+      },
+      {
+        "step": "Correct expression and substitution",
+        "marks": 1
+      },
+      {
+        "step": "About 2.4 × 10⁴ times",
+        "marks": 1
+      },
+      {
+        "step": "Forward and backward speeded up equally, so K is unchanged",
+        "marks": 1
+      }
+    ]
   }
 ]

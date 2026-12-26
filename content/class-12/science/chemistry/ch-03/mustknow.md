@@ -20,6 +20,7 @@ Stars are estimates, not exact counts: ★★★ asked in most years · ★★ o
 - **Rate constant:** rate of reaction when the concentration of each reactant is unity.
 - **Half-life period:** time in which the concentration of a reactant falls to half its initial value.
 - **Pseudo first order reaction:** higher-order reaction that behaves as first order because one reactant is in large excess.
+- **Reaction intermediate:** made in one step, used in a later one; absent from the overall equation.
 - **Rate-determining step:** the slowest step of a complex reaction; it fixes the overall rate.
 - **Activation energy:** extra energy reactant molecules must absorb to form the activated complex.
 - **Threshold energy:** minimum energy colliding molecules must have for the collision to be effective.
@@ -124,6 +125,9 @@ Compare two runs where only [A] changes: $\dfrac{r_2}{r_1}=\left(\dfrac{[A]_2}{[
 - Slope of $\log k$ against $1/T$: $-E_a/2.303R$; intercept $\log A$.
 - Order of radioactive decay: first order.
 - Molecularity applies only to: elementary reactions; it is never zero or fractional.
+- Rate constant when a concentration is doubled: unchanged; only the rate changes.
+- Time for 99% completion of a first-order reaction: twice the time for 90%.
+- Enthalpy change from the two hills: $\Delta H=E_a(\text{forward})-E_a(\text{backward})$.
 - For many reactions a 10 K rise in temperature: nearly doubles the rate constant.
 
 ## Mark-losing traps
