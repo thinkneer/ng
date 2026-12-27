@@ -16,6 +16,14 @@ English landlords, Indian tenants · indigo on 15 per cent of holding · whole i
 Landlords' secretary: 'no outsider' · commissioner bullies · elephant ride to a maltreated peasant · notice to quit · writes he will disobey · thousands around courthouse · officials powerless · Gandhi regulates crowd · guilty plea by conscience · no bail · lawyers vow jail · case dropped
 :::
 
+:::formula Six lamps — how the fear went
+Shukla keeps asking · Malkani gives a room · Gandhi writes that he will disobey · the crowd comes out · the lawyers offer to go to jail · ten thousand give evidence · the peasant learns courage
+:::
+
+:::formula Fischer's craft — value points
+Opens with Sevagram 1942 (happened last) · ends with Andrews (happened early) · last word: self-reliance · direct speech of witnesses: Gandhi, Prasad, Hodge · authentic, own voice, vivid
+:::
+
 :::formula Settlement — value points
 Commission with Gandhi for peasants · evidence overwhelming · landlords agree to refund · Gandhi asks 50 per cent · offered 25, accepts (Hodge amazed) · prestige surrendered, fear broken · planters abandon estates in a few years
 :::
