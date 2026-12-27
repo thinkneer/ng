@@ -46,7 +46,7 @@
     "label": "SQP-style",
     "topic": "extract-based",
     "stem": "Read the passage in the chapter in which Douglas, sinking for the third time, describes how all effort ceased, how he felt drowsy and peaceful, and how the terror left him just before he lost consciousness. Answer the questions that follow.",
-    "hint": "The third sinking: effort stops, no fear, peace, blackness; contrast with the terror of the earlier attempts; this feeling later shapes his lesson about death.",
+    "hint": "The third sinking: effort stops, no fear, peace, blackness; contrast with the terror of the first two sinkings; this feeling later shapes his lesson about death.",
     "parts": [
       {
         "id": "a",
@@ -55,7 +55,7 @@
         "model_answer": "Twice — he had jumped off the bottom twice and failed to reach the surface.",
         "scheme": [
           {
-            "step": "Two attempts before the third sinking",
+            "step": "Two jumps before the third sinking",
             "marks": 1
           }
         ]
@@ -81,7 +81,7 @@
       },
       {
         "id": "c",
-        "stem": "How does this moment contrast with his earlier attempts?",
+        "stem": "How does this moment contrast with the first two times he sank?",
         "marks": 1,
         "model_answer": "Earlier he had struggled in panic — lungs bursting, legs paralysed, trying to scream; now he stopped struggling and felt no fear at all.",
         "scheme": [
@@ -104,7 +104,7 @@
         ]
       }
     ],
-    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** <u>Twice</u>: he had sprung off the bottom two times and failed to reach the air.\n\n**(b)** (B) calm drowsiness and peace.\n\n**(c)** Earlier he fought in <u>panic</u>, lungs bursting, legs paralysed, trying to scream; now he stopped struggling and felt no fear.\n\n**(d)** He saw that <mark>death itself holds peace; only the fear of death is terrible</mark>, and that fear was what he later set out to conquer.\n\n:::tip Your answer must contain\n- two attempts before this\n- the right option letter\n- panic then vs peace now\n- fear of death, not death, as the enemy\n:::\n\n**Marks are lost for:** saying 'three times' in (a), or retelling the whole drowning instead of the contrast in (c)."
+    "model_answer": "*How much to write: one line for each part · 5 minutes*\n\n**(a)** <u>Twice</u>: he had sprung off the bottom two times and failed to reach the air.\n\n**(b)** (B) calm drowsiness and peace.\n\n**(c)** Earlier he fought in <u>panic</u>, lungs bursting, legs paralysed, trying to scream; now he stopped struggling and felt no fear.\n\n**(d)** He saw that <mark>death itself holds peace; only the fear of death is terrible</mark>, and that fear was what he later set out to conquer.\n\n:::tip Your answer must contain\n- two jumps before this\n- the right option letter\n- panic then vs peace now\n- fear of death, not death, as the enemy\n:::\n\n**Marks are lost for:** saying 'three times' in (a), or retelling the whole drowning instead of the contrast in (c)."
   },
   {
     "id": "eng-flamingo-03-q04",
@@ -181,19 +181,19 @@
     "label": "PYQ-style",
     "topic": "near-drowning",
     "stem": "Describe in detail Douglas's experience at the YMCA pool from the moment he was thrown in till he was revived. (120–150 words)",
-    "hint": "Bully → sinking → plan → attempt 1 → attempt 2 → third sinking → revival; keep the sequence.",
-    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDouglas was <u>sitting alone at the pool side</u> when a muscular boy of about eighteen picked him up and tossed him into the deep end. He swallowed water and sank nine feet to the bottom.\n\nOn the way down he planned to spring up, lie flat and paddle to the edge. The nine feet felt like ninety. He jumped but rose slowly into yellow water, grabbed at a rope that was not there, and could not scream; only his eyes and nose came out. He went down again, jumped again, and found only water. His legs were paralysed, his lungs ached and his head throbbed.\n\n<mark>Sinking the third time, he stopped struggling.</mark> Fear left him; he felt drowsy and peaceful and blacked out. He came to on his stomach beside the pool, vomiting, while the bully said he had only been fooling.\n\n:::tip Your answer must contain\n- the bully and the toss into nine feet\n- his plan and the first attempt\n- the second attempt and the third sinking in order\n- the revival by the pool\n:::\n\n**Marks are lost for:** collapsing three attempts into one, or ending at the blackout without the revival.",
+    "hint": "Bully → sinking → plan → jump 1 → jump 2 → third sinking, no jump → revival; keep the sequence.",
+    "model_answer": "*How much to write: 120–150 words in three paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDouglas was <u>sitting alone at the pool side</u> when a muscular boy of about eighteen picked him up and tossed him into the deep end. He swallowed water and sank nine feet to the bottom.\n\nOn the way down he planned to spring up, lie flat and paddle to the edge. The nine feet felt like ninety. He jumped but rose slowly through yellow water, clutched at nothing and could not yell; his eyes and nose came out, but not his mouth. Down again, his legs hung <u>paralysed</u> and stark terror seized him. He remembered to jump, but this time only his eyes came out.\n\n<mark>Sinking the third time, he did not even try to jump.</mark> Fear left him; he felt drowsy and peaceful and blacked out. He came to on his stomach beside the pool, vomiting, while the bully said he had only been fooling.\n\n:::tip Your answer must contain\n- the bully and the toss into nine feet\n- his plan and the first jump\n- the terror and the second jump\n- the third sinking, without a jump\n- the revival by the pool\n:::\n\n**Marks are lost for:** folding the three sinkings into one, writing that he jumped three times, or ending at the blackout without the revival.",
     "scheme": [
       {
         "step": "The bully and the toss into nine feet; sinking",
         "marks": 1
       },
       {
-        "step": "His plan and the first attempt (yellowish water, nothing to grab, no scream)",
+        "step": "His plan and the first jump (yellow water, nothing to grab, eyes and nose out)",
         "marks": 1
       },
       {
-        "step": "Second attempt (paralysed legs, aching lungs) and third sinking (peace, blackout)",
+        "step": "Second time down and second jump (paralysed legs, stark terror); third time, no jump (peace, blackout)",
         "marks": 2
       },
       {
@@ -663,7 +663,7 @@
     "label": "NCERT-based",
     "topic": "message",
     "stem": "What does Douglas mean by \"In death there is peace. There is terror only in the fear of death\"? (40–50 words)",
-    "hint": "Compare the third sinking with the first two attempts.",
+    "hint": "Compare the third sinking with the first two.",
     "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nIn the pool he felt both. While he fought, he was gripped by <u>terror</u>; when he sank the third time, effort ceased and he felt <u>drowsy and peaceful</u>. So <mark>dying itself was calm; the fear of dying was the real enemy</mark>, and fear can be conquered.\n\n:::tip Your answer must contain\n- the terror while struggling\n- the peace at the third sinking\n- fear of death as the real enemy\n:::\n\n**Marks are lost for:** explaining Roosevelt's life instead of Douglas's own experience.",
     "scheme": [
       {
@@ -769,5 +769,255 @@
       }
     ],
     "source_note": "Question-bank run 2026-12-16 (own task; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q26",
+    "chapter": "flamingo-03",
+    "type": "case",
+    "marks": 6,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "extract-based",
+    "stem": "Read the passage in which Douglas goes down for the second time: he flails at the surface, sinks, remembers his strategy, is seized by stark terror, and jumps again when he feels the tiles under his toes. Answer the questions that follow.",
+    "hint": "Legs, scream, strategy, terror, reason, jump: the six parts follow the passage.",
+    "parts": [
+      {
+        "id": "a",
+        "stem": "What happened to his legs when he tried to bring them up?",
+        "marks": 1,
+        "model_answer": "They hung as <u>dead weights</u>, paralysed and rigid.",
+        "scheme": [
+          {
+            "step": "Paralysed, dead weights",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "stem": "'I screamed, but only the water heard me' suggests that he was",
+        "marks": 1,
+        "model_answer": "(C) alone and beyond help.",
+        "scheme": [
+          {
+            "step": "Option C",
+            "marks": 1
+          }
+        ],
+        "options": [
+          "swimming near the surface",
+          "talking to the river",
+          "alone and beyond help",
+          "joking with the big boy"
+        ],
+        "answer": "C"
+      },
+      {
+        "id": "c",
+        "stem": "What strategy did he remember on the way down?",
+        "marks": 1,
+        "model_answer": "To <u>spring from the bottom</u>, lie flat on the water, strike out and reach the edge.",
+        "scheme": [
+          {
+            "step": "Spring up, lie flat, reach the edge",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "stem": "Complete the sentence: The repetition of the word 'terror' makes the reader ______.",
+        "marks": 1,
+        "model_answer": "<mark>feel his panic rising with him</mark>",
+        "scheme": [
+          {
+            "step": "Feel the rising panic",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "stem": "What was the 'touch of reason' in the midst of the terror?",
+        "marks": 1,
+        "model_answer": "The thought that he <u>must jump when he hit the bottom</u>.",
+        "scheme": [
+          {
+            "step": "Remembering to jump",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "stem": "How far did the second jump bring him?",
+        "marks": 1,
+        "model_answer": "<mark>Only his eyes</mark> came out of the water, and almost his nose.",
+        "scheme": [
+          {
+            "step": "Only the eyes out",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: one line for each part · 7 minutes*\n\n**(a)** They hung as <u>dead weights</u>, paralysed and rigid.\n\n**(b)** (C) alone and beyond help.\n\n**(c)** To <u>spring from the bottom</u>, lie flat on the water, strike out and reach the edge.\n\n**(d)** <mark>feel his panic rising with him</mark>.\n\n**(e)** The thought that he <u>must jump when he hit the bottom</u>.\n\n**(f)** <mark>Only his eyes</mark> came out of the water, and almost his nose.\n\n:::tip Your answer must contain\n- legs like dead weights\n- option C\n- jump, lie flat, reach the edge\n- the reader's rising panic\n- the thought of jumping\n- only the eyes out of the water\n:::\n\n**Marks are lost for:** mixing in details of the first jump (eyes *and* nose), or of the peaceful third sinking.",
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q27",
+    "chapter": "flamingo-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "SQP-style",
+    "topic": "two texts: freedom from fear",
+    "stem": "In both 'Deep Water' and 'Indigo', people are held back less by real danger than by their own fear. How is that fear overcome in each? Compare them, using both texts. (120–150 words)",
+    "hint": "Name the fear in each, then who helped, then the moment it broke; finish with one difference.",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nIn both texts <u>fear is the real enemy</u>, and nobody defeats it alone.\n\nAfter the accident in the YMCA pool, terror froze Douglas's legs in every river and lake for years. He hired an instructor, who built a swimmer piece by piece with rope, breathing and kicking. Then Douglas tested himself. In the middle of Lake Wentworth <mark>he laughed at 'Mr Terror', and it fled</mark>.\n\nThe sharecroppers of Champaran were crushed and fear-stricken. Gandhi told the lawyers that law courts were useless there; the real relief was to be free from fear. When he was called to court, <mark>thousands of peasants gathered around the courthouse</mark>. That was the beginning of their freedom from fear of the British.\n\nThe difference is that Douglas fights a private fear with patient training, while the peasants lose a shared fear by standing together. Both show that courage grows when someone stands beside us.\n\n:::tip Your answer must contain\n- the shared idea: fear is the real enemy\n- Douglas: instructor, small steps, Mr Terror\n- Champaran: Gandhi, freedom from fear, the courthouse\n- one clear difference\n- a closing line that joins both\n:::\n\n**Marks are lost for:** two separate summaries, or saying that Gandhi only won a court case.",
+    "scheme": [
+      {
+        "step": "Shared idea stated: fear is what holds them",
+        "marks": 1
+      },
+      {
+        "step": "Proof from Deep Water: instructor, steps, self-test",
+        "marks": 1
+      },
+      {
+        "step": "Proof from Indigo: Gandhi's view, the crowd at the courthouse",
+        "marks": 1
+      },
+      {
+        "step": "Difference between private and shared fear",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion, organisation and language",
+        "marks": 1
+      }
+    ],
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q28",
+    "chapter": "flamingo-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "SQP-style",
+    "topic": "two texts: a helping hand",
+    "stem": "Douglas in 'Deep Water' and the peddler in 'The Rattrap' are both changed by another person's help. Compare the two helpers and what they achieve. (120–150 words)",
+    "hint": "Instructor: method. Edla: trust. What was each man before, and what is he after?",
+    "model_answer": "*How much to write: 120–150 words in three or four paragraphs · 10 minutes (2 to plan, 8 to write)*\n\nDouglas and the peddler are both trapped, one by <u>terror</u> and the other by a life that has taught him to <u>trust nobody</u>. Neither gets out alone.\n\nThe instructor helps Douglas with a method. An hour a day, five days a week, he holds the rope, teaches him to breathe and to kick, and <mark>puts the pieces together into a swimmer</mark>. He gives a skill, and Douglas must finish the work himself in the lakes.\n\nEdla Willmansson helps the peddler with kindness. Even after the truth about him is known, she asks her father to let him stay for Christmas. <mark>Treated like a captain, he behaves like one</mark>: he leaves the stolen money behind and writes her a grateful letter.\n\nSo one helper trains a body and the other wakes a conscience. Both believe in a person before he believes in himself.\n\n:::tip Your answer must contain\n- what traps each man\n- the instructor: patient method\n- Edla: trust and kindness after the truth is known\n- the result in each case\n- the difference and a closing line\n:::\n\n**Marks are lost for:** praising kindness in general, or forgetting what each man does for himself.",
+    "scheme": [
+      {
+        "step": "Shared idea: each is trapped and helped by another",
+        "marks": 1
+      },
+      {
+        "step": "The instructor's method, from the text",
+        "marks": 1
+      },
+      {
+        "step": "Edla's kindness, from the text",
+        "marks": 1
+      },
+      {
+        "step": "What each man becomes; the difference",
+        "marks": 1
+      },
+      {
+        "step": "Conclusion, organisation and language",
+        "marks": 1
+      }
+    ],
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q29",
+    "chapter": "flamingo-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "two who were finished",
+    "stem": "\"The instructor was finished. But I was not finished.\" What does Douglas mean? (40–50 words)",
+    "hint": "One had taught a skill. What was still not sure?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nThe instructor's work was over: he had <u>taught Douglas to swim</u>. But Douglas did not know whether the <u>terror would return</u> when he was alone. A skill can be given by a teacher; <mark>freedom from fear he had to prove for himself</mark>, in the pool and in two lakes.\n\n:::tip Your answer must contain\n- the skill was complete\n- the doubt about the terror\n- he must test himself\n:::\n\n**Marks are lost for:** saying that he was unhappy with the instructor or had not learnt to swim.",
+    "scheme": [
+      {
+        "step": "The instructor's part: swimming taught",
+        "marks": 1
+      },
+      {
+        "step": "Douglas's part: the terror still to be tested alone",
+        "marks": 1
+      }
+    ],
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q30",
+    "chapter": "flamingo-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "parents",
+    "stem": "What part do Douglas's father and mother play in the story of his fear? (40–50 words)",
+    "hint": "One is at the beach, the other speaks about the river. Who does he call for in the pool?",
+    "model_answer": "*How much to write: 40–50 words · 3 minutes*\n\nHis <u>father</u> stood beside him in the surf and laughed when the waves knocked him down, not seeing the child's terror. His <u>mother</u> warned him against the treacherous Yakima River. Yet it is <mark>her he tries to call, and her tender arms he imagines</mark>, while he is drowning.\n\n:::tip Your answer must contain\n- father: the beach, his laughter\n- mother: warnings about the river\n- the thought of her in the pool\n:::\n\n**Marks are lost for:** blaming the father for the fear with no detail from the text.",
+    "scheme": [
+      {
+        "step": "Father at the beach",
+        "marks": 1
+      },
+      {
+        "step": "Mother: warnings, and his thought of her in the pool",
+        "marks": 1
+      }
+    ],
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q31",
+    "chapter": "flamingo-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "sequence",
+    "stem": "How did Douglas's third time down differ from the first two?",
+    "options": [
+      "He jumped harder than before.",
+      "He made no effort to jump.",
+      "He reached the ladder.",
+      "He called for his mother and was heard."
+    ],
+    "answer": "B",
+    "hint": "Read what he says about being too tired.",
+    "model_answer": "**(b)** All effort ceased. He felt no need to jump, only drowsiness and peace; he had jumped only twice.",
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
+  },
+  {
+    "id": "eng-flamingo-03-q32",
+    "chapter": "flamingo-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "vocabulary",
+    "stem": "\"Tiny vestiges of the old terror would return.\" Here *vestiges* means",
+    "options": [
+      "loud reminders",
+      "small remaining traces",
+      "sudden attacks",
+      "happy memories"
+    ],
+    "answer": "B",
+    "hint": "*Tiny* helps: what is left when nearly all of something has gone?",
+    "model_answer": "**(b)** Small traces left behind. Most of the terror had gone, but a little still came back when he was alone.",
+    "source_note": "NCERT run 2026-12-27 (own wording; ideas from the NCERT chapter and its exercises, never copied)"
   }
 ]
