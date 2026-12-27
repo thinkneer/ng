@@ -254,6 +254,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-03**
+- Count the actions in a famous scene yourself. Every guide (and our notes, cards and answers) said Douglas makes "three attempts"; the book has three sinkings and only two jumps. The right count became the section title, the main figure and the mnemonic.
+- A scene of movement draws best as one path in section (depth against the story); an emotion draws best as one line over a lifetime. Together they plan every five-marker on the text.
+- After fixing one slip, search for its cousins: "he avoided" was also wrong, because he went in and the fear spoiled it.
+- *Things to do* and *Writing* tasks fit in one short section that gives a plan, not a sample essay.
+- An invented observer's paragraph (60 words) shows the first-person / third-person point better than any table.
+- `lost-spring.py` and `last-lesson.py` helpers import cleanly; YouTube's oEmbed now answers plain curl.
+
 **27 Dec 2026 · English Core flamingo-02**
 - Look for the text's own picture and take it literally: *baggage on the child* became seven named bundles, one from home and six from outside. It is the figure, the `ng-draw`, a card and the five-mark plan.
 - In a report, check *who says it*. Ours gave the author's travelling observation to one of the boys. Also check how many people are in a scene and when a name is learnt.

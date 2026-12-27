@@ -5,7 +5,7 @@
 Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [marks · word limit]
 
 1. ★★★ How did Douglas develop an aversion to water? / What two incidents created his fear? [2 · 40–50]
-2. ★★★ Describe Douglas's experience when he was thrown into the deep end (the three attempts). [5 · 120–150]
+2. ★★★ Describe Douglas's experience when he was thrown into the deep end (three times down, two jumps). [5 · 120–150]
 3. ★★★ How did the instructor help Douglas overcome his fear? (belt–rope–pulley, breathing, kicking) [2 / 5]
 4. ★★ Why was Douglas not satisfied even after learning to swim? How did he make sure the fear had gone? [2 · 40–50]
 5. ★★ What larger meaning did Douglas draw from his experience? ("fear of death", Roosevelt) [2 / 5]
@@ -21,19 +21,23 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Why YMCA pool:** safe (2–3 ft shallow, 9 ft deep); Yakima River treacherous, mother warned of drownings.
 - **The bully:** about eighteen, big and muscular; called him Skinny; tossed him into the deep end.
 - **Deep-end depth:** nine feet, which felt like ninety.
-- **First attempt:** big jump off the bottom; rose slowly; yellow water; grabbed at nothing.
-- **Second attempt:** jumped again; legs paralysed, lungs aching, could not scream.
-- **Third sinking:** effort ceased; felt peaceful, drowsy; lost consciousness.
+- **How often he sank:** three times down, two jumps; the third time he did not try.
+- **First jump:** rose slowly through yellow water; eyes and nose out, not the mouth.
+- **Second time down:** legs like dead weights, stark terror, frozen screams; then a touch of reason.
+- **Second jump:** made no difference; only his eyes, almost his nose, came out.
+- **Third time down:** effort ceased; quiet, drowsy, peaceful; then blackness.
 - **After rescue:** vomiting by the pool; walked home trembling; could not eat that night.
 - **Long-term effect:** haunting fear near water; ruined fishing, canoeing, boating, swimming.
-- **Places he loved but avoided:** Cascades, Tieton, Bumping River, Warm Lake, Columbia.
+- **Places the fear followed him:** the Cascades, Maine, New Hampshire, Oregon, the Columbia.
+- **At Tieton and Warm Lake:** he did go in, but his legs froze and horror gripped him.
 - **Instructor's schedule:** five days a week, one hour a day; October to April.
 - **Step 1:** belt and rope on an overhead pulley; across the pool for three months.
 - **Step 2:** face in water, exhale; nose up, inhale — hundreds of times.
 - **Step 3:** kicking with legs at the pool side, week after week.
 - **Step 4:** pieces put together; in April swam the pool's length, crawl stroke.
-- **Self-test 1:** Lake Wentworth — Triggs Island to Stamp Act Island, two miles.
-- **Self-test 2:** Warm Lake — camped beside it, swam across and back; shouted with joy.
+- **Self-test in the pool:** alone till July; tiny vestiges of terror; he talked back.
+- **Self-test at Lake Wentworth:** Triggs Island to Stamp Act Island, two miles, four strokes.
+- **Self-test at Warm Lake:** swam across and back; shouted with joy; Gilbert Peak echoed.
 - **Lesson of the essay:** death holds peace; only fear of death is terrible; conquering it frees.
 - **Quotation idea:** Roosevelt — the only thing we have to fear is fear itself.
 - **Will to live:** having felt dying and its terror, his will to live grew stronger.
@@ -45,7 +49,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 ## Key formulas
 
 :::formula Douglas's near-drowning — value points
-Tossed into 9 ft · swallowed water, sank · plan: jump off bottom, lie flat, paddle · 1st rise: yellowish water, nothing to grab · 2nd: paralysed legs, no scream · 3rd: effort stops, peace, blackness · revived vomiting by the pool.
+Tossed into 9 ft · swallowed water, sank · plan: jump off bottom, lie flat, paddle · jump 1: yellowish water, eyes and nose out · 2nd time down: paralysed legs, stark terror, jump again, only eyes out · 3rd time: no jump, peace, blackness · revived vomiting by the pool.
 :::
 
 :::formula Instructor's method — value points
@@ -53,7 +57,11 @@ Belt + rope + pulley across the pool (3 months) · face under water, exhale/inha
 :::
 
 :::formula Lesson of Deep Water — value points
-Faced death twice (terror then peace) · realised it is fear of death, not death, that terrifies · fear can be conquered by method and will · freedom to live intensely · Roosevelt's idea on fear.
+Felt both in the pool: terror while struggling, peace once effort ceased · realised it is fear of death, not death, that terrifies · fear can be conquered by method and will · stronger will to live; free to walk the trails · Roosevelt's idea on fear.
+:::
+
+:::formula Pairing with Indigo — value points
+Shared: fear is the real enemy · Douglas: terror of water, an instructor, small steps, tested alone · Champaran: fear of the planters, Gandhi and the lawyers, thousands at the courthouse · Differ: private fear, shared fear · Close: with help and courage, fear goes.
 :::
 
 ## Answer skeletons
@@ -76,7 +84,9 @@ Faced death twice (terror then peace) · realised it is fear of death, not death
 - The YMCA pool was in Yakima.
 - The bully was about eighteen years old.
 - The deep end of the pool was nine feet.
-- Douglas made three attempts to come up.
+- Douglas went down three times but jumped only twice.
+- After the second jump only his eyes came out of the water.
+- The instructor's rope work lasted three months before the tension slackened.
 - He trained with the instructor from October to April.
 - The rope passed through a pulley on an overhead cable.
 - He swam two miles across Lake Wentworth.
@@ -88,8 +98,8 @@ Faced death twice (terror then peace) · realised it is fear of death, not death
 Fear began at the beach (age 3–4) and became terror at the pool (age 10–11); give both when asked how the fear developed.
 :::
 
-:::tip Three attempts
-Do not merge the three attempts; each has its own detail.
+:::tip Three times down, two jumps
+He did not try to rise a third time. Give each time its own detail: plan, paralysis, peace.
 :::
 
 :::tip Why not satisfied
