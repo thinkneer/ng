@@ -27,23 +27,28 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **H. G. Wells:** called it an ordeal (1894); interviewed Stalin in 1934.
 - **Saul Bellow:** interviews felt like thumbprints on his windpipe.
 - **Denis Brian:** news reaches us through one person asking another questions; the interviewer has unprecedented power.
+- **What it takes:** a soul, a part of you, peace, a day, breath.
+- **What it gives:** vivid impressions of people we would never meet.
 - **Silvester's verdict:** a supremely serviceable medium of communication.
 - **Part II interviewer:** Mukund Padmanabhan of The Hindu interviews Umberto Eco.
 - **Eco's post:** professor at the University of Bologna, scholar of semiotics.
-- **Eco's output:** over forty scholarly works, five novels, children's books, newspaper columns.
+- **Eco's output:** over forty scholarly works, five novels, children's books, newspaper articles.
 - **Eco's interstices:** empty spaces of time, like a visitor's lift ride, used for writing.
 - **Universe image:** without its empty spaces the universe would shrink to a fist.
 - **Eco's one theme:** the same philosophical and ethical interests in all his writing.
 - **Opening quotation:** David Lodge cannot understand how one man does so much.
 - **Dissertation at 22:** told the story of his research; professor saw he was right, published it.
 - **Lesson learnt:** scholarly books can be written by telling a story — hence his narrative style.
-- **Novels at fifty:** started by accident, with nothing to do one day.
+- **Novels at about fifty:** started by accident, with nothing to do one day.
 - **Roland Barthes:** Eco's friend, frustrated to be an essayist, never a novelist.
 - **Eco's self-image:** a university professor who writes novels on Sundays.
 - **Eco's community:** academic conferences, not Pen Clubs and writers' meetings.
 - **The Name of the Rose:** 1980; detective story with metaphysics, theology and medieval history; sold 10–15 million.
 - **American publisher's expectation:** 3,000 copies; it sold two or three million in the US.
 - **Who is puzzled:** journalists and publishers, who think people like trash; not Eco.
+- **Readers in numbers:** 15 million in six billion is one person in 400.
+- **Interviewer's method:** open with Lodge, pick up the last word, ask about the work.
+- **Privacy test:** does the question affect the public? If not, do not ask.
 - **Eco on the success:** a mystery; timing mattered; many readers want difficult reading.
 
 ## Key formulas
@@ -53,7 +58,7 @@ For: source of truth, an art, serviceable medium, interviewer's power (Brian) ·
 :::
 
 :::formula Eco's productivity — value points
-Same interests in many forms · universe-to-fist image · works in interstices (lift example) · narrative scholarship since the dissertation · novels at fifty by accident · professor first, novelist on Sundays.
+Same interests in many forms · universe-to-fist image · works in interstices (lift example) · narrative scholarship since the dissertation · novels at about fifty by accident · professor first, novelist on Sundays.
 :::
 
 :::formula Success of The Name of the Rose — value points
@@ -78,7 +83,7 @@ Serious detective novel with metaphysics, theology and medieval history · journ
 
 - The interview is about 130 years old.
 - Lewis Carroll never consented to an interview.
-- Kipling interviewed Mark Twain.
+- Kipling interviewed Mark Twain before he condemned interviews.
 - H. G. Wells interviewed Stalin in 1934.
 - Umberto Eco taught at the University of Bologna.
 - Eco's field was semiotics.
@@ -100,6 +105,10 @@ Empty spaces of time, not of place; give the lift example.
 
 :::tip Dissertation lesson
 The professor noted Eco broke the usual pattern, then saw he was right and published the dissertation.
+:::
+
+:::tip Order of events
+Kipling interviewed Twain first and protested later; Wells complained first and interviewed Stalin later.
 :::
 
 :::tip Which publisher
