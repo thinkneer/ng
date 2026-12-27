@@ -14,6 +14,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 10. ★ Did Sophie really meet Danny Casey? Give clues. [2 · 40–50]
 8. ★ Justify the title "Going Places". [2 / 5]
 9. ★ Sophie's family background and its role in the story. [2 · 40–50]
+11. ★★ Two texts: Sophie's dream beside Mukesh, Douglas or the peddler. [5 · 120–150]
 
 ## Must-know lines and definitions
 
@@ -34,17 +35,22 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The promised date:** Casey asked her to meet him next week.
 - **Who told the father:** Geoff, at home, in front of Sophie.
 - **Geoff's verdict:** the unlikeliest thing he ever heard.
+- **Does Geoff believe her:** no, but he would like to (said at home, probably by Father).
 - **Father's reaction:** another wild story; she will talk herself into trouble.
 - **Father's own boast:** once knew a man who had known Tom Finney.
 - **Saturday match result:** United won two-nil; Casey scored the second goal.
 - **How the secret leaked:** Geoff → Frank → Jansie; Sophie feared gossip.
-- **Sophie's relief:** Geoff had kept the date secret, so he believed her.
+- **Sophie's relief:** Geoff kept the date back, so she feels he believes her.
 - **Sophie's retreat:** told Jansie it was only an autograph she couldn't get.
 - **Canal scene:** after dark, bench under a solitary elm; Casey did not come.
 - **Her worry at the canal:** Geoff's disappointed face; he would slam the door.
 - **Sophie's comfort line:** "we know how it was, Danny and me".
+- **Pronouns at the end:** she waits, I think, you look, she sees the goal.
+- **Certain sight of Casey:** only at the match, from the crowd.
+- **Father's irony:** reverence for Tom Finney, disdain for his daughter's hero story.
+- **Five real places:** street, home, ground, canal, arcade.
 - **Story ending:** meeting replayed in the arcade; last Saturday's goal relived.
-- **Title meaning:** pun on being destined for success; Sophie goes nowhere.
+- **Title meaning:** idiom for heading to success; Sophie travels only in her mind.
 - **Main themes:** fantasy vs reality, hero worship, class limits, adolescent longing.
 
 ## Key formulas
@@ -104,7 +110,7 @@ Write about loneliness, hope turning to resignation and her fear of Geoff's disa
 :::
 
 :::tip Title
-"Going places" means heading for success; the irony is that Sophie's life stays where it is.
+"Going places" means heading for success; the irony is that Sophie's feet never leave her part of the city.
 :::
 
 :::tip Order of events
