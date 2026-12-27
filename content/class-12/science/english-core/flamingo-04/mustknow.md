@@ -7,12 +7,13 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 1. ★★★ What is the peddler's theory of the rattrap? Why did it give him pleasure? [2 · 40–50]
 2. ★★★ How did the peddler feel after stealing the crofter's money and getting lost in the forest? [2 · 40–50]
 3. ★★★ How did Edla Willmansson bring about a change in the peddler? / The story proves that human goodness awakens goodness — discuss. [5 · 120–150]
-4. ★★ Why did the peddler decline the ironmaster's invitation but accept Edla's? [2 · 40–50]
-5. ★★ Why did the ironmaster invite the stranger home? When did he realise his mistake? [2 · 40–50]
-6. ★★ What did the peddler leave for Edla, and what did his letter say? Why did he sign as Captain von Stahle? [2 / 5]
-7. ★★ Describe the crofter's hospitality and how the peddler repaid it. [2 · 40–50]
-8. ★ Instances of humour and irony in the story / the role of mistaken identity. [5 · 120–150]
-9. ★ Why did Edla plead with her father to let the peddler stay? [2 · 40–50]
+4. ★★ How does the meaning of the rattrap change from the theory to the letter? [5 · 120–150]
+5. ★★ Why did the peddler decline the ironmaster's invitation but accept Edla's? [2 · 40–50]
+6. ★★ Why did the ironmaster invite the stranger home? When did he realise his mistake? [2 · 40–50]
+7. ★★ What did the peddler leave for Edla, and what did his letter say? Why did he sign as Captain von Stahle? [2 / 5]
+8. ★★ Describe the crofter's hospitality and how the peddler repaid it. [2 · 40–50]
+9. ★ Instances of humour and irony in the story / the role of mistaken identity. [5 · 120–150]
+10. ★ Why did Edla plead with her father to let the peddler stay? [2 · 40–50]
 
 ## Must-know lines and definitions
 
@@ -27,18 +28,24 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The forest:** avoided the highway, walked in circles, lost; realised he was caught in the rattrap.
 - **Ramsjö Ironworks:** followed the hammer sound; master smith ignored him; ironmaster on his nightly round.
 - **Mistaken identity:** ironmaster took him for Captain von Stahle, an old regimental comrade.
-- **First refusal:** peddler feared exposure and the sheriff; declined but did not correct the error.
+- **First refusal:** with stolen money on him, the manor seemed a lion's den.
+- **Why he let the mistake stand:** a fine gentleman might throw an old friend a couple of kronor.
 - **Edla Willmansson:** ironmaster's daughter; not pretty, modest, compassionate; noticed his fear.
-- **Edla's promise:** stay for Christmas Eve only; free to leave whenever he likes.
+- **At the forge Edla believes:** he is the Captain; but she sees that he is afraid.
+- **Edla's promise:** stay over Christmas Eve; free to leave just as he came.
 - **Truth revealed:** at breakfast in daylight, after bath, shave and the ironmaster's suit.
 - **Ironmaster's reaction:** called it not quite honest; hinted at the sheriff, then ordered him out.
 - **Peddler's defence:** never pretended to be more than a poor trader; begged to stay in the forge.
 - **Peddler's warning:** the ironmaster too may reach for pork one day and be trapped.
-- **Edla's plea:** let him have one day of peace; she had invited him; keep Christmas.
+- **Edla's two reasons:** pity (one day of peace) and duty (they had promised him Christmas cheer).
+- **Edla's action:** she closes the door he is opening, so that he can stay.
 - **At church:** news that an old crofter was robbed by a rattrap seller.
 - **The gift:** a rattrap with three ten-kronor notes and a letter for Miss Willmansson.
 - **The letter:** thanks for being treated as a captain; return the money; signed Captain von Stahle.
+- **The crofter's pouch, in his letter:** a bait for poor wanderers.
 - **Raised to captain:** treated with dignity, he gained the power to clear himself.
+- **Rattrap, five meanings:** joke, prison, dread, warning, thank-you.
+- **Time covered by the story:** less than three days, ending on Christmas morning.
 - **Main themes:** world as rattrap, compassion redeems, loneliness, appearance vs reality.
 - **Words of weary walking:** plod, trudge, stagger; also shuffle, limp, lumber, trek.
 - **Reflexive pronoun for emphasis:** 'He made them himself'; drop it and the sentence stands.
@@ -57,6 +64,14 @@ Notices his fear yet speaks kindly · promises freedom to leave · persuades him
 
 :::formula Crofter vs Edla's kindness — value points
 Crofter: generous but careless trust, shows the money · peddler repays with theft · Edla: trust given knowingly to a frightened man · peddler repays with honesty → kindness that sees the person transforms.
+:::
+
+:::formula One rattrap, five times — value points
+Road: a joke he enjoys · forest: a prison, he is the rat · carriage: dread on the way to the manor · breakfast: a warning to the rich man · letter: a present from a rat who was set free.
+:::
+
+:::formula Pairing with Lost Spring — value points
+Shared: poverty holds people as in a net · Peddler: begs, steals, takes the bait · Mukesh's family: debt, middlemen, caste, no hope · Differ: one act of trust frees him; many hands hold them · Close: respect and a real way out.
 :::
 
 :::formula Humour and irony — value points
@@ -87,6 +102,8 @@ Thief lectures host on the rattrap · ironmaster fooled by firelight · grumbles
 - Edla Willmansson came to the forge with a fur coat.
 - The mistake was discovered at breakfast in daylight.
 - The news of the robbery came at church.
+- The ironmaster called the peddler Nils Olof.
+- The peddler refused the ironmaster three times.
 - Edla shut the door to keep him for Christmas Eve.
 - The ironmaster's suit was his Christmas present.
 - The gift to Edla was a rattrap with the money and a letter.
@@ -103,6 +120,10 @@ The ironmaster failed; Edla succeeded. Keep the two invitations separate.
 
 :::tip The forest realisation
 He felt caught in the rattrap in the forest, before the ironworks, not after being exposed.
+:::
+
+:::tip What Edla knew, and when
+At the forge she calls him Captain and only sees his fear. She learns the truth at breakfast, and still keeps him.
 :::
 
 :::tip Church, not sheriff

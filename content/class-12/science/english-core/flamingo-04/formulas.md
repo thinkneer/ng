@@ -12,8 +12,20 @@ Nameless vagabond · sells wire rattraps, begs, steals · bitter about the world
 World = rattrap · baits = riches, joys, food, shelter, heat, clothes · greed closes the trap · peddler takes the bait (thirty kronor) and is trapped (forest) · kindness is the only way out · signature: raised to captain, freed
 :::
 
+:::formula One rattrap, five times — value points
+Joke (road) · prison (forest) · dread (carriage) · warning (breakfast) · thank-you (letter)
+:::
+
+:::formula Three hosts — value points
+Crofter: kind without knowing him, and shows the money · ironmaster: kind to a captain who does not exist · Edla: kind before and after the truth
+:::
+
+:::formula Two texts with The Rattrap — value points
+Lost Spring: poverty as a net · Deep Water: one person's help sets another free · Indigo: respect gives back courage · shared idea, one proof from each, one difference, closing line
+:::
+
 :::formula The crofter — value points
-Old, alone, talkative · porridge, tobacco, mjölis · former Ramsjö worker · cow gives thirty kronor a month · shows the notes in a pouch · trusting to a fault · robbed next morning · money returned through Edla
+Old, alone, talkative · porridge, tobacco, mjölis · former Ramsjö worker · last month his cow's milk brought thirty kronor · shows the notes in a pouch · trusting to a fault · robbed next morning · money returned through Edla
 :::
 
 :::formula The ironmaster — value points
@@ -21,7 +33,7 @@ Rich owner of Ramsjö · nightly round of the forge · mistakes stranger for Cap
 :::
 
 :::formula Edla Willmansson — value points
-Modest, shy, not pretty · compassionate and observant · sees his fear, promises freedom · persuades him to come · pleads for one day of peace · suit as gift, invites him back · receives the rattrap and letter
+Modest, shy, not pretty · calls him Captain, yet sees his fear · promises freedom · persuades him to come · closes the door after the truth is out · pleads for one day of peace · suit as gift, invites him back · receives the rattrap and letter
 :::
 
 :::formula Message — value points
