@@ -787,6 +787,13 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .gd__act b { font-size: 1.1rem; } .gd__went { display: block; font-size: var(--fs-subhead); color: var(--text-2); }
 .gd__ask-went { margin: var(--s-4) 0 var(--s-2); font-weight: 600; } .gd__today .chip { min-height: 2.75rem; }
 .gd__taps { margin-top: var(--s-4); } .gd__taps p { margin: 0 0 var(--s-2); font-size: var(--fs-subhead); color: var(--text-2); }
+.gd__group summary { justify-content: space-between; } .gd__group summary .chev { color: var(--text-3); transition: transform .2s; } .gd__group[open] summary .chev { transform: rotate(90deg); }
+.gd__time { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); } .gd__time p { margin: 0; } .gd__time .req__note { width: 9rem; } label.gd__taps { display: block; font-weight: 400; } label.gd__time { display: flex; } .gd__taps .req__note { min-height: 44px; }
+.gd__seven { list-style: none; margin: var(--s-4) 0; padding: 0; display: grid; gap: var(--s-3); }
+.gd__seven li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) 5.25rem auto; align-items: center; column-gap: var(--s-2); font-size: var(--fs-footnote); }
+.gd__bar { position: relative; height: .75rem; border-radius: 99px; overflow: hidden; background: color-mix(in srgb, var(--accent) 12%, transparent); } .gd__bar i { position: absolute; inset-block: 0; border-radius: 99px; background: var(--accent); }
+.gd__dots { display: inline-flex; gap: 4px; } .gd__said { grid-column: 2 / -1; color: var(--text-2); overflow-wrap: anywhere; }
+.gd__dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; border: 1.5px dotted var(--text-3); vertical-align: -1px; } .gd__dot[data-is] { border: 1.5px solid var(--accent); } .gd__dot[data-is="full"] { background: var(--accent); } .gd__dot[data-is="half"] { background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); }
 .gd__days summary { cursor: pointer; } .gd__past { margin-top: var(--s-4); } .gd__past p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .gd__readers { margin-top: var(--s-6); } .gd__readers summary { cursor: pointer; }
 .gd__reader { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 52px; } .gd__reader select { min-height: 44px; }
