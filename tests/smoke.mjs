@@ -95,11 +95,11 @@ async function privateGuide(page) {
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', [
     { id: 'p0', kind: 'page', slug: 'home', section: 'My title', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
     { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
-    { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad' },
+    { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad\n## Trip\nLeft: time\nBack: time\no Road: Smooth | Bumpy | Closed\n* Seen: words' },
     { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: '', status: 'done', created_at: '2026-01-02T00:00:00Z' },
     { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
     { id: 'p4', kind: 'page', slug: 'start', section: '', sort: 2, title: 'Start', body: 'Coat: do you have one?\nBoots: which colour?' },
-    { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: 'Take an **umbrella**.\n\n### Walk\nTen minutes.\n\n### Paint\nOne page.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
+    { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: 'Take an **umbrella**.\n\n### Walk\nTen minutes.\n\n### Paint\nOne page.\n\n## Trip\nTake **water**.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
@@ -125,8 +125,14 @@ async function privateGuide(page) {
   await saves(1, 'Walk: Loved it\nPaint: Too hard\nWeather: Sun, Wind\nSo: windy');
   await page.click('.gd__act summary'); await page.click('[data-tap="Walk|It was okay"]'); await saves(1, 'Walk: It was okay\nPaint: Too hard\nWeather: Sun, Wind\nSo: windy');
   say((await kept()).length === 2 && (await kept())[1][1] === 'open', "the day's note is not one open row");
+  // a group of rows: its own words from the plan, one choice a row, two times and the last seven days
+  await page.click('[data-group="0"] summary'); await page.waitForSelector('[data-group="0"] .prose strong');
+  await page.fill('[data-val="Left"]', '21:30'); await page.fill('[data-val="Back"]', '07:00'); await page.fill('[data-val="Seen"]', 'Two owls'); await page.click('[data-tap="Road|Smooth"]'); await page.click('[data-tap="Road|Bumpy"]');
+  await saves(1, 'Walk: It was okay\nPaint: Too hard\nWeather: Sun, Wind\nLeft: 21:30\nBack: 07:00\nRoad: Bumpy\nSeen: Two owls\nSo: windy');
+  say(/9 h 30 min · 4 of 4/.test(await page.locator('[data-group="0"] .gd__went').innerText()), 'a group does not say what is noted');
+  say(/9 h 30 min[^]*Seen: Two owls/.test(await page.locator('[data-seven] li').last().textContent()) && await page.locator('[data-seven] li:last-child [data-is="half"]').count() === 1, 'the last seven days miss today');
   await page.click('[data-today] [data-date]:nth-child(2)'); await page.waitForFunction(() => document.querySelector('[data-date]:nth-child(2)').getAttribute('aria-pressed') === 'true');
-  say(await page.inputValue('#gd-words') === '' && !await page.locator('[data-tap][aria-pressed="true"]').count(), "yesterday shows today's note");
+  say(await page.inputValue('#gd-words') === '' && !await page.locator('[data-tap][aria-pressed="true"]').count() && !await page.inputValue('[data-val="Left"]'), "yesterday shows today's note");
   await page.click('.gd__ask summary'); await page.waitForSelector('.gd__ask .prose strong');
   await page.click('.gd__readers summary'); await page.selectOption('.gd__reader select[data-id="ravi"]', 'help');
   await page.waitForFunction(async () => (await import('./app/store.js')).store.get('guide.readers', {}).ravi === 'help');

@@ -75,7 +75,7 @@ export async function load() {
     helper,
     pages: all.filter((r) => !FORMS.includes(r.slug)),
     starter: words('today'), // the plan before the first nightly run
-    taps: rowsOf(words('day')), check: rowsOf(words('week')),
+    taps: dayRows(words('day')), check: rowsOf(words('week')),
     startTitle: all.find((r) => r.slug === 'start')?.title || 'Your notes',
     questions: words('start').split('\n').map((l) => l.match(/^([^:]+):\s*(.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), text: m[2].trim() })),
     asks: said.filter((r) => !isDaily(r)).sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
@@ -84,9 +84,28 @@ export async function load() {
 }
 
 // Pages that are not read but give the front page its words, so they stay out of the repo: 'today' (a plan), 'day' and 'week'
-// (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question").
-const FORMS = ['today', 'day', 'week', 'start'];
+// (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question"), 'rules' (for the nightly run).
+const FORMS = ['today', 'day', 'week', 'start', 'rules'];
 const rowsOf = (t) => t.split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) }));
+
+/** The rows of a day. After a "## Name" line they belong to that group (a card of its own, one choice a row). A row is taps
+ *  ("Label: one | two"), a clock time ("Label: time") or a few words ("Label: words"). In front of the label, "* " also shows it in
+ *  the last seven days as words, "o " as a dot (first option full, last one empty). */
+export function dayRows(text) {
+  const rows = [];
+  let group = '';
+  for (const line of text.split('\n')) {
+    const h = line.match(/^## (.+)$/), m = line.match(/^([*o] )?([^:]+):\s*(.+)$/);
+    if (h) { group = h[1].trim(); continue; }
+    if (!m) continue;
+    const row = { label: m[2].trim(), group, one: !!group, week: (m[1] || '').trim(), kind: 'taps', options: [] };
+    if (/^(time|words)$/.test(m[3].trim())) row.kind = m[3].trim();
+    else if (m[3].includes('|')) row.options = m[3].split('|').map((o) => o.trim()).filter(Boolean);
+    else continue;
+    rows.push(row);
+  }
+  return rows;
+}
 
 // The guide's own title is the 'section' of its front page, so it too stays out of the repo.
 const NAME = 'guide.name';
@@ -115,10 +134,13 @@ export const saveNote = (about, text) => (last = last.catch(() => {}).then(async
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
 }));
 
-/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body }] } */
+/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body }], notes: { group: words } }.
+ *  After the activities, "## Name" and its words belong to the group of that name; a plan that leaves one out keeps the starter's. */
 export function planFor(st, date) {
-  const row = st.plans.find((d) => d.date <= date), [intro, ...acts] = (row?.body || st.starter).split(/^### /m);
-  return { date: row?.date || '', intro: intro.trim(), acts: acts.map((a) => { const i = `${a}\n`.indexOf('\n'); return { name: a.slice(0, i).replace(/[:|]/g, '').trim(), body: a.slice(i).trim() }; }).filter((a) => a.name) };
+  const row = st.plans.find((d) => d.date <= date), [main, ...own] = (row?.body || st.starter).split(/^## /m), [intro, ...acts] = main.split(/^### /m);
+  const cut = (a) => { const i = `${a}\n`.indexOf('\n'); return [a.slice(0, i).trim(), a.slice(i).trim()]; };
+  const notes = Object.fromEntries([...st.starter.split(/^## /m).slice(1), ...own].map(cut));
+  return { notes, date: row?.date || '', intro: intro.trim(), acts: acts.map(cut).map(([name, body]) => ({ name: name.replace(/[:|]/g, '').trim(), body })).filter((a) => a.name) };
 }
 
 export async function ask(text, about = '') {
