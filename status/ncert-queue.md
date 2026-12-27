@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core flamingo-02 · 2026-12-27 05:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -307,7 +306,7 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] about-vistas (Class 12 English Core, book-name page, backfill) · 27 Dec 2026
 _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core flamingo-01 · 27 Dec 2026
-- [ ] english-core flamingo-02
+- [x] english-core flamingo-02 · 27 Dec 2026
 - [ ] english-core flamingo-03
 - [ ] english-core flamingo-04
 - [ ] english-core flamingo-05
@@ -531,3 +530,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-26 23:35 UTC · Class 12 · english-core about-flamingo (book-name page) · 5 sections on one picture (a grey chick coloured by its food), 13 texts sorted by colour, leg, wing and bill, 6 own drawings (`scripts/art/flamingo-about.py`), 10 questions (2 five-mark theme answers across two texts), deck 8, 2 new dictionary words, 2 timeline events · no videos or recipe needed · build-index: an *About the book* page now counts as 0, so The Last Lesson is 1 again · next: about-vistas
 - 2026-12-27 01:30 UTC · Class 12 · english-core about-vistas (book-name page) · 6 sections on one picture (walk up to a window and the view widens), six texts as six windows in three pairs (time, power, a person), a *first look, closer look* table, 10 own drawings (`scripts/art/vistas-about.py`), 10 questions (2 five-mark theme answers across two texts), deck 8, 2 new dictionary words, 2 timeline events · no videos or recipe needed · the English Core texts are now split into 19 items · next: english-core flamingo-01
 - 2026-12-27 03:29 UTC · Class 12 · english-core flamingo-01 The Last Lesson (detailed pass) · 12 → 15 sections (the story in one house, when a language is taken away, pairing it with a second text), a quick check in every section, 10 own drawings (`scripts/art/last-lesson.py`), first `ng-draw`, 26 → 32 questions (a 6-part extract and a two-text five-marker, the shapes of the 2026–27 sample paper), deck 9 → 11 with eight faces redrawn, 1 video, 4 new dictionary words, 2 timeline events (1918, 1952) · recipe and layout map were already there · next: english-core flamingo-02
+- 2026-12-27 05:50 UTC · Class 12 · english-core flamingo-02 Lost Spring (detailed pass) · 11 → 14 sections (the baggage on the child as seven bundles, a way out with the law today, pairing with a second text), 13 own drawings (`scripts/art/lost-spring.py`), first `ng-draw`, 27 → 34 questions, deck 9 → 13, 3 new dictionary words (apathy, desolation, primeval), 2 timeline events (2005, 2009) · no video (none from a channel we could vouch for) · recipe and layout map were already there · next: english-core flamingo-03
