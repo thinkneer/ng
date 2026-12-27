@@ -147,7 +147,7 @@ At his stamp and coin store Charley learns that Sam bought **eight hundred dolla
 So the friend who explained away the third level as a wish to escape is the one who escaped. The story's [[irony]] runs both ways: the [[sceptic]] became a believer, and his diagnosis turns out to describe himself too.
 
 :::tip Why the ending is funny
-The joke the examiner wants you to catch: a psychiatrist would find no patients in a peaceful town where nobody is anxious,. The man who diagnosed Charley's escape wish has escaped himself.
+The joke the examiner wants you to catch: a psychiatrist would find no patients in a peaceful town where nobody is anxious. The man who diagnosed Charley's escape wish has escaped himself.
 :::
 
 ```ng-fill
