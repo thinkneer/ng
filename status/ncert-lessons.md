@@ -264,6 +264,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**28 Dec 2026 · English Core poem-03**
+- Take the poem's own metaphor as a machine: if a band *binds*, what pulls the other way? Four pulls and eight flowers gave the opening picture, the main figure, the `ng-draw` and the plan of a five-marker.
+- Mark the full stops on the rhyme scheme. In Keats's 24 lines there are three sentences, and both inner stops fall inside a rhyme pair, so rhyme carries the argument across. Say what the page shows, not what the poet intended.
+- Collect the nouns: bower, boon, covert, brake are all shelters. One shared word answers "what do they have in common?" better than a list.
+- Check a paraphrase for words the poem never uses: *search for happiness* had spread to notes, Must know and three answers.
+- Count syllables aloud: it exposed the word *still* that the book leaves out of line 3.
+- Read what a study compared before using it (23 pairs, old records, no drawing of lots) and give students both halves: supports, does not prove.
+
 **27 Dec 2026 · English Core poem-02**
 - When a poem is a request, ask of every scene *what stops, and what begins?* Two columns with a pause sign between them gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
 - List a poem's modal verbs in order (will, let's, would, perhaps, can, will). They show how sure the poet is, and stop students writing an imagined scene as a fact.

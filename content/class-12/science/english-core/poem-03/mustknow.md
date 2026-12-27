@@ -12,6 +12,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 6. ★★ What is the 'grandeur of the dooms' of the mighty dead? [2 · 40–50]
 7. ★ Explain the image of the 'endless fountain of immortal drink'. [2 · 40–50]
 8. ★ Central idea / Keats's concept of beauty. [5 · 120–150]
+9. ★ Two texts joined: lasting beauty, healing quiet. [5 · 120–150]
 
 ## Must-know lines and definitions
 
@@ -21,17 +22,22 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Gifts of beauty:** a quiet bower, sleep full of sweet dreams, health, quiet breathing.
 - **Bower as an image:** a shady shelter in a garden — beauty as refuge.
 - **Flowery band:** a garland woven daily; beauty ties us to life (metaphor).
-- **What we live despite:** despondence, inhuman dearth of noble natures, gloomy days, unhealthy and over-darkened ways.
-- **Pall as a metaphor:** cloth over a coffin — metaphor for gloom that beauty removes from our dark spirits.
-- **Things of beauty — nature:** sun, moon, trees old and young, daffodils, clear rills, musk-rose blooms in the forest brake.
+- **What we live despite:** despondence, dearth of noble natures, gloomy days, unhealthy and over-darkened ways.
+- **Effect on troubles:** beauty lifts the gloom; the troubles themselves remain.
+- **Pall as a metaphor:** a coffin cloth; the gloom that beauty moves from our spirits.
+- **Things of beauty — nature:** sun, moon, trees, daffodils, clear rills, musk-rose blooms.
+- **Four sheltered places:** bower, shady boon, cooling covert, forest brake.
 - **Shady boon for simple sheep:** trees sheltering the humble.
 - **Cooling covert:** streams making a cool shelter against the hot season.
 - **Forest brake:** a thick mass of ferns where the musk-roses bloom.
 - **On every morrow:** every new day; we weave the flowery band daily.
-- **Things of beauty — human:** grandeur of the dooms imagined for the mighty dead; lovely tales heard or read.
+- **Things of beauty — human:** grandeur of the dooms of the mighty dead; lovely tales.
+- **Dooms in this poem:** destinies, noble ends; not punishments.
 - **Mighty dead:** heroes of the past whose noble deaths we imagine with awe.
-- **Endless fountain:** beauty as immortal drink pouring from heaven's brink — inexhaustible, divine.
+- **Endless fountain:** beauty as immortal drink from the heaven's brink; it never runs dry.
 - **Form of the poem:** rhymed (heroic) couplets, iambic pentameter, enjambment.
+- **Three sentences:** claim, reason, proof; the rhyme runs across the full stops.
+- **Such the sun:** *such* = of this kind, a shape of beauty.
 - **Balance in the lines:** parallel phrases with repeated 'of' pile up the sufferings.
 - **Keats before poetry:** he trained to be a surgeon.
 - **Endymion's legend:** a shepherd on Mount Latmos who sees Cynthia, the Moon Goddess.
@@ -49,11 +55,11 @@ Flowery band: garland woven daily, binds us to earth = beauty keeps us attached 
 :::
 
 :::formula Sources of suffering — value points
-Despondence · dearth of noble natures · gloomy days · unhealthy, over-darkened ways of seeking happiness · beauty is the remedy that lifts the gloom.
+Despondence · dearth of noble natures · gloomy days · unhealthy, over-darkened ways · beauty is the remedy that lifts the gloom.
 :::
 
 :::formula Catalogue of beauty — value points
-Sun, moon · trees sheltering sheep · daffodils in the green world · clear rills, cooling covert · musk-rose in the forest brake · mighty dead's grandeur · lovely tales · all give shelter, coolness, refreshment, inspiration.
+Sun, moon · trees sheltering sheep · daffodils in the green world · clear rills, cooling covert · musk-rose in the forest brake · mighty dead's grandeur · lovely tales · most give shelter and coolness; the last two, inspiration.
 :::
 
 ## Answer skeletons
@@ -86,12 +92,16 @@ Sun, moon · trees sheltering sheep · daffodils in the green world · clear ril
 Not a "pal" or a curtain; it covers a coffin, so it means deathly gloom.
 :::
 
+:::tip The band is not a chain
+It binds us *to the earth* by love of life, and we weave it ourselves.
+:::
+
 :::tip Mighty dead
 Heroes of the past and their noble ends, not the poet's dead relatives.
 :::
 
-:::tip Increases, not fades
-Beauty's loveliness grows in memory; do not write that beauty fades but is remembered.
+:::tip Increases, not only remembered
+The object may fade, but its loveliness **increases**. Do not stop at "it is remembered".
 :::
 
 :::tip Human beauty too
