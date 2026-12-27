@@ -264,6 +264,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core poem-02**
+- When a poem is a request, ask of every scene *what stops, and what begins?* Two columns with a pause sign between them gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
+- List a poem's modal verbs in order (will, let's, would, perhaps, can, will). They show how sure the poet is, and stop students writing an imagined scene as a fact.
+- Look for a time when the poem's wish came partly true, and tell the uncomfortable half: quiet seas in 2001 and quiet ground in 2020 were forced, the poet's silence is chosen.
+- Our own rule can be broken by our own old block: Must know said *winter is your example* while the step diagram gave it as the poem's words. Search every file for the trap you warn about.
+- Figure text prints in a wider serif inside a plain `<figure>`: leave 10 % on the right (a label was cut again; content-check does not see it).
+
 **27 Dec 2026 · English Core poem-01**
 - For a short poem, look for the small joining word that repeats. Three *buts* turn *My Mother at Sixty-six* (away, back, under); they gave the main figure, the `ng-draw`, a mnemonic and a two-marker.
 - Count the poem's words and punctuation by script and draw them in their true places: 110 words, 17 commas, 3 buts and no full stop make the *Notice* box visible.

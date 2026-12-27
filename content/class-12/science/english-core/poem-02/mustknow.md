@@ -29,20 +29,25 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Green wars:** wars against the environment / wars made to look new.
 - **Wars with gas, with fire:** chemical and conventional weapons.
 - **Victory with no survivors:** total war in which winning is meaningless.
+- **Those who prepare wars:** planners and rulers, not only soldiers.
 - **Clean clothes:** free of blood and guilt.
 - **Walk with brothers in the shade:** enemies become brothers at rest.
 - **Not total inactivity:** the poet wants no truck with death; life is what it is about.
 - **Single-minded about motion:** obsessed with keeping life moving; never understand ourselves.
-- **The sadness:** of never understanding ourselves and threatening ourselves with death.
+- **The sadness, two halves:** never understanding ourselves; threatening ourselves with death.
+- **The silence that interrupts:** paradox; usually noise breaks a silence.
 - **The Earth's lesson:** seems dead, later proves alive; stillness hides life.
 - **Winter and spring:** our example of the Earth's lesson; the poem names no season.
 - **The ending:** count to twelve again; *you* keep quiet, *I* will go.
+- **Pattern of every scene:** something stops, and something better begins.
+- **Would, used five times:** the changes are imagined, not real yet.
+- **Perhaps and might:** the poet hopes; he does not promise.
 - **Voice shift at the end:** 'we will count' becomes 'I'll count', 'you keep quiet'.
 - **Have no truck with:** to refuse to deal with or tolerate something.
 - **Stop for how long:** the poem asks us to stop for one second.
-- **Stanzas of Keeping Quiet:** eight, of very different lengths; length follows the thought.
+- **Stanzas of Keeping Quiet:** eight; the longest argues that stillness is not death.
 - **Try this out task:** sit still for about five minutes, then note any change.
-- **Devices in Keeping Quiet:** symbolism, imagery, paradox/irony, repetition, antithesis, free verse, direct address.
+- **Devices in Keeping Quiet:** symbolism, imagery, paradox, irony, repetition, antithesis, personification, free verse.
 - **Themes of Keeping Quiet:** introspection, peace, brotherhood, environment, critique of haste, renewal.
 
 ## Key formulas
@@ -57,6 +62,10 @@ Fishermen stop harming whales = exploitation of nature halts · salt-gatherer lo
 
 :::formula The wars stanza — value points
 Green wars (environment) · gas and fire (chemical, conventional) · victory with no survivors (total war, hollow win) · clean clothes (no blood, no guilt) · brothers in the shade (peace, brotherhood).
+:::
+
+:::formula What stops, what begins — plan for five marks
+Speaking → being together · whaling → whales spared · salt-gathering → hurt hands seen · wars → clean clothes, brothers · rushing → understanding ourselves · then: not death, the Earth's proof.
 :::
 
 :::formula Stillness vs death — value points
@@ -81,7 +90,7 @@ Not total inactivity · no truck with death · life is the point · we are singl
 - The moment of stillness would be without engines.
 - Fishermen would stop harming whales.
 - The salt-gatherer would look at his hurt hands.
-- The warriors would put on clean clothes.
+- Those who prepare wars would put on clean clothes.
 - The poet does not want total inactivity.
 - The Earth teaches that apparent death hides life.
 - The book glosses 'no truck with' as refusing to deal with something.
@@ -104,6 +113,10 @@ Clock and calendar, not an arbitrary number; mention the completed cycle.
 
 :::tip Winter is your example
 The poem says only that things seem dead and later prove alive. Winter to spring is a fine example, but do not quote it as the poet's words.
+:::
+
+:::tip Would, not did
+The whales and the clean clothes are imagined. Write "the fishermen would stop", never "the fishermen stopped".
 :::
 
 :::tip Who is "we"
