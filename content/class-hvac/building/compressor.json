@@ -1,0 +1,138 @@
+{
+ "id": "compressor",
+ "in": "roof",
+ "title": "Compressor",
+ "line": "Lifts the refrigerant vapour to a pressure where the hot outdoor air can cool it.",
+ "layers": [
+  {
+   "id": "squeeze",
+   "title": "Two screws, one shrinking pocket",
+   "text": "The drawing shows a **twin-screw** compressor, a common kind in large air-cooled chillers. Two grooved rotors turn into each other. Cold gas fills a groove at the suction end. The other rotor closes the groove behind it, and the place where they mesh walks along towards the discharge end. The gas is trapped between that mesh and the end wall, so its room keeps shrinking until the port opens.\n\nA driving rotor with four lobes (a common design) pushes out four pockets a turn. On a 50 Hz supply a two-pole motor turns at about 2,900 rpm: 4 × 2,900 = 11,600 pockets a minute, or **about 190 a second.** That is why a screw hums instead of knocking."
+  },
+  {
+   "id": "swallow",
+   "title": "It swallows volume, not kilowatts",
+   "text": "Take one hospital chiller on a 46 °C day: 1,200 kW, and each kilogram of R-134a brings 126 kJ from the water. So 1,200 ÷ 126 = **9.5 kg/s** must go round. At the suction (3.4 bar, 9 °C) that gas weighs 16.1 kg/m³, so the compressors swallow 9.5 ÷ 16.1 = **0.59 m³ every second.** With one compressor on each of the two circuits, each empties a small room of 30 m³ in about 100 seconds.\n\nThe rotors sweep the same volume whatever they are given. Thinner gas means fewer kilograms and less cooling. That is why a low suction pressure costs capacity at once: a dirty evaporator, too little refrigerant, or water set colder than the job needs."
+  },
+  {
+   "id": "built-in-squeeze",
+   "title": "The squeeze is cut into the metal",
+   "text": "The port decides when a pocket opens, so it fixes how much the pocket shrinks first: the **built-in volume ratio, Vi.** The weather decides how much is needed. In our R-134a model, with an ideal squeeze, it is 2.8 when the air is 25 °C, 3.7 at 35 °C, 4.9 at 46 °C and 5.8 at 52 °C.\n\nSay the port is cut for 3.7. The pocket always opens at about 12.8 bar. At 46 °C the pipe outside holds 16.8 bar, so hot gas rushes back in and has to be pushed out again (**under-compression**). At 25 °C the pipe holds only 9.9 bar: the gas was squeezed too far (**over-compression**). It still works on both days, but pays extra power. Some machines move the port with a sliding part. One technician’s guide gives a typical range of 2.2 to 5.0 ([ACHR News](https://achrnews.com/articles/90738)). Ask which Vi the offer has, and at what air temperature it fits."
+  },
+  {
+   "id": "oil",
+   "title": "Oil does three jobs, then must come home",
+   "text": "Oil is injected between the rotors. It **seals** the thin gaps the gas would leak back through, **carries away heat** and **lubricates** the rotors and bearings. That is why a screw can manage a high pressure ratio without overheating.\n\nThe oil leaves with the hot gas. The separator slows the gas and catches the drops, and the discharge pressure pushes the oil back to where it is needed. Oil that escapes ends up in the evaporator, where it coats the tubes. So a falling oil level often means the oil is somewhere else in the circuit, not that it leaked. Find out where before anyone adds more."
+  },
+  {
+   "id": "less",
+   "title": "Doing less: slide or slow down",
+   "text": "A **slide valve** is part of the wall under the rotors. When it moves, the start of each groove stays open and some gas slips back to the suction before it is trapped. One maker’s slide runs in steps of 25, 50, 75 and 100 %, or smoothly between 25 and 100 % ([Bitzer](https://www.bitzer.de/shared_media/html/st-430/Resources/pdf/644674571.pdf)). A spring pushes it to the low position at rest, so the motor starts against a light load.\n\nPower falls almost in step with cooling at first. Lower down the motor still turns at full speed for little gas, and efficiency drops quickly. An **inverter** turns the rotors more slowly instead, so there is less friction as well as less gas."
+  },
+  {
+   "id": "site",
+   "title": "What kills it on site",
+   "text": "**A cold start.** While the unit stands, refrigerant dissolves in the oil. At start-up it boils off as foam and the bearings get froth. Makers ask for the oil heater to be on for 24 hours before the first start ([LG](https://www.manualslib.com/manual/1474120/Lg-Rcaw.html?page=31), [Trane](https://support.trane.com/hc/en-us/articles/17929472190605-Crankcase-Oil-Heaters)). On a new site this fails when the power is connected on the morning of start-up.\n\n**Two swapped phases.** A screw that runs backwards can be ruined, so makers fit a rotation monitor ([Bitzer](https://www.bitzer.de/shared_media/documentation/sb-170-12.pdf)). If it trips, correct the supply; never bypass it. **Liquid coming back.** It washes the oil away. Check the superheat before you blame the compressor. A failed compressor is often the result, and the cause is still in the circuit."
+  }
+ ],
+ "parts": [
+  {
+   "id": "suction-end",
+   "title": "Suction end and strainer",
+   "line": "Cold gas comes in here through a fine mesh that stops dirt before it reaches the rotors.",
+   "read": [
+    "chiller-book/ch-00#The cycle in four steps"
+   ]
+  },
+  {
+   "id": "compressor-motor",
+   "title": "Motor",
+   "line": "Sealed in the same casing; in many machines the cold suction gas flows over it and cools it.",
+   "read": [
+    "rac-iitkgp/ch-18#18.2 Compressors",
+    "chiller-book/ch-01#Fixed speed, inverter and steps of capacity"
+   ]
+  },
+  {
+   "id": "screw-rotors",
+   "title": "Rotors",
+   "line": "Two screws that mesh and squeeze. Some makers use one screw with two toothed wheels instead.",
+   "read": [
+    "rac-iitkgp/ch-20#20.4 Rotary, screw compressors"
+   ]
+  },
+  {
+   "id": "slide-valve",
+   "title": "Slide valve",
+   "line": "A moving piece of the wall that lets some gas escape before it is squeezed.",
+   "read": [
+    "chiller-book/ch-01#Fixed speed, inverter and steps of capacity",
+    "rac-iitkgp/ch-20#20.4 Rotary, screw compressors"
+   ]
+  },
+  {
+   "id": "rotor-bearings",
+   "title": "Bearings",
+   "line": "Hold the rotors a hair apart while the gas pushes them sideways and back towards the suction.",
+   "read": [
+    "rac-iitkgp/ch-19#19.4 Compressor lubrication"
+   ]
+  },
+  {
+   "id": "discharge-port",
+   "title": "Discharge port",
+   "line": "The opening whose position decides how far the gas is squeezed: the built-in volume ratio.",
+   "read": [
+    "rac-iitkgp/ch-20#20.4 Rotary, screw compressors"
+   ]
+  },
+  {
+   "id": "oil-separator",
+   "title": "Oil separator",
+   "line": "Catches the oil in the hot gas, so it goes back to the rotors and not round the chiller.",
+   "read": [
+    "rac-iitkgp/ch-19#19.4 Compressor lubrication",
+    "chiller-book/ch-01#The family, sorted by compressor"
+   ]
+  },
+  {
+   "id": "oil-heater",
+   "title": "Oil sump and heater",
+   "line": "Keeps the oil warm while the machine stands, so refrigerant does not dissolve in it.",
+   "read": [
+    "rac-iitkgp/ch-19#19.4 Compressor lubrication"
+   ]
+  }
+ ],
+ "read": [
+  "hvac-mastery/ch-37#The compressors: scroll, screw, centrifugal",
+  "chiller-book/ch-01#The family, sorted by compressor",
+  "chiller-book/ch-01#Fixed speed, inverter and steps of capacity",
+  "rac-iitkgp/ch-20#20.4 Rotary, screw compressors",
+  "rac-iitkgp/ch-20#20.5 Scroll compressors",
+  "hvac-mastery/ch-37#Magnetic-bearing, oil-free centrifugals"
+ ],
+ "site": [
+  "hvac-mastery/ch-37#Faults you will meet in a Gulf summer"
+ ],
+ "problems": [
+  "chiller-book/ch-00",
+  "chiller-book/ch-01",
+  "rac-iitkgp/ch-20"
+ ],
+ "links": [
+  {
+   "to": "evaporator",
+   "why": "sends it cold gas; liquid from there washes the oil away"
+  },
+  {
+   "to": "condenser-coil",
+   "why": "sets the pressure it must reach: a dirty coil means more work"
+  },
+  {
+   "to": "fan-drive",
+   "why": "the same idea: slow the motor when less is needed"
+  }
+ ],
+ "paper": "Draw one pocket three times: just closed, half its size, at the port. Write the pressure in each. Then mark what changes when the air goes from 35 to 46 °C."
+}
