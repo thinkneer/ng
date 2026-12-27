@@ -19,11 +19,15 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 
 - **Book author:** Louis Fischer, American journalist; from *The Life of Mahatma Gandhi*.
 - **Year and place:** 1917, Champaran district, Bihar, near Nepal.
+- **Six who lose their fear:** Shukla, the teacher, Gandhi, the crowd, the lawyers, ten thousand peasants.
+- **Told last, happened early:** Andrews's farewell; it leaves *self-reliance* as the last word.
+- **Gandhi's method:** facts, argument, settlement.
+- **An ordinary thing:** Gandhi's own words for telling the British they could not order him about.
 - **Fischer's frame:** Gandhi at Sevagram, 1942, recalls 1917 as where it began.
 - **Rajkumar Shukla:** poor, illiterate but resolute sharecropper who followed Gandhi till he agreed.
 - **Meeting point:** Congress session at Lucknow, December 1916.
 - **Shukla's trail:** Lucknow → Cawnpore → Ahmedabad → Calcutta → Patna.
-- **Rajendra Prasad's servants:** took Gandhi for a peasant or an untouchable; no water from the well.
+- **Rajendra Prasad's servants:** took Gandhi for another peasant; no water from the well.
 - **Muzzafarpur hosts:** Kripalani met him at midnight, 15 April 1917; Malkani lodged him.
 - **Home-rule fear:** in small towns Indians feared showing sympathy for home-rule advocates.
 - **Gandhi to the lawyers:** courts are useless for fear-stricken peasants; they need freedom from fear.
@@ -40,7 +44,8 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Bail in court:** refused; released without bail; judgement postponed.
 - **Lawyers' vow:** to follow Gandhi into jail; Gandhi: battle of Champaran is won.
 - **Case dropped:** by order of the Lieutenant-Governor.
-- **Official inquiry:** Sir Edward Gait's commission; about ten thousand depositions; Gandhi represents peasants.
+- **Depositions collected:** about ten thousand, by Gandhi and the lawyers, before the commission.
+- **Official commission:** appointed by Sir Edward Gait; Gandhi alone represents the peasants.
 - **Refund settlement:** Gandhi asked 50 per cent, accepted the landlords' 25 per cent.
 - **Witness to the settlement:** Reverend J. Z. Hodge, British missionary, amazed at Gandhi's acceptance.
 - **Why 25 per cent:** money less important than landlords surrendering money and prestige; peasants learnt courage.
@@ -109,6 +114,10 @@ Gandhi asked for 50 per cent and accepted 25; do not swap the figures.
 
 :::tip The case was dropped
 The Lieutenant-Governor ordered the case withdrawn; Gandhi was never sentenced.
+:::
+
+:::tip Fear comes first
+For five marks, do not only tell the story. Say who was afraid, and which event took the fear away.
 :::
 
 :::tip Andrews was a friend

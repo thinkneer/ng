@@ -254,6 +254,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-05**
+- In a history text, follow one feeling, not the events. "Whose fear goes, and when?" turned a long chain of facts into six lamps: a figure, an `ng-draw`, a mnemonic and a five-marker.
+- Set the order of telling against the order of happening. Fischer opens with the last scene and closes with an early one; a two-column line drawing shows why.
+- Check who did what *before* a commission or trial: ours gave Gandhi's own depositions to the official inquiry.
+- Before drawing a famous detail, read the sentence again: "the sari I am wearing is the only one" cannot be a sari on a washing line.
+- *Things to do* (facts, argument, settlement) works as a three-row fill with the text beside a modern case; say where the modern case went differently.
+- Pins in an inset box hide its numbers: put the pin in the empty corner of the box.
+
 **27 Dec 2026 · English Core flamingo-04**
 - Track what each character *knows, and when*. Ours had Edla offering kindness to "a stranger"; in the book she calls him Captain until breakfast. That correction gave the best new question: he thanks her for the one day when everybody already knew he was no captain.
 - When a story has one object in its title, count its appearances and give each a one-word meaning (joke, prison, dread, warning, thank-you). It is the main figure, the `ng-draw`, the mnemonic and a five-marker.
