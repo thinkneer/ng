@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core poem-01 · 2026-12-27 19:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -314,7 +313,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core flamingo-06 · 27 Dec 2026
 - [x] english-core flamingo-07 · 27 Dec 2026
 - [x] english-core flamingo-08 · 27 Dec 2026
-- [ ] english-core poem-01
+- [x] english-core poem-01 · 27 Dec 2026
 - [ ] english-core poem-02
 - [ ] english-core poem-03
 - [ ] english-core poem-04
@@ -538,3 +537,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-27 13:28 UTC · Class 12 · english-core flamingo-06 Poets and Pancakes (detailed pass) · 10 → 15 sections (six labels and the truth under the paint; one thought leads to the next; films then and now; write like him and read a cartoon; pairing), slips fixed (Clive's stables only *believed*; an invented "no grudges"; no brush in the book), 13 own drawings (`scripts/art/pancakes.py`), first `ng-draw`, 27 → 34 questions, deck 9 → 13, 1 video (TED-Ed, situational irony), 4 new dictionary entries, 2 timeline events (1949, 1967) · X: not searched · recipe and layout map were already there · next: english-core flamingo-07
 - 2026-12-27 15:28 UTC · Class 12 · english-core flamingo-07 The Interview (detailed pass) · 9 → 15 sections (what it takes, what it gives; how Padmanabhan asks; the medium and the line of privacy; the report and your own interview; pairing), slips fixed (Kipling met Twain *before* he protested; the professor never said scholars give *only* conclusions; the seminal work is the interviewer's phrase; articles, not columns), 15 own drawings (`scripts/art/interview.py`), first `ng-draw`, 27 → 35 questions, deck 9 → 13, 1 video (Louisiana Channel, Eco on narrating), 3 new dictionary entries, 2 timeline events (1859, 1889) · X: not searched · recipe and layout map were already there · next: english-core flamingo-08
 - 2026-12-27 17:45 UTC · Class 12 · english-core flamingo-08 Going Places (detailed pass) · 11 → 16 sections (where her feet go, where her mind goes; the story that grows and shrinks; how Barton takes us inside her head; is dreaming harmful; pairing), slips fixed (the line *though he'd like to* is about Geoff's belief, not the father's; a gentle gaze, not a shy one, is like a gazelle's; the title card said the canal and arcade are only in her head), 14 own drawings (`scripts/art/going-places.py`), first `ng-draw`, 27 → 35 questions, deck 9 → 14, 1 video (Above The Noise, parasocial bonds), 3 new dictionary entries, 3 timeline events (1955, 1956, 2002) · X: not searched · recipe and layout map were already there (map reads back exactly) · **Flamingo prose done** · next: english-core poem-01
+- 2026-12-27 19:28 UTC · Class 12 · english-core poem-01 My Mother at Sixty-six (detailed pass) · 9 → 13 sections (three buts; Amma, what is said and left unsaid; what an ageing parent expects; pairing), slip fixed (by the poem's grammar it is the poet, not surely the mother, who stands a few yards away), 11 own drawings (`scripts/art/mother-sixty-six.py`), first `ng-draw`, 24 → 31 questions, deck 8 → 11, 1 video (TED-Ed, what makes a poem), 4 new dictionary entries, 2 timeline events (1930, 2007) · X: not searched · recipe and layout map were already there · next: english-core poem-02

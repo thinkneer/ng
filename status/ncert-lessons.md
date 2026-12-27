@@ -264,6 +264,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core poem-01**
+- For a short poem, look for the small joining word that repeats. Three *buts* turn *My Mother at Sixty-six* (away, back, under); they gave the main figure, the `ng-draw`, a mnemonic and a two-marker.
+- Count the poem's words and punctuation by script and draw them in their true places: 110 words, 17 commas, 3 buts and no full stop make the *Notice* box visible.
+- Parse the loose phrases: *standing a few yards away* leans on the poet, though guides give it to the mother. Teach a safe wording instead of taking a side.
+- Set what is said beside what is felt (four words out of 110). Label the guessed thoughts as our guess.
+- A checked fact about the writer can change a poem (the real mother lived 29 years more); mark it as background, not evidence.
+- Hair, coats and other things that must stay dark need `SLATE`, never `currentColor`: in dark mode the daughter turned white-haired. Raw `<figcaption>` needs `<em>`, not asterisks.
+
 **27 Dec 2026 · English Core flamingo-08**
 - Take an idiom in a title literally before calling it ironic. *Going Places*: list where her feet go and, above each, where her mind goes. Two rows of five gave the irony, the `ng-draw` and the plan of the five-marker.
 - In unmarked dialogue, count the turns to find the speaker. The line *though he'd like to* had been given to Geoff about the father in our notes; the turns make it the father, about Geoff, and it answers the book's own question.
