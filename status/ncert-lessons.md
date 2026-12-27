@@ -254,6 +254,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core about-vistas**
+- When the title names an idea and not an animal, find the fact in it that can be drawn: the opening stays the same, the reader moves closer, the view grows. That gave the page its method, *first look, closer look*, which finds the theme of all six texts.
+- Look for the title's object inside the texts themselves (curtains in two of them, Galesburg's trees roofing the streets): these joins are fresher than theme words and make good 2-mark questions.
+- Best two-text pairs in Vistas: the Maharaja and the General (power that cannot see), Charley and Derry (away from the world or into it).
+- One scene function in a 120 × 90 box serves both a card and a small window in the group figure; pins sit on the sill, clear of the drawing.
+- Wikimedia pictures: a plain client name works for the page text; the image host answers 429 for a few minutes, so retry sizes 1280, 960 and 500 in the background and keep writing.
+
 **27 Dec 2026 · English Core about-flamingo**
 - A book-name page works when one true fact carries it (a flamingo is grey until its food colours it). Then sort the texts by the object's own features and give the groups a count (4 + 3 + 2 + 4 = 13): the page becomes a revision map, not a preface.
 - Say that the sorting is ours and that a text may fit two groups; ask the student to argue it.

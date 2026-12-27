@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- 12 english-core about-vistas · 2026-12-27 01:26 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -304,8 +303,27 @@ Physics (16 Feb) first, then Chemistry (27 Feb), English Core (5 Mar), Maths (9 
 - [x] chemistry ch-09 · 26 Dec 2026
 - [x] chemistry ch-10 · 27 Dec 2026
 - [x] about-flamingo (Class 12 English Core, book-name page, backfill) · 27 Dec 2026
-- [ ] about-vistas (Class 12 English Core, book-name page, backfill)
-- [ ] english-core flamingo-01 … flamingo-08, poem-01 … poem-05, vistas-01 … vistas-06: one text per run, recipe + gaps (split this line into items when the lane reaches it)
+- [x] about-vistas (Class 12 English Core, book-name page, backfill) · 27 Dec 2026
+_English Core texts: one text per run, recipe + gaps, never the text itself._
+- [ ] english-core flamingo-01
+- [ ] english-core flamingo-02
+- [ ] english-core flamingo-03
+- [ ] english-core flamingo-04
+- [ ] english-core flamingo-05
+- [ ] english-core flamingo-06
+- [ ] english-core flamingo-07
+- [ ] english-core flamingo-08
+- [ ] english-core poem-01
+- [ ] english-core poem-02
+- [ ] english-core poem-03
+- [ ] english-core poem-04
+- [ ] english-core poem-05
+- [ ] english-core vistas-01
+- [ ] english-core vistas-02
+- [ ] english-core vistas-03
+- [ ] english-core vistas-04
+- [ ] english-core vistas-05
+- [ ] english-core vistas-06
 - [ ] maths ch-01
 - [ ] maths ch-02
 - [ ] maths ch-03
@@ -510,3 +528,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-26 19:40 UTC · Class 12 · chemistry ch-09 Amines (detailed pass) · 8 → 31 sections, 26 pinned drawings, 2 living graphs, first Sheets page (2 derivations, *Why will the tooth not go numb?*, *What was in Sandmeyer's flask?*), 20 → 36 questions, 8 old answers in script style, deck 14 with nine faces redrawn as pictures, 6 videos (+3, none admin-only), 5 new dictionary terms, 3 timeline events, recipe 24 sections linked (no layout map) · X: searched, nothing credible · next: chemistry ch-10
 - 2026-12-26 21:36 UTC · Class 12 · chemistry ch-10 Biomolecules (detailed pass) · 11 → 34 sections, 29 pinned drawings, 3 living graphs, first Sheets page (2 derivations, *Can you read a protein you cannot see?*, *Which of sixteen sugars is glucose?*), 30 → 44 questions, deck 15 with eleven faces redrawn as pictures, 7 videos (+3, 1 admin-only), 7 new dictionary terms, 3 timeline events, recipe 29 sections linked (no layout map) · X: searched, nothing credible · **Chemistry detailed pass is complete** · next: about-flamingo
 - 2026-12-26 23:35 UTC · Class 12 · english-core about-flamingo (book-name page) · 5 sections on one picture (a grey chick coloured by its food), 13 texts sorted by colour, leg, wing and bill, 6 own drawings (`scripts/art/flamingo-about.py`), 10 questions (2 five-mark theme answers across two texts), deck 8, 2 new dictionary words, 2 timeline events · no videos or recipe needed · build-index: an *About the book* page now counts as 0, so The Last Lesson is 1 again · next: about-vistas
+- 2026-12-27 01:30 UTC · Class 12 · english-core about-vistas (book-name page) · 6 sections on one picture (walk up to a window and the view widens), six texts as six windows in three pairs (time, power, a person), a *first look, closer look* table, 10 own drawings (`scripts/art/vistas-about.py`), 10 questions (2 five-mark theme answers across two texts), deck 8, 2 new dictionary words, 2 timeline events · no videos or recipe needed · the English Core texts are now split into 19 items · next: english-core flamingo-01
