@@ -24,12 +24,15 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Outside the car:** young trees sprinting; merry children spilling out of their homes.
 - **Meaning of trees and children:** youth, energy, life — contrast to the mother's age.
 - **Why the trees sprint:** the moving car makes them seem to race; personification of youthful energy.
-- **At the airport:** after the security check, mother stands a few yards away, wan and pale.
+- **At the airport:** after the security check, a few yards apart; mother wan and pale.
 - **Second comparison:** pale as a late winter's moon — dim, fading, the year's end.
 - **The ache:** the old familiar childhood fear of losing her mother.
 - **Parting words:** only 'see you soon'; the fear stays unspoken.
 - **The ending:** poet smiles again and again; the poem trails off in dots.
 - **Why the repeated smile:** to hide fear, to comfort her mother, to hold on to hope.
+- **Three buts:** away to the window, back to her mother, under a smile.
+- **Words spoken aloud:** only four, ending with *Amma* (mother in Malayalam).
+- **Pain and ache:** pain is sudden, in the car; ache is old, at the airport.
 - **Poetic form:** one long sentence, free verse, no stanza break, enjambment.
 - **Notice box point:** a single sentence punctuated by commas = one thread of thought.
 - **Glossed word sprinting:** running fast over a short distance.
@@ -50,6 +53,10 @@ Inside: stillness, age, death-like face · Outside: sprinting trees, merry child
 
 :::formula The repeated smile — value points
 Hides her pain and fear · brave face to comfort the mother · promise of meeting again = hope · repetition shows effort, not spontaneity · love that spares the beloved.
+:::
+
+:::formula The three buts — value points
+Sees her mother's age, but puts the thought away · sees young life, but then the airport · feels the old fear, but only says a goodbye and smiles · looking, not looking, hiding
 :::
 
 :::formula Poetic devices — value points
@@ -98,4 +105,8 @@ The mother is alive; the poet feels fear of future loss, not mourning.
 
 :::tip She does speak
 She says 'see you soon'; what she never speaks is her fear.
+:::
+
+:::tip The poem's mother and the poet's
+The poem does not name the mother. Facts about Balamani Amma are background, not evidence.
 :::

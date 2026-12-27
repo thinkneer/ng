@@ -16,6 +16,14 @@ Young trees sprinting (personification) · merry children spilling out of homes 
 Old familiar ache = childhood fear of losing mother · says nothing of it · smiles repeatedly · hides fear, comforts mother, hopes to meet again · brave face of love
 :::
 
+:::formula The three buts — value points
+Away: she puts the thought aside and looks out · Back: at the airport she looks again · Under: the fear is hidden by a goodbye and a smile
+:::
+
+:::formula Said and unsaid — value points
+Said: four words, a promise to meet soon · Shown: repeated smile · Hidden: fear of losing her mother · *Amma*: the word from home, intimate, indigenous flavour · effect: understatement
+:::
+
 :::formula Devices — value points
 Simile · imagery · contrast/juxtaposition · personification · repetition · symbolism (moon, children, airport) · free verse · single sentence · enjambment · reflective tone
 :::
