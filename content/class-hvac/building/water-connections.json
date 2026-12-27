@@ -1,0 +1,138 @@
+{
+ "id": "water-connections",
+ "in": "roof",
+ "title": "Water in and out",
+ "line": "Warm water enters, cold water leaves; the sensors and flow switch sit here.",
+ "layers": [
+  {
+   "id": "two-numbers",
+   "title": "Three readings tell you the cooling",
+   "text": "Everything the chiller does for the building passes through these two pipes. For one hospital chiller, water comes back at 13 °C and leaves at 6 °C. Each litre gives up 4.19 × 7 = 29.3 kJ, so 1,200 kW needs 1,200 ÷ 29.3 = **41 litres every second.** In a 150 mm pipe that is about 2.2 m/s.\n\nTurn it round and the pipes become a meter: **cooling = flow × 4.19 × (in − out).** The weak point is the difference. If one sensor reads 0.5 °C wrong, the answer is off by 7 % at a 7 °C difference, but by 17 % at 3 °C. So before you argue about a chiller’s capacity, put both sensors in the same bucket of iced water and see if they agree."
+  },
+  {
+   "id": "backwards",
+   "title": "Piped backwards, it guards the wrong end",
+   "text": "The controller holds the **leaving** water at 6 °C. It knows only one thing about “leaving”: the sensor in that nozzle. Swap the pipes and that sensor now sits in the water coming back. It reads 13 °C, so the controller asks for more cooling.\n\nIf it ever pulls the return water down to 6 °C, the water really leaving is colder: with a 7 °C drop, 6 − 7 = **−1 °C.** The low-temperature limit that should stop this often reads the same sensor, so it sees nothing wrong. Follow the arrows on the nozzles, not the drawing you remember. Trane’s manual for one model says it plainly: do not reverse the connections ([Trane](https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/RTAC-SVX005B-EN_09302023.pdf))."
+  },
+  {
+   "id": "proof-of-flow",
+   "title": "Why a compressor must wait for a small switch",
+   "text": "Say the evaporator holds 250 litres (our round number). At 41 L/s that water is replaced every six seconds. Now the pump stops and the full 1,200 kW goes on: 1,200 ÷ (250 × 4.19) = 1.15 °C **every second.** From 6 °C it reaches freezing in about **five seconds.** Real cooling falls as the water gets colder, so it takes a little longer, but nobody can walk that fast. Ice needs more room than water, and a tube that splits lets water into the refrigerant.\n\nSo the switch must prove flow before a compressor starts, and stop it when flow fails. One Daikin manual sets the trip at half the nominal flow ([Daikin Applied](https://www.daikinapplied.eu/hubfs/portale-documentale/D_EIMAC01603_18_09EN.pdf)). A wire bridged across the switch “to get it running” removes the only fast guard. Find out why there is no flow instead."
+  },
+  {
+   "id": "paddle",
+   "title": "A paddle needs calm water",
+   "text": "A paddle switch is a small flag bent by the stream. Just after an elbow or a valve the stream swirls, so the flag flutters and the chiller trips with good flow. Trane asks for at least **five pipe diameters of straight, level pipe on each side**, and all the air out ([Trane](https://www.manualslib.com/manual/1358495/Trane-Cvhe.html?page=28)). For our 150 mm pipe that is about 0.75 m before and 0.75 m after. Roof pipework is often drawn without it.\n\nTwo other kinds avoid the moving flag: a **thermal** switch feels how fast the stream carries heat from a warm tip, and a **pressure-difference** switch compares the two sides of the evaporator. The second one has a trap: a fouled evaporator also gives a high difference, with little flow."
+  },
+  {
+   "id": "strainer",
+   "title": "The strainer decides who gets the dirt",
+   "text": "New pipes hold weld beads, sand and tape. Whatever is not caught here is caught by the evaporator, which you cannot open and shake out. The holes must suit the machine. One Daikin manual recommends at most **0.87 mm** where water runs outside the tubes, **1.0 mm** for a brazed-plate evaporator and **1.2 mm** where it runs inside the tubes, with the filter as close to the inlet as possible ([Daikin Applied](https://www.daikinapplied.eu/hubfs/portale-documentale/D_EIMAC01603_18_09EN.pdf)).\n\nIt says too that the evaporator must not take the dirt and speed of flushing: send that water round it through a **bypass.** After start-up the strainer does its job and fills. The sign is easy: the pressure lost across the strainer climbs while the flow falls. Clean it early and often in the first weeks."
+  },
+  {
+   "id": "pressure",
+   "title": "Two gauge taps are a flow meter",
+   "text": "The evaporator is a fixed obstacle, so the pressure lost in it tells you the flow. In rough pipe flow the loss goes roughly with the **square** of the flow. Say the data sheet gives 50 kPa at 41 L/s and you read 32 kPa. Then 32 ÷ 50 = 0.64, its square root is 0.8, and the flow is about 0.8 × 41 = **33 L/s.**\n\nMeasure at the nozzles, with the same gauge moved from one tap to the other, so its error and the height cancel. If the strainer sits between your taps, you measure the dirt as well and think the flow is high. And the sheet’s curve is for a clean evaporator: compare with your own reading from the first week."
+  },
+  {
+   "id": "site",
+   "title": "What goes wrong on site",
+   "text": "**The pipe hangs on the nozzle.** A full 150 mm steel pipe weighs about 47 kg a metre, so 3 m without a support puts some 140 kg on the machine. It also moves: 10 m of steel filled at 45 °C and cooled to 6 °C shrinks by about 5 mm. Support the pipe on its own feet and leave joints that can give a little. Several couplings close together also cut vibration ([Victaulic](https://assets.victaulic.com/assets/uploads/literature/White%20Paper/WP-07.pdf)).\n\n**Air at the top.** Trapped air makes the switch flutter and leaves tubes dry. Vent at the highest point. **Wet insulation.** On a humid night by the sea every bare cold spot drips: a valve neck, a gauge tap, a badly closed joint. The water gets under the insulation and rusts the pipe where nobody looks. The last hand-width at the nozzle is where to look first."
+  }
+ ],
+ "parts": [
+  {
+   "id": "water-strainer",
+   "title": "Strainer",
+   "line": "A mesh basket in the inlet pipe that stops dirt before it reaches the evaporator.",
+   "read": [
+    "ashrae-companion/ch-03#Local losses: what an eddy costs"
+   ]
+  },
+  {
+   "id": "water-flow-switch",
+   "title": "Flow switch",
+   "line": "Proves the water is moving before a compressor may start, and stops it when the flow fails.",
+   "read": [
+    "chiller-book/ch-01#Reading a chiller from its water connections"
+   ]
+  },
+  {
+   "id": "water-temp-sensors",
+   "title": "Two temperature sensors",
+   "line": "One in each nozzle; the controller holds the leaving one at its set point.",
+   "read": [
+    "chiller-book/ch-01#Reading a chiller from its water connections"
+   ]
+  },
+  {
+   "id": "pressure-taps",
+   "title": "Pressure taps and gauge",
+   "line": "Two small openings that show the pressure lost in the evaporator, and so the flow.",
+   "read": [
+    "ashrae-companion/ch-03#Valves and meters: flow from a pressure drop"
+   ]
+  },
+  {
+   "id": "grooved-coupling",
+   "title": "Grooved couplings",
+   "line": "A ring that grips a groove in each pipe end, seals with rubber and opens with two bolts.",
+   "read": [
+    "ashrae-companion/ch-03#Local losses: what an eddy costs"
+   ]
+  },
+  {
+   "id": "water-valves",
+   "title": "Shut-off valves",
+   "line": "Close both to open the chiller without emptying the building; close them slowly.",
+   "read": [
+    "ashrae-companion/ch-03#Water hammer: stopping a flow"
+   ]
+  },
+  {
+   "id": "water-vent-drain",
+   "title": "Vent and drain",
+   "line": "Air leaves at the top while it fills, water leaves at the bottom when it must be emptied.",
+   "read": [
+    "chiller-book/ch-01#Reading a chiller from its water connections"
+   ]
+  },
+  {
+   "id": "nozzle-insulation",
+   "title": "Insulation at the nozzle",
+   "line": "Keeps humid air away from cold metal, right up to the machine.",
+   "read": [
+    "ashrae-companion/ch-04#Cold pipes in humid air"
+   ]
+  }
+ ],
+ "read": [
+  "chiller-book/ch-01#Reading a chiller from its water connections",
+  "chiller-book/ch-00#Heat in, heat out, and the price of lift",
+  "hvac-mastery/ch-38#Variable primary flow",
+  "ashrae-companion/ch-03#Valves and meters: flow from a pressure drop"
+ ],
+ "site": [
+  "hvac-mastery/ch-37#Faults you will meet in a Gulf summer",
+  "chiller-book/ch-01#Site walk"
+ ],
+ "problems": [
+  "chiller-book/ch-01",
+  "ashrae-companion/ch-03"
+ ],
+ "links": [
+  {
+   "to": "evaporator",
+   "why": "the machine these pipes feed, and the one that freezes first"
+  },
+  {
+   "to": "chw-pumps",
+   "why": "make the flow the switch is waiting for"
+  },
+  {
+   "to": "low-delta-t",
+   "why": "when the water comes back too cold, look in the building, not here"
+  }
+ ],
+ "paper": "Draw both pipes from the valve to the evaporator and place the eight parts in the order the water meets them. Then a chiller reads 12 °C in, 7 °C out and 28 L/s: work out the cooling, and say how far one sensor 0.5 °C wrong would move it."
+}
