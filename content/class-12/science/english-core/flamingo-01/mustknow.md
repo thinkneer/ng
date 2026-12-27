@@ -32,8 +32,11 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Key to the prison:** an enslaved people who keep their language keep their way to freedom.
 - **New copies:** words France, Alsace in round hand, like little flags.
 - **Pigeons and German:** Franz wonders if even they will be made to sing in German — linguistic chauvinism.
+- **Order of the lessons:** grammar, writing, history, then the babies' letters.
 - **Hauser's moment:** spelling ba, be, bi, bo, bu with the little ones, voice trembling.
 - **How the lesson ends:** noon bells; Hamel writes 'Vive La France!' and dismisses the class.
+- **M. Hamel "so tall":** his dignity and confidence, not his height.
+- **International Mother Language Day:** 21 February, for the Bengali students killed in 1952.
 - **Theme words:** language and identity, procrastination, patriotism, linguistic chauvinism.
 
 ## Key formulas
@@ -48,6 +51,10 @@ Before: hated school, dreaded participles, feared the ruler · After the announc
 
 :::formula Language as key to the prison — value points
 Language = identity, culture, memory · Conqueror attacks language to erase a people · Holding on to it keeps freedom alive inside · Hence M. Hamel's plea to guard French · Example: writing lesson with France, Alsace.
+:::
+
+:::formula Pairing with Indigo — value points
+Shared: a quiet stand against unjust rule · M. Hamel: teaches to the last bell, writes Vive La France! · Gandhi: refuses to leave Champaran, pleads guilty · Differ: Gandhi wins for the peasants, M. Hamel must leave · Close: courage needs no violence.
 :::
 
 :::formula M. Hamel's character — value points
@@ -77,6 +84,8 @@ Devoted (40 years) · strict but fair (ruler, yet kind on the last day) · hones
 - The new copies carried the words France and Alsace.
 - The clock struck twelve and the Angelus sounded before the trumpets.
 - M. Hamel's last words were written, not spoken.
+- *Plenty of time* in Wachter's remark means early enough.
+- Bismarck led Prussia in the war of 1870–71.
 
 ## Mark-losing traps
 

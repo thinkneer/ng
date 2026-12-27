@@ -267,3 +267,11 @@ _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Ne
 - The useful questions are 5-mark answers that join two texts (Franz and the peddler, Douglas and Gandhi), not questions about the title.
 - Check the word's origin in two dictionaries: they disagree here (flame or Fleming), and one side note says so. The prelims file (`lefl1ps`) gives the book's own aims and the kinds of prose.
 - `scripts/art/flamingo-about.py` shows a clean way to draw an animal: join smooth shapes with shapely, tint, outline, a few brush feathers. Needs `pip install shapely`.
+
+**27 Dec 2026 · English Core flamingo-01**
+- A one-room story fits in one drawing: cut the building open and put each sign of the day in its place (outside, roof, upstairs, benches, board). It serves as figure, `ng-draw`, card and answer plan.
+- A change of heart draws as two lines that cross at the turning point; the crossing is the topic sentence of the 5-mark answer.
+- Test each step of the old plot strip against the book: ours said Franz "dawdles" (he hurries), left out the history lesson and called *Vive La France!* two words.
+- The book's *Talking about the text* and *Things to do* need real content (languages imposed elsewhere, linguistic rights, ten word origins). Check dates by search, and tell the uncomfortable half too: after 1918 France did the same to German.
+- English extracts now come as 6 × 1 and the 5-mark *Flamingo* question joins two texts: add one of each to every text, and a *partners* table.
+- A blackboard needs a fixed dark fill (`#33312c`), not `currentColor`, or gold and white words vanish in dark mode.

@@ -27,3 +27,11 @@ Forty years' service · strict (ruler) yet gentle on the last day · honest, bla
 :::formula Role of the villagers — value points
 Former mayor, postmaster, Hauser · thank M. Hamel for faithful service · honour the country no longer theirs · regret neglecting school · Hauser spelling with the children — community's shared loss
 :::
+
+:::formula Two texts, one answer — value points
+Shared idea first · Indigo: quiet stand against unjust rule · The Rattrap: changed by kindness · Lost Spring: a child who misses school · one proof from each text · one difference · closing line on the idea
+:::
+
+:::formula Languages taken away — examples
+East Bengal 1948–52: Urdu imposed, 21 February 1952 · Korea from 1938: Japanese in school · Wales, 1800s: the Welsh Not in some schools · Alsace after 1918: only French → pride keeps a language, chauvinism pushes others out
+:::
