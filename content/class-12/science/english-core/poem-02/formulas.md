@@ -23,3 +23,11 @@ Seems dead, later proves alive · e.g. a tree in winter, a seed in soil · still
 :::formula Devices and themes — value points
 Symbolism (twelve, engines, clean clothes, the sleeping Earth) · imagery · paradox · repetition · antithesis · free verse, direct address · introspection · peace · brotherhood · environment · anti-haste
 :::
+
+:::formula What stops, what begins — value points
+Speaking → together · whaling → whales spared · endless labour → hurt hands seen · wars → clean clothes, brothers in the shade · rushing on → knowing ourselves
+:::
+
+:::formula Keeping Quiet with a second text — value points
+Journey to the End of the Earth: harm to the planet, facts vs pictures · The Enemy: enemy as human being, one act vs a dream for all · Indigo: peaceful change, act together vs stop together · A Thing of Beauty: quiet that heals, found vs made
+:::
