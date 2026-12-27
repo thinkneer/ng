@@ -254,6 +254,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-02**
+- Look for the text's own picture and take it literally: *baggage on the child* became seven named bundles, one from home and six from outside. It is the figure, the `ng-draw`, a card and the five-mark plan.
+- In a report, check *who says it*. Ours gave the author's travelling observation to one of the boys. Also check how many people are in a scene and when a name is learnt.
+- Two places that a summary blends (furnace and hut) make a good two-row table: each has its own harm.
+- Law and scheme facts: read the Act and its list on labour.gov.in through WebFetch; the 2017 list names both boys' work, which is stronger than any general line.
+- `last-lesson.py` helpers can be reused with `importlib.import_module('last-lesson')`. Labels in a plain `<figure>` print in the reader's wider serif: leave about 10 % more room than in an `ng-` block.
+
 **27 Dec 2026 · English Core about-vistas**
 - When the title names an idea and not an animal, find the fact in it that can be drawn: the opening stays the same, the reader moves closer, the view grows. That gave the page its method, *first look, closer look*, which finds the theme of all six texts.
 - Look for the title's object inside the texts themselves (curtains in two of them, Galesburg's trees roofing the streets): these joins are fresher than theme words and make good 2-mark questions.
