@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Drawings of the HVAC building (#/hvac/building): the tower cut open, its places, the AHU and the coil's fins.
+"""Drawings of the HVAC building (#/hvac/building): the tower cut open, its places, the AHU, the coil's fins and the chiller's compressor.
 Every part that can be tapped is a <g data-part="<id>"> with an invisible .hit area; the app styles its state
 (pencil, inked, next). Classes: w = colour wash, p = paper (covers what is behind), t / s = label / small label,
 cold / warm / air = water and air lines, flow = moving dashes. Run: python3 scripts/art/hvac-building.py [id …]
@@ -7,6 +7,8 @@ writes content/class-hvac/building/<id>.svg. Our own drawings, not to scale."""
 import math, os, sys
 OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'content', 'class-hvac', 'building')
 BLUE, TEAL, GREEN, PURPLE, ORANGE, BROWN, STEEL = '#2F7FC4', '#0E8A7E', '#3C8D4A', '#7B56B5', '#C2571A', '#9A6A34', '#5F7D95'
+
+OIL, OILLINE = 'fill="#B98A2E" fill-opacity=".45" stroke="#B98A2E"', 'stroke="#B98A2E" stroke-dasharray="3 3"'
 
 def n(v): return f'{v:.1f}'.rstrip('0').rstrip('.')
 def at(c, extra=''): return (f' class="{c}"' if c else '') + (f' {extra}' if extra else '')
@@ -263,7 +265,57 @@ def fcu():
     b += [person(56, 262, 2.2), D('M196 262v-26h70v26M206 236v-14h26v14', '')]
     return svg(360, 272, 'A fan coil unit above a ceiling: room air rises through the grille and filter, the fan pushes it over the chilled-water coil, and it returns through the supply diffuser; drain, valve and room thermostat', *b)
 
-ALL = {'fcu': fcu, 'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
+def compressor():
+    """A semi-hermetic twin-screw compressor cut open lengthwise; under it, one pocket of gas at three moments."""
+    COLD, MID, HOT = (47, 127, 196), (123, 86, 181), (196, 88, 58)
+    def mix(t):
+        a, b, u = (COLD, MID, t * 2) if t < .5 else (MID, HOT, t * 2 - 1)
+        return '#' + ''.join(f'{round(p + (q - p) * u):02X}' for p, q in zip(a, b))
+    def cut(pts, x0, x1): # keep the piece of a groove that lies between the two ends of the rotor
+        for lim, keep in ((x0, 1), (x1, -1)):
+            out = []
+            for (ax, ay), (bx, by) in zip(pts, pts[1:] + pts[:1]):
+                ina, inb = (ax - lim) * keep >= 0, (bx - lim) * keep >= 0
+                if ina: out.append((ax, ay))
+                if ina != inb: out.append((lim, ay + (by - ay) * (lim - ax) / (bx - ax)))
+            pts = out
+        return pts
+    def rotor(x0, x1, y0, y1, lean, pitch, land):
+        s = R(x0, y0, x1 - x0, y1 - y0, 'p') + R(x0, y0, x1 - x0, y1 - y0, 'w')
+        x = x0 - abs(lean) - pitch
+        while x < x1 + abs(lean):
+            q = cut([(x, y0), (x + pitch - land, y0), (x + pitch - land + lean, y1), (x + lean, y1)], x0, x1)
+            if len(q) > 2:
+                t = min(1, max(0, (sum(a for a, _ in q) / len(q) - x0) / (x1 - x0)))
+                s += D('M' + 'L'.join(f'{n(a)} {n(b)}' for a, b in q) + 'z', '', f'fill="{mix(t)}" fill-opacity=".55" stroke-width=".9"')
+            x += pitch
+        return s + R(x0, y0, x1 - x0, y1 - y0)
+    # casing, feet, and the ground it stands on
+    b = [D('M0 214H360'), hatch(0, 215, 360, 6, 6), D('M62 196v18M52 214h20M232 196v18M222 214h20')]
+    b += [D('M22 92q0-14 14-14H326q14 0 14 14V182q0 14-14 14H36q-14 0-14-14z', 'p'), D('M22 92q0-14 14-14H326q14 0 14 14V182q0 14-14 14H36q-14 0-14-14z', 'fat'), D('M254 78V196', 'fat')]
+    b += [D('M40 137H250', 'fat'), arrow(40, 98, 40, 118, 'cold'), arrow(122, 88, 138, 88, 'cold')]
+    b += [P('suction-end', BLUE, (16, 36, 42, 64), D('M28 60V78M52 60V78M22 60h36', ''), D('M30 82h20M30 87h20M35 78v13M40 78v13M45 78v13', 'thin'), arrow(40, 38, 40, 72, 'cold flow'), T(8, 30, 'Suction'))]
+    b += [P('compressor-motor', BROWN, (56, 80, 64, 114), R(62, 96, 52, 20, 'p', 2), R(62, 96, 52, 20, 'w', 2), R(62, 96, 52, 20, '', 2), R(62, 158, 52, 20, 'p', 2), R(62, 158, 52, 20, 'w', 2), R(62, 158, 52, 20, '', 2), ''.join(D(f'M{x} 96v20M{x} 158v20', 'thin') for x in (70, 78, 86, 94, 102, 110)), box(66, 121, 44, 32, 2), D('M66 137h44', 'thin'), T(88, 54, 'Motor', 't', 'middle'), D('M88 58V96', 'lead'))]
+    b += [P('screw-rotors', PURPLE, (146, 96, 84, 66), rotor(148, 228, 101, 131, 20, 16, 4), rotor(148, 228, 131, 161, -20, 16, 4), T(188, 54, 'Rotors', 't', 'middle'), D('M188 58V101', 'lead'))]
+    b += [P('slide-valve', TEAL, (146, 163, 104, 32), box(158, 166, 56, 12, 1), D('M214 172h16'), box(230, 165, 16, 14, 1), D('M236 165v14', 'thin'), T(190, 236, 'Slide valve', 't', 'middle'), D('M186 226V178', 'lead'))]
+    brg = lambda x, y: R(x, y, 10, 15, 'p') + R(x, y, 10, 15, 'w') + R(x, y, 10, 15) + C(x + 5, y + 7.5, 3)
+    b += [P('rotor-bearings', STEEL, (126, 98, 18, 78), brg(134, 109), brg(134, 139), T(110, 236, 'Bearings', 't', 'middle'), D('M118 226L138 154', 'lead')), brg(232, 109), brg(232, 139)]
+    b += [P('discharge-port', ORANGE, (230, 82, 30, 82), D('M228 98q12-4 26-2M228 104h26', 'warm fat'), R(251, 94, 6, 14, 'p'), arrow(238, 100, 268, 100, 'warm'), T(248, 54, 'Port', 't', 'middle'), D('M248 58V94', 'lead'))]
+    b += [P('oil-separator', GREEN, (264, 36, 78, 122), R(276, 92, 12, 60, 'w'), hatch(276, 92, 12, 60, 4), R(276, 92, 12, 60), arrow(292, 112, 316, 112, 'warm'), D('M312 78V60M336 78V60M306 60h36'), arrow(324, 104, 324, 40, 'warm'), D('M279 156q-3 5 0 6t0-6zM287 153q-3 5 0 6t0-6z', '', OIL), T(352, 30, 'Oil separator', 't', 'end'))]
+    b += [P('oil-heater', '#C0392B', (264, 160, 76, 36), D('M256 170H338V182q0 12-12 12H256z', '', OIL), D('M340 186H288q-6 0-6-3t6-3h52', 'warm fat'), T(306, 236, 'Oil, heater', 't', 'middle'), D('M306 226V188', 'lead'))]
+    b += [D('M262 190H140V178', '', OILLINE), D('M140 178v-8M196 190v-10', '', OILLINE)]
+    # one pocket of gas: the same dots, less and less room (volumes to scale: 1, 1/2, 1/4.9)
+    b += [D('M0 250H360', 'thin'), T(8, 268, 'One pocket, the same gas (bar absolute):')]
+    import random; rnd = random.Random(7)
+    for x, w, t, lab in ((8, 150, 0, '3.4 bar'), (184, 75, .5, '6.9 bar'), (286, 150 / 4.9, 1, '16.8 bar')):
+        k, rows = 24, 4; cols = k // rows
+        b += [R(x, 278, w, 30, '', 3, f'fill="{mix(t)}" fill-opacity=".3"')]
+        b += [C(x + w * (i % cols + .5) / cols + rnd.uniform(-.16, .16) * w / cols, 278 + 30 * (i // cols + .5) / rows + rnd.uniform(-1.2, 1.2), 1.5, 'dot') for i in range(k)]
+        b += [T(x, 324, lab, 's')]
+    b += [arrow(163, 293, 178, 293, ''), arrow(264, 293, 280, 293, '')]
+    return svg(360, 332, 'A screw compressor cut open: cold gas enters past a strainer, crosses the motor, is squeezed between two rotors and leaves through the discharge port into the oil separator; slide valve, bearings and oil heater. Below, one pocket of gas shrinking from 3.4 to 16.8 bar', *b)
+
+ALL = {'compressor': compressor, 'fcu': fcu, 'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
 if __name__ == '__main__':
     for k in (sys.argv[1:] or ALL):
         s = ALL[k](); open(os.path.join(OUT, k + '.svg'), 'w').write(s); print(k, len(s))
