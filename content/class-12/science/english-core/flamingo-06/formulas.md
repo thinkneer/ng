@@ -9,7 +9,7 @@ Pancake in truckloads · Clive's stables · mirrors, incandescent lights, heat �
 :::
 
 :::formula Office boy — value points
-Forty years old · joined to be star/writer/director/lyricist · paints crowd faces with a brush · a bit of a poet · talent wasted · blames Subbu · vents on the idle-looking author
+In his early forties · joined to be star/writer/director/lyricist · slaps paint on crowd players · a bit of a poet · talent wasted · blames Subbu · vents on the idle-looking author
 :::
 
 :::formula Subbu — value points
@@ -26,4 +26,12 @@ Legal adviser in Story Department · logic among dreamers · pants, tie, coat vs
 
 :::formula Spender and The God That Failed — value points
 English poet, long welcome · accent incomprehensible · mutual bafflement · name found as editor of The Encounter · years later footpath book, 50 paise · six ex-communist essayists · Spender among them · anti-communist Boss's invitation explained
+:::
+
+:::formula Labels and truths — value points
+office "boy", in his forties · idle clerk, best informed · Story Department, real No. 2 · legal adviser, "the opposite" · a circus, an anti-communist movement · a poet, an ex-communist
+:::
+
+:::formula Humour as criticism — value points
+Straight-faced praise · things turned round · exaggeration · laughing at himself · laughter first, criticism after · never cruel
 :::

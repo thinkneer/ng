@@ -19,7 +19,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Chapter's author:** Asokamitran; from *My Years with Boss*; worked at Gemini Studios, Madras.
 - **Gemini's Boss:** S. S. Vasan, head of Gemini Studios.
 - **Pancake brand:** brand name of the make-up material bought in truckloads.
-- **Make-up department location:** once Robert Clive's stables.
+- **Make-up department location:** upstairs in what were believed to be Robert Clive's stables.
 - **Make-up room look:** salon with mirrors and incandescent lights; unbearable heat.
 - **Make-up's job:** turn decent faces into crimson-hued monsters presentable under studio lights.
 - **National integration:** Bengali chief, then Maharashtrian; Dharwar Kannadiga, Andhra, Madras Indian Christian, Anglo-Burmese, local Tamils.
@@ -42,6 +42,10 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **MRA effect:** sunrise and sunset scenes copied in Tamil plays for years.
 - **English visitor:** Stephen Spender, poet, editor of The Encounter; accent nobody understood.
 - **Spender's name found:** as editor of The Encounter, in the British Council Library.
+- **Author's real standing:** the smallest job, yet the best-informed person at Gemini.
+- **Labels against truth:** boy, idle clerk, circus, poet: each label hides something else.
+- **Rambling style:** each sketch hands a person or idea to the next.
+- **Tools of his humour:** straight-faced praise, reversal, exaggeration, laughing at himself.
 - **The God That Failed:** six ex-communists' essays including Spender's; explained why he was invited.
 
 ## Key formulas
@@ -74,8 +78,8 @@ English poet visits Gemini · Boss's long speech, incomprehensible accent · pur
 ## Quick 1-mark facts (MCQ, A–R)
 
 - Pancake was a make-up brand.
-- The make-up department was in Robert Clive's stables.
-- The office boy was about forty years old.
+- The make-up department's building was believed to be Robert Clive's stables.
+- The office boy was in his early forties.
 - The author's job was cutting newspaper clippings.
 - Subbu wrote the novel Thillana Mohanambal.
 - The legal adviser was called the opposite.
@@ -88,7 +92,7 @@ English poet visits Gemini · Boss's long speech, incomprehensible accent · pur
 ## Mark-losing traps
 
 :::tip Office boy's age
-He was not a boy; a man of forty with a poet's frustration.
+He was not a boy, but a man in his early forties with a poet's frustration.
 :::
 
 :::tip Whom the office boy blamed
@@ -101,4 +105,8 @@ He did it unwittingly: nothing in her tirade was incriminating, yet hearing it e
 
 :::tip Spender's identity
 Name first (editor of The Encounter), reason years later (ex-communist in The God That Failed).
+:::
+
+:::tip The poet's label
+First "a poet", then "an editor", at last an ex-communist. Do not write that the studio knew who he was on the day.
 :::
