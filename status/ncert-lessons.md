@@ -254,6 +254,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-06**
+- When a text has no plot, look for a picture in its title or first line. Pancake hides faces, so *what does the label say, and what is underneath?* joined seven loose sketches, and it gave a figure, a card and a five-marker.
+- An exercise on transitions draws best as a chain: the links are the sketches, the fill holds the joining ideas. That is the `ng-draw`.
+- Keep "believed to be" and "said to be" in the one-line facts too: the notes had the hedge about Clive's stables, Must know had dropped it.
+- When a drawing fills in something the book leaves out (Subbu's four ways), say in the caption that it is ours.
+- A date in the text can be checked against the world outside: a "50th anniversary edition" fixes the year of a find.
+- `m_…` motifs (100 × 80) serve the six beats, the who-is-who and the main figure; draw the motif after the tin, not before.
+
 **27 Dec 2026 · English Core flamingo-05**
 - In a history text, follow one feeling, not the events. "Whose fear goes, and when?" turned a long chain of facts into six lamps: a figure, an `ng-draw`, a mnemonic and a five-marker.
 - Set the order of telling against the order of happening. Fischer opens with the last scene and closes with an early one; a two-column line drawing shows why.
