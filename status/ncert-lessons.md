@@ -254,6 +254,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-07**
+- A chapter in two halves needs one question both can answer. *What does it take, what does it give?* put the critics on one side of a microphone and Eco on the other: a figure, the `ng-draw`, a mnemonic and a five-marker.
+- For every irony check which event came first. Our card had Kipling protesting and *then* interviewing Twain; the book has it the other way round. It makes a good sequence MCQ.
+- Turn big numbers into something to count: 3,000 against 3 million is one square and a thousand; 15 million in 6 billion is one seat in a hall of 400.
+- Test a writer's scientific image by computation and say kindly that it is a picture (the universe and the fist): a side note students will repeat.
+- A linkers exercise draws as a thread from the last word of an answer to the first word of the next question.
+- `m_…` motifs with words need a `words=False` version for use below scale 0.6 (the 9 px rule).
+
 **27 Dec 2026 · English Core flamingo-06**
 - When a text has no plot, look for a picture in its title or first line. Pancake hides faces, so *what does the label say, and what is underneath?* joined seven loose sketches, and it gave a figure, a card and a five-marker.
 - An exercise on transitions draws best as a chain: the links are the sketches, the fill holds the joining ideas. That is the `ng-draw`.
