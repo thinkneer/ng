@@ -63,10 +63,10 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] english-core vistas-01
 - [x] english-core vistas-02
 - [x] english-core vistas-03
-- [ ] english-core vistas-04
-- [ ] english-core vistas-05
-- [ ] english-core vistas-06
-- [ ] english-core writing-article-report
+- [x] english-core vistas-04
+- [x] english-core vistas-05
+- [x] english-core vistas-06
+- [x] english-core writing-article-report
 - [ ] english-core writing-invitation
 - [ ] english-core writing-letter
 - [ ] english-core writing-notice
