@@ -44,13 +44,14 @@ Ids are unique across the whole building and **never renamed** (they key request
 ## Look
 Thin ink lines, one colour family per kind of thing, gold only for *where to go next*. A part starts as pencil and fills with colour once ticked on paper. No percentages, streaks or badges.
 
-## Drawn so far (27 Dec 2026: 24 parts, about 150 named)
+## Drawn so far (27 Dec 2026: 25 parts, about 160 named)
 - **The building:** air-cooled chillers on the roof, AHU room, fan coil units, BMS room, ducts and rooms, site office, plant room, archive.
 - **AHU:** air intake, dampers, filters, heat recovery, cooling coil, drain pan, fans, silencers, fire dampers, casing frame, insulation, panel skins, controls.
 - **Cooling coil → fins** (the sample of a deeper level).
 - **Air-cooled chiller → compressor** (27 Dec 2026, request d3c54db4): a twin-screw cut open, eight parts named, six layers with the hospital chiller's numbers. Pressures absolute, from the R-134a model in `chiller-path.md`; the ideal volume squeeze (2.8 / 3.7 / 4.9 / 5.8 at 25 / 35 / 46 / 52 °C air) is computed with CoolProp from 4 °C evaporating and 5 K superheat. One compressor per circuit is our assumption.
+- **Air-cooled chiller → water in and out** (27 Dec 2026, request a620feac): both pipes cut open at the evaporator, eight parts named, seven layers with the hospital chiller's numbers (13 → 6 °C, 41 L/s). Our assumptions, said on the page: a 250 L evaporator (pump stops, 1,200 kW stays on: freezing in about 5 s) and a 50 kPa data-sheet pressure drop. Pipe: DN150 schedule 40, 47 kg/m full. Mesh sizes and flow-switch trip from a Daikin Applied manual, paddle-switch straight run from a Trane one.
 
 ## Next
-Only what Niyaz requests. Natural candidates: the chiller's evaporator or condenser coils, the compressor's rotors or slide valve, the fan coil's drain tray, the control valve.
+Only what Niyaz requests. Natural candidates: the chiller's evaporator or condenser coils, the flow switch or strainer, the compressor's rotors or slide valve, the fan coil's drain tray, the control valve.
 
 The chiller on the roof also has its own path to expertise, `#/hvac/chiller`: `chiller-path.md`.

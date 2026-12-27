@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Drawings of the HVAC building (#/hvac/building): the tower cut open, its places, the AHU, the coil's fins and the chiller's compressor.
+"""Drawings of the HVAC building (#/hvac/building): the tower cut open, its places, the AHU, the coil's fins, the chiller's compressor and its water end.
 Every part that can be tapped is a <g data-part="<id>"> with an invisible .hit area; the app styles its state
 (pencil, inked, next). Classes: w = colour wash, p = paper (covers what is behind), t / s = label / small label,
 cold / warm / air = water and air lines, flow = moving dashes. Run: python3 scripts/art/hvac-building.py [id …]
@@ -315,7 +315,49 @@ def compressor():
     b += [arrow(163, 293, 178, 293, ''), arrow(264, 293, 280, 293, '')]
     return svg(360, 332, 'A screw compressor cut open: cold gas enters past a strainer, crosses the motor, is squeezed between two rotors and leaves through the discharge port into the oil separator; slide valve, bearings and oil heater. Below, one pocket of gas shrinking from 3.4 to 16.8 bar', *b)
 
-ALL = {'compressor': compressor, 'fcu': fcu, 'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
+def water_connections():
+    """The water end of an air-cooled chiller, both pipes cut open; under it, what the evaporator's water does when the pump stops."""
+    H = 24 # bore of each pipe
+    TOP, BOT = 92, 204 # centre lines: cold water out, warm water in
+    pipe = lambda y, c: R(88, y - H / 2, 268, H, 'p') + R(88, y - H / 2, 268, H, '', 0, f'fill="var(--{c})" fill-opacity=".13" stroke="none"') + D(f'M88 {y-H/2}H356M88 {y+H/2}H356', 'fat')
+    # evaporator: barrel, tubes, refrigerant round them
+    b = [D('M88 62H32q-24 0-24 34V200q0 34 24 34H88z', 'p'), D('M88 62H32q-24 0-24 34V200q0 34 24 34H88z', '', f'fill="{TEAL}" fill-opacity=".1" stroke-width="2"')]
+    b += [D(''.join(f'M88 {y}H{x}' for y, x in ((84, 40), (92, 36), (100, 32))) + ''.join(f'M88 {y}H{x}' for y, x in ((196, 32), (204, 36), (212, 40))), 'thin'), D('M80 204H40q-14 0-14-14V106q0-14 14-14H80', 'cold flow'), T(56, 146, 'Evapo-', 's', 'middle'), T(56, 159, 'rator', 's', 'middle')]
+    b += [pipe(TOP, 'cold'), pipe(BOT, 'warm'), arrow(240, TOP, 268, TOP, 'cold flow'), arrow(216, BOT, 178, BOT, 'warm flow')]
+    b += [T(187, TOP + 4, '6 °C', 't', 'middle'), T(292, BOT + 4, '13 °C', 't', 'middle'), T(228, 124, 'to the building', 's', 'middle'), T(240, 184, 'from the building', 's', 'middle')]
+    # shut-off valves (butterfly: a disc on a spindle)
+    val = lambda y: R(326, y - 17, 10, 34, 'p') + R(326, y - 17, 10, 34, 'w') + R(326, y - 17, 10, 34) + D(f'M325 {y+9}L337 {y-9}', 'fat')
+    b += [P('water-valves', STEEL, (314, 74, 34, 150), val(TOP), val(BOT), D(f'M331 {TOP+17}v10M322 {TOP+27}h18M331 {BOT+17}v10M322 {BOT+27}h18'), T(331, 150, 'Valves', 't', 'middle'), D('M331 138V122M331 154V185', 'lead'))]
+    # grooved couplings: two pipe ends with a gap, held by a ring
+    cup = lambda y: R(144, y - 18, 18, 36, 'p') + R(144, y - 18, 18, 36, 'w') + R(144, y - 18, 18, 36, '', 2) + D(f'M153 {y-11}v22', 'dash') + D(f'M148 {y-18}v-4h10v4M148 {y+18}v4h10v-4')
+    b += [P('grooved-coupling', BROWN, (136, 68, 34, 162), cup(TOP), cup(BOT), T(153, 150, 'Couplings', 't', 'middle'), D('M153 138V116M153 154V180', 'lead'))]
+    # temperature sensors in the two nozzles
+    sen = lambda y, s: D(f'M118 {y-s*30}V{y+s*3}', '', 'stroke-width="3.4"') + R(112, y - s * 38 - 5, 12, 10, 'p', 2) + R(112, y - s * 38 - 5, 12, 10, 'w', 2) + R(112, y - s * 38 - 5, 12, 10, '', 2)
+    b += [P('water-temp-sensors', '#C0392B', (104, 26, 28, 84), R(104, 192, 28, 76, 'hit', 6), sen(TOP, 1), sen(BOT, -1), T(118, 38, 'Sensors', 't', 'middle'), D('M118 43v6', 'lead'))]
+    # flow switch: a paddle hanging in the stream
+    b += [P('water-flow-switch', PURPLE, (192, 26, 58, 82), box(204, 50, 28, 20, 3), D('M210 57h9l5-4M224 60h3', 'thin'), D('M218 70V84'), D('M218 84q1 8 7 14', 'fat'), T(218, 38, 'Flow switch', 't', 'middle'))]
+    # insulation, cut back so the pipe shows
+    ins = R(276, 66, 36, 14, 'p') + R(276, 66, 36, 14, 'w') + hatch(276, 66, 36, 14, 4) + R(276, 66, 36, 14) + R(276, 104, 36, 14, 'p') + R(276, 104, 36, 14, 'w') + hatch(276, 104, 36, 14, 4) + R(276, 104, 36, 14)
+    # strainer: a Y leg with a mesh basket, before the evaporator
+    leg = D('M226 216H262L238 252 212 236z', 'p') + D('M226 216H262L238 252 212 236z', 'w') + D('M226 216L212 236L238 252L262 216') + D('M208 232L242 256', 'fat')
+    mesh = D('M262 193L232 240M254 192L222 234M262 193L254 192', '') + ''.join(D(f'M{n(262-k*4.3)} {n(193+k*6.7)}l-8.600 -.9', 'thin') for k in range(1, 7))
+    dirt = ''.join(C(x, y, 1.5, 'dot') for x, y in ((231, 232), (236, 229), (229, 226), (235, 222), (240, 222)))
+    b += [P('water-strainer', GREEN, (196, 190, 76, 84), leg, mesh, dirt, T(268, 262, 'Strainer', 't'), D('M264 258L246 246', 'lead'))]
+    b += [P('nozzle-insulation', ORANGE, (264, 26, 48, 94), ins, T(298, 38, 'Insulation', 't', 'middle'), D('M296 43V66', 'lead'))]
+    # pressure taps and one gauge reading the difference
+    b += [P('pressure-taps', BLUE, (88, 108, 48, 80), D(f'M100 {TOP+12}V136M100 160V{BOT-12}'), R(97, 118, 6, 6, 'p'), R(97, 118, 6, 6), R(97, 174, 6, 6, 'p'), R(97, 174, 6, 6), C(100, 148, 12, 'p'), C(100, 148, 12, 'w'), C(100, 148, 12), D('M100 148l6-6M92 152l1-1M92 143l1 1M100 138v1.500', ''), T(116, 172, 'Δp', 't'))]
+    # vent at the top of the barrel, drain at the bottom
+    b += [P('water-vent-drain', STEEL, (30, 14, 50, 50), R(30, 230, 50, 44, 'hit', 6), D('M66 62V48M60 40l12 8M72 40l-12 8M60 40v8M72 40v8M66 40V34'), C(60, 30, 1.6), C(68, 26, 2.2), D('M66 234v10M60 244l12 8M72 244l-12 8M60 244v8M72 244v8M66 252v6'), D('M66 260q-3 5 0 7t0-7z', 'drop'), T(28, 30, 'Vent', 't', 'middle'), T(28, 258, 'Drain', 't', 'middle'))]
+    # the pump stops and the cooling does not
+    b += [D('M0 284H360', 'thin'), T(8, 303, 'The pump stops, the compressor does not:')]
+    rate = 1200 / (250 * 4.19)
+    for k in range(6):
+        t, x = 6 - rate * k, 8 + k * 50
+        b += [R(x, 312, 44, 30, '', 3, f'fill="{BLUE}" fill-opacity="{.12+.1*k:.2f}"'), T(x + 22, 331, f'{t:.1f}°' if k else '6°', 't', 'middle'), T(x + 22, 356, f'{k} s', 's', 'middle')]
+    b += [R(308, 312, 44, 30, '', 3, f'fill="{BLUE}" fill-opacity=".1"'), D(''.join(f'M330 327l{n(11*math.cos(a))} {n(11*math.sin(a))}M{n(330+7*math.cos(a))} {n(327+7*math.sin(a))}l{n(4*math.cos(a+.8))} {n(4*math.sin(a+.8))}M{n(330+7*math.cos(a))} {n(327+7*math.sin(a))}l{n(4*math.cos(a-.8))} {n(4*math.sin(a-.8))}' for a in [j * math.pi / 3 + math.pi / 6 for j in range(6)]), 'cold'), T(330, 356, 'ice', 's', 'middle')]
+    return svg(360, 364, 'The water end of a chiller cut open: warm water returns through a valve, a strainer and a coupling into the evaporator, and cold water leaves past a sensor, a coupling, a flow switch and insulated pipe; gauge taps, vent and drain. Below, the water in the evaporator falls from 6 °C to freezing in about five seconds when the pump stops and the cooling does not', *b)
+
+ALL = {'water-connections': water_connections, 'compressor': compressor, 'fcu': fcu, 'ahu-controls': ahu_controls, 'building': building, 'roof': roof, 'plant-room': plant_room, 'ahu': ahu, 'air-side': air_side, 'bms': bms, 'site-office': site_office, 'archive': archive, 'fins': fins}
 if __name__ == '__main__':
     for k in (sys.argv[1:] or ALL):
         s = ALL[k](); open(os.path.join(OUT, k + '.svg'), 'w').write(s); print(k, len(s))
