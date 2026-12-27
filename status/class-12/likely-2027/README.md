@@ -59,10 +59,10 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] english-core poem-02
 - [x] english-core poem-03
 - [x] english-core poem-04
-- [ ] english-core poem-05
-- [ ] english-core vistas-01
-- [ ] english-core vistas-02
-- [ ] english-core vistas-03
+- [x] english-core poem-05
+- [x] english-core vistas-01
+- [x] english-core vistas-02
+- [x] english-core vistas-03
 - [ ] english-core vistas-04
 - [ ] english-core vistas-05
 - [ ] english-core vistas-06
