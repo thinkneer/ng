@@ -251,73 +251,24 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Check old notes against the current book**, not only new ones: 2,4-DNP, 300 atm and TiX₄ were all left from older editions. Where the book's number is odd, quote it for the exam and give the measured one in a side note.
 - **Over 3 600 words:** move comparisons into `ng-compare` / `ng-fill` and long working into Sheets before cutting explanation.
 
+### English Core book-name pages and Flamingo 01–07, detailed pass (condensed 27 Dec 2026)
+- **One question carries a text**, best when it takes the text's own image or title literally: what is this child carrying; who is in the trap now; whose fear goes, and when; what does the label hide; what does an interview take and give. It becomes the main figure, the `ng-draw`, a mnemonic, a card and a five-mark plan. Say that the question, the grouping or the count is ours.
+- **Shapes that work:** a house cut open with every sign in its place; one line of feeling over time (two lines crossing = the turning point); one object counted through the story, one word for each time; two columns round one thing; a chain for transitions or linkers; order of telling beside order of happening.
+- **Check against the book again, even after an earlier check:** who says it, who knows what and when, which event came first, how many times an action really happens, what is only *believed* or *said*. Then search every file for cousins of the slip: Must know, cards and old answers keep it longest.
+- **Every text gets:** one 6 × 1 extract, one five-marker joining two texts, a *partners* fill (shared idea, difference), a short section for the book's *Talking about the text* and *Things to do*, a *You need from earlier* box.
+- **Turn numbers into something to see** (one square = 3,000 copies; one seat in 400), and test a writer's scientific image by computation in a side note. A checked study from psychology or a law read at its source (labour.gov.in through WebFetch) can stand beside a claim. Tell the uncomfortable half too.
+- **Book-name pages:** find the one true fact in the title that can be drawn, sort the texts by it, give the groups a count.
+- **Drawing:** `scripts/art/*.py` helpers import with `importlib.import_module('last-lesson')` (needs `pip install shapely`); 100 × 80 motifs serve beats, who-is-who and the main figure; motifs with words need a wordless version below scale 0.9 (9 px rule); a plain `<figure>` prints in a wider serif, leave 10 % more room; dark panels use fixed `#33312c`.
+- oEmbed answers plain curl; Wikimedia's image host answers 429 for some minutes, retry in the background.
+
 ## Run notes (newest first)
-_Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
+_Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
-**27 Dec 2026 · English Core flamingo-07**
-- A chapter in two halves needs one question both can answer. *What does it take, what does it give?* put the critics on one side of a microphone and Eco on the other: a figure, the `ng-draw`, a mnemonic and a five-marker.
-- For every irony check which event came first. Our card had Kipling protesting and *then* interviewing Twain; the book has it the other way round. It makes a good sequence MCQ.
-- Turn big numbers into something to count: 3,000 against 3 million is one square and a thousand; 15 million in 6 billion is one seat in a hall of 400.
-- Test a writer's scientific image by computation and say kindly that it is a picture (the universe and the fist): a side note students will repeat.
-- A linkers exercise draws as a thread from the last word of an answer to the first word of the next question.
-- `m_…` motifs with words need a `words=False` version for use below scale 0.6 (the 9 px rule).
-
-**27 Dec 2026 · English Core flamingo-06**
-- When a text has no plot, look for a picture in its title or first line. Pancake hides faces, so *what does the label say, and what is underneath?* joined seven loose sketches, and it gave a figure, a card and a five-marker.
-- An exercise on transitions draws best as a chain: the links are the sketches, the fill holds the joining ideas. That is the `ng-draw`.
-- Keep "believed to be" and "said to be" in the one-line facts too: the notes had the hedge about Clive's stables, Must know had dropped it.
-- When a drawing fills in something the book leaves out (Subbu's four ways), say in the caption that it is ours.
-- A date in the text can be checked against the world outside: a "50th anniversary edition" fixes the year of a find.
-- `m_…` motifs (100 × 80) serve the six beats, the who-is-who and the main figure; draw the motif after the tin, not before.
-
-**27 Dec 2026 · English Core flamingo-05**
-- In a history text, follow one feeling, not the events. "Whose fear goes, and when?" turned a long chain of facts into six lamps: a figure, an `ng-draw`, a mnemonic and a five-marker.
-- Set the order of telling against the order of happening. Fischer opens with the last scene and closes with an early one; a two-column line drawing shows why.
-- Check who did what *before* a commission or trial: ours gave Gandhi's own depositions to the official inquiry.
-- Before drawing a famous detail, read the sentence again: "the sari I am wearing is the only one" cannot be a sari on a washing line.
-- *Things to do* (facts, argument, settlement) works as a three-row fill with the text beside a modern case; say where the modern case went differently.
-- Pins in an inset box hide its numbers: put the pin in the empty corner of the box.
-
-**27 Dec 2026 · English Core flamingo-04**
-- Track what each character *knows, and when*. Ours had Edla offering kindness to "a stranger"; in the book she calls him Captain until breakfast. That correction gave the best new question: he thanks her for the one day when everybody already knew he was no captain.
-- When a story has one object in its title, count its appearances and give each a one-word meaning (joke, prison, dread, warning, thank-you). It is the main figure, the `ng-draw`, the mnemonic and a five-marker.
-- Look for one action done twice by two people (the hat torn off, the hat lifted): it compares them better than adjectives.
-- A checked experiment from psychology can stand beside a story's claim in one side note (1975: told *you are tidy* against *you should be tidy*).
-- Numbers on small drawn notes fail the 9 px rule in shrunk motifs: draw strokes below scale 0.9.
-
-**27 Dec 2026 · English Core flamingo-03**
-- Count the actions in a famous scene yourself. Every guide (and our notes, cards and answers) said Douglas makes "three attempts"; the book has three sinkings and only two jumps. The right count became the section title, the main figure and the mnemonic.
-- A scene of movement draws best as one path in section (depth against the story); an emotion draws best as one line over a lifetime. Together they plan every five-marker on the text.
-- After fixing one slip, search for its cousins: "he avoided" was also wrong, because he went in and the fear spoiled it.
-- *Things to do* and *Writing* tasks fit in one short section that gives a plan, not a sample essay.
-- An invented observer's paragraph (60 words) shows the first-person / third-person point better than any table.
-- `lost-spring.py` and `last-lesson.py` helpers import cleanly; YouTube's oEmbed now answers plain curl.
-
-**27 Dec 2026 · English Core flamingo-02**
-- Look for the text's own picture and take it literally: *baggage on the child* became seven named bundles, one from home and six from outside. It is the figure, the `ng-draw`, a card and the five-mark plan.
-- In a report, check *who says it*. Ours gave the author's travelling observation to one of the boys. Also check how many people are in a scene and when a name is learnt.
-- Two places that a summary blends (furnace and hut) make a good two-row table: each has its own harm.
-- Law and scheme facts: read the Act and its list on labour.gov.in through WebFetch; the 2017 list names both boys' work, which is stronger than any general line.
-- `last-lesson.py` helpers can be reused with `importlib.import_module('last-lesson')`. Labels in a plain `<figure>` print in the reader's wider serif: leave about 10 % more room than in an `ng-` block.
-
-**27 Dec 2026 · English Core about-vistas**
-- When the title names an idea and not an animal, find the fact in it that can be drawn: the opening stays the same, the reader moves closer, the view grows. That gave the page its method, *first look, closer look*, which finds the theme of all six texts.
-- Look for the title's object inside the texts themselves (curtains in two of them, Galesburg's trees roofing the streets): these joins are fresher than theme words and make good 2-mark questions.
-- Best two-text pairs in Vistas: the Maharaja and the General (power that cannot see), Charley and Derry (away from the world or into it).
-- One scene function in a 120 × 90 box serves both a card and a small window in the group figure; pins sit on the sill, clear of the drawing.
-- Wikimedia pictures: a plain client name works for the page text; the image host answers 429 for a few minutes, so retry sizes 1280, 960 and 500 in the background and keep writing.
-
-**27 Dec 2026 · English Core about-flamingo**
-- A book-name page works when one true fact carries it (a flamingo is grey until its food colours it). Then sort the texts by the object's own features and give the groups a count (4 + 3 + 2 + 4 = 13): the page becomes a revision map, not a preface.
-- Say that the sorting is ours and that a text may fit two groups; ask the student to argue it.
-- The useful questions are 5-mark answers that join two texts (Franz and the peddler, Douglas and Gandhi), not questions about the title.
-- Check the word's origin in two dictionaries: they disagree here (flame or Fleming), and one side note says so. The prelims file (`lefl1ps`) gives the book's own aims and the kinds of prose.
-- `scripts/art/flamingo-about.py` shows a clean way to draw an animal: join smooth shapes with shapely, tint, outline, a few brush feathers. Needs `pip install shapely`.
-
-**27 Dec 2026 · English Core flamingo-01**
-- A one-room story fits in one drawing: cut the building open and put each sign of the day in its place (outside, roof, upstairs, benches, board). It serves as figure, `ng-draw`, card and answer plan.
-- A change of heart draws as two lines that cross at the turning point; the crossing is the topic sentence of the 5-mark answer.
-- Test each step of the old plot strip against the book: ours said Franz "dawdles" (he hurries), left out the history lesson and called *Vive La France!* two words.
-- The book's *Talking about the text* and *Things to do* need real content (languages imposed elsewhere, linguistic rights, ten word origins). Check dates by search, and tell the uncomfortable half too: after 1918 France did the same to German.
-- English extracts now come as 6 × 1 and the 5-mark *Flamingo* question joins two texts: add one of each to every text, and a *partners* table.
-- A blackboard needs a fixed dark fill (`#33312c`), not `currentColor`, or gold and white words vanish in dark mode.
+**27 Dec 2026 · English Core flamingo-08**
+- Take an idiom in a title literally before calling it ironic. *Going Places*: list where her feet go and, above each, where her mind goes. Two rows of five gave the irony, the `ng-draw` and the plan of the five-marker.
+- In unmarked dialogue, count the turns to find the speaker. The line *though he'd like to* had been given to Geoff about the father in our notes; the turns make it the father, about Geoff, and it answers the book's own question.
+- When a character tells one story to several people, count the details each listener gets. The numbers (6, 1, 10, 2, 11) show trust and fear better than adjectives.
+- Follow the pronouns: she, I, you, she is a camera moving in and out, and it draws as four small pictures.
+- "Benefits and disadvantages" questions need a test at the end (*has the dream a next step?*), and a study read in the original paper gives the side note its weight.
+- Pins: put them in the empty upper corner of a motif, not beside its label; at phone size a pin at label height hides the first letter.
+- Build scripts end up in `/tmp`: run repo checks after `cd /home/user/ng` in the same line, joined so that a failed build stops them.
