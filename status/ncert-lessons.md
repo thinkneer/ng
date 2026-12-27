@@ -254,6 +254,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Chemistry ch-10 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**27 Dec 2026 · English Core flamingo-04**
+- Track what each character *knows, and when*. Ours had Edla offering kindness to "a stranger"; in the book she calls him Captain until breakfast. That correction gave the best new question: he thanks her for the one day when everybody already knew he was no captain.
+- When a story has one object in its title, count its appearances and give each a one-word meaning (joke, prison, dread, warning, thank-you). It is the main figure, the `ng-draw`, the mnemonic and a five-marker.
+- Look for one action done twice by two people (the hat torn off, the hat lifted): it compares them better than adjectives.
+- A checked experiment from psychology can stand beside a story's claim in one side note (1975: told *you are tidy* against *you should be tidy*).
+- Numbers on small drawn notes fail the 9 px rule in shrunk motifs: draw strokes below scale 0.9.
+
 **27 Dec 2026 · English Core flamingo-03**
 - Count the actions in a famous scene yourself. Every guide (and our notes, cards and answers) said Douglas makes "three attempts"; the book has three sinkings and only two jumps. The right count became the section title, the main figure and the mnemonic.
 - A scene of movement draws best as one path in section (depth against the story); an emotion draws best as one line over a lifetime. Together they plan every five-marker on the text.

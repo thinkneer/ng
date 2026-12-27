@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core flamingo-04 · 2026-12-27 09:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -309,7 +308,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core flamingo-01 · 27 Dec 2026
 - [x] english-core flamingo-02 · 27 Dec 2026
 - [x] english-core flamingo-03 · 27 Dec 2026
-- [ ] english-core flamingo-04
+- [x] english-core flamingo-04 · 27 Dec 2026
 - [ ] english-core flamingo-05
 - [ ] english-core flamingo-06
 - [ ] english-core flamingo-07
@@ -533,3 +532,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-27 03:29 UTC · Class 12 · english-core flamingo-01 The Last Lesson (detailed pass) · 12 → 15 sections (the story in one house, when a language is taken away, pairing it with a second text), a quick check in every section, 10 own drawings (`scripts/art/last-lesson.py`), first `ng-draw`, 26 → 32 questions (a 6-part extract and a two-text five-marker, the shapes of the 2026–27 sample paper), deck 9 → 11 with eight faces redrawn, 1 video, 4 new dictionary words, 2 timeline events (1918, 1952) · recipe and layout map were already there · next: english-core flamingo-02
 - 2026-12-27 05:50 UTC · Class 12 · english-core flamingo-02 Lost Spring (detailed pass) · 11 → 14 sections (the baggage on the child as seven bundles, a way out with the law today, pairing with a second text), 13 own drawings (`scripts/art/lost-spring.py`), first `ng-draw`, 27 → 34 questions, deck 9 → 13, 3 new dictionary words (apathy, desolation, primeval), 2 timeline events (2005, 2009) · no video (none from a channel we could vouch for) · recipe and layout map were already there · next: english-core flamingo-03
 - 2026-12-27 07:29 UTC · Class 12 · english-core flamingo-03 Deep Water (detailed pass) · 8 → 12 sections (three times down, two jumps; the size of the fear in one line; your own story; pairing), a slip fixed everywhere (two jumps, not three attempts), 13 own drawings (`scripts/art/deep-water.py`), first `ng-draw`, 25 → 32 questions, deck 9 → 13, 1 video (TED-Ed), 3 new dictionary words, 2 timeline events (1933, 1958) · X: not searched · recipe and layout map were already there · next: english-core flamingo-04
+- 2026-12-27 10:00 UTC · Class 12 · english-core flamingo-04 The Rattrap (detailed pass) · 9 → 13 sections (one rattrap, five times; why one kindness failed and another worked; surprises, humour and loneliness; pairing), slips fixed (Edla calls him Captain at the forge; the truth comes only at breakfast), 13 own drawings (`scripts/art/rattrap.py`), first `ng-draw`, 27 → 34 questions, deck 9 → 13, 1 video (Österbybruk forge), 3 new dictionary entries, 2 timeline events (1910, 1975) · X: not searched · recipe and layout map were already there · next: english-core flamingo-05
