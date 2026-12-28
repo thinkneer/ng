@@ -1,6 +1,6 @@
 # Notice — the 4-mark format you can get fully right
 
-A notice is the easiest 4 marks in the English paper, because the examiner is checking a *format* and a *checklist*, not your imagination. In the 2026–27 pattern Section B gives you a choice: write **a notice or an invitation** (4 marks). Most students pick the notice. Learn the box once, practise it five times, and these marks are yours before the exam even starts.
+A notice is the easiest 4 marks in the English paper, because the examiner is checking a *format* and a *checklist*, not your imagination. In the 2026–27 pattern Section B gives you **two notices to choose from** (4 marks); the invitation or reply is a separate question, and you answer both. Learn the box once, practise it five times, and these marks are yours before the exam even starts.
 
 ## What a notice is and who reads it
 

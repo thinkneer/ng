@@ -21,5 +21,5 @@ Advertisement reference (paper, date) · post · qualification · experience · 
 :::
 
 :::formula Bio-data — rows
-Name · Date of birth · Address · Phone / email · Educational qualifications (exam, board, year, marks %) · Experience · Skills · Languages known · References (optional)
+Name · Date of birth · Address · Phone / email · Educational qualifications (exam, board, year, marks %) · Experience · Skills · Languages known · References
 :::

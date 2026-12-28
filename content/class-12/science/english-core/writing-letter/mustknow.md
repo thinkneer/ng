@@ -20,8 +20,8 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 - **Word limit:** 120–150 words for the body.
 - **Editor-letter opening:** "Through the columns of your esteemed newspaper I wish to draw attention to…"
 - **Complaint essentials:** item, date of purchase, bill/order number, defect, inconvenience, remedy with time frame.
-- **Job application parts:** short covering letter plus a separate bio-data block.
-- **Bio-data rows:** name, date of birth, address, contact, qualifications table, experience, skills, languages.
+- **Job application parts:** covering letter of 120–150 words plus a separate bio-data block.
+- **Bio-data rows:** name, date of birth, address, contact, qualifications, experience, skills, languages, references.
 - **Marks split for the letter:** format 1, content 2, organisation 1, accuracy 1.
 
 ## Key formulas
@@ -97,7 +97,7 @@ Threats and demands cost the expression marks; request a specific remedy within 
 :::
 
 :::tip Bio-data inside the letter
-Keep the covering letter short and put the bio-data as a separate block after "Encl.".
+Keep the covering letter to the point (about 120 words) and put the bio-data as a separate block after "Encl.".
 :::
 
 :::tip Word count

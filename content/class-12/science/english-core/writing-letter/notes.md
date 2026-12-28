@@ -12,7 +12,7 @@ Write these in order, each on its own line or block, all aligned to the left:
 4. **Subject** — one line, specific, in sentence case or bold (*Subject: Poor condition of roads in Sector 12*).
 5. **Salutation** — *Sir / Madam,* or *Dear Sir / Madam,* (for the editor simply *Sir,*).
 6. **Body** — three paragraphs (see below).
-7. **Complimentary close** — *Yours sincerely,* (when you have addressed by designation, *Yours faithfully,* is also accepted; be consistent).
+7. **Complimentary close** — *Yours sincerely,* (*Yours faithfully,* is also accepted; for the editor, the 2026–27 marking scheme prints *Yours truly,*).
 8. **Name**, and below it anything the question gives you (designation, class, address line if a "concerned citizen").
 
 :::skeleton Formal letter shell — annotated model
@@ -119,9 +119,9 @@ Paragraph 2 must have the **transaction details**: what, when (date), where, ord
 
 Two parts: a **covering letter** (short) and a **bio-data / résumé** (tabular, below the letter or as an enclosure). The question gives the advertisement details and the post.
 
-The covering letter: Paragraph 1 — refer to the advertisement (newspaper, date) and name the post. Paragraph 2 — your suitability in two or three sentences (qualification, experience, key strengths that match the job). Paragraph 3 — mention the enclosed bio-data, express willingness for an interview, close politely. Keep the letter body around **80–100 words** so the whole answer stays near the limit.
+The covering letter: Paragraph 1 — refer to the advertisement (newspaper, date) and name the post. Paragraph 2 — your suitability in two or three sentences (qualification, experience, key strengths that match the job). Paragraph 3 — mention the enclosed bio-data, express willingness for an interview, close politely. The 2026–27 sample paper asks for a **letter of 120–150 words along with a detailed bio-data**, so aim for about 120 words in the letter and keep the bio-data rows short.
 
-The bio-data: a neat block under a heading **BIO-DATA**, with these rows in order — **Name · Father's/Mother's name (optional) · Date of birth · Address · Contact (phone/email) · Educational qualifications (table: exam, board/university, year, marks) · Experience · Skills/strengths · Languages known · References (optional)**. Use invented but plausible details; never real personal data.
+The bio-data: a neat block under a heading **BIO-DATA**, with these rows in order — **Name · Father's/Mother's name (optional) · Date of birth · Address · Contact (phone/email) · Educational qualifications (table: exam, board/university, year, marks) · Experience · Skills/strengths · Languages known · References** (one or two; the sample paper's marking scheme lists them). Use invented but plausible details; never real personal data.
 
 :::tip Do not put the bio-data inside the letter
 Write the letter fully, close it, then write "Encl.: Bio-data" and give the bio-data block below. Mixing qualifications into every paragraph of the letter makes both parts weak.

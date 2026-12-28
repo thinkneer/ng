@@ -17,7 +17,8 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 - **Formula of invitation:** "request(s) the pleasure of your company" or "cordially invite(s) you".
 - **Card details:** host, occasion, day and date, time, venue, chief guest, RSVP.
 - **RSVP on a card:** reply requested; name and contact at the bottom left of a card.
-- **Formal reply:** third person, boxed; thanks, occasion, accept or regret, reason, good wishes.
+- **Formal reply (2027 shape):** first-person formal letter; thanks, occasion, decision, reason, good wishes.
+- **Older formal reply:** boxed, third person, no salutation, no signature.
 - **Informal reply:** first person letter; thanks, clear yes/no, brief reason, warm close.
 - **Regret formula:** "regret(s) their inability to attend owing to…".
 - **Acceptance formula:** "will be happy to attend" / "accept with pleasure".
@@ -34,7 +35,8 @@ Sender's address → date → *Dear …,* → body (occasion, date, time, venue,
 :::
 
 :::formula Formal reply (accept / regret)
-*Mr and Mrs X thank … for the kind invitation to [occasion] on [date]* → *and will be happy to attend* **or** *regret their inability to attend owing to [reason]* → good wishes. Third person, boxed.
+*Mr and Mrs X thank … for the kind invitation to [occasion] on [date]* → *and will be happy to attend* **or** *regret their inability to attend owing to [reason]* → good wishes. Third person, boxed.<br>
+As a letter (this year's sample scheme): *Thank you for inviting me to … I accept with pleasure* **or** *I regret that I shall not be able to attend, as …* First person, full letter shell.
 :::
 
 ## Answer skeletons
@@ -60,7 +62,7 @@ Sender's address → date → *Dear …,* → body (occasion, date, time, venue,
 - A formal card has no salutation and no signature.
 - RSVP stands for a request to reply; it goes bottom left.
 - An informal invitation is a short letter in the first person.
-- A formal reply is also in the third person and boxed.
+- A formal reply keeps one person throughout: letter in first, or boxed in third.
 - A regret reply gives a brief reason and good wishes.
 
 ## Mark-losing traps
