@@ -331,7 +331,7 @@
    "title": "Signs of the cofactors",
    "trick": "A **chessboard** of signs, starting with **+** in the corner",
    "meaning": [
-    "$\\begin{matrix}+&-&+\\\\-&+&-\\\\+&-&+\\end{matrix}$ — the sign of position $(i,j)$ is $(-1)^{i+j}$.",
+    "$\\begin{matrix}+&-&+\\\\-&+&-\\\\+&-&+\\end{matrix}$: the sign of position $(i,j)$ is $(-1)^{i+j}$.",
     "Cofactor $A_{ij}=(-1)^{i+j}M_{ij}$, where the minor $M_{ij}$ is the determinant left after deleting row $i$ and column $j$."
    ],
    "prompt": "What is the sign attached to the minor at position (2, 3)?"

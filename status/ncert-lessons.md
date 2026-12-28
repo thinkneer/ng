@@ -273,42 +273,23 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Drawing:** `aunt-jennifer.py` has a good tiger and a hand, `tiger-king.py` a tiger's face, a crown and a wooden toy, `third-level.py` hats, station and envelopes. Things that must stay dark need `SLATE`, never `currentColor`. Raw `<figcaption>` needs `<em>`. Leave 10 % on the right of a plain `<figure>`. Pins go in a motif's empty upper corner.
 - **Rerun safely:** keep the first notes in `/tmp` and rebuild from them with one script; a second run then changes nothing twice.
 
-## Run notes (newest first)
-_Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
+### English Core Vistas 03–06 and Class 12 Maths ch-01 to ch-03, detailed pass (condensed 29 Dec 2026)
+- **Maths: one question the student can always ask** carries a chapter: *what do they share? how many arrows land here?* (relations, functions), *is the angle at home?* (inverse trig), *who is in the rows, what is in the columns?* (matrices). Every trap is then the same question missed.
+- **Maths: check against the book first.** Several of our worked examples used the book's exact numbers: change ours, keep that idea in the bank. Check counts by listing everything, and show the smallest true counter-example for each law that fails.
+- **Maths: the same numbers** in the text, a drawing, a card and a question; a new story for each idea costs the student more than it gives.
+- **Maths on a phone:** one relation per line in a formula box (spaces vanish, so use `<br>`); a formula that ends a sentence drops to its own line and strands the full stop, so end in words; `aligned` for sums of four products; a list of pairs over ~40 characters goes in two `$…$`.
+- **Pins:** never on a loop, a short arrow or a gold line; use the empty middle or beyond the end. In motif drawings `uf` overrides the fill, so a cream or gold shape must not carry it.
+- **Recipe anchors** are the start of a printed line pdf.js reads whole; when *Example N* melts into an equation, use the first words of its solution.
+- **Queue ticks** can belong to another class: look for the pass in the subject's status file before skipping a line.
+- **Stories and plays:** list the objects; draw *says / does* columns and a *who knows what* grid; count a small word per speaker by script; ask who hears a line and "who really did that?"; reread the first scene after the ending.
+- **Essays and memoirs:** look for a title with two readings, or one thing that happens in opposite ways; search the texts by script for shared words; test the writer's numbers and draw one at true scale; say what happened since it was written.
+- For *do you agree?* give yes, not quite, and both. Cut the old retelling before adding sections. Read every Must-know box, not only the lines: slips fixed in the notes survive there. Look up first-aid advice each time.
 
-- **28 Dec, Class 12 Maths ch-03:** name the rows and columns of every matrix in words (hostels × food, food × markets). Order, the product rule and what AB means then come out of the labels, not a rule.
-- When a drawing carries numbers, reuse the same ones in the text, a card and a question; a new story for each idea costs the student more than it gives.
-- For each law that fails, show the smallest true pair of matrices, found and checked by script.
-- `aligned` for any sum of four products, on the Sheets page too: content-check does not open Sheets, so look at it yourself.
-- A recipe anchor must be the start of a printed line that pdf.js reads whole; when *Example 18* melts into an equation, use the first words of its solution.
-- **28 Dec, Class 12 Maths ch-02:** a rule that students cancel blindly (sin⁻¹(sin θ) = θ) becomes one question they can always ask: *is the angle at home?* Every trap in the chapter is the same missed question.
-- Draw both branches on a unit circle: the negative-argument rules can then be seen (reflect down, or reflect across) instead of learnt as six lines.
-- On a phone a formula that ends a sentence drops to its own line and leaves the full stop or colon alone. End the sentence in words, or give each relation its own line with `<br>`.
-- Spaces between relations in a formula box vanish; three relations in a row read as one. One relation per line.
-- **28 Dec, Class 12 Maths ch-01 (first Maths detailed pass):** ask one question of every relation (*what do they share?*) and one of every function (*how many arrows land here?*). Long proofs on pairs become short once each pair's letters stand on their own side.
-- Compare our worked examples with the book's exercises first: three of ours used the book's exact numbers. Change ours and keep the book's versions in the bank.
-- Check counting claims by listing everything (512 relations on three elements take a second); it also gives true small examples for each mix of properties.
-- A list of pairs in one `$…$` over about 40 characters is too wide for a phone: split it into two.
-- Pins: a loop, a short arrow and a gold line are all hidden by a pin placed on them; put it in the empty middle or beyond the end.
-- A tick in the queue can belong to another class: before skipping a ticked line, look for the pass in the subject's status file.
-- **28 Dec, Class 12 English vistas-06 (two memoirs):** for a chapter of two texts, look for one thing that happens in opposite ways (hands that seize, hands that stay off); it joins them better than a list of themes.
-- Search both texts by script for shared words. *Stripped* and *indignities* stand in both halves, and no note had seen it.
-- When the whole work is free on our own site, read the sections before and after the extract: they explained three images (apples, puppet, lost spirit).
-- For the book's *do you agree?* questions, give yes, not quite, and both; the child's laugh was the proof against a plain yes.
-- After a safety refusal of a command with a delete in it, write screenshots to a fresh folder instead of clearing the old one.
-- **28 Dec, Class 12 English vistas-05 (play):** list the objects first. Here nearly every one shuts or opens, and that gave the question, the main figure and the five-marker.
-- Compare a character's later speeches with what was said *to* them earlier: borrowed phrases are the best proof of change, and no old note had them.
-- Read Scene One again after the ending: the warning about the fall was there, and our notes had missed it.
-- Count a small word per speaker by script (*I want*: 3 in 97 speeches, then 6 in 7); the change can then be drawn.
-- Ask who hears a line. One said to the bees alone makes the last line dramatic irony.
-- Look up first-aid times: the health service now says about an hour of water for acid, not the usual 20 minutes.
-- **28 Dec, Class 12 English vistas-04 (story):** when a character says one thing and does another, put the two in columns: the plot, the character sketch and the five-marker all come out of one drawing.
-- Draw a *who knows what* grid for a story with secrets. It shows at once where notes and extract answers have given a character knowledge they lack.
-- Ask of each big claim "who really did that?": the old notes had Sadao saving the man from a plan he had agreed to.
-- Tighten the old retelling before adding sections: the first draft came to 4,517 words and needed three rounds of cuts to get under 3,600.
-- The book's own *remember this other story* line gives the best partner for pairing; read that text too.
-- **28 Dec, Class 12 English vistas-03 (essay):** a title that can be read two ways (a place, a time) gave the question for the whole text; the thing the essay talks about (an ice core) became the drawing of its own structure.
-- Test a writer's scientific numbers by computation, and draw one at true scale: one metre of ice over 180 of water needs no explaining.
-- Say what happened after the text was written (longer ice record, healing ozone layer): the hopeful half was missing from the essay's own page.
-- Must-know *Key formulas* boxes still held slips that an earlier run had fixed in the notes and formulas file: read every box, not only the lines.
-- In motif drawings the class `uf` overrides the fill, so a cream or gold shape must not carry it.
+## Run notes (newest first)
+_Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+- **29 Dec, Class 12 Maths ch-04:** let the number *mean* something before any rule: area stretched. Singular, |AB|, |kA|, collinear points and "no unique solution" all become the one sentence "it was flattened" or "it was stretched twice".
+- Carry one 3 × 3 matrix from expansion to the solved system: the nine cofactors are worked out once and every later section reuses them, so the chapter reads as one long calculation.
+- Say *infinitely many or none* for |A| = 0, (adj A)B = O in three unknowns, and show three parallel planes; the shorter version is false.
+- content-check passes things only the eye catches: a drawing's label lying on numbers, a `[[link]]` shown raw in a `:::formula` title, a display line cut off by one character. Look at the whole Read and Sheets page once, 5 columns to a picture.
+- No `$…$` in `##` headings or box titles: it is spaced apart and capitalised (n becomes N). Write "order 3" or plain words.

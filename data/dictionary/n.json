@@ -762,6 +762,36 @@
    ]
   },
   {
+   "id": "non-singular-matrix",
+   "word": "non-singular matrix",
+   "kind": "term",
+   "pos": "noun",
+   "say": "non-SING-gyuh-lur MAY-triks",
+   "short": "a square matrix whose determinant is not 0",
+   "senses": [
+    {
+     "meaning": "A square matrix with |A| ≠ 0. These are exactly the matrices that have an inverse.",
+     "example": "The matrix with rows (3, 1) and (1, 2) is non-singular: its determinant is 5.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "invertible matrix"
+   ],
+   "opposites": [
+    "singular matrix"
+   ],
+   "origin": "Non- 'not' + singular, 'exceptional': the ordinary case, with an inverse.",
+   "related": [
+    "singular-matrix",
+    "invertible-matrix",
+    "determinant"
+   ]
+  },
+  {
    "id": "normal-adjustment",
    "word": "normal adjustment",
    "kind": "term",

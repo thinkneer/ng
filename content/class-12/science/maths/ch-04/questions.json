@@ -91,7 +91,8 @@
   ],
   "answer": "A",
   "model_answer": "**(A)** Taking determinants of $AA^{-1}=I$: $|A|\\,|A^{-1}|=1$, so $|A^{-1}|=\\dfrac{1}{|A|}$. R explains A.",
-  "topic": "Determinant of the inverse"
+  "topic": "Determinant of the inverse",
+  "hint": "Take determinants of both sides of $AA^{-1}=I$."
  },
  {
   "id": "maths-ch-04-q06",
@@ -120,7 +121,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "The area of the triangle with vertices $(k,0)$, $(4,0)$ and $(0,2)$ is 4 sq. units. Find the values of $k$.",
-  "model_answer": "$\\dfrac12\\left|\\begin{vmatrix}k&0&1\\\\4&0&1\\\\0&2&1\\end{vmatrix}\\right|=4$; expanding, the determinant is $k(0-2)-0+1(8-0)=-2k+8$ [1]<br>\n$-2k+8=\\pm8\\Rightarrow k=0$ or $k=8$ [1]",
+  "model_answer": "*How much to write: 7 lines · 3 minutes.*\n\n**Given:** vertices $(k,0)$, $(4,0)$, $(0,2)$; area 4 sq. units<br>\n**To find:** $k$\n\n$$\\dfrac12\\begin{vmatrix}k&0&1\\\\4&0&1\\\\0&2&1\\end{vmatrix}=\\pm4$$\n\nExpanding along row 1:\n\n$$k(0-2)-0+1(8-0)=8-2k$$\n\nSo <mark>$8-2k=\\pm8$</mark>.\n\nWith $+8$: $k=0$. With $-8$: $k=8$.\n\n$$\\boxed{k=0\\ \\text{ or }\\ k=8}$$\n\n:::tip Your answer must contain\n- the determinant with a column of ones\n- <u>both signs</u>, $\\pm8$\n- both values of $k$\n:::\n\n**Marks are lost for:** taking only $+8$, which gives one value and half the marks.",
   "scheme": [
    {
     "step": "$\\dfrac12\\left|\\begin{vmatrix}k&0&1\\\\4&0&1\\\\0&2&1\\end{vmatrix}\\right|=4$; expanding, the determinant is $k(0-2)-0+1(8-0)=-2k+8$",
@@ -142,7 +143,7 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Find the inverse of the matrix $A=\\begin{bmatrix}2&3\\\\1&-4\\end{bmatrix}$ using its adjoint.",
-  "model_answer": "$|A|=2(-4)-3(1)=-11\\ne0$, so $A^{-1}$ exists [½]<br>\n$\\operatorname{adj}A=\\begin{bmatrix}-4&-3\\\\-1&2\\end{bmatrix}$ [1]<br>\n$A^{-1}=\\dfrac{1}{|A|}\\operatorname{adj}A=\\dfrac{1}{11}\\begin{bmatrix}4&3\\\\1&-2\\end{bmatrix}$ [½]",
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n$$|A|=2(-4)-3(1)=-11$$\n\n<u>$|A|\\ne0$, so $A^{-1}$ exists.</u>\n\nSwap the diagonal, change the other two signs:\n\n$$\\operatorname{adj}A=\\begin{bmatrix}-4&-3\\\\-1&2\\end{bmatrix}$$\n\n<mark>$A^{-1}=\\dfrac{1}{|A|}\\operatorname{adj}A$</mark>\n\n$$\\boxed{A^{-1}=\\dfrac1{11}\\begin{bmatrix}4&3\\\\1&-2\\end{bmatrix}}$$\n\n**Check:** row 1 of $A$ × column 1: $\\dfrac{1}{11}(8+3)=1$.\n\n:::tip Your answer must contain\n- $|A|\\ne0$ stated\n- the adjoint\n- the $-11$ taken in with all four signs changed\n:::\n\n**Marks are lost for:** swapping the wrong pair, or losing the minus sign of $-11$.",
   "scheme": [
    {
     "step": "$|A|=2(-4)-3(1)=-11\\ne0$, so $A^{-1}$ exists",
@@ -168,7 +169,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Using determinants, show that the points $A(a,\\,b+c)$, $B(b,\\,c+a)$ and $C(c,\\,a+b)$ are collinear.",
-  "model_answer": "The points are collinear if $\\Delta=\\begin{vmatrix}a&b+c&1\\\\b&c+a&1\\\\c&a+b&1\\end{vmatrix}=0$ [½]<br>\n$\\Delta=a[(c+a)-(a+b)]-(b+c)[b-c]+1[b(a+b)-c(c+a)]$ [1]<br>\n$=a(c-b)-(b^2-c^2)+ab+b^2-c^2-ac=ac-ab-b^2+c^2+ab+b^2-c^2-ac=0$ [1]<br>\nSince $\\Delta=0$, the area of triangle $ABC$ is zero, so the points are collinear [½]",
+  "model_answer": "*How much to write: 10 lines · 5 minutes.*\n\nThe points are collinear if the triangle they form has <u>zero area</u>, that is, if\n\n$$\\Delta=\\begin{vmatrix}a&b+c&1\\\\b&c+a&1\\\\c&a+b&1\\end{vmatrix}=0$$\n\nExpanding along row 1, the three terms are:\n\nFirst: $a[(c+a)-(a+b)]=ac-ab$\n\nSecond: $-(b+c)(b-c)=c^2-b^2$\n\nThird: $b(a+b)-c(c+a)=ab+b^2-c^2-ac$\n\n<mark>Adding all three, every term cancels:</mark>\n\n$$\\Delta=0$$\n\nHence the points $A$, $B$ and $C$ are collinear.\n\n:::tip Your answer must contain\n- the condition: determinant = 0\n- the expansion with each bracket shown\n- the closing sentence about collinearity\n:::\n\n**Marks are lost for:** stopping at $\\Delta=0$ without saying what it proves.",
   "scheme": [
    {
     "step": "The points are collinear if $\\Delta=\\begin{vmatrix}a&b+c&1\\\\b&c+a&1\\\\c&a+b&1\\end{vmatrix}=0$",
@@ -198,7 +199,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Find $A^{-1}$ if $A=\\begin{bmatrix}1&2&3\\\\0&2&4\\\\0&0&5\\end{bmatrix}$.",
-  "model_answer": "$|A|=1(10-0)-2(0-0)+3(0-0)=10\\ne0$, so $A^{-1}$ exists [½]<br>\nCofactors: $A_{11}=10$, $A_{12}=0$, $A_{13}=0$; $A_{21}=-10$, $A_{22}=5$, $A_{23}=0$; $A_{31}=2$, $A_{32}=-4$, $A_{33}=2$ [1½]<br>\n$\\operatorname{adj}A=\\begin{bmatrix}10&-10&2\\\\0&5&-4\\\\0&0&2\\end{bmatrix}$ [½]<br>\n$A^{-1}=\\dfrac{1}{10}\\begin{bmatrix}10&-10&2\\\\0&5&-4\\\\0&0&2\\end{bmatrix}$ [½]",
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**Determinant.** $A$ is triangular, so\n\n$$|A|=1\\times2\\times5=10\\ne0$$\n\n<u>Hence $A^{-1}$ exists.</u>\n\n**Cofactors**\n\n$A_{11}=10,\\ A_{12}=0,\\ A_{13}=0$<br>\n$A_{21}=-10,\\ A_{22}=5,\\ A_{23}=0$<br>\n$A_{31}=2,\\ A_{32}=-4,\\ A_{33}=2$\n\n**Adjoint** (<mark>transpose of the cofactor matrix</mark>)\n\n$$\\operatorname{adj}A=\\begin{bmatrix}10&-10&2\\\\0&5&-4\\\\0&0&2\\end{bmatrix}$$\n\n$$\\boxed{A^{-1}=\\dfrac1{10}\\begin{bmatrix}10&-10&2\\\\0&5&-4\\\\0&0&2\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- $|A|=10\\ne0$\n- all nine cofactors\n- the transpose\n- the factor $\\frac1{10}$\n:::\n\n**Marks are lost for:** writing the cofactors without transposing: the zeros would then stand above the diagonal.",
   "scheme": [
    {
     "step": "$|A|=1(10-0)-2(0-0)+3(0-0)=10\\ne0$, so $A^{-1}$ exists",
@@ -228,7 +229,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve the following system of equations by the matrix method: $x+y+z=6$, $\\;y+3z=11$, $\\;x-2y+z=0$.",
-  "model_answer": "The system is $AX=B$ with $A=\\begin{bmatrix}1&1&1\\\\0&1&3\\\\1&-2&1\\end{bmatrix}$, $X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}$, $B=\\begin{bmatrix}6\\\\11\\\\0\\end{bmatrix}$ [½]<br>\n$|A|=1(1+6)-1(0-3)+1(0-1)=9\\ne0$, so $A^{-1}$ exists and the system has a unique solution [1]<br>\nCofactors: $A_{11}=7$, $A_{12}=3$, $A_{13}=-1$; $A_{21}=-3$, $A_{22}=0$, $A_{23}=3$; $A_{31}=2$, $A_{32}=-3$, $A_{33}=1$ [1½]<br>\n$\\operatorname{adj}A=\\begin{bmatrix}7&-3&2\\\\3&0&-3\\\\-1&3&1\\end{bmatrix}$, so $A^{-1}=\\dfrac19\\begin{bmatrix}7&-3&2\\\\3&0&-3\\\\-1&3&1\\end{bmatrix}$ [1]<br>\n$X=A^{-1}B=\\dfrac19\\begin{bmatrix}42-33+0\\\\18+0+0\\\\-6+33+0\\end{bmatrix}=\\dfrac19\\begin{bmatrix}9\\\\18\\\\27\\end{bmatrix}$, so $x=1$, $y=2$, $z=3$ [1]",
+  "model_answer": "*How much to write: 15 lines · 9 minutes.*\n\n**Matrix form:** $AX=B$, where\n\n$$A=\\begin{bmatrix}1&1&1\\\\0&1&3\\\\1&-2&1\\end{bmatrix}$$\n\n$$X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix},\\quad B=\\begin{bmatrix}6\\\\11\\\\0\\end{bmatrix}$$\n\n**Determinant:**\n\n$$|A|=1(7)-1(-3)+1(-1)=9$$\n\n<u>$|A|\\ne0$, so the system has a unique solution.</u>\n\n**Cofactors**\n\n$A_{11}=7,\\ A_{12}=3,\\ A_{13}=-1$<br>\n$A_{21}=-3,\\ A_{22}=0,\\ A_{23}=3$<br>\n$A_{31}=2,\\ A_{32}=-3,\\ A_{33}=1$\n\n$$\\operatorname{adj}A=\\begin{bmatrix}7&-3&2\\\\3&0&-3\\\\-1&3&1\\end{bmatrix}$$\n\n**Solution:** <mark>$X=A^{-1}B=\\dfrac1{|A|}(\\operatorname{adj}A)B$</mark>\n\n$$X=\\dfrac19\\begin{bmatrix}42-33+0\\\\18+0+0\\\\-6+33+0\\end{bmatrix}=\\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}$$\n\n$$\\boxed{x=1,\\ y=2,\\ z=3}$$\n\n**Check:** $1-2(2)+3=0$.\n\n:::tip Your answer must contain\n- the matrix form with the 0 for the missing $x$\n- $|A|\\ne0$ and what it means\n- nine cofactors, then the transpose\n- the three values\n:::\n\n**Marks are lost for:** leaving out the 0 in row 2, or writing $BA^{-1}$.",
   "scheme": [
    {
     "step": "The system is $AX=B$ with $A=\\begin{bmatrix}1&1&1\\\\0&1&3\\\\1&-2&1\\end{bmatrix}$, $X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}$, $B=\\begin{bmatrix}6\\\\11\\\\0\\end{bmatrix}$",
@@ -267,7 +268,7 @@
     "id": "i",
     "stem": "Write the three equations in the matrix form $AX=B$.",
     "marks": 1,
-    "model_answer": "$\\begin{bmatrix}4&3&2\\\\2&4&6\\\\6&2&3\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}$ [1]",
+    "model_answer": "$\\begin{bmatrix}4&3&2\\\\2&4&6\\\\6&2&3\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}$",
     "scheme": [
      {
       "step": "$\\begin{bmatrix}4&3&2\\\\2&4&6\\\\6&2&3\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}$",
@@ -279,7 +280,7 @@
     "id": "ii",
     "stem": "Find $|A|$ and say what it tells you about the system.",
     "marks": 1,
-    "model_answer": "$|A|=4(12-12)-3(6-36)+2(4-24)=0+90-40=50\\ne0$, so the system has a unique solution [1]",
+    "model_answer": "$|A|=4(12-12)-3(6-36)+2(4-24)=0+90-40=50\\ne0$, so the system has a unique solution",
     "scheme": [
      {
       "step": "$|A|=4(12-12)-3(6-36)+2(4-24)=0+90-40=50\\ne0$, so the system has a unique solution",
@@ -291,7 +292,7 @@
     "id": "iii",
     "stem": "Given that $\\operatorname{adj}A=\\begin{bmatrix}0&-5&10\\\\30&0&-20\\\\-20&10&10\\end{bmatrix}$, find the cost per kg of each item.<br>**OR** Verify the entries in the first row of $\\operatorname{adj}A$ given above by computing the cofactors $A_{11}$, $A_{21}$ and $A_{31}$.",
     "marks": 2,
-    "model_answer": "$X=A^{-1}B=\\dfrac{1}{50}\\begin{bmatrix}0&-5&10\\\\30&0&-20\\\\-20&10&10\\end{bmatrix}\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}=\\dfrac{1}{50}\\begin{bmatrix}250\\\\400\\\\400\\end{bmatrix}$ [1]<br>\n$x=5$, $y=8$, $z=8$: onion ₹5, wheat ₹8 and rice ₹8 per kg [1]<br>\n**OR:** the first row of $\\operatorname{adj}A$ holds $A_{11}$, $A_{21}$, $A_{31}$ (cofactors of the first column). $A_{11}=12-12=0$ and $A_{21}=-(9-4)=-5$ [1]; $A_{31}=18-8=10$, which matches $0,\\,-5,\\,10$ [1].",
+    "model_answer": "$X=A^{-1}B=\\dfrac{1}{50}\\begin{bmatrix}0&-5&10\\\\30&0&-20\\\\-20&10&10\\end{bmatrix}\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}=\\dfrac{1}{50}\\begin{bmatrix}250\\\\400\\\\400\\end{bmatrix}$<br>\n$x=5$, $y=8$, $z=8$: onion ₹5, wheat ₹8 and rice ₹8 per kg<br>\n**OR:** the first row of $\\operatorname{adj}A$ holds $A_{11}$, $A_{21}$, $A_{31}$ (cofactors of the first column). $A_{11}=12-12=0$ and $A_{21}=-(9-4)=-5$; $A_{31}=18-8=10$, which matches $0,\\,-5,\\,10$.",
     "scheme": [
      {
       "step": "$X=A^{-1}B=\\dfrac{1}{50}\\begin{bmatrix}0&-5&10\\\\30&0&-20\\\\-20&10&10\\end{bmatrix}\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}=\\dfrac{1}{50}\\begin{bmatrix}250\\\\400\\\\400\\end{bmatrix}$",
@@ -305,7 +306,8 @@
    }
   ],
   "topic": "System of equations in a real situation",
-  "hint": "Keep the items in the same order (onion, wheat, rice) in all three equations."
+  "hint": "Keep the items in the same order (onion, wheat, rice) in all three equations.",
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**(i)** With onion, wheat, rice in that order:\n\n$$\\begin{bmatrix}4&3&2\\\\2&4&6\\\\6&2&3\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}60\\\\90\\\\70\\end{bmatrix}$$\n\n**(ii)**\n\n$$\\begin{aligned}|A|&=4(12-12)-3(6-36)\\\\&\\quad+2(4-24)=50\\end{aligned}$$\n\n<u>$|A|\\ne0$, so there is exactly one set of prices.</u>\n\n**(iii)** <mark>$X=\\dfrac{1}{50}(\\operatorname{adj}A)B$</mark>\n\n$$X=\\dfrac1{50}\\begin{bmatrix}-450+700\\\\1800-1400\\\\-1200+900+700\\end{bmatrix}=\\begin{bmatrix}5\\\\8\\\\8\\end{bmatrix}$$\n\n$$\\boxed{\\text{Onion ₹5, wheat ₹8, rice ₹8 per kg}}$$\n\n**OR (iii)** Row 1 of the adjoint holds the cofactors of **column** 1:\n\n$A_{11}=12-12=0$<br>\n$A_{21}=-(9-4)=-5$<br>\n$A_{31}=18-8=10$\n\nThese match $0,\\,-5,\\,10$.\n\n:::tip Your answer must contain\n- one order of items throughout\n- $|A|=50\\ne0$ with its meaning\n- prices in ₹ per kg\n:::\n\n**Marks are lost for:** reading row 1 of the adjoint as the cofactors of row 1."
  },
  {
   "id": "maths-pyq25-01",
@@ -507,5 +509,604 @@
   "topic": "Singular matrix",
   "hint": "Expand, then turn everything into $\\sin x$.",
   "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "maths-ch-04-q13",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "If $A=[-7]$ is a matrix of order 1, then $\\det A$ is",
+  "topic": "Value of a determinant",
+  "hint": "Determinant or modulus?",
+  "options": [
+   "$7$",
+   "$-7$",
+   "$\\pm7$",
+   "not defined"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The determinant of $[a]$ is $a$ itself. The bars in $|A|$ mean determinant, not modulus."
+ },
+ {
+  "id": "maths-ch-04-q14",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The points $(2,5)$, $(k,9)$ and $(6,13)$ are collinear. The value of $k$ is",
+  "topic": "Collinear points",
+  "hint": "Put the determinant equal to 0.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$8$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $2(9-13)-5(k-6)+1(13k-54)=8k-32=0$, so $k=4$. It is the mid-point."
+ },
+ {
+  "id": "maths-ch-04-q15",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "$A_{ij}$ is the cofactor of $a_{ij}$ in a determinant of order 3 whose value is $7$. Then $a_{21}A_{11}+a_{22}A_{12}+a_{23}A_{13}$ equals",
+  "topic": "Minors and cofactors",
+  "hint": "Are these the row's own cofactors?",
+  "options": [
+   "$7$",
+   "$-7$",
+   "$0$",
+   "$49$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Row 2 is multiplied by the cofactors of row 1. Borrowed cofactors always give 0."
+ },
+ {
+  "id": "maths-ch-04-q16",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The value of $\\begin{vmatrix}2&\\sin\\theta\\\\-\\sin\\theta&1\\end{vmatrix}$ for real $\\theta$ lies in",
+  "topic": "Value of a determinant",
+  "hint": "Expand, then use the range of $\\sin^2\\theta$.",
+  "options": [
+   "$[1,2]$",
+   "$[2,3]$",
+   "$(2,3)$",
+   "$[0,2]$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The value is $2+\\sin^2\\theta$, and $0\\le\\sin^2\\theta\\le1$. Both ends are reached, so $[2,3]$."
+ },
+ {
+  "id": "maths-ch-04-q17",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "$A$ is a square matrix of order 3 with $|A|=2$. Then $|\\operatorname{adj}(2A)|$ is",
+  "topic": "Adjoint",
+  "hint": "Find $|2A|$ first, then square it.",
+  "options": [
+   "$16$",
+   "$32$",
+   "$64$",
+   "$256$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $|2A|=2^3\\times2=16$, and $|\\operatorname{adj}(2A)|=|2A|^2=256$."
+ },
+ {
+  "id": "maths-ch-04-q18",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** If $|A|=0$, the system $AX=B$ has no solution.<br>**Reason (R):** If $|A|=0$, the matrix $A$ has no inverse.",
+  "topic": "Consistency",
+  "hint": "Think of the same line written twice.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is false: $x+y=2$, $2x+2y=4$ has $|A|=0$ and infinitely many solutions. R is true."
+ },
+ {
+  "id": "maths-ch-04-q19",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The determinant of a skew-symmetric matrix of order 3 is 0.<br>**Reason (R):** $|A'|=|A|$, and $|-A|=-|A|$ for a matrix of order 3.",
+  "topic": "Determinant facts",
+  "hint": "Take determinants of $A'=-A$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** For a skew-symmetric matrix $A'=-A$. By R, $|A|=|A'|=|-A|=-|A|$, so $2|A|=0$ and $|A|=0$. R explains A."
+ },
+ {
+  "id": "maths-ch-04-q20",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Using determinants, find the equation of the line joining $(2,3)$ and $(5,9)$.",
+  "topic": "Line through two points",
+  "hint": "A general point $(x,y)$ goes in row 1.",
+  "scheme": [
+   {
+    "step": "$\\begin{vmatrix}x&y&1\\\\2&3&1\\\\5&9&1\\end{vmatrix}=0$ with the reason",
+    "marks": 1
+   },
+   {
+    "step": "$y=2x-1$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nLet $P(x,y)$ be any point on the line. The three points are <u>collinear</u>, so the area is zero:\n\n$$\\begin{vmatrix}x&y&1\\\\2&3&1\\\\5&9&1\\end{vmatrix}=0$$\n\n$$x(3-9)-y(2-5)+1(18-15)=0$$\n\n$$-6x+3y+3=0$$\n\n$$\\boxed{y=2x-1}$$\n\n<mark>Check: $2(2)-1=3$ and $2(5)-1=9$.</mark>\n\n:::tip Your answer must contain\n- the reason why the determinant is 0\n- the expansion\n- the equation in its simplest form\n:::\n\n**Marks are lost for:** using the slope formula when the question says *using determinants*."
+ },
+ {
+  "id": "maths-ch-04-q21",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "For $A=\\begin{bmatrix}5&2\\\\3&1\\end{bmatrix}$, find numbers $a$ and $b$ such that $A^2+aA+bI=O$.",
+  "topic": "Matrix equation",
+  "hint": "Work out $A^2$, then compare two entries.",
+  "scheme": [
+   {
+    "step": "$A^2=\\begin{bmatrix}31&12\\\\18&7\\end{bmatrix}$ and entries compared",
+    "marks": 1
+   },
+   {
+    "step": "$a=-6$, $b=-1$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 3 minutes.*\n\n$$A^2=\\begin{bmatrix}25+6&10+2\\\\15+3&6+1\\end{bmatrix}=\\begin{bmatrix}31&12\\\\18&7\\end{bmatrix}$$\n\nIn $A^2+aA+bI=O$, compare entries.\n\nRow 1, column 2: $12+2a=0$, so $a=-6$.\n\nRow 1, column 1: $31+5a+b=0$, so $b=-1$.\n\n<mark>Check the other two:</mark> $18-18=0$ and $7-6-1=0$.\n\n$$\\boxed{a=-6,\\ b=-1}$$\n\n:::tip Your answer must contain\n- $A^2$ worked out\n- an <u>off-diagonal</u> entry used first\n- a check with the remaining entries\n:::\n\n**Marks are lost for:** adding $b$ to every entry: $bI$ touches only the diagonal."
+ },
+ {
+  "id": "maths-ch-04-q22",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Examine the consistency of the system $2x+3y=5$, $4x+6y=11$.",
+  "topic": "Consistency",
+  "hint": "$|A|=0$ is not yet the answer. Work out $(\\operatorname{adj}A)B$.",
+  "scheme": [
+   {
+    "step": "$|A|=0$ and $\\operatorname{adj}A=\\begin{bmatrix}6&-3\\\\-4&2\\end{bmatrix}$",
+    "marks": 1
+   },
+   {
+    "step": "$(\\operatorname{adj}A)B=\\begin{bmatrix}-3\\\\2\\end{bmatrix}\\ne O$: inconsistent",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n$$A=\\begin{bmatrix}2&3\\\\4&6\\end{bmatrix},\\qquad B=\\begin{bmatrix}5\\\\11\\end{bmatrix}$$\n\n$|A|=12-12=0$, so $A$ is <u>singular</u>.\n\n$$\\begin{aligned}(\\operatorname{adj}A)B&=\\begin{bmatrix}6&-3\\\\-4&2\\end{bmatrix}\\begin{bmatrix}5\\\\11\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}-3\\\\2\\end{bmatrix}\\end{aligned}$$\n\n<mark>$(\\operatorname{adj}A)B\\ne O$, so the system has no solution: it is inconsistent.</mark>\n\n(Twice the first equation says $4x+6y=10$, not 11.)\n\n:::tip Your answer must contain\n- $|A|=0$\n- $(\\operatorname{adj}A)B$ worked out\n- the word *inconsistent*\n:::\n\n**Marks are lost for:** writing only \"$|A|=0$, so no solution\": infinitely many is also possible."
+ },
+ {
+  "id": "maths-ch-04-q23",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "$A$ and $B$ are square matrices of order 3 such that $AB=6I$ and $|A|=3$. Find $|B|$ and $|\\operatorname{adj}A|$.",
+  "topic": "Determinant facts",
+  "hint": "What is $|6I|$ for order 3?",
+  "scheme": [
+   {
+    "step": "$|A||B|=6^3$, so $|B|=72$",
+    "marks": 1
+   },
+   {
+    "step": "$|\\operatorname{adj}A|=3^2=9$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nTake determinants of both sides, using <u>$|AB|=|A||B|$</u>:\n\n$$|A||B|=|6I|=6^3\\times1=216$$\n\n$$3|B|=216\\ \\Rightarrow\\ \\boxed{|B|=72}$$\n\nFor order 3, <mark>$|\\operatorname{adj}A|=|A|^2$</mark>, so\n\n$$\\boxed{|\\operatorname{adj}A|=9}$$\n\n:::tip Your answer must contain\n- $|6I|=6^3$\n- both rules named\n:::\n\n**Marks are lost for:** writing $|6I|=6$, which gives $|B|=2$."
+ },
+ {
+  "id": "maths-ch-04-q24",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find $k$ if the area of the triangle with vertices $(k,1)$, $(2,4)$ and $(6,2)$ is 7 sq. units. For which $k$ would the three points be collinear?",
+  "topic": "Area of a triangle",
+  "hint": "Collinear means the same determinant is 0.",
+  "scheme": [
+   {
+    "step": "Determinant $=2k-16$",
+    "marks": 1
+   },
+   {
+    "step": "$2k-16=\\pm14$, so $k=15$ or $k=1$",
+    "marks": 1
+   },
+   {
+    "step": "Collinear when $2k-16=0$, $k=8$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n$$\\Delta=\\begin{vmatrix}k&1&1\\\\2&4&1\\\\6&2&1\\end{vmatrix}$$\n\n$$\\begin{aligned}\\Delta&=k(4-2)-1(2-6)+1(4-24)\\\\&=2k+4-20=2k-16\\end{aligned}$$\n\n**Area 7:** $\\dfrac12\\Delta=\\pm7$, so <u>$2k-16=\\pm14$</u>.\n\n$$\\boxed{k=15\\ \\text{ or }\\ k=1}$$\n\n**Collinear:** the area is zero, so $2k-16=0$:\n\n$$\\boxed{k=8}$$\n\n<mark>8 lies exactly midway between 1 and 15:</mark> equal areas, equal distances on either side of the line.\n\n:::tip Your answer must contain\n- the expansion\n- $\\pm14$\n- both values of $k$\n- the condition for collinear points\n:::\n\n**Marks are lost for:** forgetting the half: $2k-16=\\pm7$ is wrong."
+ },
+ {
+  "id": "maths-ch-04-q25",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Prove that the determinant $\\begin{vmatrix}x&\\cos\\theta&\\sin\\theta\\\\-\\cos\\theta&-x&1\\\\\\sin\\theta&1&x\\end{vmatrix}$ is independent of $\\theta$.",
+  "topic": "Value of a determinant",
+  "hint": "Expand along row 1 and look for $\\sin^2\\theta+\\cos^2\\theta$.",
+  "scheme": [
+   {
+    "step": "Expansion along row 1",
+    "marks": 1
+   },
+   {
+    "step": "Brackets opened; $\\sin\\theta\\cos\\theta$ terms cancel",
+    "marks": 1
+   },
+   {
+    "step": "$-x^3$, free of $\\theta$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nExpanding along row 1, the three terms are:\n\nFirst: $x(-x^2-1)=-x^3-x$\n\nSecond: $-\\cos\\theta(-x\\cos\\theta-\\sin\\theta)$<br>\n$=x\\cos^2\\theta+\\sin\\theta\\cos\\theta$\n\nThird: $\\sin\\theta(-\\cos\\theta+x\\sin\\theta)$<br>\n$=-\\sin\\theta\\cos\\theta+x\\sin^2\\theta$\n\nAdding, the $\\sin\\theta\\cos\\theta$ terms cancel:\n\n$$\\Delta=-x^3-x+x(\\sin^2\\theta+\\cos^2\\theta)$$\n\n<mark>Since $\\sin^2\\theta+\\cos^2\\theta=1$,</mark>\n\n$$\\boxed{\\Delta=-x^3}$$\n\nThere is no $\\theta$ in the result, so the determinant is <u>independent of $\\theta$</u>.\n\n:::tip Your answer must contain\n- the sign $-$ before the second term\n- $\\sin^2\\theta+\\cos^2\\theta=1$ named\n- the closing sentence\n:::\n\n**Marks are lost for:** sign slips in the second term, which stop the terms from cancelling."
+ },
+ {
+  "id": "maths-ch-04-q26",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $A=\\begin{bmatrix}2&1\\\\3&2\\end{bmatrix}$ and $B=\\begin{bmatrix}1&2\\\\1&4\\end{bmatrix}$, verify that $(AB)^{-1}=B^{-1}A^{-1}$.",
+  "topic": "Inverse of a product",
+  "hint": "Find three inverses; each is a $2\\times2$ shortcut.",
+  "scheme": [
+   {
+    "step": "$AB=\\begin{bmatrix}3&8\\\\5&14\\end{bmatrix}$ and its inverse",
+    "marks": 1
+   },
+   {
+    "step": "$A^{-1}$ and $B^{-1}$",
+    "marks": 1
+   },
+   {
+    "step": "$B^{-1}A^{-1}$ worked out and compared",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 11 lines · 6 minutes.*\n\n**Left side**\n\n$$AB=\\begin{bmatrix}3&8\\\\5&14\\end{bmatrix},\\quad|AB|=42-40=2$$\n\n$$(AB)^{-1}=\\dfrac12\\begin{bmatrix}14&-8\\\\-5&3\\end{bmatrix}\\quad(1)$$\n\n**Right side**\n\n$|A|=1$ and $|B|=2$, both non-zero, so\n\n$$A^{-1}=\\begin{bmatrix}2&-1\\\\-3&2\\end{bmatrix}$$\n\n$$B^{-1}=\\dfrac12\\begin{bmatrix}4&-2\\\\-1&1\\end{bmatrix}$$\n\n$$\\begin{aligned}B^{-1}A^{-1}&=\\dfrac12\\begin{bmatrix}8+6&-4-4\\\\-2-3&1+2\\end{bmatrix}\\\\[4pt]&=\\dfrac12\\begin{bmatrix}14&-8\\\\-5&3\\end{bmatrix}\\quad(2)\\end{aligned}$$\n\n<mark>From (1) and (2), $(AB)^{-1}=B^{-1}A^{-1}$.</mark> <u>Hence verified.</u>\n\n:::tip Your answer must contain\n- $|A|$, $|B|$ and $|AB|$, all non-zero\n- both sides worked out separately\n- the reversed order on the right\n:::\n\n**Marks are lost for:** working out $A^{-1}B^{-1}$, which is a different matrix."
+ },
+ {
+  "id": "maths-ch-04-q27",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "$A$ is a square matrix of order 3 with $|A|>0$ and $\\operatorname{adj}A=\\begin{bmatrix}6&-2&-2\\\\-3&3&1\\\\1&-1&1\\end{bmatrix}$. Find $|A|$ and $A^{-1}$.",
+  "topic": "Adjoint",
+  "hint": "$|\\operatorname{adj}A|=|A|^2$ for order 3.",
+  "scheme": [
+   {
+    "step": "$|\\operatorname{adj}A|=16$",
+    "marks": 1
+   },
+   {
+    "step": "$|A|^2=16$ and $|A|>0$, so $|A|=4$",
+    "marks": 1
+   },
+   {
+    "step": "$A^{-1}=\\dfrac14\\operatorname{adj}A$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nExpand $|\\operatorname{adj}A|$ along row 1:\n\n$$\\begin{aligned}|\\operatorname{adj}A|&=6(3+1)+2(-3-1)\\\\&\\quad-2(3-3)\\\\&=24-8-0=16\\end{aligned}$$\n\nFor order 3, <u>$|\\operatorname{adj}A|=|A|^2$</u>. So $|A|^2=16$.\n\n<mark>Since $|A|>0$,</mark>\n\n$$\\boxed{|A|=4}$$\n\n$A^{-1}=\\dfrac{1}{|A|}\\operatorname{adj}A$, so\n\n$$\\boxed{A^{-1}=\\dfrac14\\begin{bmatrix}6&-2&-2\\\\-3&3&1\\\\1&-1&1\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- the determinant of the adjoint\n- the rule for order 3\n- why $-4$ is rejected\n:::\n\n**Marks are lost for:** taking $|A|=16$, which confuses $A$ with its adjoint."
+ },
+ {
+  "id": "maths-ch-04-q28",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $A=\\begin{bmatrix}1&0&1\\\\1&2&0\\\\0&1&1\\end{bmatrix}$, verify that $A^3-4A^2+5A-3I=O$ and hence find $A^{-1}$.",
+  "topic": "Matrix equation",
+  "hint": "After the check, take $A$ out: $A(A^2-4A+5I)=3I$.",
+  "scheme": [
+   {
+    "step": "$A^2$",
+    "marks": 1
+   },
+   {
+    "step": "$A^3$",
+    "marks": 1
+   },
+   {
+    "step": "Equation verified",
+    "marks": 1
+   },
+   {
+    "step": "$A^{-1}=\\dfrac13(A^2-4A+5I)$",
+    "marks": 1
+   },
+   {
+    "step": "$A^{-1}$ worked out",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\n**Powers of A**\n\n$$A^2=\\begin{bmatrix}1&1&2\\\\3&4&1\\\\1&3&1\\end{bmatrix}$$\n\n$$A^3=A^2\\cdot A=\\begin{bmatrix}2&4&3\\\\7&9&4\\\\4&7&2\\end{bmatrix}$$\n\n**Verification.** $A^3+5A$ and $4A^2+3I$ are the same matrix:\n\n$$\\begin{bmatrix}7&4&8\\\\12&19&4\\\\4&12&7\\end{bmatrix}$$\n\nSo $A^3-4A^2+5A-3I=O$. <u>Verified.</u>\n\n**Inverse.** Here $A(A^2-4A+5I)=3I$, and the same holds with $A$ on the right. Hence\n\n<mark>$A^{-1}=\\dfrac13(A^2-4A+5I)$</mark>\n\n$$\\boxed{A^{-1}=\\dfrac13\\begin{bmatrix}2&1&-2\\\\-1&1&1\\\\1&-1&2\\end{bmatrix}}$$\n\n**Check:** row 1 of $A$ × column 1: $\\dfrac13(2+0+1)=1$.\n\n:::tip Your answer must contain\n- $A^2$ and $A^3$\n- the verification shown, not claimed\n- $A^{-1}$ in terms of $A^2$, $A$ and $I$\n:::\n\n**Marks are lost for:** finding $A^{-1}$ by cofactors: the word *hence* asks for the equation."
+ },
+ {
+  "id": "maths-ch-04-q29",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "If $A=\\begin{bmatrix}2&-3&5\\\\3&2&-4\\\\1&1&-2\\end{bmatrix}$, find $A^{-1}$. Use it to solve $2x-3y+5z=11$, $3x+2y-4z=-5$, $x+y-2z=-3$.",
+  "topic": "Matrix method",
+  "hint": "Expand along row 1; the first cofactor is 0.",
+  "scheme": [
+   {
+    "step": "$|A|=-1\\ne0$",
+    "marks": 1
+   },
+   {
+    "step": "Nine cofactors",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\operatorname{adj}A$ and $A^{-1}$",
+    "marks": 1
+   },
+   {
+    "step": "$AX=B$, so $X=A^{-1}B$",
+    "marks": 0.5
+   },
+   {
+    "step": "$x=1$, $y=2$, $z=3$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\n$$|A|=2(0)+3(-2)+5(1)=-1$$\n\n<u>$|A|\\ne0$, so $A^{-1}$ exists.</u>\n\n**Cofactors**\n\n$A_{11}=0,\\ A_{12}=2,\\ A_{13}=1$<br>\n$A_{21}=-1,\\ A_{22}=-9,\\ A_{23}=-5$<br>\n$A_{31}=2,\\ A_{32}=23,\\ A_{33}=13$\n\n$$\\operatorname{adj}A=\\begin{bmatrix}0&-1&2\\\\2&-9&23\\\\1&-5&13\\end{bmatrix}$$\n\n$$\\boxed{A^{-1}=\\begin{bmatrix}0&1&-2\\\\-2&9&-23\\\\-1&5&-13\\end{bmatrix}}$$\n\n**System:** $AX=B$ with $B=\\begin{bmatrix}11\\\\-5\\\\-3\\end{bmatrix}$. So <mark>$X=A^{-1}B$</mark>:\n\n$$X=\\begin{bmatrix}0-5+6\\\\-22-45+69\\\\-11-25+39\\end{bmatrix}=\\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}$$\n\n$$\\boxed{x=1,\\ y=2,\\ z=3}$$\n\n**Check:** $2-6+15=11$.\n\n:::tip Your answer must contain\n- $|A|\\ne0$ stated\n- all nine cofactors and the transpose\n- $X=A^{-1}B$ written before multiplying\n- a check in one equation\n:::\n\n**Marks are lost for:** dividing by $-1$ but changing only some of the signs."
+ },
+ {
+  "id": "maths-ch-04-q30",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the product $AB$, where $A=\\begin{bmatrix}1&-1&2\\\\0&2&-3\\\\3&-2&4\\end{bmatrix}$ and $B=\\begin{bmatrix}-2&0&1\\\\9&2&-3\\\\6&1&-2\\end{bmatrix}$. Use it to solve $x+3z=9$, $-x+2y-2z=4$, $2x-3y+4z=-3$.",
+  "topic": "Using a given product",
+  "hint": "Compare the system's coefficients with the *columns* of $A$.",
+  "scheme": [
+   {
+    "step": "$AB=I$",
+    "marks": 2
+   },
+   {
+    "step": "$A^{-1}=B$",
+    "marks": 0.5
+   },
+   {
+    "step": "The system is $A'X=C$, so $X=B'C$",
+    "marks": 1
+   },
+   {
+    "step": "$x=0$, $y=5$, $z=3$",
+    "marks": 1.5
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 9 minutes.*\n\n**Product**\n\nRow 1: $(-2-9+12,\\ 0-2+2,\\ 1+3-4)$<br>\nRow 2: $(0+18-18,\\ 0+4-3,\\ 0-6+6)$<br>\nRow 3: $(-6-18+24,\\ 0-4+4,\\ 3+6-8)$\n\n$$AB=\\begin{bmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{bmatrix}=I$$\n\nSo $A^{-1}=B$.\n\n**The system's matrix** is\n\n$$\\begin{bmatrix}1&0&3\\\\-1&2&-2\\\\2&-3&4\\end{bmatrix}=A'$$\n\n<u>Its rows are the columns of $A$.</u> So $A'X=C$ and\n\n<mark>$X=(A')^{-1}C=(A^{-1})'C=B'C$</mark>\n\n$$X=\\begin{bmatrix}-2&9&6\\\\0&2&1\\\\1&-3&-2\\end{bmatrix}\\begin{bmatrix}9\\\\4\\\\-3\\end{bmatrix}=\\begin{bmatrix}0\\\\5\\\\3\\end{bmatrix}$$\n\n$$\\boxed{x=0,\\ y=5,\\ z=3}$$\n\n**Check:** $0+3(3)=9$.\n\n:::tip Your answer must contain\n- all three rows of the product\n- $A^{-1}=B$\n- the remark that the system's matrix is $A'$\n- $(A')^{-1}=(A^{-1})'$\n:::\n\n**Marks are lost for:** using $BC$: the system's matrix is $A'$, not $A$."
+ },
+ {
+  "id": "maths-ch-04-q31",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A hall sells 60 tickets for ₹2,100. A child's ticket costs ₹20, a student's ₹30 and an adult's ₹50. There are 5 more adults than children. Find the number of each, using matrices.",
+  "topic": "Matrix word problem",
+  "hint": "Third sentence: $-x+z=5$, with a 0 for the students.",
+  "scheme": [
+   {
+    "step": "Three equations with the unknowns named",
+    "marks": 1
+   },
+   {
+    "step": "$|A|=-1\\ne0$",
+    "marks": 1
+   },
+   {
+    "step": "Cofactors and $\\operatorname{adj}A$",
+    "marks": 1.5
+   },
+   {
+    "step": "$X=A^{-1}B$",
+    "marks": 0.5
+   },
+   {
+    "step": "20 children, 15 students, 25 adults",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\nLet there be $x$ children, $y$ students and $z$ adults. Then\n\n$x+y+z=60$<br>\n$2x+3y+5z=210$ (dividing by 10)<br>\n$-x+0y+z=5$\n\n$$A=\\begin{bmatrix}1&1&1\\\\2&3&5\\\\-1&0&1\\end{bmatrix},\\qquad B=\\begin{bmatrix}60\\\\210\\\\5\\end{bmatrix}$$\n\n$$|A|=1(3)-1(7)+1(3)=-1$$\n\n<u>$|A|\\ne0$, so there is a unique solution.</u>\n\n**Cofactors**\n\n$A_{11}=3,\\ A_{12}=-7,\\ A_{13}=3$<br>\n$A_{21}=-1,\\ A_{22}=2,\\ A_{23}=-1$<br>\n$A_{31}=2,\\ A_{32}=-3,\\ A_{33}=1$\n\n<mark>$X=A^{-1}B=\\dfrac{1}{-1}(\\operatorname{adj}A)B$</mark>\n\n$$X=\\begin{bmatrix}-3&1&-2\\\\7&-2&3\\\\-3&1&-1\\end{bmatrix}\\begin{bmatrix}60\\\\210\\\\5\\end{bmatrix}=\\begin{bmatrix}20\\\\15\\\\25\\end{bmatrix}$$\n\n$$\\boxed{\\text{20 children, 15 students, 25 adults}}$$\n\n**Check:** $400+450+1250=2100$.\n\n:::tip Your answer must contain\n- what $x$, $y$, $z$ stand for\n- the 0 in the third equation\n- the adjoint\n- the answer in words, with a check\n:::\n\n**Marks are lost for:** writing the last condition as $x-z=5$."
+ },
+ {
+  "id": "maths-ch-04-q32",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Solve, using matrices: $\\dfrac1x+\\dfrac2y+\\dfrac4z=3$, $\\ \\dfrac3x-\\dfrac2y+\\dfrac4z=3$, $\\ \\dfrac2x+\\dfrac4y-\\dfrac8z=2$, where $x,y,z\\ne0$.",
+  "topic": "Matrix method",
+  "hint": "Put $u=\\frac1x$, $v=\\frac1y$, $w=\\frac1z$. Turn the answers over at the end.",
+  "scheme": [
+   {
+    "step": "Substitution and $AX=B$",
+    "marks": 1
+   },
+   {
+    "step": "$|A|=128\\ne0$",
+    "marks": 1
+   },
+   {
+    "step": "Cofactors and $\\operatorname{adj}A$",
+    "marks": 1.5
+   },
+   {
+    "step": "$u=1$, $v=\\frac12$, $w=\\frac14$",
+    "marks": 1
+   },
+   {
+    "step": "$x=1$, $y=2$, $z=4$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 17 lines · 10 minutes.*\n\nPut <u>$u=\\dfrac1x$, $v=\\dfrac1y$, $w=\\dfrac1z$</u>. Then $AX=B$ with\n\n$$A=\\begin{bmatrix}1&2&4\\\\3&-2&4\\\\2&4&-8\\end{bmatrix}$$\n\n$$X=\\begin{bmatrix}u\\\\v\\\\w\\end{bmatrix},\\quad B=\\begin{bmatrix}3\\\\3\\\\2\\end{bmatrix}$$\n\n$$|A|=1(0)-2(-32)+4(16)=128\\ne0$$\n\n**Cofactors**\n\n$A_{11}=0,\\ A_{12}=32,\\ A_{13}=16$<br>\n$A_{21}=32,\\ A_{22}=-16,\\ A_{23}=0$<br>\n$A_{31}=16,\\ A_{32}=8,\\ A_{33}=-8$\n\n$$\\operatorname{adj}A=\\begin{bmatrix}0&32&16\\\\32&-16&8\\\\16&0&-8\\end{bmatrix}$$\n\n$$X=\\dfrac{1}{128}\\begin{bmatrix}0+96+32\\\\96-48+16\\\\48+0-16\\end{bmatrix}=\\begin{bmatrix}1\\\\[2pt]\\frac12\\\\[2pt]\\frac14\\end{bmatrix}$$\n\n<mark>Turn them over:</mark>\n\n$$\\boxed{x=1,\\ y=2,\\ z=4}$$\n\n**Check:** $1+\\dfrac22+\\dfrac44=3$.\n\n:::tip Your answer must contain\n- the substitution stated\n- $|A|\\ne0$\n- the adjoint\n- the reciprocals taken at the end\n:::\n\n**Marks are lost for:** giving $u$, $v$, $w$ as the final answer."
+ },
+ {
+  "id": "maths-ch-04-q33",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**The plot of land.** A village plot $PQRS$ is mapped on a grid with corners $P(0,1)$, $Q(8,0)$, $R(9,4)$ and $S(2,5)$. One unit on the map is 10 m on the ground. The diagonal $PR$ cuts it into two triangles.",
+  "topic": "Area of a triangle",
+  "hint": "Split along the diagonal. Area scales with the square of length.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write a determinant for the area of triangle $PQR$.",
+    "marks": 1,
+    "model_answer": "$\\dfrac12\\begin{vmatrix}0&1&1\\\\8&0&1\\\\9&4&1\\end{vmatrix}$",
+    "scheme": [
+     {
+      "step": "$\\dfrac12\\begin{vmatrix}0&1&1\\\\8&0&1\\\\9&4&1\\end{vmatrix}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the area of triangle $PQR$ in square units.",
+    "marks": 1,
+    "model_answer": "$\\dfrac12(0+1+32)=16.5$ sq. units",
+    "scheme": [
+     {
+      "step": "$\\dfrac12(0+1+32)=16.5$ sq. units",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the area of the whole plot in square metres.<br>**OR** A well is to be dug at $W(4,k)$ on the diagonal $PR$. Find $k$ using a determinant.",
+    "marks": 2,
+    "model_answer": "Triangle $PRS$: $\\dfrac12(30)=15$ sq. units<br>\nPlot: $31.5$ sq. units $=3150\\text{ m}^2$<br>\n**OR:** $\\begin{vmatrix}0&1&1\\\\4&k&1\\\\9&4&1\\end{vmatrix}=0$ since $W$ lies on $PR$; this gives $5+16-9k=0$, so $k=\\dfrac73$",
+    "scheme": [
+     {
+      "step": "Triangle $PRS$: $\\dfrac12(30)=15$ sq. units",
+      "marks": 1
+     },
+     {
+      "step": "Plot: $31.5$ sq. units $=3150\\text{ m}^2$",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**The plot on the grid**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 196\" role=\"img\" aria-label=\"Plot PQRS on a grid with diagonal PR\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,186L24,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M54,186L54,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M84,186L84,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M114,186L114,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M144,186L144,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M174,186L174,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M204,186L204,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M234,186L234,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M264,186L264,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M294,186L294,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M324,186L324,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,186L324,186\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,156L324,156\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,126L324,126\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,96L324,96\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,66L324,66\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,36L324,36\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,6L324,6\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><path d=\"M24,156L264,186L294,66L84,36Z\" class=\"uf\" fill-opacity=\"0.18\" stroke=\"none\"/><path d=\"M24,156L264,186L294,66L84,36Z\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M24,156L294,66\" stroke=\"#E0B400\" stroke-width=\"2.6\" stroke-dasharray=\"6 5\"/><circle cx=\"24\" cy=\"156\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"264\" cy=\"186\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"294\" cy=\"66\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"84\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"21\" y=\"174\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"276\" y=\"180\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"307\" y=\"71\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"78\" y=\"27\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">S</text></svg>\n<figcaption>Two triangles share the diagonal PR.</figcaption>\n</figure>\n\n**(i)**\n\n$$\\text{ar}(PQR)=\\dfrac12\\begin{vmatrix}0&1&1\\\\8&0&1\\\\9&4&1\\end{vmatrix}$$\n\n**(ii)** Expanding along row 1:\n\n$$\\dfrac12[0-1(8-9)+1(32-0)]=\\dfrac{33}{2}$$\n\nSo the area is <u>16.5 sq. units</u>.\n\n**(iii)** Triangle $PRS$:\n\n$$\\dfrac12\\begin{vmatrix}0&1&1\\\\9&4&1\\\\2&5&1\\end{vmatrix}=\\dfrac12[-7+37]=15$$\n\nPlot $=16.5+15=31.5$ sq. units.\n\n<mark>One square unit is $10\\times10=100\\text{ m}^2$,</mark> so\n\n$$\\boxed{\\text{Area}=3150\\text{ m}^2}$$\n\n**OR (iii)** $P$, $W$ and $R$ are collinear:\n\n$$\\begin{vmatrix}0&1&1\\\\4&k&1\\\\9&4&1\\end{vmatrix}=0$$\n\n$$0-1(4-9)+1(16-9k)=0$$\n\n$$21-9k=0\\ \\Rightarrow\\ \\boxed{k=\\dfrac73}$$\n\n:::tip Your answer must contain\n- a column of ones\n- both triangles\n- the scale: $100\\text{ m}^2$ to one square unit\n:::\n\n**Marks are lost for:** multiplying the area by 10 instead of 100."
+ },
+ {
+  "id": "maths-ch-04-q34",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Three pumps.** Pumps P, Q and R fill a tank at $x$, $y$ and $z$ kilolitres an hour. All three running for one hour give 12 kL. P for two hours and R for one hour give 11 kL. P for one hour and Q for two hours give 11 kL.",
+  "topic": "Matrix word problem",
+  "hint": "Keep the order P, Q, R in every row.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the system in the form $AX=B$.",
+    "marks": 1,
+    "model_answer": "$\\begin{bmatrix}1&1&1\\\\2&0&1\\\\1&2&0\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}12\\\\11\\\\11\\end{bmatrix}$",
+    "scheme": [
+     {
+      "step": "$\\begin{bmatrix}1&1&1\\\\2&0&1\\\\1&2&0\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}12\\\\11\\\\11\\end{bmatrix}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find $|A|$. Is the solution unique?",
+    "marks": 1,
+    "model_answer": "$|A|=1(-2)-1(-1)+1(4)=3\\ne0$: unique",
+    "scheme": [
+     {
+      "step": "$|A|=1(-2)-1(-1)+1(4)=3\\ne0$: unique",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Given $\\operatorname{adj}A=\\begin{bmatrix}-2&2&1\\\\1&-1&1\\\\4&-1&-2\\end{bmatrix}$, find the three rates.<br>**OR** The third test is replaced by: P for three hours, Q for one hour and R for two hours, meter reading 24 kL. Show that the three readings cannot all be right.",
+    "marks": 2,
+    "model_answer": "$X=\\dfrac13\\begin{bmatrix}-24+22+11\\\\12-11+11\\\\48-11-22\\end{bmatrix}$<br>\n$x=3$, $y=4$, $z=5$ kL per hour<br>\n**OR:** the new matrix has determinant $1(-1)-1(1)+1(2)=0$; the first two equations add up to $3x+y+2z=23$, which contradicts 24, so the system is inconsistent",
+    "scheme": [
+     {
+      "step": "$X=\\dfrac13\\begin{bmatrix}-24+22+11\\\\12-11+11\\\\48-11-22\\end{bmatrix}$",
+      "marks": 1
+     },
+     {
+      "step": "$x=3$, $y=4$, $z=5$ kL per hour",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**(i)** A pump that does not run has coefficient 0:\n\n$$\\begin{bmatrix}1&1&1\\\\2&0&1\\\\1&2&0\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}12\\\\11\\\\11\\end{bmatrix}$$\n\n**(ii)**\n\n$$|A|=1(-2)-1(-1)+1(4)=3$$\n\n<u>$|A|\\ne0$, so the solution is unique.</u>\n\n**(iii)** <mark>$X=\\dfrac13(\\operatorname{adj}A)B$</mark>\n\n$$X=\\dfrac13\\begin{bmatrix}-24+22+11\\\\12-11+11\\\\48-11-22\\end{bmatrix}=\\begin{bmatrix}3\\\\4\\\\5\\end{bmatrix}$$\n\n$$\\boxed{\\text{P 3, Q 4, R 5 kL per hour}}$$\n\n**OR (iii)** The third row is now $3,1,2$:\n\n$$\\begin{vmatrix}1&1&1\\\\2&0&1\\\\3&1&2\\end{vmatrix}=-1-1+2=0$$\n\nThe first two readings add up to\n\n$$3x+y+2z=12+11=23$$\n\nbut the meter says 24. No values of $x$, $y$, $z$ can satisfy both, so the system is **inconsistent**: at least one reading is wrong.\n\n:::tip Your answer must contain\n- zeros for the pumps that are off\n- $|A|\\ne0$ and the word *unique*\n- rates with their unit\n:::\n\n**Marks are lost for:** shifting the entries when a pump is missing from a sentence."
  }
 ]

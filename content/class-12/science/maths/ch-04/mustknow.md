@@ -10,17 +10,22 @@ Type tags: `S` solve / find · `W` word problem · `MCQ` 1-mark objective / A–
 2. ★★★ `S` Find the product $AB$ and use it to solve a system. [5]
 3. ★★★ `W` `C` Word problem (prices of three items, three numbers): form the equations and solve by the matrix method. [5 or case study]
 4. ★★ `MCQ` $|\operatorname{adj}A|$, $|kA|$, $|A^{-1}|$, $A(\operatorname{adj}A)$, $x$ for a singular matrix. [1]
-5. ★ `S` Area of a triangle, value of $k$, collinear points, line through two points. [2]
+5. ★★ `S` Is the system consistent? Use $|A|$, then $(\operatorname{adj}A)B$. [2]
+6. ★ `S` Area of a triangle, value of $k$, collinear points, line through two points. [2]
 
 ## Must-know lines and definitions
 
 - **Determinant of a square matrix:** a single number worked out from it, written $|A|$.
+- **What $|A|$ measures:** how many times area (order 3: volume) is stretched.
+- **$|A|=0$ in a picture:** the plane is flattened; no way back.
 - **Minor $M_{ij}$:** determinant left after deleting row $i$ and column $j$.
 - **Cofactor $A_{ij}$:** $(-1)^{i+j}M_{ij}$.
 - **Adjoint of $A$:** transpose of the matrix of cofactors.
 - **Singular matrix:** $|A|=0$.
 - **Non-singular matrix:** $|A|\ne0$; exactly the invertible matrices.
 - **Consistent system:** has at least one solution.
+- **Inconsistent system:** has no solution.
+- **Elements of a row times their own cofactors:** add up to $|A|$.
 - **Three points are collinear:** when the area determinant is zero.
 - **Elements of a row times cofactors of another row:** add up to zero.
 - **Not in boards 2026–27:** properties of determinants, Cramer's rule.
@@ -29,6 +34,10 @@ Type tags: `S` solve / find · `W` word problem · `MCQ` 1-mark objective / A–
 
 :::formula Determinant of a $2\times2$ matrix
 $\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc$
+:::
+
+:::formula Equation satisfied by a $2\times2$ matrix
+$A^2-(a+d)A+|A|\,I=O$
 :::
 
 :::formula Determinant of $kA$ (order $n$)
@@ -95,6 +104,10 @@ Multiply: $AB=kI$ [2] → $A^{-1}=\frac1kB$ [1] → write the system as $AX=C$ a
 Let the unknowns be $x$, $y$, $z$ (say what each is) → three equations, variables in the same order, missing terms as 0 [1½] → matrix form $AX=B$ → solve as above [3] → answer in a sentence with units [½].
 :::
 
+:::skeleton S · Consistent or not (2 marks)
+$|A|=0$ shown [½] → $(\operatorname{adj}A)B$ worked out [1] → "$\ne O$, so no solution: inconsistent" [½].
+:::
+
 :::skeleton S · Area or value of $k$ (2 marks)
 $\frac12|\text{determinant}|=$ area, expand [1] → use $\pm$, solve for both values [1].
 :::
@@ -130,6 +143,14 @@ $|kA|=k^n|A|$, not $k|A|$.
 
 :::tip Order in $X=A^{-1}B$
 It is $A^{-1}B$, never $BA^{-1}$.
+:::
+
+:::tip Area given
+Put the determinant equal to $\pm2\times$ area. One sign alone loses one answer.
+:::
+
+:::tip Whose matrix is it?
+If the system's coefficients stand in the columns of $A$, its matrix is $A'$: use $(A^{-1})'$.
 :::
 
 :::tip Missing variable

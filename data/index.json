@@ -14290,32 +14290,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "1 to 6 marks; the unit's 5-marker in many years (Unit II: 10)",
-                      "summary": "Determinant · area of a triangle · minors, cofactors, adjoint · inverse · solving a system by the matrix method",
-                      "questions": 20,
+                      "summary": "How much does a matrix stretch area, and is it zero? · expansion · area of a triangle · cofactors and adjoint · inverse · solving systems by the matrix method · consistent or not",
+                      "questions": 42,
                       "question_types": {
-                        "mcq": 9,
-                        "ar": 2,
-                        "vsa2": 2,
-                        "sa3": 2,
-                        "la5": 4,
-                        "case": 1
+                        "mcq": 14,
+                        "ar": 4,
+                        "vsa2": 6,
+                        "sa3": 6,
+                        "la5": 9,
+                        "case": 3
                       },
                       "diagrams": [],
                       "blocks": {
+                        "figure": 3,
+                        "video": 7,
+                        "fill": 8,
+                        "draw": 2,
+                        "explain": 5,
+                        "numerical": 9,
                         "mnemonic": 2,
-                        "video": 4,
-                        "numerical": 4,
                         "steps": 1,
-                        "fill": 1,
-                        "derive": 1
+                        "derive": 1,
+                        "graph": 1
                       },
-                      "words": 1992,
-                      "read_minutes": 5,
+                      "words": 3952,
+                      "read_minutes": 14,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 4,
                       "book": {
                         "file": "lemh104",
@@ -14329,27 +14338,87 @@
                         "sections": [
                           {
                             "at": "4.2 Determinant",
-                            "notes": "The determinant of a square matrix"
+                            "notes": "One number for a square table"
+                          },
+                          {
+                            "at": "4.2.3 Determinant of a matrix",
+                            "notes": "Opening a determinant of order 3"
+                          },
+                          {
+                            "at": "Example 3 Evaluate",
+                            "notes": "Choose the laziest line"
+                          },
+                          {
+                            "at": "Example 5 Find values",
+                            "notes": "Equations inside the bars"
                           },
                           {
                             "at": "4.3 Area of a Triangle",
                             "notes": "Area of a triangle"
                           },
                           {
+                            "at": "Example 7 Find the equation",
+                            "notes": "Three points on one line"
+                          },
+                          {
                             "at": "4.4 Minors and Cofactors",
-                            "notes": "Minors, cofactors and the adjoint"
+                            "notes": "Minors and cofactors"
+                          },
+                          {
+                            "at": "Example 11 Find minors",
+                            "notes": "Own cofactors, borrowed cofactors"
+                          },
+                          {
+                            "at": "4.5.1 Adjoint of a matrix",
+                            "notes": "The adjoint: nine cofactors, turned"
+                          },
+                          {
+                            "at": "We state the following theorem without",
+                            "notes": "One identity runs everything"
                           },
                           {
                             "at": "Definition 4 A square matrix",
-                            "notes": "The inverse of a matrix"
+                            "notes": "When the number is zero"
+                          },
+                          {
+                            "at": "Theorem 3 The determinant",
+                            "notes": "Facts you can see"
+                          },
+                          {
+                            "at": "Theorem 4 A square matrix",
+                            "notes": "The inverse"
+                          },
+                          {
+                            "at": "Further, A = ",
+                            "notes": "Rules that come free"
+                          },
+                          {
+                            "at": "Example 15 Show",
+                            "notes": "The inverse inside an equation"
                           },
                           {
                             "at": "4.6 Applications of Determinants and",
-                            "notes": "Solving a system of equations"
+                            "notes": "When the determinant is zero"
+                          },
+                          {
+                            "at": "4.6.1 Solution of system",
+                            "notes": "Solving a system: undo the matrix"
+                          },
+                          {
+                            "at": "Example 18 The sum",
+                            "notes": "From words to a matrix"
+                          },
+                          {
+                            "at": "Example 19",
+                            "notes": "When a product hands you the inverse"
+                          },
+                          {
+                            "at": "7. Solve the system",
+                            "notes": "A system in disguise"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 12
                     }
                   ]
