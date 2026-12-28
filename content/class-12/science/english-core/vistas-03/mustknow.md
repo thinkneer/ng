@@ -42,6 +42,11 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The seals simile:** Crabeater seals like stray dogs under a banyan tree.
 - **The ending's contrast:** a million years reshape continents; one day can change a person.
 - **Hope at the end:** teenagers with the idealism to save the world.
+- **The title's two ends:** the farthest place, and a possible last day.
+- **Essay's time order:** rock 650 million, ice half a million, cities 12,000, one day.
+- **Six questions, one answer:** she asks about the future and says only *maybe*.
+- **Crabeater seal's food:** krill, not crabs; krill live on phytoplankton.
+- **Ozone layer's lesson:** Montreal Protocol 1987; the hole is slowly healing.
 - **Main themes:** geological vs human time, climate change, interdependence, education, humility and hope.
 
 ## Key formulas
@@ -55,11 +60,15 @@ Single-celled plants, grasses of the sea · photosynthesis · feed krill, fish, 
 :::
 
 :::formula Students on Ice — value points
-Geoff Green, Canadian · tired of celebrities who give nothing back · takes high-school students · future policy-makers · age of absorbing and acting · seeing retreating glaciers changes minds · ambassadors for the planet.
+Geoff Green, Canadian · tired of celebrities who give back only in a limited way · takes high-school students · future policy-makers · age of absorbing and acting · seeing retreating glaciers makes the threat real.
 :::
 
 :::formula Human impact — value points
-12,000 years of civilisation · cities, wars, population · fight over resources · fossil fuels · carbon-dioxide blanket · rising temperature · Antarctica shows the result first.
+12,000 years of civilisation · villages to megacities · rising population · competing with other species for resources · fossil fuels · carbon-dioxide blanket · rising temperature · ice sheet and Gulf Stream in question.
+:::
+
+:::formula Two ends of the title — value points
+End as a place: farthest south, 100 hours, 65.55° S · end as a time: the end of the world as we know it? · ice core: past below, one day near the top, future open · answer: maybe · hope: idealistic teenagers
 :::
 
 ## Answer skeletons
@@ -92,6 +101,7 @@ Geoff Green, Canadian · tired of celebrities who give nothing back · takes hig
 - Students on Ice had run for six years.
 - Below the ice were 180 metres of sea water.
 - Crabeater seals were seen on the ice floes.
+- Carbon dioxide was about 427 parts per million in 2025.
 
 ## Mark-losing traps
 
@@ -113,4 +123,8 @@ The text lists villages, towns, cities and megacities; do not add wars or famine
 
 :::tip Name the ship
 Akademik Shokalskiy, a Russian research vessel — a frequent 1-mark item.
+:::
+
+:::tip Maybe, not certain
+She does not say that the world will end; she says maybe, maybe not. Keep her doubt in your answer.
 :::
