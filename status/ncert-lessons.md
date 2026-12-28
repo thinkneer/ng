@@ -276,6 +276,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **28 Dec, Class 12 English vistas-05 (play):** list the objects first. Here nearly every one shuts or opens, and that gave the question, the main figure and the five-marker.
+- Compare a character's later speeches with what was said *to* them earlier: borrowed phrases are the best proof of change, and no old note had them.
+- Read Scene One again after the ending: the warning about the fall was there, and our notes had missed it.
+- Count a small word per speaker by script (*I want*: 3 in 97 speeches, then 6 in 7); the change can then be drawn.
+- Ask who hears a line. One said to the bees alone makes the last line dramatic irony.
+- Look up first-aid times: the health service now says about an hour of water for acid, not the usual 20 minutes.
 - **28 Dec, Class 12 English vistas-04 (story):** when a character says one thing and does another, put the two in columns: the plot, the character sketch and the five-marker all come out of one drawing.
 - Draw a *who knows what* grid for a story with secrets. It shows at once where notes and extract answers have given a character knowledge they lack.
 - Ask of each big claim "who really did that?": the old notes had Sadao saving the man from a plan he had agreed to.

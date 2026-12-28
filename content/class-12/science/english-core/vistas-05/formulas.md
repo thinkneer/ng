@@ -20,6 +20,14 @@ Open gate = openness to people · bees sing = how you listen · weed garden = la
 Mother forbids on hearsay, forgives him out of pity · Derry: face not important, "I want the world" · runs three miles back · ladder falls · Derry kneels, weeps · tragedy and hope · open ending
 :::
 
+:::formula Shut and open — value points
+Wall / gate · ears / bees · locked room / the world · file / friend · door at home / gate opened by Derry's own hand
+:::
+
+:::formula Proof that Derry has changed — value points
+Laughs · asks questions · gives his name · uses Mr Lamb's words to his mother · says "I want" · refuses pity · opens the gate · kneels and weeps for someone else
+:::
+
 :::formula Themes and craft — value points
-Appearance vs reality (title pun) · disability and society · isolation vs engagement · hatred as the real wound · loneliness of the kind · change through acceptance · radio play, three scenes, sounds as stage directions, dialogue-driven, symbolic garden, soliloquy to the bees
+Appearance vs reality (title pun) · disability and society · isolation vs engagement · hatred as the real wound · loneliness of the kind · change through acceptance · radio play, three scenes, sounds as stage directions, dialogue-driven, symbolic garden, soliloquy to the bees, foreshadowing (Derry's warning), dramatic irony (the line he never hears)
 :::

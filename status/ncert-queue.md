@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 english-core vistas-05 · 2026-12-28 13:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -323,7 +322,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core vistas-02 · 28 Dec 2026
 - [x] english-core vistas-03 · 28 Dec 2026
 - [x] english-core vistas-04 · 28 Dec 2026
-- [ ] english-core vistas-05
+- [x] english-core vistas-05 · 28 Dec 2026
 - [ ] english-core vistas-06
 - [ ] maths ch-01
 - [ ] maths ch-02
@@ -547,3 +546,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 07:30 UTC · Class 12 · english-core vistas-02 The Tiger King · detailed pass: 6 new sections on the three hidden truths, fear, wartime clues, real tiger hunts and ecology; 8 drawings, 2 videos, questions 27→34, cards 9→11, 3 timeline events, 3 dictionary words; lessons condensed · next: english-core vistas-03
 - 2026-12-28 09:50 UTC · Class 12 · english-core vistas-03 Journey to the End of the Earth · detailed pass: 11 → 15 sections (two ends in one title; testing her numbers; what the ice has told us since; should anyone go at all; pairing), slips fixed (Must know said rich visitors *give nothing back*, listed *wars* and *ambassadors*; a card had three ecospheres), 8 drawings (`scripts/art/ice-core.py`), first `ng-draw`, 28 → 35 questions, deck 9 → 12, 2 videos (SciShow, Natural History Museum), 3 dictionary words, 3 timeline events · X: not searched · next: english-core vistas-04
 - 2026-12-28 11:32 UTC · Class 12 · english-core vistas-04 The Enemy · detailed pass: 6 new sections (words and hands; why Hana helps; two sickbeds; the rules of war; the boat plan; pairing), five slips fixed (Hana did not faint; Sadao agreed to the assassins), new drawings (`scripts/art/enemy.py`), first `ng-draw`, 27 → 35 questions, deck 9 → 12, 2 videos, 2 timeline events, 3 dictionary words · next: english-core vistas-05
+- 2026-12-28 13:31 UTC · Class 12 · english-core vistas-05 On the Face of It · detailed pass: 7 new drawings and 8 card motifs, 4 new sections, 1 video, questions 27 → 35, deck 9 → 12, 3 dictionary words, 2 timeline events · next: english-core vistas-06 Memories of Childhood
