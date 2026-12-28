@@ -261,61 +261,17 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Drawing:** `scripts/art/*.py` helpers import with `importlib.import_module('last-lesson')` (needs `pip install shapely`); 100 × 80 motifs serve beats, who-is-who and the main figure; motifs with words need a wordless version below scale 0.9 (9 px rule); a plain `<figure>` prints in a wider serif, leave 10 % more room; dark panels use fixed `#33312c`.
 - oEmbed answers plain curl; Wikimedia's image host answers 429 for some minutes, retry in the background.
 
+### English Core flamingo-08, poems 01–05, Vistas 01–02, detailed pass (condensed 28 Dec 2026)
+- **Where the one question comes from:** an idiom in the title taken literally (*Going Places*: where feet go, where the mind goes); the small word that repeats (three *buts*); what stops and what begins; what pulls against the band; one request and all its answers; the subject of each verb; the book's own word (*intersection* = who crosses); what a character never learns and who hides it. It gives the main figure, the `ng-draw`, a mnemonic, a card and a five-mark plan.
+- **Count by script:** words, commas, full stops, rhyme partners, syllables, turns in unmarked dialogue, details told to each listener, animals shot. A count corrects old notes ("no rhyme scheme", *wool / pull*, *nearly three hundred*, "killed a hundred").
+- **Read hedges and modals:** *nearly*, *perhaps*, *will* against *would*, brackets as stage directions, a loose phrase that leans on the wrong person. Teach a safe wording instead of taking a side.
+- **Search every file for the slip you just fixed**, and for words the text never uses. Old case answers, model diaries and Must know keep it longest.
+- **Give the open question its own section** with yes, no and both. For proofs, say what each shows and what it leaves open. For a book question on today's politics, name the condition and the cure, never a person or party.
+- **One real, checked thing beside a fiction:** a ring's weight, growers' share of ₹100, a stamp's first day, a policeman treated with penicillin in 1941. Tell the uncomfortable half too, and say when a fact is background, not evidence.
+- **A satire's jokes are dated:** list its references (planes, bulletins, rules) as clues to the time. If the first printing cannot be found, give no year.
+- **Turn a big number into dots or squares:** 4,800 dots for 300 rupees with 2¼ in gold; 70 + 29 + 1 squares. A dashed line with a dash of 0 and round caps draws thousands of dots in 2 KB.
+- **Drawing:** `aunt-jennifer.py` has a good tiger and a hand, `tiger-king.py` a tiger's face, a crown and a wooden toy, `third-level.py` hats, station and envelopes. Things that must stay dark need `SLATE`, never `currentColor`. Raw `<figcaption>` needs `<em>`. Leave 10 % on the right of a plain `<figure>`. Pins go in a motif's empty upper corner.
+- **Rerun safely:** keep the first notes in `/tmp` and rebuild from them with one script; a second run then changes nothing twice.
+
 ## Run notes (newest first)
-_Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
-
-**28 Dec 2026 · English Core vistas-01**
-- Take the book's own question literally. An *intersection* is a crossing, so ask who and what uses it: Charley returned, his bills were refused, Sam remained, the letter reached us. Four words gave the main figure, the `ng-draw`, a mnemonic and a five-mark plan.
-- With an unreliable narrator, list each proof with what it shows and what it leaves open. The weak spot is the same each time: one witness.
-- Check a fantasy's facts. The stamp and its date are real and the note sizes are right, but the real station of 1894 had no two levels; it explains *how* the story convinces.
-- Give nostalgia its other half from history (the 1894 strike), in our own voice, and say that the story does not mention it.
-- Read *nearly* carefully: *three hundred dollars, nearly all we had* had become *nearly 300* in four files.
-- When the book asks for a comparison with a Class 11 text, read that text's PDF too (kehb105).
-
-**28 Dec 2026 · English Core poem-05**
-- Ask *who is the subject of each verb?* In twelve lines *she* comes twice: *was mastered by* (passive) and *made* (active). Grammar gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
-- List what the poem lets us see of each person. Only her hands and only his ring: two dotted outlines say it faster than a paragraph.
-- Say every rhyme aloud before calling it a near rhyme. *Wool / pull* had been wrong in three files and in a question's key.
-- A symbol of weight deserves a real weight: a ring and a one-rupee coin are both about 3 grams, and a student can test it on a finger.
-- Give an open question its own section (*did the tigers set her free?*) with yes, no and both; it stops the "rebel" answer.
-- Check the tense: a poem that says *will* has a living character in it.
-
-**28 Dec 2026 · English Core poem-04**
-- When a poem is about people who want something, write the request in one line and list every answer it gets. One customer asked for; a glance, a buy-out, torn grass, the way, gas and a mercy given. That made the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
-- Read the brackets like stage directions: *(this crossly)* comes twice, so all the farmers say aloud is cross and the gentle part is unsaid.
-- Test "no rhyme scheme" by script before writing it: all 51 lines have a partner, and *vain* waits eleven lines for its first one. "Always rhymed, never in a fixed pattern" is truer than "irregular".
-- An oxymoron can be drawn: a kind front and the shadow it throws.
-- A social poem needs one checked number from India today (growers' share of ₹100); it turns the book's discussion question into something to work out.
-- Dark small shapes (berries) also need `SLATE`; in dark mode `currentColor` turned them white.
-
-**28 Dec 2026 · English Core poem-03**
-- Take the poem's own metaphor as a machine: if a band *binds*, what pulls the other way? Four pulls and eight flowers gave the opening picture, the main figure, the `ng-draw` and the plan of a five-marker.
-- Mark the full stops on the rhyme scheme. In Keats's 24 lines there are three sentences, and both inner stops fall inside a rhyme pair, so rhyme carries the argument across. Say what the page shows, not what the poet intended.
-- Collect the nouns: bower, boon, covert, brake are all shelters. One shared word answers "what do they have in common?" better than a list.
-- Check a paraphrase for words the poem never uses: *search for happiness* had spread to notes, Must know and three answers.
-- Count syllables aloud: it exposed the word *still* that the book leaves out of line 3.
-- Read what a study compared before using it (23 pairs, old records, no drawing of lots) and give students both halves: supports, does not prove.
-
-**27 Dec 2026 · English Core poem-02**
-- When a poem is a request, ask of every scene *what stops, and what begins?* Two columns with a pause sign between them gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
-- List a poem's modal verbs in order (will, let's, would, perhaps, can, will). They show how sure the poet is, and stop students writing an imagined scene as a fact.
-- Look for a time when the poem's wish came partly true, and tell the uncomfortable half: quiet seas in 2001 and quiet ground in 2020 were forced, the poet's silence is chosen.
-- Our own rule can be broken by our own old block: Must know said *winter is your example* while the step diagram gave it as the poem's words. Search every file for the trap you warn about.
-- Figure text prints in a wider serif inside a plain `<figure>`: leave 10 % on the right (a label was cut again; content-check does not see it).
-
-**27 Dec 2026 · English Core poem-01**
-- For a short poem, look for the small joining word that repeats. Three *buts* turn *My Mother at Sixty-six* (away, back, under); they gave the main figure, the `ng-draw`, a mnemonic and a two-marker.
-- Count the poem's words and punctuation by script and draw them in their true places: 110 words, 17 commas, 3 buts and no full stop make the *Notice* box visible.
-- Parse the loose phrases: *standing a few yards away* leans on the poet, though guides give it to the mother. Teach a safe wording instead of taking a side.
-- Set what is said beside what is felt (four words out of 110). Label the guessed thoughts as our guess.
-- A checked fact about the writer can change a poem (the real mother lived 29 years more); mark it as background, not evidence.
-- Hair, coats and other things that must stay dark need `SLATE`, never `currentColor`: in dark mode the daughter turned white-haired. Raw `<figcaption>` needs `<em>`, not asterisks.
-
-**27 Dec 2026 · English Core flamingo-08**
-- Take an idiom in a title literally before calling it ironic. *Going Places*: list where her feet go and, above each, where her mind goes. Two rows of five gave the irony, the `ng-draw` and the plan of the five-marker.
-- In unmarked dialogue, count the turns to find the speaker. The line *though he'd like to* had been given to Geoff about the father in our notes; the turns make it the father, about Geoff, and it answers the book's own question.
-- When a character tells one story to several people, count the details each listener gets. The numbers (6, 1, 10, 2, 11) show trust and fear better than adjectives.
-- Follow the pronouns: she, I, you, she is a camera moving in and out, and it draws as four small pictures.
-- "Benefits and disadvantages" questions need a test at the end (*has the dream a next step?*), and a study read in the original paper gives the side note its weight.
-- Pins: put them in the empty upper corner of a motif, not beside its label; at phone size a pin at label height hides the first letter.
-- Build scripts end up in `/tmp`: run repo checks after `cd /home/user/ng` in the same line, joined so that a failed build stops them.
+_Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
