@@ -15,7 +15,7 @@ Stars are estimates of how often each item type appears in Q1: ★★★ every y
 ## Must-know lines and definitions
 
 - **Section A:** 22 marks — Q1 unseen passage 12, Q2 case-based/factual passage 10.
-- **Q1 passage:** discursive or narrative, about 400–450 words, about ten items.
+- **Q1 passage:** factual, discursive or narrative; about 400–450 words, ten items.
 - **Time for Q1:** 18–20 minutes; do Section A first.
 - **Pass 1 (skim):** first paragraph, first sentence of each paragraph, last paragraph; label paragraphs.
 - **Pass 2 (scan):** read questions, underline keywords, locate each in the text, read around it.
@@ -26,6 +26,7 @@ Stars are estimates of how often each item type appears in Q1: ★★★ every y
 - **True/false rule:** partly true = false; check exact wording.
 - **1-mark short answer:** lift the phrase from the text; no rewriting.
 - **2-mark short answer:** about 40 words, two sentences, two points.
+- **"How far" item:** judgement first, then the proof from the passage.
 - **Negatives to check:** not, except, least, never, only.
 - **Function of an example:** to illustrate, contrast, emphasise, make concrete, appeal to experience.
 

@@ -495,5 +495,110 @@
   "topic": "One-one and onto functions",
   "hint": "For onto, solve $y=f(x)$ for $x$ and check it is allowed.",
   "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "maths-ch-01-q13",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Let $A=\\mathbb R-\\{2\\}$ and $B=\\mathbb R-\\{3\\}$. Show that the function $f:A\\to B$ given by $f(x)=\\dfrac{3x+1}{x-2}$ is one-one and onto.",
+  "model_answer": "*How much to write: about 15 lines · 8 minutes. Two labelled parts, then one closing line.*\n\n**Given:** $f:A\\to B$, $f(x)=\\dfrac{3x+1}{x-2}$, with $A=\\mathbb R-\\{2\\}$, $B=\\mathbb R-\\{3\\}$<br>\n**To prove:** $f$ is <u>one-one</u> and <u>onto</u>\n\n**One-one.** Let $x_1,x_2\\in A$ with <u>$f(x_1)=f(x_2)$</u>:\n\n$$\\dfrac{3x_1+1}{x_1-2}=\\dfrac{3x_2+1}{x_2-2}$$\n\n$$(3x_1+1)(x_2-2)=(3x_2+1)(x_1-2)$$\n\nBoth sides contain $3x_1x_2-2$. Cancelling it:\n\n$$\\begin{aligned}-6x_1+x_2&=-6x_2+x_1\\\\ 7x_2&=7x_1\\\\ x_1&=x_2\\end{aligned}$$\n\nSo $f$ is **one-one**.\n\n**Onto.** Let $y\\in B$ be any element, so $y\\ne3$. Put $y=f(x)$:\n\n$$\\begin{aligned}y(x-2)&=3x+1\\\\ x(y-3)&=2y+1\\\\ x&=\\dfrac{2y+1}{y-3}\\end{aligned}$$\n\nThis $x$ is <u>real, because $y\\ne3$</u>.\n\n**Is $x$ in $A$?** If $\\dfrac{2y+1}{y-3}=2$, then $2y+1=2y-6$, that is $1=-6$, which is false. So <mark>$x\\ne2$, and $x\\in A$</mark>.\n\nEvery $y\\in B$ therefore has a pre-image in $A$ with $f(x)=y$: range $=$ codomain, and $f$ is **onto**.\n\n$$\\boxed{f\\text{ is one-one and onto}}$$\n\n:::tip Your answer must contain\n- the start $f(x_1)=f(x_2)$ and the end $x_1=x_2$\n- $x$ written in terms of $y$\n- the check that this $x$ is never $2$\n- a separate conclusion for one-one and for onto\n:::\n\n**Marks are lost for:** stopping at $x=\\dfrac{2y+1}{y-3}$ without saying why it lies in $A$; testing with numbers instead of $x_1$ and $x_2$.",
+  "scheme": [
+   {
+    "step": "$f(x_1)=f(x_2)$ written and cross-multiplied",
+    "marks": 1
+   },
+   {
+    "step": "$x_1=x_2$, so $f$ is one-one",
+    "marks": 1.5
+   },
+   {
+    "step": "$x=\\dfrac{2y+1}{y-3}$ for any $y\\in B$",
+    "marks": 1
+   },
+   {
+    "step": "$x$ is real as $y\\ne3$, and $x\\ne2$, so $x\\in A$",
+    "marks": 1
+   },
+   {
+    "step": "Range $=$ codomain, so $f$ is onto",
+    "marks": 0.5
+   }
+  ],
+  "topic": "One-one and onto functions",
+  "hint": "One-one: start from $f(x_1)=f(x_2)$ and cross-multiply. Onto: solve $y=f(x)$ for $x$, then ask which value $x$ must never take.",
+  "source_note": "Likely 2027 run 2026-12-28"
+ },
+ {
+  "id": "maths-ch-01-q14",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A relation $R$ on $\\mathbb N\\times\\mathbb N$ is defined by $(a,b)\\,R\\,(c,d)$ if and only if $a^2+d^2=b^2+c^2$. Check whether $R$ is reflexive, symmetric and transitive. Is $R$ an equivalence relation?",
+  "model_answer": "*How much to write: about 15 lines · 8 minutes. One labelled part for each property.*\n\n**Given:** $(a,b)\\,R\\,(c,d)$ means $a^2+d^2=b^2+c^2$, for natural numbers $a,b,c,d$<br>\n**To find:** whether $R$ is <u>reflexive</u>, <u>symmetric</u> and <u>transitive</u>\n\n**Reflexive.** For any $(a,b)\\in\\mathbb N\\times\\mathbb N$,\n\n$$a^2+b^2=b^2+a^2$$\n\nSo <u>$(a,b)\\,R\\,(a,b)$</u>, and $R$ is **reflexive**.\n\n**Symmetric.** Let $(a,b)\\,R\\,(c,d)$. Then $a^2+d^2=b^2+c^2$. Reading it from right to left:\n\n$$c^2+b^2=d^2+a^2$$\n\nThis is the condition for <u>$(c,d)\\,R\\,(a,b)$</u>, so $R$ is **symmetric**.\n\n**Transitive.** Let $(a,b)\\,R\\,(c,d)$ and $(c,d)\\,R\\,(e,f)$. Then\n\n$$\\begin{aligned}a^2+d^2&=b^2+c^2\\\\ c^2+f^2&=d^2+e^2\\end{aligned}$$\n\nAdding, and cancelling $c^2+d^2$ from both sides:\n\n$$a^2+f^2=b^2+e^2$$\n\nSo <mark>$(a,b)\\,R\\,(e,f)$</mark>, and $R$ is **transitive**.\n\n$R$ is reflexive, symmetric and transitive.\n\n$$\\boxed{R\\text{ is an equivalence relation}}$$\n\n:::tip Your answer must contain\n- general pairs $(a,b)$, $(c,d)$, $(e,f)$, never particular numbers\n- the condition rewritten in the right order for $(c,d)\\,R\\,(a,b)$\n- both equations written before they are added\n- the last line naming all three properties\n:::\n\n**Marks are lost for:** writing only \"it is symmetric\" with no equation; taking square roots or cancelling squares one at a time; leaving out the conclusion.",
+  "scheme": [
+   {
+    "step": "Reflexive: $a^2+b^2=b^2+a^2$",
+    "marks": 1
+   },
+   {
+    "step": "Symmetric: $c^2+b^2=d^2+a^2$, so $(c,d)\\,R\\,(a,b)$",
+    "marks": 1.5
+   },
+   {
+    "step": "Transitive: both equations written and added",
+    "marks": 1
+   },
+   {
+    "step": "$a^2+f^2=b^2+e^2$, so $(a,b)\\,R\\,(e,f)$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: equivalence relation",
+    "marks": 0.5
+   }
+  ],
+  "topic": "Equivalence relations",
+  "hint": "For transitive, write the condition for both given pairs, add the two equations and see what cancels.",
+  "source_note": "Likely 2027 run 2026-12-28"
+ },
+ {
+  "id": "maths-ch-01-q15",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A relation $S$ from $\\mathbb R$ to $[0,\\infty)$ is given by $S=\\{(x,y):y=x^2+3\\}$. Draw its graph. Is $S$ a function? If it is, decide whether it is one-one and whether it is onto, giving reasons.",
+  "model_answer": "*How much to write: a graph and about 8 lines · 8 minutes.*\n\n**Given:** $y=x^2+3$, domain $\\mathbb R$, codomain $[0,\\infty)$\n\n**Graph.** A parabola opening upwards, <u>lowest point $(0,3)$</u>.\n\nPoints: $(0,3)$, $(\\pm1,4)$, $(\\pm2,7)$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"Parabola y equals x squared plus 3 with lowest point (0, 3). The line y = 4 cuts it at x = -1 and x = 1. The line y = 1 does not meet it.\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" font-size=\"12\"><path d=\"M20,200 H300 M160,216 V14\"/><path d=\"M294,196 L300,200 L294,204 M156,20 L160,14 L164,20\"/><path class=\"u\" stroke-width=\"2.4\" d=\"M56,24.3 Q160,267.7 264,24.3\"/><path d=\"M60,128 H262\" stroke=\"#E0B400\" stroke-width=\"2\"/><path d=\"M60,182 H262\" stroke-dasharray=\"5 4\"/><path d=\"M120,128 V200 M200,128 V200\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><circle cx=\"120\" cy=\"128\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"128\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"160\" cy=\"146\" r=\"3.5\" fill=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"166\" y=\"162\">(0, 3)</text><text x=\"268\" y=\"132\">y = 4</text><text x=\"268\" y=\"186\">y = 1</text><text x=\"120\" y=\"215\" text-anchor=\"middle\">−1</text><text x=\"200\" y=\"215\" text-anchor=\"middle\">1</text><text x=\"148\" y=\"215\">O</text><text x=\"304\" y=\"204\">x</text><text x=\"168\" y=\"20\">y</text><text x=\"170\" y=\"50\">y = x² + 3</text></g></svg>\n<figcaption>The line y = 4 meets the curve twice; the line y = 1 never meets it.</figcaption>\n</figure>\n\n**Function?** For every real $x$, $x^2+3$ is <u>exactly one</u> number, and it lies in $[0,\\infty)$. So $S$ **is a function**. (Every vertical line meets the graph once.)\n\n**One-one?** $x=1$ and $x=-1$ both give $y=4$. <mark>Two different elements have the same image</mark>, so $S$ is **not one-one**.\n\n**Onto?** Take $y=1$, which is in the codomain $[0,\\infty)$. Then\n\n$$x^2+3=1\\ \\Rightarrow\\ x^2=-2$$\n\nNo real $x$ satisfies this, so $1$ has no pre-image. The range is <u>$[3,\\infty)$</u>, not $[0,\\infty)$, so $S$ is **not onto**.\n\n$$\\boxed{\\text{a function; neither one-one nor onto}}$$\n\n:::tip Your answer must contain\n- the parabola with $(0,3)$ marked and both axes named\n- the reason it is a function: one $y$ for each $x$\n- one pair of numbers that breaks one-one\n- one element of the codomain with no pre-image, or range $\\ne$ codomain\n:::\n\n**Marks are lost for:** a parabola drawn through the origin; saying \"not onto\" without comparing the range $[3,\\infty)$ with the codomain $[0,\\infty)$.",
+  "scheme": [
+   {
+    "step": "Graph: upward parabola, lowest point $(0,3)$, axes named",
+    "marks": 1.5
+   },
+   {
+    "step": "A function: each real $x$ has exactly one image in $[0,\\infty)$",
+    "marks": 1
+   },
+   {
+    "step": "Not one-one: $1$ and $-1$ both go to $4$",
+    "marks": 1
+   },
+   {
+    "step": "Not onto: $1$ has no pre-image, as the range is $[3,\\infty)$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: a function, neither one-one nor onto",
+    "marks": 0.5
+   }
+  ],
+  "topic": "One-one and onto functions",
+  "hint": "Think of straight lines on the graph: a vertical line tests for a function, a horizontal line tests for one-one and onto.",
+  "source_note": "Likely 2027 run 2026-12-28"
  }
 ]

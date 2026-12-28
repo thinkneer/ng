@@ -160,6 +160,9 @@ All 13 chapters now have `cards.json` (136 cards) and interactive blocks in `not
 - Keep answers after the colon at least a few words long in Must-know lines; very short answers ("$1$.") do not become recall cards.
 - Use `\lvert x\rvert` inside Markdown tables (a bare `|` splits the cell).
 
+## Likely 2027 questions: full-marks answers
+- **ch-01** (28 Dec 2026, scheduled run): all 4 likely questions open a full-marks answer. New in the bank, 3 `la5`: `maths-ch-01-q13` ((3x + 1)/(x − 2) one-one and onto), `q14` (a² + d² = b² + c² on N × N, the task of the 2026-27 sample paper), `q15` (y = x² + 3: graph, function, one-one, onto). lk-01 links to `maths-w20261115-ch-01-01`. Changed: lk-02 has a fresh function (the old one is the worked example in the notes); lk-04 added, after the other choice in Q32 of the sample paper. Checked by computation. Next: ch-02 and ch-03.
+
 ## Exam mode (Site chat, 15 Nov 2026)
 - Live: Subject → Exam mode builds numbered 3-hour papers (P-01, P-02 …) from this subject's questions.json files, to `data/patterns/class-12/maths.json` and the unit marks in subject.json. Every question in the bank can appear; nothing extra is needed per question.
 - Bank check (22 Nov 2026, after the weekly refresh): 280 questions; 5 fresh papers, target 4 (met). Add next: nothing. Fresh questions per type: MCQ 5, A–R 16, 2-mark 6, 3-mark 5, 5-mark 5, case 7. More questions = more papers before repeats; each type must keep its pattern marks (MCQ/A–R 1, vsa2 2, sa3 3, case 4, la5 5).
