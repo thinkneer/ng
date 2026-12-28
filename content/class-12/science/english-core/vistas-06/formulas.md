@@ -23,3 +23,7 @@ Elder brother, university student · explains untouchability · landlord's man a
 :::formula Shared themes — value points
 Marginalised communities · childhood discovery of discrimination · loss of dignity · race vs caste · physical resistance vs education · Judewin's submission vs Annan's advice · autobiography as protest · we too are human beings
 :::
+
+:::formula Two days in hands — value points
+Zitkala-Sa seized: blanket, chair, scissors · Bama's people kept off: string, bow, street · stripped and indignities, words in both parts · both answer with a pen: articles from 1900, Karukku 1992 · dignity needs no condition
+:::
