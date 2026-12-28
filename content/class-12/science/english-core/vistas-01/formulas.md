@@ -17,11 +17,19 @@ where Charley went to school · big frame houses, huge lawns · trees meeting ov
 :::
 
 :::formula Money and the search — value points
-Modern bills taken as fake, clerk suspects a cheat, Charley fears jail · withdrew nearly 300 dollars · bought under 200 dollars of old-style currency · 1894 money buys more · never found corridor · Louisa worried, he stopped · now both search every weekend
+Modern bills taken as fake, clerk suspects a cheat, Charley fears jail · withdrew 300 dollars, nearly all they had · bought under 200 dollars of old-style currency · 1894 money buys more · never found corridor · Louisa worried, he stopped · now both search every weekend
 :::
 
 :::formula First-day cover — value points
 New stamp posted on issue day · addressed to grandfather, Galesburg · six-cent Garfield stamp · postmark July 18, 1894 · Sam's letter: found it, two weeks there, piano and porch singing, lemonade, keep looking · Sam bought 800 dollars of old money · hay, feed and grain · psychiatrist useless in 1894
+:::
+
+:::formula Time and space — value points
+One station, two times · Charley returned · modern bills refused · Sam remained · letter reached us through Granddad's album · envelope opened now, written July 1894
+:::
+
+:::formula The Third Level and The Adventure — value points
+Both: ordinary man, train or station, library check, one paper proof, a friend who explains · Charley: the past, 1894, sealed letter, doctor's wish theory · Gaitonde: another present, Marathas win Panipat 1761, torn page, scientist's many-worlds theory
 :::
 
 :::formula Themes — value points
