@@ -4,8 +4,30 @@
     "kind": "figure",
     "title": "Graph of y = sin⁻¹x",
     "svg": "ref: notes#ch02-arcsin-graph",
-    "back": "Rises from $(-1,-\\frac\\pi2)$ through the origin to $(1,\\frac\\pi2)$. Domain $[-1,1]$, range $[-\\frac\\pi2,\\frac\\pi2]$: the sine curve reflected in $y=x$.",
-    "stars": 2,
+    "back": "Rises from $(-1,-\\frac\\pi2)$ through the origin to $(1,\\frac\\pi2)$: the sine curve mirrored in $y=x$.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch02-arccos-graph",
+    "kind": "figure",
+    "title": "Graph of y = cos⁻¹x",
+    "svg": "ref: notes#ch02-arccos-graph",
+    "back": "Falls from $(-1,\\pi)$ through $(0,\\frac\\pi2)$ to $(1,0)$. Never below the $x$-axis.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "two-homes",
+    "kind": "figure",
+    "title": "Two homes for six functions",
+    "svg": "ref: notes#ch02-two-homes",
+    "back": "Right half: sin, tan, cosec. Upper half: cos, cot, sec. Negative inputs show the difference.",
+    "stars": 3,
     "tags": [
       "diagram"
     ]
@@ -49,6 +71,17 @@
     "stars": 3
   },
   {
+    "id": "zigzag-graph",
+    "kind": "figure",
+    "title": "Which angle, at home?",
+    "svg": "ref: notes#ch02-zigzag",
+    "back": "$\\sin^{-1}(\\sin\\theta)$ equals $\\theta$ only on the gold piece. Elsewhere it folds back home.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "arcsin-of-sin",
     "kind": "formula",
     "title": "When does sin⁻¹(sin θ) = θ?",
@@ -79,6 +112,17 @@
     "stars": 2
   },
   {
+    "id": "triangle-for-inverse",
+    "kind": "figure",
+    "title": "Draw the triangle",
+    "svg": "ref: notes#ch02-triangle",
+    "back": "Name the inside $\\theta$, put the ratio on two sides, find the third. The home gives the sign.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "domain-shift",
     "kind": "formula",
     "title": "Domain of sin⁻¹(ax + b)",
@@ -92,5 +136,13 @@
     "title": "Substitution for simplest form",
     "tex": "\\begin{aligned}\\sqrt{a^2-x^2}&:\\ x=a\\sin\\theta\\\\a^2+x^2&:\\ x=a\\tan\\theta\\end{aligned}",
     "back": "And $\\sqrt{x^2-a^2}$: $x=a\\sec\\theta$. After simplifying, go back to $x$ with $\\theta=\\sin^{-1}\\frac xa$ and so on."
+  },
+  {
+    "id": "false-root",
+    "kind": "formula",
+    "title": "Equations: solve, then test",
+    "tex": "\\begin{gathered}2\\sin^{-1}x=\\cos^{-1}x\\\\x=\\tfrac12\\ \\text{ or }\\ x=-1\\ ?\\end{gathered}",
+    "back": "Test both. At $x=-1$ the sides are $-\\pi$ and $\\pi$: rejected. Only $x=\\frac12$ fits.",
+    "stars": 2
   }
 ]

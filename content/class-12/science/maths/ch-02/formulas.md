@@ -14,17 +14,37 @@
 ## Rules
 
 :::formula Negative arguments
-$\sin^{-1}(-x)=-\sin^{-1}x$   $\tan^{-1}(-x)=-\tan^{-1}x$   $\operatorname{cosec}^{-1}(-x)=-\operatorname{cosec}^{-1}x$<br>
-$\cos^{-1}(-x)=\pi-\cos^{-1}x$   $\cot^{-1}(-x)=\pi-\cot^{-1}x$   $\sec^{-1}(-x)=\pi-\sec^{-1}x$
+$\sin^{-1}(-x)=-\sin^{-1}x$<br>
+$\tan^{-1}(-x)=-\tan^{-1}x$<br>
+$\operatorname{cosec}^{-1}(-x)=-\operatorname{cosec}^{-1}x$<br>
+$\cos^{-1}(-x)=\pi-\cos^{-1}x$<br>
+$\cot^{-1}(-x)=\pi-\cot^{-1}x$<br>
+$\sec^{-1}(-x)=\pi-\sec^{-1}x$
 :::
 
 :::formula Cancelling
-$\sin^{-1}(\sin\theta)=\theta$ for $\theta\in\left[-\dfrac\pi2,\dfrac\pi2\right]$   $\cos^{-1}(\cos\theta)=\theta$ for $\theta\in[0,\pi]$   $\tan^{-1}(\tan\theta)=\theta$ for $\theta\in\left(-\dfrac\pi2,\dfrac\pi2\right)$<br>
+$\sin^{-1}(\sin\theta)=\theta$ for $\theta\in\left[-\dfrac\pi2,\dfrac\pi2\right]$<br>
+$\cos^{-1}(\cos\theta)=\theta$ for $\theta\in[0,\pi]$<br>
+$\tan^{-1}(\tan\theta)=\theta$ for $\theta\in\left(-\dfrac\pi2,\dfrac\pi2\right)$<br>
 $\sin(\sin^{-1}x)=x$ for all $x\in[-1,1]$
 :::
 
+:::formula Turning over
+$\sec^{-1}x=\cos^{-1}\dfrac1x$<br>
+$\operatorname{cosec}^{-1}x=\sin^{-1}\dfrac1x$ for $|x|\ge1$<br>
+$\cot^{-1}x=\tan^{-1}\dfrac1x$ for $x>0$<br>
+$\cot^{-1}x=\pi+\tan^{-1}\dfrac1x$ for $x<0$
+:::
+
+:::formula Reading off a triangle
+$\cos(\sin^{-1}x)=\sin(\cos^{-1}x)=\sqrt{1-x^2}$<br>
+$\tan(\sin^{-1}x)=\dfrac{x}{\sqrt{1-x^2}}$ for $|x|<1$
+:::
+
 :::formula Complementary pairs (useful in objective questions)
-$\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$   $\tan^{-1}x+\cot^{-1}x=\dfrac\pi2$   $\sec^{-1}x+\operatorname{cosec}^{-1}x=\dfrac\pi2$
+$\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$<br>
+$\tan^{-1}x+\cot^{-1}x=\dfrac\pi2$<br>
+$\sec^{-1}x+\operatorname{cosec}^{-1}x=\dfrac\pi2$
 :::
 
 ## Values to know
@@ -50,6 +70,8 @@ $\sin^{-1}x+\cos^{-1}x=\dfrac\pi2$   $\tan^{-1}x+\cot^{-1}x=\dfrac\pi2$   $\sec^
 
 - $\tan^{-1}\dfrac{\cos x}{1-\sin x}=\dfrac\pi4+\dfrac x2$;  $\tan^{-1}\dfrac{\cos x-\sin x}{\cos x+\sin x}=\dfrac\pi4-x$
 - $\tan^{-1}\dfrac{\sqrt{1+x^2}-1}{x}=\dfrac12\tan^{-1}x$;  $\tan^{-1}\sqrt{\dfrac{1-\cos x}{1+\cos x}}=\dfrac x2$ for $0\lt x\lt\pi$
-- $\sin^{-1}\left(2x\sqrt{1-x^2}\right)=2\sin^{-1}x$ for $-\dfrac{1}{\sqrt2}\le x\le\dfrac{1}{\sqrt2}$
+- $\sin^{-1}\left(2x\sqrt{1-x^2}\right)=2\sin^{-1}x$ for $-\dfrac{1}{\sqrt2}\le x\le\dfrac{1}{\sqrt2}$;  $=2\cos^{-1}x$ for $\dfrac1{\sqrt2}\le x\le1$
+- $3\sin^{-1}x=\sin^{-1}(3x-4x^3)$ for $|x|\le\dfrac12$;  $3\cos^{-1}x=\cos^{-1}(4x^3-3x)$ for $\dfrac12\le x\le1$
+- $\tan^{-1}\sqrt{\dfrac{1-x}{1+x}}=\dfrac12\cos^{-1}x$ for $-1\lt x\le1$
 
 Not in boards 2026–27: sum formulas ($\tan^{-1}x+\tan^{-1}y$, $2\tan^{-1}x$).

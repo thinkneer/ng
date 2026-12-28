@@ -276,6 +276,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **28 Dec, Class 12 Maths ch-02:** a rule that students cancel blindly (sin⁻¹(sin θ) = θ) becomes one question they can always ask: *is the angle at home?* Every trap in the chapter is the same missed question.
+- Draw both branches on a unit circle: the negative-argument rules can then be seen (reflect down, or reflect across) instead of learnt as six lines.
+- On a phone a formula that ends a sentence drops to its own line and leaves the full stop or colon alone. End the sentence in words, or give each relation its own line with `<br>`.
+- Spaces between relations in a formula box vanish; three relations in a row read as one. One relation per line.
 - **28 Dec, Class 12 Maths ch-01 (first Maths detailed pass):** ask one question of every relation (*what do they share?*) and one of every function (*how many arrows land here?*). Long proofs on pairs become short once each pair's letters stand on their own side.
 - Compare our worked examples with the book's exercises first: three of ours used the book's exact numbers. Change ours and keep the book's versions in the bank.
 - Check counting claims by listing everything (512 relations on three elements take a second); it also gives true small examples for each mix of properties.

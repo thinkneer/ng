@@ -10,7 +10,8 @@ Type tags: `S` solve / find · `MCQ` 1-mark objective / A–R
 2. ★★ `S` `MCQ` $\sin^{-1}(\sin\theta)$, $\cos^{-1}(\cos\theta)$, $\tan^{-1}(\tan\theta)$ with $\theta$ outside the branch. [1–2]
 3. ★★ `MCQ` Domain and range; identify a graph. [1]
 4. ★★ `S` Value of $\sin\left(\frac\pi3-\sin^{-1}(-\frac12)\right)$, $\sin(2\sin^{-1}\frac35)$ and similar. [1–2]
-5. ★ `S` Simplest form of $\tan^{-1}(\dots)$ by a substitution. [2–3]
+5. ★★ `S` Sketch $y=\sin^{-1}x$ or $y=\cos^{-1}x$ and write its range. [1–2]
+6. ★ `S` Simplest form of $\tan^{-1}(\dots)$ by half angles or a substitution. [2–3]
 
 ## Must-know lines and definitions
 
@@ -25,6 +26,9 @@ Type tags: `S` solve / find · `MCQ` 1-mark objective / A–R
 - **Domain of $\sec^{-1}x$ and $\operatorname{cosec}^{-1}x$:** $\mathbb{R}-(-1,1)$.
 - **Never negative:** $\cos^{-1}$, $\cot^{-1}$, $\sec^{-1}$.
 - **$\sin^{-1}x$ is not:** $(\sin x)^{-1}=\dfrac{1}{\sin x}$.
+- **Two homes on the circle:** right half for sin, tan, cosec; upper half for cos, cot, sec.
+- **Turning over $\cot^{-1}x$:** $\tan^{-1}\dfrac1x$ for $x>0$; add $\pi$ for $x<0$.
+- **Three points of the $\cos^{-1}x$ graph:** $(-1,\pi)$ and $\left(0,\dfrac\pi2\right)$ and $(1,0)$.
 - **Not in boards 2026–27:** sum formulas such as $\tan^{-1}x+\tan^{-1}y$.
 
 ## Key formulas
@@ -77,8 +81,10 @@ $\dfrac\pi4+\dfrac x2$
 $\dfrac12\tan^{-1}x$
 :::
 
-:::formula Substitution for $\sqrt{a^2-x^2}$, $a^2+x^2$, $\sqrt{x^2-a^2}$
-$x=a\sin\theta$,   $x=a\tan\theta$,   $x=a\sec\theta$
+:::formula Substitutions that remove a root
+$\sqrt{a^2-x^2}$: put $x=a\sin\theta$<br>
+$\sqrt{a^2+x^2}$: put $x=a\tan\theta$<br>
+$\sqrt{x^2-a^2}$: put $x=a\sec\theta$
 :::
 
 ## Answer skeletons
@@ -95,6 +101,10 @@ Say the angle is outside the branch → rewrite with $\pi-\theta$ (sine), $2\pi-
 
 :::skeleton S · Domain (2 marks)
 Inside expression in the allowed set (e.g. $-1\le\text{inside}\le1$) [½] → solve the inequality [1] → write the interval(s) [½].
+:::
+
+:::skeleton S · Equation or sum of two angles (3 marks)
+Name the angles and take sin, cos or tan [1] → solve or simplify [1] → test the roots, or show the sum is in the branch [1].
 :::
 
 :::skeleton S · Simplest form (3 marks)
@@ -117,8 +127,18 @@ Substitute or use half-angle identities [1] → reduce the inside to $\tan(\dots
 - Value of $\tan\left(\cos^{-1}\dfrac45\right)$: $\dfrac34$.
 - Domain of $\sin^{-1}(2x-1)$: $[0,1]$.
 - Domain of $\cos^{-1}(3x-2)$: $\left[\dfrac13,1\right]$.
+- Value of $\sin^{-1}(\sin3)$, 3 in radians: $\pi-3$.
+- Range of $2\cos^{-1}x$: $[0,2\pi]$.
 
 ## Mark-losing traps
+
+:::tip Cot of a negative number
+$\cot^{-1}(-1)=\dfrac{3\pi}4$, not $-\dfrac\pi4$: cot and tan inverses live in different homes.
+:::
+
+:::tip Untested roots
+After taking sin, cos or tan of both sides, put every root back into the given equation.
+:::
 
 :::tip Negative answer from $\cos^{-1}$
 $\cos^{-1}$, $\cot^{-1}$ and $\sec^{-1}$ are never negative: use $\pi-\dots$ for a negative argument.
