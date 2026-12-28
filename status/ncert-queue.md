@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core vistas-02 · 2026-12-28 07:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -320,7 +319,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core poem-04 · 28 Dec 2026
 - [x] english-core poem-05 · 28 Dec 2026
 - [x] english-core vistas-01 · 28 Dec 2026
-- [ ] english-core vistas-02
+- [x] english-core vistas-02 · 28 Dec 2026
 - [ ] english-core vistas-03
 - [ ] english-core vistas-04
 - [ ] english-core vistas-05
@@ -544,3 +543,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 01:35 UTC · Class 12 · english-core poem-04 A Roadside Stand (detailed pass) · 7 → 14 sections (what is said and left unsaid; one request, six answers; rhyme that bends and one that waits; villages and cities; pairing), slips fixed (the signs are not *misspelled*, their letters are turned; the formula sheet had the good-doers after the window), 12 own drawings (`scripts/art/roadside-stand.py`), first `ng-draw`, first `ng-numerical` in a poem here, 28 → 35 questions, deck 8 → 12, 3 new dictionary entries, 2 timeline events (1935, 2024) · no video (none that teaches the poem better than the page) · X: not searched · recipe and layout map were already there · next: english-core poem-05
 - 2026-12-28 03:55 UTC · Class 12 · english-core poem-05 Aunt Jennifer's Tigers (detailed pass) · 8 → 13 sections (mastered by, but she made; did the tigers set her free; whose tigers are they; the sound of the lines; pairing), slips fixed (*wool / pull* is a full rhyme, not a near one, in notes, Must know and q13; the aunt is alive in the poem; her age is never given), 11 own drawings (`scripts/art/aunt-jennifer.py`), first `ng-draw`, 25 → 32 questions, deck 8 → 11, 3 new dictionary entries, 2 timeline events (1870, 1971) · no video (none found that teaches the poem better than the page) · X: not searched · recipe and layout map were already there · next: english-core vistas-01
 - 2026-12-28 05:28 UTC · Class 12 · english-core vistas-01 The Third Level (detailed pass) · 9 → 15 sections (four proofs, one witness; four travellers between two times; real facts under an impossible stair; was 1894 so peaceful; beside *The Adventure*; pairing), slips fixed (*nearly 300 dollars*: it was 300, nearly all they had; a card that said no wars for forty years, the first was twenty years off), 12 own drawings (`scripts/art/third-level.py`), first `ng-draw`, 26 → 34 questions, deck 9 → 12, 1 video (TED-Ed, nostalgia), 2 new dictionary entries, 2 timeline events (1894, 1913; 1950 made exact) · X: not searched · recipe and layout map were already there · next: english-core vistas-02
+- 2026-12-28 07:30 UTC · Class 12 · english-core vistas-02 The Tiger King · detailed pass: 6 new sections on the three hidden truths, fear, wartime clues, real tiger hunts and ecology; 8 drawings, 2 videos, questions 27→34, cards 9→11, 3 timeline events, 3 dictionary words; lessons condensed · next: english-core vistas-03

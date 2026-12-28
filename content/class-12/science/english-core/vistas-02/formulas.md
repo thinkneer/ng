@@ -27,3 +27,11 @@ Son's third birthday · neglected son · toyshop · worth 2¼ annas, quoted 300 
 :::formula Satire and themes — value points
 Conceit of rulers · minions obey from fear · colonial greed · fate vs will · wildlife slaughter / conservation · dramatic irony · hyperbole · humour · twist ending
 :::
+
+:::formula Fear and the three lies — value points
+King fears for his throne: rings · dewan fears the gun and temper: zoo tiger · hunters fear for jobs: hide the miss · shopkeeper fears Emergency rules: 300 rupees · truth-teller told to resign · rule without accountability
+:::
+
+:::formula Wildlife answer — value points
+King's tigers: 70 + 29, two states emptied · Wild Life (Protection) Act 1972 · Project Tiger 1973 · 1,827 (1972), 3,682 (2022) · one tiger, about 50 prey a year, a herd of 500 · guard the tiger, guard the forest
+:::

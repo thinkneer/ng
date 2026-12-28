@@ -41,6 +41,12 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Why the shopkeeper lied:** feared punishment under the Emergency rules for a low price.
 - **Wooden toy sliver:** rough toy by an unskilled carpenter; sliver pierced the king's right hand.
 - **Final illness:** sore, infection; three surgeons from Madras; operation successful, Maharaja dead.
+- **Three lies (Zoo, Miss, Price):** dewan hides the zoo; hunters, the miss; shopkeeper, the price.
+- **What fear cost the king:** three lakh rupees, paid to keep his throne.
+- **Truth-telling punished:** the dewan warns about the tax and is told to resign.
+- **The only satyagraha:** the old tiger refuses to leave the car.
+- **Clues to wartime:** Stuka bomber, war-office bulletins, rules of the Emergency.
+- **Count of a hundred:** seventy at home, twenty-nine on visits, one left.
 - **Main themes:** conceit of power, servants' fear, fate vs will, wildlife destruction, colonial greed.
 - **Literary devices:** satire, dramatic irony, hyperbole, comic dialogue, allusion, twist ending.
 
@@ -60,6 +66,10 @@ Wanted to hunt; refused · refused even a photo with a kill (other officers woul
 
 :::formula The hundredth tiger — value points
 Village sheep vanishing · that village freed of tax · state land tax doubled in rage · dewan's old zoo tiger · king shoots, misses · tiger faints · hunters shoot it · procession and tomb · king's victory is false.
+:::
+
+:::formula The three lies — value points
+Dewan: old zoo tiger passed off as wild · hunters: missed shot hidden, fainted tiger killed · shopkeeper: rough toy called rare · reason each time: fear of punishment · truth once told (tax), dewan told to resign · king learns nothing, chooses the toy himself
 :::
 
 ## Answer skeletons
@@ -88,8 +98,13 @@ Village sheep vanishing · that village freed of tax · state land tax doubled i
 - The king's bullet missed the hundredth tiger.
 - The wooden tiger was a gift for the son's third birthday.
 - Three surgeons operated on the Maharaja.
+- Sixteen annas made one rupee.
 
 ## Mark-losing traps
+
+:::tip How many he killed
+Write *hunted* a hundred, not *killed* a hundred: he killed ninety-nine.
+:::
 
 :::tip Who killed the hundredth tiger
 The hunters did; the king missed and the tiger had only fainted.
