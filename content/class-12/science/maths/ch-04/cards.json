@@ -1,11 +1,44 @@
 [
   {
+    "id": "stretch",
+    "kind": "figure",
+    "title": "What a determinant measures",
+    "svg": "ref: notes#ch04-stretch",
+    "back": "How many times area grows. Columns $(3,1)$ and $(1,2)$: $3\\times2-1\\times1=5$. A minus sign means turned over.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "det-two-by-two",
     "kind": "formula",
     "title": "Determinant of order 2",
     "tex": "\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc",
     "back": "Main diagonal product minus the other diagonal product. Only square matrices have determinants.",
     "stars": 2
+  },
+  {
+    "id": "flat",
+    "kind": "figure",
+    "title": "Determinant zero",
+    "svg": "ref: notes#ch04-flat",
+    "back": "The plane is squashed on to a line. Singular: no inverse, no way back.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "signs",
+    "kind": "figure",
+    "title": "Signs for minors",
+    "svg": "ref: notes#ch04-signs",
+    "back": "$+$ when row + column is even, $-$ when odd. Expand along the line with most zeros.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "cofactor",
@@ -30,6 +63,17 @@
     "stars": 3,
     "tags": [
       "1-mark"
+    ]
+  },
+  {
+    "id": "half-parallelogram",
+    "kind": "figure",
+    "title": "Triangle as a determinant",
+    "svg": "ref: notes#ch04-triangle",
+    "back": "Half of the parallelogram: $\\frac12(4\\times3-1\\times1)=\\frac{11}2$. Area given? Use $\\pm$.",
+    "stars": 2,
+    "tags": [
+      "diagram"
     ]
   },
   {
@@ -84,6 +128,17 @@
     "stars": 3,
     "tags": [
       "5-mark"
+    ]
+  },
+  {
+    "id": "three-line-cases",
+    "kind": "figure",
+    "title": "Three things two lines can do",
+    "svg": "ref: notes#ch04-lines",
+    "back": "$\\lvert A\\rvert\\ne0$: one solution. $\\lvert A\\rvert=0$: none, or infinitely many. The constants decide.",
+    "stars": 3,
+    "tags": [
+      "diagram"
     ]
   },
   {
