@@ -26,12 +26,15 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Do not fear the men beneath the tree:** fearless of male power, unlike the aunt.
 - **Chivalric certainty:** knightly confidence — noble, brave, graceful.
 - **The word 'sleek':** the book glosses it as elegant.
-- **Fingers fluttering through wool:** nervous, weak, trapped-bird movement.
+- **Fingers fluttering through wool:** nervous, shaky movement, like a trapped bird.
 - **Ivory needle hard to pull:** even a light needle is an effort — physical and emotional exhaustion.
 - **Massive weight of Uncle's wedding band:** burden of marriage and male domination; she is his possession.
 - **Terrified hands:** transferred epithet — the aunt is terrified, not her hands.
 - **Ringed with ordeals she was mastered by:** even in death the trials of marriage mark and dominate her.
 - **Three meanings of 'ringed':** wearing the ring; encircled by ordeals; marked for life.
+- **Two meanings of 'still':** not moving; even now.
+- **Passive and active 'she':** she was mastered by ordeals; she made the panel.
+- **What we see of the couple:** only her hands and only his ring.
 - **Tigers go on prancing, proud and unafraid:** art outlives the artist; courage survives in the work.
 - **Tigers symbolise:** freedom, strength, fearlessness, the aunt's suppressed self.
 - **Wedding band symbolises:** oppressive marriage, patriarchy, bondage.
@@ -53,8 +56,12 @@ Physically light, "massive weight" · burden of marriage and male domination · 
 Embroidery = the aunt's only free space · tigers carry the courage she cannot live · art outlives the artist · proud and unafraid for ever · both triumph and indictment.
 :::
 
+:::formula Mastered and made — value points
+Tigers: prance, do not fear, pace, go on · aunt: fingers struggle, band sits, hands will lie · 'she was mastered by' (passive) · 'she made' (active) · ruled in life, creator in art.
+:::
+
 :::formula Devices — value points
-Symbolism (tigers, ring, screen, needle) · imagery (topaz, green, heavy ring) · alliteration · metaphor (weight of band) · transferred epithet (terrified hands) · contrast and irony · rhyming couplets.
+Symbolism (tigers, ring, screen, needle) · pun (ringed, still) · imagery (topaz, green, heavy ring) · alliteration · metaphor (weight of band) · transferred epithet (terrified hands) · contrast and irony · rhyming couplets.
 :::
 
 ## Answer skeletons
@@ -79,7 +86,9 @@ Symbolism (tigers, ring, screen, needle) · imagery (topaz, green, heavy ring) �
 - 'Terrified hands' is a transferred epithet.
 - The tigers will go on prancing after the aunt's death.
 - The poem has three stanzas in rhyming couplets.
-- 'Wool / pull' is a near rhyme, not a full one.
+- 'Wool / pull' is a full rhyme, spelt two ways.
+- 'She' comes twice: 'she was mastered by', 'she made'.
+- The tigers do not fear men whom she stitched herself.
 - The Notice box: colours (topaz, green, ivory) and repeated sounds.
 
 ## Mark-losing traps
@@ -94,6 +103,14 @@ The ring is light; its massive weight is the burden of marriage.
 
 :::tip Death does not free her
 Her hands stay ringed with ordeals; only the tigers are free.
+:::
+
+:::tip She is alive
+'Will lie' and 'will go on' are future. Never write that she has died.
+:::
+
+:::tip Not old, not ill
+The poem gives fear as the reason for her weak fingers, never her age.
 :::
 
 :::tip Terrified of whom

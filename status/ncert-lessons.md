@@ -264,6 +264,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**28 Dec 2026 · English Core poem-05**
+- Ask *who is the subject of each verb?* In twelve lines *she* comes twice: *was mastered by* (passive) and *made* (active). Grammar gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
+- List what the poem lets us see of each person. Only her hands and only his ring: two dotted outlines say it faster than a paragraph.
+- Say every rhyme aloud before calling it a near rhyme. *Wool / pull* had been wrong in three files and in a question's key.
+- A symbol of weight deserves a real weight: a ring and a one-rupee coin are both about 3 grams, and a student can test it on a finger.
+- Give an open question its own section (*did the tigers set her free?*) with yes, no and both; it stops the "rebel" answer.
+- Check the tense: a poem that says *will* has a living character in it.
+
 **28 Dec 2026 · English Core poem-04**
 - When a poem is about people who want something, write the request in one line and list every answer it gets. One customer asked for; a glance, a buy-out, torn grass, the way, gas and a mercy given. That made the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
 - Read the brackets like stage directions: *(this crossly)* comes twice, so all the farmers say aloud is cross and the gentle part is unsaid.

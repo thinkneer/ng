@@ -16,8 +16,12 @@ A woman at her embroidery · fluttering fingers · needle hard to pull · crushe
 Uncle's, not hers · massive weight · burden of marriage · male domination · ownership · makes work hard · stays in death · ordeals she was mastered by
 :::
 
+:::formula Mastered and made — value points
+'She' comes twice · 'she was mastered by': passive, ordeals rule her · 'she made': active, the panel is hers · we see only her hands and only his ring · free in the panel, not in life
+:::
+
 :::formula Devices — value points
-Symbolism · imagery · colours (topaz, green, ivory) · alliteration (fingers fluttering; weight … wedding) · metaphor (weight) · transferred epithet (terrified hands) · contrast · irony · three quatrains · rhyming couplets aabb
+Symbolism · imagery · colours (topaz, green, ivory) · alliteration (fingers fluttering; weight … wedding) · metaphor (weight) · transferred epithet (terrified hands) · pun (ringed, still) · contrast · irony · three quatrains · rhyming couplets aabb
 :::
 
 :::formula Themes — value points
