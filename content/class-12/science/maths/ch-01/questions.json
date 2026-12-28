@@ -91,7 +91,8 @@
   ],
   "answer": "A",
   "model_answer": "**(A)** A line is parallel to itself; if $l\\parallel m$ then $m\\parallel l$; if $l\\parallel m$ and $m\\parallel n$ then $l\\parallel n$. R is the definition that makes A true.",
-  "topic": "Equivalence relations"
+  "topic": "Equivalence relations",
+  "hint": "Is a line parallel to itself here? Can you go from l to m to n?"
  },
  {
   "id": "maths-ch-01-q06",
@@ -120,7 +121,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Show that the relation $R=\\{(a,b):a\\le b^2\\}$ on the set of real numbers is neither reflexive nor symmetric.",
-  "model_answer": "Not reflexive: $\\dfrac12\\le\\left(\\dfrac12\\right)^2=\\dfrac14$ is false, so $\\left(\\dfrac12,\\dfrac12\\right)\\notin R$ [1]<br>\nNot symmetric: $1\\le2^2$, so $(1,2)\\in R$, but $2\\le1^2$ is false, so $(2,1)\\notin R$ [1]",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $R=\\{(a,b):a\\le b^2\\}$ on $\\mathbb R$<br>\n**To show:** $R$ is neither reflexive nor symmetric\n\n**Not reflexive.** Take $a=\\dfrac12$. Then $\\dfrac12\\le\\dfrac14$ is <u>false</u>, so\n\n$$\\left(\\tfrac12,\\tfrac12\\right)\\notin R$$\n\n**Not symmetric.** $1\\le2^2$, so $(1,2)\\in R$. But $2\\le1^2$ is <u>false</u>, so <mark>$(2,1)\\notin R$</mark>.\n\nHence $R$ is neither reflexive nor symmetric.\n\n:::tip Your answer must contain\n- one number between 0 and 1 for reflexive\n- one pair in $R$ whose reverse is not in $R$\n- the false statement written out each time\n:::\n\n**Marks are lost for:** saying \"not true for all $a$\" without giving the number.",
   "scheme": [
    {
     "step": "Not reflexive: $\\dfrac12\\le\\left(\\dfrac12\\right)^2=\\dfrac14$ is false, so $\\left(\\dfrac12,\\dfrac12\\right)\\notin R$",
@@ -142,7 +143,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Show that the function $f:\\mathbb{R}\\to\\mathbb{R}$ given by $f(x)=3-4x$ is bijective.",
-  "model_answer": "One-one: $f(x_1)=f(x_2)\\Rightarrow3-4x_1=3-4x_2\\Rightarrow x_1=x_2$ [1]<br>\nOnto: for any $y\\in\\mathbb{R}$, $x=\\dfrac{3-y}{4}\\in\\mathbb{R}$ and $f(x)=y$. So $f$ is one-one and onto, i.e. bijective [1]",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $f:\\mathbb R\\to\\mathbb R$, $f(x)=3-4x$<br>\n**To show:** $f$ is one-one and onto\n\n**One-one.** Let $f(x_1)=f(x_2)$. Then\n\n$$3-4x_1=3-4x_2\\ \\Rightarrow\\ x_1=x_2$$\n\nSo $f$ is <u>one-one</u>.\n\n**Onto.** Take any $y\\in\\mathbb R$ and put $y=3-4x$. Then\n\n$$x=\\frac{3-y}4$$\n\nThis $x$ is a real number, and <mark>$f(x)=y$</mark>. Every $y$ has a pre-image, so $f$ is <u>onto</u>.\n\nHence $f$ is **bijective**.\n\n:::tip Your answer must contain\n- $f(x_1)=f(x_2)$ leading to $x_1=x_2$\n- $x$ written in terms of $y$\n- a line saying that this $x$ is in the domain\n:::\n\n**Marks are lost for:** testing a few values of $x$ instead of a general $x_1,x_2$ and $y$.",
   "scheme": [
    {
     "step": "One-one: $f(x_1)=f(x_2)\\Rightarrow3-4x_1=3-4x_2\\Rightarrow x_1=x_2$",
@@ -164,7 +165,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Let $A=\\{x\\in\\mathbb{Z}:0\\le x\\le12\\}$ and $R=\\{(a,b):|a-b|\\text{ is a multiple of }4\\}$. Show that $R$ is an equivalence relation and find the equivalence class of 1.",
-  "model_answer": "Reflexive: for any $a\\in A$, $|a-a|=0$ is a multiple of 4, so $(a,a)\\in R$ [½]<br>\nSymmetric: if $(a,b)\\in R$, then $|b-a|=|a-b|$ is a multiple of 4, so $(b,a)\\in R$ [½]<br>\nTransitive: if $(a,b),(b,c)\\in R$, then $a-b=4k$ and $b-c=4m$ for integers $k,m$; adding, $a-c=4(k+m)$, so $(a,c)\\in R$ [1]<br>\n$R$ is reflexive, symmetric and transitive, hence an equivalence relation [½]<br>\n$[1]=\\{x\\in A:|x-1|\\text{ is a multiple of }4\\}=\\{1,5,9\\}$ [½]",
+  "model_answer": "*How much to write: 10 lines · 5 minutes.*\n\n**Given:** $A=\\{0,1,2,\\dots,12\\}$; $(a,b)\\in R$ when $|a-b|$ is a multiple of 4<br>\n**To show:** $R$ is an equivalence relation. **To find:** the class of 1\n\n**Reflexive.** For any $a\\in A$, $|a-a|=0=4\\times0$. So <u>$(a,a)\\in R$</u>.\n\n**Symmetric.** Let $(a,b)\\in R$. Since $|b-a|=|a-b|$, it is also a multiple of 4. So <u>$(b,a)\\in R$</u>.\n\n**Transitive.** Let $(a,b),(b,c)\\in R$. Then $a-b=4k$ and $b-c=4m$ for integers $k,m$. Adding,\n\n$$a-c=4(k+m)$$\n\nSo <mark>$|a-c|$ is a multiple of 4</mark> and <u>$(a,c)\\in R$</u>.\n\n$R$ is reflexive, symmetric and transitive, hence an **equivalence relation**.\n\n**Class of 1.** All $x\\in A$ with $|x-1|=0,4,8,12$:\n\n$$\\boxed{[1]=\\{1,5,9\\}}$$\n\n:::tip Your answer must contain\n- one line for each property, with general $a,b,c$\n- integers $k$ and $m$, not the same letter twice\n- the conclusion naming all three properties\n- the class, inside the set $A$\n:::\n\n**Marks are lost for:** writing 13 in the class (it is not in $A$), or stopping after the transitive step.",
   "scheme": [
    {
     "step": "Reflexive: for any $a\\in A$, $|a-a|=0$ is a multiple of 4, so $(a,a)\\in R$",
@@ -198,7 +199,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "A function $f:\\mathbb{N}\\to\\mathbb{N}$ is defined by $f(n)=\\dfrac{n+1}{2}$ if $n$ is odd and $f(n)=\\dfrac n2$ if $n$ is even. Examine whether $f$ is one-one and whether it is onto.",
-  "model_answer": "$f(1)=1$ and $f(2)=1$, so $f(1)=f(2)$ with $1\\ne2$: $f$ is not one-one [1]<br>\nFor any $y\\in\\mathbb{N}$, $2y$ is an even natural number and $f(2y)=y$, so every $y$ has a pre-image: $f$ is onto [1½]<br>\n$f$ is onto but not one-one (so not bijective) [½]",
+  "model_answer": "*How much to write: 8 lines · 4 minutes.*\n\n**Given:** $f:\\mathbb N\\to\\mathbb N$ with $f(n)=\\dfrac{n+1}2$ for odd $n$ and $f(n)=\\dfrac n2$ for even $n$<br>\n**To find:** whether $f$ is one-one; whether it is onto\n\n**One-one?** $f(1)=\\dfrac{1+1}2=1$ and $f(2)=\\dfrac22=1$.\n\nSo <mark>$f(1)=f(2)$ but $1\\ne2$</mark>, and $f$ is <u>not one-one</u>.\n\n**Onto?** Take any $y\\in\\mathbb N$. Then $2y$ is an even natural number, and\n\n$$f(2y)=\\frac{2y}2=y$$\n\nSo every $y$ has the pre-image $2y$, and $f$ is <u>onto</u>.\n\n$$\\boxed{\\text{onto, but not one-one}}$$\n\n:::tip Your answer must contain\n- two different inputs with the same output, with the values shown\n- a general $y$ and its pre-image $2y$\n- the conclusion in words\n:::\n\n**Marks are lost for:** checking onto only for $y=1,2,3$.",
   "scheme": [
    {
     "step": "$f(1)=1$ and $f(2)=1$, so $f(1)=f(2)$ with $1\\ne2$: $f$ is not one-one",
@@ -224,7 +225,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "On $\\mathbb{N}\\times\\mathbb{N}$, a relation $R$ is defined by $(a,b)\\,R\\,(c,d)$ if and only if $a+d=b+c$. Show that $R$ is an equivalence relation. Also write the equivalence class $[(2,5)]$.",
-  "model_answer": "Reflexive: for any $(a,b)\\in\\mathbb{N}\\times\\mathbb{N}$, $a+b=b+a$, so $(a,b)\\,R\\,(a,b)$ [1]<br>\nSymmetric: let $(a,b)\\,R\\,(c,d)$. Then $a+d=b+c\\Rightarrow c+b=d+a$, so $(c,d)\\,R\\,(a,b)$ [1]<br>\nTransitive: let $(a,b)\\,R\\,(c,d)$ and $(c,d)\\,R\\,(e,f)$. Then $a+d=b+c$ and $c+f=d+e$ [½]<br>\nAdding: $a+d+c+f=b+c+d+e\\Rightarrow a+f=b+e$, so $(a,b)\\,R\\,(e,f)$ [1]<br>\n$R$ is reflexive, symmetric and transitive, hence an equivalence relation [½]<br>\n$[(2,5)]=\\{(a,b):a+5=b+2\\}=\\{(a,b):b=a+3\\}=\\{(1,4),(2,5),(3,6),\\dots\\}$ [1]",
+  "model_answer": "*How much to write: about 15 lines · 8 minutes.*\n\n**Given:** $(a,b)\\,R\\,(c,d)$ means $a+d=b+c$, for natural numbers<br>\n**To show:** $R$ is an equivalence relation. **To find:** $[(2,5)]$\n\n**Reflexive.** For any $(a,b)$, $a+b=b+a$. So <u>$(a,b)\\,R\\,(a,b)$</u>.\n\n**Symmetric.** Let $(a,b)\\,R\\,(c,d)$, so $a+d=b+c$. Then\n\n$$c+b=d+a$$\n\nSo <u>$(c,d)\\,R\\,(a,b)$</u>.\n\n**Transitive.** Let $(a,b)\\,R\\,(c,d)$ and $(c,d)\\,R\\,(e,f)$. Then\n\n$$\\begin{aligned}a+d&=b+c\\\\ c+f&=d+e\\end{aligned}$$\n\nAdding, and cancelling $c+d$ from both sides,\n\n$$a+f=b+e$$\n\nSo <mark>$(a,b)\\,R\\,(e,f)$</mark>.\n\n$R$ is reflexive, symmetric and transitive, hence an **equivalence relation**.\n\n**Class of $(2,5)$.** $(a,b)\\,R\\,(2,5)$ means $a+5=b+2$, so $b=a+3$:\n\n$$\\boxed{\\{(1,4),(2,5),(3,6),\\dots\\}}$$\n\n:::tip Your answer must contain\n- general pairs, never numbers, in the three proofs\n- both equations written before adding\n- the conclusion naming all three properties\n- the class described by $b=a+3$, with a few members\n:::\n\n**Marks are lost for:** giving only $(2,5)$ as the class, or adding without saying what cancels.",
   "scheme": [
    {
     "step": "Reflexive: for any $(a,b)\\in\\mathbb{N}\\times\\mathbb{N}$, $a+b=b+a$, so $(a,b)\\,R\\,(a,b)$",
@@ -267,7 +268,7 @@
     "id": "i",
     "stem": "How many relations are possible from $B$ to $G$?",
     "marks": 1,
-    "model_answer": "$B\\times G$ has $3\\times2=6$ elements, so the number of relations is $2^6=64$ [1]",
+    "model_answer": "$B\\times G$ has $3\\times2=6$ elements, so the number of relations is $2^6=64$",
     "scheme": [
      {
       "step": "$B\\times G$ has $3\\times2=6$ elements, so the number of relations is $2^6=64$",
@@ -279,7 +280,7 @@
     "id": "ii",
     "stem": "How many functions are possible from $B$ to $G$?",
     "marks": 1,
-    "model_answer": "Each of the 3 boys can be sent to either of 2 girls: $2^3=8$ functions [1]",
+    "model_answer": "Each of the 3 boys can be sent to either of 2 girls: $2^3=8$ functions",
     "scheme": [
      {
       "step": "Each of the 3 boys can be sent to either of 2 girls: $2^3=8$ functions",
@@ -291,7 +292,7 @@
     "id": "iii",
     "stem": "The teacher's pairing is $R=\\{(B_1,G_1),(B_2,G_2),(B_3,G_1)\\}$. Is $R$ a function? Is it one-one? Is it onto? Give reasons.<br>**OR** Find the number of one-one functions and the number of onto functions from $B$ to $G$.",
     "marks": 2,
-    "model_answer": "Each boy has exactly one partner, so $R$ is a function. $B_1$ and $B_3$ both map to $G_1$, so it is not one-one [1]<br>\nBoth $G_1$ and $G_2$ are images, so range $=G$: $R$ is onto [1]<br>\n**OR:** $n(B)>n(G)$, so no one-one function is possible: 0 [1]. Of the $2^3=8$ functions, the 2 constant ones are not onto, so there are $8-2=6$ onto functions [1].",
+    "model_answer": "Each boy has exactly one partner, so $R$ is a function. $B_1$ and $B_3$ both map to $G_1$, so it is not one-one<br>\nBoth $G_1$ and $G_2$ are images, so range $=G$: $R$ is onto<br>\n**OR:** $n(B)>n(G)$, so no one-one function is possible: 0. Of the $2^3=8$ functions, the 2 constant ones are not onto, so there are $8-2=6$ onto functions.",
     "scheme": [
      {
       "step": "Each boy has exactly one partner, so $R$ is a function. $B_1$ and $B_3$ both map to $G_1$, so it is not one-one",
@@ -305,7 +306,8 @@
    }
   ],
   "topic": "Relations and functions between finite sets",
-  "hint": "A relation from $B$ to $G$ is any subset of $B\\times G$."
+  "hint": "A relation from $B$ to $G$ is any subset of $B\\times G$.",
+  "model_answer": "*How much to write: 6 to 8 lines · 6 minutes.*\n\n**(i)** $B\\times G$ has $3\\times2=6$ pairs. A relation is any subset, so there are <u>$2^6$</u> relations.\n\n$$\\boxed{64}$$\n\n**(ii)** Each of the 3 boys has 2 choices: <u>$2\\times2\\times2$</u>.\n\n$$\\boxed{8}$$\n\n**(iii)** Each boy has exactly one partner, so $R$ <u>is a function</u>.<br>\n$B_1$ and $B_3$ share $G_1$, so it is <u>not one-one</u>.<br>\nBoth girls are used, so <mark>range $=G$</mark> and it is <u>onto</u>.\n\n**OR (iii)** Three boys cannot have three different partners out of two girls, so there are **0** one-one functions. Of the 8 functions, 2 send every boy to one girl, so $8-2=$ **6** are onto.\n\n:::tip Your answer must contain\n- $2^6$, with the 6 explained\n- a reason beside each yes or no in part (iii)\n:::\n\n**Marks are lost for:** calling $3^2=9$ the number of functions from $B$ to $G$."
  },
  {
   "id": "maths-w20261115-ch-01-01",
@@ -432,7 +434,8 @@
   ],
   "topic": "Types of relations",
   "hint": "Check each relation for the three properties in turn; one failing pair is enough.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the copy supplied printed R₁ in the OR part; R₂ is from a second published copy."
+  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the copy supplied printed R₁ in the OR part; R₂ is from a second published copy.",
+  "model_answer": "*How much to write: 6 to 8 lines · 6 minutes.*\n\n**(i)** $R_4$. It has $(1,1),(2,2),(3,3)$; it has $(1,2)$ but not $(2,1)$; no chain is open. <u>Reflexive and transitive, not symmetric.</u>\n\n**(ii)** $R_5$. All three loops are there and every pair has its reverse, but <mark>$(1,2),(2,3)\\in R_5$ and $(1,3)\\notin R_5$</mark>.\n\n**(iii)** $R_1$ and $R_3$. Both are symmetric.<br>\n$R_1$: no $(1,1)$; $(2,3),(3,2)$ are in it but $(2,2)$ is not.<br>\n$R_3$: no $(2,2)$; $(2,1),(1,2)$ are in it but $(2,2)$ is not.\n\n**OR (iii)** Add $(1,1),(2,2),(3,3)$ for reflexive and $(2,1),(3,1),(2,3)$ for symmetric. $R_2$ then holds all nine pairs of $A\\times A$, so it is an equivalence relation.\n\n:::tip Your answer must contain\n- the relation named, with one line of reason\n- the exact missing pair for every \"not\"\n:::\n\n**Marks are lost for:** forgetting that the chain $(2,1),(1,2)$ asks for $(2,2)$."
  },
  {
   "id": "maths-pyq26-32a",
@@ -600,5 +603,493 @@
   "topic": "One-one and onto functions",
   "hint": "Think of straight lines on the graph: a vertical line tests for a function, a horizontal line tests for one-one and onto.",
   "source_note": "Likely 2027 run 2026-12-28"
+ },
+ {
+  "id": "maths-ch-01-q16",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "On $\\{1,2,3,4\\}$, let $R=\\{(1,1),(2,2),(3,3),(4,4),$ $(1,2),(2,4),(1,4)\\}$. Then $R$ is",
+  "topic": "Types of relations",
+  "hint": "Loops first, then returns, then chains.",
+  "options": [
+   "reflexive and symmetric but not transitive",
+   "reflexive and transitive but not symmetric",
+   "symmetric and transitive but not reflexive",
+   "an equivalence relation"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** All four $(a,a)$ are present: reflexive. $(1,2)\\in R$ but $(2,1)\\notin R$: not symmetric. The only chain of different elements is $(1,2),(2,4)$, and $(1,4)\\in R$: transitive."
+ },
+ {
+  "id": "maths-ch-01-q17",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "A relation on $\\mathbb N$ is $R=\\{(a,b):a=b-3,\\ b>8\\}$. Which pair is in $R$?",
+  "topic": "Types of relations",
+  "hint": "Both conditions must hold, and the first number is $a$.",
+  "options": [
+   "$(5,8)$",
+   "$(9,6)$",
+   "$(6,9)$",
+   "$(7,9)$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $6=9-3$ and $9>8$. $(5,8)$ fits the first condition, but $8>8$ is false. $(9,6)$ has the order reversed, and $7\\ne9-3$."
+ },
+ {
+  "id": "maths-ch-01-q18",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The number of symmetric relations on a set with 3 elements is",
+  "topic": "Counting relations",
+  "hint": "In the grid of nine boxes, how many may you choose freely?",
+  "options": [
+   "$8$",
+   "$512$",
+   "$32$",
+   "$64$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Choose freely the 3 diagonal pairs and one pair from each of the 3 mirror couples: 6 free choices, so $2^6=64$. (512 counts all relations.)"
+ },
+ {
+  "id": "maths-ch-01-q19",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The signum function as a function from $\\mathbb R$ to $\\{-1,0,1\\}$ is",
+  "topic": "One-one and onto functions",
+  "hint": "Look at the codomain given here, not the usual one.",
+  "options": [
+   "onto but not one-one",
+   "one-one but not onto",
+   "bijective",
+   "neither one-one nor onto"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $2$ and $7$ both give $1$, so it is not one-one. Each of $-1,0,1$ is an output, so with this codomain it is onto."
+ },
+ {
+  "id": "maths-ch-01-q20",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** On $\\{1,2,3\\}$, the relation $\\{(1,1),(1,2),(2,1),(2,2)\\}$ is symmetric and transitive but not reflexive.<br>**Reason (R):** Every relation that is symmetric and transitive must be reflexive.",
+  "topic": "Types of relations",
+  "hint": "Which element has no arrow at all?",
+  "answer": "C",
+  "model_answer": "**(C)** A is true: every pair has its reverse, every chain closes, and $(3,3)$ is missing. R is false, and this very relation is the counter-example: 3 is related to nothing, so no chain gives $(3,3)$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "maths-ch-01-q21",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** Every one-one function from $\\{1,2,3,4\\}$ to itself is onto.<br>**Reason (R):** Four different outputs chosen from four elements use up all of them.",
+  "topic": "One-one and onto functions",
+  "hint": "How many different outputs does a one-one function have here?",
+  "answer": "A",
+  "model_answer": "**(A)** A is true, and R says why: one-one gives 4 different outputs, and the codomain has only 4 elements.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "maths-ch-01-q22",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "On $\\mathbb R$, let $R=\\{(a,b):a\\le b^3\\}$. Show that $R$ is neither reflexive nor transitive.",
+  "topic": "Types of relations",
+  "hint": "For reflexive, try a number between 0 and 1. For transitive, build a chain with cubes such as 27 and 8.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $R=\\{(a,b):a\\le b^3\\}$ on $\\mathbb R$<br>\n**To show:** neither reflexive nor transitive\n\n**Not reflexive.** $\\dfrac12\\le\\dfrac18$ is <u>false</u>, so $\\left(\\tfrac12,\\tfrac12\\right)\\notin R$.\n\n**Not transitive.** $9\\le3^3=27$ and $3\\le2^3=8$, so $(9,3)\\in R$ and $(3,2)\\in R$.\n\nBut $9\\le2^3=8$ is <u>false</u>, so <mark>$(9,2)\\notin R$</mark>.\n\nHence $R$ is neither reflexive nor transitive.\n\n:::tip Your answer must contain\n- one number for which $a\\le a^3$ fails\n- two pairs in $R$ that form a chain\n- the closing pair shown to be missing\n:::\n\n**Marks are lost for:** using a chain in which one of the first two pairs is not in $R$.",
+  "scheme": [
+   {
+    "step": "Not reflexive, with a counter-example such as $\\frac12$",
+    "marks": 1
+   },
+   {
+    "step": "Not transitive, with a chain such as $(9,3),(3,2)$ and $(9,2)\\notin R$",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q23",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Let $f:\\mathbb N\\to\\mathbb R-\\{0\\}$ be given by $f(x)=\\dfrac1x$. Is $f$ one-one? Is it onto? Give reasons.",
+  "topic": "One-one and onto functions",
+  "hint": "Try to find a natural number whose reciprocal is 2.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Given:** $f(x)=\\dfrac1x$, domain $\\mathbb N$, codomain $\\mathbb R-\\{0\\}$\n\n**One-one?** Let $f(x_1)=f(x_2)$. Then $\\dfrac1{x_1}=\\dfrac1{x_2}$, so <u>$x_1=x_2$</u>. So $f$ is **one-one**.\n\n**Onto?** Take $y=2$, which is in the codomain. $\\dfrac1x=2$ gives $x=\\dfrac12$, and <mark>$\\dfrac12\\notin\\mathbb N$</mark>. So 2 has no pre-image and $f$ is **not onto**.\n\n:::tip Your answer must contain\n- the step from $f(x_1)=f(x_2)$ to $x_1=x_2$\n- one element of the codomain with no pre-image\n- the reason: $x$ is not in the domain\n:::\n\n**Marks are lost for:** answering for $\\mathbb R-\\{0\\}$ as domain, where the function would be onto.",
+  "scheme": [
+   {
+    "step": "One-one, proved from $f(x_1)=f(x_2)$",
+    "marks": 1
+   },
+   {
+    "step": "Not onto, with an element that has no pre-image in $\\mathbb N$",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q24",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the number of equivalence relations on $\\{1,2,3,4\\}$ in which 1 is related to 2, but 1 is not related to 3.",
+  "topic": "Counting relations",
+  "hint": "Count the ways to split the set into heaps. Where can 4 go?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nAn equivalence relation is the same as a <u>splitting into classes</u>.\n\n1 and 2 are in one class, and 3 is in a different class. Only 4 is still free. It can go\n\n- with 1 and 2: $\\{1,2,4\\},\\{3\\}$\n- with 3: $\\{1,2\\},\\{3,4\\}$\n- alone: $\\{1,2\\},\\{3\\},\\{4\\}$\n\n$$\\boxed{3}$$\n\n:::tip Your answer must contain\n- the link between equivalence relations and classes\n- all three splittings written out\n:::\n\n**Marks are lost for:** writing lists of ordered pairs and losing count.",
+  "scheme": [
+   {
+    "step": "1, 2 together and 3 in another class",
+    "marks": 1
+   },
+   {
+    "step": "Three places for 4; answer 3",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q25",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Let $W=\\{0,1,2,3,\\dots\\}$ and let $f:W\\to W$ be given by $f(n)=n+1$ if $n$ is even and $f(n)=n-1$ if $n$ is odd. Show that $f$ is one-one and onto.",
+  "topic": "One-one and onto functions",
+  "hint": "Can an even and an odd number have the same image? Then work out $f(0),f(1),f(2),f(3)$ to see the pre-images.",
+  "model_answer": "*How much to write: 10 lines · 5 minutes.*\n\n**Given:** $f(n)=n+1$ for even $n$, $f(n)=n-1$ for odd $n$<br>\n**To show:** $f$ is one-one and onto\n\n**One-one.** An even $n$ has an odd image, and an odd $n$ has an even image. So if $f(n_1)=f(n_2)$, <mark>$n_1$ and $n_2$ are both even or both odd</mark>.\n\nBoth even: $n_1+1=n_2+1\\Rightarrow n_1=n_2$.<br>\nBoth odd: $n_1-1=n_2-1\\Rightarrow n_1=n_2$.\n\nSo $f$ is <u>one-one</u>.\n\n**Onto.** Take any $y\\in W$.\n\nIf $y$ is odd, $y-1$ is even, lies in $W$, and $f(y-1)=y$.<br>\nIf $y$ is even, $y+1$ is odd, lies in $W$, and $f(y+1)=y$.\n\nEvery $y$ has a pre-image, so $f$ is <u>onto</u>.\n\nHence $f$ is one-one and onto.\n\n:::tip Your answer must contain\n- the mixed case (one even, one odd) ruled out\n- both remaining cases\n- a pre-image for odd $y$ and for even $y$\n:::\n\n**Marks are lost for:** leaving out the mixed case.",
+  "scheme": [
+   {
+    "step": "Mixed case ruled out",
+    "marks": 1
+   },
+   {
+    "step": "Both even and both odd give $n_1=n_2$",
+    "marks": 0.5
+   },
+   {
+    "step": "Pre-images for odd and even $y$, both in $W$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q26",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Let $X=\\{-2,-1,0,1,2,3\\}$ and $f(x)=x^2$. A relation on $X$ is $R=\\{(a,b):f(a)=f(b)\\}$. Show that $R$ is an equivalence relation and write all its classes.",
+  "topic": "Equivalence relations",
+  "hint": "The rule says that $a$ and $b$ have the same output.",
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**Given:** $(a,b)\\in R$ means $a^2=b^2$, with $a,b\\in X$<br>\n**To show:** $R$ is an equivalence relation. **To find:** its classes\n\n**Reflexive.** $a^2=a^2$ for every $a\\in X$, so <u>$(a,a)\\in R$</u>.\n\n**Symmetric.** If $a^2=b^2$ then $b^2=a^2$, so <u>$(b,a)\\in R$</u>.\n\n**Transitive.** If $a^2=b^2$ and $b^2=c^2$ then <mark>$a^2=c^2$</mark>, so <u>$(a,c)\\in R$</u>.\n\nHence $R$ is an **equivalence relation**.\n\n**Classes.** Put together the numbers with the same square:\n\n$$\\boxed{\\{-2,2\\},\\ \\{-1,1\\},\\ \\{0\\},\\ \\{3\\}}$$\n\n:::tip Your answer must contain\n- the three properties, one line each\n- every element of $X$ in exactly one class\n- 3 in a class by itself, as $-3\\notin X$\n:::\n\n**Marks are lost for:** writing the class of 3 as $\\{-3,3\\}$.",
+  "scheme": [
+   {
+    "step": "Reflexive and symmetric",
+    "marks": 1
+   },
+   {
+    "step": "Transitive, with conclusion",
+    "marks": 1
+   },
+   {
+    "step": "The four classes",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q27",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $R_1$ and $R_2$ are equivalence relations on a set $A$, show that $R_1\\cap R_2$ is also an equivalence relation on $A$.",
+  "topic": "Equivalence relations",
+  "hint": "Being in the intersection means being in both. Use each relation separately.",
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**Given:** $R_1$, $R_2$ are equivalence relations on $A$<br>\n**To show:** $R_1\\cap R_2$ is an equivalence relation\n\n**Reflexive.** For every $a\\in A$, $(a,a)\\in R_1$ and $(a,a)\\in R_2$. So <u>$(a,a)\\in R_1\\cap R_2$</u>.\n\n**Symmetric.** Let $(a,b)\\in R_1\\cap R_2$. Then $(a,b)$ is in $R_1$ and in $R_2$. Each is symmetric, so $(b,a)$ is in both. So <u>$(b,a)\\in R_1\\cap R_2$</u>.\n\n**Transitive.** Let $(a,b),(b,c)\\in R_1\\cap R_2$. <mark>Both pairs are in $R_1$, so $(a,c)\\in R_1$; both are in $R_2$, so $(a,c)\\in R_2$.</mark> So <u>$(a,c)\\in R_1\\cap R_2$</u>.\n\nHence $R_1\\cap R_2$ is an **equivalence relation**.\n\n:::tip Your answer must contain\n- the words \"in both\" used in each part\n- $R_1$ and $R_2$ argued separately\n- the conclusion\n:::\n\n**Marks are lost for:** taking a particular set and particular relations as the proof.",
+  "scheme": [
+   {
+    "step": "Reflexive",
+    "marks": 0.5
+   },
+   {
+    "step": "Symmetric",
+    "marks": 1
+   },
+   {
+    "step": "Transitive",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Show that $f:\\mathbb R\\to(-1,1)$ given by $f(x)=\\dfrac{x}{1+|x|}$ is one-one and onto.",
+  "topic": "One-one and onto functions",
+  "hint": "$f(x)$ has the same sign as $x$, so treat $x\\ge0$ and $x<0$ separately.",
+  "model_answer": "*How much to write: about 15 lines · 8 minutes.*\n\n**Given:** $f(x)=\\dfrac x{1+|x|}$, domain $\\mathbb R$, codomain $(-1,1)$<br>\n**To show:** $f$ is one-one and onto\n\nThe bottom is always positive, so <u>$f(x)$ has the same sign as $x$</u>.\n\n**One-one.** Let $f(x_1)=f(x_2)$. Then $x_1$ and $x_2$ are both $\\ge0$ or both negative.\n\n*Both $\\ge0$:*\n\n$$\\frac{x_1}{1+x_1}=\\frac{x_2}{1+x_2}$$\n\n$$x_1+x_1x_2=x_2+x_1x_2$$\n\nSo $x_1=x_2$.\n\n*Both negative:*\n\n$$\\frac{x_1}{1-x_1}=\\frac{x_2}{1-x_2}$$\n\n$$x_1-x_1x_2=x_2-x_1x_2$$\n\nSo $x_1=x_2$. Hence $f$ is **one-one**.\n\n**Onto.** Take any $y$ with $-1<y<1$.\n\n*If $0\\le y<1$,* let $x=\\dfrac y{1-y}$. Then $x\\ge0$, and\n\n$$f(x)=\\frac{\\frac y{1-y}}{1+\\frac y{1-y}}=y$$\n\n*If $-1<y<0$,* let $x=\\dfrac y{1+y}$. Then $x<0$, and\n\n$$f(x)=\\frac{\\frac y{1+y}}{1-\\frac y{1+y}}=y$$\n\n<mark>Every $y$ in $(-1,1)$ has a real pre-image</mark>, so $f$ is **onto**.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 156\" role=\"img\" aria-label=\"Graph of x over 1 plus modulus x, rising between the lines y = -1 and y = 1; the line y = one half meets it once\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14,80H330M172,146V14\" stroke-width=\"1.1\"/><path d=\"M14,28H330M14,132H330\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/><path d=\"M22.0,125.9L25.8,125.7L29.5,125.6L33.2,125.4L37.0,125.3L40.8,125.1L44.5,124.9L48.2,124.8L52.0,124.6L55.8,124.4L59.5,124.2L63.2,123.9L67.0,123.7L70.8,123.4L74.5,123.1L78.2,122.9L82.0,122.5L85.8,122.2L89.5,121.9L93.2,121.5L97.0,121.1L100.8,120.6L104.5,120.1L108.2,119.6L112.0,119.0L115.8,118.4L119.5,117.7L123.2,116.9L127.0,116.0L130.8,115.0L134.5,113.9L138.2,112.7L142.0,111.2L145.8,109.5L149.5,107.5L153.2,105.2L157.0,102.3L160.8,98.7L164.5,94.2L168.2,88.2L172.0,80.0L175.8,71.8L179.5,65.8L183.2,61.3L187.0,57.7L190.8,54.8L194.5,52.5L198.2,50.5L202.0,48.8L205.8,47.3L209.5,46.1L213.2,45.0L217.0,44.0L220.8,43.1L224.5,42.3L228.2,41.6L232.0,41.0L235.8,40.4L239.5,39.9L243.2,39.4L247.0,38.9L250.8,38.5L254.5,38.1L258.2,37.8L262.0,37.5L265.8,37.1L269.5,36.9L273.2,36.6L277.0,36.3L280.8,36.1L284.5,35.8L288.2,35.6L292.0,35.4L295.8,35.2L299.5,35.1L303.2,34.9L307.0,34.7L310.8,34.6L314.5,34.4L318.2,34.3L322.0,34.1\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M20,54H324\" stroke=\"#E0B400\" stroke-width=\"2\"/><circle cx=\"192\" cy=\"54\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200\" y=\"72\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x = 1</text><text x=\"180\" y=\"24\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y = 1</text><text x=\"180\" y=\"147\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y = −1</text><text x=\"320\" y=\"48\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y = ½</text><text x=\"330\" y=\"95\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text></svg>\n<figcaption>Every horizontal line between y = −1 and y = 1 meets the curve exactly once.</figcaption>\n</figure>\n\n$$\\boxed{f\\text{ is one-one and onto}}$$\n\n:::tip Your answer must contain\n- the reason why the mixed-sign case cannot happen\n- both cases of one-one\n- a pre-image for $y\\ge0$ and for $y<0$\n- the check that $f(x)=y$\n:::\n\n**Marks are lost for:** writing $|x|=x$ for every $x$ and proving only half.",
+  "scheme": [
+   {
+    "step": "$f(x)$ has the sign of $x$, so mixed signs are impossible",
+    "marks": 0.5
+   },
+   {
+    "step": "One-one for $x\\ge0$",
+    "marks": 1
+   },
+   {
+    "step": "One-one for $x<0$",
+    "marks": 1
+   },
+   {
+    "step": "Onto for $0\\le y<1$",
+    "marks": 1
+   },
+   {
+    "step": "Onto for $-1<y<0$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q29",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "On $\\mathbb N\\times\\mathbb N$, let $(a,b)\\,R\\,(c,d)$ if and only if $ad=bc$. Show that $R$ is an equivalence relation. Write three members of the class of $(2,3)$ and say what all its members share.",
+  "topic": "Equivalence relations",
+  "hint": "For transitive, multiply the two equations. Say why you may cancel.",
+  "model_answer": "*How much to write: about 15 lines · 8 minutes.*\n\n**Given:** $(a,b)\\,R\\,(c,d)$ means $ad=bc$, for natural numbers<br>\n**To show:** $R$ is an equivalence relation. **To find:** the class of $(2,3)$\n\n**Reflexive.** $ab=ba$ for every $(a,b)$. So <u>$(a,b)\\,R\\,(a,b)$</u>.\n\n**Symmetric.** Let $(a,b)\\,R\\,(c,d)$, so $ad=bc$. Then $cb=da$. So <u>$(c,d)\\,R\\,(a,b)$</u>.\n\n**Transitive.** Let $(a,b)\\,R\\,(c,d)$ and $(c,d)\\,R\\,(e,f)$. Then\n\n$$\\begin{aligned}ad&=bc\\\\ cf&=de\\end{aligned}$$\n\nMultiplying, $adcf=bcde$. <mark>$c$ and $d$ are natural numbers, so $cd\\ne0$</mark> and can be cancelled:\n\n$$af=be$$\n\nSo <u>$(a,b)\\,R\\,(e,f)$</u>.\n\n$R$ is reflexive, symmetric and transitive, hence an **equivalence relation**.\n\n**Class of $(2,3)$.** $3a=2b$, that is $\\dfrac ab=\\dfrac23$. Three members:\n\n$$\\boxed{(2,3),\\ (4,6),\\ (6,9)}$$\n\nAll members share the same ratio, $2:3$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 172 194\" role=\"img\" aria-label=\"Rays through the origin on a grid of points; the pairs (2, 3) and (4, 6) lie on one ray\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M26,150L112,21\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M26,150H160M26,150V16\" stroke-width=\"1.2\"/><text x=\"46\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"17\" y=\"134\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><circle cx=\"46\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"46\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"66\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"17\" y=\"114\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><circle cx=\"66\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"66\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"86\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"17\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><circle cx=\"86\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"86\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"106\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"17\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><circle cx=\"106\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"106\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"126\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"17\" y=\"54\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><circle cx=\"126\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"126\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"126\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"126\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"126\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"126\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"146\" y=\"165\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"17\" y=\"34\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><circle cx=\"146\" cy=\"130\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"146\" cy=\"110\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"146\" cy=\"90\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"146\" cy=\"70\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"146\" cy=\"50\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"146\" cy=\"30\" r=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"92\" y=\"186\" text-anchor=\"middle\" font-size=\"12.5\" fill=\"currentColor\" stroke=\"none\">(2, 3) and (4, 6): one ray</text></svg>\n<figcaption>The members lie on one ray from the origin.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- both equations before they are multiplied\n- the reason why $cd$ can be cancelled\n- the conclusion naming all three properties\n- three members and the common ratio\n:::\n\n**Marks are lost for:** cancelling $cd$ without saying it is not zero.",
+  "scheme": [
+   {
+    "step": "Reflexive",
+    "marks": 0.5
+   },
+   {
+    "step": "Symmetric",
+    "marks": 1
+   },
+   {
+    "step": "Transitive: both equations and their product",
+    "marks": 1
+   },
+   {
+    "step": "Cancelling $cd\\ne0$ to reach $af=be$",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion",
+    "marks": 0.5
+   },
+   {
+    "step": "Three members and the common ratio",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q30",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "On the set of all points of a plane with origin $O$, let $P\\,R\\,Q$ mean $OP=OQ$. Show that $R$ is an equivalence relation. Find, with a sketch, the class of the point $(3,4)$.",
+  "topic": "Equivalence relations",
+  "hint": "What do all points related to $(3,4)$ have in common?",
+  "model_answer": "*How much to write: about 12 lines and a sketch · 8 minutes.*\n\n**Given:** $(P,Q)\\in R$ means $OP=OQ$<br>\n**To show:** $R$ is an equivalence relation. **To find:** the class of $(3,4)$\n\n**Reflexive.** $OP=OP$ for every point $P$. So <u>$(P,P)\\in R$</u>.\n\n**Symmetric.** If $OP=OQ$ then $OQ=OP$. So <u>$(Q,P)\\in R$</u>.\n\n**Transitive.** If $OP=OQ$ and $OQ=OS$ then $OP=OS$. So <u>$(P,S)\\in R$</u>.\n\n$R$ is reflexive, symmetric and transitive, hence an **equivalence relation**.\n\n**Class of $(3,4)$.** Its distance from $O$ is\n\n$$\\sqrt{3^2+4^2}=5$$\n\nSo the class is every point $(x,y)$ with $OP=5$: <mark>the circle with centre $O$ and radius 5</mark>.\n\n$$\\boxed{x^2+y^2=25}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"-62 14 344 196\" role=\"img\" aria-label=\"Circle of radius 5 with centre O through the point P (3, 4)\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,110H200M110,200V20\" stroke-width=\"1.1\"/><circle cx=\"110\" cy=\"110\" r=\"65\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M110,110L149,58\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><circle cx=\"149\" cy=\"58\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"156\" y=\"54\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P(3, 4)</text><text x=\"120\" y=\"86\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"102\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"181\" y=\"124\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">5</text></svg>\n<figcaption>The class of (3, 4): all points at distance 5 from O.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- one line of proof for each property\n- the distance 5 worked out\n- the circle named by its centre and radius\n- a sketch with the point marked\n:::\n\n**Marks are lost for:** calling the class a disc: only the points **on** the circle are related.",
+  "scheme": [
+   {
+    "step": "Reflexive",
+    "marks": 0.5
+   },
+   {
+    "step": "Symmetric",
+    "marks": 1
+   },
+   {
+    "step": "Transitive and conclusion",
+    "marks": 1.5
+   },
+   {
+    "step": "Distance of $(3,4)$ from $O$ is 5",
+    "marks": 0.5
+   },
+   {
+    "step": "Class: circle $x^2+y^2=25$",
+    "marks": 1
+   },
+   {
+    "step": "Sketch",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "maths-ch-01-q31",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Safe gifts of blood.** By ABO group alone, red cells of group O can be given to anyone. Groups A and B can give to their own group and to AB. Group AB can give only to AB. On $S=\\{O,A,B,AB\\}$, let $x\\,R\\,y$ mean \"$x$ can give red cells to $y$\". (In a hospital the Rh factor and other checks are also needed.)",
+  "topic": "Types of relations",
+  "hint": "Write out all the pairs first, starting with those of group O.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many ordered pairs are in $R$?",
+    "marks": 1,
+    "model_answer": "O gives 4 pairs, A gives 2, B gives 2 and AB gives 1: $4+2+2+1=$ **9**.",
+    "scheme": [
+     {
+      "step": "$4+2+2+1=9$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Is $R$ reflexive? Give a reason.",
+    "marks": 1,
+    "model_answer": "Yes. Each group can give to its own group, so $(O,O),(A,A),(B,B),(AB,AB)$ are all in $R$.",
+    "scheme": [
+     {
+      "step": "Yes, with all four pairs $(x,x)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Is $R$ symmetric? Is it transitive? Give reasons.<br>**OR** What is the smallest number of pairs to be added to $R$ to make it an equivalence relation? Explain.",
+    "marks": 2,
+    "model_answer": "Not symmetric: $(O,A)\\in R$ but $(A,O)\\notin R$. Transitive: the only chains of different groups are O → A → AB and O → B → AB, and $(O,AB)\\in R$.<br>**OR:** O is related to every group. So symmetry and the chain would join all four groups in one class, which needs all $4^2=16$ pairs. Add $16-9=$ **7** pairs.",
+    "scheme": [
+     {
+      "step": "Not symmetric, with a pair (OR: all groups fall in one class, 16 pairs)",
+      "marks": 1
+     },
+     {
+      "step": "Transitive, with the chains checked (OR: $16-9=7$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** From O: 4 pairs. From A: 2. From B: 2. From AB: 1.\n\n$$\\boxed{9\\text{ pairs}}$$\n\n**(ii)** **Yes.** Each group can give to itself, so <u>all four pairs $(x,x)$</u> are in $R$.\n\n**(iii)** **Not symmetric:** <mark>$(O,A)\\in R$ but $(A,O)\\notin R$</mark>.<br>\n**Transitive:** the chains of different groups are O → A → AB and O → B → AB. Both ask for $(O,AB)$, and it <u>is in $R$</u>.\n\n**OR (iii)** O is related to every group. Symmetry gives the return pairs, and the chain then joins any two groups through O. So <u>all four are in one class</u>, with $4^2=16$ pairs.\n\n$$16-9=\\boxed{7}$$\n\n:::tip Your answer must contain\n- the count shown group by group\n- the missing pair for \"not symmetric\"\n- the chains named for \"transitive\"\n:::\n\n**Marks are lost for:** saying \"not transitive\" because A cannot give to B: no chain leads from A to B."
+ },
+ {
+  "id": "maths-ch-01-q32",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Lockers.** Four students are given lockers in a row of five. Let $S$ be the set of students and $L$ the set of lockers. Giving each student one locker is a function from $S$ to $L$.",
+  "topic": "Counting functions",
+  "hint": "Sharing a locker is two arrows landing on one element.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In how many ways can lockers be given if sharing is allowed?",
+    "marks": 1,
+    "model_answer": "Each of the 4 students has 5 choices: $5^4=$ **625**.",
+    "scheme": [
+     {
+      "step": "$5^4=625$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "In how many ways can they be given if no two students share?",
+    "marks": 1,
+    "model_answer": "These are the one-one functions: $5\\times4\\times3\\times2=$ **120**.",
+    "scheme": [
+     {
+      "step": "$5\\times4\\times3\\times2=120$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "One locker breaks, so four are left. Show that if no two students share, every locker is used, and find the number of ways.<br>**OR** With all five lockers working, what is the least number of students that makes sharing certain? Give a reason.",
+    "marks": 2,
+    "model_answer": "No sharing means 4 different lockers for 4 students. Only 4 are left, so all are used: the function is onto. Number of ways $=4!=$ **24**.<br>**OR:** 5 students can still have a locker each. With **6** students, 6 different lockers would be needed and there are only 5, so two must share.",
+    "scheme": [
+     {
+      "step": "4 different lockers out of 4, so all are used (OR: 5 students need not share)",
+      "marks": 1
+     },
+     {
+      "step": "$4!=24$ ways (OR: 6 students, with the reason)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\n**(i)** Each of the 4 students has 5 choices.\n\n$$5^4=\\boxed{625}$$\n\n**(ii)** No sharing means the function is <u>one-one</u>.\n\n$$5\\times4\\times3\\times2=\\boxed{120}$$\n\n**(iii)** No sharing gives 4 students <u>4 different lockers</u>. Only 4 lockers are left, so <mark>every locker is used: one-one makes it onto</mark>. Number of ways:\n\n$$4!=\\boxed{24}$$\n\n**OR (iii)** Five students can have a locker each, so 5 is not enough. Six students would need 6 different lockers, but there are only 5. So <u>two must share</u>, and the least number is $\\boxed{6}$.\n\n:::tip Your answer must contain\n- a choice counted for each student, not for each locker\n- the word one-one in part (ii)\n- the reason in part (iii), not only the number\n:::\n\n**Marks are lost for:** writing $4^5$ in part (i): each student chooses, not each locker."
  }
 ]

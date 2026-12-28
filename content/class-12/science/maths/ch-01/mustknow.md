@@ -18,12 +18,15 @@ Type tags: `P` prove / show · `S` solve / find · `MCQ` 1-mark objective / A–
 - **Reflexive relation:** $(a,a)\in R$ for every $a\in A$.
 - **Symmetric relation:** $(a,b)\in R\Rightarrow(b,a)\in R$.
 - **Transitive relation:** $(a,b)\in R$ and $(b,c)\in R\Rightarrow(a,c)\in R$.
-- **Equivalence relation:** reflexive, symmetric and transitive.
+- **Equivalence relation:** reflexive, symmetric and transitive; look for the word "same".
 - **Equivalence class of $a$:** $[a]=\{x\in A:(x,a)\in R\}$.
 - **Equivalence classes:** are disjoint and their union is the whole set.
 - **One-one (injective):** $f(x_1)=f(x_2)\Rightarrow x_1=x_2$.
+- **Many-one function:** two different inputs share one output.
 - **Onto (surjective):** every $y$ in the codomain has a pre-image; range = codomain.
 - **Bijective function:** both one-one and onto.
+- **Relation "same output":** $f(a)=f(b)$ is always an equivalence relation.
+- **Intersection of two equivalence relations:** again an equivalence relation; the union may not be.
 - **To disprove a property:** one counter-example is enough.
 - **Not in boards 2026–27:** composite functions, invertible functions, binary operations.
 
@@ -69,6 +72,10 @@ Reflexive: "for any $a\in A$ … so $(a,a)\in R$" [1] → Symmetric: "let $(a,b)
 $a-a=0=n\cdot0$ [½] → $a-b=nk\Rightarrow b-a=n(-k)$ [1] → $a-b=nk$, $b-c=nm\Rightarrow a-c=n(k+m)$ [1] → conclusion [½].
 :::
 
+:::skeleton P · Pairs on $\mathbb N\times\mathbb N$ (5 marks)
+Write the condition for both given pairs. Sums ($a+d=b+c$): **add**, cancel $c+d$. Products ($ad=bc$): **multiply**, cancel $cd\ne0$.
+:::
+
 :::skeleton P · One-one and onto (3 marks)
 One-one: let $f(x_1)=f(x_2)$, simplify to $x_1=x_2$ [1½] → Onto: let $y\in$ codomain, solve $y=f(x)$ for $x$, show $x$ is in the domain [1] → conclusion [½].
 :::
@@ -92,6 +99,9 @@ Not one-one: name two different inputs with the same output [1] → Onto (or not
 - $x^3$ from $\mathbb{R}$ to $\mathbb{R}$: bijective.
 - $|x|$ and $[x]$ from $\mathbb{R}$ to $\mathbb{R}$: neither one-one nor onto.
 - $n(A)=3$, $n(B)=4$: 64 functions, 24 one-one, none onto.
+- Signum function from $\mathbb R$ to $\{-1,0,1\}$: onto, not one-one.
+- $\dfrac1x$ on non-zero real numbers: bijective.
+- Reflexive and symmetric but not transitive, on $\{1,2,3\}$: 3 relations.
 - Function from a finite set to itself: one-one if and only if onto.
 
 ## Mark-losing traps
@@ -102,6 +112,14 @@ Verifying a property with particular numbers earns nothing; use arbitrary $a$, $
 
 :::tip Reflexive needs every element
 One missing pair $(a,a)$ means the relation is not reflexive.
+:::
+
+:::tip Chains that come back
+$(1,2)$ and $(2,1)$ form a chain: transitive then needs $(1,1)$ and $(2,2)$.
+:::
+
+:::tip Symmetric and transitive is not enough
+An element related to nobody has no loop, so the relation is not reflexive.
 :::
 
 :::tip Cancelling in the transitive step

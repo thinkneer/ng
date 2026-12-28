@@ -834,7 +834,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 7
+                      "mnemonics": 8
                     }
                   ]
                 },
@@ -7930,7 +7930,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 7
+                      "mnemonics": 8
                     }
                   ]
                 },
@@ -13881,34 +13881,41 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "about 5 marks in the 2026–27 sample paper (Unit I: 8)",
-                      "summary": "Reflexive, symmetric, transitive and equivalence relations · equivalence classes · one-one and onto functions · counting",
-                      "questions": 21,
+                      "summary": "What do related elements share, and how many arrows land here? Reflexive, symmetric, transitive · equivalence classes as heaps · relations on pairs · one-one and onto from arrows, graphs and algebra · counting",
+                      "questions": 38,
                       "question_types": {
-                        "mcq": 5,
-                        "ar": 3,
-                        "vsa2": 2,
-                        "sa3": 2,
-                        "la5": 7,
-                        "case": 2
+                        "mcq": 9,
+                        "ar": 5,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 10,
+                        "case": 4
                       },
                       "diagrams": [],
                       "blocks": {
-                        "mnemonic": 2,
-                        "fill": 4,
-                        "video": 2,
+                        "video": 4,
+                        "fill": 15,
+                        "figure": 5,
+                        "mnemonic": 3,
+                        "graph": 2,
+                        "explain": 3,
                         "derive": 1,
-                        "explain": 1,
-                        "draw": 1,
-                        "steps": 1,
-                        "numerical": 1
+                        "draw": 2,
+                        "numerical": 3,
+                        "steps": 1
                       },
-                      "words": 2433,
-                      "read_minutes": 7,
+                      "words": 4748,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
                       "likely": 4,
                       "book": {
                         "file": "lemh101",
@@ -13921,25 +13928,81 @@
                         "maths": true,
                         "sections": [
                           {
-                            "at": "1.2 Types of Relations",
-                            "notes": "Relations and their three properties"
+                            "at": "1.1 Introduction",
+                            "notes": "A relation is a set of pairs"
+                          },
+                          {
+                            "at": "Definition 3 A relation R in",
+                            "notes": "Self, swap, chain"
                           },
                           {
                             "at": "Definition 4 A relation R in",
-                            "notes": "Equivalence relations and equivalence classes"
+                            "notes": "Equivalence relations: listen for"
+                          },
+                          {
+                            "at": "In Example 5, note that all",
+                            "notes": "Classes: the set falls into"
+                          },
+                          {
+                            "at": "EXERCISE 1.1",
+                            "notes": "Testing a relation given as"
                           },
                           {
                             "at": "1.3 Types of Functions",
-                            "notes": "One-one and onto functions"
+                            "notes": "Functions: how many arrows land"
+                          },
+                          {
+                            "at": "Example 8 Show that the function",
+                            "notes": "Proving one-one and onto"
+                          },
+                          {
+                            "at": "Example 11 Show that the function",
+                            "notes": "Read it from the graph"
+                          },
+                          {
+                            "at": "Example 12 Show that",
+                            "notes": "Functions with two rules"
+                          },
+                          {
+                            "at": "Example 13 Show that an onto",
+                            "notes": "Finite sets: one-one means onto"
+                          },
+                          {
+                            "at": "where R∗ is the set of",
+                            "notes": "Same rule, different sets"
+                          },
+                          {
+                            "at": "3. Prove that the Greatest Integer",
+                            "notes": "Three graphs worth knowing by"
+                          },
+                          {
+                            "at": "Example 18 If R1 and R2",
+                            "notes": "Two equivalence relations together"
+                          },
+                          {
+                            "at": "Example 19 Let R be a",
+                            "notes": "Relations on pairs: separate the"
+                          },
+                          {
+                            "at": "Example 21 Let f",
+                            "notes": "Where the two questions meet"
                           },
                           {
                             "at": "Example 22 Find the number of",
-                            "notes": "Counting relations and functions"
+                            "notes": "Counting functions"
+                          },
+                          {
+                            "at": "Example 23 Let A = {1,",
+                            "notes": "Counting relations"
+                          },
+                          {
+                            "at": "Example 25 Consider the identity function",
+                            "notes": "Equal functions, and sums that"
                           }
                         ]
                       },
-                      "cards": 10,
-                      "mnemonics": 7
+                      "cards": 15,
+                      "mnemonics": 8
                     },
                     {
                       "id": "ch-02",

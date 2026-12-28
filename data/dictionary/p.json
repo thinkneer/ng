@@ -732,6 +732,30 @@
    "origin": "Latin particula, 'small part'."
   },
   {
+   "id": "partition",
+   "word": "partition (of a set)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "par-TISH-un",
+   "short": "a splitting of a set into separate parts that leave nothing out",
+   "senses": [
+    {
+     "meaning": "A splitting of a set into non-empty subsets so that every element lies in exactly one of them. Every equivalence relation gives one, and every partition gives an equivalence relation.",
+     "example": "Odd and even numbers form a partition of the integers into two parts.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin partitio, a sharing out (partire, to divide; pars, a part).",
+   "related": [
+    "equivalence-class",
+    "equivalence-relation",
+    "subset"
+   ]
+  },
+  {
    "id": "partition-of-a-sample-space",
    "word": "partition of a sample space",
    "kind": "term",
@@ -2212,6 +2236,29 @@
    "origin": "Italian pittoresco, 'in the manner of a painter'.",
    "related": [
     "delineation"
+   ]
+  },
+  {
+   "id": "pigeonhole-principle",
+   "word": "pigeonhole principle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PIJ-un-hohl PRIN-suh-pul",
+   "short": "more things than boxes means some box holds at least two",
+   "senses": [
+    {
+     "meaning": "If more objects than boxes are put into the boxes, at least one box gets two or more. With equal numbers and no sharing, every box is used.",
+     "example": "Among 13 people, two must share a birth month, because there are only 12 months.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From pigeonholes, the small open boxes in a desk for sorting letters.",
+   "related": [
+    "one-one-function",
+    "onto-function"
    ]
   },
   {
