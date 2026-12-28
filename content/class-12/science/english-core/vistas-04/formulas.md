@@ -13,7 +13,7 @@ Met Sadao in America · traditional marriage · fears treason · proposes carryi
 :::
 
 :::formula The dilemma — value points
-Shelter = treason · hand over = death · push back = death · surgeon's instinct stops bleeding · carries him in, meaning to report · letter never sent · tells General · lies awake · chooses escape
+Shelter = treason · hand over = death · push back = death · surgeon's instinct stops bleeding · carries him in, meaning to report · report stops after one sentence · tells General, accepts assassins · lies awake · chooses escape
 :::
 
 :::formula The General — value points
@@ -22,6 +22,14 @@ Old, ill · trusts only Sadao · pure self-interest · promises private assassin
 
 :::formula The escape — value points
 Boat at night · food, water, two quilts · Japanese dress, black cloth on blond hair · unfortified island, empty because storms cover it · Korean fishing boat · flashlight at sunset: two = food gone, one = fine · no signal → gone
+:::
+
+:::formula Words against hands — value points
+Moss (says: back into the sea) · Knife (no reason he should live) · Needle (I do not want him to live) · Drawer (I ought to tell the police) · Boat (only inconvenient) · one exception: the open partition, and then no sleep
+:::
+
+:::formula Two sickbeds — value points
+American landlady nursed Sadao, he found her repulsive · Sadao saves Tom, finds him repulsive · care does not wait for liking
 :::
 
 :::formula Themes — value points
