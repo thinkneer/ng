@@ -10,13 +10,14 @@ if (typeof window !== 'undefined' && window.speechSynthesis) { pick(); window.sp
 
 export const canSpeak = () => typeof window !== 'undefined' && !!window.speechSynthesis;
 
-/** Say an English word or phrase with the phone's voice. */
-export function speak(text) {
+/** Say a word or phrase with the phone's voice: English, or another language by its code ('hi'). */
+export function speak(text, lang = 'en') {
   if (!canSpeak()) return false;
   const u = new SpeechSynthesisUtterance(String(text));
   if (!voice) pick();
-  if (voice) u.voice = voice;
-  u.lang = voice?.lang || 'en-GB';
+  const own = lang === 'en' ? voice : window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith(lang));
+  if (own) u.voice = own;
+  u.lang = own?.lang || (lang === 'en' ? 'en-GB' : `${lang}-IN`);
   u.rate = 0.85;
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);
