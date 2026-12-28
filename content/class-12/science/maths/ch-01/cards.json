@@ -2,9 +2,20 @@
   {
     "id": "ch01-arrow-diagrams",
     "kind": "figure",
-    "title": "One-one but not onto · onto but not one-one",
+    "title": "How many arrows land here?",
     "svg": "ref: notes#ch01-arrow-diagrams",
-    "back": "Left: no two arrows share an image, but one element is left out. Right: every element is hit, but two arrows share an image.",
+    "back": "At most one on each: one-one. At least one: onto. Exactly one: bijective.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "self-swap-chain",
+    "kind": "figure",
+    "title": "Self, swap, chain",
+    "svg": "ref: notes#ch01-self-swap-chain",
+    "back": "Reflexive: every loop. Symmetric: every arrow returns. Transitive: every two steps can be one.",
     "stars": 3,
     "tags": [
       "diagram"
@@ -33,7 +44,7 @@
     "kind": "formula",
     "title": "Transitive relation",
     "tex": "(a,b),(b,c)\\in R\\Rightarrow(a,c)\\in R",
-    "back": "Chain test. If there is no chain at all to test, the relation is transitive."
+    "back": "Chain test. If there is no chain at all, the relation is transitive. $(1,2),(2,1)$ asks for $(1,1)$."
   },
   {
     "id": "equivalence-relation",
@@ -47,6 +58,17 @@
     ]
   },
   {
+    "id": "heaps-of-a-relation",
+    "kind": "figure",
+    "title": "An equivalence relation sorts",
+    "svg": "ref: notes#ch01-heaps",
+    "back": "Heaps never partly overlap and leave nobody out. $[2]=\\{2,6,10,14\\}$; any member can name it.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "equivalence-class",
     "kind": "formula",
     "title": "Equivalence class of a",
@@ -56,6 +78,17 @@
     ],
     "back": "The classes split $A$ into parts that do not overlap. For \"$a-b$ divisible by 5\" on $\\mathbb Z$ there are 5 classes: $[0],[1],[2],[3],[4]$.",
     "stars": 2
+  },
+  {
+    "id": "pairs-separate-letters",
+    "kind": "figure",
+    "title": "Pairs: what is the same?",
+    "svg": "ref: notes#ch01-pair-classes",
+    "back": "$a+d=b+c$: same difference, add. $ad=bc$: same ratio, multiply.",
+    "stars": 2,
+    "tags": [
+      "5-mark"
+    ]
   },
   {
     "id": "one-one-test",
@@ -74,6 +107,17 @@
     "stars": 3
   },
   {
+    "id": "horizontal-line-count",
+    "kind": "figure",
+    "title": "Slide a horizontal line",
+    "svg": "ref: notes#ch01-horizontal-lines",
+    "back": "Never more than one meeting: one-one. Never zero, for heights in the codomain: onto.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "count-relations",
     "kind": "formula",
     "title": "Number of relations from A to B",
@@ -83,6 +127,17 @@
       "n = number of elements in B"
     ],
     "back": "A relation is a subset of $A\\times B$, which has $mn$ pairs. On one set with $n$ elements: $2^{n^2}$."
+  },
+  {
+    "id": "five-splittings",
+    "kind": "figure",
+    "title": "Equivalence relations on {1, 2, 3}",
+    "svg": "ref: notes#ch01-five-splits",
+    "back": "Count the ways to split into heaps: 5. In two of them 1 and 2 are together.",
+    "stars": 2,
+    "tags": [
+      "1-mark"
+    ]
   },
   {
     "id": "count-functions",

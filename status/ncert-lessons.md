@@ -276,6 +276,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **28 Dec, Class 12 Maths ch-01 (first Maths detailed pass):** ask one question of every relation (*what do they share?*) and one of every function (*how many arrows land here?*). Long proofs on pairs become short once each pair's letters stand on their own side.
+- Compare our worked examples with the book's exercises first: three of ours used the book's exact numbers. Change ours and keep the book's versions in the bank.
+- Check counting claims by listing everything (512 relations on three elements take a second); it also gives true small examples for each mix of properties.
+- A list of pairs in one `$…$` over about 40 characters is too wide for a phone: split it into two.
+- Pins: a loop, a short arrow and a gold line are all hidden by a pin placed on them; put it in the empty middle or beyond the end.
+- A tick in the queue can belong to another class: before skipping a ticked line, look for the pass in the subject's status file.
 - **28 Dec, Class 12 English vistas-06 (two memoirs):** for a chapter of two texts, look for one thing that happens in opposite ways (hands that seize, hands that stay off); it joins them better than a list of themes.
 - Search both texts by script for shared words. *Stripped* and *indignities* stand in both halves, and no note had seen it.
 - When the whole work is free on our own site, read the sections before and after the extract: they explained three images (apples, puppet, lost spirit).

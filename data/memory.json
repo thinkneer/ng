@@ -590,6 +590,16 @@
    "prompt": "What do reflexive, symmetric and transitive each ask you to check?"
   },
   {
+   "id": "separate-the-letters",
+   "title": "A relation on pairs with four letters",
+   "trick": "**Give each pair its own side, and read the word SAME.**",
+   "meaning": [
+    "$a+d=b+c$: same difference, $a-b=c-d$. To prove transitive, **add**.",
+    "$ad=bc$: same ratio, $\\frac ab=\\frac cd$. To prove transitive, **multiply**."
+   ],
+   "prompt": "How do you see at once that $a+d=b+c$ gives an equivalence relation?"
+  },
+  {
    "id": "one-one-onto-arrows",
    "title": "One-one or onto? Look at the arrows",
    "trick": "One-one: **no sharing**. Onto: **no one left out**.",

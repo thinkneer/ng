@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths ch-01 · 2026-12-28 17:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -325,17 +324,17 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core vistas-04 · 28 Dec 2026
 - [x] english-core vistas-05 · 28 Dec 2026
 - [x] english-core vistas-06 · 28 Dec 2026
-- [ ] maths ch-01
+- [x] maths ch-01 · 28 Dec 2026
 - [ ] maths ch-02
 - [ ] maths ch-03
 - [ ] maths ch-04
 - [ ] maths ch-05
-- [x] maths ch-06
+- [ ] maths ch-06 (was ticked by mistake with Class 9 ch-06 on 14 Dec)
 - [ ] maths ch-07
 - [ ] maths ch-08
 - [ ] maths ch-09
 - [ ] maths ch-10
-- [x] maths ch-11
+- [ ] maths ch-11 (was ticked by mistake with Class 9 ch-11 on 15 Dec)
 - [ ] maths ch-12
 - [ ] maths ch-13
 - [ ] biology ch-01 (NCERT pass done: recipe + innovation only)
@@ -549,3 +548,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 11:32 UTC · Class 12 · english-core vistas-04 The Enemy · detailed pass: 6 new sections (words and hands; why Hana helps; two sickbeds; the rules of war; the boat plan; pairing), five slips fixed (Hana did not faint; Sadao agreed to the assassins), new drawings (`scripts/art/enemy.py`), first `ng-draw`, 27 → 35 questions, deck 9 → 12, 2 videos, 2 timeline events, 3 dictionary words · next: english-core vistas-05
 - 2026-12-28 13:31 UTC · Class 12 · english-core vistas-05 On the Face of It · detailed pass: 7 new drawings and 8 card motifs, 4 new sections, 1 video, questions 27 → 35, deck 9 → 12, 3 dictionary words, 2 timeline events · next: english-core vistas-06 Memories of Childhood
 - 2026-12-28 15:29 UTC · Class 12 · english-core vistas-06 Memories of Childhood · detailed pass: 6 new sections (before and after this one day; hands; do children notice; submit, struggle or study; what has changed; pairing), 7 drawings and 9 card motifs, first `ng-draw`, 2 videos, questions 27 → 35, deck 9 → 12, 3 dictionary words, 2 timeline events · X: not searched · English Core is finished in this lane · next: maths ch-01
+- 2026-12-28 18:10 UTC · Class 12 · maths ch-01 Relations and Functions (detailed pass) · 4 → 21 sections on two questions (what do they share? how many arrows land here?), 13 own drawings, 2 living graphs, first Sheets page in this subject, 21 → 38 questions (older written answers now in script style), deck 10 → 15, 2 new videos (Dr. Trefor Bazett, TED-Ed), 5 new dictionary entries, 2 timeline events (1888, 1954), recipe relinked · X: not searched · lines for maths ch-06 and ch-11 reopened (ticked by mistake with Class 9) · next: maths ch-02
