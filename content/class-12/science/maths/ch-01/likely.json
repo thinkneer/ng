@@ -1,5 +1,5 @@
 {
-  "note": "The 5-mark choice is usually one relation and one function. Prepare one of them perfectly and the other well.",
+  "note": "The 5-mark choice is usually one relation and one function. Prepare one of them perfectly and the other well. In a 3-mark question the steps are the same; only the marks for each step shrink.",
   "questions": [
     {
       "id": "lk-01",
@@ -14,11 +14,12 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "{1, 5, 9}"
+      "answer": "{1, 5, 9}",
+      "practice": "maths-w20261115-ch-01-01"
     },
     {
       "id": "lk-02",
-      "ask": "Show that f: R − {3} → R − {1}, f(x) = (x − 2)/(x − 3), is one-one and onto.",
+      "ask": "Show that f: R − {2} → R − {3}, f(x) = (3x + 1)/(x − 2), is one-one and onto.",
       "marks": "3 or 5",
       "seen": [
         "2017",
@@ -29,17 +30,31 @@
         "2026",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "practice": "maths-ch-01-q13",
+      "answer": "one-one: 7x₁ = 7x₂; onto: x = (2y + 1)/(y − 3), which is never 2"
     },
     {
       "id": "lk-03",
-      "ask": "On N × N, (a, b) R (c, d) if a² + d² = b² + c². Is R an equivalence relation?",
+      "ask": "On N × N, (a, b) R (c, d) if a² + d² = b² + c². Check whether R is reflexive, symmetric and transitive. Is it an equivalence relation?",
       "marks": "5",
       "seen": [
         "SQP"
       ],
       "stars": 1,
-      "answer": "yes"
+      "answer": "yes: all three hold",
+      "practice": "maths-ch-01-q14"
+    },
+    {
+      "id": "lk-04",
+      "ask": "S = {(x, y): y = x² + 3} is a relation from R to [0, ∞). Draw its graph. Is it a function? If so, is it one-one? Is it onto?",
+      "marks": "5",
+      "seen": [
+        "SQP"
+      ],
+      "stars": 1,
+      "practice": "maths-ch-01-q15",
+      "answer": "a function; neither one-one (1 and −1 both give 4) nor onto (range [3, ∞))"
     }
   ]
 }

@@ -4,14 +4,16 @@ Section A of the English Core paper is worth **22 marks**: a **12-mark unseen pa
 
 ## What Q1 looks like
 
-The passage is a **discursive or narrative** piece of about **400–450 words** — an opinion piece, a reflection, a short account — followed by about **ten items** for 12 marks. In the recent pattern the items mix:
+The passage is a **factual, discursive or narrative** piece of about **400–450 words** (a science article, an opinion piece, a reflection, a short account), followed by about **ten items** for 12 marks. In the recent pattern the items mix:
 
 - **Multiple-choice** items on the writer's purpose, tone or meaning (1 mark each);
 - **Short answers** in a phrase or sentence (1 mark each);
 - **Inference / justification** items that ask you to pick a statement and give a reason, or to explain why the writer uses a word or an example (1–2 marks);
 - **Vocabulary** items: find a word or phrase from the passage that means…, or the opposite of… (1 mark);
 - **True / false** or **complete the sentence** items (1 mark);
-- One **2-mark** item asking you to explain an idea in about 40 words or list two points.
+- Two **2-mark** items asking you to explain an idea, or to judge how far a fact proves a point, in about 40 words each.
+
+In the 2026–27 sample paper Q1 is a factual science passage with eight 1-mark items (four of them MCQs) and two 2-mark items; true/false and find-the-word items do not appear there, but another paper can still set them, so practise both.
 
 The marks are small and many, so **speed and accuracy** matter more than depth: nobody wants a paragraph for a 1-mark item.
 
@@ -55,6 +57,7 @@ part: 160, 169 | Last paragraph | Read fully: the conclusion decides the main-id
 - **Fact or opinion.** A fact can be checked; an opinion carries a judging word (best, ugliest, should).
 - **True / false / complete the sentence.** Check the exact claim against the text; a statement that is *partly* true is false.
 - **Short answer (1 mark).** A phrase or one sentence; copy the key words from the text, no extras.
+- **"How far" items (2 marks).** Give the judgement first (*to a great extent*, *only partly*), then the proof from the passage: one mark each.
 - **Short answer (2 marks, ~40 words).** Two points or one point plus explanation; write two sentences.
 
 :::tip Lift, don't rewrite

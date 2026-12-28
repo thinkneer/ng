@@ -71,10 +71,10 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] english-core writing-letter
 - [x] english-core writing-notice
 - [x] english-core reading-case
-- [ ] english-core reading-unseen
+- [x] english-core reading-unseen
 
 ### Maths (9 Mar)
-- [ ] maths ch-01 Relations and Functions
+- [x] maths ch-01 Relations and Functions
 - [ ] maths ch-02 Inverse Trigonometric Functions
 - [ ] maths ch-03 Matrices
 - [ ] maths ch-04 Determinants
