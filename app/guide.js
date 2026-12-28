@@ -3,6 +3,7 @@
 // admin-only rows; 019_private_readers.sql, who else may read the pages; 020_private_helper.sql, who also keeps the days). Only the guide's title is kept on the phone, for its door on Home. The local test server uses invented rows on the device.
 import { store } from './store.js';
 import { db, enabled } from './db.js';
+import { TOYS } from './toys.js';
 
 export const canSee = () => (store.get('session', null) || {}).role === 'admin';
 
@@ -134,13 +135,20 @@ export const saveNote = (about, text) => (last = last.catch(() => {}).then(async
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
 }));
 
-/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body }], notes: { group: words } }.
+// An activity may name a picture to touch in a line of its own, "play: <toy>"; its words are the line "**Say:** one · two".
+const toyOf = (body) => ({
+  toy: TOYS.find((t) => t === body.match(/^play:\s*(\w+)\s*$/m)?.[1]) || '',
+  body: body.replace(/^play:.*$\n?/m, '').trim(),
+  say: (body.match(/^\*\*Say:\*\*\s*(.+)$/m)?.[1] || '').split('·').map((w) => w.trim()).filter(Boolean),
+});
+
+/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body, toy, say }], notes: { group: words } }.
  *  After the activities, "## Name" and its words belong to the group of that name; a plan that leaves one out keeps the starter's. */
 export function planFor(st, date) {
   const row = st.plans.find((d) => d.date <= date), [main, ...own] = (row?.body || st.starter).split(/^## /m), [intro, ...acts] = main.split(/^### /m);
   const cut = (a) => { const i = `${a}\n`.indexOf('\n'); return [a.slice(0, i).trim(), a.slice(i).trim()]; };
   const notes = Object.fromEntries([...st.starter.split(/^## /m).slice(1), ...own].map(cut));
-  return { notes, date: row?.date || '', intro: intro.trim(), acts: acts.map(cut).map(([name, body]) => ({ name: name.replace(/[:|]/g, '').trim(), body })).filter((a) => a.name) };
+  return { notes, date: row?.date || '', intro: intro.trim(), acts: acts.map(cut).map(([name, body]) => ({ name: name.replace(/[:|]/g, '').trim(), ...toyOf(body) })).filter((a) => a.name) };
 }
 
 export async function ask(text, about = '') {

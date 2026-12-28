@@ -99,7 +99,7 @@ async function privateGuide(page) {
     { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: '', status: 'done', created_at: '2026-01-02T00:00:00Z' },
     { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
     { id: 'p4', kind: 'page', slug: 'start', section: '', sort: 2, title: 'Start', body: 'Coat: do you have one?\nBoots: which colour?' },
-    { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: 'Take an **umbrella**.\n\n### Walk\nTen minutes.\n\n### Paint\nOne page.\n\n## Trip\nTake **water**.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
+    { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: 'Take an **umbrella**.\n\n### Walk\nplay: go\nTen minutes.\n\n**Say:** एक... दो... तीन! · Ready... steady... go!\n\n### Paint\nOne page.\n\n## Trip\nTake **water**.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1, 'the front page is not drawn');
@@ -118,6 +118,13 @@ async function privateGuide(page) {
   await page.click('#gd-week [data-tap="Rain|Better"]'); await page.click('#gd-week [data-tap="Rain|Same"]'); await page.click('#gd-week [type=submit]'); await page.waitForFunction(() => !document.querySelector('#gd-week') && document.querySelector('[data-act="0"][open] .prose'));
   say(await page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').find((r) => /^week:/.test(r.about))?.ask) === 'Rain: Same', 'the weekly check is not kept as one answer');
   say((await open()).join() === 'Walk', 'today does not open on its first activity');
+  // the same activities as a small game: a picture to touch, the real thing, how it went, and an end
+  await page.click('.gd__play'); await page.waitForSelector('.gp canvas');
+  say((await page.locator('.gp__say button').allInnerTexts()).join('|') === 'एक... दो... तीन!|Ready... steady... go!' && !/play:/.test(await page.locator('.gp').innerText()), 'the game does not show its words');
+  await page.click('.gp canvas'); await page.click('[data-real]'); await page.waitForSelector('.gp__how .prose');
+  await page.click('[data-went="Loved it"]'); await page.waitForSelector('.gp__h:text("Paint")'); await saves(1, 'Walk: Loved it');
+  await page.click('[data-went="Not today"]'); await page.waitForSelector('.gp__h:text("That is all for today")'); await page.click('.gp a.gp__go');
+  await page.waitForSelector('.gd__play b:text("Played for today")'); await page.click('.gd__act summary >> nth=1'); await page.click('[data-tap="Paint|Not today"]'); await page.click('.gd__act summary >> nth=0'); await page.click('[data-tap="Walk|Loved it"]'); await saves(1, 'Nothing noted.');
   await page.click('[data-tap="Walk|Loved it"]'); await saves(1, 'Walk: Loved it');
   say((await open()).join() === 'Paint', 'the next activity does not open');
   await page.click('[data-tap="Paint|Too hard"]'); await page.click('[data-tap="Weather|Sun"]'); await page.click('[data-tap="Weather|Wind"]');

@@ -8,15 +8,15 @@ import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planF
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
 const dated = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
 const day = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-const ymd = (back = 0) => { const d = new Date(Date.now() - 4 * 3600e3); d.setDate(d.getDate() - back); // a day ends at 4 AM: a note after midnight still belongs to it
+export const ymd = (back = 0) => { const d = new Date(Date.now() - 4 * 3600e3); d.setDate(d.getDate() - back); // a day ends at 4 AM: a note after midnight still belongs to it
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 const NOTHING = 'Nothing noted.'; // a day whose taps were all taken back
-const WENT = ['Loved it', 'It was okay', 'Too hard', 'Not today'];
+export const WENT = ['Loved it', 'It was okay', 'Too hard', 'Not today'];
 
 // A day's note is plain text: one "Label: a, b" line for each row used (taps, a time, a few words), then the words.
-const write = (taps, on, words, val = new Map()) => [...taps.map((t) => [t.label, t.kind && t.kind !== 'taps' ? val.get(t.label) || '' : t.options.filter((o) => on.has(`${t.label}|${o}`)).join(', ')]).filter(([, v]) => v).map(([l, v]) => `${l}: ${v}`), words.trim()].filter(Boolean).join('\n');
-function read(taps, text = '') {
+export const write = (taps, on, words, val = new Map()) => [...taps.map((t) => [t.label, t.kind && t.kind !== 'taps' ? val.get(t.label) || '' : t.options.filter((o) => on.has(`${t.label}|${o}`)).join(', ')]).filter(([, v]) => v).map(([l, v]) => `${l}: ${v}`), words.trim()].filter(Boolean).join('\n');
+export function read(taps, text = '') {
   const on = new Set(), val = new Map(), words = [];
   for (const line of text.split('\n')) {
     const t = taps.find((x) => line.startsWith(`${x.label}: `)), said = t && line.slice(t.label.length + 2);
@@ -90,6 +90,7 @@ function mountDay(box, st, renderMarkdown, again) {
     box.innerHTML = `<div class="gd__dayhead"><h2 class="gd__h">${dated(date)}</h2><div class="chips" role="group" aria-label="Which day">${['Today', 'Yesterday'].map((n, i) => `<button class="chip" type="button" data-date="${ymd(i)}" aria-pressed="${date === ymd(i)}">${n}</button>`).join('')}</div></div>
       ${isToday && !st.start && st.questions.length ? startCard(st) : ''}
       <div class="gd__intro" data-intro></div>
+      ${isToday && plan.acts.some((a) => a.toy) ? `<a class="gd__play" href="#/guide/play"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#FFD36B"/><g fill="none" stroke="#3A2A10" stroke-width="3" stroke-linecap="round"><path d="M21 27v.1M39 27v.1" stroke-width="6"/><path d="M22 36q8 8 16 0"/></g></svg><span><b>${first < 0 ? 'Played for today' : first ? 'Play the next one' : "Play today's games"}</b><small>Together, one at a time. The picture says the words.</small></span></a>` : ''}
       ${plan.acts.map((a, i) => `<details class="card gd__act" data-act="${i}" ${i === first ? 'open' : ''}><summary><span class="gd__num">${went(a.name) ? icon('check', { size: 18 }) : i + 1}</span><span><b>${esc(a.name)}</b><span class="gd__went">${esc(went(a.name))}</span></span></summary><div data-how></div><p class="gd__ask-went">How did it go?</p>${chips(taps[i])}</details>`).join('')}
       ${groups.map((g, i) => `<details class="card gd__act gd__group" data-group="${i}"><summary><span><b>${esc(g)}</b><span class="gd__went">${esc(noted(g))}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</summary><div data-note></div>${rowsIn(g).map(row).join('')}</details>`).join('')}
       <form class="card gd__day" id="gd-day"><h3 class="gd__h">The day</h3>
@@ -161,6 +162,7 @@ function mountDay(box, st, renderMarkdown, again) {
 }
 
 export async function guide(route) {
+  if (route.sub === 'play') return (await import('./guide-play.js')).guidePlay();
   const mine = canSee();
   if (!mine && !(await mayRead())) return { ...gone(''), back: '#/home' };
   const st = await load();

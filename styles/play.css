@@ -1,0 +1,17 @@
+/* The day's activities as a small game (app/views/guide-play.js): one deep colour a day, one picture, big words. */
+.gp { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; color: #fff; background: linear-gradient(180deg, hsl(var(--h) 48% 16%), hsl(var(--h) 52% 26%)); padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+.gp__top { display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; }
+.gp__x { display: grid; place-items: center; width: 44px; height: 44px; color: #fff; }
+.gp__dots { display: flex; gap: 10px; } .gp__dots i { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.28); } .gp__dots .is-on { background: #fff; } .gp__dots .is-done { background: #FFD36B; }
+.gp__main { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; max-width: 34rem; margin: 0 auto; padding: 4px 20px 20px; text-align: center; }
+.gp__h { margin: 0; font-size: 1.9rem; line-height: 1.15; color: #fff; }
+.gp__toy { display: block; flex: 1 1 14rem; min-height: 13rem; width: calc(100% + 40px); margin: 0 -20px; touch-action: manipulation; cursor: pointer; user-select: none; -webkit-user-select: none; }
+.gp__hint { margin: 0; color: rgba(255,255,255,.86); }
+.gp__say { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.gp__say button { min-height: 56px; padding: 8px 20px; border-radius: 18px; border: 2px solid rgba(255,255,255,.35); background: transparent; color: #fff; font: inherit; font-size: 1.5rem; font-weight: 700; cursor: pointer; }
+.gp__say button[aria-pressed="true"] { border-color: #FFD36B; color: #FFD36B; }
+.gp__go { display: block; width: 100%; min-height: 56px; padding: 14px; border: 0; border-radius: 18px; background: #FFD36B; color: #2B1F08; font: inherit; font-size: 1.15rem; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; box-sizing: border-box; }
+.gp__how { width: 100%; text-align: left; padding: 16px 18px; border-radius: 20px; background: rgba(255,255,255,.1); box-sizing: border-box; font-size: 1.1rem; } .gp__how .prose, .gp__how .prose * { color: #fff; } .gp__how .prose > :first-child { margin-top: 0; } .gp__how .prose > :last-child { margin-bottom: 0; }
+.gp__ask { margin: auto 0 0; font-weight: 700; font-size: 1.15rem; }
+.gp__went { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; } .gp__went button { min-height: 60px; border: 0; border-radius: 18px; background: rgba(255,255,255,.16); color: #fff; font: inherit; font-weight: 700; cursor: pointer; } .gp__went button:disabled { opacity: .5; }
+.gp :focus-visible { outline: 3px solid #FFD36B; outline-offset: 2px; }
