@@ -21,7 +21,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Part II author:** Bama, Tamil Dalit writer from a Roman Catholic family.
 - **Meaning of Karukku:** palmyra leaves with serrated edges; karu = seed, so freshness.
 - **Setting of Part I:** first day at a boarding school, "the land of apples"; bitter cold, snow.
-- **What she lost first:** her blanket; her moccasins were later exchanged for shoes.
+- **What she lost first:** her blanket; then her moccasins; then her braids.
 - **The three bells:** pull out the chair, sit, then eat.
 - **Eating by formula:** a meal drilled by bells; she sat too soon and ended crying.
 - **Judewin's role:** knew a few English words; overheard the haircut plan; said submit.
@@ -37,12 +37,14 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **The threshing floor:** landlord on sacking; her people drive muzzled cattle in pairs.
 - **The elder's packet:** vadai or bhajji, held by its string; bowed low; landlord ate.
 - **Bama's first reaction:** laughter at a big man carrying a small packet so oddly.
-- **Annan's explanation:** upper-caste people believed a Dalit's touch would pollute them.
+- **Annan's explanation:** a Dalit's touch was thought to pollute upper-caste people.
 - **Bama's second reaction:** sadness, then anger; wanted to touch the vadais herself.
 - **Bama's protest line:** we too are human beings; never run their petty errands.
 - **Annan's street question:** a landlord's man asked his street, to learn his caste.
 - **Annan's advice:** study and progress throw off indignity; people will come of their own accord.
 - **Bama's result:** studied hard, stood first in class; many became her friends.
+- **Word shared by both parts:** stripped: her blanket; his people's honour, dignity and respect.
+- **What lay round the vadai:** a banana leaf, then paper; still he held only the string.
 - **Shared theme of both parts:** discrimination met in childhood; race and caste; resistance.
 
 ## Key formulas
@@ -57,6 +59,10 @@ Third class · ten-minute walk takes up to an hour · threshing floor, landlord,
 
 :::formula Comparison of the two parts — value points
 Same: marginalised communities, first-person childhood memory, discovery of discrimination, loss of dignity, early seeds of rebellion · Different: race and culture vs caste, America vs India, body resists and fails that day vs mind resists through study · Judewin: submit vs Annan: study · both became writers.
+:::
+
+:::formula Hands and dignity — plan for a five-marker
+Taken hold of: blanket stripped, tied in a chair, braid cut · Kept away from: packet by its string, low bow, which street · Opposite acts, one insult · Answer: kicks and scratches; study; the pen.
 :::
 
 ## Answer skeletons
@@ -78,7 +84,7 @@ Same: marginalised communities, first-person childhood memory, discovery of disc
 - Zitkala-Sa was a Native American writer.
 - Her first day at the school was bitterly cold.
 - Zitkala-Sa calls the school's country the land of apples.
-- A second bell meant sit; a third meant eat.
+- Bells in the dining room: first draw the chair, second sit, third eat.
 - Judewin warned her that their hair would be cut.
 - In her culture shingled hair was worn by cowards.
 - She hid under a bed before being captured.
@@ -113,4 +119,8 @@ Her first reaction was laughter at the odd way of carrying the packet; understan
 
 :::tip Annan's advice
 Study and progress, not confrontation; Bama's success is the proof.
+:::
+
+:::tip People, not food
+The belief was that touching **her people** polluted the upper caste. Do not write that the food was dirty.
 :::
