@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths ch-03 · 28 Dec 2026 21:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -327,7 +326,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core vistas-06 · 28 Dec 2026
 - [x] maths ch-01 · 28 Dec 2026
 - [x] maths ch-02 · 28 Dec 2026
-- [ ] maths ch-03
+- [x] maths ch-03 · 28 Dec 2026
 - [ ] maths ch-04
 - [ ] maths ch-05
 - [ ] maths ch-06 (was ticked by mistake with Class 9 ch-06 on 14 Dec)
@@ -551,3 +550,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 15:29 UTC · Class 12 · english-core vistas-06 Memories of Childhood · detailed pass: 6 new sections (before and after this one day; hands; do children notice; submit, struggle or study; what has changed; pairing), 7 drawings and 9 card motifs, first `ng-draw`, 2 videos, questions 27 → 35, deck 9 → 12, 3 dictionary words, 2 timeline events · X: not searched · English Core is finished in this lane · next: maths ch-01
 - 2026-12-28 18:10 UTC · Class 12 · maths ch-01 Relations and Functions (detailed pass) · 4 → 21 sections on two questions (what do they share? how many arrows land here?), 13 own drawings, 2 living graphs, first Sheets page in this subject, 21 → 38 questions (older written answers now in script style), deck 10 → 15, 2 new videos (Dr. Trefor Bazett, TED-Ed), 5 new dictionary entries, 2 timeline events (1888, 1954), recipe relinked · X: not searched · lines for maths ch-06 and ch-11 reopened (ticked by mistake with Class 9) · next: maths ch-02
 - 2026-12-28 19:34 UTC · Class 12 · maths ch-02 Inverse Trigonometric Functions (detailed pass) · 6 → 19 sections on one question (which angle, at home, has this value?), 12 own drawings, 1 living graph, Sheets (Regiomontanus' picture, three squares), 19 → 39 questions, deck 10 → 15, 2 new videos (Khan Academy, Numberphile), 1 new dictionary entry, 2 timeline events (1471, 1813), recipe relinked · X: not searched · next: maths ch-03
+- 2026-12-28 21:35 UTC · Class 12 · maths ch-03 Matrices (detailed pass) · 4 → 21 sections on one question (who is in the rows, what is in the columns?), 12 own drawings, 1 living graph, first Sheets page of the chapter (routes on a map, a message locked by a matrix), 22 → 41 questions, deck 10 → 15, 2 new videos (Khan Academy India) + 1 admin-only, 4 new dictionary entries, 2 timeline events (1925, 1929), recipe 21/21 · X: not searched · next: maths ch-04

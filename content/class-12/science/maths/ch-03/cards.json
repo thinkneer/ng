@@ -1,5 +1,16 @@
 [
   {
+    "id": "bill",
+    "kind": "figure",
+    "title": "Why rows meet columns",
+    "svg": "ref: notes#ch03-bill",
+    "back": "(who × what)(what × price) = who × money. The middle is added over.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "order-of-matrix",
     "kind": "formula",
     "title": "Order and elements",
@@ -31,6 +42,35 @@
     "stars": 3
   },
   {
+    "id": "turn-flip",
+    "kind": "figure",
+    "title": "Turn then flip, flip then turn",
+    "svg": "ref: notes#ch03-turn-flip",
+    "back": "Same moves, other order, other result: $AB\\ne BA$. The matrix nearest the point acts first.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "square-of-sum",
+    "kind": "formula",
+    "title": "Square of a sum",
+    "tex": "(A+B)^2=A^2+AB+BA+B^2",
+    "back": "Equals $A^2+2AB+B^2$ only when $AB=BA$. The same care is needed for $(A+B)(A-B)$.",
+    "stars": 2
+  },
+  {
+    "id": "identity-matrix",
+    "kind": "formula",
+    "title": "Identity and scalar matrices",
+    "tex": "AI=IA=A",
+    "legend": [
+      "I = identity: 1 on the diagonal, 0 elsewhere"
+    ],
+    "back": "Scalar matrix: $kI$. Diagonal matrix: zeros off the diagonal. $I^n=I$ for every $n$."
+  },
+  {
     "id": "transpose-product",
     "kind": "formula",
     "title": "Transpose of a product",
@@ -39,12 +79,34 @@
     "stars": 3
   },
   {
+    "id": "mirror-tables",
+    "kind": "figure",
+    "title": "Two mirror matrices",
+    "svg": "ref: notes#ch03-mirror",
+    "back": "Symmetric: mirror pairs equal. Skew-symmetric: mirror pairs opposite, so the diagonal is all zeros.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "symmetric-matrix",
     "kind": "formula",
     "title": "Symmetric and skew-symmetric",
     "tex": "A'=A\\qquad A'=-A",
     "back": "Symmetric: mirror image in the diagonal. Skew-symmetric: every diagonal element is 0.",
     "stars": 3
+  },
+  {
+    "id": "split-middle",
+    "kind": "figure",
+    "title": "Middle and step",
+    "svg": "ref: notes#ch03-split",
+    "back": "For the pair 7 and 1: middle 4 goes to the symmetric part, steps +3 and −3 to the skew part.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "symmetric-skew-split",
@@ -62,12 +124,15 @@
     ]
   },
   {
-    "id": "square-of-sum",
-    "kind": "formula",
-    "title": "Square of a sum",
-    "tex": "(A+B)^2=A^2+AB+BA+B^2",
-    "back": "Equals $A^2+2AB+B^2$ only when $AB=BA$. The same care is needed for $(A+B)(A-B)$.",
-    "stars": 2
+    "id": "undo-order",
+    "kind": "figure",
+    "title": "Undoing two steps",
+    "svg": "ref: notes#ch03-undo",
+    "back": "$(AB)^{-1}=B^{-1}A^{-1}$: socks on, shoes on; shoes off, socks off.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "inverse-of-product",
@@ -82,20 +147,10 @@
     "kind": "formula",
     "title": "A⁻¹ from a matrix equation",
     "tex": "\\begin{aligned}&A^2-pA+qI=O\\\\&\\Rightarrow A^{-1}=\\dfrac1q(pI-A)\\end{aligned}",
-    "back": "Multiply the equation by $A^{-1}$: $A-pI+qA^{-1}=O$. A favourite 3- and 5-mark ending.",
+    "back": "Take $A$ out: $A(pI-A)=qI$. A favourite 3- and 5-mark ending.",
     "stars": 3,
     "tags": [
       "5-mark"
     ]
-  },
-  {
-    "id": "identity-matrix",
-    "kind": "formula",
-    "title": "Identity and scalar matrices",
-    "tex": "AI=IA=A",
-    "legend": [
-      "I = identity: 1 on the diagonal, 0 elsewhere"
-    ],
-    "back": "Scalar matrix: $kI$. Diagonal matrix: zeros off the diagonal. $I^n=I$ for every $n$."
   }
 ]

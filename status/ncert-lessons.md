@@ -276,6 +276,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **28 Dec, Class 12 Maths ch-03:** name the rows and columns of every matrix in words (hostels × food, food × markets). Order, the product rule and what AB means then come out of the labels, not a rule.
+- When a drawing carries numbers, reuse the same ones in the text, a card and a question; a new story for each idea costs the student more than it gives.
+- For each law that fails, show the smallest true pair of matrices, found and checked by script.
+- `aligned` for any sum of four products, on the Sheets page too: content-check does not open Sheets, so look at it yourself.
+- A recipe anchor must be the start of a printed line that pdf.js reads whole; when *Example 18* melts into an equation, use the first words of its solution.
 - **28 Dec, Class 12 Maths ch-02:** a rule that students cancel blindly (sin⁻¹(sin θ) = θ) becomes one question they can always ask: *is the angle at home?* Every trap in the chapter is the same missed question.
 - Draw both branches on a unit circle: the negative-argument rules can then be seen (reflect down, or reflect across) instead of learnt as six lines.
 - On a phone a formula that ends a sentence drops to its own line and leaves the full stop or colon alone. End the sentence in words, or give each relation its own line with `<br>`.
