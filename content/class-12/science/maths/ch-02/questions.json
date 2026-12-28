@@ -1,434 +1,951 @@
 [
- {
-  "id": "maths-ch-02-q01",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "The principal value of $\\cos^{-1}\\left(-\\dfrac12\\right)$ is",
-  "options": [
-   "$-\\dfrac\\pi3$",
-   "$\\dfrac\\pi3$",
-   "$\\dfrac{2\\pi}{3}$",
-   "$\\dfrac{5\\pi}{6}$"
-  ],
-  "answer": "C",
-  "model_answer": "**(C)** $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, so the value is $\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$, which lies in $[0,\\pi]$.",
-  "topic": "Principal value",
-  "hint": "The range of $\\cos^{-1}$ is $[0,\\pi]$; it is never negative."
- },
- {
-  "id": "maths-ch-02-q02",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "The value of $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)$ is",
-  "options": [
-   "$\\dfrac{2\\pi}{3}$",
-   "$\\dfrac\\pi3$",
-   "$-\\dfrac\\pi3$",
-   "$\\dfrac\\pi6$"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** $\\dfrac{2\\pi}{3}$ is outside $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$. $\\sin\\dfrac{2\\pi}{3}=\\sin\\left(\\pi-\\dfrac{2\\pi}{3}\\right)=\\sin\\dfrac\\pi3$, so the value is $\\dfrac\\pi3$.",
-  "topic": "Angle outside the branch",
-  "hint": "Is the angle inside the principal branch of $\\sin^{-1}$?"
- },
- {
-  "id": "maths-ch-02-q03",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "The domain of the function $f(x)=\\sin^{-1}(2x-1)$ is",
-  "options": [
-   "$[0,1]$",
-   "$[-1,1]$",
-   "$[-1,0]$",
-   "$\\left[-\\dfrac12,\\dfrac12\\right]$"
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** $-1\\le2x-1\\le1\\Rightarrow0\\le2x\\le2\\Rightarrow0\\le x\\le1$.",
-  "topic": "Domain",
-  "hint": "The inside must lie in $[-1,1]$."
- },
- {
-  "id": "maths-ch-02-q04",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "The value of $\\tan^{-1}\\sqrt3-\\cot^{-1}(-\\sqrt3)$ is",
-  "options": [
-   "$\\pi$",
-   "$0$",
-   "$2\\sqrt3$",
-   "$-\\dfrac\\pi2$"
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** $\\tan^{-1}\\sqrt3=\\dfrac\\pi3$ and $\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}{6}$. Difference $=\\dfrac\\pi3-\\dfrac{5\\pi}{6}=-\\dfrac\\pi2$.",
-  "topic": "Principal value",
-  "hint": "$\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$."
- },
- {
-  "id": "maths-ch-02-q05",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "The range of the principal value branch of $\\sec^{-1}x$ is",
-  "options": [
-   "$\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]-\\{0\\}$",
-   "$[0,\\pi]-\\left\\{\\dfrac\\pi2\\right\\}$",
-   "$(0,\\pi)$",
-   "$\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** $\\sec^{-1}$ shares the branch $[0,\\pi]$ with $\\cos^{-1}$, but $\\dfrac\\pi2$ is left out because $\\sec\\dfrac\\pi2$ is not defined.",
-  "topic": "Principal branches",
-  "hint": "$\\sec\\theta=\\dfrac{1}{\\cos\\theta}$: which angle must be excluded?"
- },
- {
-  "id": "maths-ch-02-q06",
-  "chapter": "ch-02",
-  "type": "ar",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{5}\\right)=\\dfrac{3\\pi}{5}$.<br>**Reason (R):** The principal value branch of $\\sin^{-1}x$ is $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** A is false: $\\dfrac{3\\pi}{5}$ is outside the branch, and the value is $\\pi-\\dfrac{3\\pi}{5}=\\dfrac{2\\pi}{5}$. R is true.",
-  "topic": "Angle outside the branch",
-  "hint": "Compare $\\dfrac{3\\pi}{5}$ with $\\dfrac\\pi2$."
- },
- {
-  "id": "maths-ch-02-q07",
-  "chapter": "ch-02",
-  "type": "ar",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** The principal value of $\\cot^{-1}(-1)$ is $\\dfrac{3\\pi}{4}$.<br>**Reason (R):** The range of the principal value branch of $\\cot^{-1}x$ is $(0,\\pi)$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** $\\cot^{-1}(-1)=\\pi-\\cot^{-1}1=\\pi-\\dfrac\\pi4=\\dfrac{3\\pi}{4}$, the only angle in $(0,\\pi)$ whose cotangent is $-1$. R is the reason.",
-  "topic": "Principal value"
- },
- {
-  "id": "maths-ch-02-q08",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "Find the value of $\\tan^{-1}1+\\cos^{-1}\\left(-\\dfrac12\\right)+\\sin^{-1}\\left(-\\dfrac12\\right)$.",
-  "model_answer": "$\\tan^{-1}1=\\dfrac\\pi4$ [½]<br>\n$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$ [½]<br>\n$\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6$ [½]<br>\nSum $=\\dfrac\\pi4+\\dfrac{2\\pi}{3}-\\dfrac\\pi6=\\dfrac{3\\pi}{4}$ [½]",
-  "scheme": [
-   {
-    "step": "$\\tan^{-1}1=\\dfrac\\pi4$",
-    "marks": 0.5
-   },
-   {
-    "step": "$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$",
-    "marks": 0.5
-   },
-   {
-    "step": "$\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6$",
-    "marks": 0.5
-   },
-   {
-    "step": "Sum $=\\dfrac\\pi4+\\dfrac{2\\pi}{3}-\\dfrac\\pi6=\\dfrac{3\\pi}{4}$",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Principal value",
-  "hint": "Find each term on its own branch, then add."
- },
- {
-  "id": "maths-ch-02-q09",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "Evaluate $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)+\\cos^{-1}(\\cos\\pi)+\\tan^{-1}1$.",
-  "model_answer": "$\\sin\\dfrac{3\\pi}{4}=\\sin\\left(\\pi-\\dfrac{3\\pi}{4}\\right)=\\sin\\dfrac\\pi4$, so $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)=\\dfrac\\pi4$ [1]<br>\n$\\cos^{-1}(\\cos\\pi)=\\pi$ (as $\\pi\\in[0,\\pi]$) and $\\tan^{-1}1=\\dfrac\\pi4$ [½]<br>\nSum $=\\dfrac\\pi4+\\pi+\\dfrac\\pi4=\\dfrac{3\\pi}{2}$ [½]",
-  "scheme": [
-   {
-    "step": "$\\sin\\dfrac{3\\pi}{4}=\\sin\\left(\\pi-\\dfrac{3\\pi}{4}\\right)=\\sin\\dfrac\\pi4$, so $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)=\\dfrac\\pi4$",
-    "marks": 1
-   },
-   {
-    "step": "$\\cos^{-1}(\\cos\\pi)=\\pi$ (as $\\pi\\in[0,\\pi]$) and $\\tan^{-1}1=\\dfrac\\pi4$",
-    "marks": 0.5
-   },
-   {
-    "step": "Sum $=\\dfrac\\pi4+\\pi+\\dfrac\\pi4=\\dfrac{3\\pi}{2}$",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Angle outside the branch",
-  "hint": "$\\dfrac{3\\pi}{4}$ is outside the branch of $\\sin^{-1}$, but $\\pi$ is inside the branch of $\\cos^{-1}$."
- },
- {
-  "id": "maths-ch-02-q10",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "Find the domain of the function $f(x)=\\sin^{-1}(x^2-4)$.",
-  "model_answer": "We need $-1\\le x^2-4\\le1$ [½]<br>\nSo $3\\le x^2\\le5$ [½]<br>\nThat is, $\\sqrt3\\le|x|\\le\\sqrt5$ [½]<br>\nDomain $=[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]$ [½]",
-  "scheme": [
-   {
-    "step": "We need $-1\\le x^2-4\\le1$",
-    "marks": 0.5
-   },
-   {
-    "step": "So $3\\le x^2\\le5$",
-    "marks": 0.5
-   },
-   {
-    "step": "That is, $\\sqrt3\\le|x|\\le\\sqrt5$",
-    "marks": 0.5
-   },
-   {
-    "step": "Domain $=[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]$",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Domain",
-  "hint": "The inside must lie in $[-1,1]$. Solve for $x^2$ first."
- },
- {
-  "id": "maths-ch-02-q11",
-  "chapter": "ch-02",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "Write $\\tan^{-1}\\dfrac{\\cos x}{1-\\sin x}$, $-\\dfrac{3\\pi}{2}<x<\\dfrac\\pi2$, in the simplest form.",
-  "model_answer": "$\\cos x=\\cos^2\\dfrac x2-\\sin^2\\dfrac x2$ and $1-\\sin x=\\left(\\cos\\dfrac x2-\\sin\\dfrac x2\\right)^2$ [1]<br>\n$\\dfrac{\\cos x}{1-\\sin x}=\\dfrac{\\cos\\frac x2+\\sin\\frac x2}{\\cos\\frac x2-\\sin\\frac x2}=\\dfrac{1+\\tan\\frac x2}{1-\\tan\\frac x2}=\\tan\\left(\\dfrac\\pi4+\\dfrac x2\\right)$ [1½]<br>\nFor the given $x$, $\\dfrac\\pi4+\\dfrac x2\\in\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$, so the expression equals $\\dfrac\\pi4+\\dfrac x2$ [½]",
-  "scheme": [
-   {
-    "step": "$\\cos x=\\cos^2\\dfrac x2-\\sin^2\\dfrac x2$ and $1-\\sin x=\\left(\\cos\\dfrac x2-\\sin\\dfrac x2\\right)^2$",
-    "marks": 1
-   },
-   {
-    "step": "$\\dfrac{\\cos x}{1-\\sin x}=\\dfrac{\\cos\\frac x2+\\sin\\frac x2}{\\cos\\frac x2-\\sin\\frac x2}=\\dfrac{1+\\tan\\frac x2}{1-\\tan\\frac x2}=\\tan\\left(\\dfrac\\pi4+\\dfrac x2\\right)$",
-    "marks": 1.5
-   },
-   {
-    "step": "For the given $x$, $\\dfrac\\pi4+\\dfrac x2\\in\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$, so the expression equals $\\dfrac\\pi4+\\dfrac x2$",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Simplest form",
-  "hint": "Use half-angle forms of $\\cos x$ and $1-\\sin x$, then divide through by $\\cos\\frac x2$."
- },
- {
-  "id": "maths-ch-02-q12",
-  "chapter": "ch-02",
-  "type": "case",
-  "marks": 4,
-  "stars": 1,
-  "label": "PYQ-style",
-  "stem": "**The flagpole.** A flagpole 10 m high stands on level ground. An observer at a distance $x$ m from its foot sees the top at an angle of elevation $\\theta$, so that $\\theta=\\tan^{-1}\\dfrac{10}{x}$, $x>0$.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "Find $\\theta$ when the observer is 10 m from the foot of the pole.",
+  {
+    "id": "maths-ch-02-q01",
+    "chapter": "ch-02",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$\\theta=\\tan^{-1}\\dfrac{10}{10}=\\tan^{-1}1=\\dfrac\\pi4$ [1]",
-    "scheme": [
-     {
-      "step": "$\\theta=\\tan^{-1}\\dfrac{10}{10}=\\tan^{-1}1=\\dfrac\\pi4$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "As $x$ takes all positive values, between which two values does $\\theta$ lie?",
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "The principal value of $\\cos^{-1}\\left(-\\dfrac12\\right)$ is",
+    "options": [
+      "$-\\dfrac\\pi3$",
+      "$\\dfrac\\pi3$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{5\\pi}{6}$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$, so the value is $\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$, which lies in $[0,\\pi]$.",
+    "topic": "Principal value",
+    "hint": "The range of $\\cos^{-1}$ is $[0,\\pi]$; it is never negative."
+  },
+  {
+    "id": "maths-ch-02-q02",
+    "chapter": "ch-02",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$\\dfrac{10}{x}$ takes every positive value, so $\\theta=\\tan^{-1}\\dfrac{10}{x}$ lies in $\\left(0,\\dfrac\\pi2\\right)$ [1]",
-    "scheme": [
-     {
-      "step": "$\\dfrac{10}{x}$ takes every positive value, so $\\theta=\\tan^{-1}\\dfrac{10}{x}$ lies in $\\left(0,\\dfrac\\pi2\\right)$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "iii",
-    "stem": "Find the distance $x$ at which $\\theta=\\dfrac\\pi6$.<br>**OR** When $x=7.5$ m, find $\\sin\\theta$.",
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "The value of $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)$ is",
+    "options": [
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac\\pi3$",
+      "$-\\dfrac\\pi3$",
+      "$\\dfrac\\pi6$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $\\dfrac{2\\pi}{3}$ is outside $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$. $\\sin\\dfrac{2\\pi}{3}=\\sin\\left(\\pi-\\dfrac{2\\pi}{3}\\right)=\\sin\\dfrac\\pi3$, so the value is $\\dfrac\\pi3$.",
+    "topic": "Angle outside the branch",
+    "hint": "Is the angle inside the principal branch of $\\sin^{-1}$?"
+  },
+  {
+    "id": "maths-ch-02-q03",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The domain of the function $f(x)=\\sin^{-1}(2x-1)$ is",
+    "options": [
+      "$[0,1]$",
+      "$[-1,1]$",
+      "$[-1,0]$",
+      "$\\left[-\\dfrac12,\\dfrac12\\right]$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $-1\\le2x-1\\le1\\Rightarrow0\\le2x\\le2\\Rightarrow0\\le x\\le1$.",
+    "topic": "Domain",
+    "hint": "The inside must lie in $[-1,1]$."
+  },
+  {
+    "id": "maths-ch-02-q04",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "The value of $\\tan^{-1}\\sqrt3-\\cot^{-1}(-\\sqrt3)$ is",
+    "options": [
+      "$\\pi$",
+      "$0$",
+      "$2\\sqrt3$",
+      "$-\\dfrac\\pi2$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $\\tan^{-1}\\sqrt3=\\dfrac\\pi3$ and $\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}{6}$. Difference $=\\dfrac\\pi3-\\dfrac{5\\pi}{6}=-\\dfrac\\pi2$.",
+    "topic": "Principal value",
+    "hint": "$\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$."
+  },
+  {
+    "id": "maths-ch-02-q05",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The range of the principal value branch of $\\sec^{-1}x$ is",
+    "options": [
+      "$\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]-\\{0\\}$",
+      "$[0,\\pi]-\\left\\{\\dfrac\\pi2\\right\\}$",
+      "$(0,\\pi)$",
+      "$\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $\\sec^{-1}$ shares the branch $[0,\\pi]$ with $\\cos^{-1}$, but $\\dfrac\\pi2$ is left out because $\\sec\\dfrac\\pi2$ is not defined.",
+    "topic": "Principal branches",
+    "hint": "$\\sec\\theta=\\dfrac{1}{\\cos\\theta}$: which angle must be excluded?"
+  },
+  {
+    "id": "maths-ch-02-q06",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{5}\\right)=\\dfrac{3\\pi}{5}$.<br>**Reason (R):** The principal value branch of $\\sin^{-1}x$ is $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** A is false: $\\dfrac{3\\pi}{5}$ is outside the branch, and the value is $\\pi-\\dfrac{3\\pi}{5}=\\dfrac{2\\pi}{5}$. R is true.",
+    "topic": "Angle outside the branch",
+    "hint": "Compare $\\dfrac{3\\pi}{5}$ with $\\dfrac\\pi2$."
+  },
+  {
+    "id": "maths-ch-02-q07",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The principal value of $\\cot^{-1}(-1)$ is $\\dfrac{3\\pi}{4}$.<br>**Reason (R):** The range of the principal value branch of $\\cot^{-1}x$ is $(0,\\pi)$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $\\cot^{-1}(-1)=\\pi-\\cot^{-1}1=\\pi-\\dfrac\\pi4=\\dfrac{3\\pi}{4}$, the only angle in $(0,\\pi)$ whose cotangent is $-1$. R is the reason.",
+    "topic": "Principal value",
+    "hint": "$\\cot^{-1}(-x)=\\pi-\\cot^{-1}x$. Then ask whether the range explains the $\\pi$."
+  },
+  {
+    "id": "maths-ch-02-q08",
+    "chapter": "ch-02",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "$\\tan\\dfrac\\pi6=\\dfrac{10}{x}\\Rightarrow\\dfrac{1}{\\sqrt3}=\\dfrac{10}{x}$ [1]<br>\n$x=10\\sqrt3$ m [1]<br>\n**OR:** $\\theta=\\tan^{-1}\\dfrac{10}{7.5}=\\tan^{-1}\\dfrac43$, so the opposite side is 4, the adjacent side 3 and the hypotenuse 5 [1]; $\\sin\\theta=\\dfrac45$ [1].",
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "Find the value of $\\tan^{-1}1+\\cos^{-1}\\left(-\\dfrac12\\right)+\\sin^{-1}\\left(-\\dfrac12\\right)$.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$\\tan^{-1}1=\\dfrac\\pi4$, in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$\n\n<mark>$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}3$</mark>, in <u>$[0,\\pi]$</u>\n\n$\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6$, in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$\n\nSum $=\\dfrac\\pi4+\\dfrac{2\\pi}3-\\dfrac\\pi6=\\dfrac{3\\pi+8\\pi-2\\pi}{12}$\n\n$$\\boxed{\\dfrac{3\\pi}4}$$\n\n:::tip Your answer must contain\n- the three principal values on separate lines\n- the sum over one denominator, in radians\n:::\n\n**Marks are lost for:** writing $\\cos^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi3$.",
     "scheme": [
-     {
-      "step": "$\\tan\\dfrac\\pi6=\\dfrac{10}{x}\\Rightarrow\\dfrac{1}{\\sqrt3}=\\dfrac{10}{x}$",
-      "marks": 1
-     },
-     {
-      "step": "$x=10\\sqrt3$ m",
-      "marks": 1
-     }
-    ]
-   }
-  ],
-  "topic": "Principal values in a real situation",
-  "hint": "$\\theta=\\tan^{-1}\\dfrac{10}{x}$ means $\\tan\\theta=\\dfrac{10}{x}$ with $\\theta$ in the first quadrant."
- },
- {
-  "id": "maths-pyq25-18",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ (2025)",
-  "stem": "The graph of $y=\\cos x$ is drawn for $-\\dfrac\\pi2\\le x\\le\\pi$. Which description fits the graph of its inverse, $y=\\cos^{-1}x$ (principal branch)?",
-  "options": [
-   "A curve rising from $\\left(-\\dfrac\\pi2,-1\\right)$ through the origin to $\\left(\\dfrac\\pi2,1\\right)$",
-   "A curve rising from $\\left(-1,-\\dfrac\\pi2\\right)$ through the origin to $\\left(1,\\dfrac\\pi2\\right)$",
-   "A curve falling from $(-1,\\pi)$ through $\\left(0,\\dfrac\\pi2\\right)$ to $(1,0)$",
-   "A curve falling from $(-\\pi,1)$ through $\\left(-\\dfrac\\pi2,0\\right)$ to $(0,-1)$"
-  ],
-  "answer": "C",
-  "model_answer": "**(c).** $\\cos^{-1}x$ has domain $[-1,1]$ and range $[0,\\pi]$, and it decreases: $\\cos^{-1}(-1)=\\pi$, $\\cos^{-1}0=\\dfrac\\pi2$, $\\cos^{-1}1=0$. Option (B) describes $\\sin^{-1}x$.",
-  "topic": "Graphs of inverse trigonometric functions",
-  "hint": "Use three values: at $-1$, 0 and 1.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the question and all four options were graphs in the paper; they are described in words here."
- },
- {
-  "id": "maths-pyq25-22",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "PYQ (2025)",
-  "stem": "Evaluate $\\tan^{-1}\\left[2\\sin\\left(2\\cos^{-1}\\dfrac{\\sqrt3}{2}\\right)\\right]$.",
-  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$, so the bracket is $2\\sin\\left(2\\times\\dfrac\\pi6\\right)=2\\sin\\dfrac\\pi3=2\\times\\dfrac{\\sqrt3}{2}=\\sqrt3$\n\n<mark>$\\tan^{-1}\\sqrt3=\\dfrac\\pi3$</mark>, which lies in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$.\n\n$$\\boxed{\\dfrac\\pi3}$$\n\n:::tip Your answer must contain\n- work from the inside out, one line per layer\n- the principal value at each stage\n:::\n\n**Marks are lost for:** arithmetic inside the bracket: $2\\sin\\dfrac\\pi3$ is $\\sqrt3$, not $\\dfrac{\\sqrt3}{2}$.",
-  "scheme": [
-   {
-    "step": "$\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$ and the bracket $=\\sqrt3$",
-    "marks": 1
-   },
-   {
-    "step": "$\\tan^{-1}\\sqrt3=\\dfrac\\pi3$",
-    "marks": 1
-   }
-  ],
-  "topic": "Principal values",
-  "hint": "Innermost first: $\\cos^{-1}$, then double, then sine.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the copy supplied printed a different expression; this version was checked against a second published copy."
- },
- {
-  "id": "maths-pyq26-01",
-  "chapter": "ch-02",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ (2026)",
-  "stem": "Given that $y=2\\cos^{-1}x$, which interval contains every possible value of $y$?",
-  "options": [
-   "$0\\le y\\le\\pi$",
-   "$-\\pi\\le y\\le\\pi$",
-   "$0\\le y\\le2\\pi$",
-   "$-\\pi\\le y\\le0$"
-  ],
-  "answer": "C",
-  "model_answer": "**(c).** The principal value of $\\cos^{-1}x$ lies in $[0,\\pi]$. Doubling it gives $0\\le y\\le2\\pi$.",
-  "topic": "Principal value branch",
-  "hint": "Start from the range of $\\cos^{-1}x$ and multiply by 2.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-25a",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "Simplify $\\tan^{-1}\\left(\\dfrac{\\cos2x-\\sin2x}{\\cos2x+\\sin2x}\\right)$, where $0<x<\\dfrac\\pi4$.",
-  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nDivide numerator and denominator by $\\cos2x$: $\\tan^{-1}\\left(\\dfrac{1-\\tan2x}{1+\\tan2x}\\right)$\n\n$=\\tan^{-1}\\left[\\tan\\left(\\dfrac\\pi4-2x\\right)\\right]$, using <u>$\\tan(A-B)$</u> with $A=\\dfrac\\pi4$\n\nFor $0<x<\\dfrac\\pi4$, <mark>$\\dfrac\\pi4-2x$ lies in $\\left(-\\dfrac\\pi4,\\dfrac\\pi4\\right)$</mark>, inside the principal branch, so the $\\tan^{-1}$ and $\\tan$ cancel.\n\n$$\\boxed{\\dfrac\\pi4-2x}$$\n\n:::tip Your answer must contain\n- division by $\\cos2x$\n- the check that $\\dfrac\\pi4-2x$ is in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$\n:::\n\n**Marks are lost for:** cancelling $\\tan^{-1}$ and $\\tan$ without mentioning the branch.",
-  "scheme": [
-   {
-    "step": "Reduced to $\\tan^{-1}\\left[\\tan\\left(\\dfrac\\pi4-2x\\right)\\right]$",
-    "marks": 1
-   },
-   {
-    "step": "Branch checked and answer $\\dfrac\\pi4-2x$",
-    "marks": 1
-   }
-  ],
-  "topic": "Simplest form",
-  "hint": "Divide top and bottom by $\\cos2x$ and look for $\\tan(A-B)$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-25b",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "Evaluate $\\tan\\left[\\sin^{-1}1-\\cos^{-1}\\left(-\\dfrac12\\right)\\right]$.",
-  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\sin^{-1}1=\\dfrac\\pi2$, and <mark>$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$</mark> (principal branch $[0,\\pi]$)\n\nExpression $=\\tan\\left(\\dfrac\\pi2-\\dfrac{2\\pi}{3}\\right)=\\tan\\left(-\\dfrac\\pi6\\right)=-\\tan\\dfrac\\pi6$\n\n$$\\boxed{-\\dfrac{1}{\\sqrt3}}$$\n\n:::tip Your answer must contain\n- $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$ used\n- the two principal values written separately\n:::\n\n**Marks are lost for:** writing $\\cos^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi3$.",
-  "scheme": [
-   {
-    "step": "$\\sin^{-1}1=\\dfrac\\pi2$ and $\\cos^{-1}\\left(-\\dfrac12\\right)=\\dfrac{2\\pi}{3}$",
-    "marks": 1
-   },
-   {
-    "step": "$\\tan\\left(-\\dfrac\\pi6\\right)=-\\dfrac1{\\sqrt3}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Principal values",
-  "hint": "$\\cos^{-1}$ of a negative number is $\\pi$ minus the positive case.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: published copies differ on the outer function (tan or cot); tan is used here, as in two of the three copies checked. With cot the answer would be −√3."
- },
- {
-  "id": "maths-w20261122-ch-02-01",
-  "chapter": "ch-02",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "Find the value of $\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)+\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)$.",
-  "model_answer": "*How much to write: 4 lines · 3 minutes. Reduce each term to its own branch, then add.*\n\n$\\cos\\dfrac{13\\pi}{6}=\\cos\\left(2\\pi+\\dfrac\\pi6\\right)=\\dfrac{\\sqrt3}{2}$, and <u>$\\dfrac\\pi6$ lies in $[0,\\pi]$</u>, so <mark>$\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)=\\dfrac\\pi6$</mark><br>\n$\\tan\\dfrac{5\\pi}{4}=\\tan\\dfrac\\pi4=1$, and <u>$\\dfrac\\pi4$ lies in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$</u>, so $\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)=\\dfrac\\pi4$<br>\nSum $=\\dfrac\\pi6+\\dfrac\\pi4$\n\n$$\\boxed{\\dfrac{5\\pi}{12}}$$\n\n:::tip Your answer must contain\n- each angle reduced to a value inside its principal branch\n- the sum written as one fraction in radians\n:::\n\n**Marks are lost for:** cancelling $\\dfrac{13\\pi}{6}$ without reducing it first; giving the answer in degrees.",
-  "scheme": [
-   {
-    "step": "$\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)=\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$ (value inside $[0,\\pi]$)",
-    "marks": 1
-   },
-   {
-    "step": "$\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)=\\tan^{-1}1=\\dfrac\\pi4$ (value inside the open interval)",
-    "marks": 0.5
-   },
-   {
-    "step": "Sum $=\\dfrac{5\\pi}{12}$",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Principal value",
-  "hint": "Reduce each angle with $2\\pi$ for cos and $\\pi$ for tan, then check the branch before cancelling."
- }
+      {
+        "step": "$\\tan^{-1}1=\\dfrac\\pi4$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6$",
+        "marks": 0.5
+      },
+      {
+        "step": "Sum $=\\dfrac\\pi4+\\dfrac{2\\pi}{3}-\\dfrac\\pi6=\\dfrac{3\\pi}{4}$",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Principal value",
+    "hint": "Find each term on its own branch, then add."
+  },
+  {
+    "id": "maths-ch-02-q09",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Evaluate $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)+\\cos^{-1}(\\cos\\pi)+\\tan^{-1}1$.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$\\dfrac{3\\pi}4$ is <u>outside</u> $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$. But $\\sin\\dfrac{3\\pi}4=\\sin\\left(\\pi-\\dfrac{3\\pi}4\\right)=\\sin\\dfrac\\pi4$\n\nSo <mark>$\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}4\\right)=\\dfrac\\pi4$</mark>\n\n$\\pi$ is in $[0,\\pi]$, so $\\cos^{-1}(\\cos\\pi)=\\pi$. Also $\\tan^{-1}1=\\dfrac\\pi4$\n\nSum $=\\dfrac\\pi4+\\pi+\\dfrac\\pi4$\n\n$$\\boxed{\\dfrac{3\\pi}2}$$\n\n:::tip Your answer must contain\n- the reason: $\\dfrac{3\\pi}4$ is outside the branch\n- each value before the sum\n:::\n\n**Marks are lost for:** cancelling at once to get $\\dfrac{3\\pi}4$ for the first term.",
+    "scheme": [
+      {
+        "step": "$\\sin\\dfrac{3\\pi}{4}=\\sin\\left(\\pi-\\dfrac{3\\pi}{4}\\right)=\\sin\\dfrac\\pi4$, so $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)=\\dfrac\\pi4$",
+        "marks": 1
+      },
+      {
+        "step": "$\\cos^{-1}(\\cos\\pi)=\\pi$ (as $\\pi\\in[0,\\pi]$) and $\\tan^{-1}1=\\dfrac\\pi4$",
+        "marks": 0.5
+      },
+      {
+        "step": "Sum $=\\dfrac\\pi4+\\pi+\\dfrac\\pi4=\\dfrac{3\\pi}{2}$",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Angle outside the branch",
+    "hint": "$\\dfrac{3\\pi}{4}$ is outside the branch of $\\sin^{-1}$, but $\\pi$ is inside the branch of $\\cos^{-1}$."
+  },
+  {
+    "id": "maths-ch-02-q10",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Find the domain of the function $f(x)=\\sin^{-1}(x^2-4)$.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nThe inside of $\\sin^{-1}$ must lie in <u>$[-1,1]$</u>:\n\n$$-1\\le x^2-4\\le1$$\n\nAdding 4: $3\\le x^2\\le5$\n\n<mark>So $\\sqrt3\\le|x|\\le\\sqrt5$</mark>, which gives a positive and a negative piece.\n\n$$\\boxed{[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]}$$\n\n:::tip Your answer must contain\n- the double inequality\n- both pieces, joined by a union sign\n- closed brackets\n:::\n\n**Marks are lost for:** leaving out the negative piece $[-\\sqrt5,-\\sqrt3]$.",
+    "scheme": [
+      {
+        "step": "We need $-1\\le x^2-4\\le1$",
+        "marks": 0.5
+      },
+      {
+        "step": "So $3\\le x^2\\le5$",
+        "marks": 0.5
+      },
+      {
+        "step": "That is, $\\sqrt3\\le|x|\\le\\sqrt5$",
+        "marks": 0.5
+      },
+      {
+        "step": "Domain $=[-\\sqrt5,-\\sqrt3]\\cup[\\sqrt3,\\sqrt5]$",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Domain",
+    "hint": "The inside must lie in $[-1,1]$. Solve for $x^2$ first."
+  },
+  {
+    "id": "maths-ch-02-q11",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Write $\\tan^{-1}\\dfrac{\\cos x}{1-\\sin x}$, $-\\dfrac{3\\pi}{2}<x<\\dfrac\\pi2$, in the simplest form.",
+    "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nUse half angles: $\\cos x=\\cos^2\\dfrac x2-\\sin^2\\dfrac x2$ and $1-\\sin x=\\left(\\cos\\dfrac x2-\\sin\\dfrac x2\\right)^2$\n\n$$\\dfrac{\\cos x}{1-\\sin x}=\\dfrac{\\cos\\frac x2+\\sin\\frac x2}{\\cos\\frac x2-\\sin\\frac x2}$$\n\nDivide top and bottom by $\\cos\\dfrac x2$:\n\n$$=\\dfrac{1+\\tan\\frac x2}{1-\\tan\\frac x2}=\\tan\\left(\\dfrac\\pi4+\\dfrac x2\\right)$$\n\nFor $-\\dfrac{3\\pi}2<x<\\dfrac\\pi2$, <mark>$\\dfrac\\pi4+\\dfrac x2$ lies in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$</mark>, the <u>principal branch</u> of $\\tan^{-1}$. So\n\n$$\\boxed{\\tan^{-1}\\dfrac{\\cos x}{1-\\sin x}=\\dfrac\\pi4+\\dfrac x2}$$\n\n:::tip Your answer must contain\n- both half-angle forms\n- one single $\\tan$\n- the interval, used to justify the cancelling\n:::\n\n**Marks are lost for:** cancelling $\\tan^{-1}$ and $\\tan$ without a word about the interval.",
+    "scheme": [
+      {
+        "step": "$\\cos x=\\cos^2\\dfrac x2-\\sin^2\\dfrac x2$ and $1-\\sin x=\\left(\\cos\\dfrac x2-\\sin\\dfrac x2\\right)^2$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{\\cos x}{1-\\sin x}=\\dfrac{\\cos\\frac x2+\\sin\\frac x2}{\\cos\\frac x2-\\sin\\frac x2}=\\dfrac{1+\\tan\\frac x2}{1-\\tan\\frac x2}=\\tan\\left(\\dfrac\\pi4+\\dfrac x2\\right)$",
+        "marks": 1.5
+      },
+      {
+        "step": "For the given $x$, $\\dfrac\\pi4+\\dfrac x2\\in\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$, so the expression equals $\\dfrac\\pi4+\\dfrac x2$",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Simplest form",
+    "hint": "Use half-angle forms of $\\cos x$ and $1-\\sin x$, then divide through by $\\cos\\frac x2$."
+  },
+  {
+    "id": "maths-ch-02-q12",
+    "chapter": "ch-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "**The flagpole.** A flagpole 10 m high stands on level ground. An observer at a distance $x$ m from its foot sees the top at an angle of elevation $\\theta$, so that $\\theta=\\tan^{-1}\\dfrac{10}{x}$, $x>0$.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find $\\theta$ when the observer is 10 m from the foot of the pole.",
+        "marks": 1,
+        "model_answer": "$\\theta=\\tan^{-1}\\dfrac{10}{10}=\\tan^{-1}1=\\dfrac\\pi4$ [1]",
+        "scheme": [
+          {
+            "step": "$\\theta=\\tan^{-1}\\dfrac{10}{10}=\\tan^{-1}1=\\dfrac\\pi4$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "As $x$ takes all positive values, between which two values does $\\theta$ lie?",
+        "marks": 1,
+        "model_answer": "$\\dfrac{10}{x}$ takes every positive value, so $\\theta=\\tan^{-1}\\dfrac{10}{x}$ lies in $\\left(0,\\dfrac\\pi2\\right)$ [1]",
+        "scheme": [
+          {
+            "step": "$\\dfrac{10}{x}$ takes every positive value, so $\\theta=\\tan^{-1}\\dfrac{10}{x}$ lies in $\\left(0,\\dfrac\\pi2\\right)$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the distance $x$ at which $\\theta=\\dfrac\\pi6$.<br>**OR** When $x=7.5$ m, find $\\sin\\theta$.",
+        "marks": 2,
+        "model_answer": "$\\tan\\dfrac\\pi6=\\dfrac{10}{x}\\Rightarrow\\dfrac{1}{\\sqrt3}=\\dfrac{10}{x}$ [1]<br>\n$x=10\\sqrt3$ m [1]<br>\n**OR:** $\\theta=\\tan^{-1}\\dfrac{10}{7.5}=\\tan^{-1}\\dfrac43$, so the opposite side is 4, the adjacent side 3 and the hypotenuse 5 [1]; $\\sin\\theta=\\dfrac45$ [1].",
+        "scheme": [
+          {
+            "step": "$\\tan\\dfrac\\pi6=\\dfrac{10}{x}\\Rightarrow\\dfrac{1}{\\sqrt3}=\\dfrac{10}{x}$",
+            "marks": 1
+          },
+          {
+            "step": "$x=10\\sqrt3$ m",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Principal values in a real situation",
+    "hint": "$\\theta=\\tan^{-1}\\dfrac{10}{x}$ means $\\tan\\theta=\\dfrac{10}{x}$ with $\\theta$ in the first quadrant.",
+    "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** $\\theta=\\tan^{-1}\\dfrac{10}{10}=\\tan^{-1}1$\n\n$$\\boxed{\\theta=\\dfrac\\pi4}$$\n\n**(ii)** As $x$ runs over the positive numbers, $\\dfrac{10}x$ takes <u>every positive value</u>. So $\\theta$ lies between\n\n$$\\boxed{0\\text{ and }\\dfrac\\pi2}$$\n\nneither of them reached.\n\n**(iii)** $\\tan\\dfrac\\pi6=\\dfrac{10}x$, so $\\dfrac1{\\sqrt3}=\\dfrac{10}x$\n\n$$\\boxed{x=10\\sqrt3\\text{ m}}$$\n\n**OR (iii)** $\\tan\\theta=\\dfrac{10}{7.5}=\\dfrac43$. <mark>Draw the triangle: opposite 4, adjacent 3, hypotenuse 5.</mark>\n\n$$\\boxed{\\sin\\theta=\\dfrac45}$$\n\n:::tip Your answer must contain\n- $\\theta$ in radians\n- the unit, metres, in part (iii)\n- the 3-4-5 triangle if you choose the OR\n:::\n\n**Marks are lost for:** writing $\\dfrac x{10}$ in place of $\\dfrac{10}x$: the pole is opposite the angle."
+  },
+  {
+    "id": "maths-pyq25-18",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ (2025)",
+    "stem": "The graph of $y=\\cos x$ is drawn for $-\\dfrac\\pi2\\le x\\le\\pi$. Which description fits the graph of its inverse, $y=\\cos^{-1}x$ (principal branch)?",
+    "options": [
+      "A curve rising from $\\left(-\\dfrac\\pi2,-1\\right)$ through the origin to $\\left(\\dfrac\\pi2,1\\right)$",
+      "A curve rising from $\\left(-1,-\\dfrac\\pi2\\right)$ through the origin to $\\left(1,\\dfrac\\pi2\\right)$",
+      "A curve falling from $(-1,\\pi)$ through $\\left(0,\\dfrac\\pi2\\right)$ to $(1,0)$",
+      "A curve falling from $(-\\pi,1)$ through $\\left(-\\dfrac\\pi2,0\\right)$ to $(0,-1)$"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** $\\cos^{-1}x$ has domain $[-1,1]$ and range $[0,\\pi]$, and it decreases: $\\cos^{-1}(-1)=\\pi$, $\\cos^{-1}0=\\dfrac\\pi2$, $\\cos^{-1}1=0$. Option (B) describes $\\sin^{-1}x$.",
+    "topic": "Graphs of inverse trigonometric functions",
+    "hint": "Use three values: at $-1$, 0 and 1.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the question and all four options were graphs in the paper; they are described in words here."
+  },
+  {
+    "id": "maths-pyq25-22",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ (2025)",
+    "stem": "Evaluate $\\tan^{-1}\\left[2\\sin\\left(2\\cos^{-1}\\dfrac{\\sqrt3}{2}\\right)\\right]$.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$, so the bracket is $2\\sin\\left(2\\times\\dfrac\\pi6\\right)=2\\sin\\dfrac\\pi3=2\\times\\dfrac{\\sqrt3}{2}=\\sqrt3$\n\n<mark>$\\tan^{-1}\\sqrt3=\\dfrac\\pi3$</mark>, which lies in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$.\n\n$$\\boxed{\\dfrac\\pi3}$$\n\n:::tip Your answer must contain\n- work from the inside out, one line per layer\n- the principal value at each stage\n:::\n\n**Marks are lost for:** arithmetic inside the bracket: $2\\sin\\dfrac\\pi3$ is $\\sqrt3$, not $\\dfrac{\\sqrt3}{2}$.",
+    "scheme": [
+      {
+        "step": "$\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$ and the bracket $=\\sqrt3$",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan^{-1}\\sqrt3=\\dfrac\\pi3$",
+        "marks": 1
+      }
+    ],
+    "topic": "Principal values",
+    "hint": "Innermost first: $\\cos^{-1}$, then double, then sine.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: the copy supplied printed a different expression; this version was checked against a second published copy."
+  },
+  {
+    "id": "maths-pyq26-01",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ (2026)",
+    "stem": "Given that $y=2\\cos^{-1}x$, which interval contains every possible value of $y$?",
+    "options": [
+      "$0\\le y\\le\\pi$",
+      "$-\\pi\\le y\\le\\pi$",
+      "$0\\le y\\le2\\pi$",
+      "$-\\pi\\le y\\le0$"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** The principal value of $\\cos^{-1}x$ lies in $[0,\\pi]$. Doubling it gives $0\\le y\\le2\\pi$.",
+    "topic": "Principal value branch",
+    "hint": "Start from the range of $\\cos^{-1}x$ and multiply by 2.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-25a",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "Simplify $\\tan^{-1}\\left(\\dfrac{\\cos2x-\\sin2x}{\\cos2x+\\sin2x}\\right)$, where $0<x<\\dfrac\\pi4$.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nDivide numerator and denominator by $\\cos2x$: $\\tan^{-1}\\left(\\dfrac{1-\\tan2x}{1+\\tan2x}\\right)$\n\n$=\\tan^{-1}\\left[\\tan\\left(\\dfrac\\pi4-2x\\right)\\right]$, using <u>$\\tan(A-B)$</u> with $A=\\dfrac\\pi4$\n\nFor $0<x<\\dfrac\\pi4$, <mark>$\\dfrac\\pi4-2x$ lies in $\\left(-\\dfrac\\pi4,\\dfrac\\pi4\\right)$</mark>, inside the principal branch, so the $\\tan^{-1}$ and $\\tan$ cancel.\n\n$$\\boxed{\\dfrac\\pi4-2x}$$\n\n:::tip Your answer must contain\n- division by $\\cos2x$\n- the check that $\\dfrac\\pi4-2x$ is in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$\n:::\n\n**Marks are lost for:** cancelling $\\tan^{-1}$ and $\\tan$ without mentioning the branch.",
+    "scheme": [
+      {
+        "step": "Reduced to $\\tan^{-1}\\left[\\tan\\left(\\dfrac\\pi4-2x\\right)\\right]$",
+        "marks": 1
+      },
+      {
+        "step": "Branch checked and answer $\\dfrac\\pi4-2x$",
+        "marks": 1
+      }
+    ],
+    "topic": "Simplest form",
+    "hint": "Divide top and bottom by $\\cos2x$ and look for $\\tan(A-B)$.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-25b",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "Evaluate $\\tan\\left[\\sin^{-1}1-\\cos^{-1}\\left(-\\dfrac12\\right)\\right]$.",
+    "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\sin^{-1}1=\\dfrac\\pi2$, and <mark>$\\cos^{-1}\\left(-\\dfrac12\\right)=\\pi-\\dfrac\\pi3=\\dfrac{2\\pi}{3}$</mark> (principal branch $[0,\\pi]$)\n\nExpression $=\\tan\\left(\\dfrac\\pi2-\\dfrac{2\\pi}{3}\\right)=\\tan\\left(-\\dfrac\\pi6\\right)=-\\tan\\dfrac\\pi6$\n\n$$\\boxed{-\\dfrac{1}{\\sqrt3}}$$\n\n:::tip Your answer must contain\n- $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$ used\n- the two principal values written separately\n:::\n\n**Marks are lost for:** writing $\\cos^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi3$.",
+    "scheme": [
+      {
+        "step": "$\\sin^{-1}1=\\dfrac\\pi2$ and $\\cos^{-1}\\left(-\\dfrac12\\right)=\\dfrac{2\\pi}{3}$",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan\\left(-\\dfrac\\pi6\\right)=-\\dfrac1{\\sqrt3}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Principal values",
+    "hint": "$\\cos^{-1}$ of a negative number is $\\pi$ minus the positive case.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: published copies differ on the outer function (tan or cot); tan is used here, as in two of the three copies checked. With cot the answer would be −√3."
+  },
+  {
+    "id": "maths-w20261122-ch-02-01",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Find the value of $\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)+\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)$.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes. Reduce each term to its own branch, then add.*\n\n$\\cos\\dfrac{13\\pi}{6}=\\cos\\left(2\\pi+\\dfrac\\pi6\\right)=\\dfrac{\\sqrt3}{2}$, and <u>$\\dfrac\\pi6$ lies in $[0,\\pi]$</u>, so <mark>$\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)=\\dfrac\\pi6$</mark><br>\n$\\tan\\dfrac{5\\pi}{4}=\\tan\\dfrac\\pi4=1$, and <u>$\\dfrac\\pi4$ lies in $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$</u>, so $\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)=\\dfrac\\pi4$<br>\nSum $=\\dfrac\\pi6+\\dfrac\\pi4$\n\n$$\\boxed{\\dfrac{5\\pi}{12}}$$\n\n:::tip Your answer must contain\n- each angle reduced to a value inside its principal branch\n- the sum written as one fraction in radians\n:::\n\n**Marks are lost for:** cancelling $\\dfrac{13\\pi}{6}$ without reducing it first; giving the answer in degrees.",
+    "scheme": [
+      {
+        "step": "$\\cos^{-1}\\left(\\cos\\dfrac{13\\pi}{6}\\right)=\\cos^{-1}\\dfrac{\\sqrt3}{2}=\\dfrac\\pi6$ (value inside $[0,\\pi]$)",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)=\\tan^{-1}1=\\dfrac\\pi4$ (value inside the open interval)",
+        "marks": 0.5
+      },
+      {
+        "step": "Sum $=\\dfrac{5\\pi}{12}$",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Principal value",
+    "hint": "Reduce each angle with $2\\pi$ for cos and $\\pi$ for tan, then check the branch before cancelling."
+  },
+  {
+    "id": "maths-ch-02-q13",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "If the branch of $\\sin^{-1}$ with range $\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$ is used, the value of $\\sin^{-1}\\dfrac12$ is",
+    "topic": "Other branches",
+    "hint": "Which angle between $\\dfrac\\pi2$ and $\\dfrac{3\\pi}2$ has sine $\\dfrac12$?",
+    "options": [
+      "$\\dfrac\\pi6$",
+      "$\\dfrac{5\\pi}6$",
+      "$\\dfrac{7\\pi}6$",
+      "$\\dfrac{13\\pi}6$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $\\sin\\dfrac{5\\pi}6=\\sin\\left(\\pi-\\dfrac\\pi6\\right)=\\dfrac12$, and $\\dfrac{5\\pi}6$ lies in $\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$. $\\dfrac\\pi6$ is the principal value, but it is not in this branch; $\\sin\\dfrac{7\\pi}6=-\\dfrac12$."
+  },
+  {
+    "id": "maths-ch-02-q14",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The value of $\\sin^{-1}(\\sin3)$ is",
+    "topic": "Angle outside the branch",
+    "hint": "3 is in radians. Compare it with $\\dfrac\\pi2\\approx1.57$.",
+    "options": [
+      "$3$",
+      "$3-\\pi$",
+      "$\\pi-3$",
+      "$2\\pi-3$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** 3 radians is more than $\\dfrac\\pi2$, so it is outside the branch. $\\sin3=\\sin(\\pi-3)$, and $\\pi-3\\approx0.14$ lies in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$. So the value is $\\pi-3$."
+  },
+  {
+    "id": "maths-ch-02-q15",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The domain of $f(x)=\\sec^{-1}(2x-1)$ is",
+    "topic": "Domain",
+    "hint": "For $\\sec^{-1}$ the inside must be at least 1 in size.",
+    "options": [
+      "$[0,1]$",
+      "$(-\\infty,0]\\cup[1,\\infty)$",
+      "$(-\\infty,-1]\\cup[1,\\infty)$",
+      "$\\mathbb R-\\{0,1\\}$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** We need $|2x-1|\\ge1$: either $2x-1\\ge1$, so $x\\ge1$, or $2x-1\\le-1$, so $x\\le0$. $[0,1]$ is the domain of $\\sin^{-1}(2x-1)$, the opposite case."
+  },
+  {
+    "id": "maths-ch-02-q16",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The range of $f(x)=2\\sin^{-1}x+\\dfrac\\pi2$, $x\\in[-1,1]$, is",
+    "topic": "Range",
+    "hint": "Start from $-\\dfrac\\pi2\\le\\sin^{-1}x\\le\\dfrac\\pi2$. Double, then add.",
+    "options": [
+      "$[-\\pi,\\pi]$",
+      "$[0,\\pi]$",
+      "$[0,2\\pi]$",
+      "$\\left[-\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $-\\dfrac\\pi2\\le\\sin^{-1}x\\le\\dfrac\\pi2$ gives $-\\pi\\le2\\sin^{-1}x\\le\\pi$. Adding $\\dfrac\\pi2$: from $-\\dfrac\\pi2$ to $\\dfrac{3\\pi}2$."
+  },
+  {
+    "id": "maths-ch-02-q17",
+    "chapter": "ch-02",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "The value of $\\tan\\left[\\cos^{-1}\\left(-\\dfrac5{13}\\right)\\right]$ is",
+    "topic": "Trig function of an inverse",
+    "hint": "The angle is in the second quadrant. What is the sign of tan there?",
+    "options": [
+      "$-\\dfrac{12}5$",
+      "$\\dfrac{12}5$",
+      "$-\\dfrac5{12}$",
+      "$\\dfrac{5}{12}$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** Let $\\theta=\\cos^{-1}\\left(-\\dfrac5{13}\\right)$. A 5-12-13 triangle gives the size $\\dfrac{12}5$. As $\\theta$ lies in $\\left(\\dfrac\\pi2,\\pi\\right)$, its tangent is negative: $-\\dfrac{12}5$."
+  },
+  {
+    "id": "maths-ch-02-q18",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** $\\cot^{-1}(-\\sqrt3)=\\tan^{-1}\\left(-\\dfrac1{\\sqrt3}\\right)$.<br>**Reason (R):** If $\\cot\\theta=k$ and $k\\ne0$, then $\\tan\\theta=\\dfrac1k$.",
+    "topic": "Inverse cotangent",
+    "hint": "Work out both sides of A. In which interval does each answer lie?",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $\\cot^{-1}(-\\sqrt3)=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}6$, but $\\tan^{-1}\\left(-\\dfrac1{\\sqrt3}\\right)=-\\dfrac\\pi6$. The two principal branches differ, so A is false. R is a true identity."
+  },
+  {
+    "id": "maths-ch-02-q19",
+    "chapter": "ch-02",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** For every $x\\in[-1,1]$, $\\sin^{-1}x+\\cos^{-1}x=\\dfrac\\pi2$.<br>**Reason (R):** For $x\\in[-1,1]$, the angle $\\dfrac\\pi2-\\sin^{-1}x$ lies in $[0,\\pi]$ and its cosine is $x$.",
+    "topic": "Complementary pair",
+    "hint": "What does $\\cos^{-1}x$ mean? Compare that with what R says.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** R says that $\\dfrac\\pi2-\\sin^{-1}x$ is the angle in $[0,\\pi]$ whose cosine is $x$. That is the definition of $\\cos^{-1}x$, so $\\cos^{-1}x=\\dfrac\\pi2-\\sin^{-1}x$. Both are true and R explains A."
+  },
+  {
+    "id": "maths-ch-02-q20",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Find the domain of $\\sin^{-1}(2x-3)$. Draw the graph of $y=\\cos^{-1}x$ and write its range.",
+    "topic": "Domain and graph",
+    "hint": "Put the inside between $-1$ and 1. For the graph, mark three points: $x=-1$, 0 and 1.",
+    "scheme": [
+      {
+        "step": "$-1\\le2x-3\\le1$, so the domain is $[1,2]$",
+        "marks": 1
+      },
+      {
+        "step": "Graph through $(-1,\\pi)$, $\\left(0,\\dfrac\\pi2\\right)$, $(1,0)$",
+        "marks": 0.5
+      },
+      {
+        "step": "Range $[0,\\pi]$",
+        "marks": 0.5
+      }
+    ],
+    "model_answer": "*How much to write: 4 lines and a sketch · 4 minutes.*\n\n$$-1\\le2x-3\\le1$$\n\n$2\\le2x\\le4$, so the domain is $\\boxed{[1,2]}$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 306 232\" role=\"img\" aria-label=\"Graph of y equals inverse cosine of x, falling from minus 1, pi through 0, pi by 2 to 1, 0\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,168L284,168\" stroke-width=\"1\"/><path d=\"M110,6L110,226\" stroke-width=\"1\"/><path d=\"M59.6,218.4L258.8,19.2\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M110,120L113.8,120.1L117.5,120.6L121.3,121.3L125.1,122.3L128.8,123.7L132.6,125.2L136.4,127.1L140.2,129.2L143.9,131.5L147.7,134.1L151.5,136.8L155.2,139.8L159,142.9L162.8,146.2L166.5,149.6L170.3,153.2L174.1,156.8L177.9,160.5L181.6,164.2L185.4,168L189.2,171.8L192.9,175.5L196.7,179.2L200.5,182.8L204.2,186.4L208,189.8L211.8,193.1L215.6,196.2L219.3,199.2L223.1,201.9L226.9,204.5L230.6,206.8L234.4,208.9L238.2,210.8L241.9,212.3L245.7,213.7L249.5,214.7L253.3,215.4L257,215.9L260.8,216\" stroke-width=\"1.6\"/><path d=\"M158,168L157.9,165L157.6,162L157.1,159L156.5,155.9L155.7,152.9L154.6,149.9L153.4,146.9L152.1,143.9L150.5,140.9L148.8,137.8L147,134.8L145,131.8L142.9,128.8L140.6,125.8L138.2,122.8L135.7,119.7L133.1,116.7L130.4,113.7L127.7,110.7L124.8,107.7L121.9,104.7L119,101.6L116,98.6L113,95.6L110,92.6L107,89.6L104,86.6L101,83.6L98.1,80.5L95.2,77.5L92.3,74.5L89.6,71.5L86.9,68.5L84.3,65.5L81.8,62.4L79.4,59.4L77.1,56.4L75,53.4L73,50.4L71.2,47.4L69.5,44.3L67.9,41.3L66.6,38.3L65.4,35.3L64.3,32.3L63.5,29.3L62.9,26.3L62.4,23.2L62.1,20.2L62,17.2\" class=\"u\" stroke-width=\"3\"/><path d=\"M62,168L62,17.2\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M110,17.2L62,17.2\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"62\" cy=\"17.2\" r=\"4.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"110\" cy=\"92.6\" r=\"4.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"158\" cy=\"168\" r=\"4.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"161\" y=\"184\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"62\" y=\"184\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−1</text><text x=\"118\" y=\"22.2\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">π</text><text x=\"119\" y=\"89.6\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">π/2</text><text x=\"54\" y=\"45.6\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"130.2\" y=\"45.6\" text-anchor=\"start\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\">y = cos⁻¹x</text><text x=\"194\" y=\"222\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y = cos x</text><text x=\"256.8\" y=\"43.2\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y = x</text><text x=\"284\" y=\"183\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"100\" y=\"14\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y</text></svg>\n<figcaption>The thick curve is the answer. The thin curve and the dashed line show where it comes from.</figcaption>\n</figure>\n\n<mark>The range of $\\cos^{-1}x$ is $[0,\\pi]$.</mark>\n\n:::tip Your answer must contain\n- the double inequality\n- the three points $(-1,\\pi)$, $\\left(0,\\dfrac\\pi2\\right)$, $(1,0)$, marked\n- the range in words or as an interval\n:::\n\n**Marks are lost for:** drawing the curve below the $x$-axis, or stopping it at $x=0$."
+  },
+  {
+    "id": "maths-ch-02-q21",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Evaluate $\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}4\\right)+\\cos^{-1}\\left(\\cos\\dfrac{7\\pi}6\\right)+\\tan^{-1}1$.",
+    "topic": "Angle outside the branch",
+    "hint": "Neither $\\dfrac{3\\pi}4$ nor $\\dfrac{7\\pi}6$ is at home. Use $\\pi-\\theta$ and $2\\pi-\\theta$.",
+    "scheme": [
+      {
+        "step": "First term $\\dfrac\\pi4$, with the reason",
+        "marks": 0.5
+      },
+      {
+        "step": "Second term $\\dfrac{5\\pi}6$, with the reason",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan^{-1}1=\\dfrac\\pi4$ and sum $\\dfrac{4\\pi}3$",
+        "marks": 0.5
+      }
+    ],
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$\\sin\\dfrac{3\\pi}4=\\sin\\dfrac\\pi4$ and $\\dfrac\\pi4$ is in <u>$\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$</u>, so the first term is $\\dfrac\\pi4$\n\n$\\cos\\dfrac{7\\pi}6=\\cos\\left(2\\pi-\\dfrac{7\\pi}6\\right)=\\cos\\dfrac{5\\pi}6$ and $\\dfrac{5\\pi}6$ is in <u>$[0,\\pi]$</u>, so <mark>the second term is $\\dfrac{5\\pi}6$</mark>\n\n$\\tan^{-1}1=\\dfrac\\pi4$\n\nSum $=\\dfrac\\pi4+\\dfrac{5\\pi}6+\\dfrac\\pi4$\n\n$$\\boxed{\\dfrac{4\\pi}3}$$\n\n:::tip Your answer must contain\n- the branch named for each function\n- each angle brought into its branch before cancelling\n:::\n\n**Marks are lost for:** using $\\pi-\\theta$ for cosine: $\\cos(\\pi-\\theta)$ is $-\\cos\\theta$."
+  },
+  {
+    "id": "maths-ch-02-q22",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "Write $\\tan^{-1}\\left(\\dfrac{\\cos x-\\sin x}{\\cos x+\\sin x}\\right)$, $0<x<\\dfrac\\pi2$, in the simplest form.",
+    "topic": "Simplest form",
+    "hint": "Divide top and bottom by $\\cos x$.",
+    "scheme": [
+      {
+        "step": "$\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac\\pi4-x\\right)$",
+        "marks": 1
+      },
+      {
+        "step": "Interval checked; answer $\\dfrac\\pi4-x$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nDivide top and bottom by $\\cos x$:\n\n$$\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac\\pi4-x\\right)$$\n\nFor $0<x<\\dfrac\\pi2$, <mark>$\\dfrac\\pi4-x$ lies in $\\left(-\\dfrac\\pi4,\\dfrac\\pi4\\right)$</mark>, inside the <u>principal branch</u> of $\\tan^{-1}$.\n\n$$\\boxed{\\dfrac\\pi4-x}$$\n\n:::tip Your answer must contain\n- $\\tan\\left(\\dfrac\\pi4-x\\right)$ as one ratio\n- the line about the interval\n:::\n\n**Marks are lost for:** the sign: $\\dfrac{1-\\tan x}{1+\\tan x}$ belongs to $\\dfrac\\pi4-x$, not to $\\dfrac\\pi4+x$."
+  },
+  {
+    "id": "maths-ch-02-q23",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Find the value of $\\cos\\left(2\\sin^{-1}\\dfrac25\\right)$.",
+    "topic": "Trig function of an inverse",
+    "hint": "Call the inside $\\theta$. Which form of $\\cos2\\theta$ uses only $\\sin\\theta$?",
+    "scheme": [
+      {
+        "step": "$\\theta=\\sin^{-1}\\dfrac25$, $\\cos2\\theta=1-2\\sin^2\\theta$",
+        "marks": 1
+      },
+      {
+        "step": "$1-\\dfrac8{25}=\\dfrac{17}{25}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nLet $\\theta=\\sin^{-1}\\dfrac25$, so <u>$\\sin\\theta=\\dfrac25$</u>\n\n<mark>$\\cos2\\theta=1-2\\sin^2\\theta$</mark>\n\n$$=1-2\\times\\dfrac4{25}=\\boxed{\\dfrac{17}{25}}$$\n\n:::tip Your answer must contain\n- the substitution written down\n- the double-angle formula before the numbers\n:::\n\n**Marks are lost for:** writing $\\cos2\\theta=2\\cos\\theta$."
+  },
+  {
+    "id": "maths-ch-02-q24",
+    "chapter": "ch-02",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "For $x\\in[-1,1]$, prove that $\\cos^{-1}(-x)=\\pi-\\cos^{-1}x$.",
+    "topic": "Negative arguments",
+    "hint": "Let $\\cos^{-1}x=\\theta$ and work out $\\cos(\\pi-\\theta)$.",
+    "scheme": [
+      {
+        "step": "$\\cos\\theta=x$, $\\theta\\in[0,\\pi]$, and $\\cos(\\pi-\\theta)=-x$",
+        "marks": 1
+      },
+      {
+        "step": "$\\pi-\\theta\\in[0,\\pi]$, hence the result",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nLet $\\cos^{-1}x=\\theta$. Then $\\cos\\theta=x$ and <u>$0\\le\\theta\\le\\pi$</u>\n\n$$\\cos(\\pi-\\theta)=-\\cos\\theta=-x$$\n\n<mark>Since $0\\le\\theta\\le\\pi$, also $0\\le\\pi-\\theta\\le\\pi$</mark>: the angle is in the principal branch.\n\n$$\\boxed{\\cos^{-1}(-x)=\\pi-\\theta=\\pi-\\cos^{-1}x}$$\n\n:::tip Your answer must contain\n- the range of $\\theta$\n- the check that $\\pi-\\theta$ is in $[0,\\pi]$\n:::\n\n**Marks are lost for:** stopping at $\\cos(\\pi-\\theta)=-x$ without the branch."
+  },
+  {
+    "id": "maths-ch-02-q25",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Prove that $\\cot^{-1}\\left(\\dfrac{\\sqrt{1+\\sin x}+\\sqrt{1-\\sin x}}{\\sqrt{1+\\sin x}-\\sqrt{1-\\sin x}}\\right)=\\dfrac x2$ for $x\\in\\left(0,\\dfrac\\pi4\\right)$.",
+    "topic": "Simplest form",
+    "hint": "$1\\pm\\sin x=\\left(\\cos\\dfrac x2\\pm\\sin\\dfrac x2\\right)^2$. Which of the two is larger here?",
+    "scheme": [
+      {
+        "step": "$1\\pm\\sin x=\\left(\\cos\\dfrac x2\\pm\\sin\\dfrac x2\\right)^2$",
+        "marks": 1
+      },
+      {
+        "step": "Roots taken with the right sign, as $\\cos\\dfrac x2>\\sin\\dfrac x2$",
+        "marks": 1
+      },
+      {
+        "step": "Fraction $=\\cot\\dfrac x2$; branch checked; result",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n$$1\\pm\\sin x=\\left(\\cos\\dfrac x2\\pm\\sin\\dfrac x2\\right)^2$$\n\nFor $0<x<\\dfrac\\pi4$, $\\dfrac x2$ is less than $\\dfrac\\pi8$, so <mark>$\\cos\\dfrac x2>\\sin\\dfrac x2>0$</mark>. Hence\n\n$$\\begin{aligned}\\sqrt{1+\\sin x}&=\\cos\\dfrac x2+\\sin\\dfrac x2\\\\\\sqrt{1-\\sin x}&=\\cos\\dfrac x2-\\sin\\dfrac x2\\end{aligned}$$\n\nSum $=2\\cos\\dfrac x2$, difference $=2\\sin\\dfrac x2$. So the fraction is $\\cot\\dfrac x2$.\n\n$\\dfrac x2$ lies in <u>$(0,\\pi)$</u>, the principal branch of $\\cot^{-1}$.\n\n$$\\boxed{\\cot^{-1}\\left(\\cot\\dfrac x2\\right)=\\dfrac x2}$$\n\n:::tip Your answer must contain\n- the perfect squares\n- why the second root is cos minus sin\n- the branch in the last line\n:::\n\n**Marks are lost for:** taking $\\sqrt{1-\\sin x}=\\sin\\dfrac x2-\\cos\\dfrac x2$, which is negative here."
+  },
+  {
+    "id": "maths-ch-02-q26",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Show that $\\sin^{-1}\\left(2x\\sqrt{1-x^2}\\right)=2\\cos^{-1}x$ for $\\dfrac1{\\sqrt2}\\le x\\le1$.",
+    "topic": "The interval decides",
+    "hint": "Put $x=\\cos\\theta$. Where does $2\\theta$ lie?",
+    "scheme": [
+      {
+        "step": "$x=\\cos\\theta$ with $\\theta\\in\\left[0,\\dfrac\\pi4\\right]$",
+        "marks": 1
+      },
+      {
+        "step": "$2x\\sqrt{1-x^2}=\\sin2\\theta$, with $\\sin\\theta\\ge0$",
+        "marks": 1
+      },
+      {
+        "step": "$2\\theta\\in\\left[0,\\dfrac\\pi2\\right]$, so the value is $2\\theta=2\\cos^{-1}x$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nPut $x=\\cos\\theta$, so $\\theta=\\cos^{-1}x$. For $\\dfrac1{\\sqrt2}\\le x\\le1$, <u>$0\\le\\theta\\le\\dfrac\\pi4$</u>\n\n$\\sqrt{1-x^2}=\\sin\\theta$, because $\\sin\\theta\\ge0$ here. So\n\n$$2x\\sqrt{1-x^2}=2\\cos\\theta\\sin\\theta=\\sin2\\theta$$\n\n<mark>$0\\le2\\theta\\le\\dfrac\\pi2$, inside the principal branch</mark>, so $\\sin^{-1}(\\sin2\\theta)=2\\theta$\n\n$$\\boxed{\\sin^{-1}\\left(2x\\sqrt{1-x^2}\\right)=2\\cos^{-1}x}$$\n\n:::tip Your answer must contain\n- the interval for $\\theta$ found from the interval for $x$\n- the interval for $2\\theta$ checked against the branch\n:::\n\n**Marks are lost for:** putting $x=\\sin\\theta$: then $2\\theta$ is outside the branch for these values."
+  },
+  {
+    "id": "maths-ch-02-q27",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Solve for $x$: $2\\tan^{-1}(\\cos x)=\\tan^{-1}(2\\operatorname{cosec}x)$, $0<x<\\pi$.",
+    "topic": "Equations",
+    "hint": "Take tan of both sides and use $\\tan2A=\\dfrac{2\\tan A}{1-\\tan^2A}$.",
+    "scheme": [
+      {
+        "step": "$\\dfrac{2\\cos x}{1-\\cos^2x}=2\\operatorname{cosec}x$",
+        "marks": 1
+      },
+      {
+        "step": "$\\cos x=\\sin x$, so $x=\\dfrac\\pi4$",
+        "marks": 1
+      },
+      {
+        "step": "Root tested in the given equation",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nTake tan of both sides, with <u>$\\tan2A=\\dfrac{2\\tan A}{1-\\tan^2A}$</u>:\n\n$$\\dfrac{2\\cos x}{1-\\cos^2x}=\\dfrac2{\\sin x}$$\n\n$$\\dfrac{\\cos x}{\\sin^2x}=\\dfrac1{\\sin x}$$\n\nAs $\\sin x\\ne0$: $\\cos x=\\sin x$, so $\\tan x=1$ and $x=\\dfrac\\pi4$\n\n<mark>Test:</mark> the left side is $2\\tan^{-1}\\dfrac1{\\sqrt2}$. It lies between 0 and $\\dfrac\\pi2$, as $\\dfrac1{\\sqrt2}<1$. Its tangent is $\\dfrac{\\sqrt2}{1-\\frac12}=2\\sqrt2$. The right side is $\\tan^{-1}(2\\sqrt2)$. They agree.\n\n$$\\boxed{x=\\dfrac\\pi4}$$\n\n:::tip Your answer must contain\n- the double-angle step\n- the reason for cancelling $\\sin x$\n- the test of the root\n:::\n\n**Marks are lost for:** leaving out the test, or adding $\\dfrac{5\\pi}4$, which is outside the given interval."
+  },
+  {
+    "id": "maths-ch-02-q28",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "Prove that $\\sin^{-1}\\dfrac8{17}+\\sin^{-1}\\dfrac35=\\tan^{-1}\\dfrac{77}{36}$.",
+    "topic": "Two inverse angles",
+    "hint": "Draw the 8-15-17 and 3-4-5 triangles and use $\\tan(A+B)$.",
+    "scheme": [
+      {
+        "step": "$\\tan A=\\dfrac8{15}$, $\\tan B=\\dfrac34$",
+        "marks": 1
+      },
+      {
+        "step": "$\\tan(A+B)=\\dfrac{77}{36}$",
+        "marks": 1
+      },
+      {
+        "step": "$A+B$ shown to be acute; conclusion",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nLet $A=\\sin^{-1}\\dfrac8{17}$ and $B=\\sin^{-1}\\dfrac35$, both <u>acute</u>.\n\nFrom the triangles 8-15-17 and 3-4-5: $\\tan A=\\dfrac8{15}$ and $\\tan B=\\dfrac34$\n\n$$\\begin{aligned}\\tan(A+B)&=\\dfrac{\\frac8{15}+\\frac34}{1-\\frac8{15}\\cdot\\frac34}\\\\&=\\dfrac{\\frac{77}{60}}{\\frac{36}{60}}=\\dfrac{77}{36}\\end{aligned}$$\n\n$A$ and $B$ are acute, so $0<A+B<\\pi$. <mark>The tangent is positive, so $A+B$ is acute</mark> and lies in the branch of $\\tan^{-1}$.\n\n$$\\boxed{A+B=\\tan^{-1}\\dfrac{77}{36}}$$\n\n:::tip Your answer must contain\n- both triangles or both third sides\n- the formula for $\\tan(A+B)$\n- the reason why the sum is in the branch\n:::\n\n**Marks are lost for:** writing $\\tan^{-1}$ at the end with no word about where $A+B$ lies."
+  },
+  {
+    "id": "maths-ch-02-q29",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Solve $\\sin^{-1}(1-x)-2\\sin^{-1}x=\\dfrac\\pi2$.",
+    "topic": "Equations",
+    "hint": "Write $\\sin^{-1}(1-x)=\\dfrac\\pi2+2\\theta$ with $\\theta=\\sin^{-1}x$ and take the sine.",
+    "scheme": [
+      {
+        "step": "$1-x=\\cos2\\theta=1-2x^2$",
+        "marks": 1
+      },
+      {
+        "step": "$x=0$ or $x=\\dfrac12$",
+        "marks": 1
+      },
+      {
+        "step": "$x=\\dfrac12$ tested and rejected; $x=0$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nLet $\\sin^{-1}x=\\theta$. Then $\\sin^{-1}(1-x)=\\dfrac\\pi2+2\\theta$\n\nTaking sines, $1-x=\\sin\\left(\\dfrac\\pi2+2\\theta\\right)=\\cos2\\theta=1-2x^2$\n\n$$2x^2-x=0$$\n\nSo $x=0$ or $x=\\dfrac12$\n\n<u>Test $x=\\dfrac12$:</u> $\\sin^{-1}\\dfrac12-2\\sin^{-1}\\dfrac12=-\\dfrac\\pi6\\ne\\dfrac\\pi2$. <mark>Rejected.</mark>\n\n<u>Test $x=0$:</u> $\\sin^{-1}1-0=\\dfrac\\pi2$. It fits.\n\n$$\\boxed{x=0}$$\n\n:::tip Your answer must contain\n- the quadratic\n- both roots\n- both tests, with the false root rejected\n:::\n\n**Marks are lost for:** giving $x=\\dfrac12$ as a second answer."
+  },
+  {
+    "id": "maths-ch-02-q30",
+    "chapter": "ch-02",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "stem": "Write $\\tan^{-1}\\sqrt{\\dfrac{1-x}{1+x}}$, $-1<x\\le1$, in the simplest form. Hence find its value at $x=-\\dfrac12$.",
+    "topic": "Substitution",
+    "hint": "Put $x=\\cos\\theta$ and use half angles.",
+    "scheme": [
+      {
+        "step": "$x=\\cos\\theta$, $\\theta\\in[0,\\pi)$; inside $=\\tan\\dfrac\\theta2$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac\\theta2$ in the branch, so the form is $\\dfrac12\\cos^{-1}x$",
+        "marks": 1
+      },
+      {
+        "step": "Value $\\dfrac\\pi3$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nPut $x=\\cos\\theta$, so $\\theta=\\cos^{-1}x$ and <u>$0\\le\\theta<\\pi$</u>\n\n$$\\dfrac{1-\\cos\\theta}{1+\\cos\\theta}=\\dfrac{2\\sin^2\\frac\\theta2}{2\\cos^2\\frac\\theta2}=\\tan^2\\dfrac\\theta2$$\n\n<mark>$0\\le\\dfrac\\theta2<\\dfrac\\pi2$, so $\\tan\\dfrac\\theta2\\ge0$</mark>, and the root is $\\tan\\dfrac\\theta2$. The angle is in the branch, so\n\n$$\\boxed{\\tan^{-1}\\sqrt{\\dfrac{1-x}{1+x}}=\\dfrac12\\cos^{-1}x}$$\n\nAt $x=-\\dfrac12$: $\\dfrac12\\cos^{-1}\\left(-\\dfrac12\\right)=\\dfrac12\\cdot\\dfrac{2\\pi}3=\\boxed{\\dfrac\\pi3}$\n\n(Check: the inside is $\\sqrt{\\dfrac{3/2}{1/2}}=\\sqrt3$.)\n\n:::tip Your answer must contain\n- the interval for $\\dfrac\\theta2$\n- the answer in $x$, not in $\\theta$\n- the value in radians\n:::\n\n**Marks are lost for:** leaving the answer as $\\dfrac\\theta2$."
+  },
+  {
+    "id": "maths-ch-02-q31",
+    "chapter": "ch-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**A picture on the wall.** The lower edge of a picture is 1 m above a visitor's eye level and the upper edge is 4 m above it. When the visitor stands $x$ m from the wall, the picture fills the angle $\\theta=\\tan^{-1}\\dfrac4x-\\tan^{-1}\\dfrac1x$, $x>0$.",
+    "topic": "Inverse tangents in a real situation",
+    "hint": "Name the two angles $A$ and $B$ and use $\\tan(A-B)$.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find $\\tan\\theta$ when $x=1$.",
+        "marks": 1,
+        "model_answer": "$\\tan\\theta=\\dfrac{4-1}{1+4\\times1}=\\dfrac35$",
+        "scheme": [
+          {
+            "step": "$\\tan\\theta=\\dfrac35$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Show that $\\tan\\theta=\\dfrac{3x}{x^2+4}$.",
+        "marks": 1,
+        "model_answer": "$\\tan\\theta=\\dfrac{\\frac4x-\\frac1x}{1+\\frac4{x^2}}=\\dfrac{3x}{x^2+4}$",
+        "scheme": [
+          {
+            "step": "$\\tan(A-B)$ used and simplified",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the distances at which $\\theta=\\tan^{-1}\\dfrac35$.<br>**OR** Show that $\\tan\\theta$ is never more than $\\dfrac34$, and find where it equals $\\dfrac34$.",
+        "marks": 2,
+        "model_answer": "$\\dfrac{3x}{x^2+4}=\\dfrac35$ gives $x^2-5x+4=0$, so $x=1$ m or $x=4$ m.<br>**OR:** $\\dfrac34-\\dfrac{3x}{x^2+4}=\\dfrac{3(x-2)^2}{4(x^2+4)}\\ge0$, with equality at $x=2$ m.",
+        "scheme": [
+          {
+            "step": "$x^2-5x+4=0$ (OR: the difference written with $(x-2)^2$)",
+            "marks": 1
+          },
+          {
+            "step": "$x=1$ m or 4 m (OR: equality at $x=2$ m)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\nLet $A=\\tan^{-1}\\dfrac4x$ and $B=\\tan^{-1}\\dfrac1x$, so <u>$\\tan\\theta=\\tan(A-B)$</u>.\n\n**(i)** At $x=1$:\n\n$$\\tan\\theta=\\dfrac{4-1}{1+4}=\\boxed{\\dfrac35}$$\n\n**(ii)** Multiply top and bottom by $x^2$:\n\n$$\\tan\\theta=\\dfrac{\\frac4x-\\frac1x}{1+\\frac4{x^2}}=\\boxed{\\dfrac{3x}{x^2+4}}$$\n\n**(iii)** $\\dfrac{3x}{x^2+4}=\\dfrac35$ gives $x^2-5x+4=0$, so $(x-1)(x-4)=0$\n\n$$\\boxed{x=1\\text{ m or }4\\text{ m}}$$\n\n<mark>Two places give the same angle: one too near, one too far.</mark>\n\n**OR (iii)**\n\n$$\\dfrac34-\\dfrac{3x}{x^2+4}=\\dfrac{3(x-2)^2}{4(x^2+4)}\\ge0$$\n\nSo $\\tan\\theta\\le\\dfrac34$, with equality at $\\boxed{x=2\\text{ m}}$: the best place to stand.\n\n:::tip Your answer must contain\n- the formula for $\\tan(A-B)$\n- both distances, with the unit\n- a square that cannot be negative, if you choose the OR\n:::\n\n**Marks are lost for:** writing $\\tan^{-1}\\dfrac4x-\\tan^{-1}\\dfrac1x=\\tan^{-1}\\dfrac3x$: inverse functions do not subtract like that."
+  },
+  {
+    "id": "maths-ch-02-q32",
+    "chapter": "ch-02",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**The puzzled calculator.** Asha sets a calculator to radians, enters an angle $\\theta$, presses $\\sin$ and then $\\sin^{-1}$. She expects to see $\\theta$ again. For $\\theta=1$ it works. For $\\theta=2$ it shows 1.1416 (to four decimal places).",
+    "topic": "Angle outside the branch",
+    "hint": "The $\\sin^{-1}$ key only ever answers inside its principal branch.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Write the exact value that the calculator shows for $\\theta=2$.",
+        "marks": 1,
+        "model_answer": "$\\pi-2$",
+        "scheme": [
+          {
+            "step": "$\\pi-2$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "What is the largest $\\theta$ for which the calculator returns $\\theta$ itself?",
+        "marks": 1,
+        "model_answer": "$\\dfrac\\pi2$, the right end of the principal branch.",
+        "scheme": [
+          {
+            "step": "$\\dfrac\\pi2$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "What does she see for $\\theta=5$? Give the exact value and the reason.<br>**OR** She uses $\\cos$ and $\\cos^{-1}$ in place of sine. What does she see for $\\theta=5$? Give the exact value and the reason.",
+        "marks": 2,
+        "model_answer": "$\\sin5=\\sin(5-2\\pi)$ and $5-2\\pi\\approx-1.28$ is in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$, so she sees $5-2\\pi$.<br>**OR:** $\\cos5=\\cos(2\\pi-5)$ and $2\\pi-5\\approx1.28$ is in $[0,\\pi]$, so she sees $2\\pi-5$.",
+        "scheme": [
+          {
+            "step": "An angle in the branch with the same sine (OR: cosine), with the reason",
+            "marks": 1
+          },
+          {
+            "step": "$5-2\\pi$ (OR: $2\\pi-5$)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** 2 is more than $\\dfrac\\pi2$, so it is <u>outside the principal branch</u>. $\\sin2=\\sin(\\pi-2)$ and $\\pi-2$ is inside.\n\n$$\\boxed{\\pi-2\\approx1.1416}$$\n\n**(ii)** The key answers only in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$. The largest such angle is $\\boxed{\\dfrac\\pi2}$.\n\n**(iii)** <mark>$\\sin5=\\sin(5-2\\pi)$, and $5-2\\pi\\approx-1.28$ lies in $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$</mark>\n\n$$\\boxed{5-2\\pi}$$\n\n**OR (iii)** $\\cos5=\\cos(2\\pi-5)$, and $2\\pi-5\\approx1.28$ lies in $[0,\\pi]$\n\n$$\\boxed{2\\pi-5}$$\n\n:::tip Your answer must contain\n- the branch named in each part\n- exact values with π, not only decimals\n:::\n\n**Marks are lost for:** trying $\\pi-5\\approx-1.86$ in part (iii): its sine is right, but it is outside the branch."
+  }
 ]
