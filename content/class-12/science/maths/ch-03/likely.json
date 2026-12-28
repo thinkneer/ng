@@ -3,7 +3,7 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "MCQ on order: when are AB and BA both defined? How many orders can a matrix with 36 elements have?",
+      "ask": "MCQ: A is of order 3 × n and B is of order 4 × p. AB and BA are both defined. Find n, p and the order of BA.",
       "marks": "1",
       "seen": [
         "2023",
@@ -12,11 +12,12 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "9"
+      "answer": "n = 4, p = 3; BA is 4 × 4",
+      "practice": "maths-ch-03-q13"
     },
     {
       "id": "lk-02",
-      "ask": "If A and B are symmetric, show that AB − BA is skew-symmetric. Write a given square matrix as symmetric + skew-symmetric.",
+      "ask": "If A and B are symmetric matrices of the same order, show that AB − BA is skew-symmetric.",
       "marks": "1 or 2",
       "seen": [
         "2017",
@@ -24,19 +25,65 @@
         "2026",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "(AB − BA)′ = BA − AB = −(AB − BA)",
+      "practice": "maths-ch-03-q08"
     },
     {
       "id": "lk-03",
-      "ask": "Find X from a matrix equation such as 2A − 3X = 5B, or find x from [1 x 1] A [1 2 x]ᵀ = 0 for a given A.",
-      "marks": "2 or 3",
+      "ask": "A has rows (4, 1), (3, 2) and B has rows (1, −2), (0, 2). Find the matrix X such that 2A − 3X = 5B.",
+      "marks": "2",
       "seen": [
         "2017",
         "2019",
         "2020",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "X has rows (1, 4), (2, −2)",
+      "practice": "maths-ch-03-q15"
+    },
+    {
+      "id": "lk-04",
+      "ask": "MCQ: a matrix has 36 elements. How many different orders can it have?",
+      "marks": "1",
+      "seen": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "stars": 2,
+      "answer": "9",
+      "practice": "maths-ch-03-q14"
+    },
+    {
+      "id": "lk-05",
+      "ask": "A has rows (3, −2, 3), (4, −2, 2), (1, 6, 5). Write A as the sum of a symmetric and a skew-symmetric matrix.",
+      "marks": "2 or 3",
+      "seen": [
+        "2017",
+        "2023",
+        "2026",
+        "SQP"
+      ],
+      "stars": 2,
+      "answer": "P has rows (3, 1, 2), (1, −2, 4), (2, 4, 5); Q has rows (0, −3, 1), (3, 0, −2), (−1, 2, 0)",
+      "practice": "maths-ch-03-q16"
+    },
+    {
+      "id": "lk-06",
+      "ask": "A has rows (2, 0, 1), (1, −1, 1), (0, −4, 1). The row matrix (1, x, 1), times A, times the column matrix with entries 1, 2, x, is the zero matrix. Find x.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2019",
+        "2020",
+        "SQP"
+      ],
+      "stars": 2,
+      "answer": "x = 2 or x = −3",
+      "practice": "maths-ch-03-q17"
     }
   ]
 }
