@@ -32,7 +32,7 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Charley and Galesburg:** the Illinois town where Charley went to school.
 - **Galesburg 1894:** frame houses, lawns, great trees, peaceful evenings; wars decades away.
 - **The clerk:** took the modern bills as fake; suspected Charley of cheating him.
-- **Next day:** withdrew nearly 300 dollars of savings, bought under 200 dollars of old-style currency.
+- **Next day:** withdrew 300 dollars, nearly all their savings; bought under 200 dollars of old-style currency.
 - **Result of the search:** never found the corridor again; stopped for a while.
 - **Searching again:** Charley and Louisa look every weekend after Sam's proof.
 - **Sam disappears:** nobody knows where.
@@ -42,6 +42,12 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Sam's purchase:** 800 dollars of old-style currency for a hay, feed and grain business.
 - **Last line's reveal:** Sam was the psychiatrist who called it wish fulfilment.
 - **Last joke:** a psychiatrist has no work in worry-free Galesburg of 1894.
+- **Four travellers (4 R):** Charley returned; his bills were refused; Sam remained; Sam's letter reached us.
+- **Why Granddad's address:** he lived in Galesburg, and collectors never open a first-day cover.
+- **How Sam's belief grew:** first he wished it, then believed it, then found it.
+- **Wrong and right money:** Charley arrived with modern bills; Sam bought old ones first.
+- **All proofs, one witness:** the page, the letter, Sam's absence and the dealer reach us through Charley.
+- **The Adventure (Hornbill) compared:** Charley visits the past; Gaitonde visits another present; each has one paper proof.
 - **Main themes:** escape from insecurity, intersection of time and space, nostalgia, fantasy vs reality.
 
 ## Key formulas
@@ -78,6 +84,7 @@ Envelope with new stamp, posted on issue day · to grandfather, Galesburg · Gar
 
 ## Quick 1-mark facts (MCQ, A–R)
 
+- The money of 1894 was larger than Charley's bills.
 - Charley was thirty-one years old.
 - Sam was a psychiatrist.
 - The newspaper on the third level was The World.
@@ -105,6 +112,14 @@ The psychiatrist: wish fulfilment, unhappy. The friends: stamps as refuge. Charl
 
 :::tip Sam's new business
 Hay, feed and grain — not psychiatry, which would have no clients in 1894 Galesburg.
+:::
+
+:::tip Savings withdrawn
+Three hundred dollars was nearly all they had. Do not write "nearly three hundred".
+:::
+
+:::tip Real or not
+Never say the story proves the third level. Give one proof on each side, then what it stands for.
 :::
 
 :::tip Louisa's role

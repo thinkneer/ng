@@ -264,6 +264,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**28 Dec 2026 · English Core vistas-01**
+- Take the book's own question literally. An *intersection* is a crossing, so ask who and what uses it: Charley returned, his bills were refused, Sam remained, the letter reached us. Four words gave the main figure, the `ng-draw`, a mnemonic and a five-mark plan.
+- With an unreliable narrator, list each proof with what it shows and what it leaves open. The weak spot is the same each time: one witness.
+- Check a fantasy's facts. The stamp and its date are real and the note sizes are right, but the real station of 1894 had no two levels; it explains *how* the story convinces.
+- Give nostalgia its other half from history (the 1894 strike), in our own voice, and say that the story does not mention it.
+- Read *nearly* carefully: *three hundred dollars, nearly all we had* had become *nearly 300* in four files.
+- When the book asks for a comparison with a Class 11 text, read that text's PDF too (kehb105).
+
 **28 Dec 2026 · English Core poem-05**
 - Ask *who is the subject of each verb?* In twelve lines *she* comes twice: *was mastered by* (passive) and *made* (active). Grammar gave the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
 - List what the poem lets us see of each person. Only her hands and only his ring: two dotted outlines say it faster than a paragraph.
