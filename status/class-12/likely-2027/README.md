@@ -69,8 +69,8 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] english-core writing-article-report
 - [x] english-core writing-invitation
 - [x] english-core writing-letter
-- [ ] english-core writing-notice
-- [ ] english-core reading-case
+- [x] english-core writing-notice
+- [x] english-core reading-case
 - [ ] english-core reading-unseen
 
 ### Maths (9 Mar)

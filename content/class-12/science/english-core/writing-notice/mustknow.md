@@ -14,20 +14,20 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. Mark
 
 - **A notice (the writing task):** a brief formal public announcement for a group, written in a box.
 - **Word limit:** about 50 words, counted for the body only.
-- **Order of parts:** issuing body, NOTICE, date, title, body, name, designation.
+- **Order of parts:** issuing body, NOTICE, date, title, body, signature, name, designation.
 - **Issuing body:** the school / society / club name, centred at the top, never your own name.
 - **Date in a notice:** left side, below NOTICE, written in full.
 - **Title of a notice:** short phrase in capitals or bold stating the subject.
 - **Five Ws:** what, when, where, for whom, whom to contact.
 - **Voice of a notice:** third person or passive; never "I" or "you".
 - **Standard contact phrase:** "contact the undersigned".
-- **Signature block:** name on one line, designation on the next, at the left.
+- **Signature block:** signature, name, designation, one below the other, at the left.
 - **Marks split:** format 1, content 2, expression 1.
 
 ## Key formulas
 
 :::formula Notice format
-Box → **Issuing body** (centred) → **NOTICE** (centred) → **Date** (left) → **TITLE** (caps) → **Body** (~50 words, five Ws) → **Name** → **Designation**
+Box → **Issuing body** (centred) → **NOTICE** (centred) → **Date** (left) → **TITLE** (caps) → **Body** (~50 words, five Ws) → **Signature** → **Name** → **Designation**
 :::
 
 :::formula Notice opening sentences
@@ -52,7 +52,7 @@ Close: *Interested students may register with the undersigned by …* / *For det
 - A notice is written inside a box.
 - The word NOTICE comes below the issuing body and above the date.
 - The title of a notice states its subject in a few words.
-- The signature block carries name and designation only, no address.
+- The signature block carries signature, name and designation, no address.
 - A notice uses passive voice or third person throughout.
 - "The undersigned" refers to the person signing the notice.
 
