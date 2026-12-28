@@ -25,21 +25,25 @@ Stars are estimates: ★★★ most years · ★★ often · ★ sometimes. [mar
 - **Drivers' glance aside:** annoyed that the signs, N and S turned wrong, spoil the view.
 - **Why cars stop:** to turn round, to ask the way, to ask for gas.
 - **The farmers' plea:** city money to make life expand; the life the films promise.
-- **Childish longing:** the farmers' innocent, unrealistic hope that a car will stop and pay.
+- **Words said crossly:** keep your money; we have no gas, can't you see?
+- **Trusting sorrow:** the hope and hurt the farmers leave unsaid.
+- **Childish longing:** innocent, trusting hope that a car will stop and buy; always in vain.
 - **Pitiful kin:** Frost's name for the poor rural folk.
+- **Double-standard words:** mercifully, benefits, soothe, teaching; beside bought out, enforcing, greedy, prey.
 - **Greedy good-doers / beneficent beasts of prey:** oxymorons for false philanthropists who exploit while pretending to help.
 - **Their plan:** buy out the farmers, relocate them next to the theatre and store, make them dependent.
 - **Enforcing benefits:** calculated to soothe the poor out of their wits; teach them to sleep all day.
 - **Poet's pain:** cannot bear the open window waiting all day, the sadness that lurks.
 - **The ending:** wishing their pain ended at one stroke, he asks if he would accept such 'mercy'.
 - **Poetic devices:** imagery, alliteration, personification (traffic with a mind ahead), transferred epithet (selfish cars), oxymoron, metaphor, irony.
-- **Rhyme and form:** rhyme present but irregular; each stanza break marks a new idea.
+- **Rhyme and form:** every line rhymes, but in no fixed pattern; each stanza shifts the idea.
+- **Six answers to one request:** glance, buy-out, torn grass, the way, gas, mercy.
 - **Main themes:** rural–urban divide, inequality, false philanthropy, indifference, limits of pity.
 
 ## Key formulas
 
 :::formula Why the cars stop — value points
-Glance aside: annoyed at crude signs (N, S wrong) · stop to turn round in the yard · ask the way · ask for a gallon of gas · never to buy.
+The glance is not a stop · stop to turn round in the yard · ask the way · ask for a gallon of gas · never to buy.
 :::
 
 :::formula Greedy good-doers — value points
@@ -85,6 +89,10 @@ The farmers do not beg; they sell and want fair trade with city money.
 
 :::tip The cars never buy
 They stop to turn, ask the way or want gas; buying is never one of them.
+:::
+
+:::tip The signs are not misspelt
+The letters N and S are turned the wrong way; no word is spelt wrongly.
 :::
 
 :::tip Good-doers are the villains

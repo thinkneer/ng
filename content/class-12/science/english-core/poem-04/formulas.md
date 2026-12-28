@@ -1,7 +1,7 @@
 # A Roadside Stand — value points
 
 :::formula A Roadside Stand — the poem in five moves
-Shed by the highway, berries and squash, hope for city money · polished traffic passes, annoyed at the signs; cars stop only to turn, ask the way, beg gas · childish longing in vain · greedy good-doers plan relocation and dependence · poet's pain and ironic self-check
+Shed by the highway, berries and squash, hope for city money · polished traffic passes, annoyed at the signs · greedy good-doers plan relocation and dependence · childish longing in vain at the open window; cars stop only to turn, ask the way, ask for gas · poet's dark thought and ironic self-check
 :::
 
 :::formula The stand and the farmers — value points
@@ -22,4 +22,12 @@ Country money gives no lift of spirit · cannot bear childish longing in vain ·
 
 :::formula Devices and themes — value points
 Imagery · alliteration · personification · transferred epithet · oxymoron · metaphor (flower of cities) · irony · rural–urban divide · inequality · false charity · indifference · empathy
+:::
+
+:::formula One request, six answers — plan for a five-marker
+Asked for: one customer, a little city money · Given: a glance · a buy-out · torn grass · a question about the way · a request for gas · the poet's 'mercy' · None is a sale · Conclude: ask people what they want before helping them
+:::
+
+:::formula Said and unsaid — value points
+Said twice, 'this crossly': keep your money; no gas, didn't it see? · Unsaid: the trusting sorrow · Poet speaks as 'we' · city money to feel in hand, being expand, the moving pictures' promise
 :::

@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core poem-04 · 2026-12-28 01:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -317,7 +316,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core poem-01 · 27 Dec 2026
 - [x] english-core poem-02 · 27 Dec 2026
 - [x] english-core poem-03 · 28 Dec 2026
-- [ ] english-core poem-04
+- [x] english-core poem-04 · 28 Dec 2026
 - [ ] english-core poem-05
 - [ ] english-core vistas-01
 - [ ] english-core vistas-02
@@ -541,3 +540,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-27 19:28 UTC · Class 12 · english-core poem-01 My Mother at Sixty-six (detailed pass) · 9 → 13 sections (three buts; Amma, what is said and left unsaid; what an ageing parent expects; pairing), slip fixed (by the poem's grammar it is the poet, not surely the mother, who stands a few yards away), 11 own drawings (`scripts/art/mother-sixty-six.py`), first `ng-draw`, 24 → 31 questions, deck 8 → 11, 1 video (TED-Ed, what makes a poem), 4 new dictionary entries, 2 timeline events (1930, 2007) · X: not searched · recipe and layout map were already there · next: english-core poem-02
 - 2026-12-27 21:29 UTC · Class 12 · english-core poem-02 Keeping Quiet (detailed pass) · 10 → 14 sections (what stops, what begins; how sure is the poet; when the world really went quiet; pairing), slips fixed (the Earth step quoted winter and spring as the poem's; those who *prepare* wars, not only soldiers; the collection is *Estravagario*), 12 own drawings (`scripts/art/keeping-quiet.py`), first `ng-draw`, 26 → 33 questions, deck 8 → 12, 2 videos (Smithsonian Channel, TED), 3 new dictionary entries, 2 timeline events (1971, 2020) · X: not searched · recipe and layout map were already there · next: english-core poem-03
 - 2026-12-27 23:29 UTC · Class 12 · english-core poem-03 A Thing of Beauty (detailed pass) · 7 → 15 sections (the pall on its own; eight flowers in one band; three sentences tied by rhyme; the sound of a line; a window in a hospital; pairing), slips fixed (*seeking happiness* is not in the poem; not every image gives shelter; a Must-know trap that contradicted the notes), 13 own drawings (`scripts/art/thing-of-beauty.py`), first `ng-draw`, 27 → 34 questions, deck 8 → 12, 1 video (TEDx, Schwartzberg), 3 new dictionary entries, 2 timeline events (1816, 1984) · X: not searched · recipe, layout map and full text were already there · next: english-core poem-04
+- 2026-12-28 01:35 UTC · Class 12 · english-core poem-04 A Roadside Stand (detailed pass) · 7 → 14 sections (what is said and left unsaid; one request, six answers; rhyme that bends and one that waits; villages and cities; pairing), slips fixed (the signs are not *misspelled*, their letters are turned; the formula sheet had the good-doers after the window), 12 own drawings (`scripts/art/roadside-stand.py`), first `ng-draw`, first `ng-numerical` in a poem here, 28 → 35 questions, deck 8 → 12, 3 new dictionary entries, 2 timeline events (1935, 2024) · no video (none that teaches the poem better than the page) · X: not searched · recipe and layout map were already there · next: english-core poem-05
