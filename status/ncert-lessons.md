@@ -264,6 +264,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to English Core flamingo-07 were folded into Lessons on 27 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**28 Dec 2026 · English Core poem-04**
+- When a poem is about people who want something, write the request in one line and list every answer it gets. One customer asked for; a glance, a buy-out, torn grass, the way, gas and a mercy given. That made the main figure, the `ng-draw`, a mnemonic and the plan of a five-marker.
+- Read the brackets like stage directions: *(this crossly)* comes twice, so all the farmers say aloud is cross and the gentle part is unsaid.
+- Test "no rhyme scheme" by script before writing it: all 51 lines have a partner, and *vain* waits eleven lines for its first one. "Always rhymed, never in a fixed pattern" is truer than "irregular".
+- An oxymoron can be drawn: a kind front and the shadow it throws.
+- A social poem needs one checked number from India today (growers' share of ₹100); it turns the book's discussion question into something to work out.
+- Dark small shapes (berries) also need `SLATE`; in dark mode `currentColor` turned them white.
+
 **28 Dec 2026 · English Core poem-03**
 - Take the poem's own metaphor as a machine: if a band *binds*, what pulls the other way? Four pulls and eight flowers gave the opening picture, the main figure, the `ng-draw` and the plan of a five-marker.
 - Mark the full stops on the rhyme scheme. In Keats's 24 lines there are three sentences, and both inner stops fall inside a rhyme pair, so rhyme carries the argument across. Say what the page shows, not what the poet intended.
