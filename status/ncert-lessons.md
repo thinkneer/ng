@@ -275,3 +275,9 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to English Core vistas-02 were folded into Lessons on 28 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+- **28 Dec, Class 12 English vistas-03 (essay):** a title that can be read two ways (a place, a time) gave the question for the whole text; the thing the essay talks about (an ice core) became the drawing of its own structure.
+- Test a writer's scientific numbers by computation, and draw one at true scale: one metre of ice over 180 of water needs no explaining.
+- Say what happened after the text was written (longer ice record, healing ozone layer): the hopeful half was missing from the essay's own page.
+- Must-know *Key formulas* boxes still held slips that an earlier run had fixed in the notes and formulas file: read every box, not only the lines.
+- In motif drawings the class `uf` overrides the fill, so a cream or gold shape must not carry it.

@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 english-core vistas-03 · 2026-12-28 09:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -321,7 +320,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] english-core poem-05 · 28 Dec 2026
 - [x] english-core vistas-01 · 28 Dec 2026
 - [x] english-core vistas-02 · 28 Dec 2026
-- [ ] english-core vistas-03
+- [x] english-core vistas-03 · 28 Dec 2026
 - [ ] english-core vistas-04
 - [ ] english-core vistas-05
 - [ ] english-core vistas-06
@@ -545,3 +544,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 03:55 UTC · Class 12 · english-core poem-05 Aunt Jennifer's Tigers (detailed pass) · 8 → 13 sections (mastered by, but she made; did the tigers set her free; whose tigers are they; the sound of the lines; pairing), slips fixed (*wool / pull* is a full rhyme, not a near one, in notes, Must know and q13; the aunt is alive in the poem; her age is never given), 11 own drawings (`scripts/art/aunt-jennifer.py`), first `ng-draw`, 25 → 32 questions, deck 8 → 11, 3 new dictionary entries, 2 timeline events (1870, 1971) · no video (none found that teaches the poem better than the page) · X: not searched · recipe and layout map were already there · next: english-core vistas-01
 - 2026-12-28 05:28 UTC · Class 12 · english-core vistas-01 The Third Level (detailed pass) · 9 → 15 sections (four proofs, one witness; four travellers between two times; real facts under an impossible stair; was 1894 so peaceful; beside *The Adventure*; pairing), slips fixed (*nearly 300 dollars*: it was 300, nearly all they had; a card that said no wars for forty years, the first was twenty years off), 12 own drawings (`scripts/art/third-level.py`), first `ng-draw`, 26 → 34 questions, deck 9 → 12, 1 video (TED-Ed, nostalgia), 2 new dictionary entries, 2 timeline events (1894, 1913; 1950 made exact) · X: not searched · recipe and layout map were already there · next: english-core vistas-02
 - 2026-12-28 07:30 UTC · Class 12 · english-core vistas-02 The Tiger King · detailed pass: 6 new sections on the three hidden truths, fear, wartime clues, real tiger hunts and ecology; 8 drawings, 2 videos, questions 27→34, cards 9→11, 3 timeline events, 3 dictionary words; lessons condensed · next: english-core vistas-03
+- 2026-12-28 09:50 UTC · Class 12 · english-core vistas-03 Journey to the End of the Earth · detailed pass: 11 → 15 sections (two ends in one title; testing her numbers; what the ice has told us since; should anyone go at all; pairing), slips fixed (Must know said rich visitors *give nothing back*, listed *wars* and *ambassadors*; a card had three ecospheres), 8 drawings (`scripts/art/ice-core.py`), first `ng-draw`, 28 → 35 questions, deck 9 → 12, 2 videos (SciShow, Natural History Museum), 3 dictionary words, 3 timeline events · X: not searched · next: english-core vistas-04

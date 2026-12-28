@@ -27,3 +27,11 @@ Simple ecosystem, little biodiversity · single-celled plants · grasses of the 
 :::formula Walk on the ocean — value points
 65.55° S, wedged in ice near Tadpole Island · 52 people down the gangplank · metre-thick ice pack · 180 metres of sea below · Crabeater seals like stray dogs under a banyan · revelation: everything connects · ending: warm again? dinosaurs, mammoths · idealistic teenagers · a million years vs a day
 :::
+
+:::formula Two ends of the title — value points
+Farthest place: 65.55° S, over 100 hours from Madras · possible last day: "the end of the world as we know it" · essay as an ice core: 650 million years, half a million, 12,000, six years, one day · top layer open · answer: maybe · hope in the young
+:::
+
+:::formula Climate answer — value points
+Highest level in 800,000 years of ice: about 300 parts per million · about 427 in 2025 · all Antarctic ice: 58 m of sea level · ozone hole reported 1985, Montreal Protocol 1987, healing by about 2066 · small changes by many people work
+:::
