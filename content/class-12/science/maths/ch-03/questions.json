@@ -1,514 +1,1012 @@
 [
- {
-  "id": "maths-ch-03-q01",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "If $A$ is a matrix of order $3\\times4$ and $B$ is a matrix of order $4\\times2$, then the order of $AB$ is",
-  "options": [
-   "$4\\times4$",
-   "$3\\times2$",
-   "$2\\times3$",
-   "not defined"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** Columns of $A$ (4) = rows of $B$ (4), so $AB$ is defined and has order $3\\times2$.",
-  "topic": "Matrix multiplication",
-  "hint": "Rows of the first, columns of the second."
- },
- {
-  "id": "maths-ch-03-q02",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "The number of all possible orders of a matrix having 18 elements is",
-  "options": [
-   "3",
-   "4",
-   "5",
-   "6"
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** $1\\times18$, $2\\times9$, $3\\times6$, $6\\times3$, $9\\times2$, $18\\times1$: six orders.",
-  "topic": "Order of a matrix",
-  "hint": "List the factor pairs of 18, in both orders."
- },
- {
-  "id": "maths-ch-03-q03",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "If $A$ is a square matrix such that $A^2=A$, then $(I+A)^3-7A$ is equal to",
-  "options": [
-   "$A$",
-   "$I-A$",
-   "$I$",
-   "$3A$"
-  ],
-  "answer": "C",
-  "model_answer": "**(C)** $(I+A)^3=I+3A+3A^2+A^3=I+3A+3A+A=I+7A$, so $(I+A)^3-7A=I$.",
-  "topic": "Matrix polynomial",
-  "hint": "Expand $(I+A)^3$ and use $A^2=A$, $A^3=A$."
- },
- {
-  "id": "maths-ch-03-q04",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "If $A=\\begin{bmatrix}\\cos\\alpha&-\\sin\\alpha\\\\\\sin\\alpha&\\cos\\alpha\\end{bmatrix}$ and $A+A'=I$, then the value of $\\alpha$ is",
-  "options": [
-   "$\\dfrac\\pi6$",
-   "$\\dfrac\\pi3$",
-   "$\\pi$",
-   "$\\dfrac{3\\pi}{2}$"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** $A+A'=\\begin{bmatrix}2\\cos\\alpha&0\\\\0&2\\cos\\alpha\\end{bmatrix}=I\\Rightarrow\\cos\\alpha=\\dfrac12\\Rightarrow\\alpha=\\dfrac\\pi3$.",
-  "topic": "Transpose",
-  "hint": "Add $A$ and its transpose; the off-diagonal entries cancel."
- },
- {
-  "id": "maths-ch-03-q05",
-  "chapter": "ch-03",
-  "type": "ar",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** For all square matrices $A$ and $B$ of the same order, $(A+B)^2=A^2+2AB+B^2$.<br>**Reason (R):** Matrix multiplication is not commutative in general.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** $(A+B)^2=A^2+AB+BA+B^2$, which equals $A^2+2AB+B^2$ only when $AB=BA$. A is false; R is true.",
-  "topic": "Matrix multiplication",
-  "hint": "Expand $(A+B)(A+B)$ without swapping any product."
- },
- {
-  "id": "maths-ch-03-q06",
-  "chapter": "ch-03",
-  "type": "ar",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** For any square matrix $A$, the matrix $A+A'$ is symmetric.<br>**Reason (R):** $(A+B)'=A'+B'$ and $(A')'=A$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** $(A+A')'=A'+(A')'=A'+A=A+A'$, so $A+A'$ is symmetric. R gives exactly the two rules used.",
-  "topic": "Symmetric matrices"
- },
- {
-  "id": "maths-ch-03-q07",
-  "chapter": "ch-03",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "Find $x$ and $y$ if $2\\begin{bmatrix}1&3\\\\0&x\\end{bmatrix}+\\begin{bmatrix}y&0\\\\1&2\\end{bmatrix}=\\begin{bmatrix}5&6\\\\1&8\\end{bmatrix}$.",
-  "model_answer": "Left side $=\\begin{bmatrix}2+y&6\\\\1&2x+2\\end{bmatrix}$ [1]<br>\nEquating corresponding elements: $2+y=5$ and $2x+2=8$, so $x=3$, $y=3$ [1]",
-  "scheme": [
-   {
-    "step": "Left side $=\\begin{bmatrix}2+y&6\\\\1&2x+2\\end{bmatrix}$",
-    "marks": 1
-   },
-   {
-    "step": "Equating corresponding elements: $2+y=5$ and $2x+2=8$, so $x=3$, $y=3$",
-    "marks": 1
-   }
-  ],
-  "topic": "Equality of matrices",
-  "hint": "Simplify the left side to one matrix, then compare entries."
- },
- {
-  "id": "maths-ch-03-q08",
-  "chapter": "ch-03",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "If $A$ and $B$ are symmetric matrices of the same order, show that $AB-BA$ is a skew-symmetric matrix.",
-  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $A'=A$ and $B'=B$<br>\n**To show:** $(AB-BA)'=-(AB-BA)$\n\nTake the transpose, using <u>$(PQ)'=Q'P'$</u>:\n\n$$\\begin{aligned}(AB-BA)'&=(AB)'-(BA)'\\\\[4pt]&=B'A'-A'B'\\\\[4pt]&=BA-AB\\\\[4pt]&=-(AB-BA)\\end{aligned}$$\n\nThe third line uses $A'=A$ and $B'=B$.\n\n<mark>The transpose is the negative of the matrix, so $AB-BA$ is skew-symmetric.</mark>\n\n:::tip Your answer must contain\n- $(AB)'=B'A'$, with the order reversed\n- the line where $A'=A$ and $B'=B$ are used\n- the closing sentence\n:::\n\n**Marks are lost for:** writing $(AB)'=A'B'$, or trying the result on one example instead of proving it.",
-  "scheme": [
-   {
-    "step": "$(AB-BA)'=(AB)'-(BA)'=B'A'-A'B'$",
-    "marks": 1
-   },
-   {
-    "step": "$=BA-AB$ (as $A'=A$, $B'=B$) $=-(AB-BA)$, so $AB-BA$ is skew-symmetric",
-    "marks": 1
-   }
-  ],
-  "topic": "Transpose proofs",
-  "hint": "Use $(AB)'=B'A'$."
- },
- {
-  "id": "maths-ch-03-q09",
-  "chapter": "ch-03",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "Express the matrix $A=\\begin{bmatrix}2&-2&-4\\\\-1&3&4\\\\1&-2&-3\\end{bmatrix}$ as the sum of a symmetric and a skew-symmetric matrix.",
-  "model_answer": "$A'=\\begin{bmatrix}2&-1&1\\\\-2&3&-2\\\\-4&4&-3\\end{bmatrix}$ [½]<br>\n$P=\\dfrac12(A+A')=\\begin{bmatrix}2&-\\frac32&-\\frac32\\\\-\\frac32&3&1\\\\-\\frac32&1&-3\\end{bmatrix}$, and $P'=P$, so $P$ is symmetric [1]<br>\n$Q=\\dfrac12(A-A')=\\begin{bmatrix}0&-\\frac12&-\\frac52\\\\\\frac12&0&3\\\\\\frac52&-3&0\\end{bmatrix}$, and $Q'=-Q$, so $Q$ is skew-symmetric [1]<br>\n$P+Q=A$, which is the required expression [½]",
-  "scheme": [
-   {
-    "step": "$A'=\\begin{bmatrix}2&-1&1\\\\-2&3&-2\\\\-4&4&-3\\end{bmatrix}$",
-    "marks": 0.5
-   },
-   {
-    "step": "$P=\\dfrac12(A+A')=\\begin{bmatrix}2&-\\frac32&-\\frac32\\\\-\\frac32&3&1\\\\-\\frac32&1&-3\\end{bmatrix}$, and $P'=P$, so $P$ is symmetric",
-    "marks": 1
-   },
-   {
-    "step": "$Q=\\dfrac12(A-A')=\\begin{bmatrix}0&-\\frac12&-\\frac52\\\\\\frac12&0&3\\\\\\frac52&-3&0\\end{bmatrix}$, and $Q'=-Q$, so $Q$ is skew-symmetric",
-    "marks": 1
-   },
-   {
-    "step": "$P+Q=A$, which is the required expression",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Symmetric and skew-symmetric matrices",
-  "hint": "$P=\\frac12(A+A')$ and $Q=\\frac12(A-A')$. The diagonal of $Q$ must be zero."
- },
- {
-  "id": "maths-ch-03-q10",
-  "chapter": "ch-03",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "If $A=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}$, show that $A^2-4A+7I=O$. Hence find $A^{-1}$.",
-  "model_answer": "$A^2=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}$ [1]<br>\n$A^2-4A+7I=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}-\\begin{bmatrix}8&12\\\\-4&8\\end{bmatrix}+\\begin{bmatrix}7&0\\\\0&7\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}=O$ [1]<br>\nMultiplying by $A^{-1}$: $A-4I+7A^{-1}=O$, so $A^{-1}=\\dfrac17(4I-A)=\\dfrac17\\begin{bmatrix}2&-3\\\\1&2\\end{bmatrix}$ [1]",
-  "scheme": [
-   {
-    "step": "$A^2=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}$",
-    "marks": 1
-   },
-   {
-    "step": "$A^2-4A+7I=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}-\\begin{bmatrix}8&12\\\\-4&8\\end{bmatrix}+\\begin{bmatrix}7&0\\\\0&7\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}=O$",
-    "marks": 1
-   },
-   {
-    "step": "Multiplying by $A^{-1}$: $A-4I+7A^{-1}=O$, so $A^{-1}=\\dfrac17(4I-A)=\\dfrac17\\begin{bmatrix}2&-3\\\\1&2\\end{bmatrix}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Matrix polynomial and inverse",
-  "hint": "After proving the relation, multiply every term by $A^{-1}$."
- },
- {
-  "id": "maths-ch-03-q11",
-  "chapter": "ch-03",
-  "type": "la5",
-  "marks": 5,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "If $A=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}$, prove that $A^2-4A-5I=O$. Hence find $A^{-1}$.",
-  "model_answer": "$A^2=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}$ [2]<br>\n$A^2-4A-5I=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}-\\begin{bmatrix}4&8&8\\\\8&4&8\\\\8&8&4\\end{bmatrix}-\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}=O$ [1]<br>\nMultiplying by $A^{-1}$: $A-4I-5A^{-1}=O$, so $A^{-1}=\\dfrac15(A-4I)$ [1]<br>\n$A^{-1}=\\dfrac15\\begin{bmatrix}-3&2&2\\\\2&-3&2\\\\2&2&-3\\end{bmatrix}$ [1]",
-  "scheme": [
-   {
-    "step": "$A^2=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}$",
-    "marks": 2
-   },
-   {
-    "step": "$A^2-4A-5I=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}-\\begin{bmatrix}4&8&8\\\\8&4&8\\\\8&8&4\\end{bmatrix}-\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}=O$",
-    "marks": 1
-   },
-   {
-    "step": "Multiplying by $A^{-1}$: $A-4I-5A^{-1}=O$, so $A^{-1}=\\dfrac15(A-4I)$",
-    "marks": 1
-   },
-   {
-    "step": "$A^{-1}=\\dfrac15\\begin{bmatrix}-3&2&2\\\\2&-3&2\\\\2&2&-3\\end{bmatrix}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Matrix polynomial and inverse",
-  "hint": "Each diagonal entry of $A^2$ is $1+4+4$; each off-diagonal entry is $2+2+4$."
- },
- {
-  "id": "maths-ch-03-q12",
-  "chapter": "ch-03",
-  "type": "case",
-  "marks": 4,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "**Stationery sales.** Two shops, P and Q, sell notebooks, pens and geometry boxes. In one day shop P sold 20 notebooks, 30 pens and 10 geometry boxes; shop Q sold 15, 25 and 20 respectively. The selling prices are ₹40 per notebook, ₹10 per pen and ₹100 per geometry box. The sales are recorded as the quantity matrix $S=\\begin{bmatrix}20&30&10\\\\15&25&20\\end{bmatrix}$ and the prices as the column matrix $C=\\begin{bmatrix}40\\\\10\\\\100\\end{bmatrix}$.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "Write the orders of $S$ and $C$, and the order of the product $SC$.",
+  {
+    "id": "maths-ch-03-q01",
+    "chapter": "ch-03",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$S$ is $2\\times3$ and $C$ is $3\\times1$, so $SC$ is $2\\times1$ [1]",
-    "scheme": [
-     {
-      "step": "$S$ is $2\\times3$ and $C$ is $3\\times1$, so $SC$ is $2\\times1$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "Find the revenue of shop P for the day.",
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "If $A$ is a matrix of order $3\\times4$ and $B$ is a matrix of order $4\\times2$, then the order of $AB$ is",
+    "options": [
+      "$4\\times4$",
+      "$3\\times2$",
+      "$2\\times3$",
+      "not defined"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** Columns of $A$ (4) = rows of $B$ (4), so $AB$ is defined and has order $3\\times2$.",
+    "topic": "Matrix multiplication",
+    "hint": "Rows of the first, columns of the second."
+  },
+  {
+    "id": "maths-ch-03-q02",
+    "chapter": "ch-03",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$20(40)+30(10)+10(100)=800+300+1000=$ ₹2100 [1]",
-    "scheme": [
-     {
-      "step": "$20(40)+30(10)+10(100)=800+300+1000=$ ₹2100",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "iii",
-    "stem": "Find the matrix $SC$ and the total revenue of the two shops.<br>**OR** The cost prices are ₹30, ₹7 and ₹80 respectively. Find the profit of each shop for the day.",
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "The number of all possible orders of a matrix having 18 elements is",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $1\\times18$, $2\\times9$, $3\\times6$, $6\\times3$, $9\\times2$, $18\\times1$: six orders.",
+    "topic": "Order of a matrix",
+    "hint": "List the factor pairs of 18, in both orders."
+  },
+  {
+    "id": "maths-ch-03-q03",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "If $A$ is a square matrix such that $A^2=A$, then $(I+A)^3-7A$ is equal to",
+    "options": [
+      "$A$",
+      "$I-A$",
+      "$I$",
+      "$3A$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $(I+A)^3=I+3A+3A^2+A^3=I+3A+3A+A=I+7A$, so $(I+A)^3-7A=I$.",
+    "topic": "Matrix polynomial",
+    "hint": "Expand $(I+A)^3$ and use $A^2=A$, $A^3=A$."
+  },
+  {
+    "id": "maths-ch-03-q04",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "If $A=\\begin{bmatrix}\\cos\\alpha&-\\sin\\alpha\\\\\\sin\\alpha&\\cos\\alpha\\end{bmatrix}$ and $A+A'=I$, then the value of $\\alpha$ is",
+    "options": [
+      "$\\dfrac\\pi6$",
+      "$\\dfrac\\pi3$",
+      "$\\pi$",
+      "$\\dfrac{3\\pi}{2}$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $A+A'=\\begin{bmatrix}2\\cos\\alpha&0\\\\0&2\\cos\\alpha\\end{bmatrix}=I\\Rightarrow\\cos\\alpha=\\dfrac12\\Rightarrow\\alpha=\\dfrac\\pi3$.",
+    "topic": "Transpose",
+    "hint": "Add $A$ and its transpose; the off-diagonal entries cancel."
+  },
+  {
+    "id": "maths-ch-03-q05",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** For all square matrices $A$ and $B$ of the same order, $(A+B)^2=A^2+2AB+B^2$.<br>**Reason (R):** Matrix multiplication is not commutative in general.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $(A+B)^2=A^2+AB+BA+B^2$, which equals $A^2+2AB+B^2$ only when $AB=BA$. A is false; R is true.",
+    "topic": "Matrix multiplication",
+    "hint": "Expand $(A+B)(A+B)$ without swapping any product."
+  },
+  {
+    "id": "maths-ch-03-q06",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** For any square matrix $A$, the matrix $A+A'$ is symmetric.<br>**Reason (R):** $(A+B)'=A'+B'$ and $(A')'=A$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $(A+A')'=A'+(A')'=A'+A=A+A'$, so $A+A'$ is symmetric. R gives exactly the two rules used.",
+    "topic": "Symmetric matrices"
+  },
+  {
+    "id": "maths-ch-03-q07",
+    "chapter": "ch-03",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "$SC=\\begin{bmatrix}20(40)+30(10)+10(100)\\\\15(40)+25(10)+20(100)\\end{bmatrix}=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}$ [1]<br>\nTotal revenue $=2100+2850=$ ₹4950 [1]<br>\n**OR:** cost matrix $=\\begin{bmatrix}20(30)+30(7)+10(80)\\\\15(30)+25(7)+20(80)\\end{bmatrix}=\\begin{bmatrix}1610\\\\2225\\end{bmatrix}$ [1]; profit $=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}-\\begin{bmatrix}1610\\\\2225\\end{bmatrix}=\\begin{bmatrix}490\\\\625\\end{bmatrix}$, i.e. ₹490 for P and ₹625 for Q [1].",
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Find $x$ and $y$ if $2\\begin{bmatrix}1&3\\\\0&x\\end{bmatrix}+\\begin{bmatrix}y&0\\\\1&2\\end{bmatrix}=\\begin{bmatrix}5&6\\\\1&8\\end{bmatrix}$.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**To find:** $x$ and $y$\n\nBring the left side to <u>one matrix</u>:\n\n$$\\begin{bmatrix}2+y&6\\\\1&2x+2\\end{bmatrix}=\\begin{bmatrix}5&6\\\\1&8\\end{bmatrix}$$\n\n<mark>Equal matrices have equal corresponding elements:</mark>\n\n$$2+y=5,\\qquad 2x+2=8$$\n\n$$\\boxed{x=3,\\ y=3}$$\n\n:::tip Your answer must contain\n- the left side as a single matrix\n- both equations written out\n- both values\n:::\n\n**Marks are lost for:** doubling only one row of the first matrix, or skipping the line that compares elements.",
     "scheme": [
-     {
-      "step": "$SC=\\begin{bmatrix}20(40)+30(10)+10(100)\\\\15(40)+25(10)+20(100)\\end{bmatrix}=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}$",
-      "marks": 1
-     },
-     {
-      "step": "Total revenue $=2100+2850=$ ₹4950",
-      "marks": 1
-     }
+      {
+        "step": "Left side $=\\begin{bmatrix}2+y&6\\\\1&2x+2\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "Equating corresponding elements: $2+y=5$ and $2x+2=8$, so $x=3$, $y=3$",
+        "marks": 1
+      }
+    ],
+    "topic": "Equality of matrices",
+    "hint": "Simplify the left side to one matrix, then compare entries."
+  },
+  {
+    "id": "maths-ch-03-q08",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "If $A$ and $B$ are symmetric matrices of the same order, show that $AB-BA$ is a skew-symmetric matrix.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $A'=A$ and $B'=B$<br>\n**To show:** $(AB-BA)'=-(AB-BA)$\n\nTake the transpose, using <u>$(PQ)'=Q'P'$</u>:\n\n$$\\begin{aligned}(AB-BA)'&=(AB)'-(BA)'\\\\[4pt]&=B'A'-A'B'\\\\[4pt]&=BA-AB\\\\[4pt]&=-(AB-BA)\\end{aligned}$$\n\nThe third line uses $A'=A$ and $B'=B$.\n\n<mark>The transpose is the negative of the matrix, so $AB-BA$ is skew-symmetric.</mark>\n\n:::tip Your answer must contain\n- $(AB)'=B'A'$, with the order reversed\n- the line where $A'=A$ and $B'=B$ are used\n- the closing sentence\n:::\n\n**Marks are lost for:** writing $(AB)'=A'B'$, or trying the result on one example instead of proving it.",
+    "scheme": [
+      {
+        "step": "$(AB-BA)'=(AB)'-(BA)'=B'A'-A'B'$",
+        "marks": 1
+      },
+      {
+        "step": "$=BA-AB$ (as $A'=A$, $B'=B$) $=-(AB-BA)$, so $AB-BA$ is skew-symmetric",
+        "marks": 1
+      }
+    ],
+    "topic": "Transpose proofs",
+    "hint": "Use $(AB)'=B'A'$."
+  },
+  {
+    "id": "maths-ch-03-q09",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Express the matrix $A=\\begin{bmatrix}2&-2&-4\\\\-1&3&4\\\\1&-2&-3\\end{bmatrix}$ as the sum of a symmetric and a skew-symmetric matrix.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Formula:** $A=\\dfrac12(A+A')+\\dfrac12(A-A')$\n\n$$A'=\\begin{bmatrix}2&-1&1\\\\-2&3&-2\\\\-4&4&-3\\end{bmatrix}$$\n\n**Symmetric part**\n\n$$\\begin{aligned}P&=\\frac12(A+A')\\\\[4pt]&=\\begin{bmatrix}2&-\\frac32&-\\frac32\\\\-\\frac32&3&1\\\\-\\frac32&1&-3\\end{bmatrix}\\end{aligned}$$\n\n<u>$P'=P$, so $P$ is symmetric.</u>\n\n**Skew-symmetric part**\n\n$$\\begin{aligned}Q&=\\frac12(A-A')\\\\[4pt]&=\\begin{bmatrix}0&-\\frac12&-\\frac52\\\\\\frac12&0&3\\\\\\frac52&-3&0\\end{bmatrix}\\end{aligned}$$\n\n<u>$Q'=-Q$, so $Q$ is skew-symmetric.</u>\n\n<mark>$P+Q=A$</mark>, so $A$ is the sum of the symmetric matrix $P$ and the skew-symmetric matrix $Q$.\n\n:::tip Your answer must contain\n- $A'$ written out\n- the lines $P'=P$ and $Q'=-Q$\n- zeros on the diagonal of $Q$\n- $P+Q=A$ at the end\n:::\n\n**Marks are lost for:** not saying why $P$ is symmetric and $Q$ is skew-symmetric, and for sign slips in $A-A'$.",
+    "scheme": [
+      {
+        "step": "$A'=\\begin{bmatrix}2&-1&1\\\\-2&3&-2\\\\-4&4&-3\\end{bmatrix}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$P=\\dfrac12(A+A')=\\begin{bmatrix}2&-\\frac32&-\\frac32\\\\-\\frac32&3&1\\\\-\\frac32&1&-3\\end{bmatrix}$, and $P'=P$, so $P$ is symmetric",
+        "marks": 1
+      },
+      {
+        "step": "$Q=\\dfrac12(A-A')=\\begin{bmatrix}0&-\\frac12&-\\frac52\\\\\\frac12&0&3\\\\\\frac52&-3&0\\end{bmatrix}$, and $Q'=-Q$, so $Q$ is skew-symmetric",
+        "marks": 1
+      },
+      {
+        "step": "$P+Q=A$, which is the required expression",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Symmetric and skew-symmetric matrices",
+    "hint": "$P=\\frac12(A+A')$ and $Q=\\frac12(A-A')$. The diagonal of $Q$ must be zero."
+  },
+  {
+    "id": "maths-ch-03-q10",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "If $A=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}$, show that $A^2-4A+7I=O$. Hence find $A^{-1}$.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Step 1: $A^2$**\n\n$$\\begin{aligned}A^2&=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}4-3&6+6\\\\-2-2&-3+4\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}\\end{aligned}$$\n\n**Step 2: put it in**\n\n$$\\begin{aligned}&A^2-4A+7I\\\\[4pt]&=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}-\\begin{bmatrix}8&12\\\\-4&8\\end{bmatrix}+\\begin{bmatrix}7&0\\\\0&7\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}=O\\end{aligned}$$\n\n**Step 3: the inverse.** Take $A$ out as a factor:\n\n$$A(4I-A)=7I$$\n\n<mark>So $A\\cdot\\dfrac17(4I-A)=I$</mark>, and\n\n$$\\boxed{A^{-1}=\\dfrac17\\begin{bmatrix}2&-3\\\\1&2\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- $A^2$ with the multiplication shown\n- $7I$, not 7, and $O$, not 0\n- $A^{-1}$ in terms of $A$ first, then as a matrix\n:::\n\n**Marks are lost for:** finding $A^{-1}$ by the adjoint: the word *hence* asks you to use the equation.",
+    "scheme": [
+      {
+        "step": "$A^2=\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}\\begin{bmatrix}2&3\\\\-1&2\\end{bmatrix}=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "$A^2-4A+7I=\\begin{bmatrix}1&12\\\\-4&1\\end{bmatrix}-\\begin{bmatrix}8&12\\\\-4&8\\end{bmatrix}+\\begin{bmatrix}7&0\\\\0&7\\end{bmatrix}=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}=O$",
+        "marks": 1
+      },
+      {
+        "step": "Multiplying by $A^{-1}$: $A-4I+7A^{-1}=O$, so $A^{-1}=\\dfrac17(4I-A)=\\dfrac17\\begin{bmatrix}2&-3\\\\1&2\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Matrix polynomial and inverse",
+    "hint": "After proving the relation, multiply every term by $A^{-1}$."
+  },
+  {
+    "id": "maths-ch-03-q11",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "If $A=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}$, prove that $A^2-4A-5I=O$. Hence find $A^{-1}$.",
+    "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Step 1: $A^2$.** Each diagonal element is $1+4+4=9$. Each of the others is $2+2+4=8$.\n\n$$\\begin{aligned}A^2&=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}\\end{aligned}$$\n\n**Step 2: put it in**\n\n$$\\begin{aligned}&A^2-4A-5I\\\\[4pt]&=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}-\\begin{bmatrix}4&8&8\\\\8&4&8\\\\8&8&4\\end{bmatrix}\\\\[4pt]&\\quad-\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}=O\\end{aligned}$$\n\n**Step 3: the inverse.** <u>Take $A$ out as a factor:</u>\n\n$$A(A-4I)=5I$$\n\n<mark>So $A^{-1}=\\dfrac15(A-4I)$:</mark>\n\n$$\\boxed{A^{-1}=\\dfrac15\\begin{bmatrix}-3&2&2\\\\2&-3&2\\\\2&2&-3\\end{bmatrix}}$$\n\n**Check:** row 1 of $A$ times column 1 of the answer: $\\dfrac15(-3+4+4)=1$.\n\n:::tip Your answer must contain\n- $A^2$ with at least one element worked out\n- all three matrices in step 2\n- $A^{-1}=\\dfrac15(A-4I)$ before any numbers\n- the final matrix\n:::\n\n**Marks are lost for:** writing $5$ for $5I$, or subtracting 4 from every element of $A$ instead of only from the diagonal.",
+    "scheme": [
+      {
+        "step": "$A^2=\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}\\begin{bmatrix}1&2&2\\\\2&1&2\\\\2&2&1\\end{bmatrix}=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}$",
+        "marks": 2
+      },
+      {
+        "step": "$A^2-4A-5I=\\begin{bmatrix}9&8&8\\\\8&9&8\\\\8&8&9\\end{bmatrix}-\\begin{bmatrix}4&8&8\\\\8&4&8\\\\8&8&4\\end{bmatrix}-\\begin{bmatrix}5&0&0\\\\0&5&0\\\\0&0&5\\end{bmatrix}=O$",
+        "marks": 1
+      },
+      {
+        "step": "Multiplying by $A^{-1}$: $A-4I-5A^{-1}=O$, so $A^{-1}=\\dfrac15(A-4I)$",
+        "marks": 1
+      },
+      {
+        "step": "$A^{-1}=\\dfrac15\\begin{bmatrix}-3&2&2\\\\2&-3&2\\\\2&2&-3\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Matrix polynomial and inverse",
+    "hint": "Each diagonal entry of $A^2$ is $1+4+4$; each off-diagonal entry is $2+2+4$."
+  },
+  {
+    "id": "maths-ch-03-q12",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Stationery sales.** Two shops, P and Q, sell notebooks, pens and geometry boxes. In one day shop P sold 20 notebooks, 30 pens and 10 geometry boxes; shop Q sold 15, 25 and 20 respectively. The selling prices are ₹40 per notebook, ₹10 per pen and ₹100 per geometry box. The sales are recorded as the quantity matrix $S=\\begin{bmatrix}20&30&10\\\\15&25&20\\end{bmatrix}$ and the prices as the column matrix $C=\\begin{bmatrix}40\\\\10\\\\100\\end{bmatrix}$.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Write the orders of $S$ and $C$, and the order of the product $SC$.",
+        "marks": 1,
+        "model_answer": "$S$ is $2\\times3$ and $C$ is $3\\times1$, so $SC$ is $2\\times1$ [1]",
+        "scheme": [
+          {
+            "step": "$S$ is $2\\times3$ and $C$ is $3\\times1$, so $SC$ is $2\\times1$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the revenue of shop P for the day.",
+        "marks": 1,
+        "model_answer": "$20(40)+30(10)+10(100)=800+300+1000=$ ₹2100 [1]",
+        "scheme": [
+          {
+            "step": "$20(40)+30(10)+10(100)=800+300+1000=$ ₹2100",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the matrix $SC$ and the total revenue of the two shops.<br>**OR** The cost prices are ₹30, ₹7 and ₹80 respectively. Find the profit of each shop for the day.",
+        "marks": 2,
+        "model_answer": "$SC=\\begin{bmatrix}20(40)+30(10)+10(100)\\\\15(40)+25(10)+20(100)\\end{bmatrix}=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}$ [1]<br>\nTotal revenue $=2100+2850=$ ₹4950 [1]<br>\n**OR:** cost matrix $=\\begin{bmatrix}20(30)+30(7)+10(80)\\\\15(30)+25(7)+20(80)\\end{bmatrix}=\\begin{bmatrix}1610\\\\2225\\end{bmatrix}$ [1]; profit $=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}-\\begin{bmatrix}1610\\\\2225\\end{bmatrix}=\\begin{bmatrix}490\\\\625\\end{bmatrix}$, i.e. ₹490 for P and ₹625 for Q [1].",
+        "scheme": [
+          {
+            "step": "$SC=\\begin{bmatrix}20(40)+30(10)+10(100)\\\\15(40)+25(10)+20(100)\\end{bmatrix}=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}$",
+            "marks": 1
+          },
+          {
+            "step": "Total revenue $=2100+2850=$ ₹4950",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Matrix multiplication in a real situation",
+    "hint": "Each row of $S$ times the price column gives one shop's revenue.",
+    "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** $S$ has 2 rows and 3 columns; $C$ has 3 rows and 1 column.\n\n$$\\boxed{S:2\\times3,\\ \\ C:3\\times1,\\ \\ SC:2\\times1}$$\n\n**(ii)** Shop P is <u>row 1 of $S$</u>:\n\n$$20(40)+30(10)+10(100)=2100$$\n\nRevenue of shop P: **₹2,100**\n\n**(iii)** $$SC=\\begin{bmatrix}20&30&10\\\\15&25&20\\end{bmatrix}\\begin{bmatrix}40\\\\10\\\\100\\end{bmatrix}=\\begin{bmatrix}2100\\\\2850\\end{bmatrix}$$\n\n<mark>Total revenue $=2100+2850=$ ₹4,950</mark>\n\n**OR (iii)** The cost for each shop:\n\n$$\\begin{bmatrix}20&30&10\\\\15&25&20\\end{bmatrix}\\begin{bmatrix}30\\\\7\\\\80\\end{bmatrix}=\\begin{bmatrix}1610\\\\2225\\end{bmatrix}$$\n\nProfit = revenue − cost:\n\n$$\\begin{bmatrix}2100\\\\2850\\end{bmatrix}-\\begin{bmatrix}1610\\\\2225\\end{bmatrix}=\\begin{bmatrix}490\\\\625\\end{bmatrix}$$\n\nSo P earns **₹490** and Q earns **₹625**.\n\n:::tip Your answer must contain\n- the orders in part (i), rows first\n- one row-by-column sum written in full\n- ₹ in every money answer\n:::\n\n**Marks are lost for:** multiplying in the order $CS$, which is not defined, or adding the two shops when only P is asked."
+  },
+  {
+    "id": "maths-pyq25-09",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ (2025)",
+    "stem": "Let $A=\\begin{bmatrix}1&-2&-1\\\\0&4&-1\\\\-3&2&1\\end{bmatrix}$, $B=\\begin{bmatrix}-2\\\\-5\\\\-7\\end{bmatrix}$ and $C=\\begin{bmatrix}9&8&7\\end{bmatrix}$. Which of the products is defined?",
+    "options": [
+      "Only $AB$",
+      "Only $AC$",
+      "Only $BA$",
+      "All of $AB$, $AC$ and $BA$"
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** Orders: $A$ is $3\\times3$, $B$ is $3\\times1$, $C$ is $1\\times3$. $AB$: columns of $A$ (3) = rows of $B$ (3), defined. $AC$: 3 ≠ 1. $BA$: 1 ≠ 3.",
+    "topic": "Matrix multiplication",
+    "hint": "Columns of the first must equal rows of the second.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq25-13",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ (2025)",
+    "stem": "If $A=\\begin{bmatrix}7&0&x\\\\0&7&0\\\\0&0&y\\end{bmatrix}$ is a scalar matrix, then $y^x$ equals",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "$\\pm7$"
+    ],
+    "answer": "B",
+    "model_answer": "**(b).** In a scalar matrix the off-diagonal entries are 0 and the diagonal entries are equal: $x=0$, $y=7$. So $y^x=7^0=1$.",
+    "topic": "Types of matrices",
+    "hint": "Scalar matrix: equal diagonal, zeros elsewhere.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-02",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ (2026)",
+    "stem": "Which of these cannot be the order of a row matrix?",
+    "options": [
+      "$2\\times1$",
+      "$1\\times2$",
+      "$1\\times1$",
+      "$1\\times n$"
+    ],
+    "answer": "A",
+    "model_answer": "**(a).** A row matrix has exactly one row, so its order is $1\\times n$. $2\\times1$ has two rows: it is a column matrix.",
+    "topic": "Types of matrices",
+    "hint": "How many rows does a row matrix have?",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-03",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "For matrices $A$ and $B$ of suitable orders and a scalar $k$, consider:<br>(i) $(A+B)'=A'+B'$<br>(ii) $(A-B)'=B'-A'$<br>(iii) $(AB)'=A'B'$<br>(iv) $(kAB)'=kB'A'$<br>Which of these are true?",
+    "options": [
+      "(i) only",
+      "(i), (ii) and (iii)",
+      "(i) and (ii)",
+      "(i) and (iv)"
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** (i) is true. (ii) is false: $(A-B)'=A'-B'$. (iii) is false: the reversal law gives $(AB)'=B'A'$. (iv) is true: the scalar comes out and the order reverses.",
+    "topic": "Transpose",
+    "hint": "Only the product reverses its order under transpose.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-06",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "$A$ and $B$ are skew-symmetric matrices of the same order. Which of the following is also skew-symmetric?",
+    "options": [
+      "$AB$",
+      "$AB+BA$",
+      "$(A+B)^2$",
+      "$A-B$"
+    ],
+    "answer": "D",
+    "model_answer": "**(d).** $(A-B)'=A'-B'=-A+B=-(A-B)$, so $A-B$ is skew-symmetric. $(AB+BA)'=BA+AB$ and $\\big((A+B)^2\\big)'=(A+B)^2$ are symmetric; $(AB)'=BA$ need not equal $-AB$.",
+    "topic": "Symmetric and skew-symmetric matrices",
+    "hint": "Take the transpose of each option using $A'=-A$, $B'=-B$.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-ch-03-q13",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "$A$ is a matrix of order $3\\times n$ and $B$ is a matrix of order $4\\times p$. If $AB$ and $BA$ are both defined, then",
+    "topic": "Matrix multiplication",
+    "hint": "Write the two orders side by side, first for $AB$, then for $BA$. The inner numbers must match each time.",
+    "options": [
+      "$n=4$, $p=3$ and $BA$ is $4\\times4$",
+      "$n=4$, $p=3$ and $BA$ is $3\\times3$",
+      "$n=3$, $p=4$ and $BA$ is $4\\times4$",
+      "$n=3$, $p=4$ and $BA$ is $3\\times3$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $AB$ is $(3\\times n)(4\\times p)$, so $n=4$. $BA$ is $(4\\times p)(3\\times n)$, so $p=3$. The outer numbers give the order of $BA$: $4\\times n=4\\times4$. Do not mix it up with $AB$, which is $3\\times3$."
+  },
+  {
+    "id": "maths-ch-03-q14",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A matrix has 36 elements. The number of different orders it can have is",
+    "topic": "Order of a matrix",
+    "hint": "Each factor of 36 can be the number of rows. Count a square order only once.",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** Rows × columns $=36$, so the number of rows can be any factor of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. That is **9** orders. $4\\times9$ and $9\\times4$ are different orders, but $6\\times6$ counts once."
+  },
+  {
+    "id": "maths-ch-03-q15",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $A=\\begin{bmatrix}4&1\\\\3&2\\end{bmatrix}$ and $B=\\begin{bmatrix}1&-2\\\\0&2\\end{bmatrix}$, find the matrix $X$ such that $2A-3X=5B$.",
+    "topic": "Matrix equation",
+    "hint": "Treat $X$ like an ordinary unknown: get $3X$ alone on one side before you put in any numbers.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $2A-3X=5B$<br>\n**To find:** $X$\n\nMake $X$ the subject first: <u>$3X=2A-5B$</u>\n\n$$\\begin{aligned}3X&=\\begin{bmatrix}8&2\\\\6&4\\end{bmatrix}-\\begin{bmatrix}5&-10\\\\0&10\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}3&12\\\\6&-6\\end{bmatrix}\\end{aligned}$$\n\n<mark>Multiply every element by $\\dfrac13$:</mark>\n\n$$\\boxed{X=\\begin{bmatrix}1&4\\\\2&-2\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- $3X=2A-5B$ before any numbers\n- $2A$ and $5B$ worked out as matrices\n- $X$ as one matrix of order $2\\times2$\n:::\n\n**Marks are lost for:** the sign in $1\\times2-5(-2)=2+10=12$, and for dividing only some of the elements by 3.",
+    "scheme": [
+      {
+        "step": "$3X=2A-5B=\\begin{bmatrix}3&12\\\\6&-6\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "$X=\\begin{bmatrix}1&4\\\\2&-2\\end{bmatrix}$",
+        "marks": 1
+      }
     ]
-   }
-  ],
-  "topic": "Matrix multiplication in a real situation",
-  "hint": "Each row of $S$ times the price column gives one shop's revenue."
- },
- {
-  "id": "maths-pyq25-09",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ (2025)",
-  "stem": "Let $A=\\begin{bmatrix}1&-2&-1\\\\0&4&-1\\\\-3&2&1\\end{bmatrix}$, $B=\\begin{bmatrix}-2\\\\-5\\\\-7\\end{bmatrix}$ and $C=\\begin{bmatrix}9&8&7\\end{bmatrix}$. Which of the products is defined?",
-  "options": [
-   "Only $AB$",
-   "Only $AC$",
-   "Only $BA$",
-   "All of $AB$, $AC$ and $BA$"
-  ],
-  "answer": "A",
-  "model_answer": "**(a).** Orders: $A$ is $3\\times3$, $B$ is $3\\times1$, $C$ is $1\\times3$. $AB$: columns of $A$ (3) = rows of $B$ (3), defined. $AC$: 3 ≠ 1. $BA$: 1 ≠ 3.",
-  "topic": "Matrix multiplication",
-  "hint": "Columns of the first must equal rows of the second.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq25-13",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ (2025)",
-  "stem": "If $A=\\begin{bmatrix}7&0&x\\\\0&7&0\\\\0&0&y\\end{bmatrix}$ is a scalar matrix, then $y^x$ equals",
-  "options": [
-   "0",
-   "1",
-   "7",
-   "$\\pm7$"
-  ],
-  "answer": "B",
-  "model_answer": "**(b).** In a scalar matrix the off-diagonal entries are 0 and the diagonal entries are equal: $x=0$, $y=7$. So $y^x=7^0=1$.",
-  "topic": "Types of matrices",
-  "hint": "Scalar matrix: equal diagonal, zeros elsewhere.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-02",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ (2026)",
-  "stem": "Which of these cannot be the order of a row matrix?",
-  "options": [
-   "$2\\times1$",
-   "$1\\times2$",
-   "$1\\times1$",
-   "$1\\times n$"
-  ],
-  "answer": "A",
-  "model_answer": "**(a).** A row matrix has exactly one row, so its order is $1\\times n$. $2\\times1$ has two rows: it is a column matrix.",
-  "topic": "Types of matrices",
-  "hint": "How many rows does a row matrix have?",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-03",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "For matrices $A$ and $B$ of suitable orders and a scalar $k$, consider:<br>(i) $(A+B)'=A'+B'$<br>(ii) $(A-B)'=B'-A'$<br>(iii) $(AB)'=A'B'$<br>(iv) $(kAB)'=kB'A'$<br>Which of these are true?",
-  "options": [
-   "(i) only",
-   "(i), (ii) and (iii)",
-   "(i) and (ii)",
-   "(i) and (iv)"
-  ],
-  "answer": "D",
-  "model_answer": "**(d).** (i) is true. (ii) is false: $(A-B)'=A'-B'$. (iii) is false: the reversal law gives $(AB)'=B'A'$. (iv) is true: the scalar comes out and the order reverses.",
-  "topic": "Transpose",
-  "hint": "Only the product reverses its order under transpose.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-06",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "$A$ and $B$ are skew-symmetric matrices of the same order. Which of the following is also skew-symmetric?",
-  "options": [
-   "$AB$",
-   "$AB+BA$",
-   "$(A+B)^2$",
-   "$A-B$"
-  ],
-  "answer": "D",
-  "model_answer": "**(d).** $(A-B)'=A'-B'=-A+B=-(A-B)$, so $A-B$ is skew-symmetric. $(AB+BA)'=BA+AB$ and $\\big((A+B)^2\\big)'=(A+B)^2$ are symmetric; $(AB)'=BA$ need not equal $-AB$.",
-  "topic": "Symmetric and skew-symmetric matrices",
-  "hint": "Take the transpose of each option using $A'=-A$, $B'=-B$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-ch-03-q13",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "$A$ is a matrix of order $3\\times n$ and $B$ is a matrix of order $4\\times p$. If $AB$ and $BA$ are both defined, then",
-  "topic": "Matrix multiplication",
-  "hint": "Write the two orders side by side, first for $AB$, then for $BA$. The inner numbers must match each time.",
-  "options": [
-   "$n=4$, $p=3$ and $BA$ is $4\\times4$",
-   "$n=4$, $p=3$ and $BA$ is $3\\times3$",
-   "$n=3$, $p=4$ and $BA$ is $4\\times4$",
-   "$n=3$, $p=4$ and $BA$ is $3\\times3$"
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** $AB$ is $(3\\times n)(4\\times p)$, so $n=4$. $BA$ is $(4\\times p)(3\\times n)$, so $p=3$. The outer numbers give the order of $BA$: $4\\times n=4\\times4$. Do not mix it up with $AB$, which is $3\\times3$."
- },
- {
-  "id": "maths-ch-03-q14",
-  "chapter": "ch-03",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "A matrix has 36 elements. The number of different orders it can have is",
-  "topic": "Order of a matrix",
-  "hint": "Each factor of 36 can be the number of rows. Count a square order only once.",
-  "options": [
-   "5",
-   "8",
-   "9",
-   "10"
-  ],
-  "answer": "C",
-  "model_answer": "**(C)** Rows × columns $=36$, so the number of rows can be any factor of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. That is **9** orders. $4\\times9$ and $9\\times4$ are different orders, but $6\\times6$ counts once."
- },
- {
-  "id": "maths-ch-03-q15",
-  "chapter": "ch-03",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "If $A=\\begin{bmatrix}4&1\\\\3&2\\end{bmatrix}$ and $B=\\begin{bmatrix}1&-2\\\\0&2\\end{bmatrix}$, find the matrix $X$ such that $2A-3X=5B$.",
-  "topic": "Matrix equation",
-  "hint": "Treat $X$ like an ordinary unknown: get $3X$ alone on one side before you put in any numbers.",
-  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $2A-3X=5B$<br>\n**To find:** $X$\n\nMake $X$ the subject first: <u>$3X=2A-5B$</u>\n\n$$\\begin{aligned}3X&=\\begin{bmatrix}8&2\\\\6&4\\end{bmatrix}-\\begin{bmatrix}5&-10\\\\0&10\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}3&12\\\\6&-6\\end{bmatrix}\\end{aligned}$$\n\n<mark>Multiply every element by $\\dfrac13$:</mark>\n\n$$\\boxed{X=\\begin{bmatrix}1&4\\\\2&-2\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- $3X=2A-5B$ before any numbers\n- $2A$ and $5B$ worked out as matrices\n- $X$ as one matrix of order $2\\times2$\n:::\n\n**Marks are lost for:** the sign in $1\\times2-5(-2)=2+10=12$, and for dividing only some of the elements by 3.",
-  "scheme": [
-   {
-    "step": "$3X=2A-5B=\\begin{bmatrix}3&12\\\\6&-6\\end{bmatrix}$",
-    "marks": 1
-   },
-   {
-    "step": "$X=\\begin{bmatrix}1&4\\\\2&-2\\end{bmatrix}$",
-    "marks": 1
-   }
-  ]
- },
- {
-  "id": "maths-ch-03-q16",
-  "chapter": "ch-03",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "Express the matrix $A=\\begin{bmatrix}3&-2&3\\\\4&-2&2\\\\1&6&5\\end{bmatrix}$ as the sum of a symmetric matrix and a skew-symmetric matrix.",
-  "topic": "Symmetric and skew-symmetric matrices",
-  "hint": "Write $A'$ first. Half the sum and half the difference of $A$ and $A'$ give the two parts.",
-  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Formula:** $A=\\dfrac12(A+A')+\\dfrac12(A-A')$\n\n$$A'=\\begin{bmatrix}3&4&1\\\\-2&-2&6\\\\3&2&5\\end{bmatrix}$$\n\n**Symmetric part.** Let $P=\\dfrac12(A+A')$.\n\n$$\\begin{aligned}P&=\\frac12\\begin{bmatrix}6&2&4\\\\2&-4&8\\\\4&8&10\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}\\end{aligned}$$\n\n<u>$P'=P$, so $P$ is symmetric.</u>\n\n**Skew-symmetric part.** Let $Q=\\dfrac12(A-A')$.\n\n$$\\begin{aligned}Q&=\\frac12\\begin{bmatrix}0&-6&2\\\\6&0&-4\\\\-2&4&0\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}\\end{aligned}$$\n\n<u>$Q'=-Q$, so $Q$ is skew-symmetric.</u>\n\n<mark>$P+Q=A$</mark>, so the required sum is\n\n$$\\boxed{\\begin{aligned}A={}&\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}\\\\[4pt]&+\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $A'$ written out\n- the lines $P'=P$ and $Q'=-Q$\n- zeros on the diagonal of $Q$\n- $P+Q=A$ at the end\n:::\n\n**Marks are lost for:** leaving out the reason why $P$ is symmetric and $Q$ is skew-symmetric. The two matrices alone do not finish the answer.",
-  "scheme": [
-   {
-    "step": "$A'=\\begin{bmatrix}3&4&1\\\\-2&-2&6\\\\3&2&5\\end{bmatrix}$",
-    "marks": 0.5
-   },
-   {
-    "step": "$P=\\dfrac12(A+A')=\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}$ and $P'=P$",
-    "marks": 1
-   },
-   {
-    "step": "$Q=\\dfrac12(A-A')=\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}$ and $Q'=-Q$",
-    "marks": 1
-   },
-   {
-    "step": "$P+Q=A$",
-    "marks": 0.5
-   }
-  ]
- },
- {
-  "id": "maths-ch-03-q17",
-  "chapter": "ch-03",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "Let $A=\\begin{bmatrix}2&0&1\\\\1&-1&1\\\\0&-4&1\\end{bmatrix}$. Find the values of $x$ for which<br>$\\begin{bmatrix}1&x&1\\end{bmatrix}\\,A\\,\\begin{bmatrix}1\\\\2\\\\x\\end{bmatrix}=O$.",
-  "topic": "Matrix equation",
-  "hint": "Multiply the row by $A$ first. What order will the final product have?",
-  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Orders:** $(1\\times3)(3\\times3)(3\\times1)$, so <u>the product is a $1\\times1$ matrix</u>.\n\n**Step 1: row × $A$**\n\n$$\\begin{aligned}\\begin{bmatrix}1&x&1\\end{bmatrix}\\begin{bmatrix}2&0&1\\\\1&-1&1\\\\0&-4&1\\end{bmatrix}\\\\[4pt]=\\begin{bmatrix}2+x&-x-4&1+x+1\\end{bmatrix}\\\\[4pt]=\\begin{bmatrix}x+2&-x-4&x+2\\end{bmatrix}\\end{aligned}$$\n\n**Step 2: multiply by the column**\n\n$$\\begin{aligned}&(x+2)(1)+(-x-4)(2)+(x+2)(x)\\\\[4pt]&=x+2-2x-8+x^2+2x\\\\[4pt]&=x^2+x-6\\end{aligned}$$\n\n**Step 3: equate to zero.** <mark>$[x^2+x-6]=[0]$, so $x^2+x-6=0$.</mark>\n\n$$(x+3)(x-2)=0$$\n\n$$\\boxed{x=2\\ \\text{or}\\ x=-3}$$\n\n**Check** with $x=2$: the row is $\\begin{bmatrix}4&-6&4\\end{bmatrix}$, and $4(1)-6(2)+4(2)=0$.\n\n:::tip Your answer must contain\n- the $1\\times3$ row after the first product\n- the quadratic $x^2+x-6=0$\n- both values of $x$\n:::\n\n**Marks are lost for:** giving only one root, or a sign slip in the middle element $x(-1)+1(-4)=-x-4$.",
-  "scheme": [
-   {
-    "step": "$\\begin{bmatrix}1&x&1\\end{bmatrix}A=\\begin{bmatrix}x+2&-x-4&x+2\\end{bmatrix}$",
-    "marks": 1
-   },
-   {
-    "step": "Product with the column gives $x^2+x-6=0$",
-    "marks": 1
-   },
-   {
-    "step": "$x=2$ or $x=-3$",
-    "marks": 1
-   }
-  ]
- }
+  },
+  {
+    "id": "maths-ch-03-q16",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Express the matrix $A=\\begin{bmatrix}3&-2&3\\\\4&-2&2\\\\1&6&5\\end{bmatrix}$ as the sum of a symmetric matrix and a skew-symmetric matrix.",
+    "topic": "Symmetric and skew-symmetric matrices",
+    "hint": "Write $A'$ first. Half the sum and half the difference of $A$ and $A'$ give the two parts.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Formula:** $A=\\dfrac12(A+A')+\\dfrac12(A-A')$\n\n$$A'=\\begin{bmatrix}3&4&1\\\\-2&-2&6\\\\3&2&5\\end{bmatrix}$$\n\n**Symmetric part.** Let $P=\\dfrac12(A+A')$.\n\n$$\\begin{aligned}P&=\\frac12\\begin{bmatrix}6&2&4\\\\2&-4&8\\\\4&8&10\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}\\end{aligned}$$\n\n<u>$P'=P$, so $P$ is symmetric.</u>\n\n**Skew-symmetric part.** Let $Q=\\dfrac12(A-A')$.\n\n$$\\begin{aligned}Q&=\\frac12\\begin{bmatrix}0&-6&2\\\\6&0&-4\\\\-2&4&0\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}\\end{aligned}$$\n\n<u>$Q'=-Q$, so $Q$ is skew-symmetric.</u>\n\n<mark>$P+Q=A$</mark>, so the required sum is\n\n$$\\boxed{\\begin{aligned}A={}&\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}\\\\[4pt]&+\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $A'$ written out\n- the lines $P'=P$ and $Q'=-Q$\n- zeros on the diagonal of $Q$\n- $P+Q=A$ at the end\n:::\n\n**Marks are lost for:** leaving out the reason why $P$ is symmetric and $Q$ is skew-symmetric. The two matrices alone do not finish the answer.",
+    "scheme": [
+      {
+        "step": "$A'=\\begin{bmatrix}3&4&1\\\\-2&-2&6\\\\3&2&5\\end{bmatrix}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$P=\\dfrac12(A+A')=\\begin{bmatrix}3&1&2\\\\1&-2&4\\\\2&4&5\\end{bmatrix}$ and $P'=P$",
+        "marks": 1
+      },
+      {
+        "step": "$Q=\\dfrac12(A-A')=\\begin{bmatrix}0&-3&1\\\\3&0&-2\\\\-1&2&0\\end{bmatrix}$ and $Q'=-Q$",
+        "marks": 1
+      },
+      {
+        "step": "$P+Q=A$",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "maths-ch-03-q17",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Let $A=\\begin{bmatrix}2&0&1\\\\1&-1&1\\\\0&-4&1\\end{bmatrix}$. Find the values of $x$ for which<br>$\\begin{bmatrix}1&x&1\\end{bmatrix}\\,A\\,\\begin{bmatrix}1\\\\2\\\\x\\end{bmatrix}=O$.",
+    "topic": "Matrix equation",
+    "hint": "Multiply the row by $A$ first. What order will the final product have?",
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Orders:** $(1\\times3)(3\\times3)(3\\times1)$, so <u>the product is a $1\\times1$ matrix</u>.\n\n**Step 1: row × $A$**\n\n$$\\begin{aligned}\\begin{bmatrix}1&x&1\\end{bmatrix}\\begin{bmatrix}2&0&1\\\\1&-1&1\\\\0&-4&1\\end{bmatrix}\\\\[4pt]=\\begin{bmatrix}2+x&-x-4&1+x+1\\end{bmatrix}\\\\[4pt]=\\begin{bmatrix}x+2&-x-4&x+2\\end{bmatrix}\\end{aligned}$$\n\n**Step 2: multiply by the column**\n\n$$\\begin{aligned}&(x+2)(1)+(-x-4)(2)+(x+2)(x)\\\\[4pt]&=x+2-2x-8+x^2+2x\\\\[4pt]&=x^2+x-6\\end{aligned}$$\n\n**Step 3: equate to zero.** <mark>$[x^2+x-6]=[0]$, so $x^2+x-6=0$.</mark>\n\n$$(x+3)(x-2)=0$$\n\n$$\\boxed{x=2\\ \\text{or}\\ x=-3}$$\n\n**Check** with $x=2$: the row is $\\begin{bmatrix}4&-6&4\\end{bmatrix}$, and $4(1)-6(2)+4(2)=0$.\n\n:::tip Your answer must contain\n- the $1\\times3$ row after the first product\n- the quadratic $x^2+x-6=0$\n- both values of $x$\n:::\n\n**Marks are lost for:** giving only one root, or a sign slip in the middle element $x(-1)+1(-4)=-x-4$.",
+    "scheme": [
+      {
+        "step": "$\\begin{bmatrix}1&x&1\\end{bmatrix}A=\\begin{bmatrix}x+2&-x-4&x+2\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "Product with the column gives $x^2+x-6=0$",
+        "marks": 1
+      },
+      {
+        "step": "$x=2$ or $x=-3$",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "maths-ch-03-q18",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "$P$ is a $2\\times k$ matrix, $Q$ is a $3\\times5$ matrix and $R$ is an $n\\times5$ matrix. The matrix $PQ+R$ is defined when",
+    "topic": "Matrix multiplication",
+    "hint": "First make $PQ$ possible. Then ask which orders can be added.",
+    "options": [
+      "$k=2$, $n=3$",
+      "$k=3$, $n=5$",
+      "$k=3$, $n=2$",
+      "$k=5$, $n=2$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $PQ$ needs $k=3$, and then has order $2\\times5$. Only matrices of the same order can be added, so $R$ must be $2\\times5$ and $n=2$."
+  },
+  {
+    "id": "maths-ch-03-q19",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "A $3\\times3$ matrix has $a_{ij}=i^2-j^2$. The matrix is",
+    "topic": "Constructing a matrix",
+    "hint": "Swap $i$ and $j$ in the rule. What happens to the sign?",
+    "options": [
+      "symmetric",
+      "skew-symmetric",
+      "diagonal",
+      "a zero matrix"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $a_{ji}=j^2-i^2=-(i^2-j^2)=-a_{ij}$ for all $i$ and $j$, so the matrix is skew-symmetric. Its diagonal is $0,0,0$, but $a_{21}=3$, so it is not the zero matrix."
+  },
+  {
+    "id": "maths-ch-03-q20",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "If $A=\\begin{bmatrix}p&3\\\\q&-p\\end{bmatrix}$ and $A^2=4I$, then",
+    "topic": "Matrix polynomial",
+    "hint": "Work out only the element in row 1, column 1 of $A^2$.",
+    "options": [
+      "$p^2+3q=4$",
+      "$p^2+3q=2$",
+      "$p^2-3q=4$",
+      "$p^2+3q=16$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $A^2=\\begin{bmatrix}p^2+3q&0\\\\0&3q+p^2\\end{bmatrix}$. This equals $4I$ when $p^2+3q=4$."
+  },
+  {
+    "id": "maths-ch-03-q21",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $A=\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}$, then $A^{27}$ is equal to",
+    "topic": "Powers of a matrix",
+    "hint": "Find $A^2$, then $A^4$. The powers repeat.",
+    "options": [
+      "$A$",
+      "$I$",
+      "$-I$",
+      "$-A$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $A^2=-I$, so $A^4=I$. Since $27=4\\times6+3$, $A^{27}=A^3=A^2A=-A$. (A quarter turn done 27 times is the same as three quarter turns.)"
+  },
+  {
+    "id": "maths-ch-03-q22",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "If $\\begin{bmatrix}0&a&-3\\\\2&b&-1\\\\c&1&0\\end{bmatrix}$ is a skew-symmetric matrix, then the value of $a+b+c$ is",
+    "topic": "Symmetric and skew-symmetric matrices",
+    "hint": "The diagonal gives $b$. Mirror pairs give $a$ and $c$.",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$5$",
+      "$0$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** Diagonal elements are 0, so $b=0$. Mirror pairs are opposite: $a=-2$ and $c=3$. Sum $=-2+0+3=1$."
+  },
+  {
+    "id": "maths-ch-03-q23",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** If $AB=O$ for two square matrices $A$ and $B$ of the same order, then $BA=O$.<br>**Reason (R):** The product of two non-zero matrices can be the zero matrix.",
+    "topic": "Matrix multiplication",
+    "hint": "Try matrices with a single 1 in them.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** Take $A=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}$ and $B=\\begin{bmatrix}1&0\\\\0&0\\end{bmatrix}$. Then $AB=O$, but $BA=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}\\ne O$. So A is false. The same pair shows that R is true."
+  },
+  {
+    "id": "maths-ch-03-q24",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** A scalar matrix commutes with every square matrix of the same order.<br>**Reason (R):** For every square matrix $A$ and scalar $k$, $(kI)A=A(kI)=kA$.",
+    "topic": "Types of matrices",
+    "hint": "Every scalar matrix can be written as $kI$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** Every scalar matrix is $kI$ for some $k$. By R, multiplying by it on either side gives $kA$, so the order does not matter. R is true and is exactly the reason for A."
+  },
+  {
+    "id": "maths-ch-03-q25",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Find the matrices $X$ and $Y$ if $2X+Y=\\begin{bmatrix}5&1\\\\1&10\\end{bmatrix}$ and $X+2Y=\\begin{bmatrix}7&-4\\\\5&8\\end{bmatrix}$.",
+    "topic": "Matrix equation",
+    "hint": "Double the first equation and take away the second.",
+    "scheme": [
+      {
+        "step": "$3X=2P-R=\\begin{bmatrix}3&6\\\\-3&12\\end{bmatrix}$, so $X=\\begin{bmatrix}1&2\\\\-1&4\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "$Y=P-2X=\\begin{bmatrix}3&-3\\\\3&2\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n**Given:** $2X+Y=P$ and $X+2Y=R$, with $P$ and $R$ the two matrices.\n\n<u>Eliminate $Y$ first, in letters:</u> twice the first minus the second gives\n\n$$3X=2P-R=\\begin{bmatrix}3&6\\\\-3&12\\end{bmatrix}$$\n\n$$\\boxed{X=\\begin{bmatrix}1&2\\\\-1&4\\end{bmatrix}}$$\n\n<mark>Now $Y=P-2X$:</mark>\n\n$$Y=\\begin{bmatrix}5&1\\\\1&10\\end{bmatrix}-\\begin{bmatrix}2&4\\\\-2&8\\end{bmatrix}$$\n\n$$\\boxed{Y=\\begin{bmatrix}3&-3\\\\3&2\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- the elimination in letters\n- $3X$ as one matrix\n- both $X$ and $Y$\n:::\n\n**Marks are lost for:** sign slips such as $2-(-4)=6$, and for finding only $X$."
+  },
+  {
+    "id": "maths-ch-03-q26",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Let $A(\\theta)=\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{bmatrix}$. Show that $A(\\theta)A(\\varphi)=A(\\theta+\\varphi)$.",
+    "topic": "Matrix multiplication",
+    "hint": "Multiply, then look for the formulas of $\\cos(\\theta+\\varphi)$ and $\\sin(\\theta+\\varphi)$.",
+    "scheme": [
+      {
+        "step": "The four elements of the product written out",
+        "marks": 1
+      },
+      {
+        "step": "Addition formulas used to reach $A(\\theta+\\varphi)$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nMultiply rows by columns.\n\n**Row 1:**\n\n$$\\cos\\theta\\cos\\varphi-\\sin\\theta\\sin\\varphi=\\cos(\\theta+\\varphi)$$\n$$\\begin{aligned}&-\\cos\\theta\\sin\\varphi-\\sin\\theta\\cos\\varphi\\\\&=-\\sin(\\theta+\\varphi)\\end{aligned}$$\n\n**Row 2:**\n\n$$\\sin\\theta\\cos\\varphi+\\cos\\theta\\sin\\varphi=\\sin(\\theta+\\varphi)$$\n$$-\\sin\\theta\\sin\\varphi+\\cos\\theta\\cos\\varphi=\\cos(\\theta+\\varphi)$$\n\n<mark>These four elements form $A(\\theta+\\varphi)$</mark>, by the <u>addition formulas</u>. Hence proved.\n\n**In words:** a turn through $\\varphi$ and then a turn through $\\theta$ make one turn through $\\theta+\\varphi$.\n\n:::tip Your answer must contain\n- all four elements\n- the addition formulas by name\n- the closing line\n:::\n\n**Marks are lost for:** working out one element and writing *similarly* for the rest."
+  },
+  {
+    "id": "maths-ch-03-q27",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "$K$ is a skew-symmetric matrix and $B$ is any square matrix of the same order. Show that $B'KB$ is skew-symmetric.",
+    "topic": "Transpose proofs",
+    "hint": "Three factors: reverse all three when you take the transpose.",
+    "scheme": [
+      {
+        "step": "$(B'KB)'=B'K'B$ by the reversal law",
+        "marks": 1
+      },
+      {
+        "step": "$=-B'KB$ using $K'=-K$, so it is skew-symmetric",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $K'=-K$<br>\n**To show:** $(B'KB)'=-B'KB$\n\n$$\\begin{aligned}(B'KB)'&=B'K'(B')'\\\\[4pt]&=B'K'B\\\\[4pt]&=B'(-K)B\\\\[4pt]&=-B'KB\\end{aligned}$$\n\nThe first line uses the <u>reversal law</u>, the second $(B')'=B$, the third $K'=-K$.\n\n<mark>The transpose is the negative of the matrix, so $B'KB$ is skew-symmetric.</mark>\n\n:::tip Your answer must contain\n- the reversed order of the three factors\n- $(B')'=B$\n- the closing sentence\n:::\n\n**Marks are lost for:** writing $(B'KB)'=BK'B'$, which forgets to reverse."
+  },
+  {
+    "id": "maths-ch-03-q28",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "If $A=\\begin{bmatrix}3&1\\\\2&4\\end{bmatrix}$, find $k$ and $p$ so that $A^2=kA+pI$. Hence find $A^{-1}$.",
+    "topic": "Matrix polynomial and inverse",
+    "hint": "Compare an off-diagonal element first: there $pI$ gives nothing.",
+    "scheme": [
+      {
+        "step": "$A^2=\\begin{bmatrix}11&7\\\\14&18\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "$k=7$, $p=-10$",
+        "marks": 1
+      },
+      {
+        "step": "$A^{-1}=\\dfrac1{10}(7I-A)=\\dfrac1{10}\\begin{bmatrix}4&-1\\\\-2&3\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n$$A^2=\\begin{bmatrix}9+2&3+4\\\\6+8&2+16\\end{bmatrix}=\\begin{bmatrix}11&7\\\\14&18\\end{bmatrix}$$\n\n$$kA+pI=\\begin{bmatrix}3k+p&k\\\\2k&4k+p\\end{bmatrix}$$\n\n<u>Compare corresponding elements.</u> Row 1, column 2: $k=7$. Row 1, column 1: $21+p=11$, so $p=-10$.\n\n**Check the others:** $2k=14$ and $4k+p=18$. Both hold.\n\n$$\\boxed{k=7,\\ p=-10}$$\n\nSo $A^2=7A-10I$, that is\n\n$$A(7I-A)=10I$$\n\n<mark>Hence $A^{-1}=\\dfrac1{10}(7I-A)$:</mark>\n\n$$\\boxed{A^{-1}=\\dfrac1{10}\\begin{bmatrix}4&-1\\\\-2&3\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- $A^2$ worked out\n- $k$ and $p$, checked in all four places\n- $A^{-1}=\\dfrac1{10}(7I-A)$\n:::\n\n**Marks are lost for:** stopping at $k$ and $p$, or for losing the sign of $p$ when $I$ is taken to the other side."
+  },
+  {
+    "id": "maths-ch-03-q29",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "If $A=\\begin{bmatrix}2&1\\\\-1&0\\end{bmatrix}$, prove by mathematical induction that $A^n=\\begin{bmatrix}1+n&n\\\\-n&1-n\\end{bmatrix}$ for all $n\\in\\mathbb N$.",
+    "topic": "Powers of a matrix",
+    "hint": "Multiply the assumed $A^k$ by $A$ and simplify each element.",
+    "scheme": [
+      {
+        "step": "True for $n=1$; assumption for $n=k$ stated",
+        "marks": 1
+      },
+      {
+        "step": "$A^{k+1}=A^kA$ multiplied out",
+        "marks": 1
+      },
+      {
+        "step": "Brought to the form for $k+1$, with the conclusion",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**For $n=1$:** the formula gives $\\begin{bmatrix}2&1\\\\-1&0\\end{bmatrix}=A$. True.\n\n**Assume** it is true for $n=k$:\n\n$$A^k=\\begin{bmatrix}1+k&k\\\\-k&1-k\\end{bmatrix}$$\n\n**For $n=k+1$:** <u>$A^{k+1}=A^k\\cdot A$</u>\n\n$$\\begin{aligned}&=\\begin{bmatrix}1+k&k\\\\-k&1-k\\end{bmatrix}\\begin{bmatrix}2&1\\\\-1&0\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}2+2k-k&1+k\\\\-2k-1+k&-k\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}1+(k+1)&k+1\\\\-(k+1)&1-(k+1)\\end{bmatrix}\\end{aligned}$$\n\n<mark>This is the formula with $k+1$ in place of $n$.</mark>\n\nHence, by the principle of mathematical induction, the result is true for every natural number $n$.\n\n:::tip Your answer must contain\n- the check for $n=1$\n- the assumption for $n=k$ in full\n- all four elements for $n=k+1$\n- the closing sentence about induction\n:::\n\n**Marks are lost for:** checking $n=1,2,3$ and stopping: examples are not a proof."
+  },
+  {
+    "id": "maths-ch-03-q30",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "₹50,000 is divided between two deposits. The first pays 6 % and the second 8 % interest a year. Using matrix multiplication, find how the money must be divided to earn ₹3,400 a year.",
+    "topic": "Matrix word problems",
+    "hint": "Row matrix of the two amounts, column matrix of the two rates as decimals.",
+    "scheme": [
+      {
+        "step": "Row matrix of amounts and column matrix of rates",
+        "marks": 1
+      },
+      {
+        "step": "Product gives $4000-0.02x=3400$",
+        "marks": 1
+      },
+      {
+        "step": "₹30,000 at 6 % and ₹20,000 at 8 %",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nLet ₹$x$ be in the first deposit. Then ₹$(50000-x)$ is in the second.\n\n<u>(amounts) × (rates) = (interest):</u>\n\n$$\\begin{bmatrix}x&50000-x\\end{bmatrix}\\begin{bmatrix}0.06\\\\0.08\\end{bmatrix}=\\begin{bmatrix}3400\\end{bmatrix}$$\n\nThe product is a $1\\times1$ matrix:\n\n$$\\begin{aligned}0.06x+0.08(50000-x)&=3400\\\\4000-0.02x&=3400\\\\0.02x&=600\\end{aligned}$$\n\n$$\\boxed{x=30000}$$\n\n<mark>₹30,000 at 6 % and ₹20,000 at 8 %.</mark>\n\n**Check:** $1800+1600=3400$.\n\n:::tip Your answer must contain\n- what $x$ stands for\n- the $1\\times2$ and $2\\times1$ matrices\n- both amounts, with ₹\n:::\n\n**Marks are lost for:** solving without matrices when the question asks for them, or using 6 and 8 in place of 0.06 and 0.08."
+  },
+  {
+    "id": "maths-ch-03-q31",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Find the matrix $X$ such that $X\\begin{bmatrix}1&0&2\\\\3&1&-1\\end{bmatrix}=\\begin{bmatrix}5&1&3\\\\8&3&-5\\end{bmatrix}$.",
+    "topic": "Matrix equation",
+    "hint": "What order must $X$ have? Start with the column that contains a zero.",
+    "scheme": [
+      {
+        "step": "$X$ is $2\\times2$; product written in letters",
+        "marks": 1
+      },
+      {
+        "step": "Equations solved: $b=1$, $a=2$, $d=3$, $c=-1$",
+        "marks": 1
+      },
+      {
+        "step": "Third column checked and $X=\\begin{bmatrix}2&1\\\\-1&3\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**Order of $X$:** $X$ times a $2\\times3$ matrix gives a $2\\times3$ matrix, so <u>$X$ is $2\\times2$</u>. Let\n\n$$X=\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}$$\n\nThen\n\n$$\\begin{aligned}&\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}\\begin{bmatrix}1&0&2\\\\3&1&-1\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}a+3b&b&2a-b\\\\c+3d&d&2c-d\\end{bmatrix}\\end{aligned}$$\n\n<mark>Compare corresponding elements.</mark>\n\nRow 1: $b=1$ and $a+3b=5$, so $a=2$.<br>\nRow 2: $d=3$ and $c+3d=8$, so $c=-1$.\n\n**Check column 3:** $2a-b=3$ and $2c-d=-5$. Both hold.\n\n$$\\boxed{X=\\begin{bmatrix}2&1\\\\-1&3\\end{bmatrix}}$$\n\n:::tip Your answer must contain\n- the order of $X$ with a reason\n- the product in letters\n- the check with the third column\n:::\n\n**Marks are lost for:** placing $X$ on the wrong side, or not checking the third column: with six equations and four unknowns it might fail."
+  },
+  {
+    "id": "maths-ch-03-q32",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "$A$ and $B$ are symmetric matrices of the same order. Prove that $AB$ is symmetric if and only if $AB=BA$.",
+    "topic": "Transpose proofs",
+    "hint": "Two directions. Both begin with $(AB)'=B'A'$.",
+    "scheme": [
+      {
+        "step": "$(AB)'=B'A'=BA$",
+        "marks": 1
+      },
+      {
+        "step": "$AB$ symmetric $\\Rightarrow AB=BA$",
+        "marks": 1
+      },
+      {
+        "step": "$AB=BA\\Rightarrow AB$ symmetric",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Given:** $A'=A$, $B'=B$. So, always,\n\n$$(AB)'=B'A'=BA\\qquad(1)$$\n\n**Only if.** Let $AB$ be <u>symmetric</u>. Then $(AB)'=AB$. By (1), $(AB)'=BA$. Hence\n\n$$AB=BA$$\n\n**If.** Let $AB=BA$. By (1), $(AB)'=BA=AB$. <mark>So $AB$ equals its own transpose</mark>, and it is symmetric.\n\nBoth directions are proved. Hence $AB$ is symmetric if and only if $AB=BA$.\n\n:::tip Your answer must contain\n- $(AB)'=B'A'=BA$ with the reason\n- the two directions, each with its own heading\n- a closing line\n:::\n\n**Marks are lost for:** proving only one direction."
+  },
+  {
+    "id": "maths-ch-03-q33",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $A=\\dfrac13\\begin{bmatrix}1&2&2\\\\2&1&-2\\\\x&2&y\\end{bmatrix}$ satisfies $AA'=I$, find $x$ and $y$.",
+    "topic": "Transpose",
+    "hint": "Row times row: in $AA'$, two different rows of $A$ must give 0.",
+    "scheme": [
+      {
+        "step": "$x+2y+4=0$ and $2x-2y+2=0$",
+        "marks": 1
+      },
+      {
+        "step": "Solving: $y=-1$, $x=-2$",
+        "marks": 1
+      },
+      {
+        "step": "Check $x^2+4+y^2=9$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nThe element in row $i$, column $j$ of $AA'$ is <u>row $i$ of $A$ times row $j$ of $A$</u>.\n\n$AA'=I$, so different rows must give 0.\n\nRows 1 and 3: $x+4+2y=0$<br>\nRows 2 and 3: $2x+2-2y=0$\n\nFrom the second, $x=y-1$. Put it in the first:\n\n$$y-1+4+2y=0\\ \\Rightarrow\\ y=-1$$\n\n$$\\boxed{x=-2,\\ y=-1}$$\n\n<mark>Check row 3 with itself:</mark> $\\dfrac19(4+4+1)=1$, as it should be.\n\n:::tip Your answer must contain\n- two equations from the zeros of $I$\n- both values\n- the check with row 3\n:::\n\n**Marks are lost for:** forgetting the check: the equation $x^2+4+y^2=9$ must hold too."
+  },
+  {
+    "id": "maths-ch-03-q34",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $A=\\begin{bmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{bmatrix}$, show that $A^3-3A^2+3A-2I=O$. Hence find $A^{-1}$.",
+    "topic": "Matrix polynomial and inverse",
+    "hint": "After the proof, write the equation as $A(A^2-3A+3I)=2I$.",
+    "scheme": [
+      {
+        "step": "$A^2=\\begin{bmatrix}1&2&1\\\\1&1&2\\\\2&1&1\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "$A^3=\\begin{bmatrix}2&3&3\\\\3&2&3\\\\3&3&2\\end{bmatrix}$",
+        "marks": 1
+      },
+      {
+        "step": "Substitution gives $O$",
+        "marks": 1
+      },
+      {
+        "step": "$A^{-1}=\\dfrac12(A^2-3A+3I)$",
+        "marks": 1
+      },
+      {
+        "step": "$A^{-1}=\\dfrac12\\begin{bmatrix}1&-1&1\\\\1&1&-1\\\\-1&1&1\\end{bmatrix}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\n**Step 1: $A^2$**\n\n$$A^2=A\\cdot A=\\begin{bmatrix}1&2&1\\\\1&1&2\\\\2&1&1\\end{bmatrix}$$\n\n**Step 2: $A^3$**\n\n$$\\begin{aligned}A^3&=A^2\\cdot A\\\\[4pt]&=\\begin{bmatrix}1&2&1\\\\1&1&2\\\\2&1&1\\end{bmatrix}\\begin{bmatrix}1&1&0\\\\0&1&1\\\\1&0&1\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}2&3&3\\\\3&2&3\\\\3&3&2\\end{bmatrix}\\end{aligned}$$\n\n**Step 3: put them in.** $A^3+3A$ and $3A^2+2I$ are\n\n$$\\begin{bmatrix}5&6&3\\\\3&5&6\\\\6&3&5\\end{bmatrix}\\ \\text{and}\\ \\begin{bmatrix}5&6&3\\\\3&5&6\\\\6&3&5\\end{bmatrix}$$\n\nThey are equal, so\n\n$$A^3-3A^2+3A-2I=O$$\n\n**Step 4: the inverse.** <u>Take $A$ out as a factor:</u>\n\n$$A(A^2-3A+3I)=2I$$\n\n<mark>So $A^{-1}=\\dfrac12(A^2-3A+3I)$:</mark>\n\n$$\\boxed{A^{-1}=\\dfrac12\\begin{bmatrix}1&-1&1\\\\1&1&-1\\\\-1&1&1\\end{bmatrix}}$$\n\n**Check:** row 1 of $A$ times column 1 of the answer: $\\dfrac12(1+1+0)=1$.\n\n:::tip Your answer must contain\n- $A^2$ and $A^3$ as matrices\n- the zero matrix reached, element by element\n- $A^{-1}=\\dfrac12(A^2-3A+3I)$\n- the final matrix with a check\n:::\n\n**Marks are lost for:** cubing the elements of $A$ instead of multiplying, and for writing 2 for $2I$."
+  },
+  {
+    "id": "maths-ch-03-q35",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**What is on the plate?** Asha and Bilal write down what they ate in a day, in units of 100 g. Rice, dal and spinach: Asha 4, 2, 1 and Bilal 3, 1, 2. Rounded food values for 100 g: rice 3 g protein and 1 mg iron, dal 8 g and 3 mg, spinach 3 g and 3 mg.<br>Let $D=\\begin{bmatrix}4&2&1\\\\3&1&2\\end{bmatrix}$ and $N=\\begin{bmatrix}3&1\\\\8&3\\\\3&3\\end{bmatrix}$.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Write the order of $DN$, and say what its rows and columns stand for.",
+        "marks": 1,
+        "model_answer": "$(2\\times3)(3\\times2)$ gives $2\\times2$; rows are the persons, columns are protein and iron",
+        "scheme": [
+          {
+            "step": "$(2\\times3)(3\\times2)$ gives $2\\times2$; rows are the persons, columns are protein and iron",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "What does the element in row 2, column 1 of $DN$ tell you? Find it.",
+        "marks": 1,
+        "model_answer": "Bilal's protein: $3(3)+1(8)+2(3)=23$ g",
+        "scheme": [
+          {
+            "step": "Bilal's protein: $3(3)+1(8)+2(3)=23$ g",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find the matrix $DN$.<br>**OR** Bilal wants 15 mg of iron from the same three foods by eating more spinach only. How many units of spinach must he eat?",
+        "marks": 2,
+        "model_answer": "Row 1: $12+16+3=31$ and $4+6+3=13$<br>\n$DN=\\begin{bmatrix}31&13\\\\23&12\\end{bmatrix}$<br>\n**OR:** with $s$ units, iron $=3(1)+1(3)+3s=15$ [1], so $s=3$ units, that is 300 g [1]",
+        "scheme": [
+          {
+            "step": "Row 1: $12+16+3=31$ and $4+6+3=13$",
+            "marks": 1
+          },
+          {
+            "step": "$DN=\\begin{bmatrix}31&13\\\\23&12\\end{bmatrix}$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Matrix word problems",
+    "hint": "(person × food) times (food × nutrient): food is the middle that is added over.",
+    "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** <u>$(2\\times3)(3\\times2)$ gives $2\\times2$.</u> Rows stand for Asha and Bilal; columns stand for protein and iron.\n\n**(ii)** It is the protein in Bilal's food for the day:\n\n$$3(3)+1(8)+2(3)=23$$\n\nSo **23 g**.\n\n**(iii)**\n\n$$\\begin{aligned}DN&=\\begin{bmatrix}4&2&1\\\\3&1&2\\end{bmatrix}\\begin{bmatrix}3&1\\\\8&3\\\\3&3\\end{bmatrix}\\\\[4pt]&=\\begin{bmatrix}12+16+3&4+6+3\\\\9+8+6&3+3+6\\end{bmatrix}\\end{aligned}$$\n\n$$\\boxed{DN=\\begin{bmatrix}31&13\\\\23&12\\end{bmatrix}}$$\n\n**OR (iii)** With $s$ units of spinach, the iron is\n\n$$3(1)+1(3)+s(3)=15$$\n\n<mark>$3s=9$, so $s=3$ units</mark>, which is **300 g**.\n\n:::tip Your answer must contain\n- the order, rows first\n- g for protein and mg for iron\n- at least one element worked out in full\n:::\n\n**Marks are lost for:** giving numbers with no units, or multiplying $ND$, which is persons mixed with foods."
+  },
+  {
+    "id": "maths-ch-03-q36",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Three clinics.** Vans carry medicines between clinics P, Q and R. There are 2 roads between P and Q, 1 road between Q and R and 1 road between P and R. The numbers of roads are written in the matrix $M=\\begin{bmatrix}0&2&1\\\\2&0&1\\\\1&1&0\\end{bmatrix}$, with rows and columns in the order P, Q, R.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Is $M$ symmetric? Give the reason from the roads.",
+        "marks": 1,
+        "model_answer": "Yes, $M'=M$: a road from P to Q is also a road from Q to P",
+        "scheme": [
+          {
+            "step": "Yes, $M'=M$: a road from P to Q is also a road from Q to P",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the element in row 1, column 3 of $M^2$. What does it count?",
+        "marks": 1,
+        "model_answer": "$0(1)+2(1)+1(0)=2$: the journeys of two roads from P to R (through Q)",
+        "scheme": [
+          {
+            "step": "$0(1)+2(1)+1(0)=2$: the journeys of two roads from P to R (through Q)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Find $M^2$.<br>**OR** Show that for any square matrix $M$, $MM'$ is symmetric. Why does this make $M^2$ symmetric here?",
+        "marks": 2,
+        "model_answer": "Diagonal elements $5,5,2$<br>\n$M^2=\\begin{bmatrix}5&1&2\\\\1&5&2\\\\2&2&2\\end{bmatrix}$<br>\n**OR:** $(MM')'=(M')'M'=MM'$ [1]; here $M'=M$, so $MM'=M^2$ is symmetric [1]",
+        "scheme": [
+          {
+            "step": "Diagonal elements $5,5,2$",
+            "marks": 1
+          },
+          {
+            "step": "$M^2=\\begin{bmatrix}5&1&2\\\\1&5&2\\\\2&2&2\\end{bmatrix}$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Symmetric matrices",
+    "hint": "In $M^2$ the sum runs over the clinic in the middle of the journey.",
+    "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** Yes. <u>A road from P to Q is also a road from Q to P</u>, so $a_{ij}=a_{ji}$ and $M'=M$.\n\n**(ii)** Row 1 times column 3:\n\n$$0(1)+2(1)+1(0)=2$$\n\nIt counts the journeys of two roads from P to R. Both go through Q, one by each P–Q road.\n\n**(iii)**\n\n$$M^2=\\begin{bmatrix}0&2&1\\\\2&0&1\\\\1&1&0\\end{bmatrix}\\begin{bmatrix}0&2&1\\\\2&0&1\\\\1&1&0\\end{bmatrix}$$\n\n$$\\boxed{M^2=\\begin{bmatrix}5&1&2\\\\1&5&2\\\\2&2&2\\end{bmatrix}}$$\n\n**OR (iii)** By the reversal law,\n\n$$(MM')'=(M')'M'=MM'$$\n\nso $MM'$ is symmetric. <mark>Here $M'=M$, so $MM'=M^2$</mark>, and $M^2$ is symmetric.\n\n:::tip Your answer must contain\n- the reason in words in part (i)\n- the row-by-column sum in part (ii)\n- all nine elements, or both steps of the OR\n:::\n\n**Marks are lost for:** squaring each element of $M$: $M^2$ is $M$ times $M$."
+  }
 ]

@@ -937,6 +937,30 @@
    ]
   },
   {
+   "id": "mathematical-induction",
+   "word": "mathematical induction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "math-uh-MAT-i-kul in-DUK-shun",
+   "short": "a proof for every natural number: first case, then each case gives the next",
+   "senses": [
+    {
+     "meaning": "A way to prove a statement for all natural numbers. Show it for n = 1; then show that if it holds for n = k, it holds for n = k + 1.",
+     "example": "By mathematical induction, turning n times through θ is one turn through nθ.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin inducere, 'to lead in': the first case leads to the second, the second to the third, and so on.",
+   "tip": "Checking many values of n is not induction. The step from k to k + 1 is the proof.",
+   "related": [
+    "natural-number",
+    "conjecture"
+   ]
+  },
+  {
    "id": "maternal-mortality-rate",
    "word": "maternal mortality rate (MMR)",
    "kind": "term",
