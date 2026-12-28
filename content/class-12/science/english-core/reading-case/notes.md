@@ -1,6 +1,6 @@
 # The case-based passage — reading words and numbers together
 
-Q2 of Section A gives you a **factual passage** of about **300–350 words** — a report, a survey summary, an extract from an article about research — usually with a **table, chart or graph**, and about **eight to ten items** for **10 marks**. Students who are comfortable with the unseen passage sometimes stumble here, because two skills are tested at once: reading **prose** and reading **data**. The method is the same two-pass approach as Q1, with one extra step: **read the visual before the questions**. Confirm the exact format against the 2026–27 sample paper on [cbseacademic.nic.in](https://cbseacademic.nic.in/).
+Q2 of Section A gives you a **factual passage** of about **300–350 words** — a report, a survey summary, an extract from an article about research — usually with a **table, chart or graph**, and about **eight to ten items** (eight in the 2026–27 sample paper: six of 1 mark, two of 2 marks) for **10 marks**. Students who are comfortable with the unseen passage sometimes stumble here, because two skills are tested at once: reading **prose** and reading **data**. The method is the same two-pass approach as Q1, with one extra step: **read the visual before the questions**. Confirm the exact format against the 2026–27 sample paper on [cbseacademic.nic.in](https://cbseacademic.nic.in/).
 
 ## What a case-based passage contains
 
@@ -72,6 +72,9 @@ prompt: How do you state a change between two percentages?
 - **Inference from data (1–2 marks):** what the data suggests (e.g. that a habit is more common among one group); the answer must be something the numbers *support*, not something you believe anyway.
 - **Vocabulary (1 mark):** a word from a named paragraph meaning X — same method as Q1.
 - **Evaluation / "best supports" MCQ (1 mark):** which statement the passage and data together justify; reject options the data contradicts or does not cover.
+- **Rate items (1 mark):** did one quantity grow faster, slower or at about the same rate as another? Divide last by first for each (120 to 900 is 7.5 times), then give the verdict **and** the figures: half a mark each.
+- **"To what extent" items (2 marks):** the judgement comes first (*largely*, *only partly*, *hardly*), then the reason from the passage: one mark each.
+- **"Which is NOT discussed" MCQ (1 mark):** find the paragraph for three options; the one with no paragraph is the answer.
 - **2-mark item:** two reasons the writer gives, or a conclusion and its supporting figure, in about 40 words.
 
 ```ng-mnemonic

@@ -3,7 +3,7 @@
 ## Format and marks
 
 :::formula Notice — parts in order
-Box · Issuing body (centred) · NOTICE (centred) · Date (left, in full) · TITLE (caps) · Body ~50 words · Name · Designation
+Box · Issuing body (centred) · NOTICE (centred) · Date (left, in full) · TITLE (caps) · Body ~50 words · Signature · Name · Designation
 :::
 
 :::formula Notice — marks split (4)

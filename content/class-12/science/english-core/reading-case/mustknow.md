@@ -27,6 +27,8 @@ Stars are estimates of how often each item type appears in Q2: ★★★ every y
 - **Line graph rule:** follow the point down to the x-axis for the year.
 - **Vocabulary rule:** same part of speech; substitute to check.
 - **2-mark item:** two points, about 40 words.
+- **"To what extent" item:** judgement first (largely, only partly, hardly), then the reason.
+- **Comparing two rates:** divide last by first for each quantity, then compare.
 - **Common conclusion items:** the writer's recommendation; the limitation the writer admits.
 
 ## Key formulas
