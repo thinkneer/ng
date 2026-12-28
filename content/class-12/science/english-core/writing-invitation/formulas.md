@@ -9,7 +9,7 @@ Sender's address · date · Dear …, · body ~50 words (occasion, date, time, v
 :::
 
 :::formula Formal reply — value points
-Thank the host · name occasion and date · accept ("will be happy to attend") or regret ("regret their inability to attend owing to …") · good wishes · third person · boxed
+Thank the host · name occasion and date · accept ("will be happy to attend") or regret ("regret their inability to attend owing to …") · good wishes · first-person formal letter (this year's sample scheme), or boxed in third person
 :::
 
 :::formula Informal reply — value points

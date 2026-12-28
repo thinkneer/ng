@@ -1,6 +1,6 @@
 # Invitations and replies — four formats, one set of rules
 
-In Section B you choose between a **notice and an invitation** for 4 marks. Invitations come in two shapes — the **formal card** and the **informal letter** — and the question may instead ask for a **reply** (accepting or regretting). Each has its own look, but the content checklist is the same every time: *who is inviting, whom, to what, when, where*, and for replies, *yes or no, and why*. This chapter gives you all four so you can take the question whatever form it comes in.
+In Section B the **notice** (4 marks) and the **invitation or reply** (4 marks) are two separate questions, and you answer both. Here you choose one of two tasks; in the 2026–27 sample paper they were a formal invitation and a formal reply. Invitations come in two shapes — the **formal card** and the **informal letter** — and the question may instead ask for a **reply** (accepting or regretting). Each has its own look, but the content checklist is the same every time: *who is inviting, whom, to what, when, where*, and for replies, *yes or no, and why*. This chapter gives you all four so you can take the question whatever form it comes in.
 
 ## Formal invitation: the printed card
 
@@ -97,6 +97,10 @@ row: Length | about 50 words | about 50 words (body)
 
 A reply mirrors the invitation. A **formal reply** is in the third person, in a box, with no salutation and no signature: *Mr and Mrs Sharma thank the Principal for the kind invitation to … and will be happy to attend* (acceptance), or *…regret their inability to attend owing to a prior engagement* (regret). An **informal reply** is a short letter in the first person, warm, giving the yes or the no with a brief reason and a good wish.
 
+:::tip Card or letter for a formal reply?
+CBSE's marking scheme for the 2026–27 sample paper describes the formal reply as a **formal letter in the first person** (*I accept the invitation with pleasure*). The third-person boxed reply is the older textbook shape. In your paper, write the letter: address, date, receiver, subject, *Sir/Madam,*, about 50 words, *Yours sincerely,* and your name. Never mix the two shapes.
+:::
+
 Key points for any reply:
 - Begin by **thanking** for the invitation and **naming the occasion** (the examiner checks that you have read the invitation).
 - Give a **clear yes or no**. For a regret, give a **brief, polite reason** (prior commitment, travel, exams) — never a long story.
@@ -124,7 +128,7 @@ meaning: Thank the host → name the occasion and date → accept or regret (wit
 prompt: What three things must every reply to an invitation contain?
 ```
 
-**In one breath:** a reply thanks, names the occasion, says yes or no (with a short reason for no), and ends with anticipation or good wishes — formal in third person, informal in first person.
+**In one breath:** a reply thanks, names the occasion, says yes or no (with a short reason for no), and ends with anticipation or good wishes — keep one shape and one person from start to end.
 
 ## How the 4 marks are given
 
