@@ -113,12 +113,15 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 - **Detailed NCERT pass, Ch 8 Microbes in Human Welfare, 29 Dec 2026.** 6 → 29 sections on one question: what does the microbe take, and what does it leave behind? Six places as a puzzle on the first page, filled in on the last. About 20 new or redrawn figures (gold = what is left behind), living graphs of curd setting and of a river's oxygen below a sewage pipe, 4 videos, `sheets.md` (measuring BOD, penicillin collected from the patient, how much river a litre of sewage needs, why a thread and not a thicker root), 52 questions (was 23), 15 cards, 7 dictionary entries, 4 timeline events, recipe 22 sections.
   - Corrections: the sewage and biogas figures were redrawn (labels crossed lines); q05 repeated q16 and was rewritten under its own id.
 
+- **Detailed NCERT pass, Ch 11 Organisms and Populations, 29 Dec 2026.** 8 → 31 sections on one question: does the number go up or down, and who made it change? Every interaction gets its sign from one test (take the partner away and count the other). Six meetings on a walk are the puzzle on the first page, signed on the last. About 24 new or redrawn figures (gold = who or what gains), a new living graph (what a rival does to your curve), India's census plotted, first `sheets.md` (N₀eʳᵗ derived, Darwin's elephants, marked fish in a lake, the safe catch at K/2), 23 → 57 questions, deck 12 → 15 (4 text cards became pictures), 3 new videos, 4 dictionary entries, 4 timeline events, recipe 29 sections. All 10 exercise questions answered or pointed to.
+  - Corrections: q12 repeated q04 and was rewritten under its own id; India's r updated to the SRS 2024 figures (0.012); barnacle, warbler, pyramid and growth-curve drawings recoloured or redrawn.
+
 ## What's next
 1. **Practicals**: done for the 2026–27 list (5 experiments, 11 spots, project/record/exam day). Teachers decide locally which experiment is major and the project topic list; add any school-specific experiment as a new `prac-` chapter.
 2. **More practice**: MCQ/A–R depth done (≥ 7 per chapter). Case questions now 16 (units VI–IX have 3 each, Unit X 4). Next: one more case in each of Units VI–VII, so papers can vary their case section.
 3. **Phone review pass**: content-check is clean; a human tap-through of *Label it yourself*, the decks and Recall on a real phone is still worth doing. Re-run `content-check.mjs biology` before every commit.
 4. Optional diagrams: (retrovirus done in the Ch 7 pass; foetus with placenta done in the Ch 2 NCERT pass) (anther T.S. and pollen-tube path done in the Ch 1 NCERT pass).
-6. **Detailed NCERT pass for Ch 11, 12, 13** (Ch 1–10 done; order: 11, 12, 13): same model, one chapter per NCERT PDF the admin uploads.
+6. **Detailed NCERT pass for Ch 12, 13** (Ch 1–11 done; order: 12, 13): same model, one chapter per NCERT PDF the admin uploads.
 5. Past papers 2023, 2024, 2025 are done; older years or other sets need their papers from the admin. The subject-page sections and the Solved view are a Site-chat job: request saved in the project as `site-request-past-and-mock-papers.md` (it also asks the builder to skip `ch-10/bio-pyq25-27`, which is off-syllabus). A fixed SQP-style paper once the 2026–27 SQP is checked.
 
 ## Exam mode (Site chat, 15 Nov 2026)

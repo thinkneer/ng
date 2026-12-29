@@ -276,9 +276,9 @@
     "type": "ar",
     "marks": 1,
     "stars": 2,
-    "label": "PYQ-style",
+    "label": "NCERT-based",
     "topic": "Logistic growth",
-    "stem": "**Assertion (A):** The logistic growth model is considered more realistic than the exponential model.<br>**Reason (R):** Resources for growth are finite for most animal populations.",
+    "stem": "**Assertion (A):** In the logistic model a population grows fastest when N is half of K.<br>**Reason (R):** Below K/2 there are fewer parents, and above K/2 there are fewer free resources.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
@@ -286,8 +286,8 @@
       "A is false, but R is true."
     ],
     "answer": "A",
-    "hint": "What limits real populations?",
-    "model_answer": "**(a).** Limited resources make growth level off at K, which the logistic model shows: R explains A."
+    "hint": "What slows growth at each end of the S-curve?",
+    "model_answer": "**(a).** Both are true. $rN(K-N)/K$ is a product of the number of parents and the share still free; it is greatest midway, so R explains A."
   },
   {
     "id": "bio-11-q13",
@@ -603,5 +603,882 @@
     "answer": "C",
     "hint": "Both lose.",
     "model_answer": "**(c) Competition, (−, −).** Both species lose: each reduces the other's access to space or food."
+  },
+  {
+    "id": "bio-11-q14",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Exponential growth",
+    "stem": "A population growing exponentially doubles in 5 years. Its intrinsic rate of increase r is about (ln 2 = 0.693):",
+    "options": [
+      "0.10 per year",
+      "0.14 per year",
+      "0.40 per year",
+      "3.47 per year"
+    ],
+    "answer": "B",
+    "hint": "Doubling: rt = 0.693.",
+    "model_answer": "**(b) 0.14 per year.** $r=0.693/5=0.139$. 3.47 comes from multiplying instead of dividing."
+  },
+  {
+    "id": "bio-11-q15",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Logistic growth",
+    "stem": "In the logistic model a population stops growing when:",
+    "options": [
+      "N = K/2",
+      "N = K",
+      "r = K",
+      "K = 0"
+    ],
+    "answer": "B",
+    "hint": "When is the bracket zero?",
+    "model_answer": "**(b) N = K.** Then $(K-N)/K=0$, so $dN/dt=0$. At K/2 growth is fastest, not zero."
+  },
+  {
+    "id": "bio-11-q16",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Population attributes",
+    "stem": "Which of these belongs to a population but not to an individual?",
+    "options": [
+      "age",
+      "sex",
+      "sex ratio",
+      "date of birth"
+    ],
+    "answer": "C",
+    "hint": "A ratio needs many.",
+    "model_answer": "**(c) Sex ratio.** One organism is male or female; only a group has a ratio."
+  },
+  {
+    "id": "bio-11-q17",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Population density",
+    "stem": "A field has 300 small weeds and one very large peepal tree. The most meaningful measure of the peepal’s population density is:",
+    "options": [
+      "number of plants",
+      "per cent cover or biomass",
+      "number of leaves per weed",
+      "birth rate"
+    ],
+    "answer": "B",
+    "hint": "What does its canopy do to the field?",
+    "model_answer": "**(b) Per cent cover or biomass.** By number the peepal is only 1, which hides its large role."
+  },
+  {
+    "id": "bio-11-q18",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Parasitism",
+    "stem": "Which pair of interactions has the same signs?",
+    "options": [
+      "mutualism and competition",
+      "commensalism and amensalism",
+      "predation and parasitism",
+      "parasitism and commensalism"
+    ],
+    "answer": "C",
+    "hint": "Who gains, who loses?",
+    "model_answer": "**(c) Predation and parasitism.** Both are (+, −): predator or parasite gains, prey or host is harmed."
+  },
+  {
+    "id": "bio-11-q19",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Competition",
+    "stem": "Food is plentiful, yet the presence of one species lowers the feeding efficiency of another. This is:",
+    "options": [
+      "resource partitioning",
+      "interference competition",
+      "competitive release",
+      "amensalism only"
+    ],
+    "answer": "B",
+    "hint": "Nothing is scarce, but someone is in the way.",
+    "model_answer": "**(b) Interference competition.** Resources need not be limiting for competition to occur."
+  },
+  {
+    "id": "bio-11-q20",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Parasitism",
+    "stem": "The two intermediate hosts of the human liver fluke are:",
+    "options": [
+      "a mosquito and a pig",
+      "a snail and a fish",
+      "a snail and a dog",
+      "a fish and a crow"
+    ],
+    "answer": "B",
+    "hint": "Both belong to a pond.",
+    "model_answer": "**(b) A snail and a fish.** The mosquito is the vector of the malarial parasite."
+  },
+  {
+    "id": "bio-11-q21",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Prey defences",
+    "stem": "The Monarch butterfly gets the chemical that makes it distasteful:",
+    "options": [
+      "by making it in its wings",
+      "from the nectar it drinks as an adult",
+      "from a poisonous weed eaten as a caterpillar",
+      "from bacteria in its gut"
+    ],
+    "answer": "C",
+    "hint": "Which stage eats leaves?",
+    "model_answer": "**(c)** It is acquired in the **caterpillar** stage from a poisonous weed and stays in the adult."
+  },
+  {
+    "id": "bio-11-q22",
+    "chapter": "ch-11",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Mutualism",
+    "stem": "A male bee visits an *Ophrys* flower because:",
+    "options": [
+      "the flower offers much nectar",
+      "one petal looks like the female of its species",
+      "it lays eggs in the flower",
+      "it feeds on the ovules"
+    ],
+    "answer": "B",
+    "hint": "Sexual deceit.",
+    "model_answer": "**(b)** One petal resembles the female bee in size, colour and markings; the bee pseudocopulates and is dusted with pollen."
+  },
+  {
+    "id": "bio-11-q23",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Commensalism",
+    "stem": "**Assertion (A):** An orchid on a mango branch is a parasite of the mango.<br>**Reason (R):** The orchid grows on the mango branch as an epiphyte.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "hint": "Does it take food from the tree?",
+    "model_answer": "**(d).** A is false: the orchid takes no food, and the mango is neither harmed nor benefited, so it is commensalism (+, 0). R is true."
+  },
+  {
+    "id": "bio-11-q24",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Parasitism",
+    "stem": "**Assertion (A):** The female mosquito is not considered a parasite of humans.<br>**Reason (R):** The malarial parasite needs the mosquito as a vector to reach other hosts.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "B",
+    "hint": "Is being a vector the reason?",
+    "model_answer": "**(b).** Both are true. But the mosquito is not a parasite because it lives freely and only visits for a blood meal to mature its eggs. That it carries *Plasmodium* is a separate fact."
+  },
+  {
+    "id": "bio-11-q25",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Exponential growth",
+    "stem": "**Assertion (A):** Exponential growth gives a J-shaped curve.<br>**Reason (R):** During exponential growth the value of r rises steadily with time.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "What is constant in dN/dt = rN?",
+    "model_answer": "**(c).** A is true. R is false: r stays **constant**; dN/dt rises because N rises."
+  },
+  {
+    "id": "bio-11-q26",
+    "chapter": "ch-11",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Competitive release",
+    "stem": "**Assertion (A):** When *Balanus* was removed, *Chthamalus* spread down the shore.<br>**Reason (R):** *Chthamalus* had been kept out of the lower zone by a competitively superior species.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "Connell’s experiment.",
+    "model_answer": "**(a).** This is competitive release: the range was limited by the superior competitor, so it expanded once that competitor had gone."
+  },
+  {
+    "id": "bio-11-q27",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Exponential growth",
+    "stem": "A population of 200 rabbits grows exponentially with $r=0.0231$ per month. (ln 2 = 0.693)<br>(a) Find its doubling time.<br>(b) How many rabbits will there be after 60 months?",
+    "hint": "First the doubling time, then count doublings.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** $N_0=200$; $r=0.0231$ per month<br>**To find:** (a) doubling time; (b) $N$ after 60 months\n\n**Solution:**\n\n(a) For doubling $e^{rt}=2$, so\n\n$$t=\\frac{0.693}{0.0231}=30\\ \\text{months}$$\n\n(b) 60 months = <u>2 doublings</u>\n\n$$\\boxed{N=200\\times2^2=800\\ \\text{rabbits}}$$\n\n:::tip Your answer must contain\n- $rt=0.693$\n- <mark>30 months</mark>, <mark>800 rabbits</mark>\n:::\n\n**Marks are lost for:** adding 200 for each doubling (600); no unit.",
+    "scheme": [
+      {
+        "step": "Doubling time 30 months",
+        "marks": 1
+      },
+      {
+        "step": "Two doublings: 800 rabbits",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q28",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Levels of organisation",
+    "stem": "Define population and community. Give one example of each from a pond.",
+    "hint": "One species, or all of them?",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Population:** a group of individuals of <mark>one species</mark> living in a <u>well-defined area</u>, sharing or competing for similar resources and potentially interbreeding. Example: all the lotus plants of a pond.\n\n**Community:** populations of <mark>different species</mark> living in the same area and <u>interacting</u> with one another. Example: the lotus, algae, insects, fish and frogs of that pond.\n\n:::tip Your answer must contain\n- one species, defined area\n- many species, interacting\n- both examples\n:::\n\n**Marks are lost for:** calling \"all the fish in the pond\" a population when they are of several species.",
+    "scheme": [
+      {
+        "step": "Population with example",
+        "marks": 1
+      },
+      {
+        "step": "Community with example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q29",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Biological control",
+    "stem": "What ecological principle lies behind the biological control of insect pests? Illustrate with one example.",
+    "hint": "What do predators do to prey numbers?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Principle:** <u>predation</u>. A predator <mark>regulates the population of its prey</mark>, so a natural enemy of the pest can keep its number low without chemicals.\n\n**Example:** prickly pear cactus spread over millions of hectares of Australia because it had <u>no natural predator</u> there. It was controlled by introducing a <mark>cactus-feeding moth</mark> from its natural habitat.\n\n:::tip Your answer must contain\n- predator regulates prey\n- one example with both species\n:::\n\n**Marks are lost for:** writing only \"use of organisms to kill pests\" without the principle.",
+    "scheme": [
+      {
+        "step": "Predators regulate prey populations",
+        "marks": 1
+      },
+      {
+        "step": "Example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q30",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Brood parasitism",
+    "stem": "A koel lays its eggs in a crow’s nest.<br>(a) Name this interaction and give the signs.<br>(b) Why have koel eggs come to look like crow eggs?",
+    "hint": "What does the crow do with an egg that looks wrong?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** <mark>Brood parasitism</mark>: koel (+), crow (−), because the crow spends its effort on another bird’s egg.\n\n**(b)** A crow that detects a foreign egg <u>ejects it</u>. Koels whose eggs <u>resembled the host’s in size and colour</u> lost fewer, so <mark>natural selection</mark> favoured matching eggs over generations.\n\n:::tip Your answer must contain\n- name and signs\n- ejection of odd eggs\n- selection for resemblance\n:::\n\n**Marks are lost for:** saying the koel \"decides\" to copy the eggs.",
+    "scheme": [
+      {
+        "step": "Brood parasitism, (+, −)",
+        "marks": 1
+      },
+      {
+        "step": "Matching eggs escape ejection; selected",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q31",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Interactions",
+    "stem": "Distinguish between commensalism and amensalism with one example each.",
+    "hint": "One zero in both. What is the other sign?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n| Commensalism (+, 0) | Amensalism (−, 0) |\n|---|---|\n| one species <mark>benefits</mark>, the other is unaffected | one species is <mark>harmed</mark>, the other is unaffected |\n| <u>orchid</u> on a mango branch | bacteria near a <u>mould</u> that releases an antibiotic |\n\n:::tip Your answer must contain\n- both pairs of signs\n- an example of each\n:::\n\n**Marks are lost for:** writing (−, −) for amensalism.",
+    "scheme": [
+      {
+        "step": "Commensalism with sign and example",
+        "marks": 1
+      },
+      {
+        "step": "Amensalism with sign and example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q32",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Life history",
+    "stem": "Pacific salmon and sparrows follow different ways of breeding. State the difference, and say why neither is \"better\".",
+    "hint": "How often, how many, how large?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nPacific salmon breed <mark>only once</mark> in a lifetime; sparrows breed <mark>many times</mark>, with a small number of large-sized young each time.\n\nLife history traits evolve under the <u>limits set by the abiotic and biotic components of the habitat</u>. Each pattern gives the highest <mark>reproductive fitness</mark> in its own habitat.\n\n:::tip Your answer must contain\n- once vs many times\n- fitness in its own habitat\n:::\n\n**Marks are lost for:** calling one species more advanced.",
+    "scheme": [
+      {
+        "step": "Once in a lifetime vs many times",
+        "marks": 1
+      },
+      {
+        "step": "Highest fitness under local constraints",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q33",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Logistic growth",
+    "stem": "A deer population in a reserve grows logistically with $r=0.4$ per year and $K=1000$. Find the growth rate when N is (a) 100, (b) 500, (c) 900. What do the three answers show?",
+    "hint": "Put each N into rN(K − N)/K.",
+    "model_answer": "*How much to write: 7 lines · 6 minutes*\n\n**Given:** $r=0.4$ per year; $K=1000$<br>**To find:** $dN/dt$ at $N=100,\\ 500,\\ 900$\n\n**Formula:**\n\n$$\\frac{dN}{dt}=rN\\left(\\frac{K-N}{K}\\right)$$\n\n**Solution:**\n\n(a) $0.4\\times100\\times0.9=$ <mark>36 deer per year</mark>\n\n(b) $0.4\\times500\\times0.5=$ <mark>100 deer per year</mark>\n\n(c) $0.4\\times900\\times0.1=$ <mark>36 deer per year</mark>\n\n**Meaning:** growth is slow when there are <u>few parents</u> and again when there is <u>little room</u>. It is fastest at <u>half the carrying capacity</u>, so the curve is S-shaped.\n\n:::tip Your answer must contain\n- the logistic equation\n- 36, 100, 36 with unit\n- fastest at K/2\n:::\n\n**Marks are lost for:** forgetting the bracket (which gives 40, 200, 360).",
+    "scheme": [
+      {
+        "step": "Formula and (a) 36",
+        "marks": 1
+      },
+      {
+        "step": "(b) 100 and (c) 36",
+        "marks": 1
+      },
+      {
+        "step": "Fastest at K/2; few parents, little room",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q34",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Plant defences",
+    "stem": "Plants cannot run away from herbivores. Describe their morphological and chemical defences, with examples. Name two such chemicals that people use.",
+    "hint": "One you can see, one you cannot.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n1. **Morphological:** <mark>thorns</mark> are the commonest, as in <u>*Acacia*</u> and <u>cactus</u>.\n2. **Chemical:** many plants make and store chemicals that make a herbivore <u>sick, inhibit its feeding or digestion, disrupt its reproduction or kill it</u>. *Calotropis* produces highly poisonous <mark>cardiac glycosides</mark>, so cattle and goats do not browse it.\n3. **Chemicals we use:** <u>nicotine, caffeine, quinine, strychnine, opium</u> (any two). They evolved as defences against grazers and browsers.\n\n:::tip Your answer must contain\n- thorns with an example\n- *Calotropis* and <mark>cardiac glycosides</mark>\n- two named chemicals\n:::\n\n**Marks are lost for:** giving camouflage or the Monarch, which are animal defences.",
+    "scheme": [
+      {
+        "step": "Thorns with example",
+        "marks": 1
+      },
+      {
+        "step": "Chemical defence: Calotropis, cardiac glycosides",
+        "marks": 1
+      },
+      {
+        "step": "Two chemicals used by people",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q35",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Predation",
+    "stem": "An ecologist removed every starfish from a fenced area of a rocky shore. A year later many invertebrate species had disappeared from it.<br>(a) Name the starfish and the interaction that caused the loss.<br>(b) Explain the result.<br>(c) What does it show about predators?",
+    "hint": "The starfish did not protect the others by fighting. It ate somebody.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** ***Pisaster***; the loss was caused by <mark>interspecific competition</mark> among the prey.\n\n**(b)** The starfish had kept the strongest competitors few. Without it they multiplied and took the <u>space on the rock</u>, and <u>more than 10 species</u> of invertebrates became extinct in that area within a year.\n\n**(c)** Predators <mark>maintain species diversity</mark> in a community by <u>reducing the intensity of competition</u> among prey species.\n\n:::tip Your answer must contain\n- *Pisaster*\n- interspecific competition\n- predators maintain diversity\n:::\n\n**Marks are lost for:** saying the species died because the starfish ate them.",
+    "scheme": [
+      {
+        "step": "Pisaster; interspecific competition",
+        "marks": 1
+      },
+      {
+        "step": "Explanation: strongest prey takes the space",
+        "marks": 1
+      },
+      {
+        "step": "Predators maintain diversity",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q36",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Competition",
+    "stem": "(a) What did Connell’s experiment on barnacles show?<br>(b) What did MacArthur’s warblers show?<br>(c) Why does the second not contradict the first?",
+    "hint": "One gives way, five share.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** When the larger *Balanus* was removed, the smaller *Chthamalus* spread into its zone. A superior competitor had restricted its range: <mark>competitive release</mark>.\n\n**(b)** Five closely related warblers lived on the same tree because of <u>behavioural differences in foraging</u>: <mark>resource partitioning</mark>.\n\n**(c)** Gause’s exclusion needs species that use <u>the same limiting resource in the same way</u>. The barnacles need the same space on the rock; the warblers feed in different parts of the tree, so competition is avoided.\n\n:::tip Your answer must contain\n- <mark>competitive release</mark>\n- <mark>resource partitioning</mark>\n- same resource vs divided resource\n:::\n\n**Marks are lost for:** swapping the two scientists.",
+    "scheme": [
+      {
+        "step": "Connell: competitive release",
+        "marks": 1
+      },
+      {
+        "step": "MacArthur: resource partitioning",
+        "marks": 1
+      },
+      {
+        "step": "Reconciled: same vs divided resource",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q37",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Population attributes",
+    "stem": "Explain any three characteristics that a population has but an individual does not.",
+    "hint": "Rates, ratios and distributions.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n1. **<mark>Birth rate and death rate</mark>:** the number of births or deaths <u>per member (per capita)</u> in a given time. If 6 of 60 fish die in a month, the death rate is 6/60 = 0.1 per fish per month. An individual only is born and dies.\n2. **<mark>Sex ratio</mark>:** the proportion of males and females, e.g. 55% females and 45% males. An individual is one or the other.\n3. **<mark>Age distribution</mark>:** the per cent of individuals in each age group, drawn as an <u>age pyramid</u>, which shows whether the population is growing, stable or declining.\n\n(Population density, N, is also accepted.)\n\n:::tip Your answer must contain\n- three attributes named\n- each explained, one with numbers\n- the contrast with an individual\n:::\n\n**Marks are lost for:** listing names without explanation.",
+    "scheme": [
+      {
+        "step": "Birth/death rate, per capita",
+        "marks": 1
+      },
+      {
+        "step": "Sex ratio",
+        "marks": 1
+      },
+      {
+        "step": "Age distribution / pyramid",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q38",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Interactions",
+    "stem": "An orchid and *Cuscuta* both grow on other plants. How do they differ in (a) what they take, (b) the effect on the host, (c) the name and signs of the interaction?",
+    "hint": "One uses a shelf, the other a straw.",
+    "model_answer": "*How much to write: a small table and a sketch · 5 minutes*\n\n| | Orchid on mango | *Cuscuta* on a hedge |\n|---|---|---|\n| Takes | only a <u>place</u> | <u>food</u> from the host |\n| Host | neither harmed nor benefited | <u>harmed</u> |\n| Name | <mark>commensalism</mark> (+, 0) | <mark>parasitism</mark> (+, −) |\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 140\" role=\"img\" aria-label=\"An orchid whose roots lie on the bark, and Cuscuta whose sucker enters the food pipes of its host\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"8\" y=\"64\" width=\"154\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"/><path d=\"M8,72H162\" stroke-width=\"0.9\"/><path d=\"M20,88H150M20,96H150\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M84,62Q80,48 60,40Q70,56 84,62ZM86,62Q92,42 112,36Q106,54 86,62ZM85,62Q82,40 90,26Q94,46 85,62Z\" fill=\"#E0B400\" fill-opacity=\"0.75\"/><path d=\"M85,63Q60,59 44,63T20,62M85,63Q110,59 124,63T152,61\" stroke=\"#E0B400\" stroke-width=\"4\"/><rect x=\"198\" y=\"64\" width=\"154\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"/><path d=\"M198,72H352\" stroke-width=\"0.9\"/><path d=\"M210,88H340M210,96H340\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M200,54Q240,48 272,54T350,48\" stroke=\"#E0B400\" stroke-width=\"7\"/><path d=\"M262,56Q264,78 272,93Q280,78 284,56Z\" fill=\"#E0B400\" stroke-width=\"1\"/><path d=\"M300,92L282,92M287.3,94.9L282,92L287.3,89.1\" stroke-width=\"1.3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"85\" y=\"120\" text-anchor=\"middle\">orchid: sits on the bark</text><text x=\"275\" y=\"120\" text-anchor=\"middle\"><tspan font-style=\"italic\">Cuscuta</tspan>: drinks from inside</text><text x=\"85\" y=\"134\" text-anchor=\"middle\" font-weight=\"bold\">+ / 0</text><text x=\"275\" y=\"134\" text-anchor=\"middle\" font-weight=\"bold\">+ / −</text></g>\n</svg>\n<figcaption>The orchid rests on the bark; Cuscuta reaches the food pipes.</figcaption>\n</figure>\n\n*Cuscuta* has <u>lost its chlorophyll and leaves</u>, so it cannot live without its host.\n\n:::tip Your answer must contain\n- place vs food\n- both names with signs\n- loss of chlorophyll and leaves\n:::\n\n**Marks are lost for:** calling the orchid a parasite because it grows on another plant.",
+    "scheme": [
+      {
+        "step": "What each takes",
+        "marks": 1
+      },
+      {
+        "step": "Effect on the host",
+        "marks": 1
+      },
+      {
+        "step": "Names with signs",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q39",
+    "chapter": "ch-11",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Gause’s principle",
+    "stem": "*A student grew two species of flour beetle in jars with the same small amount of flour. Alone, species P settled at about 300 beetles and species Q at about 200. In a shared jar both rose at first; after some months only P was left. In a second shared jar she added short glass tubes in which only the smaller Q could hide and feed. There both species survived.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "What do the numbers 300 and 200 represent?",
+        "model_answer": "The carrying capacity (K) of the jar for each species.",
+        "scheme": [
+          {
+            "step": "Carrying capacity for each species",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Name and state the principle shown by the first shared jar.",
+        "model_answer": "Gause’s competitive exclusion principle: two closely related species competing for the same limited resource cannot coexist indefinitely; the inferior one is eliminated.",
+        "scheme": [
+          {
+            "step": "Gause’s competitive exclusion, stated",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Why did both survive in the second jar? Name the mechanism and give an example from nature.",
+        "model_answer": "The tubes gave Q a feeding place that P could not use, so they no longer used all of the resource in the same way: resource partitioning. Example: five species of warblers on one tree (MacArthur).",
+        "scheme": [
+          {
+            "step": "Resource divided: resource partitioning",
+            "marks": 1
+          },
+          {
+            "step": "MacArthur’s warblers",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Where does each curve level off? What did the tubes change?",
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** The <mark>carrying capacity (K)</mark> of the jar for each species.\n\n**(B)** <mark>Gause’s competitive exclusion principle</mark>: two <u>closely related</u> species competing for the <u>same limiting resource</u> cannot coexist indefinitely; the competitively inferior one is eventually eliminated.\n\n**(C)** In the tubes Q could feed where P could not reach, so the two no longer used the flour in the same way: <mark>resource partitioning</mark>. In nature, <u>MacArthur’s five warblers</u> feed in different parts of the same tree.\n\n:::tip Your answer must contain\n- K\n- principle with \"same limiting resource\"\n- partitioning + warblers\n:::\n\n**Marks are lost for:** calling the second jar competitive release; nothing was removed."
+  },
+  {
+    "id": "bio-11-q40",
+    "chapter": "ch-11",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Mutualism",
+    "stem": "*A gardener took a fig species to a distant island. The trees grew well for years and made figs, but no fig ever held a good seed. Then a scientist brought the small wasp that lives with this fig in its homeland. The next season the figs were full of seeds, though some seeds had been eaten.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Why did the figs have no seeds before the wasp came?",
+        "model_answer": "The flowers were not pollinated; this fig can be pollinated only by its partner wasp.",
+        "scheme": [
+          {
+            "step": "No pollination without its partner wasp",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Name the interaction and give its signs.",
+        "model_answer": "Mutualism (+, +).",
+        "scheme": [
+          {
+            "step": "Mutualism, (+, +)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Some seeds were eaten. By whom, and why is this not parasitism?",
+        "model_answer": "By the wasp larvae. The fig gives some developing seeds as a reward for pollination; it still gains many seeds it could not have made otherwise, so both benefit.",
+        "scheme": [
+          {
+            "step": "Wasp larvae",
+            "marks": 1
+          },
+          {
+            "step": "Fee for pollination; fig still gains",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Who carries the pollen, and what is the fee?",
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** The flowers were <u>not pollinated</u>. The relation is <mark>one-to-one</mark>: this fig species can be pollinated only by its <u>partner wasp</u>.\n\n**(B)** <mark>Mutualism (+, +)</mark>.\n\n**(C)** By the <mark>larvae of the wasp</mark>. The female lays eggs in the fig, and the developing seeds nourish her larvae. This is the <u>fee for pollination</u>: the fig loses a few seeds and gains all the rest, so both species benefit.\n\n:::tip Your answer must contain\n- one-to-one, partner wasp\n- mutualism (+, +)\n- larvae; fee for pollination\n:::\n\n**Marks are lost for:** writing that the wasp drinks nectar in return."
+  },
+  {
+    "id": "bio-11-q41",
+    "chapter": "ch-11",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Logistic growth",
+    "stem": "*A lake was stocked with a few fish. Every year the number caught in one standard trap was recorded: 2, 4, 8, 15, 24, 31, 35, 36, 36.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "The trap does not count the fish of the lake. What kind of density does it give?",
+        "model_answer": "Relative density, which is good enough to follow the change.",
+        "scheme": [
+          {
+            "step": "Relative density",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Which part of the record is nearly exponential? Give the reason from the numbers.",
+        "model_answer": "The first three years: 2, 4, 8, doubling every year.",
+        "scheme": [
+          {
+            "step": "First years; doubling each year",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Name the full pattern and the value it approaches. Between which two readings was growth fastest?",
+        "model_answer": "Verhulst–Pearl logistic growth, approaching the carrying capacity, about 36 per trap. Fastest between 15 and 24 (a rise of 9), near half of K.",
+        "scheme": [
+          {
+            "step": "Logistic; carrying capacity about 36 per trap",
+            "marks": 1
+          },
+          {
+            "step": "Fastest from 15 to 24, near K/2",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Find the yearly differences.",
+    "model_answer": "*How much to write: 1 line each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** <mark>Relative density</mark>.\n\n**(B)** The first three readings, 2, 4, 8: the number <u>doubles every year</u>, as in exponential growth.\n\n**(C)** Yearly rises: 2, 4, 7, <u>9</u>, 7, 4, 1, 0. The pattern is <mark>logistic (sigmoid)</mark>, and it approaches the <mark>carrying capacity</mark>, about 36 fish per trap. Growth was fastest between 15 and 24, close to <u>half of K (18)</u>.\n\n:::tip Your answer must contain\n- relative density\n- doubling\n- K about 36; fastest near K/2\n:::\n\n**Marks are lost for:** giving K as the number of fish in the lake."
+  },
+  {
+    "id": "bio-11-q42",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Logistic growth",
+    "stem": "Describe the logistic growth of a population with a labelled diagram and its equation. Why is this model considered more realistic than the exponential one?",
+    "hint": "Four phases, one ceiling, one bracket.",
+    "model_answer": "*How much to write: about two-thirds of a page with a graph · 9 minutes*\n\n**Idea:** every habitat has enough resources for a <mark>maximum possible number</mark> of a species, its <mark>carrying capacity (K)</mark>. As the number rises, individuals compete for limited resources and growth slows.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Exponential J-shaped and logistic S-shaped growth curves with carrying capacity K\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,14V172H344\"/><path d=\"M44,52H344\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><path d=\"M44,169L50,168.4L56,167.7L62,166.8L68,165.8L74,164.5L80,163L86,161.2L92,159L98,156.4L104,153.3L110,149.5L116,145L122,139.6L128,133.1L134,125.3L140,115.9L146,104.7L152,91.1L158,74.9L164,55.4L172,23.2\" stroke-width=\"2.2\"/><path d=\"M44,169L50,168.4L56,167.7L62,166.9L68,165.9L74,164.8L80,163.4L86,161.9L92,160L98,157.9L104,155.5L110,152.7L116,149.5L122,146L128,142.1L134,137.8L140,133.1L146,128.2L152,123L158,117.6L164,112.1L170,106.6L176,101.2L182,96L188,91.1L194,86.4L200,82.1L206,78.2L212,74.6L218,71.4L224,68.6L230,66.2L236,64.1L242,62.2L248,60.6L254,59.3L260,58.1L266,57.1L272,56.3L278,55.6L284,55L290,54.5L296,54.1L302,53.8L308,53.5L314,53.2L320,53L326,52.9L332,52.7\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"164\" cy=\"112\" r=\"4.5\" fill=\"#E0B400\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"34\" y=\"56\" text-anchor=\"middle\">K</text><text x=\"180\" y=\"26\">exponential (J)</text><text x=\"240\" y=\"72\">logistic (S)</text><text x=\"52\" y=\"150\">lag</text><text x=\"166\" y=\"142\">acceleration</text><text x=\"206\" y=\"100\">deceleration</text><text x=\"306\" y=\"44\" text-anchor=\"middle\">asymptote</text><text x=\"194\" y=\"190\" text-anchor=\"middle\">time (t)</text><text x=\"22\" y=\"112\" text-anchor=\"middle\" transform=\"rotate(-90 22 112)\">population (N)</text></g>\n</svg>\n<figcaption>Curve S is logistic. Curve J is shown for comparison.</figcaption>\n</figure>\n\n**Phases:** (1) <u>lag</u>: few individuals, slow growth; (2) <u>acceleration</u>: many parents, enough resources; (3) <u>deceleration</u>: resources become limiting; (4) <u>asymptote</u>: N reaches K. The curve is <mark>sigmoid (S-shaped)</mark>.\n\n**Equation (Verhulst–Pearl logistic growth):**\n\n$$\\frac{dN}{dt}=rN\\left(\\frac{K-N}{K}\\right)$$\n\n$N$ = population density at time $t$; $r$ = intrinsic rate of natural increase; $K$ = carrying capacity. When $N=K$ the bracket is zero and growth stops.\n\n**More realistic because** resources for most animal populations are <u>finite and become limiting</u> sooner or later; unlimited growth cannot last.\n\n:::tip Your answer must contain\n- K defined\n- S-curve with axes, K and phases labelled\n- equation with symbols\n- finite resources\n:::\n\n**Marks are lost for:** unlabelled axes; a curve that crosses K; symbols not explained.",
+    "scheme": [
+      {
+        "step": "Carrying capacity and limited resources",
+        "marks": 1
+      },
+      {
+        "step": "Labelled S-curve",
+        "marks": 1
+      },
+      {
+        "step": "Four phases",
+        "marks": 1
+      },
+      {
+        "step": "Equation with symbols",
+        "marks": 1
+      },
+      {
+        "step": "Why more realistic",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q43",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Competition",
+    "stem": "(a) Define competition in terms of r. [1]<br>(b) \"Competition occurs only between closely related species, and only when resources are limiting.\" Correct both parts of this statement with evidence. [2]<br>(c) State Gause’s principle and describe one way in which competitors avoid it. [2]",
+    "hint": "Flamingoes, interference, warblers.",
+    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)** Competition is a process in which the <mark>fitness of one species</mark>, measured by its intrinsic rate of increase <mark>r</mark>, is <u>significantly lower in the presence of another species</u>.\n\n**(b)**\n1. *Unrelated species compete too.* In some shallow South American lakes visiting <u>flamingoes</u> and resident <u>fishes</u> compete for <mark>zooplankton</mark>.\n2. *Resources need not be limiting.* In <mark>interference competition</mark> the presence of one species reduces the feeding efficiency of the other even though food and space are abundant.\n\n**(c)** **Gause’s <mark>competitive exclusion principle</mark>:** two closely related species competing for the <u>same resources</u> cannot coexist indefinitely, and the competitively inferior one is eventually eliminated. It may hold only when resources are limiting.\n\nCompetitors avoid it by <mark>resource partitioning</mark>: feeding at <u>different times</u> or in <u>different ways</u>. MacArthur’s five warblers fed in different parts of the same tree and coexisted.\n\n:::tip Your answer must contain\n- definition with <mark>r</mark>\n- flamingo and fish; interference\n- Gause stated; warblers\n:::\n\n**Marks are lost for:** defining competition only as \"a fight for food\".",
+    "scheme": [
+      {
+        "step": "Definition with r",
+        "marks": 1
+      },
+      {
+        "step": "Unrelated species: flamingo and fish",
+        "marks": 1
+      },
+      {
+        "step": "Interference competition",
+        "marks": 1
+      },
+      {
+        "step": "Gause’s principle",
+        "marks": 1
+      },
+      {
+        "step": "Resource partitioning with example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q44",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Parasitism",
+    "stem": "(a) List four adaptations of parasites. [2]<br>(b) Distinguish ectoparasites from endoparasites, with one example each. [1]<br>(c) Trace the hosts of the human liver fluke and suggest one way to break its cycle. [2]",
+    "hint": "Lost organs, gained organs; person, snail, fish.",
+    "model_answer": "*How much to write: about two-thirds of a page with a cycle · 9 minutes*\n\n**(a)** Loss of <u>unnecessary sense organs</u>; <u>adhesive organs or suckers</u> to cling to the host; loss of the <u>digestive system</u>; <mark>high reproductive capacity</mark>.\n\n**(b)** <mark>Ectoparasites</mark> feed on the external surface of the host (lice on humans, ticks on dogs). <mark>Endoparasites</mark> live inside the host body (liver fluke in the liver, *Plasmodium* in red blood cells).\n\n**(c)** The fluke is a <u>trematode</u> that needs <mark>two intermediate hosts, a snail and a fish</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 172\" role=\"img\" aria-label=\"The liver fluke passes from a person to a snail to a fish and back to a person\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<g transform=\"translate(180 46) scale(1.05 1.05)\"><circle cx=\"0\" cy=\"-26\" r=\"7\" class=\"uf\" fill-opacity=\"0.18\"/><path d=\"M-10,14V-8Q-10,-17 0,-17T10,-8V14M-5,14V34M5,14V34M-10,-6L-16,10M10,-6L16,10M-10,14H10\"/><path d=\"M-6,-4Q2,-10 8,-3Q4,3 -6,-4Z\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke-width=\"1\"/></g><g transform=\"translate(183 43) rotate(-10) scale(0.75 0.75)\"><path d=\"M-8,0Q0,-6 9,0Q0,6 -8,0Z\" fill=\"#E0B400\" stroke-width=\"1\"/></g><g transform=\"translate(288 122) scale(1.05 1.05)\"><path d=\"M-26,14H16Q26,12 24,2Q22,-4 18,0Q16,6 8,6\" class=\"uf\" fill-opacity=\"0.18\"/><circle cx=\"-4\" cy=\"0\" r=\"13\" class=\"uf\" fill-opacity=\"0.35\"/><path d=\"M-4,0q4,-5 6,0q0,8 -8,6q-8,-4 -4,-12q8,-8 15,0\" stroke-width=\"1.2\"/><path d=\"M22,-1l2,-8M19,-1l-2,-7\" stroke-width=\"1.2\"/></g><g transform=\"translate(280 118) rotate(30) scale(0.7 0.7)\"><path d=\"M-8,0Q0,-6 9,0Q0,6 -8,0Z\" fill=\"#E0B400\" stroke-width=\"1\"/></g><g transform=\"translate(74 122) scale(2.1 2.1)\"><path d=\"M-12,0Q0,-9 12,0Q0,9 -12,0ZM-12,0l-7,-5v10Z\" class=\"uf\" fill-opacity=\"0.18\" stroke-width=\"1.2\"/><circle cx=\"7\" cy=\"-1\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(72 122) scale(0.75 0.75)\"><path d=\"M-8,0Q0,-6 9,0Q0,6 -8,0Z\" fill=\"#E0B400\" stroke-width=\"1\"/></g><path d=\"M206,56L262,92M259.1,86.7L262,92L256,91.6\"/><path d=\"M248,134L116,134M121.3,136.9L116,134L121.3,131.1\"/><path d=\"M98,96L154,58M148,58.6L154,58L151.3,63.3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"240\" y=\"62\">eggs reach water</text><text x=\"182\" y=\"150\" text-anchor=\"middle\">leaves the snail, enters the fish</text><text x=\"120\" y=\"62\" text-anchor=\"end\">fish eaten</text><text x=\"120\" y=\"75\" text-anchor=\"end\">half-cooked</text><text x=\"294\" y=\"160\" text-anchor=\"middle\">snail</text><text x=\"70\" y=\"160\" text-anchor=\"middle\">fish</text></g>\n</svg>\n<figcaption>Three homes of the liver fluke.</figcaption>\n</figure>\n\nThe cycle breaks if freshwater fish is <u>cooked well</u>, or if toilets keep the eggs out of ponds.\n\n:::tip Your answer must contain\n- four adaptations\n- ecto and endo with examples\n- snail, then fish\n- one break in the cycle\n:::\n\n**Marks are lost for:** calling the mosquito a host of the fluke; leaving out the snail.",
+    "scheme": [
+      {
+        "step": "Four adaptations (½ each)",
+        "marks": 2
+      },
+      {
+        "step": "Ecto and endo with examples",
+        "marks": 1
+      },
+      {
+        "step": "Snail and fish as intermediate hosts",
+        "marks": 1
+      },
+      {
+        "step": "One way to break the cycle",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q45",
+    "chapter": "ch-11",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Mutualism",
+    "stem": "Plants need animals for pollination, and animals must be paid.<br>(a) What \"fees\" do plants offer? Who are the cheaters? [2]<br>(b) Describe the fig and wasp as a case of co-evolution. [2]<br>(c) How does *Ophrys* get pollinated without paying? [1]",
+    "hint": "Fee, partner, trick.",
+    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)** Fees: <mark>pollen and nectar</mark> for pollinators, <mark>juicy, nutritious fruits</mark> for seed dispersers. **Cheaters** are animals that <u>steal nectar without helping in pollination</u>.\n\n**(b)** In many species there is a <mark>one-to-one relationship</mark>: a given fig can be pollinated only by its <u>partner wasp</u>. The female wasp uses the fig as an <u>egg-laying site</u> and pollinates the flowers while searching for a place. In return the fig gives <u>some developing seeds</u> as food for her larvae. Each has evolved to suit the other, and neither can breed alone.\n\n**(c)** One petal of ***Ophrys*** resembles the <u>female bee</u> in size, colour and markings. The male <mark>pseudocopulates</mark> with it and carries its pollen to the next flower: <mark>sexual deceit</mark>.\n\n:::tip Your answer must contain\n- nectar, pollen, fruit; cheaters\n- one-to-one, egg site, seeds for larvae\n- <mark>sexual deceit</mark>\n:::\n\n**Marks are lost for:** saying *Ophrys* gives nectar; forgetting what the wasp gains.",
+    "scheme": [
+      {
+        "step": "Fees named",
+        "marks": 1
+      },
+      {
+        "step": "Cheaters explained",
+        "marks": 1
+      },
+      {
+        "step": "One-to-one; wasp pollinates",
+        "marks": 1
+      },
+      {
+        "step": "Egg site and seeds for larvae",
+        "marks": 1
+      },
+      {
+        "step": "Ophrys: sexual deceit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q46",
+    "chapter": "ch-11",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Interactions",
+    "stem": "Give the signs and one example each of mutualism, competition, predation, parasitism and commensalism. State Gause’s competitive exclusion principle.",
+    "hint": "Five rows of a table, then one sentence.",
+    "model_answer": "*How much to write: a 5-row table + 2 lines · 6 minutes*\n\n| Name | Signs | Example |\n|---|---|---|\n| Mutualism | <mark>+ / +</mark> | fungus, alga (lichen) |\n| Competition | <mark>− / −</mark> | flamingo, fish |\n| Predation | <mark>+ / −</mark> | sparrow, seed |\n| Parasitism | <mark>+ / −</mark> | *Cuscuta*, hedge |\n| Commen­salism | <mark>+ / 0</mark> | orchid on mango |\n\n**Gause’s principle:** two <u>closely related</u> species competing for the <u>same resources</u> cannot coexist indefinitely; the <mark>competitively inferior one is eventually eliminated</mark>.\n\n:::tip Your answer must contain\n- five pairs of signs\n- both species named in each example\n- Gause: closely related, same resources\n:::\n\n**Marks are lost for:** giving only one species in an example; calling cattle egret mutualism.",
+    "scheme": [
+      {
+        "step": "Signs of all five",
+        "marks": 1
+      },
+      {
+        "step": "One example each",
+        "marks": 1
+      },
+      {
+        "step": "Gause’s principle",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-11-q47",
+    "chapter": "ch-11",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Per capita rates",
+    "stem": "(a) A pond with 20 lotus plants gains 8 new plants by reproduction in a year. Find the birth rate.<br>(b) In a laboratory population of 40 fruit flies, 4 die in a week. Find the death rate.",
+    "hint": "Divide by the number at the start.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Formula:** per capita rate = number of births (or deaths) ÷ <u>population at the start</u>, for a stated time\n\n(a) $$\\frac{8}{20}=\\boxed{0.4\\ \\text{per lotus per year}}$$\n\n(b) $$\\frac{4}{40}=\\boxed{0.1\\ \\text{per fly per week}}$$\n\n:::tip Your answer must contain\n- division by 20 and by 40\n- the unit: <mark>per individual per unit time</mark>\n:::\n\n**Marks are lost for:** dividing by 28; leaving out the unit of time.",
+    "scheme": [
+      {
+        "step": "0.4 per lotus per year",
+        "marks": 1
+      },
+      {
+        "step": "0.1 per fly per week",
+        "marks": 1
+      }
+    ]
   }
 ]

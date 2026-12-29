@@ -18,6 +18,11 @@ $\dfrac{dN}{dt} = rN\left(\dfrac{K - N}{K}\right)$; K = carrying capacity. S-sha
 Birth rate = births ÷ N; death rate = deaths ÷ N (per unit time). Lotus: 8/20 = 0.4; fruit flies: 4/40 = 0.1.
 :::
 
+:::formula Doubling time
+$t_2 = \dfrac{0.693}{r}$; doubles in 3 years ⇒ $r = 0.231$ per year.
+:::
+
+- Logistic growth is fastest at $N = K/2$ (value $rK/4$) and zero at $N = K$.
 - r values: Norway rat 0.015 · flour beetle 0.12 · India (1981) 0.0205.
 
 ## Population interactions
@@ -29,7 +34,7 @@ Birth rate = births ÷ N; death rate = deaths ÷ N (per unit time). Lotus: 8/20 
 | Predation | + / − | moth on prickly pear; *Pisaster* |
 | Parasitism | + / − | liver fluke; *Cuscuta*; cuckoo |
 | Commensalism | + / 0 | orchid on mango; egret and cattle |
-| Amensalism | − / 0 | — |
+| Amensalism | − / 0 | mould and nearby bacteria |
 
 ## Age pyramids
 

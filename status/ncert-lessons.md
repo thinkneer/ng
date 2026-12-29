@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-11 Organisms and Populations (29 Dec 2026)**
+- A table of signs (+, −, 0) becomes one experiment: take the partner away and count the other. Paine, Connell and the cactus moth are all that same test, so the chapter's famous studies stop being separate facts.
+- Join the sums to the stories: r of Darwin's elephants (0.0216) is almost India's r in 1981 (0.0205). Look for two numbers in a chapter that turn out equal.
+- Epiphyte and parasite side by side (roots on the bark, sucker in the pipes) settles the commonest wrong answer in one look.
+- Actors as small functions (bird, bee, fish, wasp) let one script draw 25 figures; old drawings need `font-family="sans-serif"` on the svg or they print in the reader's serif.
+- When a plot the book asks for exists (census), make it, then ask what it seems to show and what it really shows (more people added at a lower r).
+
 **Class 12 Biology ch-08 Microbes in Human Welfare (29 Dec 2026)**
 - A chapter that is a list of names (microbe → product) becomes a story when every entry answers the same question: what does it take, and what does it leave behind? The odd one out (sewage, where the eating is the service) is what students remember.
 - Redraw an old figure when its labels cross its lines; moving the pins only hides the problem.
