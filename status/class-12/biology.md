@@ -94,12 +94,14 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 
 - **Detailed pass, Ch 2 (29 Dec 2026).** 26 short sections on one question (*who is waiting, and what signal ends the wait?*); every old block kept by id; new figures: three generations, testis opened, hormone chain, 1000 follicles, two trees, two endings of the corpus luteum, girl or boy, twins, cleavage, blastocyst, villus, oxytocin loop, egg diary; sperm and mammary gland redrawn. 44 questions, Sheets page, recipe with 23 sections. Next: Ch 3.
 
+- **Detailed pass, Ch 3 (29 Dec 2026).** 21 short sections on one question (*where on the road does it act?*); every old block kept by id. New figures: the road, amniocentesis, births and deaths 1951–2011, IUD shapes, a month on the pill, 100 couples, MTP weeks, scarred tube, IVF steps, ICSI, ART map, every method as a gate. 43 questions (`bio-03-q12` repeated q04 and is now about IUDs and spacing); amniocentesis answers follow the 2026–27 wording. Sheets page, recipe with 19 sections. Failure rates are the CDC's typical-use figures. Next: Ch 4.
+
 ## What's next
 1. **Practicals**: done for the 2026–27 list (5 experiments, 11 spots, project/record/exam day). Teachers decide locally which experiment is major and the project topic list; add any school-specific experiment as a new `prac-` chapter.
 2. **More practice**: MCQ/A–R depth done (≥ 7 per chapter). Case questions now 16 (units VI–IX have 3 each, Unit X 4). Next: one more case in each of Units VI–VII, so papers can vary their case section.
 3. **Phone review pass**: content-check is clean; a human tap-through of *Label it yourself*, the decks and Recall on a real phone is still worth doing. Re-run `content-check.mjs biology` before every commit.
 4. Optional diagrams: replication of a retrovirus (foetus with placenta done in the Ch 2 NCERT pass) (anther T.S. and pollen-tube path done in the Ch 1 NCERT pass).
-6. **Detailed NCERT pass for Ch 3–13** (Ch 1–2 done; order: 3, 4, 5, 6, 9, 10, 7, 8, 11, 12, 13): same model, one chapter per NCERT PDF the admin uploads.
+6. **Detailed NCERT pass for Ch 4–13** (Ch 1–3 done; order: 4, 5, 6, 9, 10, 7, 8, 11, 12, 13): same model, one chapter per NCERT PDF the admin uploads.
 5. Past papers 2023, 2024, 2025 are done; older years or other sets need their papers from the admin. The subject-page sections and the Solved view are a Site-chat job: request saved in the project as `site-request-past-and-mock-papers.md` (it also asks the builder to skip `ch-10/bio-pyq25-27`, which is off-syllabus). A fixed SQP-style paper once the 2026–27 SQP is checked.
 
 ## Exam mode (Site chat, 15 Nov 2026)

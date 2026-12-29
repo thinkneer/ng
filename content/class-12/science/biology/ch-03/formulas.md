@@ -14,6 +14,18 @@ Periodic abstinence days 10–17 · lactational amenorrhea ≤ 6 months · pill 
 ZIFT: ≤ 8 blastomeres → fallopian tube · IUT: > 8 blastomeres → uterus.
 :::
 
+:::formula Rule of 70
+Doubling time in years ≈ 70 ÷ growth rate in per cent. 20 per 1000 a year = 2 % → 35 years.
+:::
+
+## Where each method acts
+
+- **Ovary:** pill, injection, implant (no ovulation).
+- **Fallopian tube:** tubectomy.
+- **Uterus:** IUD.
+- **Cervix:** diaphragm, cap, vault; hormone IUD and pill alter mucus.
+- **Vas deferens:** vasectomy.
+
 ## Contraceptives by group
 
 | Group | Examples |
