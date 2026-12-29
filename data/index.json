@@ -1184,7 +1184,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 10
+                      "mnemonics": 11
                     }
                   ]
                 },
@@ -8763,7 +8763,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 10
+                      "mnemonics": 11
                     }
                   ]
                 },
@@ -15385,35 +15385,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "5 marks (Unit V)",
-                      "summary": "Objective function and constraints · feasible region · corner-point method · unbounded regions · special cases",
-                      "questions": 18,
+                      "summary": "A potter's day as an LPP · half-planes and the feasible region · why corners · corner-point method · ties along an edge · changing prices · unbounded regions and the extra check · no region · reading a shaded graph",
+                      "questions": 44,
                       "question_types": {
-                        "mcq": 8,
-                        "ar": 2,
-                        "vsa2": 2,
-                        "sa3": 4,
-                        "la5": 1,
-                        "case": 1
+                        "mcq": 16,
+                        "ar": 5,
+                        "vsa2": 6,
+                        "sa3": 9,
+                        "la5": 5,
+                        "case": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "compare": 2,
-                        "fill": 3,
+                        "fill": 11,
                         "mnemonic": 2,
+                        "figure": 3,
                         "steps": 1,
                         "draw": 2,
+                        "video": 4,
+                        "compare": 2,
+                        "explain": 2,
                         "graph": 1,
-                        "video": 2,
-                        "numerical": 2,
-                        "explain": 1
+                        "numerical": 3,
+                        "derive": 1
                       },
-                      "words": 2494,
-                      "read_minutes": 7,
+                      "words": 3905,
+                      "read_minutes": 13,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
                       "likely": 2,
                       "book": {
                         "file": "lemh206",
@@ -15426,29 +15433,49 @@
                         "maths": true,
                         "sections": [
                           {
-                            "at": "12.2 Linear Programming Problem and",
-                            "notes": "The language of an LPP"
+                            "at": "A furniture dealer deals in only",
+                            "notes": "The potter's day in symbols"
+                          },
+                          {
+                            "at": "12.2.1 Mathematical formulation of the",
+                            "notes": "From a sentence to an inequality"
                           },
                           {
                             "at": "12.2.2 Graphical method of solving",
-                            "notes": "Drawing the feasible region"
+                            "notes": "Where every limit holds"
+                          },
+                          {
+                            "at": "Now, we see that every point",
+                            "notes": "Slide the line until it leaves"
                           },
                           {
                             "at": "This method of solving linear",
                             "notes": "The corner-point method"
                           },
                           {
-                            "at": "Remark Observe that in the",
-                            "notes": "Special cases"
+                            "at": "Example 2 Solve the following linear",
+                            "notes": "The smallest value"
+                          },
+                          {
+                            "at": "Example 3 Solve the following problem",
+                            "notes": "A tie: the whole edge wins"
                           },
                           {
                             "at": "Example 4 Determine graphically the",
-                            "notes": "Unbounded feasible regions"
+                            "notes": "One region, four answers"
+                          },
+                          {
+                            "at": "Example 5 Minimise Z",
+                            "notes": "Nothing fits"
+                          },
+                          {
+                            "at": "Remarks From the examples which we",
+                            "notes": "No dents, no holes"
                           }
                         ]
                       },
-                      "cards": 10,
-                      "mnemonics": 10
+                      "cards": 15,
+                      "mnemonics": 11
                     }
                   ]
                 },

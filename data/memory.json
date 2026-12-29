@@ -880,15 +880,15 @@
     "True → shade the side that contains the origin. False → shade the other side.",
     "If the line passes through the origin, ask another point such as $(1,0)$."
    ],
-   "prompt": "How do you decide which side of the line x + 2y = 10 to shade for x + 2y ≤ 10?"
+   "prompt": "How do you decide which side of the line 2x + 3y = 24 to shade for 2x + 3y ≤ 24?"
   },
   {
    "id": "graph-corners-table-conclusion",
    "title": "The four parts of every LPP answer",
    "trick": "**G C T C**: Graph, Corners, Table, Conclusion",
    "meaning": [
-    "**G**raph with the region shaded, **C**orner points (solved, not read off), **T**able of $Z$, **C**onclusion with the value and the point.",
-    "Unbounded region: add the half-plane check before the conclusion."
+    "**G**raph with the region shaded, **C**orner points (solved, not read off), **T**able of $Z$, **C**onclusion with the value *and* the point.",
+    "Unbounded region: the half-plane check comes before the conclusion."
    ],
    "prompt": "Name the four parts of a graphical LPP answer."
   },
@@ -898,6 +898,15 @@
    "trick": "Please Show All Details Exactly",
    "meaning": [
     "Parallel pairs, equal Sides, equal Angles, bisecting Diagonals, one Equal-and-parallel pair."
+   ],
+   "card": true
+  },
+  {
+   "id": "gctc",
+   "title": "Four parts of the answer",
+   "trick": "Four parts of the answer",
+   "meaning": [
+    "Graph, Corners, Table, Conclusion. If unbounded, the half-plane check comes before the conclusion."
    ],
    "card": true
   }

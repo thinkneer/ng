@@ -301,6 +301,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Maths ch-12:** one workshop with whole-number corners serves the region, the sliding line, the tie, the price range, the redundant limit and the impossible order. Change one thing at a time (prices, then limits) and say what moved.
+  - One unbounded region with four objectives (corner, edge, ray, none) teaches the half-plane check better than four separate examples.
+  - Draw every graph from the same list of constraints that computes the corners (clip the box by each half-plane): picture, table and answer cannot disagree, and 20 figures take minutes. Let the script place the letters away from the lines.
+  - Put step marks on a **Conclusion** line above the boxed answer; after `$$…$$` they strand on a line of their own.
+  - Box titles (`:::formula`) with `$…$` break into columns in Must know: write them in plain words.
 - **29 Dec, Class 12 Maths ch-11:** a real room beats empty axes: walls are the coordinate planes, and the same wire serves angle, distance, foot and image. Skew lines are obvious once one is on the floor and one on the ceiling.
   - Draw parallel lines and the nearest point *true to scale in their own plane*: the picture then checks the formula (3 m straight up, but a gap of √5).
   - "Do they meet?" is best taught by two views, from above and from the side; the third coordinate becomes the proof, not a formality.
