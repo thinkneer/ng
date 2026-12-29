@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-07 Human Health and Disease (29 Dec 2026)**
+- A chapter of many small topics (diseases, immunity, AIDS, cancer, drugs) holds together when each one leaves a *line on a chart*: six unnamed charts on page one, named one by one, solved on the last page.
+- Give one colour one meaning for the whole chapter (gold = the intruder: parasite, antigen, tumour cell, drug). Check old figures against it: the antibody's bonds were gold and had to change.
+- If a drawing's own labels are numbered, give it the same number of pins in the same order, or pin 6 lands on label 7.
+- 36 sections fit under 3 600 words only when tables are `ng-fill` and one-fact stories are side notes; draft at 100 words a section, not 110.
+- `likely.json` practice ids can point at questions that do not exist; check them against the bank whenever questions are added.
+
 **Class 12 Biology ch-10 Biotechnology and its Applications (29 Dec 2026)**
 - A chapter of applications is one form filled five times: gene, cell, job. Draw all five on page one with blanks, fill them on the last page, and look for the odd one out (tobacco's gene makes no protein; the girl's gene is not foreign).
 - Put the same molecule in three places (bacterium, caterpillar, person) in one drawing: it answers three exam questions at once.

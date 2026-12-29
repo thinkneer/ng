@@ -41,3 +41,14 @@ Sporozoite (bite) → liver → RBC (haemozoin, fever every 3–4 days) → game
 
 - AIDS: HIV (retrovirus, RNA), first reported 1981; reverse transcriptase; macrophage = factory; helper T cells fall; ELISA.
 - Cancer: contact inhibition lost; metastasis; carcinogens (X-rays, γ-rays, UV, tobacco smoke, oncogenic viruses); α-interferon in immunotherapy.
+
+## The six charts of this chapter
+
+| Line on the chart | What it is |
+|---|---|
+| Temperature peaks, evenly spaced | malaria: red cells burst together |
+| Antibody: small hump, then tall | primary, then secondary response |
+| Antibody: high at once, then falling | passive immunity (antivenom) |
+| Helper T-cells falling for years | HIV infection |
+| Cells doubling | tumour: contact inhibition lost |
+| Dose needed, step by step up | tolerance to a drug |

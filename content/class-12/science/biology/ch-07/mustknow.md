@@ -27,6 +27,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Ascariasis pathogen:** *Ascaris*, roundworm.
 - **Filariasis pathogens:** *Wuchereria bancrofti*, *W. malayi*.
 - **Ringworm fungi:** *Microsporum*, *Trichophyton*, *Epidermophyton*.
+- **Healthy carrier of typhoid:** Mary Mallon, a cook who felt well.
 - **Dengue and chikungunya vector:** *Aedes* mosquito.
 - **Gambusia fish:** fish that eats mosquito larvae.
 - **Innate immunity:** non-specific defence present at birth.
@@ -40,6 +41,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Antibody types:** IgA, IgM, IgE, IgG.
 - **Active immunity:** body makes its own antibodies; slow, long-lasting.
 - **Passive immunity:** ready-made antibodies given; quick, short-lived.
+- **Antitoxin and antivenom:** preformed antibodies; act at once.
 - **Colostrum antibody:** IgA.
 - **Hepatitis B vaccine:** made in yeast by recombinant DNA technology.
 - **Allergy antibody:** IgE; mast cells release histamine and serotonin.
@@ -47,6 +49,9 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Primary lymphoid organs:** bone marrow and thymus.
 - **Secondary lymphoid organs:** spleen, lymph nodes, tonsils, Peyer's patches, appendix.
 - **MALT, full form:** mucosa-associated lymphoid tissue, about 50% of lymphoid tissue.
+- **Thymus position:** near the heart, beneath the breastbone.
+- **Job of lymph nodes:** trap antigens from lymph and tissue fluid.
+- **Finding an allergy:** very small doses of possible allergens are tested.
 - **HIV virus type:** retrovirus with RNA genome; causes AIDS.
 - **Reverse transcriptase:** makes viral DNA from HIV RNA.
 - **HIV factory:** infected macrophage.
@@ -60,7 +65,8 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Cannabinoid source:** inflorescence of *Cannabis sativa*; affects cardiovascular system.
 - **Cocaine source:** *Erythroxylum coca*; interferes with dopamine transport.
 - **Effect of nicotine:** stimulates adrenal gland to release adrenaline, noradrenaline.
-- **Withdrawal syndrome:** unpleasant symptoms when a drug is stopped.
+- **Withdrawal syndrome:** anxiety, shakiness, nausea, sweating when a drug is stopped.
+- **Drug tolerance:** receptors respond only to higher doses.
 
 ## Key formulas
 
@@ -89,7 +95,6 @@ Own antibodies vs ready-made; slow and long-lasting vs quick and short [1] → e
 ## Quick 1-mark facts (MCQ, A–R)
 
 - Typhoid fever range: sustained 39–40 °C.
-- Typhoid carrier in history: Mary Mallon, "Typhoid Mary".
 - Pneumonia sign: lips and fingernails grey to bluish.
 - Common cold duration: 3–7 days.
 - AIDS first reported: 1981.
@@ -124,6 +129,14 @@ Vaccination is active immunity; colostrum and antitoxin injections are passive.
 
 :::tip Heroin is a depressant
 Heroin (opioid) slows body functions; cocaine is the stimulant.
+:::
+
+:::tip Whom interferon protects
+Interferon protects the neighbours, not the infected cell that made it.
+:::
+
+:::tip Addiction and dependence
+Addiction is psychological attachment. Dependence is the body's withdrawal syndrome on stopping.
 :::
 
 :::tip Allergy antibody
