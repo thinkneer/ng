@@ -60,9 +60,9 @@ const isMissing = (e) => /PGRST20[245]|42P01|42703|could not find the table/i.te
 /** The pages in reading order and the admin's questions, newest first: { pages, asks, missing } (missing = 018 has not been run yet). */
 export async function load() {
   let rows;
-  if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => !isHow(r.slug));
+  if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => !isHow(r.slug) && !isDeck(r.slug));
   else {
-    const { data, error } = await (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,slug.not.like.how-*');
+    const { data, error } = await (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,and(slug.not.like.how-*,slug.not.like.deck-*)');
     if (error) { if (isMissing(error)) return { pages: [], asks: [], missing: true }; throw error; }
     rows = data || [];
   }
@@ -128,6 +128,16 @@ export async function freshDoor() {
 
 // How to do an activity: a page 'how-<its name>' with a drawing (art) and a video (body, Markdown). Asked for only when a plan is opened.
 const isHow = (slug) => /^how-/.test(slug || '');
+// The picture cards (app/deck.js): the pages 'deck-…', for those who keep the days.
+const isDeck = (slug) => /^deck-/.test(slug || '');
+export async function deckRows() {
+  if (!(await mayHelp())) return [];
+  if (!(await enabled())) return store.get(LOCAL, []).filter((r) => isDeck(r.slug));
+  const { data, error } = await (await db()).from('private_notes').select('slug, body').like('slug', 'deck-%');
+  if (error) throw error;
+  return data || [];
+}
+
 const slugOf = (kind, name) => `${kind}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`.slice(0, 60);
 const howSlug = (name) => slugOf('how', name);
 export const logoFor = (st, name) => st.logos[slugOf('logo', name)] || '';
@@ -156,14 +166,15 @@ export const saveNote = (about, text) => (last = last.catch(() => {}).then(async
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
 }));
 
-// Lines of its own in an activity: "play: <toy>" (a picture to touch), "time: 4" (minutes), "for: …" (what it helps).
+// Lines of its own in an activity: "play: <toy>" (a picture to touch), "open: <cards page>" (cards-<that>, one tap away), "time: 4" (minutes), "for: …" (what it helps).
 // Its words are "**Say:** one · two"; every other line that starts "**Name:**" is an extra, one tap away while playing.
 const toyOf = (body) => ({
   toy: TOYS.find((t) => t === body.match(/^play:\s*(\w+)\s*$/m)?.[1]) || '',
   mins: +(body.match(/^time:\s*(\d+)\s*$/m)?.[1] || 0),
+  open: body.match(/^open:\s*([a-z][a-z0-9-]*)\s*$/m)?.[1] || '',
   aim: (body.match(/^for:\s*(.+)$/m)?.[1] || '').trim(),
-  body: body.replace(/^(play|time|for):.*$\n?/gm, '').trim(),
-  steps: body.replace(/^((play|time|for):|\*\*[^*]+:\*\*).*$\n?/gm, '').trim(),
+  body: body.replace(/^(play|open|time|for):.*$\n?/gm, '').trim(),
+  steps: body.replace(/^((play|open|time|for):|\*\*[^*]+:\*\*).*$\n?/gm, '').trim(),
   more: [...body.matchAll(/^\*\*([^*]+):\*\*\s*(.+)$/gm)].filter((m) => m[1] !== 'Say').map((m) => ({ name: m[1], text: m[2] })),
   say: (body.match(/^\*\*Say:\*\*\s*(.+)$/m)?.[1] || '').split('·').map((w) => w.trim()).filter(Boolean),
 });

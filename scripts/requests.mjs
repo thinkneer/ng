@@ -47,7 +47,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) try {
     if (!p) throw new Error(`no saved text for ${id}`);
     console.log([p.title, [p.author, p.site, p.published].filter(Boolean).join(' · '), ...p.blocks.map((b) => (/^h/.test(b.k) ? `## ${b.t}` : b.t))].join('\n\n'));
   } else if (cmd === 'private') {
-    console.log(JSON.stringify(await rpc('private_notes_for_run', { p_key: key }), null, 2));
+    const all = await rpc('private_notes_for_run', { p_key: key }); // the card pictures are long: only when asked
+    console.log(JSON.stringify(id === '--art' ? all : all.map((r) => (/^deck-art/.test(r.slug || '') ? { ...r, body: `${r.body.split('\n').length} pictures (private --art prints them)` } : r)), null, 2));
   } else if (cmd === 'private-answer' || cmd === 'private-page') {
     const file = cmd === 'private-answer' ? line : id;
     if (!file || !relative(ROOT, resolve(file)).startsWith('..')) throw new Error('usage: private-answer <id> <answer.md> | private-page <page.md>, with the file outside the repo (it is public), e.g. in /tmp');

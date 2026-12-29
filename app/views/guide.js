@@ -1,9 +1,11 @@
 // #/guide opens on things to do for the admin and the daily helper the admin picks (Niyaz, 29 Dec 2026: "opening starts tasks",
 // like the gym app): today's activities with one Start button, then the week. Notes have pages of their own:
 //   play (guide-play.js) · day-<date> one day's plan · log[-<group>] the day's notes · notes the first questions
+//   cards-<page> the picture cards (guide-cards.js)
 //   pages = the pages by section and the admin's own questions; for a plain reader this is the front page.
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
-import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
+import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic, ensureCss } from '../ui.js';
+import { store } from '../store.js';
 import { errText } from '../db.js';
 import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo, logoFor } from '../guide.js';
 
@@ -170,7 +172,7 @@ function dayOf(st, date) {
 const size = ({ plan, mins }) => `${plan.acts.length} tasks${mins ? ` · ${mins} min` : ''}`;
 
 /** The front page: today's activities and one button, what else to note, then Monday to Sunday. */
-function homeHtml(st, mine) {
+function homeHtml(st, mine, cards) {
   const today = ymd(), t = dayOf(st, today), n = t.plan.acts.length, all = n > 0 && t.done === n;
   const { on, val } = read(st.taps, st.days.find((d) => d.date === today)?.ask), used = (x) => (x.kind === 'taps' ? x.options.some((o) => on.has(`${x.label}|${o}`)) : val.get(x.label));
   const logs = groupsOf(st.taps).map((g, i) => { const rows = st.taps.filter((x) => x.group === g); return `<a class="gd__log" href="#/guide/log-${i}"><b>${esc(g)}</b><span>${rows.filter(used).length}/${rows.length}</span></a>`; }).join('');
@@ -184,6 +186,7 @@ function homeHtml(st, mine) {
     <section class="gd__hero" style="--h:${hueOf(today)}"><div class="gd__herotop">${picture(st, t.name)}<div><h2>${esc(t.name)}</h2><p>${all ? 'All done for today' : t.done ? `${t.done} of ${n} done` : size(t)}</p></div></div>
       ${n ? `<a class="gd__startbtn" href="#/guide/play">${all ? 'See your stars' : t.done ? 'Carry on' : 'Start'}</a>` : ''}
       ${logs ? `<div class="gd__logs">${logs}</div>` : ''}</section>
+    ${cards ? `<p class="gd__label">Cards, songs, stories</p>${cards}` : ''}
     ${weeklyDue(st) ? `<div class="list mt-3">${link('log', 'A short check, once a week', 'How is it now, next to the start?')}</div>` : ''}
     <p class="gd__label">This week</p>${week}
     <p class="gd__label">More</p><div class="list">${link('log', "The day's notes", 'One line about today, and the days before')}${st.questions.length ? link('notes', st.startTitle, st.start ? 'The plan is made from these' : 'Tell us a little, and the plan starts from there') : ''}${link('pages', 'Learn', mine ? 'Short pages, and ask anything' : 'Short pages')}</div>`;
@@ -216,9 +219,9 @@ async function mountPlan(box, st, date, renderMarkdown) {
 }
 
 /** The pages that are about the days, for the admin and the helper. */
-function dailyView(route, st, mine, renderMarkdown) {
+function dailyView(route, st, mine, renderMarkdown, cards) {
   const sub = route.sub || '', shown = (title, eyebrow, inner, mount, home) => ({ title, largeTitle: true, tab: 'home', back: home ? '#/home' : '#/guide', backLabel: home ? 'Home' : guideName(), html: html`<div class="gd">${largeTitle(title, { eyebrow })}<section class="gd__today" data-today>${raw(inner)}</section></div>`, mount: (el) => mount?.(el.querySelector('[data-today]')) });
-  if (!sub) return shown(guideName(), '', homeHtml(st, mine), null, true);
+  if (!sub) return shown(guideName(), '', homeHtml(st, mine, cards), null, true);
   const again = () => window.dispatchEvent(new HashChangeEvent('hashchange'));
   const log = sub.match(/^log(?:-(\d+))?$/), date = sub.match(/^day-(\d{4}-\d\d-\d\d)$/)?.[1];
   if (log) return shown("The day's notes", '', '', (box) => mountDay(box, st, renderMarkdown, again, log[1]));
@@ -237,6 +240,7 @@ function dailyView(route, st, mine, renderMarkdown) {
 
 export async function guide(route) {
   if (route.sub === 'play') return (await import('./guide-play.js')).guidePlay();
+  if (/^cards-/.test(route.sub || '')) return (await import('./guide-cards.js')).guideCards(route.sub.slice(6));
   const mine = canSee();
   if (!mine && !(await mayRead())) return { ...gone(''), back: '#/home' };
   const st = await load();
@@ -244,7 +248,12 @@ export async function guide(route) {
     html: html`${largeTitle(guideName(), { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
   const daily = mine || st.helper;
   const { renderMarkdown, cleanSvg } = await import('../markdown.js');
-  if (daily) { const v = dailyView(route, st, mine, renderMarkdown); if (v) return v; }
+  let cards = '';
+  if (daily && !route.sub) { // the doors to the picture cards; the page does not fail for them
+    store.set('guide.back', undefined);
+    try { const [{ loadDeck, loadOwn, staleDeck }, { cardDoors }] = await Promise.all([import('../deck.js'), import('./guide-cards.js'), ensureCss('styles/deck.css')]); staleDeck(); await loadOwn(); cards = cardDoors(await loadDeck()); } catch { /* none today */ }
+  }
+  if (daily) { const v = dailyView(route, st, mine, renderMarkdown, cards); if (v) return v; }
   if (route.sub === 'pages' && !daily) return gone('');
   const slug = !route.sub || route.sub === 'pages' ? 'home' : route.sub, p = st.pages.find((x) => x.slug === slug);
   if (!p && slug !== 'home') return gone('This page is not in your guide.');
