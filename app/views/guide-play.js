@@ -4,11 +4,11 @@
 // (kept in the same day's note as on Today). It ends: a star for each game played, and the phone goes away.
 import { html, raw, icon, esc, emptyState, toast, haptic, ensureCss } from '../ui.js';
 import { errText } from '../db.js';
-import { load, saveNote, planFor, mayHelp, guideName } from '../guide.js';
+import { load, saveNote, planFor, mayHelp, guideName, howTo } from '../guide.js';
 import { store } from '../store.js';
 import { speak, canSpeak } from '../speak.js';
 import { toy, sunset } from '../toys.js';
-import { WENT, HUES, read, write, ymd } from './guide.js';
+import { WENT, HUES, read, write, ymd, howNode } from './guide.js';
 
 const isHindi = (t) => /[\u0900-\u097F]/.test(t);
 
@@ -18,6 +18,7 @@ export async function guidePlay() {
   const [st, { renderMarkdown }] = await Promise.all([load(), import('../markdown.js'), ensureCss('styles/play.css')]);
   const date = ymd(), plan = planFor(st, date);
   if (!plan.acts.length) return none;
+  const hows = howTo(plan.acts.map((a) => a.name)); // comes when it comes; the steps do not wait for it
   const hue = HUES[new Date(`${date}T12:00`).getDay()];
   return {
     title: guideName(), tab: 'home', back: '#/guide', fullscreen: true,
@@ -46,7 +47,7 @@ export async function guidePlay() {
         const a = plan.acts[i];
         page(i, `<h1 class="gp__h">${esc(a.name)}</h1>${a.aim ? `<p class="gp__hint">${esc(a.aim)}</p>` : ''}<div class="gp__how" data-how></div>${sayRow(a)}
           ${a.mins ? `<div class="gp__sun" data-sun><button type="button">${icon('sun', { size: 20 })} Start ${a.mins} min</button></div>` : ''}
-          ${a.more.length ? `<div class="gp__more">${a.more.map((m, n) => `<button type="button" data-more="${n}" aria-expanded="false">${esc(m.name)}</button>`).join('')}</div><div class="gp__how" data-extra hidden></div>` : ''}<p class="gp__ask">How did it go?</p><div class="gp__went">${WENT.map((o) => `<button type="button" data-went="${esc(o)}">${esc(o)}</button>`).join('')}</div>`);
+          ${a.more.length ? `<div class="gp__more">${a.more.map((m, n) => `<button type="button" data-more="${n}" aria-expanded="false">${esc(m.name)}</button>`).join('')}</div><div class="gp__how" data-extra hidden></div>` : ''}<div class="gp__see" data-see></div><p class="gp__ask">How did it go?</p><div class="gp__went">${WENT.map((o) => `<button type="button" data-went="${esc(o)}">${esc(o)}</button>`).join('')}</div>`);
         hear(a);
         const sun = box.querySelector('[data-sun]');
         if (sun) sun.firstElementChild.onclick = () => {
@@ -65,7 +66,10 @@ export async function guidePlay() {
           catch (err) { on.delete(`${a.name}|${b.dataset.went}`); toast(errText(err)); for (const x of box.querySelectorAll('[data-went]')) x.disabled = false; }
         };
         const how = await renderMarkdown(a.steps, { eager: true });
-        box.querySelector('[data-how]')?.replaceChildren(how);
+        const steps = box.querySelector('[data-how]'), see = box.querySelector('[data-see]');
+        steps?.replaceChildren(how);
+        const drawn = (await hows)[a.name];
+        if (drawn && see?.isConnected) see.replaceChildren(await howNode(drawn, renderMarkdown));
       };
       const end = () => {
         const n = plan.acts.filter((a) => went(a) && went(a) !== 'Not today').length;

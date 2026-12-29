@@ -95,6 +95,8 @@ async function privateGuide(page) {
   await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', [
     { id: 'p0', kind: 'page', slug: 'home', section: 'My title', sort: 0, title: 'Test guide', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: 'Front words.' },
     { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
+    { id: 'p5', kind: 'page', slug: 'tile', section: '', sort: 2, title: 'Tile', line: 'My line', art: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 5"><circle r="4"/></svg>', body: '-' },
+    { id: 'p6', kind: 'page', slug: 'how-walk', section: '', sort: 2, title: 'Walk', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: '```ng-video\nid: w\ntitle: A walk\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
     { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad\n## Trip\nLeft: time\nBack: time\no Road: Smooth | Bumpy | Closed\n* Seen: words' },
     { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: '', status: 'done', created_at: '2026-01-02T00:00:00Z' },
     { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
@@ -102,6 +104,9 @@ async function privateGuide(page) {
     { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: '# Rain day\nTake an **umbrella**.\n\n### Walk\nplay: go\ntime: 5\nfor: Balance\n1. Ten steps.\n\n**Harder:** dance instead.\n\n**Say:** एक... दो... तीन! · Ready... steady... go!\n\n### Paint\ntime: 4\nOne page.\n\n## Trip\nTake **water**.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   // it opens on things to do: today's tasks with one button and the week, and no box to fill in
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__hero');
+  await page.goto(BASE + '#/home'); await page.waitForSelector('.door--pic .door__pic'); say(await page.locator('.door--pic .door__s').innerText() === 'My line', 'the door has no line');
+  await page.goto(BASE + '#/guide/day-' + await page.evaluate(async () => (await import('./app/views/guide.js')).ymd())); await page.waitForSelector('[data-act="0"] .gd__draw svg', { state: 'attached' }); await page.click('[data-act="0"] summary'); await page.waitForSelector('[data-act="0"] .ngv__play');
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__hero');
   say(await page.locator('.gd h1').innerText() === 'My title' && await page.locator('.gd__hero h2').innerText() === 'Rain day' && /2 tasks · 9 min/.test(await page.locator('.gd__hero').innerText()) && await page.locator('.gd__startbtn').innerText() === 'Start', "the front page does not open on today's tasks");
   say(await page.locator('.gd__wk[aria-current]').count() === 1 && !await page.locator('.gd textarea, .gd input').count(), 'the week is missing, or the front page asks for notes');
