@@ -24,12 +24,18 @@ Type tags: `S` solve / find · `P` prove / show · `MCQ` 1-mark objective / A–
 - **Parallel vectors (cross-product test):** $\vec a\times\vec b=\vec0$.
 - **Dot product gives:** a scalar.
 - **Cross product gives:** a vector perpendicular to both.
+- **Triangle law:** $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$; head to tail.
+- **Diagonals of the parallelogram on $\vec a$, $\vec b$:** $\vec a+\vec b$ and $\vec a-\vec b$.
+- **Collinear points $A$, $B$, $C$:** $\overrightarrow{AB}=\lambda\overrightarrow{BC}$, with $B$ common.
+- **Part of $\vec a$ along $\vec b$:** $\dfrac{\vec a\cdot\vec b}{|\vec b|^2}\,\vec b$; subtract it for the part across.
 - **Not in boards 2026–27:** scalar triple product.
 
 ## Key formulas
 
-:::formula Section formula, internal division in $m:n$
-$\dfrac{m\vec b+n\vec a}{m+n}$
+:::formula Section formula, internal and external
+Internal: $\dfrac{m\vec b+n\vec a}{m+n}$
+
+External: $\dfrac{m\vec b-n\vec a}{m-n}$
 :::
 
 :::formula Dot product in components
@@ -40,11 +46,11 @@ $\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3=|\vec a||\vec b|\cos\theta$
 $\cos\theta=\dfrac{\vec a\cdot\vec b}{|\vec a||\vec b|}$
 :::
 
-:::formula Projection of $\vec a$ on $\vec b$
+:::formula Projection of a on b
 $\dfrac{\vec a\cdot\vec b}{|\vec b|}$
 :::
 
-:::formula $|\vec a+\vec b|^2$
+:::formula Square of the length of a sum
 $|\vec a|^2+2\,\vec a\cdot\vec b+|\vec b|^2$
 :::
 
@@ -56,19 +62,19 @@ $\vec a\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\a_1&a_2&a_3\\b_1&b_2&b_
 $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$
 :::
 
-:::formula Area of a parallelogram with adjacent sides $\vec a$, $\vec b$
+:::formula Area of a parallelogram from its sides
 $|\vec a\times\vec b|$
 :::
 
-:::formula Area of a triangle with sides $\vec a$, $\vec b$
+:::formula Area of a triangle from two sides
 $\dfrac12|\vec a\times\vec b|$
 :::
 
-:::formula Area of a parallelogram with diagonals $\vec d_1$, $\vec d_2$
+:::formula Area of a parallelogram from its diagonals
 $\dfrac12|\vec d_1\times\vec d_2|$
 :::
 
-:::formula Unit vector perpendicular to $\vec a$ and $\vec b$
+:::formula Unit vector perpendicular to two vectors
 $\pm\dfrac{\vec a\times\vec b}{|\vec a\times\vec b|}$
 :::
 
@@ -76,7 +82,9 @@ $\pm\dfrac{\vec a\times\vec b}{|\vec a\times\vec b|}$
 $|\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2=|\vec a|^2|\vec b|^2$
 :::
 
-:::formula If $\vec a+\vec b+\vec c=\vec0$, then $\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a$
+:::formula Three vectors that add up to zero
+$\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a=$
+
 $-\dfrac12\left(|\vec a|^2+|\vec b|^2+|\vec c|^2\right)$
 :::
 
@@ -88,7 +96,7 @@ Step marks in square brackets are the usual CBSE split (estimates).
 Form the two vectors [½] → cross product by determinant [1½] → its magnitude [½] → $\pm$ the vector divided by the magnitude [½].
 :::
 
-:::skeleton S · $\vec a+\vec b+\vec c=\vec0$ (3 marks)
+:::skeleton S · Three vectors that add up to zero (3 marks)
 $\vec a+\vec b=-\vec c$ [½] → square both sides: $|\vec a|^2+2\vec a\cdot\vec b+|\vec b|^2=|\vec c|^2$ [1] → substitute, find $\cos\theta$ [1] → $\theta$ [½].
 :::
 
@@ -124,12 +132,24 @@ No arrows or hats: the examiner reads a bare $a$ as a scalar.
 Projection of $\vec a$ on $\vec b$ divides by $|\vec b|$, not $|\vec a|$.
 :::
 
-:::tip Sign of the $\hat j$ term
+:::tip Sign of the middle term
 In the cross-product determinant the middle term is $-\hat j(\dots)$.
 :::
 
 :::tip Two unit vectors
 A unit vector perpendicular to two vectors has two answers; write $\pm$.
+:::
+
+:::tip The common point
+"Parallel" does not prove points collinear. Name the point both vectors share.
+:::
+
+:::tip Which angle of the triangle
+For $\angle ABC$ use $\overrightarrow{BA}$ and $\overrightarrow{BC}$, both leaving $B$.
+:::
+
+:::tip Sine has two angles
+$|\vec a\times\vec b|$ gives $\vec a\cdot\vec b$ only up to sign, unless the angle is known to be acute.
 :::
 
 :::tip Half for a triangle
