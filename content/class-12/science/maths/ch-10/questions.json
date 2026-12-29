@@ -417,8 +417,8 @@
   "marks": 2,
   "stars": 2,
   "label": "PYQ (2025)",
-  "stem": "$A$ and $B$ are the points $(2,1,3)$ and $(8,-1,0)$. Find a vector of magnitude 21 units in the direction opposite to $\\vec{AB}$.",
-  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\vec{AB}=(8-2)\\hat i+(-1-1)\\hat j+(0-3)\\hat k=6\\hat i-2\\hat j-3\\hat k$, and $\\lvert\\vec{AB}\\rvert=\\sqrt{36+4+9}=7$\n\nUnit vector opposite to $\\vec{AB}$: <mark>$-\\dfrac{6\\hat i-2\\hat j-3\\hat k}{7}$</mark>. Multiply by 21.\n\n$$\\boxed{-18\\hat i+6\\hat j+9\\hat k}$$\n\n:::tip Your answer must contain\n- $\\vec{AB}$ and its magnitude\n- the minus sign for 'opposite'\n:::\n\n**Marks are lost for:** forgetting to reverse the direction.",
+  "stem": "$A$ and $B$ are the points $(2,1,3)$ and $(8,-1,0)$. Find a vector of magnitude 21 units in the direction opposite to $\\overrightarrow{AB}$.",
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$$\\begin{aligned}\\overrightarrow{AB}&=(8-2)\\hat i+(-1-1)\\hat j\\\\&\\quad+(0-3)\\hat k\\\\&=6\\hat i-2\\hat j-3\\hat k\\end{aligned}$$\n\n$|\\overrightarrow{AB}|=\\sqrt{36+4+9}=7$\n\n<u>Unit vector</u> opposite to $\\overrightarrow{AB}$: <mark>$-\\dfrac17(6\\hat i-2\\hat j-3\\hat k)$</mark>\n\nMultiply by 21, that is, $21\\div7=3$:\n\n$$\\boxed{-18\\hat i+6\\hat j+9\\hat k}$$\n\n:::tip Your answer must contain\n- $\\overrightarrow{AB}$ and its magnitude\n- the minus sign for \"opposite\"\n:::\n\n**Marks are lost for:** forgetting to reverse the direction.",
   "scheme": [
    {
     "step": "$\\vec{AB}=6\\hat i-2\\hat j-3\\hat k$, magnitude 7",
@@ -430,7 +430,7 @@
    }
   ],
   "topic": "Unit vector",
-  "hint": "Unit vector along $\\vec{AB}$, reversed, times 21.",
+  "hint": "How far is it from $A$ to $B$? Then ask what the word \"opposite\" does to the signs.",
   "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
  },
  {
@@ -708,7 +708,7 @@
   "label": "PYQ-style",
   "stem": "Find a vector of magnitude 15 in the direction of $2\\hat i-\\hat j+2\\hat k$.",
   "topic": "Unit vector",
-  "hint": "Unit vector first, then multiply by 15.",
+  "hint": "How long is the given vector now? You want the same direction with a new length.",
   "scheme": [
    {
     "step": "Magnitude 3 and the unit vector $\\dfrac13(2\\hat i-\\hat j+2\\hat k)$",
@@ -796,7 +796,7 @@
   "label": "PYQ-style",
   "stem": "Find a unit vector perpendicular to both $\\vec a=\\hat i+2\\hat j+2\\hat k$ and $\\vec b=2\\hat i+\\hat j-2\\hat k$.",
   "topic": "Unit vector perpendicular to two vectors",
-  "hint": "Cross product, then divide by its length.",
+  "hint": "Which product of two vectors stands at right angles to both? Its length is rarely 1.",
   "scheme": [
    {
     "step": "$\\vec a\\times\\vec b=-6\\hat i+6\\hat j-3\\hat k$",
@@ -840,7 +840,7 @@
   "label": "PYQ-style",
   "stem": "The diagonals of a parallelogram are $\\vec d_1=3\\hat i+\\hat j-2\\hat k$ and $\\vec d_2=\\hat i-3\\hat j+4\\hat k$. Find its area, and decide whether it is a rhombus.",
   "topic": "Area by cross product",
-  "hint": "Half the cross product of the diagonals. A rhombus has perpendicular diagonals.",
+  "hint": "These are diagonals, not sides: what changes in the area formula? And how do the diagonals of a rhombus cross?",
   "scheme": [
    {
     "step": "$\\vec d_1\\times\\vec d_2=-2\\hat i-14\\hat j-10\\hat k$",
@@ -1184,5 +1184,46 @@
    }
   ],
   "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** $\\vec u\\cdot\\vec v=(2)(0)+(0)(1)+(0)(1)=0$, so the edges are <u>perpendicular</u>.\n\n**(ii)**\n\n$$\\begin{aligned}\\vec u\\times\\vec v&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&0&0\\\\0&1&1\\end{vmatrix}\\\\&=\\boxed{-2\\hat j+2\\hat k}\\end{aligned}$$\n\n**(iii)** <mark>Area $=|\\vec u\\times\\vec v|=\\sqrt{4+4}=2\\sqrt2$ m²</mark>\n\n$\\vec s\\cdot\\vec u=0$ and $\\vec s\\cdot\\vec v=1-1=0$. Light perpendicular to both edges is perpendicular to the panel. (Also $\\vec s=-\\dfrac12(\\vec u\\times\\vec v)$.)\n\n**OR:** the unit normal pointing up is $\\boxed{\\dfrac{1}{\\sqrt2}(-\\hat j+\\hat k)}$. Its dot product with $\\hat k$ is $\\dfrac{1}{\\sqrt2}$, so the angle is $45°$.\n\n:::tip Your answer must contain\n- $\\vec u\\cdot\\vec v=0$ shown\n- the determinant with its minus sign on $\\hat j$\n- the area with m²\n:::\n\n**Marks are lost for:** testing the light against one edge only: a line at a right angle to a surface must meet both edges at a right angle."
+ },
+ {
+  "id": "maths-ch-10-q37",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "$\\vec a$, $\\vec b$ and $\\vec c$ are vectors with $\\vec a+\\vec b+\\vec c=\\vec0$, $|\\vec a|=5$, $|\\vec b|=8$ and $|\\vec c|=7$. Find the angle between $\\vec a$ and $\\vec b$.",
+  "topic": "Dot product",
+  "hint": "You want the angle between $\\vec a$ and $\\vec b$, so leave those two together on one side. What turns a vector equation into lengths?",
+  "scheme": [
+   {
+    "step": "$|\\vec a+\\vec b|^2=|\\vec c|^2$ opened: $25+2\\,\\vec a\\cdot\\vec b+64=49$",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos\\theta=-\\dfrac12$, so $\\theta=120^\\circ$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$\\vec a+\\vec b=-\\vec c$\n\n<u>Square both sides</u>: <mark>$|\\vec a|^2+2\\,\\vec a\\cdot\\vec b+|\\vec b|^2=|\\vec c|^2$</mark>\n\n$25+2\\,\\vec a\\cdot\\vec b+64=49$, so $\\vec a\\cdot\\vec b=-20$\n\n$$\\cos\\theta=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}=\\frac{-20}{40}=-\\frac12$$\n\n$$\\boxed{\\theta=120^\\circ=\\frac{2\\pi}{3}}$$\n\n<svg viewBox=\"0 0 300 172\" role=\"img\" aria-label=\"Triangle of the vectors a, b and c taken in order; a is produced to show the angle of 120 degrees between a and b\" fill=\"none\" stroke=\"currentColor\"><g stroke-width=\"2\"><path class=\"u\" d=\"M110,140 H190\"/><path class=\"u\" d=\"M190,140 L126,29\"/><path d=\"M126,29 L110,140\"/></g><path d=\"M190,140 H262\" stroke-dasharray=\"5 4\"/><path d=\"M212,140 A22,22 0 0 0 179,121\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><g class=\"uf\" stroke=\"none\"><path d=\"M157,140 l-10,-5 v10 z\"/><path d=\"M155,79.300 l0.700,11.200 l8.700,-5 z\"/></g><path d=\"M117.300,89 l-3.600,-10.600 l9.900,1.400 z\" fill=\"currentColor\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"14\"><text x=\"144\" y=\"160\">a (5)</text><text x=\"166\" y=\"76\">b (8)</text><text x=\"80\" y=\"88\">c (7)</text><text x=\"214\" y=\"122\">120°</text></g></svg>\n\n:::tip Your answer must contain\n- $\\vec c$ alone on one side\n- the square opened with its middle term\n- the minus sign kept in $\\cos\\theta$\n:::\n\n**Marks are lost for:** giving $60^\\circ$. That is the angle inside the triangle; the vectors $\\vec a$ and $\\vec b$ make the angle outside it."
+ },
+ {
+  "id": "maths-ch-10-q38",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "$|\\vec a|=6$, $|\\vec b|=5$ and $|\\vec a\\times\\vec b|=15$. If the angle between $\\vec a$ and $\\vec b$ is obtuse, then $\\vec a\\cdot\\vec b$ equals",
+  "topic": "Dot and cross products",
+  "hint": "The cross product gives the sine of the angle. What sign has the cosine of an obtuse angle?",
+  "options": [
+   "$15$",
+   "$15\\sqrt3$",
+   "$-15$",
+   "$-15\\sqrt3$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $\\sin\\theta=\\dfrac{15}{6\\times5}=\\dfrac12$. The angle is obtuse, so $\\theta=150^\\circ$ and $\\cos\\theta=-\\dfrac{\\sqrt3}{2}$. Then $\\vec a\\cdot\\vec b=30\\times\\left(-\\dfrac{\\sqrt3}{2}\\right)=-15\\sqrt3$. Without the word *obtuse* both $\\pm15\\sqrt3$ are possible."
  }
 ]
