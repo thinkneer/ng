@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-10 Biotechnology and its Applications (29 Dec 2026)**
+- A chapter of applications is one form filled five times: gene, cell, job. Draw all five on page one with blanks, fill them on the last page, and look for the odd one out (tobacco's gene makes no protein; the girl's gene is not foreign).
+- Put the same molecule in three places (bacterium, caterpillar, person) in one drawing: it answers three exam questions at once.
+- The reprint may hold more than the syllabus names (tissue culture is back in 10.1 and Exercises 1–3, and the 2025 paper asked it). Teach it short, say honestly where it stands, and correct old "not in boards" labels.
+- Sheets problems that explain a line of the book work best: "getting insulin into its mature form was the challenge" becomes 5 × 3 × 1 ways to pair six sulphurs.
+- Khan Academy India video ids turn up with an extended web search for the exact NCERT title; oEmbed each one.
+
 **Class 12 Biology ch-09 Biotechnology: Principles (29 Dec 2026)**
 - A chapter of tools clicks when each tool is tied to its *sign*: a band, a thread, a colour, a colony that is missing. One fill on the last page lists step → sign.
 - Set the hardest exam idea (insertional inactivation) as the opening puzzle: two plates, the same picture solved at the end.
