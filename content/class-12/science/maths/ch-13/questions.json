@@ -1,683 +1,1401 @@
 [
- {
-  "id": "maths-ch-13-q01",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "If $P(A)=0.8$ and $P(B|A)=0.4$, then $P(A\\cap B)$ is equal to",
-  "options": [
-   "$0.5$",
-   "$0.32$",
-   "$1.2$",
-   "$0.4$"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** $P(A\\cap B)=P(A)\\,P(B|A)=0.8\\times0.4=0.32$.",
-  "topic": "Multiplication theorem",
-  "hint": "Use the multiplication theorem."
- },
- {
-  "id": "maths-ch-13-q02",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "A die is thrown once. If $E$ is the event \\\"the number is 4\\\" and $F$ the event \\\"the number is even\\\", then $P(E|F)$ is",
-  "options": [
-   "$\\dfrac16$",
-   "$\\dfrac12$",
-   "$\\dfrac13$",
-   "$\\dfrac23$"
-  ],
-  "answer": "C",
-  "model_answer": "**(C)** $F=\\{2,4,6\\}$ and $E\\cap F=\\{4\\}$, so $P(E|F)=\\dfrac13$.",
-  "topic": "Conditional probability",
-  "hint": "The sample space reduces to the even numbers."
- },
- {
-  "id": "maths-ch-13-q03",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "If $A$ and $B$ are independent events with $P(A)=0.3$ and $P(B)=0.4$, then $P(A\\cup B)$ is",
-  "options": [
-   "$0.58$",
-   "$0.70$",
-   "$0.12$",
-   "$0.82$"
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** $P(A\\cap B)=0.3\\times0.4=0.12$, so $P(A\\cup B)=0.3+0.4-0.12=0.58$.",
-  "topic": "Independent events",
-  "hint": "For independent events $P(A\\cap B)=P(A)P(B)$; then use the addition theorem."
- },
- {
-  "id": "maths-ch-13-q04",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "A fair coin is tossed three times. The mean of the number of heads is",
-  "options": [
-   "$1$",
-   "$\\dfrac34$",
-   "$2$",
-   "$\\dfrac32$"
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** $P(X=0,1,2,3)=\\dfrac18,\\dfrac38,\\dfrac38,\\dfrac18$; mean $=\\dfrac{0+3+6+3}{8}=\\dfrac32$.",
-  "topic": "Mean of a random variable",
-  "hint": "Write the distribution of the number of heads and use $\\sum x_ip_i$."
- },
- {
-  "id": "maths-ch-13-q05",
-  "chapter": "ch-13",
-  "type": "ar",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** Two mutually exclusive events $A$ and $B$ with non-zero probabilities cannot be independent.<br>**Reason (R):** For mutually exclusive events $P(A\\cap B)=0$, whereas for independent events $P(A\\cap B)=P(A)\\,P(B)$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "A",
-  "model_answer": "**(A)** With $P(A)$, $P(B)$ non-zero, $P(A)P(B)\\ne0=P(A\\cap B)$, so the events are not independent. R explains A.",
-  "topic": "Independent and mutually exclusive events"
- },
- {
-  "id": "maths-ch-13-q06",
-  "chapter": "ch-13",
-  "type": "ar",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "**Assertion (A):** For any two events $A$ and $B$ with non-zero probabilities, $P(A|B)=P(B|A)$.<br>**Reason (R):** $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$, provided $P(B)\\ne0$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "D",
-  "model_answer": "**(D)** A is false: $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$ and $P(B|A)=\\dfrac{P(A\\cap B)}{P(A)}$ are equal only when $P(A)=P(B)$ or $P(A\\cap B)=0$. R is the correct definition.",
-  "topic": "Conditional probability",
-  "hint": "Compare the two denominators."
- },
- {
-  "id": "maths-ch-13-q07",
-  "chapter": "ch-13",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "A die is thrown twice and the sum of the numbers appearing is observed to be 6. Find the conditional probability that the number 4 has appeared at least once.",
-  "model_answer": "$F$ (sum is 6) $=\\{(1,5),(2,4),(3,3),(4,2),(5,1)\\}$; $E\\cap F=\\{(2,4),(4,2)\\}$ [1]<br>\n$P(E|F)=\\dfrac{n(E\\cap F)}{n(F)}=\\dfrac25$ [1]",
-  "scheme": [
-   {
-    "step": "$F$ (sum is 6) $=\\{(1,5),(2,4),(3,3),(4,2),(5,1)\\}$; $E\\cap F=\\{(2,4),(4,2)\\}$",
-    "marks": 1
-   },
-   {
-    "step": "$P(E|F)=\\dfrac{n(E\\cap F)}{n(F)}=\\dfrac25$",
-    "marks": 1
-   }
-  ],
-  "topic": "Conditional probability",
-  "hint": "List the outcomes with sum 6; that is the reduced sample space."
- },
- {
-  "id": "maths-ch-13-q08",
-  "chapter": "ch-13",
-  "type": "vsa2",
-  "marks": 2,
-  "stars": 2,
-  "label": "NCERT-based",
-  "stem": "Given $P(A)=\\dfrac12$, $P(A\\cup B)=\\dfrac35$ and $P(B)=p$, find $p$ if $A$ and $B$ are (i) mutually exclusive, (ii) independent.",
-  "model_answer": "(i) Mutually exclusive: $P(A\\cup B)=P(A)+P(B)\\Rightarrow\\dfrac35=\\dfrac12+p\\Rightarrow p=\\dfrac{1}{10}$ [1]<br>\n(ii) Independent: $\\dfrac35=\\dfrac12+p-\\dfrac p2\\Rightarrow\\dfrac p2=\\dfrac{1}{10}\\Rightarrow p=\\dfrac15$ [1]",
-  "scheme": [
-   {
-    "step": "(i) Mutually exclusive: $P(A\\cup B)=P(A)+P(B)\\Rightarrow\\dfrac35=\\dfrac12+p\\Rightarrow p=\\dfrac{1}{10}$",
-    "marks": 1
-   },
-   {
-    "step": "(ii) Independent: $\\dfrac35=\\dfrac12+p-\\dfrac p2\\Rightarrow\\dfrac p2=\\dfrac{1}{10}\\Rightarrow p=\\dfrac15$",
-    "marks": 1
-   }
-  ],
-  "topic": "Independent events",
-  "hint": "Use $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ with $P(A\\cap B)=0$, then with $P(A\\cap B)=P(A)P(B)$."
- },
- {
-  "id": "maths-ch-13-q09",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "Two cards are drawn simultaneously (without replacement) from a well-shuffled pack of 52 cards. Find the probability distribution of the number of aces and hence its mean.",
-  "model_answer": "Let $X$ = number of aces; $X=0,1,2$ [½]<br>\n$P(X=0)=\\dfrac{48}{52}\\times\\dfrac{47}{51}=\\dfrac{188}{221}$, $P(X=1)=2\\times\\dfrac{4}{52}\\times\\dfrac{48}{51}=\\dfrac{32}{221}$, $P(X=2)=\\dfrac{4}{52}\\times\\dfrac{3}{51}=\\dfrac{1}{221}$ [1½]<br>\nMean $=\\sum x_ip_i=0+\\dfrac{32}{221}+\\dfrac{2}{221}=\\dfrac{34}{221}=\\dfrac{2}{13}$ [1]",
-  "scheme": [
-   {
-    "step": "Let $X$ = number of aces; $X=0,1,2$",
-    "marks": 0.5
-   },
-   {
-    "step": "$P(X=0)=\\dfrac{48}{52}\\times\\dfrac{47}{51}=\\dfrac{188}{221}$, $P(X=1)=2\\times\\dfrac{4}{52}\\times\\dfrac{48}{51}=\\dfrac{32}{221}$, $P(X=2)=\\dfrac{4}{52}\\times\\dfrac{3}{51}=\\dfrac{1}{221}$",
-    "marks": 1.5
-   },
-   {
-    "step": "Mean $=\\sum x_ip_i=0+\\dfrac{32}{221}+\\dfrac{2}{221}=\\dfrac{34}{221}=\\dfrac{2}{13}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Probability distribution and mean",
-  "hint": "Three cases: no ace, one ace (in either order), two aces. Check that the total is 1."
- },
- {
-  "id": "maths-ch-13-q10",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "A and B try to solve a problem independently. The probabilities that they solve it are $\\dfrac12$ and $\\dfrac13$ respectively. Find the probability that (i) the problem is solved, (ii) exactly one of them solves the problem.",
-  "model_answer": "$P(A)=\\dfrac12$, $P(B)=\\dfrac13$, so $P(A')=\\dfrac12$, $P(B')=\\dfrac23$ [½]<br>\n(i) $P(\\text{solved})=1-P(A')P(B')=1-\\dfrac12\\times\\dfrac23=\\dfrac23$ [1½]<br>\n(ii) $P(\\text{exactly one})=P(A)P(B')+P(A')P(B)=\\dfrac13+\\dfrac16=\\dfrac12$ [1]",
-  "scheme": [
-   {
-    "step": "$P(A)=\\dfrac12$, $P(B)=\\dfrac13$, so $P(A')=\\dfrac12$, $P(B')=\\dfrac23$",
-    "marks": 0.5
-   },
-   {
-    "step": "(i) $P(\\text{solved})=1-P(A')P(B')=1-\\dfrac12\\times\\dfrac23=\\dfrac23$",
-    "marks": 1.5
-   },
-   {
-    "step": "(ii) $P(\\text{exactly one})=P(A)P(B')+P(A')P(B)=\\dfrac13+\\dfrac16=\\dfrac12$",
-    "marks": 1
-   }
-  ],
-  "topic": "Independent events",
-  "hint": "'Solved' means at least one solves it: 1 − P(neither)."
- },
- {
-  "id": "maths-ch-13-q11",
-  "chapter": "ch-13",
-  "type": "la5",
-  "marks": 5,
-  "stars": 3,
-  "label": "NCERT-based",
-  "stem": "An insurance company insured 2000 scooter drivers, 4000 car drivers and 6000 truck drivers. The probabilities of an accident are 0.01, 0.03 and 0.15 respectively. One of the insured persons meets with an accident. What is the probability that the person is a scooter driver?",
-  "model_answer": "Let $E_1$, $E_2$, $E_3$: the person is a scooter, car, truck driver; $A$: the person meets with an accident [1]<br>\n$P(E_1)=\\dfrac{2000}{12000}=\\dfrac16$, $P(E_2)=\\dfrac13$, $P(E_3)=\\dfrac12$; $P(A|E_1)=0.01$, $P(A|E_2)=0.03$, $P(A|E_3)=0.15$ [1]<br>\nBy Bayes' theorem, $P(E_1|A)=\\dfrac{P(E_1)P(A|E_1)}{\\sum_{k=1}^{3}P(E_k)P(A|E_k)}$ [1]<br>\n$=\\dfrac{\\frac16\\times0.01}{\\frac16\\times0.01+\\frac13\\times0.03+\\frac12\\times0.15}=\\dfrac{0.01}{0.01+0.06+0.45}$ [1]<br>\n$=\\dfrac{0.01}{0.52}=\\dfrac{1}{52}$ [1]",
-  "scheme": [
-   {
-    "step": "Let $E_1$, $E_2$, $E_3$: the person is a scooter, car, truck driver; $A$: the person meets with an accident",
-    "marks": 1
-   },
-   {
-    "step": "$P(E_1)=\\dfrac{2000}{12000}=\\dfrac16$, $P(E_2)=\\dfrac13$, $P(E_3)=\\dfrac12$; $P(A|E_1)=0.01$, $P(A|E_2)=0.03$, $P(A|E_3)=0.15$",
-    "marks": 1
-   },
-   {
-    "step": "By Bayes' theorem, $P(E_1|A)=\\dfrac{P(E_1)P(A|E_1)}{\\sum_{k=1}^{3}P(E_k)P(A|E_k)}$",
-    "marks": 1
-   },
-   {
-    "step": "$=\\dfrac{\\frac16\\times0.01}{\\frac16\\times0.01+\\frac13\\times0.03+\\frac12\\times0.15}=\\dfrac{0.01}{0.01+0.06+0.45}$",
-    "marks": 1
-   },
-   {
-    "step": "$=\\dfrac{0.01}{0.52}=\\dfrac{1}{52}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Bayes' theorem",
-  "hint": "Three causes (types of driver), one observed result (accident). Define the events first."
- },
- {
-  "id": "maths-ch-13-q12",
-  "chapter": "ch-13",
-  "type": "case",
-  "marks": 4,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "**Quality check.** A shop gets its LED bulbs from three suppliers: 50% from X, 30% from Y and 20% from Z. Past records show that 2% of the bulbs from X, 3% from Y and 5% from Z are defective. A bulb is picked at random from the stock.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "Find the probability that the bulb is from supplier X and is defective.",
+  {
+    "id": "maths-ch-13-q01",
+    "chapter": "ch-13",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$P(X\\cap D)=P(X)\\,P(D|X)=0.5\\times0.02=0.01$ [1]",
-    "scheme": [
-     {
-      "step": "$P(X\\cap D)=P(X)\\,P(D|X)=0.5\\times0.02=0.01$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "Find the probability that the bulb is defective.",
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "If $P(A)=0.8$ and $P(B|A)=0.4$, then $P(A\\cap B)$ is equal to",
+    "options": [
+      "$0.5$",
+      "$0.32$",
+      "$1.2$",
+      "$0.4$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $P(A\\cap B)=P(A)\\,P(B|A)=0.8\\times0.4=0.32$.",
+    "topic": "Multiplication theorem",
+    "hint": "Use the multiplication theorem."
+  },
+  {
+    "id": "maths-ch-13-q02",
+    "chapter": "ch-13",
+    "type": "mcq",
     "marks": 1,
-    "model_answer": "$P(D)=0.5\\times0.02+0.3\\times0.03+0.2\\times0.05=0.01+0.009+0.01=0.029$ [1]",
-    "scheme": [
-     {
-      "step": "$P(D)=0.5\\times0.02+0.3\\times0.03+0.2\\times0.05=0.01+0.009+0.01=0.029$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "iii",
-    "stem": "The bulb is found to be defective. Find the probability that it came from supplier Z.<br>**OR** The bulb is found to be defective. Find the probability that it did **not** come from supplier X.",
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A die is thrown once. If $E$ is the event \\\"the number is 4\\\" and $F$ the event \\\"the number is even\\\", then $P(E|F)$ is",
+    "options": [
+      "$\\dfrac16$",
+      "$\\dfrac12$",
+      "$\\dfrac13$",
+      "$\\dfrac23$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $F=\\{2,4,6\\}$ and $E\\cap F=\\{4\\}$, so $P(E|F)=\\dfrac13$.",
+    "topic": "Conditional probability",
+    "hint": "The sample space reduces to the even numbers."
+  },
+  {
+    "id": "maths-ch-13-q03",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "If $A$ and $B$ are independent events with $P(A)=0.3$ and $P(B)=0.4$, then $P(A\\cup B)$ is",
+    "options": [
+      "$0.58$",
+      "$0.70$",
+      "$0.12$",
+      "$0.82$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $P(A\\cap B)=0.3\\times0.4=0.12$, so $P(A\\cup B)=0.3+0.4-0.12=0.58$.",
+    "topic": "Independent events",
+    "hint": "For independent events $P(A\\cap B)=P(A)P(B)$; then use the addition theorem."
+  },
+  {
+    "id": "maths-ch-13-q04",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A fair coin is tossed three times. The mean of the number of heads is",
+    "options": [
+      "$1$",
+      "$\\dfrac34$",
+      "$2$",
+      "$\\dfrac32$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $P(X=0,1,2,3)=\\dfrac18,\\dfrac38,\\dfrac38,\\dfrac18$; mean $=\\dfrac{0+3+6+3}{8}=\\dfrac32$.",
+    "topic": "Mean of a random variable",
+    "hint": "Write the distribution of the number of heads and use $\\sum x_ip_i$."
+  },
+  {
+    "id": "maths-ch-13-q05",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Two mutually exclusive events $A$ and $B$ with non-zero probabilities cannot be independent.<br>**Reason (R):** For mutually exclusive events $P(A\\cap B)=0$, whereas for independent events $P(A\\cap B)=P(A)\\,P(B)$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** With $P(A)$, $P(B)$ non-zero, $P(A)P(B)\\ne0=P(A\\cap B)$, so the events are not independent. R explains A.",
+    "topic": "Independent and mutually exclusive events",
+    "hint": "What is $P(A\\cap B)$ in each case?"
+  },
+  {
+    "id": "maths-ch-13-q06",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** For any two events $A$ and $B$ with non-zero probabilities, $P(A|B)=P(B|A)$.<br>**Reason (R):** $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$, provided $P(B)\\ne0$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** A is false: $P(A|B)=\\dfrac{P(A\\cap B)}{P(B)}$ and $P(B|A)=\\dfrac{P(A\\cap B)}{P(A)}$ are equal only when $P(A)=P(B)$ or $P(A\\cap B)=0$. R is the correct definition.",
+    "topic": "Conditional probability",
+    "hint": "Compare the two denominators."
+  },
+  {
+    "id": "maths-ch-13-q07",
+    "chapter": "ch-13",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "By Bayes' theorem, $P(Z|D)=\\dfrac{P(Z)P(D|Z)}{P(D)}=\\dfrac{0.2\\times0.05}{0.029}$ [1]<br>\n$=\\dfrac{0.010}{0.029}=\\dfrac{10}{29}$ [1]<br>\n**OR:** $P(X|D)=\\dfrac{0.5\\times0.02}{0.029}=\\dfrac{10}{29}$ [1]; $P(\\text{not from }X\\mid D)=1-\\dfrac{10}{29}=\\dfrac{19}{29}$ [1].",
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "A die is thrown twice and the sum of the numbers appearing is observed to be 6. Find the conditional probability that the number 4 has appeared at least once.",
+    "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n**Given:** two throws of a die; $F$ = sum is 6; $E$ = a 4 appears at least once<br>\n**To find:** $P(E|F)$\n\n$F=\\{(1,5),(2,4),(3,3),(4,2),(5,1)\\}$, so <u>$n(F)=5$</u>\n\n$E\\cap F=\\{(2,4),(4,2)\\}$, so $n(E\\cap F)=2$\n\n<mark>$P(E|F)=\\dfrac{n(E\\cap F)}{n(F)}$</mark>\n\n$$\\boxed{P(E|F)=\\dfrac25}$$\n\n:::tip Your answer must contain\n- all five outcomes of $F$, listed\n- the overlap, listed\n- the boxed fraction\n:::\n\n**Marks are lost for:** dividing by 36 instead of 5; counting $(3,3)$ twice.",
     "scheme": [
-     {
-      "step": "By Bayes' theorem, $P(Z|D)=\\dfrac{P(Z)P(D|Z)}{P(D)}=\\dfrac{0.2\\times0.05}{0.029}$",
-      "marks": 1
-     },
-     {
-      "step": "$=\\dfrac{0.010}{0.029}=\\dfrac{10}{29}$",
-      "marks": 1
-     }
-    ]
-   }
-  ],
-  "topic": "Total probability and Bayes' theorem",
-  "hint": "Part (ii) is total probability; part (iii) divides one path by that total."
- },
- {
-  "id": "maths-w20261115-ch-13-01",
-  "chapter": "ch-13",
-  "type": "la5",
-  "marks": 5,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "Bag I contains $3$ red and $4$ black balls, and Bag II contains $2$ red and $3$ black balls. A bag is chosen at random and a ball is drawn from it. The ball drawn is red. Find the probability that it was drawn from Bag II.",
-  "model_answer": "*How much to write: about 12 lines · 8 minutes. Define the events first, then apply Bayes' theorem.*\n\n**Given:** Bag I: $3$ red, $4$ black; Bag II: $2$ red, $3$ black; a bag is chosen at random; the ball is red<br>\n**To find:** $P(\\text{Bag II}\\mid\\text{red})$\n\nLet $E_1$ = Bag I is chosen, $E_2$ = Bag II is chosen, and $R$ = the ball drawn is red.\n\n$$\\begin{aligned}P(E_1)&=P(E_2)=\\tfrac12\\\\P(R\\mid E_1)&=\\tfrac37,\\qquad P(R\\mid E_2)=\\tfrac25\\end{aligned}$$\n\nBy <u>Bayes' theorem</u>:\n\n$$P(E_2\\mid R)=\\dfrac{P(E_2)\\,P(R\\mid E_2)}{\\sum_{k=1}^{2}P(E_k)\\,P(R\\mid E_k)}$$\n\nSubstituting, the numerator is <mark>$\\dfrac12\\times\\dfrac25=\\dfrac15$</mark> and the denominator is $\\dfrac12\\times\\dfrac37+\\dfrac15=\\dfrac{15}{70}+\\dfrac{14}{70}=\\dfrac{29}{70}$:\n\n$$P(E_2\\mid R)=\\frac{\\dfrac15}{\\dfrac{29}{70}}=\\frac{14}{70}\\times\\frac{70}{29}$$\n\n$$\\boxed{P(\\text{Bag II}\\mid\\text{red})=\\dfrac{14}{29}}$$\n\n:::tip Your answer must contain\n- the two events defined in words, with $P(E_1)=P(E_2)=\\tfrac12$\n- the two conditional probabilities $\\tfrac37$ and $\\tfrac25$\n- the <u>denominator</u> as the total probability of a red ball\n- the boxed answer as a fraction in lowest terms\n:::\n\n**Marks are lost for:** leaving out $\\tfrac12$ for choosing a bag; writing $P(R\\cap E_2)=\\tfrac15$ as the answer; not defining the events.",
-  "scheme": [
-   {
-    "step": "Events $E_1$ (Bag I), $E_2$ (Bag II) and $R$ (red) defined",
-    "marks": 1
-   },
-   {
-    "step": "$P(E_1)=P(E_2)=\\dfrac12$; $P(R\\mid E_1)=\\dfrac37$, $P(R\\mid E_2)=\\dfrac25$",
-    "marks": 1
-   },
-   {
-    "step": "Bayes' theorem for $P(E_2\\mid R)$ with the total probability in the denominator",
-    "marks": 1
-   },
-   {
-    "step": "Substitution: $\\dfrac{\\frac15}{\\frac{29}{70}}$",
-    "marks": 1
-   },
-   {
-    "step": "Answer $\\dfrac{14}{29}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Bayes' theorem",
-  "hint": "The denominator adds the chance of a red ball from each bag; the numerator is the Bag II part of that sum."
- },
- {
-  "id": "maths-w20261115-ch-13-02",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "PYQ-style",
-  "stem": "Two fair dice are thrown. Given that at least one die shows a $6$, find the probability that the sum of the two numbers is at least $10$.",
-  "model_answer": "*How much to write: about 8 lines · 5 minutes. List the favourable outcomes; do not estimate them.*\n\n**Given:** two fair dice; $E$ = at least one die shows $6$; $F$ = sum $\\ge10$<br>\n**To find:** $P(F\\mid E)$\n\n**Sample space for the condition.** The outcomes with a $6$ are $(6,1),\\dots,(6,6)$ and $(1,6),\\dots,(5,6)$, so <u>$n(E)=11$</u>.\n\n**Favourable outcomes.** Among these, the sum is at least $10$ for <mark>$(4,6),\\ (5,6),\\ (6,4),\\ (6,5),\\ (6,6)$</mark>: $n(E\\cap F)=5$.\n\n$$P(F\\mid E)=\\frac{n(E\\cap F)}{n(E)}=\\frac{5}{11}$$\n\n$$\\boxed{P(F\\mid E)=\\dfrac{5}{11}}$$\n\n:::tip Your answer must contain\n- the count $11$ for the condition, shown with its outcomes\n- the <mark>five</mark> favourable outcomes, listed\n- the boxed answer as a fraction\n:::\n\n**Marks are lost for:** using $36$ as the denominator (the condition shrinks the sample space); missing $(6,4)$ or $(4,6)$; a decimal answer without the fraction.",
-  "scheme": [
-   {
-    "step": "11 outcomes in which at least one die shows 6",
-    "marks": 1
-   },
-   {
-    "step": "5 of them have sum at least 10",
-    "marks": 1
-   },
-   {
-    "step": "$P(F\\mid E)=\\dfrac{5}{11}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Conditional probability with dice",
-  "hint": "The condition shrinks the sample space: count the outcomes with a $6$ first, then the ones with sum at least $10$ among them."
- },
- {
-  "id": "maths-pyq25-07",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ (2025)",
-  "stem": "$E$ and $F$ are independent events with $P(E)=\\dfrac23$ and $P(F)=\\dfrac14$. Then $P(E\\mid F)$ is",
-  "options": [
-   "$\\dfrac16$",
-   "$\\dfrac15$",
-   "$\\dfrac23$",
-   "$\\dfrac79$"
-  ],
-  "answer": "C",
-  "model_answer": "**(c).** For independent events, knowing $F$ does not change the chance of $E$: $P(E\\mid F)=P(E)=\\dfrac23$.",
-  "topic": "Independent events",
-  "hint": "What does independence say about $P(E\\mid F)$?",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq25-30a",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "PYQ (2025)",
-  "stem": "The number $X$ of students absent from a class on a Saturday takes the values $0,\\ 2,\\ 4,\\ 5$ with probabilities $p,\\ 2p,\\ 3p,\\ p$ respectively. (i) Find $p$. (ii) Find the mean number of students absent.",
-  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n(i) The probabilities add up to 1: <mark>$p+2p+3p+p=1$</mark> $\\Rightarrow7p=1\\Rightarrow p=\\dfrac17$\n\n(ii) Mean $=\\sum x_ip_i=0(p)+2(2p)+4(3p)+5(p)=21p=21\\times\\dfrac17$\n\n$$\\boxed{p=\\dfrac17,\\qquad\\text{mean}=3}$$\n\n:::tip Your answer must contain\n- $\\sum p_i=1$ stated\n- the formula for the mean\n- both answers\n:::\n\n**Marks are lost for:** dividing $\\sum x_ip_i$ by 4: the mean of a random variable is not divided by the number of values.",
-  "scheme": [
-   {
-    "step": "$\\sum p_i=1$ and $p=\\dfrac17$",
-    "marks": 1
-   },
-   {
-    "step": "Mean $=\\sum x_ip_i=21p$",
-    "marks": 1
-   },
-   {
-    "step": "Mean $=3$",
-    "marks": 1
-   }
-  ],
-  "topic": "Mean of a random variable",
-  "hint": "Total probability is 1; then $\\sum x_ip_i$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq25-30b",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "PYQ (2025)",
-  "stem": "For a job vacancy, 3000 candidates applied. Two-thirds of them were female and the rest male. Selection was by a written test. The probability that a male applicant gets a distinction in the test is 0.4, and for a female applicant it is 0.35. Find the probability that a candidate chosen at random gets a distinction.",
-  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet $E_1$: the candidate is male, $E_2$: the candidate is female, $A$: the candidate gets a distinction.\n\n$P(E_1)=\\dfrac13$, $P(E_2)=\\dfrac23$; $P(A\\mid E_1)=0.4$, $P(A\\mid E_2)=0.35$\n\nBy the <u>theorem of total probability</u>: <mark>$P(A)=\\dfrac13(0.4)+\\dfrac23(0.35)$</mark> $=\\dfrac{0.4+0.7}{3}=\\dfrac{1.1}{3}$\n\n$$\\boxed{P(\\text{distinction})=\\dfrac{11}{30}}$$\n\n:::tip Your answer must contain\n- events defined in words\n- the theorem named\n- a fraction in lowest terms\n:::\n\n**Marks are lost for:** swapping the fractions of male and female applicants.",
-  "scheme": [
-   {
-    "step": "Events defined; $P(E_1)$, $P(E_2)$",
-    "marks": 1
-   },
-   {
-    "step": "Conditional probabilities and the theorem",
-    "marks": 1
-   },
-   {
-    "step": "$\\dfrac{11}{30}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Total probability",
-  "hint": "Two routes to a distinction: male or female.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq25-38",
-  "chapter": "ch-13",
-  "type": "case",
-  "marks": 4,
-  "stars": 3,
-  "label": "PYQ (2025)",
-  "stem": "**Loans and defaults.** A bank gives loans at a fixed rate, a floating rate or a variable rate of interest. From its records, a customer takes a fixed-rate, floating-rate or variable-rate loan with probabilities 10%, 20% and 70%. The probabilities that a customer defaults on a fixed-rate, floating-rate or variable-rate loan are 5%, 3% and 1%.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "Find the probability that a customer who has taken a loan defaults on it.",
+      {
+        "step": "$F$ (sum is 6) $=\\{(1,5),(2,4),(3,3),(4,2),(5,1)\\}$; $E\\cap F=\\{(2,4),(4,2)\\}$",
+        "marks": 1
+      },
+      {
+        "step": "$P(E|F)=\\dfrac{n(E\\cap F)}{n(F)}=\\dfrac25$",
+        "marks": 1
+      }
+    ],
+    "topic": "Conditional probability",
+    "hint": "List the outcomes with sum 6; that is the reduced sample space."
+  },
+  {
+    "id": "maths-ch-13-q08",
+    "chapter": "ch-13",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "Let $E_1,E_2,E_3$: fixed, floating, variable rate; $D$: the customer defaults.<br>$P(D)=0.10\\times0.05+0.20\\times0.03+0.70\\times0.01=0.005+0.006+0.007$ <mark>$=0.018=\\dfrac{9}{500}$</mark>",
+    "stars": 2,
+    "label": "NCERT-based",
+    "stem": "Given $P(A)=\\dfrac12$, $P(A\\cup B)=\\dfrac35$ and $P(B)=p$, find $p$ if $A$ and $B$ are (i) mutually exclusive, (ii) independent.",
+    "model_answer": "*How much to write: about 7 lines · 4 minutes.*\n\n**Formula:** $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n\n**(i)** <u>Mutually exclusive</u>: $P(A\\cap B)=0$\n\n$$\\dfrac35=\\dfrac12+p\\ \\Rightarrow\\ \\boxed{p=\\dfrac{1}{10}}$$\n\n**(ii)** <u>Independent</u>: <mark>$P(A\\cap B)=P(A)P(B)=\\dfrac p2$</mark>\n\n$$\\dfrac35=\\dfrac12+p-\\dfrac p2\\ \\Rightarrow\\ \\boxed{p=\\dfrac15}$$\n\n:::tip Your answer must contain\n- what each word says about $P(A\\cap B)$\n- both values of $p$\n:::\n\n**Marks are lost for:** using $P(A\\cap B)=0$ for independent events.",
     "scheme": [
-     {
-      "step": "Events and probabilities; theorem of total probability",
-      "marks": 1
-     },
-     {
-      "step": "$P(D)=0.018$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "A customer has defaulted. Find the probability that the loan was at a variable rate of interest.",
+      {
+        "step": "(i) Mutually exclusive: $P(A\\cup B)=P(A)+P(B)\\Rightarrow\\dfrac35=\\dfrac12+p\\Rightarrow p=\\dfrac{1}{10}$",
+        "marks": 1
+      },
+      {
+        "step": "(ii) Independent: $\\dfrac35=\\dfrac12+p-\\dfrac p2\\Rightarrow\\dfrac p2=\\dfrac{1}{10}\\Rightarrow p=\\dfrac15$",
+        "marks": 1
+      }
+    ],
+    "topic": "Independent events",
+    "hint": "Use $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ with $P(A\\cap B)=0$, then with $P(A\\cap B)=P(A)P(B)$."
+  },
+  {
+    "id": "maths-ch-13-q09",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "Two cards are drawn simultaneously (without replacement) from a well-shuffled pack of 52 cards. Find the probability distribution of the number of aces and hence its mean.",
+    "model_answer": "*How much to write: about 11 lines · 6 minutes.*\n\nLet $X$ = number of aces. <u>$X$ can be 0, 1 or 2.</u>\n\n$P(X=0)=\\dfrac{48}{52}\\cdot\\dfrac{47}{51}=\\dfrac{188}{221}$\n\n$P(X=1)=$ <mark>$2$</mark> $\\cdot\\,\\dfrac{4}{52}\\cdot\\dfrac{48}{51}=\\dfrac{32}{221}$\n\n$P(X=2)=\\dfrac{4}{52}\\cdot\\dfrac{3}{51}=\\dfrac{1}{221}$\n\n| $X$ | $P(X)$ | $X\\,P(X)$ |\n|---|---|---|\n| 0 | $\\tfrac{188}{221}$ | 0 |\n| 1 | $\\tfrac{32}{221}$ | $\\tfrac{32}{221}$ |\n| 2 | $\\tfrac{1}{221}$ | $\\tfrac{2}{221}$ |\n\nCheck: $188+32+1=221$\n\n$$\\text{Mean}=\\sum x_ip_i=\\dfrac{34}{221}=\\boxed{\\dfrac{2}{13}}$$\n\n:::tip Your answer must contain\n- what $X$ stands for and its values\n- the table, with total 1\n- $\\sum x_ip_i$ and the boxed mean\n:::\n\n**Marks are lost for:** leaving out the factor 2 for one ace; dividing the mean by 3.",
+    "scheme": [
+      {
+        "step": "Let $X$ = number of aces; $X=0,1,2$",
+        "marks": 0.5
+      },
+      {
+        "step": "$P(X=0)=\\dfrac{48}{52}\\times\\dfrac{47}{51}=\\dfrac{188}{221}$, $P(X=1)=2\\times\\dfrac{4}{52}\\times\\dfrac{48}{51}=\\dfrac{32}{221}$, $P(X=2)=\\dfrac{4}{52}\\times\\dfrac{3}{51}=\\dfrac{1}{221}$",
+        "marks": 1.5
+      },
+      {
+        "step": "Mean $=\\sum x_ip_i=0+\\dfrac{32}{221}+\\dfrac{2}{221}=\\dfrac{34}{221}=\\dfrac{2}{13}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Probability distribution and mean",
+    "hint": "Three cases: no ace, one ace (in either order), two aces. Check that the total is 1."
+  },
+  {
+    "id": "maths-ch-13-q10",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "A and B try to solve a problem independently. The probabilities that they solve it are $\\dfrac12$ and $\\dfrac13$ respectively. Find the probability that (i) the problem is solved, (ii) exactly one of them solves the problem.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\n**Given:** $P(A)=\\dfrac12$, $P(B)=\\dfrac13$, <u>independent</u>\n\n$P(A')=\\dfrac12$, $P(B')=\\dfrac23$\n\n**(i)** Solved means at least one solves it:\n\n$$\\begin{aligned}P&=1-P(A')P(B')\\\\&=1-\\dfrac12\\cdot\\dfrac23=\\boxed{\\dfrac23}\\end{aligned}$$\n\n**(ii)** <mark>$P(\\text{exactly one})=P(A)P(B')+P(A')P(B)$</mark>\n\n$$=\\dfrac12\\cdot\\dfrac23+\\dfrac12\\cdot\\dfrac13=\\boxed{\\dfrac12}$$\n\n:::tip Your answer must contain\n- both complements\n- solved = at least one\n- two products added in (ii)\n:::\n\n**Marks are lost for:** adding $\\frac12+\\frac13$ for (i); giving only one of the two cases in (ii).",
+    "scheme": [
+      {
+        "step": "$P(A)=\\dfrac12$, $P(B)=\\dfrac13$, so $P(A')=\\dfrac12$, $P(B')=\\dfrac23$",
+        "marks": 0.5
+      },
+      {
+        "step": "(i) $P(\\text{solved})=1-P(A')P(B')=1-\\dfrac12\\times\\dfrac23=\\dfrac23$",
+        "marks": 1.5
+      },
+      {
+        "step": "(ii) $P(\\text{exactly one})=P(A)P(B')+P(A')P(B)=\\dfrac13+\\dfrac16=\\dfrac12$",
+        "marks": 1
+      }
+    ],
+    "topic": "Independent events",
+    "hint": "'Solved' means at least one solves it: 1 − P(neither)."
+  },
+  {
+    "id": "maths-ch-13-q11",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "stem": "An insurance company insured 2000 scooter drivers, 4000 car drivers and 6000 truck drivers. The probabilities of an accident are 0.01, 0.03 and 0.15 respectively. One of the insured persons meets with an accident. What is the probability that the person is a scooter driver?",
+    "model_answer": "*How much to write: about 14 lines · 8 minutes.*\n\nLet $E_1$, $E_2$, $E_3$: the person drives a scooter, car, truck; $A$: the person <u>meets with an accident</u>.\n\n$P(E_1)=\\dfrac{2000}{12000}=\\dfrac16$, $P(E_2)=\\dfrac13$, $P(E_3)=\\dfrac12$\n\n$P(A|E_1)=0.01$, $P(A|E_2)=0.03$, $P(A|E_3)=0.15$\n\nBy <u>Bayes' theorem</u>:\n\n$$P(E_1|A)=\\dfrac{P(E_1)P(A|E_1)}{\\sum_{k=1}^{3}P(E_k)P(A|E_k)}$$\n\n$$=\\dfrac{\\frac16(0.01)}{\\frac16(0.01)+\\frac13(0.03)+\\frac12(0.15)}$$\n\nMultiply above and below by 6:\n\n$$=\\dfrac{0.01}{0.01+0.06+0.45}=\\dfrac{0.01}{0.52}$$\n\n$$\\boxed{P(E_1|A)=\\dfrac{1}{52}}$$\n\n:::tip Your answer must contain\n- events named in words\n- six probabilities, listed\n- the theorem written, then used\n- a fraction in lowest terms\n:::\n\n**Marks are lost for:** skipping the definition of the events; reading 0.15 as the share of truck drivers.",
+    "scheme": [
+      {
+        "step": "Let $E_1$, $E_2$, $E_3$: the person is a scooter, car, truck driver; $A$: the person meets with an accident",
+        "marks": 1
+      },
+      {
+        "step": "$P(E_1)=\\dfrac{2000}{12000}=\\dfrac16$, $P(E_2)=\\dfrac13$, $P(E_3)=\\dfrac12$; $P(A|E_1)=0.01$, $P(A|E_2)=0.03$, $P(A|E_3)=0.15$",
+        "marks": 1
+      },
+      {
+        "step": "By Bayes' theorem, $P(E_1|A)=\\dfrac{P(E_1)P(A|E_1)}{\\sum_{k=1}^{3}P(E_k)P(A|E_k)}$",
+        "marks": 1
+      },
+      {
+        "step": "$=\\dfrac{\\frac16\\times0.01}{\\frac16\\times0.01+\\frac13\\times0.03+\\frac12\\times0.15}=\\dfrac{0.01}{0.01+0.06+0.45}$",
+        "marks": 1
+      },
+      {
+        "step": "$=\\dfrac{0.01}{0.52}=\\dfrac{1}{52}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Bayes' theorem",
+    "hint": "Three causes (types of driver), one observed result (accident). Define the events first."
+  },
+  {
+    "id": "maths-ch-13-q12",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**Quality check.** A shop gets its LED bulbs from three suppliers: 50% from X, 30% from Y and 20% from Z. Past records show that 2% of the bulbs from X, 3% from Y and 5% from Z are defective. A bulb is picked at random from the stock.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the probability that the bulb is from supplier X and is defective.",
+        "marks": 1,
+        "model_answer": "$P(X\\cap D)=P(X)\\,P(D|X)=0.5\\times0.02=0.01$",
+        "scheme": [
+          {
+            "step": "$P(X\\cap D)=P(X)\\,P(D|X)=0.5\\times0.02=0.01$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the probability that the bulb is defective.",
+        "marks": 1,
+        "model_answer": "$P(D)=0.5\\times0.02+0.3\\times0.03+0.2\\times0.05=0.01+0.009+0.01=0.029$",
+        "scheme": [
+          {
+            "step": "$P(D)=0.5\\times0.02+0.3\\times0.03+0.2\\times0.05=0.01+0.009+0.01=0.029$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "The bulb is found to be defective. Find the probability that it came from supplier Z.<br>**OR** The bulb is found to be defective. Find the probability that it did **not** come from supplier X.",
+        "marks": 2,
+        "model_answer": "By Bayes' theorem, $P(Z|D)=\\dfrac{P(Z)P(D|Z)}{P(D)}=\\dfrac{0.2\\times0.05}{0.029}$<br>\n$=\\dfrac{0.010}{0.029}=\\dfrac{10}{29}$<br>\n**OR:** $P(X|D)=\\dfrac{0.5\\times0.02}{0.029}=\\dfrac{10}{29}$; $P(\\text{not from }X\\mid D)=1-\\dfrac{10}{29}=\\dfrac{19}{29}$.",
+        "scheme": [
+          {
+            "step": "By Bayes' theorem, $P(Z|D)=\\dfrac{P(Z)P(D|Z)}{P(D)}=\\dfrac{0.2\\times0.05}{0.029}$",
+            "marks": 1
+          },
+          {
+            "step": "$=\\dfrac{0.010}{0.029}=\\dfrac{10}{29}$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Total probability and Bayes' theorem",
+    "hint": "Part (ii) is total probability; part (iii) divides one path by that total.",
+    "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\nLet $X$, $Y$, $Z$: the bulb is from that supplier; $D$: it is <u>defective</u>.\n\n**(i)** $P(X\\cap D)=0.5\\times0.02$\n\n$$\\boxed{0.01}$$\n\n**(ii)** By total probability\n\n$$\\begin{aligned}P(D)&=0.010+0.009+0.010\\\\&=\\boxed{0.029}\\end{aligned}$$\n\n**(iii)** By <u>Bayes' theorem</u>, <mark>one path over all paths</mark>:\n\n$$P(Z|D)=\\dfrac{0.010}{0.029}=\\boxed{\\dfrac{10}{29}}$$\n\n**OR** $P(X|D)=\\dfrac{10}{29}$, so\n\n$$P(\\text{not }X\\,|\\,D)=1-\\dfrac{10}{29}=\\boxed{\\dfrac{19}{29}}$$\n\n:::tip Your answer must contain\n- events named\n- the total 0.029 used again in (iii)\n- fractions in lowest terms\n:::\n\n**Marks are lost for:** dividing by $P(Z)$ instead of $P(D)$."
+  },
+  {
+    "id": "maths-w20261115-ch-13-01",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Bag I contains $3$ red and $4$ black balls, and Bag II contains $2$ red and $3$ black balls. A bag is chosen at random and a ball is drawn from it. The ball drawn is red. Find the probability that it was drawn from Bag II.",
+    "model_answer": "*How much to write: about 12 lines · 8 minutes. Define the events first, then apply Bayes' theorem.*\n\n**Given:** Bag I: $3$ red, $4$ black; Bag II: $2$ red, $3$ black; a bag is chosen at random; the ball is red<br>\n**To find:** $P(\\text{Bag II}\\mid\\text{red})$\n\nLet $E_1$ = Bag I is chosen, $E_2$ = Bag II is chosen, and $R$ = the ball drawn is red.\n\n$$\\begin{aligned}P(E_1)&=P(E_2)=\\tfrac12\\\\P(R\\mid E_1)&=\\tfrac37,\\qquad P(R\\mid E_2)=\\tfrac25\\end{aligned}$$\n\nBy <u>Bayes' theorem</u>:\n\n$$P(E_2\\mid R)=\\dfrac{P(E_2)\\,P(R\\mid E_2)}{\\sum_{k=1}^{2}P(E_k)\\,P(R\\mid E_k)}$$\n\nSubstituting, the numerator is <mark>$\\dfrac12\\times\\dfrac25=\\dfrac15$</mark> and the denominator is $\\dfrac12\\times\\dfrac37+\\dfrac15=\\dfrac{15}{70}+\\dfrac{14}{70}=\\dfrac{29}{70}$:\n\n$$P(E_2\\mid R)=\\frac{\\dfrac15}{\\dfrac{29}{70}}=\\frac{14}{70}\\times\\frac{70}{29}$$\n\n$$\\boxed{P(\\text{Bag II}\\mid\\text{red})=\\dfrac{14}{29}}$$\n\n:::tip Your answer must contain\n- the two events defined in words, with $P(E_1)=P(E_2)=\\tfrac12$\n- the two conditional probabilities $\\tfrac37$ and $\\tfrac25$\n- the <u>denominator</u> as the total probability of a red ball\n- the boxed answer as a fraction in lowest terms\n:::\n\n**Marks are lost for:** leaving out $\\tfrac12$ for choosing a bag; writing $P(R\\cap E_2)=\\tfrac15$ as the answer; not defining the events.",
+    "scheme": [
+      {
+        "step": "Events $E_1$ (Bag I), $E_2$ (Bag II) and $R$ (red) defined",
+        "marks": 1
+      },
+      {
+        "step": "$P(E_1)=P(E_2)=\\dfrac12$; $P(R\\mid E_1)=\\dfrac37$, $P(R\\mid E_2)=\\dfrac25$",
+        "marks": 1
+      },
+      {
+        "step": "Bayes' theorem for $P(E_2\\mid R)$ with the total probability in the denominator",
+        "marks": 1
+      },
+      {
+        "step": "Substitution: $\\dfrac{\\frac15}{\\frac{29}{70}}$",
+        "marks": 1
+      },
+      {
+        "step": "Answer $\\dfrac{14}{29}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Bayes' theorem",
+    "hint": "The denominator adds the chance of a red ball from each bag; the numerator is the Bag II part of that sum."
+  },
+  {
+    "id": "maths-w20261115-ch-13-02",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Two fair dice are thrown. Given that at least one die shows a $6$, find the probability that the sum of the two numbers is at least $10$.",
+    "model_answer": "*How much to write: about 8 lines · 5 minutes. List the favourable outcomes; do not estimate them.*\n\n**Given:** two fair dice; $E$ = at least one die shows $6$; $F$ = sum $\\ge10$<br>\n**To find:** $P(F\\mid E)$\n\n**Sample space for the condition.** The outcomes with a $6$ are $(6,1),\\dots,(6,6)$ and $(1,6),\\dots,(5,6)$, so <u>$n(E)=11$</u>.\n\n**Favourable outcomes.** Among these, the sum is at least $10$ for <mark>$(4,6),\\ (5,6),\\ (6,4),\\ (6,5),\\ (6,6)$</mark>: $n(E\\cap F)=5$.\n\n$$P(F\\mid E)=\\frac{n(E\\cap F)}{n(E)}=\\frac{5}{11}$$\n\n$$\\boxed{P(F\\mid E)=\\dfrac{5}{11}}$$\n\n:::tip Your answer must contain\n- the count $11$ for the condition, shown with its outcomes\n- the <mark>five</mark> favourable outcomes, listed\n- the boxed answer as a fraction\n:::\n\n**Marks are lost for:** using $36$ as the denominator (the condition shrinks the sample space); missing $(6,4)$ or $(4,6)$; a decimal answer without the fraction.",
+    "scheme": [
+      {
+        "step": "11 outcomes in which at least one die shows 6",
+        "marks": 1
+      },
+      {
+        "step": "5 of them have sum at least 10",
+        "marks": 1
+      },
+      {
+        "step": "$P(F\\mid E)=\\dfrac{5}{11}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Conditional probability with dice",
+    "hint": "The condition shrinks the sample space: count the outcomes with a $6$ first, then the ones with sum at least $10$ among them."
+  },
+  {
+    "id": "maths-pyq25-07",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ (2025)",
+    "stem": "$E$ and $F$ are independent events with $P(E)=\\dfrac23$ and $P(F)=\\dfrac14$. Then $P(E\\mid F)$ is",
+    "options": [
+      "$\\dfrac16$",
+      "$\\dfrac15$",
+      "$\\dfrac23$",
+      "$\\dfrac79$"
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** For independent events, knowing $F$ does not change the chance of $E$: $P(E\\mid F)=P(E)=\\dfrac23$.",
+    "topic": "Independent events",
+    "hint": "What does independence say about $P(E\\mid F)$?",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq25-30a",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ (2025)",
+    "stem": "The number $X$ of students absent from a class on a Saturday takes the values $0,\\ 2,\\ 4,\\ 5$ with probabilities $p,\\ 2p,\\ 3p,\\ p$ respectively. (i) Find $p$. (ii) Find the mean number of students absent.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n(i) The probabilities add up to 1: <mark>$p+2p+3p+p=1$</mark> $\\Rightarrow7p=1\\Rightarrow p=\\dfrac17$\n\n(ii) Mean $=\\sum x_ip_i=0(p)+2(2p)+4(3p)+5(p)=21p=21\\times\\dfrac17$\n\n$$\\boxed{p=\\dfrac17,\\qquad\\text{mean}=3}$$\n\n:::tip Your answer must contain\n- $\\sum p_i=1$ stated\n- the formula for the mean\n- both answers\n:::\n\n**Marks are lost for:** dividing $\\sum x_ip_i$ by 4: the mean of a random variable is not divided by the number of values.",
+    "scheme": [
+      {
+        "step": "$\\sum p_i=1$ and $p=\\dfrac17$",
+        "marks": 1
+      },
+      {
+        "step": "Mean $=\\sum x_ip_i=21p$",
+        "marks": 1
+      },
+      {
+        "step": "Mean $=3$",
+        "marks": 1
+      }
+    ],
+    "topic": "Mean of a random variable",
+    "hint": "Total probability is 1; then $\\sum x_ip_i$.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq25-30b",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ (2025)",
+    "stem": "For a job vacancy, 3000 candidates applied. Two-thirds of them were female and the rest male. Selection was by a written test. The probability that a male applicant gets a distinction in the test is 0.4, and for a female applicant it is 0.35. Find the probability that a candidate chosen at random gets a distinction.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet $E_1$: the candidate is male, $E_2$: the candidate is female, $A$: the candidate gets a distinction.\n\n$P(E_1)=\\dfrac13$, $P(E_2)=\\dfrac23$; $P(A\\mid E_1)=0.4$, $P(A\\mid E_2)=0.35$\n\nBy the <u>theorem of total probability</u>: <mark>$P(A)=\\dfrac13(0.4)+\\dfrac23(0.35)$</mark> $=\\dfrac{0.4+0.7}{3}=\\dfrac{1.1}{3}$\n\n$$\\boxed{P(\\text{distinction})=\\dfrac{11}{30}}$$\n\n:::tip Your answer must contain\n- events defined in words\n- the theorem named\n- a fraction in lowest terms\n:::\n\n**Marks are lost for:** swapping the fractions of male and female applicants.",
+    "scheme": [
+      {
+        "step": "Events defined; $P(E_1)$, $P(E_2)$",
+        "marks": 1
+      },
+      {
+        "step": "Conditional probabilities and the theorem",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{11}{30}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Total probability",
+    "hint": "Two routes to a distinction: male or female.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq25-38",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ (2025)",
+    "stem": "**Loans and defaults.** A bank gives loans at a fixed rate, a floating rate or a variable rate of interest. From its records, a customer takes a fixed-rate, floating-rate or variable-rate loan with probabilities 10%, 20% and 70%. The probabilities that a customer defaults on a fixed-rate, floating-rate or variable-rate loan are 5%, 3% and 1%.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the probability that a customer who has taken a loan defaults on it.",
+        "marks": 2,
+        "model_answer": "Let $E_1,E_2,E_3$: fixed, floating, variable rate; $D$: the customer defaults.<br>$P(D)=0.10\\times0.05+0.20\\times0.03+0.70\\times0.01=0.005+0.006+0.007$ <mark>$=0.018=\\dfrac{9}{500}$</mark>",
+        "scheme": [
+          {
+            "step": "Events and probabilities; theorem of total probability",
+            "marks": 1
+          },
+          {
+            "step": "$P(D)=0.018$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "A customer has defaulted. Find the probability that the loan was at a variable rate of interest.",
+        "marks": 2,
+        "model_answer": "By Bayes' theorem, $P(E_3\\mid D)=\\dfrac{P(E_3)P(D\\mid E_3)}{P(D)}=\\dfrac{0.007}{0.018}=\\dfrac{7}{18}$",
+        "scheme": [
+          {
+            "step": "Bayes' theorem written and substituted",
+            "marks": 1
+          },
+          {
+            "step": "$\\dfrac{7}{18}$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Total probability and Bayes' theorem",
+    "hint": "Part (i) is the denominator of part (ii).",
+    "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers.",
+    "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\nLet $E_1$, $E_2$, $E_3$: fixed, floating, variable rate; $D$: the customer <u>defaults</u>.\n\n$P(E_1)=0.10$, $P(E_2)=0.20$, $P(E_3)=0.70$\n\n$P(D|E_1)=0.05$, $P(D|E_2)=0.03$, $P(D|E_3)=0.01$\n\n**(i)** By the <u>theorem of total probability</u>\n\n$$\\begin{aligned}P(D)&=0.005+0.006+0.007\\\\&=0.018=\\boxed{\\dfrac{9}{500}}\\end{aligned}$$\n\n**(ii)** By <u>Bayes' theorem</u>\n\n<mark>$P(E_3|D)=\\dfrac{P(E_3)P(D|E_3)}{P(D)}=\\dfrac{0.007}{0.018}$</mark>\n\n$$\\boxed{\\dfrac{7}{18}}$$\n\n:::tip Your answer must contain\n- events and probabilities\n- both theorems by name\n- the answer to (i) as the denominator of (ii)\n:::\n\n**Marks are lost for:** taking 1% as the answer to (ii): that is $P(D|E_3)$."
+  },
+  {
+    "id": "maths-pyq26-19",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "**Assertion (A):** An unbiased die is thrown. The probability of getting a prime number, given that the number is odd, is $\\dfrac23$.<br>**Reason (R):** For any two events $A$ and $B$, $P(A\\mid B)=\\dfrac{P(A\\cup B)}{P(B)}$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**(c).** Odd outcomes: $\\{1,3,5\\}$; primes among them: $\\{3,5\\}$, so the probability is $\\dfrac23$ and A is true. R is false: the definition is $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$, $P(B)\\ne0$.",
+    "topic": "Conditional probability",
+    "hint": "Is it the union or the intersection in the numerator?",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: published copies differ on the formula printed in the Reason (∪ or ∩); the ∪ form is used here, which agrees with the answer (C) in the published keys."
+  },
+  {
+    "id": "maths-pyq26-31a",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "Bag I has 3 red and 4 white balls; Bag II has 8 red and 6 white balls. A die is thrown: if it shows a number less than 3, a ball is drawn at random from Bag I, otherwise from Bag II. Find the probability that the ball drawn is red.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet $E_1$: the die shows 1 or 2 (Bag I is used), $E_2$: the die shows 3, 4, 5 or 6 (Bag II is used), $A$: the ball drawn is red.\n\n$P(E_1)=\\dfrac26=\\dfrac13$, $P(E_2)=\\dfrac23$; $P(A\\mid E_1)=\\dfrac37$, $P(A\\mid E_2)=\\dfrac{8}{14}=\\dfrac47$\n\nBy the <u>theorem of total probability</u>: <mark>$P(A)=P(E_1)P(A\\mid E_1)+P(E_2)P(A\\mid E_2)$</mark> $=\\dfrac13\\cdot\\dfrac37+\\dfrac23\\cdot\\dfrac47=\\dfrac{3}{21}+\\dfrac{8}{21}$\n\n$$\\boxed{P(\\text{red})=\\dfrac{11}{21}}$$\n\n:::tip Your answer must contain\n- the events defined in words\n- the theorem named and written\n- the answer as a fraction in lowest terms\n:::\n\n**Marks are lost for:** taking each bag with probability $\\dfrac12$: the die decides the bag.",
+    "scheme": [
+      {
+        "step": "Events defined; $P(E_1)=\\dfrac13$, $P(E_2)=\\dfrac23$",
+        "marks": 1
+      },
+      {
+        "step": "$P(A\\mid E_1)=\\dfrac37$, $P(A\\mid E_2)=\\dfrac47$",
+        "marks": 1
+      },
+      {
+        "step": "Total probability applied: $\\dfrac{11}{21}$",
+        "marks": 1
+      }
+    ],
+    "topic": "Total probability",
+    "hint": "The die makes the two bags unequally likely.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-31b",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ (2026)",
+    "stem": "The probability that at least one of two events $X$ and $Y$ occurs is $a$, and the probability that exactly one of them occurs is $b$. Prove that $P(X')+P(Y')=2-2a+b$.",
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n**Given:** $P(X\\cup Y)=a$, so $P(X)+P(Y)-P(X\\cap Y)=a$ … (1)\n\nExactly one occurs: <mark>$P(X)+P(Y)-2P(X\\cap Y)=b$</mark> … (2)\n\n(1) − (2): $P(X\\cap Y)=a-b$. Putting this in (1): $P(X)+P(Y)=2a-b$.\n\n$P(X')+P(Y')=[1-P(X)]+[1-P(Y)]=2-(2a-b)=2-2a+b$. **Hence proved.**\n\n:::tip Your answer must contain\n- both given statements turned into equations\n- $P(\\text{exactly one})=P(X)+P(Y)-2P(X\\cap Y)$\n- 'Hence proved'\n:::\n\n**Marks are lost for:** assuming $X$ and $Y$ are independent or mutually exclusive: nothing in the question says so.",
+    "scheme": [
+      {
+        "step": "$P(X)+P(Y)-P(X\\cap Y)=a$",
+        "marks": 0.5
+      },
+      {
+        "step": "$P(X)+P(Y)-2P(X\\cap Y)=b$",
+        "marks": 1
+      },
+      {
+        "step": "$P(X\\cap Y)=a-b$ and $P(X)+P(Y)=2a-b$",
+        "marks": 1
+      },
+      {
+        "step": "Complements used and the result",
+        "marks": 0.5
+      }
+    ],
+    "topic": "Addition theorem",
+    "hint": "Write 'at least one' and 'exactly one' in terms of $P(X)$, $P(Y)$ and $P(X\\cap Y)$.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "maths-pyq26-37",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ (2026)",
+    "stem": "**Online jackpot.** A jackpot has one first prize of ₹3,00,000, two second prizes of ₹2,00,000 each and three third prizes of ₹50,000 each. In all 1,00,000 tickets were sold, and a person bought one ticket.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "What are the possible amounts the person can win?",
+        "marks": 1,
+        "model_answer": "₹3,00,000, ₹2,00,000, ₹50,000 or nothing (₹0).",
+        "scheme": [
+          {
+            "step": "The three prize amounts (and no prize)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the probability that the person wins at least ₹2,00,000.<br>**OR** Find the probability that the person wins nothing.",
+        "marks": 2,
+        "model_answer": "Tickets winning ₹2,00,000 or more: $1+2=3$. $P=\\dfrac{3}{100000}$.<br>**OR:** prize-winning tickets: $1+2+3=6$. <mark>$P(\\text{no prize})=1-\\dfrac{6}{100000}=\\dfrac{99994}{100000}=\\dfrac{49997}{50000}$</mark>",
+        "scheme": [
+          {
+            "step": "Favourable tickets counted: 3 (OR: 6 winning tickets)",
+            "marks": 1
+          },
+          {
+            "step": "$\\dfrac{3}{100000}$ (OR: $\\dfrac{49997}{50000}$)",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "The person also buys one ticket in another jackpot, where the chance of winning is 1 in 1,00,000. Find the probability that the person wins on exactly one of the two tickets.",
+        "marks": 1,
+        "model_answer": "$P(\\text{win on first})=\\dfrac{6}{10^5}$, $P(\\text{win on second})=\\dfrac{1}{10^5}$; the two are independent.<br>$P(\\text{exactly one})=\\dfrac{6}{10^5}\\left(1-\\dfrac{1}{10^5}\\right)+\\dfrac{1}{10^5}\\left(1-\\dfrac{6}{10^5}\\right)=\\dfrac{599994+99994}{10^{10}}=\\dfrac{699988}{10^{10}}$ (about $7\\times10^{-5}$). Here 'wins' on the first ticket is read as winning any prize.",
+        "scheme": [
+          {
+            "step": "$P(A)P(B')+P(A')P(B)=\\dfrac{699988}{10^{10}}$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "topic": "Probability of events",
+    "hint": "Count the winning tickets. For 'exactly one', add the two ways it can happen.",
+    "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: part (iii) is ambiguous about what 'wins' means on the first ticket; the reading used is stated in the answer.",
+    "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** ₹3,00,000, ₹2,00,000, ₹50,000 or ₹0\n\n**(ii)** Tickets that win ₹2,00,000 or more: <u>$1+2=3$</u>\n\n$$\\boxed{\\dfrac{3}{100000}}$$\n\n**OR** prize tickets: $1+2+3=6$\n\n$$1-\\dfrac{6}{100000}=\\boxed{\\dfrac{49997}{50000}}$$\n\n**(iii)** $A$: a prize on the first ticket, $P(A)=\\dfrac{6}{10^5}$; $B$: a prize on the second, $P(B)=\\dfrac{1}{10^5}$; <u>independent</u>.\n\n<mark>$P(\\text{exactly one})=P(A)P(B')+P(A')P(B)$</mark>\n\n$$\\begin{aligned}&=\\dfrac{599994+99994}{10^{10}}\\\\&=\\boxed{\\dfrac{699988}{10^{10}}}\\end{aligned}$$\n\n:::tip Your answer must contain\n- zero listed among the amounts, or \"no prize\"\n- tickets counted, not prizes in rupees\n- both cases of exactly one\n:::\n\n**Marks are lost for:** counting one ticket for each kind of prize; adding the two chances in (iii)."
+  },
+  {
+    "id": "maths-w20261122-ch-13-01",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $P(B)=0.4$ and $P(A\\cap B)=0.12$, then $P(A\\mid B)$ is equal to",
+    "options": [
+      "$0.48$",
+      "$0.3$",
+      "$0.4$",
+      "$0.12$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{0.12}{0.4}=0.3$. The value $0.4$ is $P(B)$ and $0.12$ is $P(A\\cap B)$; neither is the ratio.",
+    "topic": "Conditional probability",
+    "hint": "Divide the probability of both events by the probability of the given event."
+  },
+  {
+    "id": "maths-w20261122-ch-13-02",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Two draws.** A box holds $5$ red and $3$ blue balls. Two balls are drawn one after another, <u>without</u> replacement. Let $R_1$ be the event that the first ball is red and $B_2$ the event that the second ball is blue.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the probability that both balls are red.",
+        "marks": 1,
+        "model_answer": "$P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$ [1]",
+        "scheme": [
+          {
+            "step": "$P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find $P(B_2)$, the probability that the second ball is blue.",
+        "marks": 1,
+        "model_answer": "$P(B_2)=P(R_1\\cap B_2)+P(B_1\\cap B_2)=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27=\\dfrac{15}{56}+\\dfrac{6}{56}=\\dfrac38$ [1]",
+        "scheme": [
+          {
+            "step": "$P(B_2)=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27=\\dfrac{21}{56}=\\dfrac38$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Given that the second ball is blue, find the probability that the first ball was red.",
+        "marks": 2,
+        "model_answer": "$P(R_1\\mid B_2)=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}=\\dfrac{15/56}{3/8}=\\dfrac{15}{56}\\times\\dfrac83=\\dfrac57$ [2]",
+        "scheme": [
+          {
+            "step": "$P(R_1\\mid B_2)=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}$ with $P(R_1\\cap B_2)=\\dfrac{15}{56}$",
+            "marks": 1
+          },
+          {
+            "step": "$=\\dfrac{15/56}{3/8}=\\dfrac57$",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: about 14 lines · 10 minutes. Name the paths, then answer part by part.*\n\n**Given:** 5 red and 3 blue balls; two draws without replacement<br>\n**To find:** <u>(i)</u> $P(\\text{both red})$; <u>(ii)</u> $P(B_2)$; <u>(iii)</u> $P(R_1\\mid B_2)$\n\n**(i)** Both red: $P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$.\n\n**(ii)** The second ball is blue along two paths, red then blue or blue then blue, so by <u>total probability</u>:\n\n$$\\begin{aligned}P(B_2)&=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27\\\\&=\\dfrac{15}{56}+\\dfrac{6}{56}=\\dfrac38\\end{aligned}$$\n\n**(iii)** By <u>conditional probability</u>, divide the red-then-blue path by all paths ending in a blue second ball:\n\n$$\\begin{aligned}P(R_1\\mid B_2)&=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}\\\\&=\\dfrac{15/56}{3/8}=\\dfrac{15}{56}\\times\\dfrac{8}{3}\\end{aligned}$$\n\n$$\\boxed{P(R_1\\mid B_2)=\\dfrac57}$$\n\n:::tip Your answer must contain\n- the two paths named in part (ii) and their products\n- the total probability $P(B_2)=\\dfrac38$ in the denominator of part (iii)\n- the boxed answer for each part\n:::\n\n**Marks are lost for:** multiplying $\\dfrac58\\times\\dfrac37$ as if the balls were replaced; in part (iii) dividing by $P(R_1)$ instead of $P(B_2)$; leaving part (iii) as $\\dfrac{15}{21}$ instead of the lowest terms $\\dfrac57$.",
+    "topic": "Conditional probability",
+    "hint": "Multiply along each path; for part (iii) divide the red-then-blue path by the total probability of a blue second ball."
+  },
+  {
+    "id": "maths-ch-13-q13",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A die is thrown once. $E$: the number is even. $F$: the number is more than 6. Then $P(E|F)$ is",
+    "topic": "Conditional probability",
+    "hint": "What is $P(F)$?",
+    "options": [
+      "$0$",
+      "$\\dfrac12$",
+      "not defined",
+      "$1$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** No outcome is more than 6, so $P(F)=0$ and there is nothing to divide by. $P(E|F)$ is defined only when $P(F)\\ne0$."
+  },
+  {
+    "id": "maths-ch-13-q14",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "$A$ is a subset of $B$, with $P(A)=0.2$ and $P(B)=0.5$. Then $P(A|B)$ is",
+    "topic": "Conditional probability",
+    "hint": "If $A\\subset B$, what is $A\\cap B$?",
+    "options": [
+      "$0.1$",
+      "$0.4$",
+      "$0.2$",
+      "$1$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $A\\cap B=A$, so $P(A|B)=\\dfrac{0.2}{0.5}=0.4$. It is never less than $P(A)$. The value 1 is $P(B|A)$."
+  },
+  {
+    "id": "maths-ch-13-q15",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "For events with non-zero probabilities, $P(A|B)>P(A)$. Then",
+    "topic": "Conditional probability",
+    "hint": "Write the condition with $P(A\\cap B)$.",
+    "options": [
+      "$P(B|A)<P(B)$",
+      "$P(A\\cap B)<P(A)P(B)$",
+      "$P(B|A)>P(B)$",
+      "$P(B|A)=P(B)$"
+    ],
+    "answer": "C",
+    "model_answer": "**(C)** $P(A|B)>P(A)$ means $P(A\\cap B)>P(A)P(B)$. Divide by $P(A)$: $P(B|A)>P(B)$. If one event is good news for the other, the news works both ways."
+  },
+  {
+    "id": "maths-ch-13-q16",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "Each entry of a $2\\times2$ determinant is 0 or 1, chosen independently with probability $\\dfrac12$ each. The probability that its value is zero is",
+    "topic": "Independent events",
+    "hint": "$ad-bc=0$ means $ad=bc$. How often is a product of two entries equal to 1?",
+    "options": [
+      "$\\dfrac{3}{16}$",
+      "$\\dfrac38$",
+      "$\\dfrac12$",
+      "$\\dfrac58$"
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** $P(ad=1)=\\dfrac14$ and $P(ad=0)=\\dfrac34$, and the same for $bc$, independently. $P(ad=bc)=\\dfrac{1}{16}+\\dfrac{9}{16}=\\dfrac58$."
+  },
+  {
+    "id": "maths-ch-13-q17",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "$X$ takes the values 1, 2, 3 with $P(X=x)=kx$. The mean of $X$ is",
+    "topic": "Mean of a random variable",
+    "hint": "First find $k$ from the total.",
+    "options": [
+      "$2$",
+      "$\\dfrac73$",
+      "$\\dfrac{14}{3}$",
+      "$\\dfrac{7}{9}$"
+    ],
+    "answer": "B",
+    "model_answer": "**(B)** $k+2k+3k=1$ gives $k=\\dfrac16$. Mean $=\\sum x(kx)=\\dfrac{1+4+9}{6}=\\dfrac73$."
+  },
+  {
+    "id": "maths-ch-13-q18",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A boy speaks the truth with probability $\\dfrac34$. A fair coin is tossed and he reports a head. The probability that it was a head is",
+    "topic": "Bayes' theorem",
+    "hint": "Write both paths to the report \"head\".",
+    "options": [
+      "$\\dfrac34$",
+      "$\\dfrac12$",
+      "$\\dfrac38$",
+      "$\\dfrac14$"
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $\\dfrac{\\frac12\\cdot\\frac34}{\\frac12\\cdot\\frac34+\\frac12\\cdot\\frac14}=\\dfrac34$. Head and tail start equal, so his honesty alone decides. For a rare result, such as a six, the answer would be smaller."
+  },
+  {
+    "id": "maths-ch-13-q19",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** Two balls are drawn without replacement from a bag of 4 red and 6 blue balls. The probability that the second is red is $\\dfrac25$.<br>**Reason (R):** By the theorem of total probability, $P(R_2)=P(R_1)P(R_2|R_1)+P(R_1^{\\prime})P(R_2|R_1^{\\prime})$.",
+    "topic": "Total probability",
+    "hint": "Put the numbers into R.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**(A)** $\\dfrac{4}{10}\\cdot\\dfrac39+\\dfrac{6}{10}\\cdot\\dfrac49=\\dfrac{36}{90}=\\dfrac25$. R is true and gives A."
+  },
+  {
+    "id": "maths-ch-13-q20",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Assertion (A):** The mean of a random variable is always one of the values it takes.<br>**Reason (R):** $E(X)=\\sum x_ip_i$ is an average of the values, weighted by their probabilities.",
+    "topic": "Mean of a random variable",
+    "hint": "Think of the number of heads in one toss.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**(D)** One toss of a coin: $X=0,1$ and the mean is $\\dfrac12$, which is not a value of $X$. A is false. R is the correct definition."
+  },
+  {
+    "id": "maths-ch-13-q21",
+    "chapter": "ch-13",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "By Bayes' theorem, $P(E_3\\mid D)=\\dfrac{P(E_3)P(D\\mid E_3)}{P(D)}=\\dfrac{0.007}{0.018}=\\dfrac{7}{18}$",
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Two dice are thrown. Find the probability that at least one die shows a 4, given that the sum is a multiple of 5.",
+    "topic": "Conditional probability",
+    "hint": "The sum can be 5 or 10. List both.",
     "scheme": [
-     {
-      "step": "Bayes' theorem written and substituted",
-      "marks": 1
-     },
-     {
-      "step": "$\\dfrac{7}{18}$",
-      "marks": 1
-     }
-    ]
-   }
-  ],
-  "topic": "Total probability and Bayes' theorem",
-  "hint": "Part (i) is the denominator of part (ii).",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-19",
-  "chapter": "ch-13",
-  "type": "ar",
-  "marks": 1,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "**Assertion (A):** An unbiased die is thrown. The probability of getting a prime number, given that the number is odd, is $\\dfrac23$.<br>**Reason (R):** For any two events $A$ and $B$, $P(A\\mid B)=\\dfrac{P(A\\cup B)}{P(B)}$.",
-  "options": [
-   "Both A and R are true, and R is the correct explanation of A.",
-   "Both A and R are true, but R is not the correct explanation of A.",
-   "A is true, but R is false.",
-   "A is false, but R is true."
-  ],
-  "answer": "C",
-  "model_answer": "**(c).** Odd outcomes: $\\{1,3,5\\}$; primes among them: $\\{3,5\\}$, so the probability is $\\dfrac23$ and A is true. R is false: the definition is $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}$, $P(B)\\ne0$.",
-  "topic": "Conditional probability",
-  "hint": "Is it the union or the intersection in the numerator?",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: published copies differ on the formula printed in the Reason (∪ or ∩); the ∪ form is used here, which agrees with the answer (C) in the published keys."
- },
- {
-  "id": "maths-pyq26-31a",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "Bag I has 3 red and 4 white balls; Bag II has 8 red and 6 white balls. A die is thrown: if it shows a number less than 3, a ball is drawn at random from Bag I, otherwise from Bag II. Find the probability that the ball drawn is red.",
-  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet $E_1$: the die shows 1 or 2 (Bag I is used), $E_2$: the die shows 3, 4, 5 or 6 (Bag II is used), $A$: the ball drawn is red.\n\n$P(E_1)=\\dfrac26=\\dfrac13$, $P(E_2)=\\dfrac23$; $P(A\\mid E_1)=\\dfrac37$, $P(A\\mid E_2)=\\dfrac{8}{14}=\\dfrac47$\n\nBy the <u>theorem of total probability</u>: <mark>$P(A)=P(E_1)P(A\\mid E_1)+P(E_2)P(A\\mid E_2)$</mark> $=\\dfrac13\\cdot\\dfrac37+\\dfrac23\\cdot\\dfrac47=\\dfrac{3}{21}+\\dfrac{8}{21}$\n\n$$\\boxed{P(\\text{red})=\\dfrac{11}{21}}$$\n\n:::tip Your answer must contain\n- the events defined in words\n- the theorem named and written\n- the answer as a fraction in lowest terms\n:::\n\n**Marks are lost for:** taking each bag with probability $\\dfrac12$: the die decides the bag.",
-  "scheme": [
-   {
-    "step": "Events defined; $P(E_1)=\\dfrac13$, $P(E_2)=\\dfrac23$",
-    "marks": 1
-   },
-   {
-    "step": "$P(A\\mid E_1)=\\dfrac37$, $P(A\\mid E_2)=\\dfrac47$",
-    "marks": 1
-   },
-   {
-    "step": "Total probability applied: $\\dfrac{11}{21}$",
-    "marks": 1
-   }
-  ],
-  "topic": "Total probability",
-  "hint": "The die makes the two bags unequally likely.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-31b",
-  "chapter": "ch-13",
-  "type": "sa3",
-  "marks": 3,
-  "stars": 2,
-  "label": "PYQ (2026)",
-  "stem": "The probability that at least one of two events $X$ and $Y$ occurs is $a$, and the probability that exactly one of them occurs is $b$. Prove that $P(X')+P(Y')=2-2a+b$.",
-  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n**Given:** $P(X\\cup Y)=a$, so $P(X)+P(Y)-P(X\\cap Y)=a$ … (1)\n\nExactly one occurs: <mark>$P(X)+P(Y)-2P(X\\cap Y)=b$</mark> … (2)\n\n(1) − (2): $P(X\\cap Y)=a-b$. Putting this in (1): $P(X)+P(Y)=2a-b$.\n\n$P(X')+P(Y')=[1-P(X)]+[1-P(Y)]=2-(2a-b)=2-2a+b$. **Hence proved.**\n\n:::tip Your answer must contain\n- both given statements turned into equations\n- $P(\\text{exactly one})=P(X)+P(Y)-2P(X\\cap Y)$\n- 'Hence proved'\n:::\n\n**Marks are lost for:** assuming $X$ and $Y$ are independent or mutually exclusive: nothing in the question says so.",
-  "scheme": [
-   {
-    "step": "$P(X)+P(Y)-P(X\\cap Y)=a$",
-    "marks": 0.5
-   },
-   {
-    "step": "$P(X)+P(Y)-2P(X\\cap Y)=b$",
-    "marks": 1
-   },
-   {
-    "step": "$P(X\\cap Y)=a-b$ and $P(X)+P(Y)=2a-b$",
-    "marks": 1
-   },
-   {
-    "step": "Complements used and the result",
-    "marks": 0.5
-   }
-  ],
-  "topic": "Addition theorem",
-  "hint": "Write 'at least one' and 'exactly one' in terms of $P(X)$, $P(Y)$ and $P(X\\cap Y)$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
- },
- {
-  "id": "maths-pyq26-37",
-  "chapter": "ch-13",
-  "type": "case",
-  "marks": 4,
-  "stars": 3,
-  "label": "PYQ (2026)",
-  "stem": "**Online jackpot.** A jackpot has one first prize of ₹3,00,000, two second prizes of ₹2,00,000 each and three third prizes of ₹50,000 each. In all 1,00,000 tickets were sold, and a person bought one ticket.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "What are the possible amounts the person can win?",
-    "marks": 1,
-    "model_answer": "₹3,00,000, ₹2,00,000, ₹50,000 or nothing (₹0).",
-    "scheme": [
-     {
-      "step": "The three prize amounts (and no prize)",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "Find the probability that the person wins at least ₹2,00,000.<br>**OR** Find the probability that the person wins nothing.",
+      {
+        "step": "$n(F)=7$, listed",
+        "marks": 1
+      },
+      {
+        "step": "$n(E\\cap F)=4$ and $\\dfrac47$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$F$: the sum is <u>5 or 10</u>\n\n$(1,4),(2,3),(3,2),(4,1),$ $(4,6),(5,5),(6,4)$: $n(F)=7$\n\n$E\\cap F$ (a 4 as well): <mark>$(1,4),(4,1),(4,6),(6,4)$</mark>, so $n(E\\cap F)=4$\n\n$$\\boxed{P(E|F)=\\dfrac47}$$\n\n:::tip Your answer must contain\n- both sums, 5 and 10\n- the seven outcomes listed\n- the boxed fraction\n:::\n\n**Marks are lost for:** forgetting the sum 10; dividing by 36."
+  },
+  {
+    "id": "maths-ch-13-q22",
+    "chapter": "ch-13",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "Tickets winning ₹2,00,000 or more: $1+2=3$. $P=\\dfrac{3}{100000}$.<br>**OR:** prize-winning tickets: $1+2+3=6$. <mark>$P(\\text{no prize})=1-\\dfrac{6}{100000}=\\dfrac{99994}{100000}=\\dfrac{49997}{50000}$</mark>",
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "$P(A)=\\dfrac23$, $P(B)=\\dfrac35$ and $P(A'\\cup B')=\\dfrac35$. Are $A$ and $B$ independent?",
+    "topic": "Independent events",
+    "hint": "$A'\\cup B'$ is the complement of $A\\cap B$.",
     "scheme": [
-     {
-      "step": "Favourable tickets counted: 3 (OR: 6 winning tickets)",
-      "marks": 1
-     },
-     {
-      "step": "$\\dfrac{3}{100000}$ (OR: $\\dfrac{49997}{50000}$)",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "iii",
-    "stem": "The person also buys one ticket in another jackpot, where the chance of winning is 1 in 1,00,000. Find the probability that the person wins on exactly one of the two tickets.",
-    "marks": 1,
-    "model_answer": "$P(\\text{win on first})=\\dfrac{6}{10^5}$, $P(\\text{win on second})=\\dfrac{1}{10^5}$; the two are independent.<br>$P(\\text{exactly one})=\\dfrac{6}{10^5}\\left(1-\\dfrac{1}{10^5}\\right)+\\dfrac{1}{10^5}\\left(1-\\dfrac{6}{10^5}\\right)=\\dfrac{599994+99994}{10^{10}}=\\dfrac{699988}{10^{10}}$ (about $7\\times10^{-5}$). Here 'wins' on the first ticket is read as winning any prize.",
-    "scheme": [
-     {
-      "step": "$P(A)P(B')+P(A')P(B)=\\dfrac{699988}{10^{10}}$",
-      "marks": 1
-     }
-    ]
-   }
-  ],
-  "topic": "Probability of events",
-  "hint": "Count the winning tickets. For 'exactly one', add the two ways it can happen.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. Adapted: part (iii) is ambiguous about what 'wins' means on the first ticket; the reading used is stated in the answer."
- },
- {
-  "id": "maths-w20261122-ch-13-01",
-  "chapter": "ch-13",
-  "type": "mcq",
-  "marks": 1,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "If $P(B)=0.4$ and $P(A\\cap B)=0.12$, then $P(A\\mid B)$ is equal to",
-  "options": [
-   "$0.48$",
-   "$0.3$",
-   "$0.4$",
-   "$0.12$"
-  ],
-  "answer": "B",
-  "model_answer": "**(B)** $P(A\\mid B)=\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{0.12}{0.4}=0.3$. The value $0.4$ is $P(B)$ and $0.12$ is $P(A\\cap B)$; neither is the ratio.",
-  "topic": "Conditional probability",
-  "hint": "Divide the probability of both events by the probability of the given event."
- },
- {
-  "id": "maths-w20261122-ch-13-02",
-  "chapter": "ch-13",
-  "type": "case",
-  "marks": 4,
-  "stars": 2,
-  "label": "PYQ-style",
-  "stem": "**Two draws.** A box holds $5$ red and $3$ blue balls. Two balls are drawn one after another, <u>without</u> replacement. Let $R_1$ be the event that the first ball is red and $B_2$ the event that the second ball is blue.",
-  "parts": [
-   {
-    "id": "i",
-    "stem": "Find the probability that both balls are red.",
-    "marks": 1,
-    "model_answer": "$P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$ [1]",
-    "scheme": [
-     {
-      "step": "$P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "ii",
-    "stem": "Find $P(B_2)$, the probability that the second ball is blue.",
-    "marks": 1,
-    "model_answer": "$P(B_2)=P(R_1\\cap B_2)+P(B_1\\cap B_2)=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27=\\dfrac{15}{56}+\\dfrac{6}{56}=\\dfrac38$ [1]",
-    "scheme": [
-     {
-      "step": "$P(B_2)=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27=\\dfrac{21}{56}=\\dfrac38$",
-      "marks": 1
-     }
-    ]
-   },
-   {
-    "id": "iii",
-    "stem": "Given that the second ball is blue, find the probability that the first ball was red.",
+      {
+        "step": "$P(A\\cap B)=\\dfrac25$",
+        "marks": 1
+      },
+      {
+        "step": "Compared with $P(A)P(B)=\\dfrac25$; independent",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nBy De Morgan's law <u>$A'\\cup B'=(A\\cap B)'$</u>\n\n$P(A\\cap B)=1-\\dfrac35=\\dfrac25$\n\n$P(A)P(B)=\\dfrac23\\times\\dfrac35=\\dfrac25$\n\n<mark>$P(A\\cap B)=P(A)P(B)$</mark>\n\n$$\\boxed{A\\text{ and }B\\text{ are independent}}$$\n\n:::tip Your answer must contain\n- De Morgan's law\n- both numbers, found separately\n- the conclusion in words\n:::\n\n**Marks are lost for:** assuming independence to find $P(A\\cap B)$."
+  },
+  {
+    "id": "maths-ch-13-q23",
+    "chapter": "ch-13",
+    "type": "vsa2",
     "marks": 2,
-    "model_answer": "$P(R_1\\mid B_2)=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}=\\dfrac{15/56}{3/8}=\\dfrac{15}{56}\\times\\dfrac83=\\dfrac57$ [2]",
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "In a hostel 45% of the students play cricket, 30% play chess and 15% play both. A student is chosen at random. Find the probability that the student (i) plays neither, (ii) plays cricket, given that the student plays chess.",
+    "topic": "Conditional probability",
+    "hint": "For (ii) the chess players are the whole.",
     "scheme": [
-     {
-      "step": "$P(R_1\\mid B_2)=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}$ with $P(R_1\\cap B_2)=\\dfrac{15}{56}$",
-      "marks": 1
-     },
-     {
-      "step": "$=\\dfrac{15/56}{3/8}=\\dfrac57$",
-      "marks": 1
-     }
-    ]
-   }
-  ],
-  "model_answer": "*How much to write: about 14 lines · 10 minutes. Name the paths, then answer part by part.*\n\n**Given:** 5 red and 3 blue balls; two draws without replacement<br>\n**To find:** <u>(i)</u> $P(\\text{both red})$; <u>(ii)</u> $P(B_2)$; <u>(iii)</u> $P(R_1\\mid B_2)$\n\n**(i)** Both red: $P(R_1\\cap R_2)=\\dfrac58\\times\\dfrac47=\\dfrac{5}{14}$.\n\n**(ii)** The second ball is blue along two paths, red then blue or blue then blue, so by <u>total probability</u>:\n\n$$\\begin{aligned}P(B_2)&=\\dfrac58\\times\\dfrac37+\\dfrac38\\times\\dfrac27\\\\&=\\dfrac{15}{56}+\\dfrac{6}{56}=\\dfrac38\\end{aligned}$$\n\n**(iii)** By <u>conditional probability</u>, divide the red-then-blue path by all paths ending in a blue second ball:\n\n$$\\begin{aligned}P(R_1\\mid B_2)&=\\dfrac{P(R_1\\cap B_2)}{P(B_2)}\\\\&=\\dfrac{15/56}{3/8}=\\dfrac{15}{56}\\times\\dfrac{8}{3}\\end{aligned}$$\n\n$$\\boxed{P(R_1\\mid B_2)=\\dfrac57}$$\n\n:::tip Your answer must contain\n- the two paths named in part (ii) and their products\n- the total probability $P(B_2)=\\dfrac38$ in the denominator of part (iii)\n- the boxed answer for each part\n:::\n\n**Marks are lost for:** multiplying $\\dfrac58\\times\\dfrac37$ as if the balls were replaced; in part (iii) dividing by $P(R_1)$ instead of $P(B_2)$; leaving part (iii) as $\\dfrac{15}{21}$ instead of the lowest terms $\\dfrac57$.",
-  "topic": "Conditional probability",
-  "hint": "Multiply along each path; for part (iii) divide the red-then-blue path by the total probability of a blue second ball."
- }
+      {
+        "step": "(i) $0.40$",
+        "marks": 1
+      },
+      {
+        "step": "(ii) $\\dfrac12$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$C$: cricket, $H$: chess; $P(C)=0.45$, $P(H)=0.30$, $P(C\\cap H)=0.15$\n\n**(i)** $P(C\\cup H)=0.45+0.30-0.15=0.60$\n\n$$P(\\text{neither})=\\boxed{0.40}$$\n\n**(ii)** <u>Given chess</u>, divide by $P(H)$: <mark>$P(C|H)=\\dfrac{0.15}{0.30}$</mark>\n\n$$\\boxed{\\dfrac12}$$\n\n:::tip Your answer must contain\n- the addition rule in (i)\n- the right denominator in (ii)\n:::\n\n**Marks are lost for:** dividing by 0.45 in (ii), which gives the chance of chess given cricket."
+  },
+  {
+    "id": "maths-ch-13-q24",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A die is thrown three times. Find the probability of getting a six at least once.",
+    "topic": "At least one",
+    "hint": "Find the chance of no six at all.",
+    "scheme": [
+      {
+        "step": "$P(\\text{no six})=\\left(\\dfrac56\\right)^3$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{91}{216}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 4 lines · 2 minutes.*\n\nThe throws are <u>independent</u>.\n\n$P(\\text{no six})=\\left(\\dfrac56\\right)^3=\\dfrac{125}{216}$\n\n<mark>$P(\\text{at least one})=1-P(\\text{none})$</mark>\n\n$$=1-\\dfrac{125}{216}=\\boxed{\\dfrac{91}{216}}$$\n\n:::tip Your answer must contain\n- the complement\n- the cube of $\\frac56$\n:::\n\n**Marks are lost for:** adding $\\frac16$ three times to get $\\frac12$."
+  },
+  {
+    "id": "maths-ch-13-q25",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "A box has 10 bulbs, 3 of them defective. Two are drawn at random without replacement. Find the probability distribution of the number of defective bulbs, and its mean.",
+    "topic": "Probability distribution and mean",
+    "hint": "One defective bulb can come in two orders.",
+    "scheme": [
+      {
+        "step": "$X=0,1,2$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac{7}{15},\\dfrac{7}{15},\\dfrac{1}{15}$",
+        "marks": 1.5
+      },
+      {
+        "step": "Mean $\\dfrac35$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 11 lines · 6 minutes.*\n\nLet $X$ = number of defective bulbs; <u>$X=0,1,2$</u>\n\n$P(X=0)=\\dfrac{7}{10}\\cdot\\dfrac69=\\dfrac{7}{15}$\n\n$P(X=1)=$ <mark>$2$</mark> $\\cdot\\,\\dfrac{3}{10}\\cdot\\dfrac79=\\dfrac{7}{15}$\n\n$P(X=2)=\\dfrac{3}{10}\\cdot\\dfrac29=\\dfrac{1}{15}$\n\n| $X$ | $P(X)$ | $X\\,P(X)$ |\n|---|---|---|\n| 0 | $\\tfrac{7}{15}$ | 0 |\n| 1 | $\\tfrac{7}{15}$ | $\\tfrac{7}{15}$ |\n| 2 | $\\tfrac{1}{15}$ | $\\tfrac{2}{15}$ |\n\nCheck: $7+7+1=15$\n\n$$E(X)=\\dfrac{9}{15}=\\boxed{\\dfrac35}$$\n\n:::tip Your answer must contain\n- $X$ defined, with its values\n- the table with total 1\n- the mean, boxed\n:::\n\n**Marks are lost for:** missing the factor 2; treating the draws as with replacement."
+  },
+  {
+    "id": "maths-ch-13-q26",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Three students solve a problem independently with probabilities $\\dfrac12$, $\\dfrac13$ and $\\dfrac14$. Find the probability that (a) the problem is solved, (b) exactly one of them solves it.",
+    "topic": "Independent events",
+    "hint": "(b) has three cases, each with one success and two failures.",
+    "scheme": [
+      {
+        "step": "Complements $\\dfrac12,\\dfrac23,\\dfrac34$",
+        "marks": 0.5
+      },
+      {
+        "step": "(a) $\\dfrac34$",
+        "marks": 1
+      },
+      {
+        "step": "(b) three cases, $\\dfrac{11}{24}$",
+        "marks": 1.5
+      }
+    ],
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$P(A')=\\dfrac12$, $P(B')=\\dfrac23$, $P(C')=\\dfrac34$\n\n**(a)** <u>Solved = at least one solves it</u>\n\n$$1-\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34=\\boxed{\\dfrac34}$$\n\n**(b)** <mark>One solves it and the other two do not</mark>: three cases\n\n$$\\begin{aligned}&\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34+\\dfrac12\\cdot\\dfrac13\\cdot\\dfrac34\\\\&\\quad+\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac14\\\\&=\\dfrac{6}{24}+\\dfrac{3}{24}+\\dfrac{2}{24}\\end{aligned}$$\n\n$$\\boxed{\\dfrac{11}{24}}$$\n\n:::tip Your answer must contain\n- the three complements\n- 1 minus none in (a)\n- all three cases in (b)\n:::\n\n**Marks are lost for:** leaving out the failures in (b), which gives $\\frac12+\\frac13+\\frac14>1$."
+  },
+  {
+    "id": "maths-ch-13-q27",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "If $E$ and $F$ are independent events, prove that $E'$ and $F'$ are also independent.",
+    "topic": "Independent events",
+    "hint": "$E'\\cap F'$ is the complement of $E\\cup F$.",
+    "scheme": [
+      {
+        "step": "$P(E'\\cap F')=1-P(E\\cup F)$",
+        "marks": 1
+      },
+      {
+        "step": "Addition rule and independence used",
+        "marks": 1
+      },
+      {
+        "step": "Factorised to $P(E')P(F')$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 7 lines · 4 minutes.*\n\n**Given:** $P(E\\cap F)=P(E)P(F)$\n\nBy De Morgan's law <u>$E'\\cap F'=(E\\cup F)'$</u>, so\n\n$$\\begin{aligned}P(E'\\cap F')&=1-P(E\\cup F)\\\\&=1-P(E)-P(F)\\\\&\\quad+P(E)P(F)\\end{aligned}$$\n\n<mark>$=[1-P(E)]\\,[1-P(F)]$</mark>\n\n$$\\boxed{P(E'\\cap F')=P(E')P(F')}$$\n\nHence $E'$ and $F'$ are independent.\n\n:::tip Your answer must contain\n- De Morgan's law\n- the line where independence is used\n- the factorised form and a closing sentence\n:::\n\n**Marks are lost for:** proving it with numbers; writing the result in the first line."
+  },
+  {
+    "id": "maths-ch-13-q28",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A and B throw a pair of dice in turn, A first. The first to get a sum of 9 wins. Find the probability that A wins.",
+    "topic": "Independent trials",
+    "hint": "A can win on throw 1, 3, 5, … What is the ratio of this G.P.?",
+    "scheme": [
+      {
+        "step": "$p=\\dfrac19$, $q=\\dfrac89$",
+        "marks": 1
+      },
+      {
+        "step": "Infinite G.P. written",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{9}{17}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\nSum 9: $(3,6),(4,5),(5,4),(6,3)$, so $p=\\dfrac{4}{36}=\\dfrac19$, $q=\\dfrac89$\n\nA wins on throw 1, 3, 5, …; before each, <u>both have missed</u>:\n\n$$P(A)=p+q^2p+q^4p+\\dots$$\n\n<mark>An infinite G.P. with $a=p$, $r=q^2$</mark>\n\n$$P(A)=\\dfrac{1/9}{1-64/81}=\\dfrac19\\times\\dfrac{81}{17}$$\n\n$$\\boxed{P(A\\text{ wins})=\\dfrac{9}{17}}$$\n\n:::tip Your answer must contain\n- the four outcomes with sum 9\n- the series, with ratio $q^2$\n- the boxed fraction\n:::\n\n**Marks are lost for:** using ratio $q$ instead of $q^2$."
+  },
+  {
+    "id": "maths-ch-13-q29",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "In a test with four options per question, a student knows the answer with probability $\\dfrac35$ and guesses otherwise. A guess is right with probability $\\dfrac14$. The answer is right. Find the probability that the student knew it.",
+    "topic": "Bayes' theorem",
+    "hint": "If the student knows it, how sure is a right answer?",
+    "scheme": [
+      {
+        "step": "Events and $\\dfrac35,\\dfrac25$",
+        "marks": 1
+      },
+      {
+        "step": "$P(A|E_1)=1$, $P(A|E_2)=\\dfrac14$",
+        "marks": 1
+      },
+      {
+        "step": "Bayes' theorem, $\\dfrac67$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$E_1$: the student knows it, $E_2$: the student guesses; $A$: <u>the answer is right</u>\n\n$P(E_1)=\\dfrac35$, $P(E_2)=\\dfrac25$\n\n<mark>$P(A|E_1)=1$</mark>, $P(A|E_2)=\\dfrac14$\n\nBy Bayes' theorem\n\n$$P(E_1|A)=\\dfrac{\\frac35\\cdot1}{\\frac35\\cdot1+\\frac25\\cdot\\frac14}=\\dfrac{3/5}{7/10}$$\n\n$$\\boxed{\\dfrac67}$$\n\n:::tip Your answer must contain\n- the two events and the observed event\n- $P(A|E_1)=1$ written down\n- the theorem by name\n:::\n\n**Marks are lost for:** leaving out $P(A|E_1)=1$; taking the guess as $\\frac12$."
+  },
+  {
+    "id": "maths-ch-13-q30",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Bag I has 2 red and 3 black balls; Bag II has 3 red and 3 black. A ball is moved from Bag I to Bag II without being looked at. Then a ball drawn from Bag II is red. Find the probability that the moved ball was black.",
+    "topic": "Bayes' theorem",
+    "hint": "The hidden causes are the two colours of the moved ball. Bag II now has 7 balls.",
+    "scheme": [
+      {
+        "step": "Causes and $\\dfrac25,\\dfrac35$",
+        "marks": 1
+      },
+      {
+        "step": "$P(A|E_1)=\\dfrac47$, $P(A|E_2)=\\dfrac37$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{9}{17}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$E_1$: a red ball is moved, $E_2$: a black ball is moved; $A$: the ball drawn is <u>red</u>\n\n$P(E_1)=\\dfrac25$, $P(E_2)=\\dfrac35$\n\n<mark>Bag II now has 7 balls</mark>: $P(A|E_1)=\\dfrac47$, $P(A|E_2)=\\dfrac37$\n\n$$P(E_2|A)=\\dfrac{\\frac35\\cdot\\frac37}{\\frac25\\cdot\\frac47+\\frac35\\cdot\\frac37}=\\dfrac{9}{8+9}$$\n\n$$\\boxed{\\dfrac{9}{17}}$$\n\n:::tip Your answer must contain\n- the two causes\n- 7 balls in Bag II, and the changed number of red\n- the boxed fraction\n:::\n\n**Marks are lost for:** keeping 6 balls in Bag II."
+  },
+  {
+    "id": "maths-ch-13-q31",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "$X$ takes the values 0, 1, 2, 3 with probabilities $k,\\ 4k^2,\\ 2k,\\ 6k^2$. Find (i) $k$, (ii) $P(X<2)$, (iii) the mean of $X$.",
+    "topic": "Probability distribution and mean",
+    "hint": "The total gives a quadratic. One root must go.",
+    "scheme": [
+      {
+        "step": "$10k^2+3k-1=0$, $k=\\dfrac15$",
+        "marks": 1.5
+      },
+      {
+        "step": "$\\dfrac{9}{25}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac{42}{25}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 10 lines · 5 minutes.*\n\n**(i)** <u>Total is 1</u>: $10k^2+3k-1=0$\n\n$(5k-1)(2k+1)=0$\n\n<mark>$k\\ne-\\dfrac12$, since a probability cannot be negative</mark>\n\n$$\\boxed{k=\\dfrac15}$$\n\nThe probabilities are $\\dfrac{5}{25},\\dfrac{4}{25},\\dfrac{10}{25},\\dfrac{6}{25}.$\n\n**(ii)** $P(X<2)=\\dfrac{5+4}{25}=\\boxed{\\dfrac{9}{25}}$\n\n**(iii)** $\\sum x_ip_i=\\dfrac{0+4+20+18}{25}=\\boxed{\\dfrac{42}{25}}$\n\n:::tip Your answer must contain\n- the total set equal to 1\n- the reason for rejecting the other root\n- all three answers\n:::\n\n**Marks are lost for:** rejecting $-\\frac12$ without a reason; including $X=2$ in $P(X<2)$."
+  },
+  {
+    "id": "maths-ch-13-q32",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "Two different numbers are drawn at random from 1, 2, 3, 4. Let $X$ be the larger one. Find the probability distribution and the mean of $X$.",
+    "topic": "Probability distribution and mean",
+    "hint": "There are six pairs. What is the smallest possible $X$?",
+    "scheme": [
+      {
+        "step": "$X=2,3,4$",
+        "marks": 0.5
+      },
+      {
+        "step": "$\\dfrac16,\\dfrac26,\\dfrac36$",
+        "marks": 1.5
+      },
+      {
+        "step": "$\\dfrac{10}{3}$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nPairs: ${}^4C_2=6$, equally likely\n\n<u>$X$ can be 2, 3 or 4</u> (never 1)\n\n$X=2$: $\\{1,2\\}$; $\\ X=3$: $\\{1,3\\},\\{2,3\\}$; $\\ X=4$: $\\{1,4\\},\\{2,4\\},\\{3,4\\}$\n\n| $X$ | $P(X)$ | $X\\,P(X)$ |\n|---|---|---|\n| 2 | $\\tfrac16$ | $\\tfrac26$ |\n| 3 | $\\tfrac26$ | $\\tfrac66$ |\n| 4 | $\\tfrac36$ | $\\tfrac{12}{6}$ |\n\n<mark>$E(X)=\\sum x_ip_i=\\dfrac{20}{6}$</mark>\n\n$$\\boxed{E(X)=\\dfrac{10}{3}}$$\n\n:::tip Your answer must contain\n- the six pairs\n- the table with total 1\n- the boxed mean\n:::\n\n**Marks are lost for:** counting ordered pairs in one place and unordered in another; listing $X=1$."
+  },
+  {
+    "id": "maths-ch-13-q33",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A girl throws a die. If it shows 1 or 2 she tosses a coin twice; otherwise she tosses it once. She gets exactly one head. Find the probability that the die showed 1 or 2. Compare it with the probability before the tosses.",
+    "topic": "Bayes' theorem",
+    "hint": "Exactly one head in two tosses: HT or TH.",
+    "scheme": [
+      {
+        "step": "Causes $\\dfrac13,\\dfrac23$",
+        "marks": 1
+      },
+      {
+        "step": "$P(A|E_1)=\\dfrac12$, $P(A|E_2)=\\dfrac12$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac13$, unchanged",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$E_1$: the die shows 1 or 2, $E_2$: 3 to 6; $A$: <u>exactly one head</u>\n\n$P(E_1)=\\dfrac13$, $P(E_2)=\\dfrac23$\n\nTwo tosses: HT, TH out of 4, so $P(A|E_1)=\\dfrac12$. One toss: $P(A|E_2)=\\dfrac12$\n\n$$P(E_1|A)=\\dfrac{\\frac13\\cdot\\frac12}{\\frac13\\cdot\\frac12+\\frac23\\cdot\\frac12}=\\boxed{\\dfrac13}$$\n\n<mark>The same as before the tosses.</mark> The result is equally likely under both causes, so it is no clue: $E_1$ and $A$ are independent.\n\n:::tip Your answer must contain\n- both conditional probabilities\n- the theorem used\n- the comparison in one sentence\n:::\n\n**Marks are lost for:** taking exactly one head in two tosses as $\\frac14$."
+  },
+  {
+    "id": "maths-ch-13-q34",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "Machine A makes 60% of the items in a factory and machine B makes 40%. Of their items 2% and 1% are defective. An item is picked at random and found defective. Find the probability that it was made by B. Is it fair to say \"B makes 40% of the items, so it makes 40% of the bad ones\"?",
+    "topic": "Bayes' theorem",
+    "hint": "Two paths end in *defective*.",
+    "scheme": [
+      {
+        "step": "Events defined",
+        "marks": 1
+      },
+      {
+        "step": "Four probabilities",
+        "marks": 1
+      },
+      {
+        "step": "Bayes' theorem",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac14$",
+        "marks": 1
+      },
+      {
+        "step": "The remark answered with a reason",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 13 lines · 8 minutes.*\n\n$E_1$: made by A, $E_2$: made by B; $D$: the item is <u>defective</u>\n\n$P(E_1)=0.60$, $P(E_2)=0.40$\n\n$P(D|E_1)=0.02$, $P(D|E_2)=0.01$\n\nBy <u>Bayes' theorem</u>\n\n$$P(E_2|D)=\\dfrac{P(E_2)P(D|E_2)}{\\sum P(E_k)P(D|E_k)}$$\n\n$$=\\dfrac{0.004}{0.012+0.004}=\\boxed{\\dfrac14}$$\n\n**The remark:** not fair. <mark>B makes 40% of all items but only 25% of the defective ones</mark>, because its rate of defects is half of A's. The share of the blame depends on share × rate, not on share alone.\n\n:::tip Your answer must contain\n- events in words\n- the theorem by name\n- the boxed fraction\n- a sentence that compares 40% with 25%\n:::\n\n**Marks are lost for:** writing 0.004 as the answer; not naming the events."
+  },
+  {
+    "id": "maths-ch-13-q35",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "One card of a pack of 52 is lost. From the remaining cards two are drawn together, and both are aces. Find the probability that the lost card is an ace. Check your answer by a short argument.",
+    "topic": "Bayes' theorem",
+    "hint": "If an ace is lost, three aces are left among 51 cards.",
+    "scheme": [
+      {
+        "step": "Causes defined with priors",
+        "marks": 1
+      },
+      {
+        "step": "$P(A|E_1)$ and $P(A|E_2)$",
+        "marks": 1.5
+      },
+      {
+        "step": "Bayes' theorem used",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{1}{25}$",
+        "marks": 1
+      },
+      {
+        "step": "Check",
+        "marks": 0.5
+      }
+    ],
+    "model_answer": "*How much to write: about 14 lines · 8 minutes.*\n\n$E_1$: the lost card is an ace, $E_2$: it is not; $A$: <u>both cards drawn are aces</u>\n\n$P(E_1)=\\dfrac{4}{52}=\\dfrac{1}{13}$, $P(E_2)=\\dfrac{12}{13}$\n\n<mark>51 cards are left.</mark> If an ace is lost, 3 aces remain; otherwise 4:\n\n$$P(A|E_1)=\\dfrac{{}^3C_2}{{}^{51}C_2},\\quad P(A|E_2)=\\dfrac{{}^4C_2}{{}^{51}C_2}$$\n\nBy <u>Bayes' theorem</u>, cancelling ${}^{51}C_2$ and $13$:\n\n$$P(E_1|A)=\\dfrac{1\\times3}{1\\times3+12\\times6}=\\dfrac{3}{75}$$\n\n$$\\boxed{\\dfrac{1}{25}}$$\n\n**Check:** two aces have been seen. The lost card is one of the 50 cards not seen, and 2 of those are aces: $\\dfrac{2}{50}=\\dfrac{1}{25}.$\n\n:::tip Your answer must contain\n- the two causes\n- 3 or 4 aces among 51 cards\n- the cancelled fraction and the boxed answer\n:::\n\n**Marks are lost for:** using 52 cards after one is lost; the prior $\\frac{1}{52}$."
+  },
+  {
+    "id": "maths-ch-13-q36",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "A machine is set up correctly 3 times out of 4. Set up correctly, it makes good items with probability $\\dfrac45$; set up wrongly, with probability $\\dfrac25$. The first two items after a set-up are both good. Find the probability that the set-up is correct. How far has each good item moved the probability?",
+    "topic": "Bayes' theorem",
+    "hint": "Two good items: the probability is a product.",
+    "scheme": [
+      {
+        "step": "Causes and priors",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{16}{25}$ and $\\dfrac{4}{25}$",
+        "marks": 1
+      },
+      {
+        "step": "Bayes' theorem",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac{12}{13}$",
+        "marks": 1
+      },
+      {
+        "step": "After one item $\\dfrac67$, and the comparison",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n$E_1$: correct set-up, $E_2$: wrong set-up; $A$: <u>two good items</u>\n\n$P(E_1)=\\dfrac34$, $P(E_2)=\\dfrac14$\n\n<mark>$P(A|E_1)=\\left(\\dfrac45\\right)^2=\\dfrac{16}{25}$</mark>, $P(A|E_2)=\\left(\\dfrac25\\right)^2=\\dfrac{4}{25}$\n\nBy <u>Bayes' theorem</u>\n\n$$P(E_1|A)=\\dfrac{\\frac34\\cdot\\frac{16}{25}}{\\frac34\\cdot\\frac{16}{25}+\\frac14\\cdot\\frac{4}{25}}=\\dfrac{48}{52}$$\n\n$$\\boxed{\\dfrac{12}{13}}$$\n\n**After one good item** the answer would be\n\n$$\\dfrac{\\frac34\\cdot\\frac45}{\\frac34\\cdot\\frac45+\\frac14\\cdot\\frac25}=\\dfrac{12}{14}=\\dfrac67$$\n\nSo the probability moves from $0.75$ to about $0.86$ and then to about $0.92.$\n\n:::tip Your answer must contain\n- both squares\n- the prior written once, not squared\n- the values before, after one and after two items\n:::\n\n**Marks are lost for:** squaring the prior; using $\\frac45$ for two items."
+  },
+  {
+    "id": "maths-ch-13-q37",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 1,
+    "label": "PYQ-style",
+    "stem": "Bag I has 2 red and 2 white balls; Bag II has 3 red and 1 white. A bag is chosen at random and two balls are drawn from it together. Let $X$ be the number of red balls. Find (i) the probability distribution of $X$, (ii) its mean, (iii) the probability that Bag II was chosen, given that both balls are red.",
+    "topic": "Total probability and mean",
+    "hint": "Make one small table for each bag, then average the two tables.",
+    "scheme": [
+      {
+        "step": "Tables for the two bags",
+        "marks": 1.5
+      },
+      {
+        "step": "$\\dfrac{1}{12},\\dfrac{7}{12},\\dfrac{4}{12}$",
+        "marks": 1.5
+      },
+      {
+        "step": "Mean $\\dfrac54$",
+        "marks": 1
+      },
+      {
+        "step": "$\\dfrac34$",
+        "marks": 1
+      }
+    ],
+    "model_answer": "*How much to write: about 16 lines · 10 minutes.*\n\nTwo balls from four: ${}^4C_2=6$ pairs\n\n| $X$ | Bag I | Bag II |\n|---|---|---|\n| 0 | $\\tfrac16$ | 0 |\n| 1 | $\\tfrac46$ | $\\tfrac36$ |\n| 2 | $\\tfrac16$ | $\\tfrac36$ |\n\n**(i)** Each bag has probability $\\dfrac12$. By <u>total probability</u>:\n\n$P(X=0)=\\dfrac12\\left(\\dfrac16+0\\right)=\\dfrac{1}{12}$\n\n$P(X=1)=\\dfrac12\\left(\\dfrac46+\\dfrac36\\right)=\\dfrac{7}{12}$\n\n$P(X=2)=\\dfrac12\\left(\\dfrac16+\\dfrac36\\right)=\\dfrac{4}{12}$\n\nCheck: $1+7+4=12$\n\n**(ii)** <mark>$E(X)=\\dfrac{0+7+8}{12}$</mark>\n\n$$\\boxed{E(X)=\\dfrac54}$$\n\n**(iii)** By <u>Bayes' theorem</u>\n\n$$\\dfrac{\\frac12\\cdot\\frac36}{\\frac{4}{12}}=\\dfrac{3}{12}\\times\\dfrac{12}{4}=\\boxed{\\dfrac34}$$\n\n:::tip Your answer must contain\n- a table for each bag\n- the total checked\n- $P(X=2)$ used again as the denominator in (iii)\n:::\n\n**Marks are lost for:** adding the two tables without the factor $\\frac12$."
+  },
+  {
+    "id": "maths-ch-13-q38",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "**The health camp.** At a camp 2% of the visitors have a certain disease. A quick test is positive for 90% of those who have it, and also for 4% of those who do not. A visitor is tested.",
+    "topic": "Total probability and Bayes' theorem",
+    "hint": "Think of 10,000 visitors if the decimals confuse you.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the probability that the visitor does not have the disease and tests positive.",
+        "marks": 1,
+        "model_answer": "$0.98\\times0.04=0.0392$",
+        "scheme": [
+          {
+            "step": "$0.0392$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "Find the probability that the test is positive.",
+        "marks": 1,
+        "model_answer": "$0.02\\times0.90+0.0392=0.0180+0.0392=0.0572$",
+        "scheme": [
+          {
+            "step": "$0.0572$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "The test is positive. Find the probability that the visitor has the disease.<br>**OR** The test is negative. Find the probability that the visitor does not have the disease.",
+        "marks": 2,
+        "model_answer": "$\\dfrac{0.0180}{0.0572}=\\dfrac{45}{143}$, about 0.31.<br>**OR:** $\\dfrac{0.98\\times0.96}{1-0.0572}=\\dfrac{0.9408}{0.9428}=\\dfrac{2352}{2357}$, about 0.998.",
+        "scheme": [
+          {
+            "step": "Bayes' theorem with 0.0572 (OR: with 0.9428)",
+            "marks": 1
+          },
+          {
+            "step": "$\\dfrac{45}{143}$ (OR: $\\dfrac{2352}{2357}$)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n$E$: has the disease, $E'$: does not; $A$: the test is <u>positive</u>\n\n$P(E)=0.02$, $P(E')=0.98$; $\\ P(A|E)=0.90$, $P(A|E')=0.04$\n\n**(i)** $P(E'\\cap A)=0.98\\times0.04=\\boxed{0.0392}$\n\n**(ii)** By <u>total probability</u>\n\n$$P(A)=0.0180+0.0392=\\boxed{0.0572}$$\n\n**(iii)** By <u>Bayes' theorem</u>\n\n$$P(E|A)=\\dfrac{0.0180}{0.0572}=\\boxed{\\dfrac{45}{143}}$$\n\n<mark>Only about 31%</mark>: a second test is needed.\n\n**OR** $P(E'|A')=\\dfrac{0.98\\times0.96}{0.9428}=\\dfrac{0.9408}{0.9428}$\n\n$$\\boxed{\\dfrac{2352}{2357}}$$\n\nA negative result is far more reliable here than a positive one.\n\n:::tip Your answer must contain\n- events named\n- the total from (ii) used in (iii)\n- a fraction in lowest terms\n:::\n\n**Marks are lost for:** giving 0.90 as the answer to (iii); $P(A|E)$ is not $P(E|A)$."
+  },
+  {
+    "id": "maths-ch-13-q39",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "stem": "**Lights in the ward.** A hospital ward has mains power and a generator. On a stormy night the mains fails with probability 0.10 and the generator fails with probability 0.06. Both fail with probability 0.03.",
+    "topic": "Conditional probability",
+    "hint": "Draw two overlapping circles: only mains, both, only generator.",
+    "parts": [
+      {
+        "id": "i",
+        "stem": "Find the probability that only the mains fails.",
+        "marks": 1,
+        "model_answer": "$0.10-0.03=0.07$",
+        "scheme": [
+          {
+            "step": "$0.07$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "ii",
+        "stem": "The mains has failed. Find the probability that the generator fails too.",
+        "marks": 1,
+        "model_answer": "$\\dfrac{0.03}{0.10}=0.3$",
+        "scheme": [
+          {
+            "step": "$0.3$",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "iii",
+        "stem": "Are the two failures independent? What does this mean for the ward?<br>**OR** Find the probability that exactly one of the two fails.",
+        "marks": 2,
+        "model_answer": "$0.10\\times0.06=0.006\\ne0.03$, so they are not independent. When the mains fails, the generator is five times as likely to fail as usual.<br>**OR:** $0.07+(0.06-0.03)=0.10$",
+        "scheme": [
+          {
+            "step": "$P(M)P(G)=0.006$ compared with $0.03$ (OR: only mains 0.07, only generator 0.03)",
+            "marks": 1
+          },
+          {
+            "step": "Not independent, with the meaning (OR: $0.10$)",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: about 10 lines · 6 minutes.*\n\n$M$: the mains fails, $G$: the generator fails; $P(M)=0.10$, $P(G)=0.06$, $P(M\\cap G)=0.03$\n\n**(i)** $P(M\\cap G')=0.10-0.03=\\boxed{0.07}$\n\n**(ii)** <u>Given $M$</u>: $P(G|M)=\\dfrac{0.03}{0.10}=\\boxed{0.3}$\n\n**(iii)** $P(M)P(G)=0.10\\times0.06=0.006$\n\n<mark>$0.006\\ne0.03$, so $M$ and $G$ are not independent</mark>\n\nThe generator normally fails 6 times in 100. When the mains has failed, it fails 30 times in 100. The same storm probably hits both, so the backup is weakest exactly when it is needed.\n\n**OR** only $M$: $0.07$; only $G$: $0.06-0.03=0.03$\n\n$$\\boxed{0.10}$$\n\n:::tip Your answer must contain\n- events named\n- both sides of the independence test\n- a sentence about what it means\n:::\n\n**Marks are lost for:** multiplying $0.10\\times0.06$ for \"both\" although $0.03$ is given."
+  }
 ]

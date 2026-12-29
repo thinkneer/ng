@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths ch-13 · 2026-12-29 09:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -337,7 +336,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] maths ch-10 · 29 Dec 2026
 - [x] maths ch-11 · 29 Dec 2026
 - [x] maths ch-12 · 29 Dec 2026
-- [ ] maths ch-13
+- [x] maths ch-13 · 29 Dec 2026
 - [ ] biology ch-01 (NCERT pass done: recipe + innovation only)
 - [ ] biology ch-02 (NCERT pass done: recipe + innovation only)
 - [ ] biology ch-03
@@ -561,3 +560,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 06:37 UTC · Class 12 · maths ch-10 Vector Algebra (detailed pass) · 4 → 20 sections on one question (how much of this arrow goes along that one, and how much across?), 14 own drawings, first Sheets page of the chapter (medians, two inequalities, the treasure and the missing gallows, the angle inside methane), 24 → 48 questions, deck 12 → 15, 2 new videos (Khan Academy), 5 new dictionary entries, 2 timeline events, recipe 19 sections linked; X: not searched · reader shows vector hats shifted left when text is justified (note in status/class-12/maths.md) · next: maths ch-11
 - 2026-12-29 07:35 UTC · Class 12 · maths ch-11 Three Dimensional Geometry (detailed pass) · 5 → 20 sections on one idea (a point it passes through, and which way it goes), one room with a wire, a cable and a lamp carried to the end, 10 new drawings, first Sheets page of the chapter (shortest distance, four diagonals of a cube, the spider and the fly, two crossing flight paths), 21 → 46 questions, deck 10 → 15, 1 new video (Khan Academy India), 4 new dictionary entries, 2 timeline events, recipe 14 sections linked; X: not searched · next: maths ch-12
 - 2026-12-29 08:41 UTC · Class 12 · maths ch-12 Linear Programming (detailed pass) · 5 → 16 sections on one picture (slide a line across a region: where does it touch last?), one potter carried to the end, 12 own drawings, first Sheets page of the chapter (why a corner is enough, what one more kilogram of clay is worth, the cheapest healthy diet), 18 → 44 questions, deck 10 → 15, 2 new videos (Khan Academy) + 1 admin-only, 2 new dictionary entries (+1 sense), 1 timeline event, recipe 10 sections linked; X: not searched · next: maths ch-13
+- 2026-12-29 10:00 UTC · Class 12 · maths ch-13 Probability (detailed pass; Maths is finished) · 5 → 21 sections on one question (of what is still possible, what share is mine?), one diary of 100 mornings carried to the end, 13 own drawings, first Sheets page of the chapter (Bayes' theorem, three doors, one in twelve million), 24 → 51 questions, deck 10 → 15, 3 new videos (Khan Academy ×2, 3Blue1Brown), 2 new dictionary entries, 2 timeline events, recipe 17 sections linked; X: not searched · next: biology ch-01 (recipe)

@@ -301,6 +301,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Maths ch-13:** 100 squares that can be *counted* come before any formula, and the same picture then becomes the unit square: conditional = height, total = area, Bayes = my block over all the gold, independent = one straight line across.
+  - A clue at the start ("the bus is late: did it rain?") gives the chapter a story with one number that moves: 30 %, 63 %, 87 %. Close with it.
+  - For a rare cause draw people, not decimals: 19 gold dots among 118 need no algebra.
+  - A second short argument for each Bayes answer (the lost card is one of the 51 not seen) is the best check, and students remember it.
+  - Older worked examples were nearly all the book's own (six here): compare the numbers first. An old file saved to `/tmp` before a generator script runs makes every rerun safe.
 - **29 Dec, Class 12 Maths ch-12:** one workshop with whole-number corners serves the region, the sliding line, the tie, the price range, the redundant limit and the impossible order. Change one thing at a time (prices, then limits) and say what moved.
   - One unbounded region with four objectives (corner, edge, ray, none) teaches the half-plane check better than four separate examples.
   - Draw every graph from the same list of constraints that computes the corners (clip the box by each half-plane): picture, table and answer cannot disagree, and 20 figures take minutes. Let the script place the letters away from the lines.
