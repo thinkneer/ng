@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 maths ch-11 · 2026-12-29 07:22 UTC
 
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
@@ -336,7 +335,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] maths ch-08 · 29 Dec 2026
 - [x] maths ch-09 · 29 Dec 2026
 - [x] maths ch-10 · 29 Dec 2026
-- [ ] maths ch-11 (was ticked by mistake with Class 9 ch-11 on 15 Dec)
+- [x] maths ch-11 · 29 Dec 2026
 - [ ] maths ch-12
 - [ ] maths ch-13
 - [ ] biology ch-01 (NCERT pass done: recipe + innovation only)
@@ -560,3 +559,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 04:55 UTC · Class 12 · maths ch-08 Application of Integrals (detailed pass) · 5 → 18 sections on one question (what does one strip look like, and where does it change?), 13 own drawings, first Sheets page of the chapter (two derivations, Archimedes' arch, the moon that equals a triangle), 16 → 40 questions, deck 10 → 15, 3 new videos (Khan Academy, 3Blue1Brown), 3 new dictionary entries, 3 timeline events, recipe 10/10 · X: not searched · next: maths ch-09
 - 2026-12-29 06:20 UTC · Class 12 · maths ch-09 Differential Equations (detailed pass) · 5 → 20 sections on one question (what does the equation say about the slope, and which curve obeys it?), 9 own drawings, first Sheets page of the chapter (two derivations, when did it start to snow, how old is the wood), 20 → 47 questions, deck 10 → 15, 3 new videos (Khan Academy), 4 new dictionary entries, 3 timeline events, recipe 16/16 · X: not searched · next: maths ch-10
 - 2026-12-29 06:37 UTC · Class 12 · maths ch-10 Vector Algebra (detailed pass) · 4 → 20 sections on one question (how much of this arrow goes along that one, and how much across?), 14 own drawings, first Sheets page of the chapter (medians, two inequalities, the treasure and the missing gallows, the angle inside methane), 24 → 48 questions, deck 12 → 15, 2 new videos (Khan Academy), 5 new dictionary entries, 2 timeline events, recipe 19 sections linked; X: not searched · reader shows vector hats shifted left when text is justified (note in status/class-12/maths.md) · next: maths ch-11
+- 2026-12-29 07:35 UTC · Class 12 · maths ch-11 Three Dimensional Geometry (detailed pass) · 5 → 20 sections on one idea (a point it passes through, and which way it goes), one room with a wire, a cable and a lamp carried to the end, 10 new drawings, first Sheets page of the chapter (shortest distance, four diagonals of a cube, the spider and the fly, two crossing flight paths), 21 → 46 questions, deck 10 → 15, 1 new video (Khan Academy India), 4 new dictionary entries, 2 timeline events, recipe 14 sections linked; X: not searched · next: maths ch-12

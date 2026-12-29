@@ -1,14 +1,13 @@
 [
   {
-    "id": "ch11-foot-image",
+    "id": "the-room",
     "kind": "figure",
-    "title": "Foot of the perpendicular and image",
-    "svg": "ref: notes#ch11-foot-image",
-    "back": "$Q$ is the point of the line nearest to $P$, with $PQ\\perp$ line. The image $P'$ is as far behind the line: $Q$ is the mid-point of $PP'$, so $P'=2Q-P$.",
-    "stars": 3,
+    "title": "A point and a direction",
+    "svg": "ref: notes#ch11-room",
+    "back": "The wire: through $O$, direction $1,2,2$. Angles need the direction, meetings the points, distances both.",
+    "stars": 2,
     "tags": [
-      "diagram",
-      "5-mark"
+      "diagram"
     ]
   },
   {
@@ -27,26 +26,30 @@
   },
   {
     "id": "ratios-to-cosines",
-    "kind": "formula",
-    "title": "From direction ratios to direction cosines",
-    "tex": "l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}",
-    "legend": [
-      "a, b, c = direction ratios"
-    ],
-    "back": "Same for $m$ and $n$. Through two points the direction ratios are $x_2-x_1,\\ y_2-y_1,\\ z_2-z_1$.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Ratios to cosines",
+    "back": "Edge ÷ diagonal: $l=\\dfrac{a}{\\sqrt{a^2+b^2+c^2}}$. All signs change together.",
+    "stars": 2,
+    "svg": "ref: notes#ch11-direction-box"
+  },
+  {
+    "id": "collinear-points",
+    "kind": "figure",
+    "title": "Three points on one line",
+    "svg": "ref: notes#ch11-collinear",
+    "back": "Steps in proportion **and** a shared point $B$. Say both.",
+    "stars": 2,
+    "tags": [
+      "2-mark"
+    ]
   },
   {
     "id": "line-vector-form",
-    "kind": "formula",
-    "title": "Line: vector form",
-    "tex": "\\vec r=\\vec a+\\lambda\\vec b",
-    "legend": [
-      "a = position vector of a point on the line",
-      "b = vector parallel to the line"
-    ],
-    "back": "Through two points: $\\vec r=\\vec a+\\lambda(\\vec b-\\vec a)$.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Line: start, then step",
+    "back": "$\\vec r=\\vec a+\\lambda\\vec b$. Each $\\lambda$ gives one point.",
+    "stars": 3,
+    "svg": "ref: notes#ch11-line-lambda"
   },
   {
     "id": "line-cartesian-form",
@@ -57,7 +60,7 @@
       "P = point (x_1, y_1, z_1) on the line",
       "a, b, c = direction ratios"
     ],
-    "back": "Read them only after each numerator looks like $x-x_1$ with coefficient $+1$.",
+    "back": "Read them only when each top looks like $x-x_1$ with coefficient $+1$.",
     "stars": 3
   },
   {
@@ -65,40 +68,71 @@
     "kind": "formula",
     "title": "General point on a line",
     "tex": "(x_1+a\\lambda,\\ y_1+b\\lambda,\\ z_1+c\\lambda)",
-    "back": "The key to foot of perpendicular, image, intersection of two lines and \"where does the line meet the plane $z=0$\".",
+    "back": "The key to feet, images, meeting points and walls.",
     "stars": 3
   },
   {
     "id": "angle-between-lines",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Angle between two lines",
-    "tex": "\\begin{gathered}\\cos\\theta=\\dfrac{\\lvert a_1a_2+b_1b_2+c_1c_2\\rvert}{D_1D_2}\\\\ D_i=\\sqrt{a_i^2+b_i^2+c_i^2}\\end{gathered}",
-    "back": "Perpendicular: $a_1a_2+b_1b_2+c_1c_2=0$. Parallel: $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$.",
-    "stars": 3
-  },
-  {
-    "id": "skew-distance",
-    "kind": "formula",
-    "title": "Shortest distance: skew lines",
-    "tex": "d=\\left|\\dfrac{(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)}{|\\vec b_1\\times\\vec b_2|}\\right|",
-    "back": "Join · cross ÷ size of cross. $d=0$ means the lines intersect.",
+    "back": "$\\cos\\theta=\\dfrac{|\\vec b_1\\cdot\\vec b_2|}{|\\vec b_1||\\vec b_2|}$. Directions only. Dot $=0$: right angle.",
     "stars": 3,
-    "tags": [
-      "5-mark"
-    ]
+    "svg": "ref: notes#ch11-slide"
   },
   {
-    "id": "parallel-distance",
-    "kind": "formula",
-    "title": "Distance between parallel lines",
-    "tex": "d=\\dfrac{|\\vec b\\times(\\vec a_2-\\vec a_1)|}{|\\vec b|}",
-    "legend": [
-      "b = the common direction"
-    ],
-    "back": "Use this when $\\vec b_1\\times\\vec b_2=\\vec0$; the skew formula then gives $\\dfrac00$.",
+    "id": "perpendicular-to-both",
+    "kind": "figure",
+    "title": "Perpendicular to two lines",
+    "svg": "ref: notes#ch11-cross",
+    "back": "Direction $\\vec b_1\\times\\vec b_2$. Check with two dot products.",
     "stars": 2,
     "tags": [
       "3-mark"
+    ]
+  },
+  {
+    "id": "do-they-meet",
+    "kind": "figure",
+    "title": "Crossed on the map: do they meet?",
+    "svg": "ref: notes#ch11-plan",
+    "back": "Two letters, $\\lambda$ and $\\mu$. Two coordinates find them; the third one decides.",
+    "stars": 3,
+    "tags": [
+      "3-mark"
+    ]
+  },
+  {
+    "id": "skew-distance",
+    "kind": "figure",
+    "title": "The shortest bridge",
+    "back": "Join, cross, dot, divide: $d=\\left|\\dfrac{(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)}{|\\vec b_1\\times\\vec b_2|}\\right|$",
+    "stars": 3,
+    "tags": [
+      "5-mark"
+    ],
+    "svg": "ref: notes#ch11-bridge"
+  },
+  {
+    "id": "parallel-distance",
+    "kind": "figure",
+    "title": "Distance between parallel lines",
+    "back": "$d=\\dfrac{|\\vec b\\times(\\vec a_2-\\vec a_1)|}{|\\vec b|}$. Straight up is not the short way.",
+    "stars": 2,
+    "tags": [
+      "3-mark"
+    ],
+    "svg": "ref: notes#ch11-parallel"
+  },
+  {
+    "id": "ch11-foot-image",
+    "kind": "figure",
+    "title": "Foot of the perpendicular and image",
+    "svg": "ref: notes#ch11-foot-image",
+    "back": "$PQ\\perp$ line gives the foot $Q$. $Q$ is the mid-point of $PP^\\prime$.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
     ]
   },
   {
@@ -111,5 +145,16 @@
     ],
     "back": "Find $Q$ from the general point with $PQ\\perp$ line; then double $Q$ and subtract $P$.",
     "stars": 3
+  },
+  {
+    "id": "given-distance",
+    "kind": "figure",
+    "title": "Points at a given distance",
+    "svg": "ref: notes#ch11-reach",
+    "back": "Square the distance to the general point. The quadratic in $\\lambda$ gives two points, one or none.",
+    "stars": 2,
+    "tags": [
+      "3-mark"
+    ]
   }
 ]

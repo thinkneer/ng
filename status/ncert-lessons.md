@@ -285,40 +285,23 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Essays and memoirs:** look for a title with two readings, or one thing that happens in opposite ways; search the texts by script for shared words; test the writer's numbers and draw one at true scale; say what happened since it was written.
 - For *do you agree?* give yes, not quite, and both. Cut the old retelling before adding sections. Read every Must-know box, not only the lines: slips fixed in the notes survive there. Look up first-aid advice each time.
 
-## Run notes (newest first)
-_Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
-- 29 Dec, Class 12 Maths ch-10: one pair of vectors with friendly lengths (3 and 5) carried through every section lets each new idea be checked against the last (14² + 29 = 15²).
-- Two products feel like one idea when they answer one question: how much along, how much across. Say it in the opening line and again at the split figure.
-- On a phone, a comma or full stop straight after inline maths drops to the next line. Put the formula on a display line, or the stop inside the `$…$`; never write a step mark after a `$$\boxed{…}$$`.
-- Pins: look at every figure once with its pins at 390 px; short arrows need the pin at the tail, never at the middle where the label sits.
+### Class 12 Maths ch-04 to ch-11, detailed pass (condensed 29 Dec 2026)
+- **One idea named in the first paragraph** holds a chapter, and each section answers it: area stretched (determinants), zoom in (continuity), size, sign and zeros of the slope (applications), *what was differentiated?* (integrals), one strip (areas), what the slope says (differential equations), along and across (vectors), a point and a direction (lines). Name sections by the act (*Undo the product rule*), not the topic.
+- **Carry one object with friendly numbers** from the first page to the last: one matrix with |M| = 6, vectors of length 3 and 5, one room with a wire, a cable and a lamp. Each new result can then be checked against the old ones. Leave one small puzzle open on page one and solve it late.
+- **Open a chapter of methods with a picture that needs none** (slope field, cut-up box, a real room). Give each answer a second way to be known: a box round the area, the solution put back, a scale drawing.
+- **A famous problem can show where the method fails** (the ladder past the speed of light) or where a word misleads (two paths cross, the aircraft do not).
+- **Say the exact truth:** *infinitely many or none* for |A| = 0; net change against total area. Check our older worked examples against the book's numbers one by one: many repeated them.
+- **Compute everything in one script** (exact fractions, sympy, numerical integration) and draw figures from the same numbers.
+- **Look at Read, Sheets and Must know at 390 px, five screens to a picture.** content-check passes a stranded full stop, a raw `*` beside a tall fraction, a label under a pin, a raw `[[link]]` in a box title, a line cut by one character. Scroll the reader's inner box; open once at `/ng/?autologin`.
+- **Phone maths:** no inline maths before a comma or full stop at a line's end: put the stop inside `$…$`, or use a display line and go on in words. Never wrap `*…*` round tall fractions. Two lines given as equations go in one `gathered` with `[4pt]`. Each fraction line in a formula box is its own paragraph. No `$…$` in headings or box titles. No mark after `$$\boxed{…}$$`.
+- **Pins** cover 26 px: put them on the curve or string, at the tail of a short arrow, never on a number.
+- **Recipe anchors** are searched in the book's order: when one will not link, it usually sits before the one above it.
+- In JSON from Python, look for a backslash before a prime: KaTeX prints it wrongly without an error. A formula card may keep its id and become a picture (`ref: notes#…`).
+- Over 3,600 words: cut the prose round the display lines, never the working.
 
-- **29 Dec, Class 12 Maths ch-09:** start a chapter of methods with a picture that needs none: the slope field shows what an equation *says* before anyone solves it, and later tells the three types apart (columns match, rows match, rays match).
-  - One small puzzle left open on the first page and solved ten sections later holds a long chapter together.
-  - Verify each solution by putting it back into its equation with sympy; it takes seconds and also catches a lost constant.
-  - `pin` points belong on the curve or bar, not at the number: the pin covers a 26 px circle. Look at the figure with its pins, not only the bare drawing.
-  - Put the full stop inside the maths (`$…C.$`) whenever a tall fraction ends a sentence.
-- **29 Dec, Class 12 Maths ch-08:** a thin book chapter (8 pages) carries far more when the *object* is followed, not the exercises: one strip stands, lies down, turns over, changes its top, becomes a ring.
-  - Give every area a second way to be known (a box, a sector, two thirds, a triangle). It teaches checking, and it finds our own mistakes.
-  - Pair *integral* and *area* on one real graph (air flow in a breath): net change against total. The sign rule then needs no memorising.
-  - Draw all figures from one plot helper with exact functions and assert each answer by numerical integration in the same script: 24 answers and 17 sketches agreed the first time.
-  - `aligned` display lines inside a `:::skeleton` keep a two-integral line whole on a phone; put the mark in words on the next line.
-- **29 Dec, Class 12 Maths ch-07:** a chapter of ten methods holds together when each method is named by the rule it *undoes*. Name sections by the act (*Undo the product rule*), not by the topic.
-  - Look at the Read page at 390 px and scroll all of it. A long inline formula is put on its own line, and its full stop is left alone on the next one: put the stop inside the `$…$`, or use a display line. content-check does not see this.
-  - The reader scrolls inside its own box, so a full-page screenshot shows one screen. Open the app once with `?autologin` at `/ng/`, then scroll the tallest scrolling element and take a picture each step.
-  - A formula card can keep its id and become a picture from the notes (`svg: ref: notes#…`), with the formula on the back.
-  - A long chapter goes over the 3,600-word limit by its examples' talk: cut the prose around the display lines, never the working.
-- **29 Dec, Class 12 Maths ch-06:** three separate topics (rates, intervals, maxima) became one by asking three things of the same number: its size, its sign, its zeros. Say it in the first paragraph and let each section answer one of the three.
-- A shared picture beats a formula for "best" questions: three cans of one volume with their metal written below, or a circle grown until it touches the curve.
-- A famous problem can show where the method *fails*: the ladder whose top passes the speed of light teaches that a derivative is only as good as the equation behind it.
-- Inline maths with several terms jumps to its own line on a phone and strands the next word or full stop. Keep the running sentence to short maths; put long expressions at the end of a line.
-- In JSON written from Python, look for a backslash before a prime (`C\\'(4)`): KaTeX reads it as an accent and prints it wrongly without an error.
-- **29 Dec, Class 12 Maths ch-05:** one act carries a long calculus chapter: *zoom in on the graph*. Joined, straight and steep become three looks at the same point, and the rules are only ways to answer "how steep?" when the formula is awkward.
-- Show the magnification as a slider with a smooth curve and a corner side by side: "the corner stays a corner" explains differentiability before any LHD or RHD.
-- Recipe anchors are searched one after another in the **book's** order. When a section will not link, its anchor usually sits earlier in the PDF than the one before it (exercise questions come after the next heading): swap the two lines.
-- In a `:::formula` box give each line with a fraction its own paragraph; `<br>` lets the fractions touch. A phone also strands a full stop after a formula that ends a line: reword so that words follow it.
-- Check worked examples against the book's numbers one by one before writing: six of the older ones repeated NCERT's and needed fresh ones.
-- **29 Dec, Class 12 Maths ch-04:** let the number *mean* something before any rule: area stretched. Singular, |AB|, |kA|, collinear points and "no unique solution" all become the one sentence "it was flattened" or "it was stretched twice".
-- Carry one 3 × 3 matrix from expansion to the solved system: the nine cofactors are worked out once and every later section reuses them, so the chapter reads as one long calculation.
-- Say *infinitely many or none* for |A| = 0, (adj A)B = O in three unknowns, and show three parallel planes; the shorter version is false.
-- content-check passes things only the eye catches: a drawing's label lying on numbers, a `[[link]]` shown raw in a `:::formula` title, a display line cut off by one character. Look at the whole Read and Sheets page once, 5 columns to a picture.
-- No `$…$` in `##` headings or box titles: it is spaced apart and capitalised (n becomes N). Write "order 3" or plain words.
+## Run notes (newest first)
+_Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Maths ch-11:** a real room beats empty axes: walls are the coordinate planes, and the same wire serves angle, distance, foot and image. Skew lines are obvious once one is on the floor and one on the ceiling.
+  - Draw parallel lines and the nearest point *true to scale in their own plane*: the picture then checks the formula (3 m straight up, but a gap of √5).
+  - "Do they meet?" is best taught by two views, from above and from the side; the third coordinate becomes the proof, not a formality.
+  - A fresh-number question should never draw 1 as a coefficient of î or ĵ (it prints "1î"): start the variable at 2.
