@@ -1,575 +1,1278 @@
 [
-  {
-    "id": "bio-06-q01",
-    "chapter": "ch-06",
-    "type": "mcq",
+ {
+  "id": "bio-06-q01",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Homology",
+  "stem": "Which pair shows homologous organs?",
+  "options": [
+   "Wings of butterfly and bird",
+   "Thorn of Bougainvillea and tendril of Cucurbita",
+   "Eye of octopus and eye of mammal",
+   "Potato and sweet potato"
+  ],
+  "answer": "B",
+  "hint": "Same origin, different function.",
+  "model_answer": "**(b).** Both are modified stems with different functions; the other pairs are analogous."
+ },
+ {
+  "id": "bio-06-q02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Human evolution",
+  "stem": "The correct sequence of increasing brain capacity is:",
+  "options": [
+   "Neanderthal → H. erectus → H. habilis",
+   "H. habilis → H. erectus → Neanderthal",
+   "H. erectus → H. habilis → Neanderthal",
+   "H. habilis → Neanderthal → H. erectus"
+  ],
+  "answer": "B",
+  "hint": "650–800, 900, 1400 cc.",
+  "model_answer": "**(b).** H. habilis 650–800 cc < H. erectus 900 cc < Neanderthal 1400 cc."
+ },
+ {
+  "id": "bio-06-q03",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg",
+  "stem": "In a population in Hardy–Weinberg equilibrium, the frequency of a recessive allele is 0.3. The frequency of heterozygotes is:",
+  "options": [
+   "0.09",
+   "0.21",
+   "0.42",
+   "0.49"
+  ],
+  "answer": "C",
+  "hint": "2pq.",
+  "model_answer": "**(c) 0.42.** q = 0.3, p = 0.7; 2pq = 2 × 0.7 × 0.3 = 0.42."
+ },
+ {
+  "id": "bio-06-q04",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Industrial melanism",
+  "stem": "**Assertion (A):** After industrialisation in England, dark-winged moths became more common than white-winged moths.<br>**Reason (R):** Soot made white moths turn dark to escape predators.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "hint": "Selection acts on existing variation.",
+  "model_answer": "**(c).** A is true. R is false: moths did not change colour; dark moths on soot-darkened trunks escaped predators and left more offspring."
+ },
+ {
+  "id": "bio-06-q05",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Convergent evolution",
+  "stem": "**Assertion (A):** The flippers of penguins and dolphins are analogous organs.<br>**Reason (R):** Analogous organs result from convergent evolution.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "Different ancestry, same function.",
+  "model_answer": "**(a).** Different structures evolved for the same function (swimming) through convergent evolution."
+ },
+ {
+  "id": "bio-06-q06",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Adaptive radiation",
+  "stem": "What is adaptive radiation? Give one example from Darwin's observations and one from Australia.",
+  "hint": "Galapagos; marsupials.",
+  "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Adaptive radiation:** the <mark>evolution of different species in a given geographical area starting from a point and literally radiating to other areas of geography (habitats)</mark>.\n\n- **Darwin's finches** (Galapagos Islands): from an original <u>seed-eating</u> ancestor, many varieties with <u>altered beaks</u> arose, e.g. insectivorous finches.\n- **Australian marsupials:** many marsupials, each different (e.g. kangaroo, koala, wombat, Tasmanian wolf), evolved <u>from one ancestral stock</u>, all within the Australian continent.\n\n:::tip Your answer must contain\n- definition: from one point, <mark>radiating</mark> into other habitats\n- Darwin's finches (beaks) and Australian marsupials\n:::\n\n**Marks are lost for:** giving the placental–marsupial wolves (that is convergent evolution).",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Darwin's finches and Australian marsupials (½ each)",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q07",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Origin of life",
+  "stem": "Describe Miller's experiment and state what it showed.",
+  "hint": "Gases, energy, product.",
+  "model_answer": "*How much to write: 3–4 lines (a small sketch is optional) · 4 minutes*\n\nIn <u>1953</u>, <u>S. L. Miller</u> created conditions like those of the early Earth:\n- a closed flask containing <mark>CH₄, H₂, NH₃ and water vapour</mark> at 800 °C;\n- <mark>electric discharges</mark> passed through the mixture (energy, like lightning);\n- the mixture was cooled and the products collected.\n\n**Result:** <mark>amino acids were formed</mark>. This supported the <u>Oparin–Haldane</u> idea of <u>chemical evolution</u>: the first organic molecules could have formed from inorganic ones.\n\n:::tip Your answer must contain\n- the gases <mark>CH₄, H₂, NH₃, water vapour</mark>\n- <u>electric discharge</u>\n- amino acids → supports chemical evolution\n:::\n\n**Marks are lost for:** putting oxygen in the flask; saying living cells were formed.",
+  "scheme": [
+   {
+    "step": "Set-up: CH₄, H₂, NH₃, water vapour, electric discharge, 800 °C",
+    "marks": 1
+   },
+   {
+    "step": "Amino acids formed → supports chemical evolution",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q08",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg",
+  "stem": "State the Hardy–Weinberg principle and write its equation. List any four factors that disturb the equilibrium.",
+  "hint": "Constant allele frequencies; five factors.",
+  "model_answer": "*How much to write: 5–6 lines · 5 minutes*\n\n**Hardy–Weinberg principle:** in a population, <mark>allele frequencies are stable and constant from generation to generation</mark> (genetic equilibrium) unless disturbed; the gene pool remains constant.\n\n**Equation:**\n\n$$p+q=1$$\n\n$$p^2+2pq+q^2=1$$\n\nwhere $p$ and $q$ are the frequencies of the alleles A and a; $p^2$ = frequency of AA, $2pq$ = Aa, $q^2$ = aa.\n\n**Factors that disturb it** (any four): <u>gene migration (gene flow)</u>, <u>genetic drift</u>, <u>mutation</u>, <u>genetic recombination</u>, <u>natural selection</u>. A disturbance in equilibrium indicates <mark>evolution</mark>.\n\n:::tip Your answer must contain\n- statement: allele frequencies <mark>constant</mark>\n- both equations with the <u>meaning of each term</u>\n- four factors\n:::\n\n**Marks are lost for:** writing $p^2+q^2=1$; giving \"population size\" as a factor.",
+  "scheme": [
+   {
+    "step": "Statement of the principle",
+    "marks": 1
+   },
+   {
+    "step": "Equation with meaning of terms",
+    "marks": 1
+   },
+   {
+    "step": "Four factors (¼ each)",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q09",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Natural selection",
+  "stem": "*A farmer sprayed the same pesticide on his field every season. In the first year it killed almost all the insects; after five years most insects survived it. A scientist explained that this is evolution happening within a human lifetime.*",
+  "parts": [
+   {
+    "id": "A",
     "marks": 1,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Homology",
-    "stem": "Which pair shows homologous organs?",
-    "options": [
-      "Wings of butterfly and bird",
-      "Thorn of Bougainvillea and tendril of Cucurbita",
-      "Eye of octopus and eye of mammal",
-      "Potato and sweet potato"
-    ],
-    "answer": "B",
-    "hint": "Same origin, different function.",
-    "model_answer": "**(b).** Both are modified stems with different functions; the other pairs are analogous."
-  },
-  {
-    "id": "bio-06-q02",
-    "chapter": "ch-06",
-    "type": "mcq",
+    "stem": "What name is given to evolution driven by human activity like this?",
+    "model_answer": "Anthropogenic evolution (human-caused natural selection).",
+    "scheme": [
+     {
+      "step": "Anthropogenic evolution",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Human evolution",
-    "stem": "The correct sequence of increasing brain capacity is:",
-    "options": [
-      "Neanderthal → H. erectus → H. habilis",
-      "H. habilis → H. erectus → Neanderthal",
-      "H. erectus → H. habilis → Neanderthal",
-      "H. habilis → Neanderthal → H. erectus"
-    ],
-    "answer": "B",
-    "hint": "650–800, 900, 1400 cc.",
-    "model_answer": "**(b).** H. habilis 650–800 cc < H. erectus 900 cc < Neanderthal 1400 cc."
-  },
-  {
-    "id": "bio-06-q03",
-    "chapter": "ch-06",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Hardy–Weinberg",
-    "stem": "In a population in Hardy–Weinberg equilibrium, the frequency of a recessive allele is 0.3. The frequency of heterozygotes is:",
-    "options": [
-      "0.09",
-      "0.21",
-      "0.42",
-      "0.49"
-    ],
-    "answer": "C",
-    "hint": "2pq.",
-    "model_answer": "**(c) 0.42.** q = 0.3, p = 0.7; 2pq = 2 × 0.7 × 0.3 = 0.42."
-  },
-  {
-    "id": "bio-06-q04",
-    "chapter": "ch-06",
-    "type": "ar",
-    "marks": 1,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Industrial melanism",
-    "stem": "**Assertion (A):** After industrialisation in England, dark-winged moths became more common than white-winged moths.<br>**Reason (R):** Soot made white moths turn dark to escape predators.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "C",
-    "hint": "Selection acts on existing variation.",
-    "model_answer": "**(c).** A is true. R is false: moths did not change colour; dark moths on soot-darkened trunks escaped predators and left more offspring."
-  },
-  {
-    "id": "bio-06-q05",
-    "chapter": "ch-06",
-    "type": "ar",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Convergent evolution",
-    "stem": "**Assertion (A):** The flippers of penguins and dolphins are analogous organs.<br>**Reason (R):** Analogous organs result from convergent evolution.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "A",
-    "hint": "Different ancestry, same function.",
-    "model_answer": "**(a).** Different structures evolved for the same function (swimming) through convergent evolution."
-  },
-  {
-    "id": "bio-06-q06",
-    "chapter": "ch-06",
-    "type": "vsa2",
+    "stem": "Did the pesticide create resistance in the insects? Explain.",
+    "model_answer": "No. A few resistant variants already existed; the pesticide killed the sensitive ones and the resistant survivors reproduced.",
+    "scheme": [
+     {
+      "step": "Resistance pre-existed; pesticide selected it",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Adaptive radiation",
-    "stem": "What is adaptive radiation? Give one example from Darwin's observations and one from Australia.",
-    "hint": "Galapagos; marsupials.",
-    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Adaptive radiation:** the <mark>evolution of different species in a given geographical area starting from a point and literally radiating to other areas of geography (habitats)</mark>.\n\n- **Darwin's finches** (Galapagos Islands): from an original <u>seed-eating</u> ancestor, many varieties with <u>altered beaks</u> arose, e.g. insectivorous finches.\n- **Australian marsupials:** many marsupials, each different (e.g. kangaroo, koala, wombat, Tasmanian wolf), evolved <u>from one ancestral stock</u>, all within the Australian continent.\n\n:::tip Your answer must contain\n- definition: from one point, <mark>radiating</mark> into other habitats\n- Darwin's finches (beaks) and Australian marsupials\n:::\n\n**Marks are lost for:** giving the placental–marsupial wolves (that is convergent evolution).",
+    "stem": "Which type of natural selection is this? Draw or describe how the population curve changes.",
+    "model_answer": "Directional selection: individuals at one extreme (resistant) are favoured, so the peak of the curve shifts towards that extreme over generations.",
     "scheme": [
-      {
-        "step": "Definition",
-        "marks": 1
-      },
-      {
-        "step": "Darwin's finches and Australian marsupials (½ each)",
-        "marks": 1
-      }
+     {
+      "step": "Directional selection",
+      "marks": 1
+     },
+     {
+      "step": "Curve peak shifts to the resistant extreme",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-06-q07",
-    "chapter": "ch-06",
-    "type": "vsa2",
+   }
+  ],
+  "hint": "The pesticide does not cause mutations; it picks out insects that were already resistant.",
+  "model_answer": "*How much to write: one line for (i), 2 lines for (ii), a sketch + 2 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Anthropogenic evolution</mark>: evolution caused by human action (as with herbicide, pesticide and antibiotic resistance).\n\n**(ii)** <mark>No.</mark> A few <u>resistant variants already existed</u> in the population. The pesticide killed the sensitive insects; the resistant ones survived and reproduced, so over five years most insects became resistant: <u>natural selection</u>, not induced change.\n\n**(iii)** <mark>Directional selection</mark>: individuals at one extreme (resistant) are favoured, so the <u>peak of the curve shifts</u> towards that extreme over generations.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 120\" role=\"img\" aria-label=\"Stabilising, directional and disruptive selection curves\">\n<path stroke=\"currentColor\" stroke-opacity=\"0.5\" fill=\"none\" d=\"M8,96H102M118,96H212M228,96H322\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 2\" d=\"M8,96C30,94,40,40,55,40S80,94,102,96M118,96C140,94,150,40,165,40S190,94,212,96M228,96C250,94,260,40,275,40S300,94,322,96\"/>\n<path stroke=\"#6A3FA0\" fill=\"none\" stroke-width=\"2\" d=\"M20,96C40,94,48,14,55,14S70,94,90,96M140,96C162,94,170,42,182,42S204,94,212,94M228,96C238,94,246,44,256,44S268,82,275,82S286,44,294,44S312,94,322,96\"/>\n<g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"112\">Stabilising</text><text x=\"165\" y=\"112\">Directional</text><text x=\"275\" y=\"112\">Disruptive</text></g>\n</svg>\n<figcaption>The middle panel shows directional selection: the peak shifts towards one extreme.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- (i) <mark>anthropogenic</mark> evolution\n- (ii) resistance <u>pre-existed</u>; selection, not creation\n- (iii) <mark>directional</mark>, peak shifts\n:::\n\n**Marks are lost for:** saying the pesticide caused the insects to mutate (Lamarckian); naming stabilising selection."
+ },
+ {
+  "id": "bio-06-q10",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Evidences of evolution",
+  "stem": "(a) Distinguish between homologous and analogous organs with two examples of each, naming the type of evolution each represents. [3]<br>(b) How do fossils provide evidence for evolution? [2]",
+  "hint": "Structure vs function; rock layers.",
+  "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)**\n\n| Homologous organs | Analogous organs |\n|---|---|\n| <mark>same basic structure and origin, different functions</mark> | <mark>different structure and origin, similar functions</mark> |\n| forelimbs of whale, bat, cheetah and human; thorn of *Bougainvillea* and tendril of *Cucurbita*; vertebrate hearts or brains | wings of butterfly and bird; eyes of octopus and mammals; flippers of penguin and dolphin; sweet potato (root) and potato (stem) |\n| <u>divergent evolution</u> | <u>convergent evolution</u> |\n\n**(b)** Fossils are <u>remains of hard parts of life forms found in rocks</u>. Rocks form sediments, and a cross-section of the Earth's crust shows <u>one layer over another</u>, each indicating a different period. Different-aged rock layers contain <mark>different life forms, many now extinct</mark>; older layers carry simpler forms. Their age is found by <u>radioactive dating</u>, showing that life forms <mark>changed over time</mark>.\n\n:::tip Your answer must contain\n- definitions with <u>two examples each</u>\n- <mark>homologous = divergent</mark>, <mark>analogous = convergent</mark>\n- fossils in rock layers + dating → change over time\n:::\n\n**Marks are lost for:** swapping divergent and convergent; giving bird and bat wings as analogous without saying why.",
+  "scheme": [
+   {
+    "step": "Homologous: definition, two examples",
+    "marks": 1
+   },
+   {
+    "step": "Analogous: definition, two examples",
+    "marks": 1
+   },
+   {
+    "step": "Divergent and convergent evolution named correctly",
+    "marks": 1
+   },
+   {
+    "step": "Fossils in rock layers show different/extinct forms",
+    "marks": 1
+   },
+   {
+    "step": "Dating shows change over time",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q11",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Natural selection",
+  "stem": "Explain Darwin's theory of natural selection. How does industrial melanism in peppered moths support it?",
+  "hint": "Variation, more offspring than resources allow, survival and reproduction of the fittest. Then: pale bark vs soot-darkened bark.",
+  "model_answer": "*How much to write: 8–10 lines · 6 minutes*\n\n**Natural selection (Darwin):**\n- Members of a population show <u>variation</u>, and some variations are heritable.\n- Populations <u>produce more offspring</u> than resources can support, so individuals compete.\n- Individuals with variations better suited to the environment survive and <u>leave more progeny</u>. <mark>Fitness means reproductive fitness</mark>.\n- Over generations these variations accumulate and the population changes; new types can arise. This is <u>survival of the fittest</u>.\n\n**Industrial melanism:**\n- Before industrialisation (about 1850) tree trunks were covered with pale lichens; <u>white-winged moths</u> were camouflaged and outnumbered dark ones.\n- After industrialisation <u>soot darkened the trunks</u> and killed the lichens; birds now picked off the white moths, and <mark>dark-winged moths became more common</mark> (by 1920).\n- Nature <u>selected</u> the moth form that suited the environment: a change seen within a few decades.\n\n:::tip Your answer must contain\n- <u>variation</u>, <u>over-production</u>, <u>struggle</u>, <u>survival of the fittest</u>\n- <mark>fitness = reproductive fitness</mark>\n- moths: lichens + white moths before; soot, predation by birds, <mark>dark moths increase</mark> after\n:::\n\n**Marks are lost for:** saying the moths changed colour to match the bark (that is Lamarck); leaving out the birds as the selecting agent.",
+  "scheme": [
+   {
+    "step": "Variation, over-production, competition",
+    "marks": 1
+   },
+   {
+    "step": "Survival and reproduction of the fittest; fitness = reproductive fitness",
+    "marks": 1
+   },
+   {
+    "step": "Industrial melanism explained as selection",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q12",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Types of natural selection",
+  "stem": "With the help of graphs, explain stabilising, directional and disruptive selection.",
+  "hint": "Draw the original bell curve dashed, then how each type moves the peak.",
+  "model_answer": "*How much to write: 3 sketches + 1 line each · 6 minutes*\n\nNatural selection acts on the distribution of a heritable trait in a population:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 120\" role=\"img\" aria-label=\"Stabilising, directional and disruptive selection curves\">\n<path stroke=\"currentColor\" stroke-opacity=\"0.5\" fill=\"none\" d=\"M8,96H102M118,96H212M228,96H322\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 2\" d=\"M8,96C30,94,40,40,55,40S80,94,102,96M118,96C140,94,150,40,165,40S190,94,212,96M228,96C250,94,260,40,275,40S300,94,322,96\"/>\n<path stroke=\"#6A3FA0\" fill=\"none\" stroke-width=\"2\" d=\"M20,96C40,94,48,14,55,14S70,94,90,96M140,96C162,94,170,42,182,42S204,94,212,94M228,96C238,94,246,44,256,44S268,82,275,82S286,44,294,44S312,94,322,96\"/>\n<g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"112\">Stabilising</text><text x=\"165\" y=\"112\">Directional</text><text x=\"275\" y=\"112\">Disruptive</text></g>\n</svg>\n<figcaption>Dashed curve = original population; solid = after selection.</figcaption>\n</figure>\n\n1. **Stabilising selection:** individuals with the <u>mean value</u> are favoured; extremes are removed. The peak gets <mark>taller and narrower</mark>.\n2. **Directional selection:** individuals at <u>one extreme</u> are favoured; the <mark>peak shifts</mark> in that direction.\n3. **Disruptive selection:** individuals at <u>both extremes</u> are favoured; the curve splits into <mark>two peaks</mark>.\n\n:::tip Your answer must contain\n- three labelled graphs showing the original (dashed) and new curves\n- the words <u>mean</u>, <u>one extreme</u>, <u>both extremes</u>\n- the result: <mark>narrower peak / shifted peak / two peaks</mark>\n:::\n\n**Marks are lost for:** graphs without the original curve; mixing up directional and disruptive.",
+  "scheme": [
+   {
+    "step": "Stabilising: graph + explanation",
+    "marks": 1
+   },
+   {
+    "step": "Directional: graph + explanation",
+    "marks": 1
+   },
+   {
+    "step": "Disruptive: graph + explanation",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q13",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Founder effect",
+  "stem": "When a small group of individuals founds a new population with allele frequencies different from the parent population, the change is an example of:",
+  "options": [
+   "mutation",
+   "genetic drift (founder effect)",
+   "gene flow",
+   "natural selection"
+  ],
+  "answer": "B",
+  "hint": "Chance, in a small population.",
+  "model_answer": "**(b) Genetic drift (founder effect).** A chance change in allele frequency in a small founding group."
+ },
+ {
+  "id": "bio-06-q14",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Human evolution",
+  "stem": "(a) Trace the evolution of human beings from *Dryopithecus* to *Homo sapiens*, giving the period and brain capacity wherever known. [3]<br>(b) How do gene flow and genetic drift change the allele frequencies of a population? [2]",
+  "hint": "(a) Ape-like and man-like primates about 15 million years ago, then Australopithecines, habilis, erectus, Neanderthal. (b) One brings alleles in from outside; the other is chance in a small population.",
+  "model_answer": "*How much to write: about one page: an ordered list for (a), two short points for (b) · 10 minutes*\n\n**(a)**\n1. **About 15 million years ago:** <u>*Dryopithecus*</u> (more ape-like) and <u>*Ramapithecus*</u> (more man-like), hairy, walking like gorillas and chimpanzees.\n2. **About 2 million years ago:** <u>*Australopithecines*</u> in the East African grasslands; hunted with stone weapons, ate mainly fruit.\n3. ***Homo habilis***, the first human-like being: <mark>brain 650–800 cc</mark>; probably did not eat meat.\n4. ***Homo erectus***, about 1.5 million years ago: <mark>brain about 900 cc</mark>; probably ate meat.\n5. **Neanderthal man**, 1,00,000–40,000 years ago in the near east and central Asia: <mark>brain 1400 cc</mark>; used hides for protection and <u>buried their dead</u>.\n6. ***Homo sapiens*** arose in Africa and spread across continents; modern *Homo sapiens* arose during the ice age (75,000–10,000 years ago). Agriculture began about 10,000 years ago and settlements followed.\n\n**(b)**\n- **Gene flow (gene migration):** when individuals move into or out of a population, <mark>alleles are added or lost</mark>, changing allele frequencies in both populations.\n- **Genetic drift:** a <mark>chance change in allele frequency</mark>, strongest in small populations. If a small group founds a new population, its allele frequencies may differ sharply: the <u>founder effect</u>; the new population may even become a different species.\n\n:::tip Your answer must contain\n- the sequence <u>Dryopithecus → Australopithecines → habilis → erectus → Neanderthal → sapiens</u>\n- brain capacities <mark>650–800, 900, 1400 cc</mark>\n- gene flow = <u>migration</u> adds/removes alleles; drift = <u>chance</u>, small populations, <u>founder effect</u>\n:::\n\n**Marks are lost for:** wrong order of ancestors; giving Neanderthal a smaller brain than erectus; calling drift a directed change.",
+  "scheme": [
+   {
+    "step": "Dryopithecus, Ramapithecus and Australopithecines with periods",
+    "marks": 1
+   },
+   {
+    "step": "H. habilis and H. erectus with brain sizes",
+    "marks": 1
+   },
+   {
+    "step": "Neanderthal (1400 cc) and H. sapiens origin",
+    "marks": 1
+   },
+   {
+    "step": "Gene flow explained",
+    "marks": 1
+   },
+   {
+    "step": "Genetic drift and founder effect",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-06-q15",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Analogous organs",
+  "stem": "**Assertion (A):** Wings of a butterfly and of a bird are homologous organs.<br>**Reason (R):** The wings of a butterfly and a bird perform similar functions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "hint": "Same structure, or same function?",
+  "model_answer": "**(d).** A is false: they are analogous (different structure, same function); R is true."
+ },
+ {
+  "id": "bio-pyq25-07",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ (2025)",
+  "topic": "Natural selection",
+  "stem": "A trait controlled by many genes shows a bell-shaped distribution in a population, with most members near the mean. After several generations of **disruptive** selection, the distribution will most likely show:",
+  "options": [
+   "one taller, narrower peak at the mean",
+   "one peak shifted towards one extreme",
+   "two peaks, one near each extreme",
+   "no change"
+  ],
+  "answer": "C",
+  "hint": "Which members are favoured: the average ones, one extreme, or both extremes?",
+  "model_answer": "**(c).** Disruptive selection favours both extremes over the mean, so the curve splits into two peaks. (Narrower single peak = stabilising; shifted peak = directional.)",
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-19",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ (2025)",
+  "topic": "Human evolution",
+  "stem": "These stages come from the story of human evolution:<br>(a) about 15 mya: primates that walked like gorillas and chimpanzees;<br>(b) 3–4 mya: man-like primates walked in eastern Africa, where their fossil bones were found;<br>(c) about 2 mya: an ancestor that lived in the East African grasslands and ate fruit;<br>(d) about 1.5 mya: a hominid with a brain of about 900 cc that probably ate meat.<br>Name (a) one such primate, (b) one place where the fossils were found, (c) the ancestor, (d) the hominid.",
+  "hint": "Brain size 900 cc is the give-away for (d).",
+  "model_answer": "*How much to write: 4 short lines · 2 minutes*\n\n**(a)** <mark>*Dryopithecus*</mark> (ape-like) or *Ramapithecus* (man-like).<br>**(b)** <mark>Ethiopia</mark> or Tanzania.<br>**(c)** <mark>*Australopithecus*</mark> (the australopithecines).<br>**(d)** <mark>*Homo erectus*</mark>.\n\n:::tip Your answer must contain\n- *Dryopithecus* / *Ramapithecus*\n- Ethiopia / Tanzania\n- *Australopithecus*\n- *Homo erectus* (900 cc)\n:::\n\n**Marks are lost for:** writing *Homo habilis* for (d): its brain was 650–800 cc and it probably did not eat meat.",
+  "scheme": [
+   {
+    "step": "Dryopithecus or Ramapithecus",
+    "marks": 0.5
+   },
+   {
+    "step": "Ethiopia or Tanzania",
+    "marks": 0.5
+   },
+   {
+    "step": "Australopithecus",
+    "marks": 0.5
+   },
+   {
+    "step": "Homo erectus",
+    "marks": 0.5
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-23",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ (2025)",
+  "topic": "Adaptive radiation",
+  "stem": "(a) \"Evolution of different species in a given geographical area starts from a point and literally radiates to other areas of geography (habitats).\" Explain with an example. (b) Give an example where more than one adaptive radiation has occurred in an isolated geographical area, and name the type of evolution it shows.",
+  "hint": "Galapagos for (a); Australia for (b).",
+  "model_answer": "*How much to write: 7–8 lines · 5 minutes*\n\n**(a)** This is <mark>adaptive radiation</mark>. Example: <u>Darwin's finches</u> on the Galapagos Islands. From an original <u>seed-eating</u> stock, many forms arose on the islands with altered beaks, becoming insectivorous and vegetarian finches.\n\n**(b)** In Australia, <u>marsupials</u> radiated into many forms, and <u>placental mammals</u> also radiated into varieties that look similar to a corresponding marsupial (placental wolf and Tasmanian wolf). When more than one adaptive radiation occurs in an isolated area, it is <mark>convergent evolution</mark>.\n\n:::tip Your answer must contain\n- <mark>adaptive radiation</mark> named\n- Darwin's finches: seed-eaters → other beaks\n- Australian marsupials and placental mammals → <mark>convergent evolution</mark>\n:::\n\n**Marks are lost for:** calling (b) divergent evolution; giving only the name of an example without what changed.",
+  "scheme": [
+   {
+    "step": "Adaptive radiation named and explained",
+    "marks": 1
+   },
+   {
+    "step": "Darwin's finches: seed-eating ancestor → varied beaks",
+    "marks": 1
+   },
+   {
+    "step": "Australian marsupials and placental mammals",
+    "marks": 0.5
+   },
+   {
+    "step": "Convergent evolution",
+    "marks": 0.5
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ (2024)",
+  "topic": "Origin of life",
+  "stem": "Early Greek thinkers held that units of life reached different planets from outer space in the form of:",
+  "options": [
+   "seeds",
+   "spores",
+   "gemmules",
+   "gametes"
+  ],
+  "answer": "B",
+  "hint": "The theory's name contains the word for it.",
+  "model_answer": "**(b).** This is **panspermia**: life came as 'spores' from outer space.",
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-05",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Industrial melanism",
+  "stem": "In England after industrialisation (after about 1850), natural selection made white-winged moths, compared with dark-winged moths:",
+  "options": [
+   "fewer",
+   "more numerous",
+   "both became fewer",
+   "both became more numerous"
+  ],
+  "answer": "A",
+  "hint": "Which colour is hidden on a sooty trunk?",
+  "model_answer": "**(a).** Soot darkened the tree trunks and lichens died, so white moths were easily seen and eaten by birds; dark moths survived and outnumbered them.",
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-23",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Hardy–Weinberg principle",
+  "stem": "Brown and grey snakes live in a desert with brown sand; brown (A) is dominant over grey (a). In population one, both colours are common. After birds that eat snakes migrate into the area, population two is almost entirely brown. (a) If the recessive trait has a frequency of 9% in population one, work out the frequencies of homozygous dominant and heterozygous snakes. (b) Name the mechanism of evolution that changed population one into population two.",
+  "hint": "q² = 0.09. Then p + q = 1.",
+  "model_answer": "*How much to write: 5 lines of working · 5 minutes*\n\n**Given:** frequency of recessive (aa) snakes, $q^2 = 0.09$<br>**To find:** $p^2$ and $2pq$\n\n**Formula:** $p+q=1$ and $p^2+2pq+q^2=1$\n\n**Solution:**\n\n$$q=\\sqrt{0.09}=0.3$$\n\n$$p=1-0.3=0.7$$\n\n$$p^2=0.49\\quad 2pq=2(0.7)(0.3)=0.42$$\n\nHomozygous dominant (AA) = <mark>49%</mark>; heterozygous (Aa) = <mark>42%</mark>.\n\n**(b)** <mark>Natural selection</mark>: grey snakes are easily seen on brown sand and eaten by the birds, so brown snakes survive and reproduce more.\n\n:::tip Your answer must contain\n- q = 0.3, p = 0.7\n- AA = <u>49%</u>, Aa = <u>42%</u>\n- <u>natural selection</u> (predation by birds)\n:::\n\n**Marks are lost for:** taking q = 0.09; forgetting the 2 in 2pq.",
+  "scheme": [
+   {
+    "step": "q = 0.3 and p = 0.7",
+    "marks": 1
+   },
+   {
+    "step": "AA = 49% and Aa = 42%",
+    "marks": 1
+   },
+   {
+    "step": "Natural selection",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. The board question showed the two populations as drawings; they are described in words here."
+ },
+ {
+  "id": "bio-pyq23-07",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ (2023)",
+  "topic": "Natural selection",
+  "stem": "The evolution of the long neck of the giraffe by natural selection is best described as:",
+  "options": [
+   "stabilising selection: longer necks are selected further",
+   "disruptive selection: both short and long necks are selected",
+   "directional selection: longer necks are selected",
+   "stabilising selection: medium necks are selected"
+  ],
+  "answer": "C",
+  "hint": "The peak moves one way.",
+  "model_answer": "**(c).** One extreme (longer neck) is favoured, so the peak of the distribution shifts in one direction: **directional selection**.",
+  "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq23-27",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ (2023)",
+  "topic": "Human evolution",
+  "stem": "(a) Name the two primates, ancestors of present-day humans, that existed about 15 million years ago. (b) According to the geological record, when and where did the australopithecines live? (c) Give two differences between *Homo habilis* and *Homo erectus*.",
+  "hint": "Brain sizes 650–800 cc and 900 cc.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes*\n\n**(a)** <mark>*Dryopithecus*</mark> (more ape-like) and <mark>*Ramapithecus*</mark> (more man-like).\n\n**(b)** About <u>2 million years ago</u>, in the <u>East African grasslands</u>.\n\n**(c)**\n\n| *Homo habilis* | *Homo erectus* |\n|---|---|\n| brain <u>650–800 cc</u> | brain about <u>900 cc</u> |\n| probably did not eat meat | probably ate meat |\n\n:::tip Your answer must contain\n- *Dryopithecus*, *Ramapithecus*\n- 2 mya, East Africa\n- brain size and diet\n:::\n\n**Marks are lost for:** swapping the two brain sizes.",
+  "scheme": [
+   {
+    "step": "Dryopithecus and Ramapithecus",
+    "marks": 1
+   },
+   {
+    "step": "About 2 mya in East African grasslands",
+    "marks": 1
+   },
+   {
+    "step": "Two differences",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-06-q16",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Origin of life",
+  "stem": "Which gas was **not** put into Miller’s flask?",
+  "options": [
+   "Methane",
+   "Ammonia",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "answer": "C",
+  "hint": "He copied an atmosphere that could not oxidise anything.",
+  "model_answer": "**(c).** The early atmosphere was reducing, so there was no free oxygen. He used CH₄, NH₃, H₂ and water vapour."
+ },
+ {
+  "id": "bio-06-q17",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Fossils",
+  "stem": "In an undisturbed cliff, fossil P lies three layers below fossil Q. The safest conclusion is that:",
+  "options": [
+   "P is the ancestor of Q",
+   "P lived before Q",
+   "P was simpler than Q",
+   "P and Q lived in different places"
+  ],
+  "answer": "B",
+  "hint": "What does depth measure?",
+  "model_answer": "**(b).** Lower layers were laid down earlier. Depth gives order in time, not ancestry."
+ },
+ {
+  "id": "bio-06-q18",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "topic": "Radioactive dating",
+  "stem": "Volcanic ash near a fossil has 12.5% of its radioactive parent left. If the half-life is 700 million years, the ash is about:",
+  "options": [
+   "87.5 million years old",
+   "1400 million years old",
+   "2100 million years old",
+   "2800 million years old"
+  ],
+  "answer": "C",
+  "hint": "100 → 50 → 25 → 12.5.",
+  "model_answer": "**(c).** Three half-lives have passed: 3 × 700 = 2100 million years."
+ },
+ {
+  "id": "bio-06-q19",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Lamarck",
+  "stem": "“The young of a blacksmith are born with strong arms because their father used his.” This idea belongs to:",
+  "options": [
+   "Darwin",
+   "Wallace",
+   "de Vries",
+   "Lamarck"
+  ],
+  "answer": "D",
+  "hint": "Use and disuse.",
+  "model_answer": "**(d).** Lamarck believed that characters acquired by use are inherited. This is not accepted."
+ },
+ {
+  "id": "bio-06-q20",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Fitness",
+  "stem": "In Darwin’s sense, the fittest of these birds is the one that:",
+  "options": [
+   "lives longest",
+   "is strongest in fights",
+   "leaves the most surviving young",
+   "finds the most food"
+  ],
+  "answer": "C",
+  "hint": "Count something in the next generation.",
+  "model_answer": "**(c).** Darwinian fitness is reproductive fitness."
+ },
+ {
+  "id": "bio-06-q21",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg",
+  "stem": "In a population in equilibrium, 84% show the dominant trait. The frequency of the recessive allele is:",
+  "options": [
+   "0.16",
+   "0.4",
+   "0.6",
+   "0.84"
+  ],
+  "answer": "B",
+  "hint": "First find the share that shows the recessive trait.",
+  "model_answer": "**(b).** aa = 100 − 84 = 16% = 0.16, so q = √0.16 = 0.4."
+ },
+ {
+  "id": "bio-06-q22",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Mutation theory",
+  "stem": "Single-step large mutation, thought by de Vries to cause speciation, is called:",
+  "options": [
+   "saltation",
+   "founder effect",
+   "branching descent",
+   "gene flow"
+  ],
+  "answer": "A",
+  "hint": "From the Latin for a leap.",
+  "model_answer": "**(a).** De Vries called it saltation; he worked on evening primrose."
+ },
+ {
+  "id": "bio-06-q23",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Human evolution",
+  "stem": "Fossils found in Java in 1891 revealed:",
+  "options": [
+   "*Homo habilis*",
+   "*Homo erectus*",
+   "Neanderthal man",
+   "*Australopithecus*"
+  ],
+  "answer": "B",
+  "hint": "Its brain was about 900 cc.",
+  "model_answer": "**(b).** *Homo erectus*, about 1.5 mya."
+ },
+ {
+  "id": "bio-06-q24",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg",
+  "stem": "**Assertion (A):** In a population in genetic equilibrium, a dominant allele does not become more common in each generation.<br>**Reason (R):** A dominant allele is expressed in the heterozygote.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "hint": "Is being expressed the same as leaving more copies?",
+  "model_answer": "**(b).** Both are true. But the frequency stays constant because mating is random and nothing disturbs the pool, not because of how the allele is expressed."
+ },
+ {
+  "id": "bio-06-q25",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Genetic drift",
+  "stem": "**Assertion (A):** Genetic drift has its largest effect in small populations.<br>**Reason (R):** In a small sample, chance alone can change allele frequencies a great deal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "Think of ten tosses and a thousand tosses.",
+  "model_answer": "**(a).** R explains A."
+ },
+ {
+  "id": "bio-06-q26",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Lichens",
+  "stem": "**Assertion (A):** Lichens grow best on tree trunks in industrial areas.<br>**Reason (R):** Lichens can be used as indicators of industrial pollution.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "hint": "What happened to pale trunks in England?",
+  "model_answer": "**(d).** A is false: lichens do not grow in polluted areas. That is why R is true."
+ },
+ {
+  "id": "bio-06-q27",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Antibiotic resistance",
+  "stem": "Explain antibiotic resistance in bacteria in the light of Darwin’s theory of natural selection.",
+  "scheme": [
+   {
+    "step": "Variation present before the drug",
+    "marks": 1
+   },
+   {
+    "step": "Drug selects; resistant cells multiply",
+    "marks": 1
+   }
+  ],
+  "hint": "Was the resistance there before the drug?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nA bacterial population has <u>variation</u>: by <u>chance mutation</u>, a few cells <mark>are already resistant</mark>.\n\nThe antibiotic kills the sensitive cells. The resistant ones survive and <u>leave more progeny</u>, so soon <mark>most of the population is resistant</mark>. This is <u>natural selection</u>, caused here by human action, and it takes months or years.\n\n:::tip Your answer must contain\n- resistance exists before the drug\n- sensitive cells die\n- resistant cells reproduce\n:::\n\n**Marks are lost for:** writing that bacteria “became used to” the drug."
+ },
+ {
+  "id": "bio-06-q28",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Species",
+  "stem": "Define the term species. A horse and a donkey can mate and produce a mule. Why are they still two species?",
+  "scheme": [
+   {
+    "step": "Definition with fertile offspring",
+    "marks": 1
+   },
+   {
+    "step": "Mule is sterile",
+    "marks": 1
+   }
+  ],
+  "hint": "Look at the grandchildren.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Species:** a group of organisms that can <u>interbreed in nature</u> and produce <mark>fertile offspring</mark>, and is reproductively isolated from other such groups.\n\nThe <u>mule is sterile</u>. So genes cannot pass from horses to donkeys through it, and <mark>the two remain separate species</mark>.\n\n:::tip Your answer must contain\n- interbreed\n- fertile offspring\n- sterile mule\n:::\n\n**Marks are lost for:** leaving out the word fertile."
+ },
+ {
+  "id": "bio-06-q29",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 1,
+  "label": "NCERT-based",
+  "topic": "Special creation",
+  "stem": "State any two claims of the theory of special creation. Give one observation by Darwin that challenged it.",
+  "scheme": [
+   {
+    "step": "Two claims",
+    "marks": 1
+   },
+   {
+    "step": "One observation",
+    "marks": 1
+   }
+  ],
+  "hint": "One claim is about species, one about diversity, one about the age of Earth.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Claims (any two):** all species were <u>created as they are today</u>; <u>diversity has always been the same</u> and will stay the same; Earth is only about <u>4000 years</u> old.\n\n**Challenge:** living forms <mark>share similarities with extinct forms</mark> that lived millions of years ago, so forms have changed and some have died out.\n\n:::tip Your answer must contain\n- two of the three claims\n- similarity with extinct forms\n:::\n\n**Marks are lost for:** giving the same claim twice in other words."
+ },
+ {
+  "id": "bio-06-q30",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Spontaneous generation",
+  "stem": "How did Louis Pasteur disprove the theory of spontaneous generation?",
+  "scheme": [
+   {
+    "step": "Two flasks described",
+    "marks": 1
+   },
+   {
+    "step": "Observation and conclusion",
+    "marks": 1
+   }
+  ],
+  "hint": "Two flasks, one difference.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nHe took <u>pre-sterilised flasks</u> with <u>killed yeast</u>. One was kept <u>closed</u>, the other <u>open to air</u>.\n\nNo life appeared in the closed flask; new organisms arose in the open one. So the yeast had not turned into life: <mark>life comes only from pre-existing life</mark>.\n\n:::tip Your answer must contain\n- killed yeast, sterile flask\n- closed against open\n- the conclusion\n:::\n\n**Marks are lost for:** not mentioning the closed flask, which is the control."
+ },
+ {
+  "id": "bio-06-q31",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Founder effect",
+  "stem": "What is the founder effect? How does it differ from natural selection?",
+  "scheme": [
+   {
+    "step": "Founder effect defined",
+    "marks": 1
+   },
+   {
+    "step": "Chance, not advantage",
+    "marks": 1
+   }
+  ],
+  "hint": "Did the founders leave because they were fitter?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nWhen <u>a few individuals</u> start a new population, its <u>allele frequencies differ</u> from those of the original one, sometimes so much that it becomes a different species. This is the <mark>founder effect</mark>, a form of genetic drift.\n\nIt happens <mark>by chance</mark>. In natural selection, frequencies change because some <u>inherited features leave more progeny</u>.\n\n:::tip Your answer must contain\n- small founding group\n- different allele frequencies\n- chance\n:::\n\n**Marks are lost for:** calling the founders “the fittest”."
+ },
+ {
+  "id": "bio-06-q32",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Industrial melanism",
+  "stem": "In an imagined test, 100 white and 100 dark moths are released in each of two woods. After a week, the traps catch 30 white and 12 dark in wood P, and 11 white and 27 dark in wood Q.<br>(a) Which wood is polluted? Give the reason. (b) Name the process at work. (c) Predict what will happen in wood Q some decades after the air is cleaned.",
+  "scheme": [
+   {
+    "step": "(a) Q, with reason",
+    "marks": 1.5
+   },
+   {
+    "step": "(b) Natural selection",
+    "marks": 0.5
+   },
+   {
+    "step": "(c) White moths increase, with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Which moth is easier to see on a sooty trunk?",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** <mark>Wood Q</mark>. There more <u>dark</u> moths survived. Soot had darkened the trunks and killed the lichen, so dark moths were <u>camouflaged</u> and white ones were eaten.\n\n**(b)** <mark>Natural selection</mark> by predators (industrial melanism).\n\n**(c)** Lichens grow back and the trunks turn pale. White moths are hidden again and leave more progeny, so <mark>white moths increase</mark>. This is possible because <u>no variant was completely wiped out</u>.\n\n:::tip Your answer must contain\n- wood Q with a reason from the numbers\n- natural selection\n- white moths increase; some were left\n:::\n\n**Marks are lost for:** writing that dark moths turn white again."
+ },
+ {
+  "id": "bio-06-q33",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Lamarck and Darwin",
+  "stem": "How would Lamarck and Darwin each explain the long neck of the giraffe? Whose view is accepted, and why?",
+  "scheme": [
+   {
+    "step": "Lamarck’s view",
+    "marks": 1
+   },
+   {
+    "step": "Darwin’s view",
+    "marks": 1
+   },
+   {
+    "step": "Accepted view with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "In one story the difference comes after the effort, in the other before it.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Lamarck:** giraffes <u>stretched</u> to reach leaves on tall trees. Their necks grew by <u>use</u>, and this <u>acquired character</u> was passed on, so necks lengthened over generations.\n\n**Darwin:** necks already <u>varied</u>. When food was short, longer-necked giraffes got more leaves and <u>left more progeny</u>, who <u>inherited</u> the feature.\n\n**Accepted:** <mark>Darwin’s</mark>. Changes in body parts during life <mark>do not change the genes in the gametes</mark>, so they are not inherited.\n\n:::tip Your answer must contain\n- use and disuse, acquired character\n- variation already present\n- reason from inheritance\n:::\n\n**Marks are lost for:** writing that Darwin’s giraffes stretched."
+ },
+ {
+  "id": "bio-06-q34",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Embryological and biochemical evidence",
+  "stem": "(a) What did Ernst Haeckel observe in vertebrate embryos? (b) What did Karl Ernst von Baer point out? (c) How do proteins give evidence of common ancestry?",
+  "scheme": [
+   {
+    "step": "(a) Common embryonic features; gill slits",
+    "marks": 1
+   },
+   {
+    "step": "(b) Embryos do not pass through adult stages",
+    "marks": 1
+   },
+   {
+    "step": "(c) Similar proteins and genes",
+    "marks": 1
+   }
+  ],
+  "hint": "The slits are real; the claim built on them was not.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** All vertebrate embryos share features that are absent in adults, for example a row of <mark>vestigial gill slits</mark> behind the head. They are functional only in fish.\n\n**(b)** Embryos <mark>never pass through the adult stages of other animals</mark>, so Haeckel’s proposal was not accepted.\n\n**(c)** Proteins and genes that do the same work in different organisms are <u>similar</u>. The more alike they are, the more recent the <mark>common ancestor</mark>. Human and gorilla β-globin differ in one amino acid, human and chicken in 45.\n\n:::tip Your answer must contain\n- gill slits\n- von Baer’s objection\n- similar proteins and genes\n:::\n\n**Marks are lost for:** writing that human embryos have working gills."
+ },
+ {
+  "id": "bio-06-q35",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg",
+  "stem": "Of 200 plants, 90 are AA, 60 are Aa and 50 are aa. (a) Find p and q. (b) Find the numbers expected at equilibrium. (c) What do you conclude?",
+  "scheme": [
+   {
+    "step": "(a) p = 0.6, q = 0.4",
+    "marks": 1
+   },
+   {
+    "step": "(b) 72, 96, 32",
+    "marks": 1.5
+   },
+   {
+    "step": "(c) Not in equilibrium",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Count alleles first: 200 plants carry 400.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** AA = 90, Aa = 60, aa = 50; total 200 plants, 400 alleles<br>**To find:** $p$, $q$, expected numbers\n\n**Formula:** $p^2+2pq+q^2=1$\n\n**Solution:**\n\n**(a)**\n\n$$p=\\frac{2(90)+60}{400}=0.6$$\n\n$$q=1-0.6=0.4$$\n\n**(b)** Expected numbers:\n- AA: $0.36\\times200=72$\n- Aa: $0.48\\times200=96$\n- aa: $0.16\\times200=32$\n\n**(c)** Measured values (90, 60, 50) differ from these, with far fewer heterozygotes. <mark>The population is not in Hardy–Weinberg equilibrium</mark>; some factor is disturbing it.\n\n:::tip Your answer must contain\n- alleles counted from genotypes\n- p = 0.6, q = 0.4\n- 72, 96, 32\n- the conclusion\n:::\n\n**Marks are lost for:** taking q as √(50/200): that is allowed only at equilibrium."
+ },
+ {
+  "id": "bio-06-q36",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Evolution of vertebrates",
+  "stem": "Trace the evolution of vertebrates from lobefins to mammals. Give one feature that helped each group to live on land.",
+  "scheme": [
+   {
+    "step": "Lobefins and amphibians",
+    "marks": 1
+   },
+   {
+    "step": "Reptiles",
+    "marks": 1
+   },
+   {
+    "step": "Mammals",
+    "marks": 1
+   }
+  ],
+  "hint": "Fins, then eggs, then the mother’s body.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n1. **Lobefins** (about <u>350 mya</u>): fish with <u>stout, strong fins</u> that could move on land and go back to water. The <u>coelacanth</u>, caught in 1938, is a living one.\n2. **Amphibians:** evolved from lobefins and lived on <u>both land and water</u>; ancestors of frogs and salamanders.\n3. **Reptiles:** laid <mark>thick-shelled eggs that do not dry up in the sun</mark>, so they could breed away from water.\n4. **Mammals:** the first were shrew-like. They are <mark>viviparous</mark> and protect the unborn young inside the mother’s body.\n\n:::tip Your answer must contain\n- strong fins\n- thick-shelled eggs\n- viviparous\n- the right order\n:::\n\n**Marks are lost for:** placing reptiles before amphibians."
+ },
+ {
+  "id": "bio-06-q37",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Human evolution",
+  "stem": "(a) Compare *Homo erectus* and Neanderthal man in brain size, time and one habit. (b) Can human evolution be called adaptive radiation? Give the reason.",
+  "scheme": [
+   {
+    "step": "(a) Three comparisons",
+    "marks": 1.5
+   },
+   {
+    "step": "(b) No, with reason",
+    "marks": 1.5
+   }
+  ],
+  "hint": "For (b), count the species of human alive today.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)**\n\n| *Homo erectus* | Neanderthal |\n|---|---|\n| about <u>900 cc</u> | <u>1400 cc</u> |\n| about 1.5 mya | 1,00,000–40,000 years ago |\n| probably ate meat | wore hides, <u>buried the dead</u> |\n\n**(b)** <mark>No.</mark> Adaptive radiation gives <u>many species</u> suited to different habitats. All living humans are <mark>one species</mark>. *Homo sapiens* arose in Africa and entered many habitats by means of tools, clothes and fire, without splitting into species.\n\n:::tip Your answer must contain\n- 900 and 1400 cc\n- burial of the dead\n- one species\n:::\n\n**Marks are lost for:** writing only “no” in (b)."
+ },
+ {
+  "id": "bio-06-q38",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Founder effect",
+  "stem": "*A storm carries five birds of one species to an empty island. On the mainland an allele for a crossed beak has a frequency of 0.1. Two of the five birds are heterozygous for it and one is homozygous. After fifty years the island has 400 birds, and crossed beaks are common.*",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "How many copies of the allele did the five birds carry, and what was its frequency among them?",
+    "model_answer": "1 + 1 + 2 = 4 copies out of 10 alleles: frequency 0.4.",
+    "scheme": [
+     {
+      "step": "4 of 10 = 0.4",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Name this kind of change in allele frequency.",
+    "model_answer": "Genetic drift; here, the founder effect.",
+    "scheme": [
+     {
+      "step": "Founder effect / genetic drift",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Origin of life",
-    "stem": "Describe Miller's experiment and state what it showed.",
-    "hint": "Gases, energy, product.",
-    "model_answer": "*How much to write: 3–4 lines (a small sketch is optional) · 4 minutes*\n\nIn <u>1953</u>, <u>S. L. Miller</u> created conditions like those of the early Earth:\n- a closed flask containing <mark>CH₄, H₂, NH₃ and water vapour</mark> at 800 °C;\n- <mark>electric discharges</mark> passed through the mixture (energy, like lightning);\n- the mixture was cooled and the products collected.\n\n**Result:** <mark>amino acids were formed</mark>. This supported the <u>Oparin–Haldane</u> idea of <u>chemical evolution</u>: the first organic molecules could have formed from inorganic ones.\n\n:::tip Your answer must contain\n- the gases <mark>CH₄, H₂, NH₃, water vapour</mark>\n- <u>electric discharge</u>\n- amino acids → supports chemical evolution\n:::\n\n**Marks are lost for:** putting oxygen in the flask; saying living cells were formed.",
+    "stem": "A student says, “Crossed beaks are common, so they must be better.” Is this a safe conclusion? What would you observe on the island to decide?",
+    "model_answer": "Not safe: the allele was frequent among the founders by chance. Compare how many surviving young crossed-beak and normal birds leave.",
     "scheme": [
-      {
-        "step": "Set-up: CH₄, H₂, NH₃, water vapour, electric discharge, 800 °C",
-        "marks": 1
-      },
-      {
-        "step": "Amino acids formed → supports chemical evolution",
-        "marks": 1
-      }
+     {
+      "step": "Not safe; chance among the founders",
+      "marks": 1
+     },
+     {
+      "step": "Compare progeny of the two kinds",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-06-q08",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Hardy–Weinberg",
-    "stem": "State the Hardy–Weinberg principle and write its equation. List any four factors that disturb the equilibrium.",
-    "hint": "Constant allele frequencies; five factors.",
-    "model_answer": "*How much to write: 5–6 lines · 5 minutes*\n\n**Hardy–Weinberg principle:** in a population, <mark>allele frequencies are stable and constant from generation to generation</mark> (genetic equilibrium) unless disturbed; the gene pool remains constant.\n\n**Equation:**\n\n$$p+q=1$$\n\n$$p^2+2pq+q^2=1$$\n\nwhere $p$ and $q$ are the frequencies of the alleles A and a; $p^2$ = frequency of AA, $2pq$ = Aa, $q^2$ = aa.\n\n**Factors that disturb it** (any four): <u>gene migration (gene flow)</u>, <u>genetic drift</u>, <u>mutation</u>, <u>genetic recombination</u>, <u>natural selection</u>. A disturbance in equilibrium indicates <mark>evolution</mark>.\n\n:::tip Your answer must contain\n- statement: allele frequencies <mark>constant</mark>\n- both equations with the <u>meaning of each term</u>\n- four factors\n:::\n\n**Marks are lost for:** writing $p^2+q^2=1$; giving \"population size\" as a factor.",
-    "scheme": [
-      {
-        "step": "Statement of the principle",
-        "marks": 1
-      },
-      {
-        "step": "Equation with meaning of terms",
-        "marks": 1
-      },
-      {
-        "step": "Four factors (¼ each)",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-06-q09",
-    "chapter": "ch-06",
-    "type": "case",
-    "marks": 4,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Natural selection",
-    "stem": "*A farmer sprayed the same pesticide on his field every season. In the first year it killed almost all the insects; after five years most insects survived it. A scientist explained that this is evolution happening within a human lifetime.*",
-    "parts": [
-      {
-        "id": "A",
-        "marks": 1,
-        "stem": "What name is given to evolution driven by human activity like this?",
-        "model_answer": "Anthropogenic evolution (human-caused natural selection).",
-        "scheme": [
-          {
-            "step": "Anthropogenic evolution",
-            "marks": 1
-          }
-        ]
-      },
-      {
-        "id": "B",
-        "marks": 1,
-        "stem": "Did the pesticide create resistance in the insects? Explain.",
-        "model_answer": "No. A few resistant variants already existed; the pesticide killed the sensitive ones and the resistant survivors reproduced.",
-        "scheme": [
-          {
-            "step": "Resistance pre-existed; pesticide selected it",
-            "marks": 1
-          }
-        ]
-      },
-      {
-        "id": "C",
-        "marks": 2,
-        "stem": "Which type of natural selection is this? Draw or describe how the population curve changes.",
-        "model_answer": "Directional selection: individuals at one extreme (resistant) are favoured, so the peak of the curve shifts towards that extreme over generations.",
-        "scheme": [
-          {
-            "step": "Directional selection",
-            "marks": 1
-          },
-          {
-            "step": "Curve peak shifts to the resistant extreme",
-            "marks": 1
-          }
-        ]
-      }
-    ],
-    "hint": "The pesticide does not cause mutations; it picks out insects that were already resistant.",
-    "model_answer": "*How much to write: one line for (i), 2 lines for (ii), a sketch + 2 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Anthropogenic evolution</mark>: evolution caused by human action (as with herbicide, pesticide and antibiotic resistance).\n\n**(ii)** <mark>No.</mark> A few <u>resistant variants already existed</u> in the population. The pesticide killed the sensitive insects; the resistant ones survived and reproduced, so over five years most insects became resistant: <u>natural selection</u>, not induced change.\n\n**(iii)** <mark>Directional selection</mark>: individuals at one extreme (resistant) are favoured, so the <u>peak of the curve shifts</u> towards that extreme over generations.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 120\" role=\"img\" aria-label=\"Stabilising, directional and disruptive selection curves\">\n<path stroke=\"currentColor\" stroke-opacity=\"0.5\" fill=\"none\" d=\"M8,96H102M118,96H212M228,96H322\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 2\" d=\"M8,96C30,94,40,40,55,40S80,94,102,96M118,96C140,94,150,40,165,40S190,94,212,96M228,96C250,94,260,40,275,40S300,94,322,96\"/>\n<path stroke=\"#6A3FA0\" fill=\"none\" stroke-width=\"2\" d=\"M20,96C40,94,48,14,55,14S70,94,90,96M140,96C162,94,170,42,182,42S204,94,212,94M228,96C238,94,246,44,256,44S268,82,275,82S286,44,294,44S312,94,322,96\"/>\n<g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"112\">Stabilising</text><text x=\"165\" y=\"112\">Directional</text><text x=\"275\" y=\"112\">Disruptive</text></g>\n</svg>\n<figcaption>The middle panel shows directional selection: the peak shifts towards one extreme.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- (i) <mark>anthropogenic</mark> evolution\n- (ii) resistance <u>pre-existed</u>; selection, not creation\n- (iii) <mark>directional</mark>, peak shifts\n:::\n\n**Marks are lost for:** saying the pesticide caused the insects to mutate (Lamarckian); naming stabilising selection."
-  },
-  {
-    "id": "bio-06-q10",
-    "chapter": "ch-06",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Evidences of evolution",
-    "stem": "(a) Distinguish between homologous and analogous organs with two examples of each, naming the type of evolution each represents. [3]<br>(b) How do fossils provide evidence for evolution? [2]",
-    "hint": "Structure vs function; rock layers.",
-    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)**\n\n| Homologous organs | Analogous organs |\n|---|---|\n| <mark>same basic structure and origin, different functions</mark> | <mark>different structure and origin, similar functions</mark> |\n| forelimbs of whale, bat, cheetah and human; thorn of *Bougainvillea* and tendril of *Cucurbita*; vertebrate hearts or brains | wings of butterfly and bird; eyes of octopus and mammals; flippers of penguin and dolphin; sweet potato (root) and potato (stem) |\n| <u>divergent evolution</u> | <u>convergent evolution</u> |\n\n**(b)** Fossils are <u>remains of hard parts of life forms found in rocks</u>. Rocks form sediments, and a cross-section of the Earth's crust shows <u>one layer over another</u>, each indicating a different period. Different-aged rock layers contain <mark>different life forms, many now extinct</mark>; older layers carry simpler forms. Their age is found by <u>radioactive dating</u>, showing that life forms <mark>changed over time</mark>.\n\n:::tip Your answer must contain\n- definitions with <u>two examples each</u>\n- <mark>homologous = divergent</mark>, <mark>analogous = convergent</mark>\n- fossils in rock layers + dating → change over time\n:::\n\n**Marks are lost for:** swapping divergent and convergent; giving bird and bat wings as analogous without saying why.",
-    "scheme": [
-      {
-        "step": "Homologous: definition, two examples",
-        "marks": 1
-      },
-      {
-        "step": "Analogous: definition, two examples",
-        "marks": 1
-      },
-      {
-        "step": "Divergent and convergent evolution named correctly",
-        "marks": 1
-      },
-      {
-        "step": "Fossils in rock layers show different/extinct forms",
-        "marks": 1
-      },
-      {
-        "step": "Dating shows change over time",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-06-q11",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Natural selection",
-    "stem": "Explain Darwin's theory of natural selection. How does industrial melanism in peppered moths support it?",
-    "hint": "Variation, more offspring than resources allow, survival and reproduction of the fittest. Then: pale bark vs soot-darkened bark.",
-    "model_answer": "*How much to write: 8–10 lines · 6 minutes*\n\n**Natural selection (Darwin):**\n- Members of a population show <u>variation</u>, and some variations are heritable.\n- Populations <u>produce more offspring</u> than resources can support, so individuals compete.\n- Individuals with variations better suited to the environment survive and <u>leave more progeny</u>. <mark>Fitness means reproductive fitness</mark>.\n- Over generations these variations accumulate and the population changes; new types can arise. This is <u>survival of the fittest</u>.\n\n**Industrial melanism:**\n- Before industrialisation (about 1850) tree trunks were covered with pale lichens; <u>white-winged moths</u> were camouflaged and outnumbered dark ones.\n- After industrialisation <u>soot darkened the trunks</u> and killed the lichens; birds now picked off the white moths, and <mark>dark-winged moths became more common</mark> (by 1920).\n- Nature <u>selected</u> the moth form that suited the environment: a change seen within a few decades.\n\n:::tip Your answer must contain\n- <u>variation</u>, <u>over-production</u>, <u>struggle</u>, <u>survival of the fittest</u>\n- <mark>fitness = reproductive fitness</mark>\n- moths: lichens + white moths before; soot, predation by birds, <mark>dark moths increase</mark> after\n:::\n\n**Marks are lost for:** saying the moths changed colour to match the bark (that is Lamarck); leaving out the birds as the selecting agent.",
-    "scheme": [
-      {
-        "step": "Variation, over-production, competition",
-        "marks": 1
-      },
-      {
-        "step": "Survival and reproduction of the fittest; fitness = reproductive fitness",
-        "marks": 1
-      },
-      {
-        "step": "Industrial melanism explained as selection",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-06-q12",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Types of natural selection",
-    "stem": "With the help of graphs, explain stabilising, directional and disruptive selection.",
-    "hint": "Draw the original bell curve dashed, then how each type moves the peak.",
-    "model_answer": "*How much to write: 3 sketches + 1 line each · 6 minutes*\n\nNatural selection acts on the distribution of a heritable trait in a population:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 120\" role=\"img\" aria-label=\"Stabilising, directional and disruptive selection curves\">\n<path stroke=\"currentColor\" stroke-opacity=\"0.5\" fill=\"none\" d=\"M8,96H102M118,96H212M228,96H322\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-dasharray=\"3 2\" d=\"M8,96C30,94,40,40,55,40S80,94,102,96M118,96C140,94,150,40,165,40S190,94,212,96M228,96C250,94,260,40,275,40S300,94,322,96\"/>\n<path stroke=\"#6A3FA0\" fill=\"none\" stroke-width=\"2\" d=\"M20,96C40,94,48,14,55,14S70,94,90,96M140,96C162,94,170,42,182,42S204,94,212,94M228,96C238,94,246,44,256,44S268,82,275,82S286,44,294,44S312,94,322,96\"/>\n<g font-size=\"9\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"112\">Stabilising</text><text x=\"165\" y=\"112\">Directional</text><text x=\"275\" y=\"112\">Disruptive</text></g>\n</svg>\n<figcaption>Dashed curve = original population; solid = after selection.</figcaption>\n</figure>\n\n1. **Stabilising selection:** individuals with the <u>mean value</u> are favoured; extremes are removed. The peak gets <mark>taller and narrower</mark>.\n2. **Directional selection:** individuals at <u>one extreme</u> are favoured; the <mark>peak shifts</mark> in that direction.\n3. **Disruptive selection:** individuals at <u>both extremes</u> are favoured; the curve splits into <mark>two peaks</mark>.\n\n:::tip Your answer must contain\n- three labelled graphs showing the original (dashed) and new curves\n- the words <u>mean</u>, <u>one extreme</u>, <u>both extremes</u>\n- the result: <mark>narrower peak / shifted peak / two peaks</mark>\n:::\n\n**Marks are lost for:** graphs without the original curve; mixing up directional and disruptive.",
-    "scheme": [
-      {
-        "step": "Stabilising: graph + explanation",
-        "marks": 1
-      },
-      {
-        "step": "Directional: graph + explanation",
-        "marks": 1
-      },
-      {
-        "step": "Disruptive: graph + explanation",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-06-q13",
-    "chapter": "ch-06",
-    "type": "mcq",
+   }
+  ],
+  "hint": "Each bird carries two alleles.",
+  "model_answer": "*How much to write: one line each for A and B, four lines for C · 6 minutes*\n\n**A.** Two heterozygotes carry 1 each, the homozygote 2: <u>4 copies in 10 alleles</u>, so the frequency was <mark>0.4</mark>, against 0.1 on the mainland.\n\n**B.** <mark>Founder effect</mark>, a form of <u>genetic drift</u>.\n\n**C.** It is <mark>not a safe conclusion</mark>. The allele was already common among the founders <u>by chance</u>. To test for selection, compare the <mark>number of surviving young</mark> left by crossed-beaked and normal birds. Only if crossed beaks leave more is natural selection at work.\n\n:::tip Your answer must contain\n- 4 of 10\n- founder effect\n- chance against advantage\n:::\n\n**Marks are lost for:** dividing by 5 birds instead of 10 alleles."
+ },
+ {
+  "id": "bio-06-q39",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg and carriers",
+  "stem": "*In a population in Hardy–Weinberg equilibrium, 1 child in 10,000 is born with a recessive disorder. Both parents of such a child are usually healthy.*",
+  "parts": [
+   {
+    "id": "A",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Founder effect",
-    "stem": "When a small group of individuals founds a new population with allele frequencies different from the parent population, the change is an example of:",
-    "options": [
-      "mutation",
-      "genetic drift (founder effect)",
-      "gene flow",
-      "natural selection"
-    ],
-    "answer": "B",
-    "hint": "Chance, in a small population.",
-    "model_answer": "**(b) Genetic drift (founder effect).** A chance change in allele frequency in a small founding group."
-  },
-  {
-    "id": "bio-06-q14",
-    "chapter": "ch-06",
-    "type": "la5",
-    "marks": 5,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Human evolution",
-    "stem": "(a) Trace the evolution of human beings from *Dryopithecus* to *Homo sapiens*, giving the period and brain capacity wherever known. [3]<br>(b) How do gene flow and genetic drift change the allele frequencies of a population? [2]",
-    "hint": "(a) Ape-like and man-like primates about 15 million years ago, then Australopithecines, habilis, erectus, Neanderthal. (b) One brings alleles in from outside; the other is chance in a small population.",
-    "model_answer": "*How much to write: about one page: an ordered list for (a), two short points for (b) · 10 minutes*\n\n**(a)**\n1. **About 15 million years ago:** <u>*Dryopithecus*</u> (more ape-like) and <u>*Ramapithecus*</u> (more man-like), hairy, walking like gorillas and chimpanzees.\n2. **About 2 million years ago:** <u>*Australopithecines*</u> in the East African grasslands; hunted with stone weapons, ate mainly fruit.\n3. ***Homo habilis***, the first human-like being: <mark>brain 650–800 cc</mark>; probably did not eat meat.\n4. ***Homo erectus***, about 1.5 million years ago: <mark>brain about 900 cc</mark>; probably ate meat.\n5. **Neanderthal man**, 1,00,000–40,000 years ago in the near east and central Asia: <mark>brain 1400 cc</mark>; used hides for protection and <u>buried their dead</u>.\n6. ***Homo sapiens*** arose in Africa and spread across continents; modern *Homo sapiens* arose during the ice age (75,000–10,000 years ago). Agriculture began about 10,000 years ago and settlements followed.\n\n**(b)**\n- **Gene flow (gene migration):** when individuals move into or out of a population, <mark>alleles are added or lost</mark>, changing allele frequencies in both populations.\n- **Genetic drift:** a <mark>chance change in allele frequency</mark>, strongest in small populations. If a small group founds a new population, its allele frequencies may differ sharply: the <u>founder effect</u>; the new population may even become a different species.\n\n:::tip Your answer must contain\n- the sequence <u>Dryopithecus → Australopithecines → habilis → erectus → Neanderthal → sapiens</u>\n- brain capacities <mark>650–800, 900, 1400 cc</mark>\n- gene flow = <u>migration</u> adds/removes alleles; drift = <u>chance</u>, small populations, <u>founder effect</u>\n:::\n\n**Marks are lost for:** wrong order of ancestors; giving Neanderthal a smaller brain than erectus; calling drift a directed change.",
+    "stem": "What is the frequency of the recessive allele?",
+    "model_answer": "q² = 0.0001, so q = 0.01.",
     "scheme": [
-      {
-        "step": "Dryopithecus, Ramapithecus and Australopithecines with periods",
-        "marks": 1
-      },
-      {
-        "step": "H. habilis and H. erectus with brain sizes",
-        "marks": 1
-      },
-      {
-        "step": "Neanderthal (1400 cc) and H. sapiens origin",
-        "marks": 1
-      },
-      {
-        "step": "Gene flow explained",
-        "marks": 1
-      },
-      {
-        "step": "Genetic drift and founder effect",
-        "marks": 1
-      }
+     {
+      "step": "q = 0.01",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-06-q15",
-    "chapter": "ch-06",
-    "type": "ar",
+   },
+   {
+    "id": "B",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Analogous organs",
-    "stem": "**Assertion (A):** Wings of a butterfly and of a bird are homologous organs.<br>**Reason (R):** The wings of a butterfly and a bird perform similar functions.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "D",
-    "hint": "Same structure, or same function?",
-    "model_answer": "**(d).** A is false: they are analogous (different structure, same function); R is true."
-  },
-  {
-    "id": "bio-pyq25-07",
-    "chapter": "ch-06",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 3,
-    "label": "PYQ (2025)",
-    "topic": "Natural selection",
-    "stem": "A trait controlled by many genes shows a bell-shaped distribution in a population, with most members near the mean. After several generations of **disruptive** selection, the distribution will most likely show:",
-    "options": [
-      "one taller, narrower peak at the mean",
-      "one peak shifted towards one extreme",
-      "two peaks, one near each extreme",
-      "no change"
-    ],
-    "answer": "C",
-    "hint": "Which members are favoured: the average ones, one extreme, or both extremes?",
-    "model_answer": "**(c).** Disruptive selection favours both extremes over the mean, so the curve splits into two peaks. (Narrower single peak = stabilising; shifted peak = directional.)",
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-19",
-    "chapter": "ch-06",
-    "type": "vsa2",
+    "stem": "About what percentage of people are carriers?",
+    "model_answer": "2pq = 2 × 0.99 × 0.01 = 0.0198, about 2%.",
+    "scheme": [
+     {
+      "step": "About 2%",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 2,
-    "label": "PYQ (2025)",
-    "topic": "Human evolution",
-    "stem": "These stages come from the story of human evolution:<br>(a) about 15 mya: primates that walked like gorillas and chimpanzees;<br>(b) 3–4 mya: man-like primates walked in eastern Africa, where their fossil bones were found;<br>(c) about 2 mya: an ancestor that lived in the East African grasslands and ate fruit;<br>(d) about 1.5 mya: a hominid with a brain of about 900 cc that probably ate meat.<br>Name (a) one such primate, (b) one place where the fossils were found, (c) the ancestor, (d) the hominid.",
-    "hint": "Brain size 900 cc is the give-away for (d).",
-    "model_answer": "*How much to write: 4 short lines · 2 minutes*\n\n**(a)** <mark>*Dryopithecus*</mark> (ape-like) or *Ramapithecus* (man-like).<br>**(b)** <mark>Ethiopia</mark> or Tanzania.<br>**(c)** <mark>*Australopithecus*</mark> (the australopithecines).<br>**(d)** <mark>*Homo erectus*</mark>.\n\n:::tip Your answer must contain\n- *Dryopithecus* / *Ramapithecus*\n- Ethiopia / Tanzania\n- *Australopithecus*\n- *Homo erectus* (900 cc)\n:::\n\n**Marks are lost for:** writing *Homo habilis* for (d): its brain was 650–800 cc and it probably did not eat meat.",
+    "stem": "If no affected person ever had children, would the disorder soon disappear? Explain.",
+    "model_answer": "No. Carriers (about 198 for each affected person) are healthy and pass the allele on; new mutations add more.",
     "scheme": [
-      {
-        "step": "Dryopithecus or Ramapithecus",
-        "marks": 0.5
-      },
-      {
-        "step": "Ethiopia or Tanzania",
-        "marks": 0.5
-      },
-      {
-        "step": "Australopithecus",
-        "marks": 0.5
-      },
-      {
-        "step": "Homo erectus",
-        "marks": 0.5
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-23",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ (2025)",
-    "topic": "Adaptive radiation",
-    "stem": "(a) \"Evolution of different species in a given geographical area starts from a point and literally radiates to other areas of geography (habitats).\" Explain with an example. (b) Give an example where more than one adaptive radiation has occurred in an isolated geographical area, and name the type of evolution it shows.",
-    "hint": "Galapagos for (a); Australia for (b).",
-    "model_answer": "*How much to write: 7–8 lines · 5 minutes*\n\n**(a)** This is <mark>adaptive radiation</mark>. Example: <u>Darwin's finches</u> on the Galapagos Islands. From an original <u>seed-eating</u> stock, many forms arose on the islands with altered beaks, becoming insectivorous and vegetarian finches.\n\n**(b)** In Australia, <u>marsupials</u> radiated into many forms, and <u>placental mammals</u> also radiated into varieties that look similar to a corresponding marsupial (placental wolf and Tasmanian wolf). When more than one adaptive radiation occurs in an isolated area, it is <mark>convergent evolution</mark>.\n\n:::tip Your answer must contain\n- <mark>adaptive radiation</mark> named\n- Darwin's finches: seed-eaters → other beaks\n- Australian marsupials and placental mammals → <mark>convergent evolution</mark>\n:::\n\n**Marks are lost for:** calling (b) divergent evolution; giving only the name of an example without what changed.",
-    "scheme": [
-      {
-        "step": "Adaptive radiation named and explained",
-        "marks": 1
-      },
-      {
-        "step": "Darwin's finches: seed-eating ancestor → varied beaks",
-        "marks": 1
-      },
-      {
-        "step": "Australian marsupials and placental mammals",
-        "marks": 0.5
-      },
-      {
-        "step": "Convergent evolution",
-        "marks": 0.5
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-02",
-    "chapter": "ch-06",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ (2024)",
-    "topic": "Origin of life",
-    "stem": "Early Greek thinkers held that units of life reached different planets from outer space in the form of:",
-    "options": [
-      "seeds",
-      "spores",
-      "gemmules",
-      "gametes"
-    ],
-    "answer": "B",
-    "hint": "The theory's name contains the word for it.",
-    "model_answer": "**(b).** This is **panspermia**: life came as 'spores' from outer space.",
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-05",
-    "chapter": "ch-06",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Industrial melanism",
-    "stem": "In England after industrialisation (after about 1850), natural selection made white-winged moths, compared with dark-winged moths:",
-    "options": [
-      "fewer",
-      "more numerous",
-      "both became fewer",
-      "both became more numerous"
-    ],
-    "answer": "A",
-    "hint": "Which colour is hidden on a sooty trunk?",
-    "model_answer": "**(a).** Soot darkened the tree trunks and lichens died, so white moths were easily seen and eaten by birds; dark moths survived and outnumbered them.",
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-23",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Hardy–Weinberg principle",
-    "stem": "Brown and grey snakes live in a desert with brown sand; brown (A) is dominant over grey (a). In population one, both colours are common. After birds that eat snakes migrate into the area, population two is almost entirely brown. (a) If the recessive trait has a frequency of 9% in population one, work out the frequencies of homozygous dominant and heterozygous snakes. (b) Name the mechanism of evolution that changed population one into population two.",
-    "hint": "q² = 0.09. Then p + q = 1.",
-    "model_answer": "*How much to write: 5 lines of working · 5 minutes*\n\n**Given:** frequency of recessive (aa) snakes, $q^2 = 0.09$<br>**To find:** $p^2$ and $2pq$\n\n**Formula:** $p+q=1$ and $p^2+2pq+q^2=1$\n\n**Solution:**\n\n$$q=\\sqrt{0.09}=0.3$$\n\n$$p=1-0.3=0.7$$\n\n$$p^2=0.49\\quad 2pq=2(0.7)(0.3)=0.42$$\n\nHomozygous dominant (AA) = <mark>49%</mark>; heterozygous (Aa) = <mark>42%</mark>.\n\n**(b)** <mark>Natural selection</mark>: grey snakes are easily seen on brown sand and eaten by the birds, so brown snakes survive and reproduce more.\n\n:::tip Your answer must contain\n- q = 0.3, p = 0.7\n- AA = <u>49%</u>, Aa = <u>42%</u>\n- <u>natural selection</u> (predation by birds)\n:::\n\n**Marks are lost for:** taking q = 0.09; forgetting the 2 in 2pq.",
-    "scheme": [
-      {
-        "step": "q = 0.3 and p = 0.7",
-        "marks": 1
-      },
-      {
-        "step": "AA = 49% and Aa = 42%",
-        "marks": 1
-      },
-      {
-        "step": "Natural selection",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. The board question showed the two populations as drawings; they are described in words here."
-  },
-  {
-    "id": "bio-pyq23-07",
-    "chapter": "ch-06",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 3,
-    "label": "PYQ (2023)",
-    "topic": "Natural selection",
-    "stem": "The evolution of the long neck of the giraffe by natural selection is best described as:",
-    "options": [
-      "stabilising selection: longer necks are selected further",
-      "disruptive selection: both short and long necks are selected",
-      "directional selection: longer necks are selected",
-      "stabilising selection: medium necks are selected"
-    ],
-    "answer": "C",
-    "hint": "The peak moves one way.",
-    "model_answer": "**(c).** One extreme (longer neck) is favoured, so the peak of the distribution shifts in one direction: **directional selection**.",
-    "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq23-27",
-    "chapter": "ch-06",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ (2023)",
-    "topic": "Human evolution",
-    "stem": "(a) Name the two primates, ancestors of present-day humans, that existed about 15 million years ago. (b) According to the geological record, when and where did the australopithecines live? (c) Give two differences between *Homo habilis* and *Homo erectus*.",
-    "hint": "Brain sizes 650–800 cc and 900 cc.",
-    "model_answer": "*How much to write: 5 lines · 4 minutes*\n\n**(a)** <mark>*Dryopithecus*</mark> (more ape-like) and <mark>*Ramapithecus*</mark> (more man-like).\n\n**(b)** About <u>2 million years ago</u>, in the <u>East African grasslands</u>.\n\n**(c)**\n\n| *Homo habilis* | *Homo erectus* |\n|---|---|\n| brain <u>650–800 cc</u> | brain about <u>900 cc</u> |\n| probably did not eat meat | probably ate meat |\n\n:::tip Your answer must contain\n- *Dryopithecus*, *Ramapithecus*\n- 2 mya, East Africa\n- brain size and diet\n:::\n\n**Marks are lost for:** swapping the two brain sizes.",
-    "scheme": [
-      {
-        "step": "Dryopithecus and Ramapithecus",
-        "marks": 1
-      },
-      {
-        "step": "About 2 mya in East African grasslands",
-        "marks": 1
-      },
-      {
-        "step": "Two differences",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  }
+     {
+      "step": "No; most copies are in carriers",
+      "marks": 1
+     },
+     {
+      "step": "Carriers are healthy, not selected against",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "hint": "Take the square root first.",
+  "model_answer": "*How much to write: two lines each for A and B, four lines for C · 6 minutes*\n\n**A.** $q^2=\\dfrac{1}{10000}=0.0001$\n\n$$q=\\boxed{0.01}$$\n\n**B.** $p=0.99$\n\n$$2pq=2(0.99)(0.01)=0.0198$$\n\nAbout <mark>2%</mark>, or 1 person in 50.\n\n**C.** <mark>No.</mark> For each affected person there are about <u>198 carriers</u>. They are <u>healthy</u>, so selection does not act on them, and they pass the allele on. Its frequency falls <mark>only very slowly</mark>.\n\n:::tip Your answer must contain\n- q = 0.01\n- 2pq, about 2%\n- the allele hides in carriers\n:::\n\n**Marks are lost for:** taking 0.0001 as q."
+ },
+ {
+  "id": "bio-06-q40",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Origin of life",
+  "stem": "(a) State the Oparin–Haldane view of the origin of life. [1]<br>(b) Describe Miller’s experiment with a labelled diagram. [3]<br>(c) Why would simple organic molecules formed today in a pond not collect as they did on early Earth? [1]",
+  "scheme": [
+   {
+    "step": "(a) Life preceded by chemical evolution",
+    "marks": 1
+   },
+   {
+    "step": "(b) Description and result",
+    "marks": 1.5
+   },
+   {
+    "step": "(b) Labelled diagram",
+    "marks": 1.5
+   },
+   {
+    "step": "(c) Oxygen or living things destroy them",
+    "marks": 1
+   }
+  ],
+  "hint": "For (c), think of what the air and the pond hold today.",
+  "model_answer": "*How much to write: two-thirds of a page with a diagram · 9 minutes*\n\n**(a)** The first life came from <u>pre-existing non-living organic molecules</u> such as RNA and protein. Before it came <mark>chemical evolution</mark>: diverse organic molecules formed from inorganic ones under high temperature, volcanic storms and a reducing atmosphere.\n\n**(b)** In <u>1953</u> S. L. Miller made similar conditions in a laboratory.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 204\" role=\"img\" aria-label=\"Miller's apparatus: spark chamber, condenser, trap and boiling flask\" fill=\"none\" stroke=\"currentColor\">\n<circle cx=\"230\" cy=\"62\" r=\"40\" stroke-width=\"1.6\"/>\n<path stroke-width=\"1.4\" d=\"M70,122V30H230V22M230,102V172M230,172V186H110V150H98\"/>\n<path stroke-width=\"2\" d=\"M204,36L221,55M256,36L239,55\"/>\n<path stroke=\"#E0B400\" stroke-width=\"2\" d=\"M221,55l5,-4l3,6l4,-5l3,5l3,-2\"/>\n<rect class=\"u\" x=\"219\" y=\"116\" width=\"22\" height=\"42\" stroke-width=\"1.4\"/>\n<path class=\"u\" d=\"M241,122h10M219,152h-10\"/>\n<circle cx=\"70\" cy=\"150\" r=\"28\" stroke-width=\"1.6\"/>\n<path class=\"uf\" stroke=\"none\" fill-opacity=\"0.3\" d=\"M43,156A28,28,0,0,0,97,156Z\"/>\n<path stroke-width=\"1.2\" d=\"M62,196l8,-14l8,14z\"/>\n<g fill=\"#E0B400\" stroke=\"none\"><circle cx=\"160\" cy=\"183\" r=\"2.5\"/><circle cx=\"170\" cy=\"183\" r=\"2.5\"/><circle cx=\"180\" cy=\"183\" r=\"2.5\"/></g>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"200\" y=\"76\">CH₄ NH₃</text><text x=\"206\" y=\"88\">H₂ H₂O</text><text x=\"262\" y=\"30\">Electrodes</text><text x=\"276\" y=\"56\">Spark</text><text x=\"248\" y=\"140\">Condenser</text><text x=\"76\" y=\"76\">Water</text><text x=\"76\" y=\"88\">vapour</text><text x=\"2\" y=\"134\">Boiling</text><text x=\"2\" y=\"146\">water</text><text x=\"84\" y=\"198\">Heat</text><text x=\"126\" y=\"200\">Amino acids collect</text></g>\n</svg>\n<figcaption>Miller’s apparatus, simplified.</figcaption>\n</figure>\n\n- A closed flask held <mark>CH₄, H₂, NH₃ and water vapour at 800 °C</mark>.\n- <u>Electric discharge</u> passed through the gases, like lightning.\n- The mixture was cooled and the products collected.\n- <mark>Amino acids</mark> had formed.\n\n**(c)** Today’s air contains <u>oxygen</u>, which breaks such molecules down, and <u>microbes</u> would use them as food.\n\n:::tip Your answer must contain\n- chemical evolution\n- four gases, discharge, 800 °C\n- amino acids\n- labelled diagram\n- oxygen or microbes\n:::\n\n**Marks are lost for:** adding oxygen to the flask; an unlabelled diagram."
+ },
+ {
+  "id": "bio-06-q41",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Natural selection",
+  "stem": "(a) On which facts about populations did Darwin base natural selection? [2]<br>(b) What did he mean by fitness? Why must it have a genetic basis? [2]<br>(c) A colony of bacteria can change into a new type within days, but a fish takes millions of years. Why? [1]",
+  "scheme": [
+   {
+    "step": "(a) Limited resources, stable size, variation, inheritance (½ each)",
+    "marks": 2
+   },
+   {
+    "step": "(b) Reproductive fitness; inherited",
+    "marks": 2
+   },
+   {
+    "step": "(c) Life span and generation time",
+    "marks": 1
+   }
+  ],
+  "hint": "For (c), count generations, not years.",
+  "model_answer": "*How much to write: 12 lines · 9 minutes*\n\n**(a)**\n1. Natural <u>resources are limited</u>.\n2. Populations are <u>stable in size</u>, though they could grow exponentially; so there is competition.\n3. Members of a population <u>vary</u>; no two are alike.\n4. Most <u>variations are inherited</u>.\n\nSo those with better adapted variations survive and <mark>leave more progeny</mark>. Over many generations the population changes.\n\n**(b)** Fitness means <mark>reproductive fitness</mark>: the ability to leave more surviving offspring in a given environment. If the useful feature were not <u>inherited</u>, the young would not have it, and <mark>its frequency could not increase</mark>.\n\n**(c)** New forms appear at a rate linked to the <u>life span</u>. Bacteria divide within minutes to hours, so <mark>many generations</mark> pass in days. A fish takes years for one generation.\n\n:::tip Your answer must contain\n- four facts\n- more progeny\n- reproductive fitness\n- generation time\n:::\n\n**Marks are lost for:** describing fitness as strength or health."
+ },
+ {
+  "id": "bio-06-q42",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Hardy–Weinberg principle",
+  "stem": "(a) State the Hardy–Weinberg principle and derive p² + 2pq + q² = 1. [2]<br>(b) In a population in equilibrium, 9% show the recessive trait. Find the percentages of AA and Aa. [2]<br>(c) How does gene flow disturb the equilibrium? [1]",
+  "scheme": [
+   {
+    "step": "(a) Statement",
+    "marks": 1
+   },
+   {
+    "step": "(a) Derivation by multiplying chances",
+    "marks": 1
+   },
+   {
+    "step": "(b) q = 0.3, p = 0.7",
+    "marks": 1
+   },
+   {
+    "step": "(b) 49% and 42%",
+    "marks": 1
+   },
+   {
+    "step": "(c) Alleles lost and gained",
+    "marks": 1
+   }
+  ],
+  "hint": "The chance of two independent events is the product.",
+  "model_answer": "*How much to write: 14 lines and a small square · 9 minutes*\n\n**(a)** <mark>Allele frequencies in a population are stable and constant from generation to generation</mark>, unless disturbed. This is genetic equilibrium.\n\nLet $p$ and $q$ be the frequencies of A and a, so $p+q=1$. Each parent gives A with chance $p$ and a with chance $q$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 196\" role=\"img\" aria-label=\"A square with sides split 0.7 and 0.3: areas AA 0.49, Aa 0.21 twice, aa 0.09\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"92\" y=\"46\" width=\"98.0\" height=\"98.0\" class=\"uf\" fill-opacity=\"0.4\"/><rect x=\"190.0\" y=\"46\" width=\"42.0\" height=\"98.0\" class=\"uf\" fill-opacity=\"0.15\"/><rect x=\"92\" y=\"144.0\" width=\"98.0\" height=\"42.0\" class=\"uf\" fill-opacity=\"0.15\"/><rect x=\"190.0\" y=\"144.0\" width=\"42.0\" height=\"42.0\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"141.0\" y=\"36\" text-anchor=\"middle\">A 0.7</text><text x=\"211.0\" y=\"36\" text-anchor=\"middle\">a 0.3</text><text x=\"84\" y=\"99.0\" text-anchor=\"end\">A 0.7</text><text x=\"84\" y=\"169.0\" text-anchor=\"end\">a 0.3</text><text x=\"141.0\" y=\"93.0\" text-anchor=\"middle\" font-weight=\"700\">AA</text><text x=\"141.0\" y=\"109.0\" text-anchor=\"middle\">0.49</text><text x=\"211.0\" y=\"93.0\" text-anchor=\"middle\" font-weight=\"700\">Aa</text><text x=\"211.0\" y=\"109.0\" text-anchor=\"middle\">0.21</text><text x=\"141.0\" y=\"162.0\" text-anchor=\"middle\" font-weight=\"700\">Aa</text><text x=\"141.0\" y=\"178.0\" text-anchor=\"middle\">0.21</text><text x=\"211.0\" y=\"162.0\" text-anchor=\"middle\" font-weight=\"700\">aa</text><text x=\"211.0\" y=\"178.0\" text-anchor=\"middle\">0.09</text><text x=\"162.0\" y=\"14\" text-anchor=\"middle\" font-size=\"11\">one parent gives</text><text x=\"24\" y=\"76\" text-anchor=\"middle\" font-size=\"11\">the other</text><text x=\"24\" y=\"90\" text-anchor=\"middle\" font-size=\"11\">gives</text></g>\n</svg>\n<figcaption>The areas for p = 0.7 and q = 0.3, as in part (b).</figcaption>\n</figure>\n\n- AA: $p\\times p=p^2$\n- Aa: $pq+qp=2pq$\n- aa: $q\\times q=q^2$\n\n$$p^2+2pq+q^2=(p+q)^2=1$$\n\n**(b) Given:** $q^2=0.09$<br>**To find:** $p^2$ and $2pq$\n\n$$q=\\sqrt{0.09}=0.3$$\n\n$$p=1-0.3=0.7$$\n\n$$p^2=0.49\\qquad 2pq=0.42$$\n\n<mark>AA = 49%, Aa = 42%</mark>. Check: 49 + 42 + 9 = 100.\n\n**(c)** When individuals <u>migrate</u>, alleles are <mark>lost from the old population and added to the new one</mark>. Repeated migration is <u>gene flow</u>; frequencies change in both.\n\n:::tip Your answer must contain\n- constant allele frequencies\n- 2pq from two boxes\n- 49% and 42%\n- alleles lost and added\n:::\n\n**Marks are lost for:** using 0.09 as q."
+ },
+ {
+  "id": "bio-06-q43",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Adaptive radiation and convergent evolution",
+  "stem": "(a) Explain adaptive radiation with Darwin’s finches. Draw the ancestor and any three beaks. [3]<br>(b) How do Australian marsupials and placental mammals together show convergent evolution? Give two pairs. [2]",
+  "scheme": [
+   {
+    "step": "(a) Definition",
+    "marks": 1
+   },
+   {
+    "step": "(a) Finches: seed-eating ancestor, altered beaks",
+    "marks": 1
+   },
+   {
+    "step": "(a) Sketch",
+    "marks": 1
+   },
+   {
+    "step": "(b) Explanation",
+    "marks": 1
+   },
+   {
+    "step": "(b) Two pairs",
+    "marks": 1
+   }
+  ],
+  "hint": "One start, many ends; then many starts, similar ends.",
+  "model_answer": "*How much to write: two-thirds of a page with a sketch · 9 minutes*\n\n**(a)** <u>Adaptive radiation</u> is the <mark>evolution of different species in a given geographical area, starting from a point and radiating to other habitats</mark>.\n\nOn the <u>Galapagos Islands</u>, from ancestors with <u>seed-eating</u> beaks, many forms arose with <mark>altered beaks</mark>. Some became insect-eating, some vegetarian.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 224\" role=\"img\" aria-label=\"A seed-eating ancestor in the middle with arrows to four finches whose beaks suit insects, cactus, large seeds and buds\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<g transform=\"translate(166,104) scale(1)\"><path d=\"M-24,26C-20,6 -14,-16 2,-17C12,-17 18,-10 17,0C16,10 12,18 10,26\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M16,-9C28,-8 32,0 32,5C26,8 20,8 14,7Z\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"currentColor\"/><circle cx=\"6\" cy=\"-5\" r=\"2\" fill=\"currentColor\"/></g><g transform=\"translate(60,40) scale(1)\"><path d=\"M-24,26C-20,6 -14,-16 2,-17C12,-17 18,-10 17,0C16,10 12,18 10,26\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M17,-3L36,2L16,4Z\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"currentColor\"/><circle cx=\"6\" cy=\"-5\" r=\"2\" fill=\"currentColor\"/></g><g transform=\"translate(270,40) scale(1)\"><path d=\"M-24,26C-20,6 -14,-16 2,-17C12,-17 18,-10 17,0C16,10 12,18 10,26\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M17,-4C28,-3 38,4 42,10C32,8 24,7 15,6Z\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"currentColor\"/><circle cx=\"6\" cy=\"-5\" r=\"2\" fill=\"currentColor\"/></g><g transform=\"translate(60,172) scale(1)\"><path d=\"M-24,26C-20,6 -14,-16 2,-17C12,-17 18,-10 17,0C16,10 12,18 10,26\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M16,-9C28,-8 32,0 32,5C26,8 20,8 14,7Z\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"currentColor\"/><circle cx=\"6\" cy=\"-5\" r=\"2\" fill=\"currentColor\"/></g><g transform=\"translate(270,172) scale(1)\"><path d=\"M-24,26C-20,6 -14,-16 2,-17C12,-17 18,-10 17,0C16,10 12,18 10,26\" class=\"uf\" fill-opacity=\"0.25\"/><path d=\"M16,-8C27,-8 30,2 27,10C24,8 20,8 14,7Z\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"currentColor\"/><circle cx=\"6\" cy=\"-5\" r=\"2\" fill=\"currentColor\"/></g><path d=\"M134.0,90.0L102.0,68.0M104.5,72.9L102.0,68.0L107.5,68.6\"/><path d=\"M214.0,90.0L240.0,68.0M234.6,69.1L240.0,68.0L238.0,73.1\"/><path d=\"M134.0,126.0L102.0,146.0M107.5,145.7L102.0,146.0L104.7,141.2\"/><path d=\"M214.0,126.0L240.0,146.0M237.8,141.0L240.0,146.0L234.6,145.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"166\" y=\"150\" text-anchor=\"middle\" font-weight=\"700\">ancestor: seeds</text><text x=\"60\" y=\"84\" text-anchor=\"middle\">insects</text><text x=\"276\" y=\"84\" text-anchor=\"middle\">cactus</text><text x=\"60\" y=\"216\" text-anchor=\"middle\">large seeds</text><text x=\"276\" y=\"216\" text-anchor=\"middle\">leaves, buds</text></g>\n</svg>\n<figcaption>One ancestor, beaks for different foods.</figcaption>\n</figure>\n\n**(b)** Marsupials radiated from one ancestral stock into many habitats of Australia. Placental mammals radiated separately. In similar habitats, <mark>unrelated ancestors gave similar forms</mark>: <u>convergent evolution</u>.\n\nPairs (any two): placental <u>wolf</u> and <u>Tasmanian wolf</u>; <u>flying squirrel</u> and <u>flying phalanger</u>; mole and marsupial mole; anteater and numbat.\n\n:::tip Your answer must contain\n- one point, many habitats\n- seed-eating ancestor\n- sketch\n- separate ancestors, similar forms\n- two pairs\n:::\n\n**Marks are lost for:** calling the finches an example of convergence."
+ }
 ]

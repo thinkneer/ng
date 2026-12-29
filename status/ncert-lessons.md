@@ -314,3 +314,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+**Class 12 Biology ch-06 Evolution (29 Dec 2026)**
+- The student's own body is the best specimen: the same arm opens the chapter (bones shared with a dolphin) and closes it (72 cm = 4.5 billion years). Look for such an object before drawing anything.
+- Compare our old numbers with the *current* reprint: the book now prints 13.8 billion years, and a side note of ours was "correcting" a line that no longer exists.
+- Two pictures with one difference teach a trap faster than a tip: Lamarck's row and Darwin's row of giraffes, one line of descendants against three.
+- Keep the first two numericals and drawings in file order the board favourites: use `ng-fill` for the early checks and put a new numerical after the old favourite.
+- Hardy–Weinberg: count twenty alleles in ten people, then the square, then the formula. Say when √ of the recessive share is not allowed.
+- Generate all figures in one script and look at them on one contact sheet, then photograph them again with pins: 6 of 20 needed a pin moved.
