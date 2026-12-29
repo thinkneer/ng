@@ -288,6 +288,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **29 Dec, Class 12 Maths ch-05:** one act carries a long calculus chapter: *zoom in on the graph*. Joined, straight and steep become three looks at the same point, and the rules are only ways to answer "how steep?" when the formula is awkward.
+- Show the magnification as a slider with a smooth curve and a corner side by side: "the corner stays a corner" explains differentiability before any LHD or RHD.
+- Recipe anchors are searched one after another in the **book's** order. When a section will not link, its anchor usually sits earlier in the PDF than the one before it (exercise questions come after the next heading): swap the two lines.
+- In a `:::formula` box give each line with a fraction its own paragraph; `<br>` lets the fractions touch. A phone also strands a full stop after a formula that ends a line: reword so that words follow it.
+- Check worked examples against the book's numbers one by one before writing: six of the older ones repeated NCERT's and needed fresh ones.
 - **29 Dec, Class 12 Maths ch-04:** let the number *mean* something before any rule: area stretched. Singular, |AB|, |kA|, collinear points and "no unique solution" all become the one sentence "it was flattened" or "it was stretched twice".
 - Carry one 3 × 3 matrix from expansion to the solved system: the nine cofactors are worked out once and every later section reuses them, so the chapter reads as one long calculation.
 - Say *infinitely many or none* for |A| = 0, (adj A)B = O in three unknowns, and show three parallel planes; the shorter version is false.

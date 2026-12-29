@@ -105,5 +105,46 @@
     "tags": [
       "trap"
     ]
+  },
+  {
+    "id": "zoom-in",
+    "kind": "figure",
+    "title": "Zoom in on a point",
+    "svg": "ref: notes#ch05-zoom",
+    "back": "Straight: differentiable. Corner: continuous only. Break: neither.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "staircase",
+    "kind": "figure",
+    "title": "Greatest integer function",
+    "svg": "ref: notes#ch05-stairs",
+    "back": "Broken at every integer $c$: LHL $=c-1$, RHL $=f(c)=c$. Flat in between.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "chain-steps",
+    "kind": "figure",
+    "title": "Why the chain rule multiplies",
+    "svg": "ref: notes#ch05-chain",
+    "back": "Each function stretches a small step. First 2 times, then 3 times: 6 in all.",
+    "stars": 2
+  },
+  {
+    "id": "exp-log-mirror",
+    "kind": "figure",
+    "title": "eˣ and log x",
+    "svg": "ref: notes#ch05-exp",
+    "back": "Mirror images in $y=x$. $e^x$ is its own derivative; the derivative of $\\log x$ is $\\dfrac1x$, for $x>0$.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   }
 ]

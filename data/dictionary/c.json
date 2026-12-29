@@ -6162,6 +6162,29 @@
    ]
   },
   {
+   "id": "cycloid",
+   "word": "cycloid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SY-kloyd",
+   "short": "the curve drawn by a point on the rim of a rolling wheel",
+   "senses": [
+    {
+     "meaning": "The path of a point on the edge of a circle that rolls along a straight line without slipping: x = a(θ − sin θ), y = a(1 − cos θ).",
+     "example": "The slope of the cycloid is cot(θ/2).",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Greek kykloeides, 'like a circle'.",
+   "related": [
+    "parameter",
+    "circle"
+   ]
+  },
+  {
    "id": "chemical-indicator",
    "word": "indicator",
    "kind": "term",
@@ -8534,7 +8557,8 @@
      "example": "Equal chords subtend equal angles at the centre; the converse says equal angles at the centre give equal chords.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "12"
      ]
     }
    ],

@@ -7,29 +7,57 @@
 - Differentiable $\Rightarrow$ continuous. Not the other way round ($|x|$ at 0).
 - $[x]$ is discontinuous at every integer; $|x-a|$ is not differentiable at $x=a$.
 
-:::formula Limits used in continuity questions ($x\to0$)
-$\dfrac{\sin x}{x}\to1$   $\dfrac{\tan x}{x}\to1$   $\dfrac{1-\cos x}{x^2}\to\dfrac12$<br>
-$\dfrac{e^x-1}{x}\to1$   $\dfrac{a^x-1}{x}\to\log a$   $\dfrac{\log(1+x)}{x}\to1$<br>
+:::formula Limits used in continuity questions
+As $x\to0$:
+
+$\dfrac{\sin x}{x}\to1,\quad\dfrac{\tan x}{x}\to1$
+
+$\dfrac{1-\cos x}{x^2}\to\dfrac12,\quad\dfrac{e^x-1}{x}\to1$
+
+$\dfrac{a^x-1}{x}\to\log a,\quad\dfrac{\log(1+x)}{x}\to1$
+
 $\displaystyle\lim_{x\to a}\dfrac{x^n-a^n}{x-a}=na^{n-1}$
+:::
+
+- A function is continuous if it is continuous at every point of its domain. Sums, products, quotients ($g\ne0$) and composites of continuous functions are continuous.
+- Smooth joint at $x=a$: equal heights **and** equal slopes.
+
+:::formula Laws of logs (all numbers positive)
+$\log(pq)=\log p+\log q$
+
+$\log\dfrac pq=\log p-\log q$
+
+$\log p^n=n\log p$
+
+$\log_ap=\dfrac{\log p}{\log a}$,   $a^x=e^{x\log a}$
 :::
 
 ## Derivatives to know
 
-| Function | Derivative | Function | Derivative |
-|---|---|---|---|
-| $\sin^{-1}x$ | $\dfrac{1}{\sqrt{1-x^2}}$ | $\cos^{-1}x$ | $\dfrac{-1}{\sqrt{1-x^2}}$ |
-| $\tan^{-1}x$ | $\dfrac{1}{1+x^2}$ | $\cot^{-1}x$ | $\dfrac{-1}{1+x^2}$ |
-| $\sec^{-1}x$ | $\dfrac{1}{\lvert x\rvert\sqrt{x^2-1}}$ | $\operatorname{cosec}^{-1}x$ | $\dfrac{-1}{\lvert x\rvert\sqrt{x^2-1}}$ |
-| $e^x$ | $e^x$ | $a^x$ | $a^x\log a$ |
-| $\log x$ | $\dfrac1x$ | $\log_ax$ | $\dfrac{1}{x\log a}$ |
+| Function | Derivative |
+|---|---|
+| $\sin^{-1}x$ | $\dfrac{1}{\sqrt{1-x^2}}$ |
+| $\cos^{-1}x$ | $\dfrac{-1}{\sqrt{1-x^2}}$ |
+| $\tan^{-1}x$ | $\dfrac{1}{1+x^2}$ |
+| $\cot^{-1}x$ | $\dfrac{-1}{1+x^2}$ |
+| $\sec^{-1}x$ | $\dfrac{1}{\lvert x\rvert\sqrt{x^2-1}}$ |
+| $\operatorname{cosec}^{-1}x$ | $\dfrac{-1}{\lvert x\rvert\sqrt{x^2-1}}$ |
+| $e^x$ | $e^x$ |
+| $a^x$ | $a^x\log a$ |
+| $\log x$ | $\dfrac1x$ |
+| $\log_ax$ | $\dfrac{1}{x\log a}$ |
 
 ## Rules
 
 :::formula Rules of differentiation
-Chain: $\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}$<br>
-Product: $(uv)'=u'v+uv'$   Quotient: $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$<br>
-Power with variable in base and index: $\dfrac{d}{dx}u^v=u^v\left[v'\log u+\dfrac{v\,u'}{u}\right]$<br>
-Parametric: $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$,   $\dfrac{d^2y}{dx^2}=\dfrac{d}{dt}\left(\dfrac{dy}{dx}\right)\cdot\dfrac{dt}{dx}$<br>
+Chain: $\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}$
+
+Product: $(uv)'=u'v+uv'$   Quotient: $\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$
+
+Power with variable in base and index: $\dfrac{d}{dx}u^v=u^v\left[v'\log u+\dfrac{v\,u'}{u}\right]$
+
+Parametric: $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$,   $\dfrac{d^2y}{dx^2}=\dfrac{d}{dt}\left(\dfrac{dy}{dx}\right)\cdot\dfrac{dt}{dx}$
+
 One function w.r.t. another: $\dfrac{du}{dv}=\dfrac{du/dx}{dv/dx}$
 :::
 

@@ -120,7 +120,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find $k$ so that $f(x)=\\begin{cases}kx+1,&x\\le\\pi\\\\ \\cos x,&x>\\pi\\end{cases}$ is continuous at $x=\\pi$.",
-  "model_answer": "LHL $=\\displaystyle\\lim_{x\\to\\pi^-}(kx+1)=k\\pi+1=f(\\pi)$ [½]<br>\nRHL $=\\displaystyle\\lim_{x\\to\\pi^+}\\cos x=-1$ [½]<br>\nFor continuity, $k\\pi+1=-1$ [½]<br>\n$k=-\\dfrac{2}{\\pi}$ [½]",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**LHL and value:** $\\displaystyle\\lim_{x\\to\\pi^-}(kx+1)=k\\pi+1=f(\\pi)$\n\n**RHL:** $\\displaystyle\\lim_{x\\to\\pi^+}\\cos x=\\cos\\pi=-1$\n\n$f$ is <u>continuous at $x=\\pi$</u>, so <mark>LHL = RHL = $f(\\pi)$</mark>:\n\n$$k\\pi+1=-1$$\n\n$$\\boxed{k=-\\dfrac2\\pi}$$\n\n:::tip Your answer must contain\n- both one-sided limits\n- $f(\\pi)$ named\n- $\\cos\\pi=-1$\n:::\n\n**Marks are lost for:** writing $\\cos\\pi=1$ or $\\cos\\pi=0$.",
   "scheme": [
    {
     "step": "LHL $=\\displaystyle\\lim_{x\\to\\pi^-}(kx+1)=k\\pi+1=f(\\pi)$",
@@ -150,7 +150,7 @@
   "stars": 3,
   "label": "PYQ-style",
   "stem": "If $x=a(\\theta+\\sin\\theta)$ and $y=a(1-\\cos\\theta)$, find $\\dfrac{dy}{dx}$ at $\\theta=\\dfrac\\pi2$.",
-  "model_answer": "$\\dfrac{dx}{d\\theta}=a(1+\\cos\\theta)$, $\\dfrac{dy}{d\\theta}=a\\sin\\theta$ [1]<br>\n$\\dfrac{dy}{dx}=\\dfrac{\\sin\\theta}{1+\\cos\\theta}=\\tan\\dfrac\\theta2$ [½]<br>\nAt $\\theta=\\dfrac\\pi2$: $\\dfrac{dy}{dx}=\\tan\\dfrac\\pi4=1$ [½]",
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n$\\dfrac{dx}{d\\theta}=a(1+\\cos\\theta)$, $\\ \\dfrac{dy}{d\\theta}=a\\sin\\theta$\n\n<mark>$\\dfrac{dy}{dx}=\\dfrac{dy/d\\theta}{dx/d\\theta}$</mark>\n\n$$\\dfrac{dy}{dx}=\\dfrac{\\sin\\theta}{1+\\cos\\theta}=\\tan\\dfrac\\theta2$$\n\nAt $\\theta=\\dfrac\\pi2$:\n\n$$\\boxed{\\dfrac{dy}{dx}=\\tan\\dfrac\\pi4=1}$$\n\n:::tip Your answer must contain\n- both derivatives with respect to $\\theta$\n- the half-angle step, or direct substitution $\\dfrac{1}{1+0}$\n- the value at $\\theta=\\dfrac\\pi2$\n:::\n\n**Marks are lost for:** dividing the wrong way up, $\\dfrac{dx}{dy}$ in place of $\\dfrac{dy}{dx}$.",
   "scheme": [
    {
     "step": "$\\dfrac{dx}{d\\theta}=a(1+\\cos\\theta)$, $\\dfrac{dy}{d\\theta}=a\\sin\\theta$",
@@ -176,7 +176,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "If $y=(\\sin x)^x+\\sin^{-1}\\sqrt x$, find $\\dfrac{dy}{dx}$.",
-  "model_answer": "Let $u=(\\sin x)^x$, $v=\\sin^{-1}\\sqrt x$; then $\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$ [½]<br>\n$\\log u=x\\log\\sin x\\Rightarrow\\dfrac1u\\dfrac{du}{dx}=x\\cot x+\\log\\sin x$ [1]<br>\n$\\dfrac{du}{dx}=(\\sin x)^x\\left(x\\cot x+\\log\\sin x\\right)$ [½]<br>\n$\\dfrac{dv}{dx}=\\dfrac{1}{\\sqrt{1-x}}\\cdot\\dfrac{1}{2\\sqrt x}=\\dfrac{1}{2\\sqrt{x-x^2}}$ [½]<br>\n$\\dfrac{dy}{dx}=(\\sin x)^x\\left(x\\cot x+\\log\\sin x\\right)+\\dfrac{1}{2\\sqrt{x-x^2}}$ [½]<br>\n*Deduction:* taking $\\log$ of the whole sum earns no method marks.",
+  "model_answer": "*How much to write: 11 lines · 6 minutes.*\n\nLet $u=(\\sin x)^x$ and $v=\\sin^{-1}\\sqrt x$. Then <u>$\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$</u>.\n\n**First term.** <mark>$\\log u=x\\log\\sin x$</mark>\n\n$\\dfrac1u\\dfrac{du}{dx}=x\\cot x+\\log\\sin x$\n\n$\\dfrac{du}{dx}=(\\sin x)^x\\left(x\\cot x+\\log\\sin x\\right)$\n\n**Second term.** Chain rule:\n\n$\\dfrac{dv}{dx}=\\dfrac{1}{\\sqrt{1-x}}\\cdot\\dfrac{1}{2\\sqrt x}=\\dfrac{1}{2\\sqrt{x-x^2}}$\n\n**Add:**\n\n$$\\boxed{\\begin{aligned}\\dfrac{dy}{dx}&=(\\sin x)^x(x\\cot x+\\log\\sin x)\\\\&\\quad+\\dfrac{1}{2\\sqrt{x-x^2}}\\end{aligned}}$$\n\n:::tip Your answer must contain\n- the two terms named and kept apart\n- the log of $u$ only\n- the inner derivative $\\dfrac{1}{2\\sqrt x}$\n:::\n\n**Marks are lost for:** taking the log of the whole sum. It earns no method marks.",
   "scheme": [
    {
     "step": "Let $u=(\\sin x)^x$, $v=\\sin^{-1}\\sqrt x$; then $\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$",
@@ -210,7 +210,7 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "If $y=\\left(x+\\sqrt{x^2+1}\\right)^m$, show that $(x^2+1)\\,y_2+x\\,y_1-m^2y=0$.",
-  "model_answer": "$\\begin{aligned}y_1&=m\\left(x+\\sqrt{x^2+1}\\right)^{m-1}\\\\&\\qquad\\times\\left(1+\\dfrac{x}{\\sqrt{x^2+1}}\\right)\\\\&=\\dfrac{my}{\\sqrt{x^2+1}}\\end{aligned}$ [1]<br>\n$\\sqrt{x^2+1}\\,y_1=my$; squaring, $(x^2+1)\\,y_1^2=m^2y^2$ [½]<br>\nDifferentiating: $(x^2+1)\\,2y_1y_2+2x\\,y_1^2=2m^2y\\,y_1$ [1]<br>\nDividing by $2y_1$: $(x^2+1)\\,y_2+x\\,y_1-m^2y=0$. Hence proved. [½]",
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n$$\\begin{aligned}y_1&=m\\left(x+\\sqrt{x^2+1}\\right)^{m-1}\\\\&\\quad\\times\\left(1+\\dfrac{x}{\\sqrt{x^2+1}}\\right)\\\\&=\\dfrac{my}{\\sqrt{x^2+1}}\\end{aligned}$$\n\n<u>Clear the root and square:</u>\n\n<mark>$(x^2+1)\\,y_1^2=m^2y^2$</mark>\n\nDifferentiate again:\n\n$(x^2+1)\\,2y_1y_2+2x\\,y_1^2=2m^2y\\,y_1$\n\nDivide by $2y_1$:\n\n$$\\boxed{(x^2+1)\\,y_2+x\\,y_1-m^2y=0}$$\n\nHence proved.\n\n:::tip Your answer must contain\n- the bracket simplified to $\\dfrac{x+\\sqrt{x^2+1}}{\\sqrt{x^2+1}}$\n- the squared relation\n- $2y_1y_2$ from the chain rule\n- \"Hence proved\"\n:::\n\n**Marks are lost for:** differentiating the quotient $\\dfrac{my}{\\sqrt{x^2+1}}$ directly and getting lost.",
   "scheme": [
    {
     "step": "$y_1=m\\left(x+\\sqrt{x^2+1}\\right)^{m-1}\\left(1+\\dfrac{x}{\\sqrt{x^2+1}}\\right)=\\dfrac{my}{\\sqrt{x^2+1}}$",
@@ -240,7 +240,7 @@
   "stars": 3,
   "label": "PYQ-style",
   "stem": "(a) Find $a$ and $b$ if $f(x)=\\begin{cases}\\dfrac{1-\\sin^3x}{3\\cos^2x},&x<\\frac\\pi2\\\\[4pt] a,&x=\\frac\\pi2\\\\[2pt] \\dfrac{b(1-\\sin x)}{(\\pi-2x)^2},&x>\\frac\\pi2\\end{cases}$ is continuous at $x=\\dfrac\\pi2$. [3]<br>(b) If $x=a\\cos\\theta+b\\sin\\theta$ and $y=a\\sin\\theta-b\\cos\\theta$, show that $y^2y_2-xy_1+y=0$. [2]",
-  "model_answer": "(a) LHL $=\\displaystyle\\lim_{x\\to\\frac\\pi2^-}\\dfrac{(1-\\sin x)(1+\\sin x+\\sin^2x)}{3(1-\\sin x)(1+\\sin x)}=\\dfrac{3}{3\\times2}=\\dfrac12$ [1]<br>\nRHL: put $x=\\dfrac\\pi2+h$: $\\displaystyle\\lim_{h\\to0}\\dfrac{b(1-\\cos h)}{4h^2}=\\dfrac b4\\times\\dfrac12=\\dfrac b8$ [1]<br>\nContinuity: $\\dfrac12=a=\\dfrac b8$ [½]<br>\n$a=\\dfrac12$, $b=4$ [½]<br>\n(b) $\\dfrac{dx}{d\\theta}=-a\\sin\\theta+b\\cos\\theta=-y$ and $\\dfrac{dy}{d\\theta}=a\\cos\\theta+b\\sin\\theta=x$ [½]<br>\n$y_1=\\dfrac{dy}{dx}=-\\dfrac xy$ [½]<br>\n$y_2=-\\dfrac{y-x\\,y_1}{y^2}$ [½]<br>\n$y^2y_2=-y+x\\,y_1$, so $y^2y_2-x\\,y_1+y=0$. Hence proved. [½]",
+  "model_answer": "*How much to write: 18 lines · 9 minutes.*\n\n**(a)** LHL: use $1-s^3=(1-s)(1+s+s^2)$ with $s=\\sin x$, and $\\cos^2x=(1-s)(1+s)$.\n\n$$\\dfrac{1-\\sin^3x}{3\\cos^2x}=\\dfrac{1+\\sin x+\\sin^2x}{3(1+\\sin x)}$$\n\nAs $x\\to\\dfrac\\pi2^-$, $\\sin x\\to1$, so LHL $=\\dfrac36=\\dfrac12$.\n\nRHL: put $x=\\dfrac\\pi2+h$. Then $\\sin x=\\cos h$ and $\\pi-2x=-2h$.\n\n$$\\lim_{h\\to0^+}\\dfrac{b(1-\\cos h)}{4h^2}=\\dfrac b4\\times\\dfrac12=\\dfrac b8$$\n\n<mark>LHL = $f\\left(\\frac\\pi2\\right)$ = RHL</mark>: $\\ \\dfrac12=a=\\dfrac b8$\n\n$$\\boxed{a=\\dfrac12,\\quad b=4}$$\n\n**(b)** $\\dfrac{dx}{d\\theta}=-a\\sin\\theta+b\\cos\\theta=-y$\n\n$\\dfrac{dy}{d\\theta}=a\\cos\\theta+b\\sin\\theta=x$\n\nSo <u>$y_1=-\\dfrac xy$</u>. Differentiate with respect to $x$:\n\n$y_2=-\\dfrac{y-x\\,y_1}{y^2}$\n\n$y^2y_2=-y+x\\,y_1$\n\n$$\\boxed{y^2y_2-x\\,y_1+y=0}$$\n\nHence proved.\n\n:::tip Your answer must contain\n- both limits, each worked out\n- all three numbers equated\n- $\\dfrac{dx}{d\\theta}=-y$ and $\\dfrac{dy}{d\\theta}=x$\n- the quotient rule with $y_1$ inside\n:::\n\n**Marks are lost for:** writing $\\cos^2x$ as $1-\\sin x$, or losing the 4 in $(\\pi-2x)^2=4h^2$.",
   "scheme": [
    {
     "step": "(a) LHL $=\\displaystyle\\lim_{x\\to\\frac\\pi2^-}\\dfrac{(1-\\sin x)(1+\\sin x+\\sin^2x)}{3(1-\\sin x)(1+\\sin x)}=\\dfrac{3}{3\\times2}=\\dfrac12$",
@@ -329,7 +329,8 @@
    }
   ],
   "topic": "Continuity and differentiability of a piecewise function",
-  "hint": "Differentiable at the joint means continuous there and LHD = RHD."
+  "hint": "Differentiable at the joint means continuous there and LHD = RHD.",
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**(i)** LHL $=h(1)=1+3+a=4+a$ and RHL $=b+2$. <u>Continuous</u>, so\n\n$$4+a=b+2\\ \\Rightarrow\\ \\boxed{a-b=-2}$$\n\n**(ii)** For $x\\le1$, $h'(x)=2x+3$, so\n\n$$\\boxed{\\text{LHD}=5}$$\n\n**(iii)** RHD $=b$. <mark>Differentiable means LHD = RHD</mark>, so $b=5$, and from (i)\n\n$$\\boxed{a=3,\\ b=5}$$\n\n**OR (iii)** $h'(x)=2x+3$ for $x\\le1$ and $h'(x)=5$ for $x>1$.\n\n$h'(0)+h'(2)=3+5=8$\n\nAs $x\\to1^-$, $h'(x)\\to5$; as $x\\to1^+$, $h'(x)\\to5$; and $h'(1)=5$. So $h'$ is continuous at $x=1$.\n\n:::tip Your answer must contain\n- the continuity relation before the slope relation\n- LHD from the left-hand rule\n- both constants\n:::\n\n**Marks are lost for:** using LHD = RHD without first making the heights equal."
  },
  {
   "id": "maths-pyq25-05",
@@ -559,5 +560,628 @@
   "topic": "Second-order derivatives",
   "hint": "Get $y_1$, square it so that only $x$ and $y$ remain, then differentiate once more.",
   "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "maths-ch-05-q13",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The number of points in $\\left(\\dfrac12,\\dfrac92\\right)$ at which $f(x)=[x]$ is discontinuous is",
+  "topic": "Continuity",
+  "hint": "Count the integers strictly inside.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "infinitely many"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $[x]$ breaks at each integer. Between 0.5 and 4.5 these are 1, 2, 3 and 4."
+ },
+ {
+  "id": "maths-ch-05-q14",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The function $f(x)=\\dfrac{1}{x^2-9}$ is",
+  "topic": "Continuity",
+  "hint": "Where is the function defined?",
+  "options": [
+   "discontinuous at every point of its domain",
+   "continuous at $x=3$ only",
+   "continuous at every point of its domain",
+   "continuous for all real $x$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** It is a rational function, so it is continuous wherever it is defined. The points $\\pm3$ are not in its domain."
+ },
+ {
+  "id": "maths-ch-05-q15",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "If $y=\\cos\\sqrt x$, then $\\dfrac{dy}{dx}$ at $x=\\dfrac{\\pi^2}{4}$ is",
+  "topic": "Chain rule",
+  "hint": "The inside is $\\sqrt x$; its derivative is $\\dfrac{1}{2\\sqrt x}$.",
+  "options": [
+   "$-\\dfrac1\\pi$",
+   "$\\dfrac1\\pi$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $\\dfrac{dy}{dx}=-\\dfrac{\\sin\\sqrt x}{2\\sqrt x}$. At $\\sqrt x=\\dfrac\\pi2$ this is $-\\dfrac{1}{\\pi}$."
+ },
+ {
+  "id": "maths-ch-05-q16",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The derivative of $\\log_3(x^2+1)$ at $x=1$ is",
+  "topic": "Exponential and logarithmic functions",
+  "hint": "Change to base $e$ first.",
+  "options": [
+   "$\\log3$",
+   "$1$",
+   "$\\dfrac{2}{\\log3}$",
+   "$\\dfrac{1}{\\log3}$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $\\log_3(x^2+1)=\\dfrac{\\log(x^2+1)}{\\log3}$, so the derivative is $\\dfrac{2x}{(x^2+1)\\log3}$. At $x=1$: $\\dfrac{1}{\\log3}$."
+ },
+ {
+  "id": "maths-ch-05-q17",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "If $y=x\\log x$, then $\\dfrac{d^2y}{dx^2}$ at $x=2$ is",
+  "topic": "Second-order derivatives",
+  "hint": "$y_1=1+\\log x$.",
+  "options": [
+   "$\\log2$",
+   "$\\dfrac12$",
+   "$1+\\log2$",
+   "$2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $y_1=1+\\log x$ and $y_2=\\dfrac1x$, which is $\\dfrac12$ at $x=2$."
+ },
+ {
+  "id": "maths-ch-05-q18",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** $f(x)=x|x|$ is differentiable at $x=0$.<br>**Reason (R):** The product of any two functions that are continuous at $x=0$ is differentiable at $x=0$.",
+  "topic": "Differentiability",
+  "hint": "Test R with $1\\cdot|x|$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A is true: $f=-x^2$ on the left and $x^2$ on the right, so LHD = RHD = 0. R is false: $1$ and $|x|$ are both continuous at 0, but their product $|x|$ has a corner there."
+ },
+ {
+  "id": "maths-ch-05-q19",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The derivative of $\\sin^{-1}(\\sin x)$ at $x=2$ is $-1$.<br>**Reason (R):** $\\sin^{-1}(\\sin x)=\\pi-x$ for $\\dfrac\\pi2<x<\\dfrac{3\\pi}2$.",
+  "topic": "Inverse trigonometric functions",
+  "hint": "Is the angle 2 inside the principal branch?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** The angle 2 is larger than $\\dfrac\\pi2\\approx1.57$, so it is outside the principal branch. There the function is $\\pi-x$, whose derivative is $-1$. R is true and gives A."
+ },
+ {
+  "id": "maths-ch-05-q20",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Find all points of discontinuity of $f(x)=\\begin{cases}x+3,&x\\le-1\\\\ 2x^2,&-1<x<2\\\\ 3x+1,&x\\ge2\\end{cases}$.",
+  "topic": "Continuity",
+  "hint": "Only the joints can break.",
+  "scheme": [
+   {
+    "step": "Polynomial pieces: only $-1$ and $2$ to test",
+    "marks": 0.5
+   },
+   {
+    "step": "At $-1$: 2 and 2, continuous",
+    "marks": 0.5
+   },
+   {
+    "step": "At $2$: LHL $=8$, RHL $=f(2)=7$",
+    "marks": 0.5
+   },
+   {
+    "step": "Discontinuous only at $x=2$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nEach piece is a <u>polynomial</u>, so $f$ can break only at $x=-1$ and $x=2$.\n\n**At $x=-1$:** LHL $=f(-1)=-1+3=2$, RHL $=2(-1)^2=2$. Continuous.\n\n**At $x=2$:** LHL $=2(2)^2=8$, RHL $=f(2)=3(2)+1=7$.\n\n<mark>LHL ≠ RHL at $x=2$</mark>\n\n$\\boxed{x=2}$ is the only point of discontinuity.\n\n:::tip Your answer must contain\n- the reason why other points are safe\n- both joints tested\n- a clear final statement\n:::\n\n**Marks are lost for:** testing one joint and forgetting the other."
+ },
+ {
+  "id": "maths-ch-05-q21",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find $k$ if $f(x)=\\dfrac{\\sqrt{4+x}-2}{x}$ for $x\\ne0$, $f(0)=k$, is continuous at $x=0$.",
+  "topic": "Continuity",
+  "hint": "Multiply above and below by $\\sqrt{4+x}+2$.",
+  "scheme": [
+   {
+    "step": "Rationalises the numerator",
+    "marks": 1
+   },
+   {
+    "step": "Limit $\\dfrac14$",
+    "marks": 0.5
+   },
+   {
+    "step": "$k=\\dfrac14$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$$\\begin{aligned}\\dfrac{\\sqrt{4+x}-2}{x}&=\\dfrac{(4+x)-4}{x(\\sqrt{4+x}+2)}\\\\&=\\dfrac{1}{\\sqrt{4+x}+2}\\end{aligned}$$\n\nfor $x\\ne0$. As $x\\to0$ this goes to $\\dfrac{1}{2+2}=\\dfrac14$.\n\n<mark>Continuous at 0 means $\\displaystyle\\lim_{x\\to0}f(x)=f(0)$</mark>, so\n\n$$\\boxed{k=\\dfrac14}$$\n\n:::tip Your answer must contain\n- the conjugate multiplied above and below\n- the cancelled $x$\n- the limit equated to $f(0)$\n:::\n\n**Marks are lost for:** putting $x=0$ straight away and writing $\\dfrac00$."
+ },
+ {
+  "id": "maths-ch-05-q22",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Differentiate $\\cos^2(x^4)$ with respect to $x$.",
+  "topic": "Chain rule",
+  "hint": "Three layers: square, cosine, fourth power.",
+  "scheme": [
+   {
+    "step": "Chain rule through three layers",
+    "marks": 1.5
+   },
+   {
+    "step": "$-4x^3\\sin(2x^4)$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nLet $y=[\\cos(x^4)]^2$. Layers from outside: <u>square, cosine, fourth power</u>.\n\n<mark>$\\dfrac{dy}{dx}=2\\cos(x^4)\\cdot[-\\sin(x^4)]\\cdot4x^3$</mark>\n\nSince $2\\sin A\\cos A=\\sin2A$:\n\n$$\\boxed{\\dfrac{dy}{dx}=-4x^3\\sin(2x^4)}$$\n\n:::tip Your answer must contain\n- one factor for each layer\n- the minus sign from cosine\n- $4x^3$\n:::\n\n**Marks are lost for:** stopping after two layers, without $4x^3$."
+ },
+ {
+  "id": "maths-ch-05-q23",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $y=\\cos^{-1}\\left(\\dfrac{1-4x^2}{1+4x^2}\\right)$, $x>0$, find $\\dfrac{dy}{dx}$.",
+  "topic": "Inverse trigonometric functions",
+  "hint": "$4x^2=(2x)^2$. Put $2x=\\tan\\theta$.",
+  "scheme": [
+   {
+    "step": "$2x=\\tan\\theta$, so $y=\\cos^{-1}(\\cos2\\theta)$",
+    "marks": 0.5
+   },
+   {
+    "step": "$y=2\\theta=2\\tan^{-1}2x$, with $0<2\\theta<\\pi$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{dy}{dx}=\\dfrac{4}{1+4x^2}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nPut <u>$2x=\\tan\\theta$</u>, with $0<\\theta<\\dfrac\\pi2$ because $x>0$.\n\n$$\\dfrac{1-\\tan^2\\theta}{1+\\tan^2\\theta}=\\cos2\\theta$$\n\n$0<2\\theta<\\pi$, so <mark>$y=\\cos^{-1}(\\cos2\\theta)=2\\theta=2\\tan^{-1}(2x)$</mark>\n\n$$\\dfrac{dy}{dx}=2\\cdot\\dfrac{1}{1+4x^2}\\cdot2$$\n\n$$\\boxed{\\dfrac{dy}{dx}=\\dfrac{4}{1+4x^2}}$$\n\n:::tip Your answer must contain\n- the substitution with its interval\n- $y$ as a plain multiple of $\\tan^{-1}(2x)$\n- the inner derivative 2\n:::\n\n**Marks are lost for:** writing $\\dfrac{2}{1+4x^2}$: the 2 from $2x$ is forgotten."
+ },
+ {
+  "id": "maths-ch-05-q24",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Differentiate $\\tan^{-1}x$ with respect to $\\log(1+x^2)$, $x\\ne0$.",
+  "topic": "Derivative of one function with respect to another",
+  "hint": "Differentiate both with respect to $x$ and divide.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{du}{dx}=\\dfrac{1}{1+x^2}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{dv}{dx}=\\dfrac{2x}{1+x^2}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{du}{dv}=\\dfrac{1}{2x}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\nLet $u=\\tan^{-1}x$ and $v=\\log(1+x^2)$.\n\n$\\dfrac{du}{dx}=\\dfrac{1}{1+x^2}$, $\\ \\dfrac{dv}{dx}=\\dfrac{2x}{1+x^2}$\n\n<mark>$\\dfrac{du}{dv}=\\dfrac{du/dx}{dv/dx}$</mark>\n\n$$\\boxed{\\dfrac{du}{dv}=\\dfrac{1}{2x}}$$\n\n:::tip Your answer must contain\n- $u$ and $v$ named\n- both derivatives\n- the division, not a product\n:::\n\n**Marks are lost for:** multiplying the two derivatives."
+ },
+ {
+  "id": "maths-ch-05-q25",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find $a$ and $b$ if $f(x)=\\begin{cases}ax^2+b,&x<2\\\\ 4x-1,&x\\ge2\\end{cases}$ is differentiable at $x=2$.",
+  "topic": "Differentiability",
+  "hint": "Differentiable means continuous too: two equations.",
+  "scheme": [
+   {
+    "step": "Continuity: $4a+b=7$",
+    "marks": 1
+   },
+   {
+    "step": "LHD $=4a$, RHD $=4$",
+    "marks": 1
+   },
+   {
+    "step": "$a=1$",
+    "marks": 0.5
+   },
+   {
+    "step": "$b=3$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nA function <u>differentiable at 2 is continuous at 2</u>.\n\n**Continuity:** LHL $=4a+b$ and $f(2)=4(2)-1=7$, so\n\n$$4a+b=7\\quad(1)$$\n\n**Slopes:** with (1), the left rule also takes the value 7 at $x=2$.\n\nLHD $=2ax$ at $x=2$, that is $4a$. RHD $=4$.\n\n<mark>LHD = RHD</mark>: $4a=4$, so $a=1$.\n\nFrom (1): $b=7-4=3$.\n\n$$\\boxed{a=1,\\ b=3}$$\n\n:::tip Your answer must contain\n- the statement that differentiable implies continuous\n- both equations\n- both constants\n:::\n\n**Marks are lost for:** using only the slopes, which leaves $b$ unknown."
+ },
+ {
+  "id": "maths-ch-05-q26",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Differentiate $y=\\sqrt{\\dfrac{(x+2)(x^2+3)}{2x+5}}$, $x>0$, with respect to $x$.",
+  "topic": "Logarithmic differentiation",
+  "hint": "Take logs: the root becomes a factor $\\dfrac12$.",
+  "scheme": [
+   {
+    "step": "$\\log y$ split into three logs with the factor $\\dfrac12$",
+    "marks": 1
+   },
+   {
+    "step": "Each log differentiated",
+    "marks": 1
+   },
+   {
+    "step": "Multiplied back by $y$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nAll factors are positive for $x>0$, so take logs:\n\n$$\\begin{aligned}\\log y&=\\tfrac12\\big[\\log(x+2)+\\log(x^2+3)\\\\&\\quad-\\log(2x+5)\\big]\\end{aligned}$$\n\nDifferentiate with respect to $x$:\n\n$$\\begin{aligned}\\dfrac1y\\dfrac{dy}{dx}&=\\dfrac12\\Big[\\dfrac{1}{x+2}+\\dfrac{2x}{x^2+3}\\\\&\\quad-\\dfrac{2}{2x+5}\\Big]\\end{aligned}$$\n\n<mark>Multiply by $y$ and put its value back:</mark>\n\n$$\\boxed{\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac12\\sqrt{\\dfrac{(x+2)(x^2+3)}{2x+5}}\\\\&\\ \\times\\Big[\\dfrac{1}{x+2}+\\dfrac{2x}{x^2+3}-\\dfrac{2}{2x+5}\\Big]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- <u>the log of a quotient as a difference</u>\n- the factor $\\dfrac12$ kept throughout\n- $y$ replaced by its value\n:::\n\n**Marks are lost for:** leaving $y$ in the final answer, or dropping the 2 in $\\dfrac{2}{2x+5}$."
+ },
+ {
+  "id": "maths-ch-05-q27",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $(\\cos x)^y=(\\sin y)^x$, find $\\dfrac{dy}{dx}$.",
+  "topic": "Logarithmic differentiation",
+  "hint": "Take logs of both sides first.",
+  "scheme": [
+   {
+    "step": "$y\\log\\cos x=x\\log\\sin y$",
+    "marks": 0.5
+   },
+   {
+    "step": "Left side differentiated",
+    "marks": 1
+   },
+   {
+    "step": "Right side differentiated",
+    "marks": 1
+   },
+   {
+    "step": "Collected and solved",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nTake logs: <mark>$y\\log\\cos x=x\\log\\sin y$</mark>\n\n<u>Product rule on both sides</u>, with $y$ a function of $x$:\n\nLeft: $\\ \\dfrac{dy}{dx}\\log\\cos x-y\\tan x$\n\nRight: $\\ \\log\\sin y+x\\cot y\\,\\dfrac{dy}{dx}$\n\nCollect the $\\dfrac{dy}{dx}$ terms:\n\n$$\\begin{aligned}&\\dfrac{dy}{dx}\\,(\\log\\cos x-x\\cot y)\\\\&\\quad=\\log\\sin y+y\\tan x\\end{aligned}$$\n\n$$\\boxed{\\dfrac{dy}{dx}=\\dfrac{\\log\\sin y+y\\tan x}{\\log\\cos x-x\\cot y}}$$\n\n:::tip Your answer must contain\n- logs taken on both sides\n- the product rule twice\n- $\\dfrac{d}{dx}\\log\\cos x=-\\tan x$\n- $\\dfrac{dy}{dx}$ attached to $\\cot y$\n:::\n\n**Marks are lost for:** forgetting $\\dfrac{dy}{dx}$ when differentiating $\\log\\sin y$."
+ },
+ {
+  "id": "maths-ch-05-q28",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "If $x=e^t\\cos t$ and $y=e^t\\sin t$, find $\\dfrac{dy}{dx}$ and $\\dfrac{d^2y}{dx^2}$ at $t=0$.",
+  "topic": "Parametric functions",
+  "hint": "Divide above and below by $\\cos t$ to get $\\tan\\left(\\dfrac\\pi4+t\\right)$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dx}{dt}$ and $\\dfrac{dy}{dt}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{dy}{dx}=\\tan\\left(\\dfrac\\pi4+t\\right)$, value 1",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{d^2y}{dx^2}$ with the factor $\\dfrac{dt}{dx}$",
+    "marks": 1
+   },
+   {
+    "step": "Value 2",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n$\\dfrac{dx}{dt}=e^t(\\cos t-\\sin t)$\n\n$\\dfrac{dy}{dt}=e^t(\\sin t+\\cos t)$\n\n$$\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{\\cos t+\\sin t}{\\cos t-\\sin t}\\\\&=\\dfrac{1+\\tan t}{1-\\tan t}=\\tan\\left(\\dfrac\\pi4+t\\right)\\end{aligned}$$\n\nAt $t=0$: $\\boxed{\\dfrac{dy}{dx}=1}$\n\n<mark>$\\dfrac{d^2y}{dx^2}=\\dfrac{d}{dt}\\left(\\dfrac{dy}{dx}\\right)\\cdot\\dfrac{dt}{dx}$</mark>\n\n$$\\dfrac{d^2y}{dx^2}=\\dfrac{\\sec^2\\left(\\frac\\pi4+t\\right)}{e^t(\\cos t-\\sin t)}$$\n\nAt $t=0$: $\\sec^2\\dfrac\\pi4=2$ and $\\dfrac{dx}{dt}=1$, so\n\n$$\\boxed{\\dfrac{d^2y}{dx^2}=2}$$\n\n:::tip Your answer must contain\n- <u>the product rule</u> in both derivatives\n- $\\dfrac{dy}{dx}$ simplified\n- the factor $\\dfrac{dt}{dx}$\n:::\n\n**Marks are lost for:** dividing $\\dfrac{d^2y}{dt^2}$ by $\\dfrac{d^2x}{dt^2}$."
+ },
+ {
+  "id": "maths-ch-05-q29",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "If $y=e^{2x}\\sin x$, prove that $\\dfrac{d^2y}{dx^2}-4\\dfrac{dy}{dx}+5y=0$.",
+  "topic": "Second-order derivatives",
+  "hint": "Write $y_1=2y+e^{2x}\\cos x$ and keep $y$ as it is.",
+  "scheme": [
+   {
+    "step": "$y_1=2y+e^{2x}\\cos x$",
+    "marks": 1
+   },
+   {
+    "step": "$y_2=2y_1+2e^{2x}\\cos x-y$",
+    "marks": 1
+   },
+   {
+    "step": "Replaces $e^{2x}\\cos x$ by $y_1-2y$ and concludes",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n$y_1=2e^{2x}\\sin x+e^{2x}\\cos x$\n\n<mark>$y_1=2y+e^{2x}\\cos x$</mark> $\\quad(1)$\n\nDifferentiate again:\n\n$y_2=2y_1+2e^{2x}\\cos x-e^{2x}\\sin x$\n\n<u>From (1), $e^{2x}\\cos x=y_1-2y$.</u> So\n\n$$\\begin{aligned}y_2&=2y_1+2(y_1-2y)-y\\\\&=4y_1-5y\\end{aligned}$$\n\n$$\\boxed{y_2-4y_1+5y=0}$$\n\nHence proved.\n\n:::tip Your answer must contain\n- the product rule both times\n- $y$ recognised inside $y_1$\n- \"Hence proved\"\n:::\n\n**Marks are lost for:** a sign slip in the derivative of $\\cos x$."
+ },
+ {
+  "id": "maths-ch-05-q30",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "(a) Prove that a function which is differentiable at $x=c$ is continuous at $x=c$. [3]<br>(b) Show that $f(x)=|x-4|$ is continuous but not differentiable at $x=4$. What does this say about the converse of (a)? [2]",
+  "topic": "Differentiability",
+  "hint": "Write $f(x)-f(c)$ as a quotient times $(x-c)$.",
+  "scheme": [
+   {
+    "step": "Product form for $x\\ne c$",
+    "marks": 1
+   },
+   {
+    "step": "Limit $f'(c)\\times0=0$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lim f(x)=f(c)$: continuous",
+    "marks": 1
+   },
+   {
+    "step": "(b) Continuous at 4",
+    "marks": 0.5
+   },
+   {
+    "step": "LHD $=-1$, RHD $=1$",
+    "marks": 1
+   },
+   {
+    "step": "The converse is false",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 9 minutes.*\n\n**(a)** $f$ is differentiable at $c$, so $\\displaystyle\\lim_{x\\to c}\\dfrac{f(x)-f(c)}{x-c}=f'(c)$, a finite number.\n\nFor $x\\ne c$:\n\n<mark>$f(x)-f(c)=\\dfrac{f(x)-f(c)}{x-c}\\cdot(x-c)$</mark>\n\n$$\\begin{aligned}\\lim_{x\\to c}[f(x)-f(c)]&=f'(c)\\times0\\\\&=0\\end{aligned}$$\n\n$$\\boxed{\\lim_{x\\to c}f(x)=f(c)}$$\n\nSo $f$ is <u>continuous</u> at $c$.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 140\" role=\"img\" aria-label=\"Graph of mod of x minus 4, a V with its corner at x = 4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10,112L290,112\" stroke-opacity=\"0.6\"/><path d=\"M60,26L150,112L240,26\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"150\" cy=\"112\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"150\" y=\"130\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"80\" y=\"82\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope −1</text><text x=\"222\" y=\"82\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope +1</text></svg>\n<figcaption>y = |x − 4|</figcaption>\n</figure>\n\nLHL $=\\displaystyle\\lim_{x\\to4^-}(4-x)=0$, RHL $=\\displaystyle\\lim_{x\\to4^+}(x-4)=0$, $f(4)=0$. So $f$ is continuous at 4.\n\nLHD $=\\displaystyle\\lim_{h\\to0^-}\\dfrac{-h}{h}=-1$, $\\ $ RHD $=\\displaystyle\\lim_{h\\to0^+}\\dfrac hh=1$\n\nLHD ≠ RHD, so $f$ is <u>not differentiable</u> at 4.\n\n**The converse of (a) is false:** a continuous function need not be differentiable.\n\n:::tip Your answer must contain\n- $x\\ne c$ before dividing\n- the limit of the product\n- all three numbers for continuity\n- both one-sided derivatives\n:::\n\n**Marks are lost for:** proving (a) with an example. An example proves nothing here."
+ },
+ {
+  "id": "maths-ch-05-q31",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $y=(\\tan x)^x+x^{\\tan x}$, $0<x<\\dfrac\\pi2$, find $\\dfrac{dy}{dx}$.",
+  "topic": "Logarithmic differentiation",
+  "hint": "Two terms, two separate logs.",
+  "scheme": [
+   {
+    "step": "$y=u+v$, $\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\log u=x\\log\\tan x$ and its derivative",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{du}{dx}$ simplified",
+    "marks": 1
+   },
+   {
+    "step": "$\\log v=\\tan x\\log x$ and its derivative",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{dv}{dx}$",
+    "marks": 1
+   },
+   {
+    "step": "Sum",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 9 minutes.*\n\nLet $u=(\\tan x)^x$ and $v=x^{\\tan x}$. Then <u>$\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$</u>.\n\n**For $u$:** <mark>$\\log u=x\\log\\tan x$</mark>\n\n$$\\begin{aligned}\\dfrac1u\\dfrac{du}{dx}&=\\log\\tan x+x\\cdot\\dfrac{\\sec^2x}{\\tan x}\\\\&=\\log\\tan x+2x\\operatorname{cosec}2x\\end{aligned}$$\n\nbecause $\\dfrac{\\sec^2x}{\\tan x}=\\dfrac{1}{\\sin x\\cos x}=\\dfrac{2}{\\sin2x}$. So\n\n$$\\dfrac{du}{dx}=(\\tan x)^x[\\log\\tan x+2x\\operatorname{cosec}2x]$$\n\n**For $v$:** $\\log v=\\tan x\\log x$\n\n$$\\dfrac1v\\dfrac{dv}{dx}=\\sec^2x\\log x+\\dfrac{\\tan x}{x}$$\n\n$$\\dfrac{dv}{dx}=x^{\\tan x}\\left[\\sec^2x\\log x+\\dfrac{\\tan x}{x}\\right]$$\n\n**Add:**\n\n$$\\boxed{\\begin{aligned}\\dfrac{dy}{dx}&=(\\tan x)^x\\big[\\log\\tan x\\\\&\\qquad+2x\\operatorname{cosec}2x\\big]\\\\&\\quad+x^{\\tan x}\\Big[\\sec^2x\\log x\\\\&\\qquad+\\dfrac{\\tan x}{x}\\Big]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- the two terms kept apart\n- the product rule in each log\n- both terms multiplied back by $u$ and $v$\n:::\n\n**Marks are lost for:** writing $\\log y=\\log u+\\log v$. It is false, and nothing after it earns marks."
+ },
+ {
+  "id": "maths-ch-05-q32",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $y=e^{2\\sin^{-1}x}$, $-1<x<1$, show that $(1-x^2)\\dfrac{d^2y}{dx^2}-x\\dfrac{dy}{dx}-4y=0$. Hence find $\\dfrac{d^2y}{dx^2}$ at $x=0$.",
+  "topic": "Second-order derivatives",
+  "hint": "Clear the root, square, then differentiate.",
+  "scheme": [
+   {
+    "step": "$y_1=\\dfrac{2y}{\\sqrt{1-x^2}}$",
+    "marks": 1
+   },
+   {
+    "step": "$(1-x^2)y_1^2=4y^2$",
+    "marks": 1
+   },
+   {
+    "step": "Differentiated again",
+    "marks": 1
+   },
+   {
+    "step": "Divided by $2y_1$, result",
+    "marks": 1
+   },
+   {
+    "step": "Value 4 at $x=0$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n$$y_1=e^{2\\sin^{-1}x}\\cdot\\dfrac{2}{\\sqrt{1-x^2}}=\\dfrac{2y}{\\sqrt{1-x^2}}$$\n\n<u>Clear the root and square:</u>\n\n<mark>$(1-x^2)\\,y_1^2=4y^2$</mark>\n\nDifferentiate with respect to $x$:\n\n$(1-x^2)\\,2y_1y_2-2x\\,y_1^2=8y\\,y_1$\n\nHere $y_1\\ne0$, since $y$ is an exponential. Divide by $2y_1$:\n\n$$\\boxed{(1-x^2)\\,y_2-x\\,y_1-4y=0}$$\n\nHence proved.\n\n**At $x=0$:** $y=e^0=1$. The relation becomes\n\n$1\\cdot y_2-0-4(1)=0$\n\n$$\\boxed{\\dfrac{d^2y}{dx^2}=4\\text{ at }x=0}$$\n\n:::tip Your answer must contain\n- $y$ recognised inside $y_1$\n- the squared relation\n- the reason why $y_1$ may be divided out\n- the relation *used* for the last part\n:::\n\n**Marks are lost for:** finding $y_2$ again from the beginning for the last part: \"hence\" asks you to use the result."
+ },
+ {
+  "id": "maths-ch-05-q33",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A dose of medicine.** After a tablet is swallowed, the amount of medicine in the blood is modelled by $C(t)=20\\left(e^{-t}-e^{-2t}\\right)$ mg per litre, where $t$ is the time in hours, $t\\ge0$.",
+  "topic": "Exponential functions",
+  "hint": "$e^{-2t}=(e^{-t})^2$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $C'(t)$.",
+    "marks": 1,
+    "model_answer": "$C'(t)=20\\left(-e^{-t}+2e^{-2t}\\right)$",
+    "scheme": [
+     {
+      "step": "$C'(t)=20\\left(-e^{-t}+2e^{-2t}\\right)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How fast is the amount rising at the start?",
+    "marks": 1,
+    "model_answer": "$C'(0)=20(-1+2)=20$ mg per litre per hour",
+    "scheme": [
+     {
+      "step": "$C'(0)=20$ mg per litre per hour",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "At what time is the rate of change zero, and what is $C$ then?<br>**OR** Show that $C''+3C'+2C=0$ at every time.",
+    "marks": 2,
+    "model_answer": "$2e^{-2t}=e^{-t}$, so $e^{t}=2$, $t=\\log2\\approx0.69$ h<br>\n$C=20\\left(\\dfrac12-\\dfrac14\\right)=5$ mg per litre<br>\n**OR:** $C''=20(e^{-t}-4e^{-2t})$; adding, the $e^{-t}$ terms give $1-3+2=0$ and the $e^{-2t}$ terms give $-4+6-2=0$",
+    "scheme": [
+     {
+      "step": "$t=\\log2\\approx0.69$ h (or: $C''$ found)",
+      "marks": 1
+     },
+     {
+      "step": "$C=5$ mg per litre (or: both groups add to 0)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 11 lines · 6 minutes.*\n\n**(i)** Chain rule on each exponential:\n\n$$\\boxed{C'(t)=20\\left(-e^{-t}+2e^{-2t}\\right)}$$\n\n**(ii)** $C'(0)=20(-1+2)$\n\n$$\\boxed{20\\text{ mg per litre per hour}}$$\n\n**(iii)** <mark>Rate zero:</mark> $2e^{-2t}=e^{-t}$. Multiply by $e^{2t}$: $\\ 2=e^{t}$, so\n\n$$\\boxed{t=\\log2\\approx0.69\\text{ h}}$$\n\nThen $e^{-t}=\\dfrac12$ and $e^{-2t}=\\dfrac14$:\n\n$$C=20\\left(\\dfrac12-\\dfrac14\\right)=\\boxed{5\\text{ mg per litre}}$$\n\n**OR (iii)** $C''=20\\left(e^{-t}-4e^{-2t}\\right)$\n\n<u>Collect like terms</u> in $C''+3C'+2C$:\n\n$e^{-t}$: $\\ 20(1-3+2)=0$\n\n$e^{-2t}$: $\\ 20(-4+6-2)=0$\n\nSo $C''+3C'+2C=0$ at every time.\n\n:::tip Your answer must contain\n- the inner derivatives $-1$ and $-2$\n- units\n- $e^{-t}$ and $e^{-2t}$ evaluated exactly\n:::\n\n**Marks are lost for:** writing the derivative of $e^{-2t}$ as $e^{-2t}$."
+ },
+ {
+  "id": "maths-ch-05-q34",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**The electricity bill.** A meter charges ₹3 a unit for the first 100 units. Every unit after that costs ₹5. For $x$ units the bill in rupees is $B(x)=\\begin{cases}3x,&0\\le x\\le100\\\\ 5x-k,&x>100\\end{cases}$ (units are taken as a continuous quantity).",
+  "topic": "Continuity and differentiability",
+  "hint": "The first 100 units keep their old price.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $k$ so that $B$ is continuous at $x=100$.",
+    "marks": 1,
+    "model_answer": "$300=500-k$, so $k=200$",
+    "scheme": [
+     {
+      "step": "$300=500-k$, so $k=200$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the bill for 160 units.",
+    "marks": 1,
+    "model_answer": "$5(160)-200=600$, that is ₹600",
+    "scheme": [
+     {
+      "step": "$5(160)-200=600$, that is ₹600",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Is $B$ differentiable at $x=100$? What do the two one-sided derivatives mean for the customer?<br>**OR** The company adds a fixed charge of ₹50 to every bill above 100 units. Is the new bill continuous at $x=100$? Find the size of the jump.",
+    "marks": 2,
+    "model_answer": "LHD $=3$, RHD $=5$, so not differentiable<br>\nThey are the price of the last unit before 100 and of the first unit after it<br>\n**OR:** RHL becomes $300+50=350$, while LHL $=B(100)=300$: not continuous; the jump is ₹50",
+    "scheme": [
+     {
+      "step": "LHD $=3$, RHD $=5$: not differentiable (or: LHL 300, RHL 350)",
+      "marks": 1
+     },
+     {
+      "step": "Meaning: the price of the next unit (or: not continuous, jump ₹50)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 176\" role=\"img\" aria-label=\"Bill against units: slope 3 up to 100 units, slope 5 after that, joined at 300 rupees\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36,150L322,150\" stroke-opacity=\"0.6\"/><path d=\"M44,158L44,10\" stroke-opacity=\"0.6\"/><path d=\"M44,150L169,103.5L294,26\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"169\" cy=\"103.5\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M169,103.5L169,150\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M169,103.5L44,103.5\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><text x=\"169\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">100</text><text x=\"38\" y=\"107.5\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">300</text><text x=\"104\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope 3</text><text x=\"256\" y=\"92\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope 5</text><text x=\"320\" y=\"166\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">units</text></svg>\n<figcaption>The bill: joined at 100, with a corner.</figcaption>\n</figure>\n\n**(i)** LHL $=B(100)=300$ and RHL $=500-k$. <u>Continuous</u>, so\n\n$$\\boxed{k=200}$$\n\n**(ii)** $B(160)=5(160)-200=600$\n\n**The bill is ₹600.**\n\n**(iii)** LHD $=3$ and RHD $=5$.\n\n<mark>LHD ≠ RHD, so $B$ is not differentiable at 100.</mark>\n\nThe derivative is the price of the next unit: ₹3 just before 100, ₹5 just after it. The corner is where the price changes.\n\n**OR (iii)** With the fixed charge, RHL $=300+50=350$, but LHL $=B(100)=300$. The new bill is **not continuous** at 100. It jumps by ₹50.\n\n:::tip Your answer must contain\n- all three numbers for continuity\n- both one-sided derivatives\n- the meaning in words\n:::\n\n**Marks are lost for:** saying \"not continuous\" because there is a corner. A corner is joined."
  }
 ]

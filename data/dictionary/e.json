@@ -3091,6 +3091,29 @@
    ]
   },
   {
+   "id": "explicit-function",
+   "word": "explicit function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-SPLIS-it FUNK-shun",
+   "short": "a function given directly as y = an expression in x",
+   "senses": [
+    {
+     "meaning": "A function in which y is written alone on one side and only x appears on the other.",
+     "example": "y = x² + 1 is an explicit function; x² + y² = 25 gives y implicitly.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin explicitus, 'unfolded, laid open': nothing is hidden.",
+   "related": [
+    "implicit-function",
+    "function"
+   ]
+  },
+  {
    "id": "exploitation",
    "word": "exploitation",
    "kind": "word",
@@ -3150,6 +3173,31 @@
    "related": [
     "exponential-growth",
     "half-life"
+   ]
+  },
+  {
+   "id": "exponential-function",
+   "word": "exponential function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-spo-NEN-shul FUNK-shun",
+   "short": "a function with the variable in the power, such as 2ˣ or eˣ",
+   "senses": [
+    {
+     "meaning": "A function of the form y = bˣ with a fixed positive base b (not 1). For b > 1 it always rises, passes through (0, 1) and in the end outgrows every power of x.",
+     "example": "The derivative of the exponential function eˣ is eˣ itself.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "From exponent, Latin exponere, 'to set out': the power is set out above the line.",
+   "tip": "In x² the variable is the base; in 2ˣ it is the power. Their derivatives follow different rules.",
+   "related": [
+    "exponential-growth",
+    "logarithm",
+    "inverse-function"
    ]
   },
   {
