@@ -83,16 +83,16 @@
     "stars": 2,
     "label": "PYQ-style",
     "topic": "Biocontrol",
-    "stem": "**Assertion (A):** Baculoviruses are suitable for integrated pest management.<br>**Reason (R):** Baculoviruses are broad-spectrum insecticides that kill all insects.",
+    "stem": "**Assertion (A):** An organic farmer does not try to wipe out every pest.<br>**Reason (R):** Predatory and parasitic insects need pests as food or hosts.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
       "A is true, but R is false.",
       "A is false, but R is true."
     ],
-    "answer": "C",
-    "hint": "Specificity is the point.",
-    "model_answer": "**(c).** A is true. R is false: they are species-specific, narrow-spectrum, harmless to non-target organisms."
+    "answer": "A",
+    "hint": "What would the ladybirds eat?",
+    "model_answer": "**(a).** With no pests at all their natural enemies would die out too, and the next attack would meet no check. R explains A."
   },
   {
     "id": "bio-08-q06",
@@ -228,7 +228,7 @@
     "topic": "Sewage treatment",
     "stem": "Describe the primary and secondary treatment of sewage. What is BOD and why is it measured?",
     "hint": "Physical then biological; flocs; activated sludge; digesters.",
-    "model_answer": "*How much to write: about one page (a flow sketch helps) · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Steps of sewage treatment\">\n<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"4\" y=\"20\" width=\"70\" height=\"40\" rx=\"5\"/><rect x=\"88\" y=\"20\" width=\"70\" height=\"40\" rx=\"5\"/><rect x=\"172\" y=\"20\" width=\"70\" height=\"40\" rx=\"5\"/><rect x=\"256\" y=\"20\" width=\"70\" height=\"40\" rx=\"5\"/><rect x=\"172\" y=\"96\" width=\"70\" height=\"40\" rx=\"5\"/></g>\n<g font-size=\"10\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"39\" y=\"30\">Primary</text><text x=\"39\" y=\"42\">filter +</text><text x=\"39\" y=\"54\">settle</text><text x=\"123\" y=\"30\">Aeration</text><text x=\"123\" y=\"42\">tank</text><text x=\"123\" y=\"54\">BOD falls</text><text x=\"207\" y=\"30\">Settling</text><text x=\"207\" y=\"42\">tank</text><text x=\"207\" y=\"54\">flocs settle</text><text x=\"291\" y=\"37\">Effluent</text><text x=\"291\" y=\"49\">to river</text><text x=\"207\" y=\"110\">Anaerobic</text><text x=\"207\" y=\"121\">digester</text><text x=\"207\" y=\"132\">→ biogas</text></g><text x=\"4\" y=\"80\" font-size=\"10\" fill=\"currentColor\">primary sludge</text>\n<path stroke=\"#0E8A7E\" fill=\"none\" stroke-width=\"1.4\" d=\"M74,40H86M158,40H170M242,40H254M207,60V94M190,60Q160,84,130,62M39,60V68\"/>\n<path fill=\"#0E8A7E\" d=\"M88,40l-6,-4v8zM172,40l-6,-4v8zM256,40l-6,-4v8zM207,96l-4,-6h8zM128,62l2,8l5,-5z\"/>\n<text x=\"140\" y=\"90\" font-size=\"10\" fill=\"currentColor\">inoculum</text>\n</svg>\n<figcaption>Sewage treatment: primary (physical), then secondary (biological) treatment.</figcaption>\n</figure>\n\n**Primary treatment (physical):**\n- Floating debris is removed by <u>sequential filtration</u>; grit (soil, small pebbles) by <u>sedimentation</u>.\n- Settled solids form the <u>primary sludge</u>; the supernatant is the <u>primary effluent</u>.\n\n**Secondary (biological) treatment:**\n- The primary effluent is passed into large <u>aeration tanks</u> and constantly agitated with air pumped in. Useful aerobic microbes grow as <mark>flocs</mark> (masses of bacteria with fungal filaments).\n- The microbes consume the major part of the organic matter, so the <mark>BOD falls significantly</mark>.\n- The effluent then goes to a <u>settling tank</u>, where flocs settle as <u>activated sludge</u>. A small part is pumped back into the aeration tank as <u>inoculum</u>; the rest goes to <u>anaerobic sludge digesters</u>, where anaerobic bacteria digest it and produce <u>biogas</u> (methane, hydrogen sulphide, CO₂).\n- The treated effluent is released into rivers and streams.\n\n**BOD (biochemical oxygen demand):** <mark>the amount of oxygen that would be consumed if all the organic matter in one litre of water were oxidised by bacteria</mark>. It is a measure of the organic matter in water: the <u>greater the BOD, the more polluting</u> the waste water. Sewage is treated until its BOD is reduced.\n\n:::tip Your answer must contain\n- primary: <u>filtration</u>, <u>sedimentation</u>, primary sludge\n- secondary: <u>aeration</u>, <mark>flocs</mark>, BOD falls; activated sludge, inoculum, anaerobic digester → biogas\n- BOD definition and why it is measured\n:::\n\n**Marks are lost for:** calling primary treatment biological; defining BOD as oxygen dissolved in water.",
+    "model_answer": "*How much to write: about one page (a flow sketch helps) · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Sewage treatment plant: primary tank, aeration tank with air and flocs, settling tank, sludge returned as inoculum, anaerobic digester\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M8,26V76H90V26\" /><path d=\"M8,33H90V76H8Z\" class=\"uf\" fill-opacity=\"0.18\" stroke=\"none\"/><path d=\"M26,22V74M31,22V74M36,22V74\" stroke-width=\"1\"/><path d=\"M46,75q10,-10 20,-7t23,7Z\" fill=\"currentColor\" stroke=\"none\" fill-opacity=\"0.45\"/><path d=\"M116,26V76H216V26\" /><path d=\"M116,33H216V76H116Z\" class=\"uf\" fill-opacity=\"0.18\" stroke=\"none\"/><path d=\"M124,16V70H206\" stroke-width=\"1.5\"/><circle cx=\"138\" cy=\"62\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"152\" cy=\"54\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"168\" cy=\"64\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"184\" cy=\"52\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"198\" cy=\"62\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"146\" cy=\"42\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"176\" cy=\"42\" r=\"2.4\" stroke-width=\"0.9\"/><circle cx=\"206\" cy=\"44\" r=\"2.4\" stroke-width=\"0.9\"/><path d=\"M134,52q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M152,46q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M166,55q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M186,42q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M182,64q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M154,66q3,-5 6,-1q5,-3 6,2q-2,5 -6,3q-5,2 -6,-4Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M242,26V60L266,78H282L306,60V26\" /><path d=\"M242,33H306V60L282,78H266L242,60Z\" class=\"uf\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M252,67.5L266,78H282L296,67.5Q274,62 252,67.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M92,36L114,36M108.7,33.1L114,36L108.7,38.9\" /><path d=\"M218,36L240,36M234.7,33.1L240,36L234.7,38.9\" /><path d=\"M308,36L338,36M332.7,33.1L338,36L332.7,38.9\" /><path d=\"M274,79V102\" /><path d=\"M274,102H166\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M166,102L166,80M163.1,85.3L166,80L168.9,85.3\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M274,102L274,122M276.9,116.7L274,122L271.1,116.7\" /><path d=\"M226,136Q274,112 322,136V166H226Z\" /><path d=\"M227,146H321V165H227Z\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M322,132L346,118M340,118.2L346,118L342.9,123.1\" /><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"49\" y=\"16\" text-anchor=\"middle\">Primary</text><text x=\"166\" y=\"12\" text-anchor=\"middle\">Aeration tank</text><text x=\"274\" y=\"16\" text-anchor=\"middle\">Settling tank</text><text x=\"338\" y=\"24\" text-anchor=\"middle\">to river</text><text x=\"49\" y=\"92\" text-anchor=\"middle\">primary</text><text x=\"49\" y=\"104.5\" text-anchor=\"middle\">sludge</text><text x=\"126\" y=\"92\" text-anchor=\"middle\">air</text><text x=\"218\" y=\"96\" text-anchor=\"middle\">inoculum</text><text x=\"274\" y=\"182\" text-anchor=\"middle\">Anaerobic digester</text><text x=\"338\" y=\"110\" text-anchor=\"middle\">biogas</text><text x=\"268\" y=\"119\" text-anchor=\"end\">activated sludge</text></g>\n</svg>\n<figcaption>Sewage treatment: primary (physical), then secondary (biological) treatment.</figcaption>\n</figure>\n\n**Primary treatment (physical):**\n- Floating debris is removed by <u>sequential filtration</u>; grit (soil, small pebbles) by <u>sedimentation</u>.\n- Settled solids form the <u>primary sludge</u>; the supernatant is the <u>primary effluent</u>.\n\n**Secondary (biological) treatment:**\n- The primary effluent is passed into large <u>aeration tanks</u> and constantly agitated with air pumped in. Useful aerobic microbes grow as <mark>flocs</mark> (masses of bacteria with fungal filaments).\n- The microbes consume the major part of the organic matter, so the <mark>BOD falls significantly</mark>.\n- The effluent then goes to a <u>settling tank</u>, where flocs settle as <u>activated sludge</u>. A small part is pumped back into the aeration tank as <u>inoculum</u>; the rest goes to <u>anaerobic sludge digesters</u>, where anaerobic bacteria digest it and produce <u>biogas</u> (methane, hydrogen sulphide, CO₂).\n- The treated effluent is released into rivers and streams.\n\n**BOD (biochemical oxygen demand):** <mark>the amount of oxygen that would be consumed if all the organic matter in one litre of water were oxidised by bacteria</mark>. It is a measure of the organic matter in water: the <u>greater the BOD, the more polluting</u> the waste water. Sewage is treated until its BOD is reduced.\n\n:::tip Your answer must contain\n- primary: <u>filtration</u>, <u>sedimentation</u>, primary sludge\n- secondary: <u>aeration</u>, <mark>flocs</mark>, BOD falls; activated sludge, inoculum, anaerobic digester → biogas\n- BOD definition and why it is measured\n:::\n\n**Marks are lost for:** calling primary treatment biological; defining BOD as oxygen dissolved in water.",
     "scheme": [
       {
         "step": "Primary: filtration, sedimentation, primary sludge",
@@ -363,7 +363,7 @@
     "topic": "Biogas and biocontrol",
     "stem": "(a) Describe how biogas is produced, with a labelled diagram of a biogas plant. Why is the spent slurry useful? [3]<br>(b) How do *Bacillus thuringiensis* and baculoviruses act as biocontrol agents? Why are baculoviruses suited to integrated pest management? [2]",
     "hint": "(a) Dung slurry, anaerobic methanogens, floating cover. (b) One kills caterpillars; the other is species-specific.",
-    "model_answer": "*How much to write: about one page with a sketch · 10 minutes*\n\n**(a)** Biogas is a mixture of gases, predominantly <mark>methane</mark>, produced by microbial activity.\n- Cattle dung (gobar), rich in <u>methanogens such as *Methanobacterium*</u>, is mixed with water to form a slurry and fed into a <u>concrete digester tank</u> (10–15 feet deep).\n- In the absence of oxygen, the methanogens break down the cellulosic material and <mark>produce methane anaerobically</mark>.\n- A <u>floating cover</u> rises as gas collects; the gas is piped to nearby houses for cooking and lighting.\n- The <u>spent slurry</u> is removed through an outlet and used as a <mark>fertiliser</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 174\" role=\"img\" aria-label=\"Biogas plant with digester, floating gas holder, inlet and outlet\" fill=\"none\" stroke=\"currentColor\">\n<path stroke-opacity=\"0.5\" d=\"M0,60H330\"/>\n<rect x=\"100\" y=\"60\" width=\"130\" height=\"110\" stroke-width=\"1.6\"/>\n<rect fill=\"#0E8A7E\" x=\"101\" y=\"92\" width=\"128\" height=\"77\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<rect stroke=\"#0E8A7E\" x=\"114\" y=\"32\" width=\"102\" height=\"62\" stroke-width=\"1.6\"/>\n<path stroke-width=\"1.4\" d=\"M165,32V18H300M50,70V156H100M230,156H275V64\"/>\n<rect x=\"30\" y=\"40\" width=\"40\" height=\"30\" stroke-width=\"1.3\"/>\n<rect x=\"255\" y=\"40\" width=\"40\" height=\"24\" stroke-width=\"1.3\"/>\n<path stroke=\"#E0B400\" stroke-width=\"2\" d=\"M292,18l-6,-4v8z\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"4\" y=\"34\">Dung + water</text><text x=\"148\" y=\"62\">Gas</text><text x=\"132\" y=\"138\">Digester slurry</text><text x=\"196\" y=\"12\">Biogas to homes</text><text x=\"246\" y=\"80\">Spent</text><text x=\"246\" y=\"92\">slurry</text><text x=\"300\" y=\"74\">Ground</text></g>\n</svg>\n<figcaption>A biogas plant: inlet, digester, floating gas holder, gas outlet and outlet for spent slurry.</figcaption>\n</figure>\n\nThe technology was developed in India mainly by <u>IARI</u> and <u>KVIC</u>.\n\n**(b)**\n- ***Bacillus thuringiensis* (Bt):** spores sprinkled on plants are eaten by insect larvae; the toxin released in their gut <mark>kills butterfly caterpillars</mark> without harming other insects.\n- **Baculoviruses** (genus <u>*Nucleopolyhedrovirus*</u>) attack insects and other arthropods. They are <mark>species-specific, narrow-spectrum</mark>: no harm to plants, mammals, birds, fish or non-target insects, so beneficial insects survive. This makes them ideal for <u>IPM</u> and for ecologically sensitive areas.\n\n:::tip Your answer must contain\n- dung + <u>methanogens</u>, <mark>anaerobic</mark>, methane\n- labelled diagram: digester, gas holder, inlet, outlet\n- spent slurry = <mark>fertiliser</mark>\n- Bt kills caterpillars; baculoviruses <mark>species-specific</mark> → IPM\n:::\n\n**Marks are lost for:** calling the process aerobic; drawing no gas holder; saying baculoviruses kill all insects.",
+    "model_answer": "*How much to write: about one page with a sketch · 10 minutes*\n\n**(a)** Biogas is a mixture of gases, predominantly <mark>methane</mark>, produced by microbial activity.\n- Cattle dung (gobar), rich in <u>methanogens such as *Methanobacterium*</u>, is mixed with water to form a slurry and fed into a <u>concrete digester tank</u> (10–15 feet deep).\n- In the absence of oxygen, the methanogens break down the cellulosic material and <mark>produce methane anaerobically</mark>.\n- A <u>floating cover</u> rises as gas collects; the gas is piped to nearby houses for cooking and lighting.\n- The <u>spent slurry</u> is removed through an outlet and used as a <mark>fertiliser</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 184\" role=\"img\" aria-label=\"Biogas plant: dung slurry enters a tank, gas collects under a floating cover and is led to houses, spent slurry leaves\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M0,58H40M76,58H98M242,58H262M306,58H340\" stroke-width=\"1.2\" stroke-opacity=\"0.5\"/><path d=\"M98,50V172H242V50\" stroke-width=\"2.2\"/><path d=\"M99,92H241V171H99Z\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M112,56Q170,36 228,56V92H112Z\" fill=\"#E0B400\" fill-opacity=\"0.7\" stroke=\"none\"/><path d=\"M112,110V56Q170,36 228,56V110\" stroke-width=\"2.2\"/><path d=\"M170,46V18H298\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M296,18L306,18M299.9,14.6L306,18L299.9,21.4\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M40,42V68H52L98,150M76,42V68H66L98,126\" stroke-width=\"1.6\"/><path d=\"M41,54H75V67H65L99,127V149L53,67H41Z\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M242,126L262,72V46M242,150L278,72H306V46\" stroke-width=\"1.6\"/><path d=\"M263,60H305V71H277L243,148V127Z\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><circle cx=\"130\" cy=\"120\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"156\" cy=\"140\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"186\" cy=\"116\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"206\" cy=\"146\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"140\" cy=\"156\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"176\" cy=\"160\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><circle cx=\"214\" cy=\"122\" r=\"2.6\" fill=\"#E0B400\" stroke-width=\"0.8\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"58\" y=\"30\" text-anchor=\"middle\">dung + water</text><text x=\"170\" y=\"82\" text-anchor=\"middle\">gas</text><text x=\"170\" y=\"134\" text-anchor=\"middle\">slurry, no air</text><text x=\"236\" y=\"11\" text-anchor=\"middle\">biogas to houses</text><text x=\"290\" y=\"86\">spent</text><text x=\"290\" y=\"98.5\">slurry</text></g>\n</svg>\n<figcaption>A biogas plant: inlet, digester, floating gas holder, gas outlet and outlet for spent slurry.</figcaption>\n</figure>\n\nThe technology was developed in India mainly by <u>IARI</u> and <u>KVIC</u>.\n\n**(b)**\n- ***Bacillus thuringiensis* (Bt):** spores sprinkled on plants are eaten by insect larvae; the toxin released in their gut <mark>kills butterfly caterpillars</mark> without harming other insects.\n- **Baculoviruses** (genus <u>*Nucleopolyhedrovirus*</u>) attack insects and other arthropods. They are <mark>species-specific, narrow-spectrum</mark>: no harm to plants, mammals, birds, fish or non-target insects, so beneficial insects survive. This makes them ideal for <u>IPM</u> and for ecologically sensitive areas.\n\n:::tip Your answer must contain\n- dung + <u>methanogens</u>, <mark>anaerobic</mark>, methane\n- labelled diagram: digester, gas holder, inlet, outlet\n- spent slurry = <mark>fertiliser</mark>\n- Bt kills caterpillars; baculoviruses <mark>species-specific</mark> → IPM\n:::\n\n**Marks are lost for:** calling the process aerobic; drawing no gas holder; saying baculoviruses kill all insects.",
     "scheme": [
       {
         "step": "Dung slurry, methanogens, anaerobic breakdown → methane",
@@ -647,5 +647,753 @@
       }
     ],
     "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "bio-08-q17",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Kinds of microbe",
+    "stem": "Which of these infectious agents is made of protein only?",
+    "options": [
+      "Viroid",
+      "Prion",
+      "Bacteriophage",
+      "Cyanobacterium"
+    ],
+    "answer": "B",
+    "hint": "A viroid is the other way round: bare RNA.",
+    "model_answer": "**(b) Prion.** A viroid is bare RNA; a bacteriophage is a virus with nucleic acid and a protein coat."
+  },
+  {
+    "id": "bio-08-q18",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Household products",
+    "stem": "Idli batter left overnight puffs up because",
+    "options": [
+      "yeast is added to it",
+      "rice starch swells in water",
+      "bacteria in it release CO₂",
+      "lactic acid turns into methane"
+    ],
+    "answer": "C",
+    "hint": "Nobody adds the microbe.",
+    "model_answer": "**(c) bacteria in it release CO₂.** The bacteria come in with the rice and dal and ferment the batter."
+  },
+  {
+    "id": "bio-08-q19",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Sewage treatment",
+    "stem": "The air pumps of the aeration tank fail for some days. The BOD of the water leaving the plant will",
+    "options": [
+      "rise, because less organic matter is consumed",
+      "fall, because fewer microbes are respiring",
+      "stay the same, because BOD depends on filtration",
+      "fall to zero, because methanogens take over"
+    ],
+    "answer": "A",
+    "hint": "Who eats the organic matter, and what do they need?",
+    "model_answer": "**(a) rise, because less organic matter is consumed.** Aerobic flocs need oxygen. Without it the organic matter stays, so BOD is high."
+  },
+  {
+    "id": "bio-08-q20",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "BOD",
+    "stem": "Three samples have BOD 22, 6 and 350 mg/L. They are, in the same order,",
+    "options": [
+      "raw sewage, river water, treated effluent",
+      "river water, treated effluent, raw sewage",
+      "treated effluent, raw sewage, river water",
+      "treated effluent, river water, raw sewage"
+    ],
+    "answer": "D",
+    "hint": "The cleanest water has the lowest BOD.",
+    "model_answer": "**(d) treated effluent, river water, raw sewage.** Lowest BOD = clean river (6); highest = untreated sewage (350)."
+  },
+  {
+    "id": "bio-08-q21",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Biogas",
+    "stem": "Methanogens would **not** be found growing in",
+    "options": [
+      "the rumen of a cow",
+      "the aeration tank of a sewage plant",
+      "an anaerobic sludge digester",
+      "a gobar gas plant"
+    ],
+    "answer": "B",
+    "hint": "They cannot live with oxygen.",
+    "model_answer": "**(b) the aeration tank of a sewage plant.** The aeration tank is full of oxygen, and methanogens are anaerobic."
+  },
+  {
+    "id": "bio-08-q22",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Biofertilisers",
+    "stem": "A nitrogen-fixing bacterium that lives free in the soil is",
+    "options": [
+      "*Rhizobium*",
+      "*Glomus*",
+      "*Azospirillum*",
+      "*Oscillatoria*"
+    ],
+    "answer": "C",
+    "hint": "One lives in nodules, one is a fungus, one is a cyanobacterium.",
+    "model_answer": "**(c) *Azospirillum*.** *Azotobacter* is the other free-living example."
+  },
+  {
+    "id": "bio-08-q23",
+    "chapter": "ch-08",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Biocontrol",
+    "stem": "A forest reserve must be cleared of one moth without harming any other insect. The best choice is",
+    "options": [
+      "a *Nucleopolyhedrovirus* of that moth",
+      "a broad-spectrum insecticide",
+      "*Trichoderma*",
+      "ladybird beetles"
+    ],
+    "answer": "A",
+    "hint": "Narrow spectrum.",
+    "model_answer": "**(a) a *Nucleopolyhedrovirus* of that moth.** Baculoviruses are species-specific and suit ecologically sensitive areas."
+  },
+  {
+    "id": "bio-08-q24",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Bioactive molecules",
+    "stem": "**Assertion (A):** Statins lower blood cholesterol.<br>**Reason (R):** Statins competitively inhibit the enzyme responsible for the synthesis of cholesterol.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "How does a statin act?",
+    "model_answer": "**(a).** R tells how the cholesterol is lowered, so it explains A."
+  },
+  {
+    "id": "bio-08-q25",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Sewage treatment",
+    "stem": "**Assertion (A):** A small part of the activated sludge is pumped back into the aeration tank.<br>**Reason (R):** It is digested there by anaerobic bacteria to give biogas.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "Compare it with the spoon of curd.",
+    "model_answer": "**(c).** A is true. R is false: the returned sludge serves as inoculum of aerobic flocs. Biogas is made in the anaerobic digester."
+  },
+  {
+    "id": "bio-08-q26",
+    "chapter": "ch-08",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Antibiotics",
+    "stem": "**Assertion (A):** Antibiotics do not cure the common cold.<br>**Reason (R):** Most antibiotics act on bacteria, and viruses are smaller than bacteria.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "B",
+    "hint": "Is size the reason?",
+    "model_answer": "**(b).** Both are true. But a cold is not cured because a virus lacks the cell parts that antibiotics attack, not because it is small."
+  },
+  {
+    "id": "bio-08-q27",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Seeing microbes",
+    "stem": "You have to show living microbes under your school microscope. Which sample from home would you carry, and why?",
+    "hint": "Something with millions of them in a drop.",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Sample:** <mark>a little curd</mark>, one drop thinned with water on a slide.\n\n**Why:** one drop holds <u>millions of lactic acid bacteria</u> (*Lactobacillus*), so they are sure to be seen; it is easy to carry and <u>safe to handle</u>.\n\n:::tip Your answer must contain\n- curd (or pond water)\n- reason: <mark>very many microbes in a small drop</mark>\n:::\n\n**Marks are lost for:** choosing drinking water or salt solution; giving no reason.",
+    "scheme": [
+      {
+        "step": "Suitable sample named",
+        "marks": 1
+      },
+      {
+        "step": "Reason: large number of LAB, safe",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q28",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Gases from microbes",
+    "stem": "Give two examples to prove that microbes release gases during metabolism. Name the gas in each.",
+    "hint": "Look at batter, bread, cheese and gobar.",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n1. **Dough** of idli and dosa <u>puffs up</u> when bacteria ferment it: the gas is <mark>CO₂</mark>. (The large holes of Swiss cheese are also due to CO₂.)\n2. **Dung slurry** in a closed tank gives biogas that burns: the gas is mostly <mark>methane</mark>, made by <u>methanogens</u>.\n\n:::tip Your answer must contain\n- two <u>visible</u> signs\n- the gas named each time\n:::\n\n**Marks are lost for:** saying only \"they respire\"; naming oxygen.",
+    "scheme": [
+      {
+        "step": "First example with gas",
+        "marks": 1
+      },
+      {
+        "step": "Second example with gas",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q29",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Sewage treatment",
+    "stem": "What is the key difference between primary and secondary sewage treatment?",
+    "hint": "One uses a sieve, the other uses appetite.",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Primary treatment** is <mark>physical</mark>: large and small particles are removed by <u>filtration and sedimentation</u>.\n\n**Secondary treatment** is <mark>biological</mark>: <u>aerobic microbes</u> grow as flocs in aeration tanks and consume the organic matter, so the <u>BOD falls</u>.\n\n:::tip Your answer must contain\n- physical against <mark>biological</mark>\n- what each removes\n:::\n\n**Marks are lost for:** writing only \"first\" and \"second\"; saying chemicals are used.",
+    "scheme": [
+      {
+        "step": "Primary: physical removal of particles",
+        "marks": 1
+      },
+      {
+        "step": "Secondary: microbes consume organic matter",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q30",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Antibiotics",
+    "stem": "Name two species of fungus used to produce antibiotics. What does an antibiotic do to other microbes?",
+    "hint": "Both can belong to one genus.",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Fungi:** <mark>*Penicillium notatum*</mark> and <mark>*Penicillium chrysogenum*</mark> (both give penicillin).\n\n**Action:** an antibiotic <u>kills or retards the growth</u> of other, disease-causing microbes.\n\n:::tip Your answer must contain\n- two species, full names\n- <u>kill or retard growth</u>\n:::\n\n**Marks are lost for:** naming *Streptomyces* (a bacterium); writing only the genus.",
+    "scheme": [
+      {
+        "step": "Two species",
+        "marks": 1
+      },
+      {
+        "step": "Action",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q31",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Mycorrhiza",
+    "stem": "In a mycorrhiza, what does the plant gain and what does the fungus gain?",
+    "hint": "One brings a mineral, the other pays in sugar.",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**Plant:** the fungus (e.g. <u>*Glomus*</u>) <mark>absorbs phosphorus from the soil and passes it on</mark>; the plant also resists root-borne pathogens and tolerates salinity and drought.\n\n**Fungus:** it gets <mark>sugars (food)</mark> and shelter from the plant.\n\n:::tip Your answer must contain\n- <mark>phosphorus</mark> to the plant\n- <mark>food</mark> to the fungus\n:::\n\n**Marks are lost for:** saying that the fungus fixes nitrogen.",
+    "scheme": [
+      {
+        "step": "Gain of the plant",
+        "marks": 1
+      },
+      {
+        "step": "Gain of the fungus",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q32",
+    "chapter": "ch-08",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "BOD",
+    "stem": "A plant treats 20 million litres of sewage a day and lowers its BOD from 260 to 20 mg/L. How many kilograms of oxygen demand does it remove in a day?",
+    "hint": "1 mg in each of a million litres makes 1 kg.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** volume = 20 × 10⁶ L; BOD falls from 260 to 20 mg/L.<br>**To find:** oxygen demand removed.\n\n**Solution:** removed from each litre = 260 − 20 = <u>240 mg</u>.\n\nTotal = 240 mg × 20 × 10⁶ = 4800 × 10⁶ mg\n\n$$\\boxed{4800\\ \\text{kg a day}}$$\n\n:::tip Your answer must contain\n- the <u>fall</u> in BOD\n- <mark>4800 kg</mark> with unit\n:::\n\n**Marks are lost for:** using 260 instead of the difference; leaving the answer in mg.",
+    "scheme": [
+      {
+        "step": "240 mg removed per litre",
+        "marks": 1
+      },
+      {
+        "step": "4800 kg a day",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q33",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Household products",
+    "stem": "Name three traditional Indian foods that need microbes: one made of wheat, one of rice and one of Bengal gram. What do the microbes do in each?",
+    "hint": "Puffy, soft, sour.",
+    "model_answer": "*How much to write: 5 lines · 5 minutes*\n\n1. **Wheat:** <u>bhatura</u> (also naan, jalebi). Microbes ferment the dough, and <mark>CO₂</mark> makes it soft and puffy.\n2. **Rice:** <u>idli or dosa</u>, from rice and urad dal. <u>Bacteria</u> ferment the batter overnight; CO₂ raises it and acid gives the sour taste.\n3. **Bengal gram:** <u>dhokla</u>. The batter is fermented by <u>bacteria</u> and becomes light and spongy.\n\n:::tip Your answer must contain\n- one food for <u>each</u> grain\n- <mark>CO₂</mark> raises the dough or batter\n:::\n\n**Marks are lost for:** naming paneer or roti; three foods from the same grain.",
+    "scheme": [
+      {
+        "step": "Three foods, one from each",
+        "marks": 1.5
+      },
+      {
+        "step": "What the microbes do: CO₂, acid",
+        "marks": 1.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q34",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Sewage",
+    "stem": "What is sewage? State two ways in which untreated sewage harms us and our rivers.",
+    "hint": "One harm is a pathogen, the other is a shortage.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**Sewage** is the <u>municipal waste water</u> of cities and towns; <mark>human excreta</mark> is its major part. It has much organic matter and many microbes.\n\n**Harm:**\n1. **Disease:** it carries <mark>pathogens</mark> and spreads water-borne diseases such as <u>cholera, typhoid and dysentery</u>.\n2. **Loss of oxygen:** bacteria in the river break down the organic matter and use up the <mark>dissolved oxygen</mark> (high BOD), so <u>fish and other animals die</u>.\n\n:::tip Your answer must contain\n- waste water with excreta\n- <mark>pathogens</mark> → disease\n- <mark>high BOD</mark> → oxygen falls\n:::\n\n**Marks are lost for:** calling sewage only \"dirty water\"; saying BOD gives oxygen.",
+    "scheme": [
+      {
+        "step": "Sewage defined",
+        "marks": 1
+      },
+      {
+        "step": "Pathogens and disease",
+        "marks": 1
+      },
+      {
+        "step": "Oxygen depletion",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q35",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Single cell protein and soil",
+    "stem": "Write a short note on the role of microbes in (a) single cell protein and (b) soil.",
+    "hint": "Food from a tank; decay, nitrogen and crumbs.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a) Single cell protein (SCP):** microbes are grown on a large scale as a <mark>protein-rich food</mark> for animals and people. <u>*Spirulina*</u> can be grown on waste water from potato processing, straw or molasses. This gives food and also <u>reduces pollution</u>.\n\n**(b) Soil:**\n- <u>Decomposers</u> break down dead matter into <mark>humus</mark> and set minerals free.\n- <u>*Rhizobium*, *Azotobacter*</u> and cyanobacteria <mark>fix nitrogen</mark>.\n- *Glomus* brings <u>phosphorus</u> to roots.\n\n:::tip Your answer must contain\n- SCP = microbes as protein, with one <u>example</u>\n- decay and <mark>nitrogen fixation</mark> in soil\n:::\n\n**Marks are lost for:** calling SCP a protein made of one cell type of plants; no example.",
+    "scheme": [
+      {
+        "step": "SCP: meaning and example",
+        "marks": 1.5
+      },
+      {
+        "step": "Soil: decomposition, nitrogen fixation, minerals",
+        "marks": 1.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q36",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Energy from microbes",
+    "stem": "Can microbes be used as a source of energy? Explain with two examples.",
+    "hint": "One fuel is a gas, the other a liquid.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\nYes. Microbes turn waste and plant matter into fuel.\n\n1. **Biogas:** <mark>methanogens</mark> such as <u>*Methanobacterium*</u> digest the cellulose of dung and the sludge of sewage plants <u>without oxygen</u>. The gas, mostly <mark>methane</mark>, burns and is used for cooking and lighting.\n2. **Ethanol:** the yeast <u>*Saccharomyces cerevisiae*</u> ferments sugars to <mark>ethanol</mark>, which burns as a fuel and is blended with petrol.\n\nThe spent slurry of a biogas plant is still useful as <u>fertiliser</u>.\n\n:::tip Your answer must contain\n- methane from <u>methanogens</u>\n- ethanol from <u>yeast</u>\n- <mark>anaerobic</mark>\n:::\n\n**Marks are lost for:** writing \"microbes give energy\" without naming a fuel.",
+    "scheme": [
+      {
+        "step": "Biogas: methanogens, anaerobic, methane",
+        "marks": 1.5
+      },
+      {
+        "step": "Ethanol: yeast, fermentation",
+        "marks": 1.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q37",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Antibiotics",
+    "stem": "How have microbes helped us to control diseases caused by harmful bacteria? Trace the story of the first such medicine.",
+    "hint": "Three names, one mould.",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\nSome microbes make <mark>antibiotics</mark>, chemicals that <u>kill or retard the growth</u> of disease-causing microbes.\n\n**Penicillin**\n- <u>Alexander Fleming</u> saw that *Staphylococci* did not grow around a <mark>mould</mark> on an unwashed plate.\n- He named the chemical penicillin, after <mark>*Penicillium notatum*</mark>.\n- <u>Ernest Chain and Howard Florey</u> later established its full potential. It treated soldiers wounded in World War II. All three shared the Nobel Prize in <u>1945</u>.\n\n**Result:** plague, whooping cough, diphtheria and leprosy can now be treated.\n\n:::tip Your answer must contain\n- antibiotic defined\n- Fleming; <mark>*Penicillium notatum*</mark>; Chain and Florey\n- two diseases\n:::\n\n**Marks are lost for:** giving Fleming the whole credit; calling penicillin a vaccine.",
+    "scheme": [
+      {
+        "step": "Antibiotics: meaning and action",
+        "marks": 1
+      },
+      {
+        "step": "Discovery and development",
+        "marks": 1
+      },
+      {
+        "step": "Diseases controlled",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q38",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Value of microbial products",
+    "stem": "Arrange in decreasing order of importance for human welfare, with a reason for each: biogas, citric acid, penicillin, curd.",
+    "hint": "What would people miss most?",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**Penicillin > biogas > citric acid > curd**\n\n1. **Penicillin:** an antibiotic; it <mark>saves lives</mark> from bacterial diseases.\n2. **Biogas:** a <u>clean fuel from waste</u>; the slurry left is manure.\n3. **Citric acid:** a <u>preservative</u> and flavouring used in many foods.\n4. **Curd:** nutritious, with more vitamin B₁₂, but other foods can take its place.\n\n(Curd may be placed before citric acid if the reason is nutrition.)\n\n:::tip Your answer must contain\n- penicillin <mark>first</mark>\n- one reason for <u>each</u>\n:::\n\n**Marks are lost for:** an order without reasons.",
+    "scheme": [
+      {
+        "step": "Sensible order, penicillin first",
+        "marks": 1
+      },
+      {
+        "step": "Reasons for all four",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q39",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "BOD",
+    "stem": "*A student collected water from a clean stretch of river, from the inlet of a sewage plant and from its outlet. The labels P, Q and R were not matched to the places. The BOD values were P = 24 mg/L, Q = 5 mg/L and R = 310 mg/L.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Which sample is the most polluted?",
+        "model_answer": "R, because its BOD is the highest.",
+        "scheme": [
+          {
+            "step": "R, highest BOD",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Match P, Q and R with the three places.",
+        "model_answer": "Q is the river, P the outlet and R the inlet.",
+        "scheme": [
+          {
+            "step": "Q river; P outlet; R inlet",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "What does BOD measure? Which organisms brought it down inside the plant, and how?",
+        "model_answer": "BOD is the oxygen bacteria would use to oxidise all the organic matter in one litre of water. Aerobic microbes growing as flocs consumed most of the organic matter.",
+        "scheme": [
+          {
+            "step": "Meaning of BOD",
+            "marks": 1
+          },
+          {
+            "step": "Aerobic flocs consumed organic matter",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Lower BOD, cleaner water.",
+    "model_answer": "*How much to write: 1 line each for (A) and (B), 4 lines for (C) · 5 minutes*\n\n**(A)** <mark>R</mark>: the highest BOD, 310 mg/L, means the most organic matter.\n\n**(B)** <u>Q = river</u>, <u>P = outlet</u> (treated effluent), <u>R = inlet</u> (raw sewage).\n\n**(C)** BOD is the <mark>oxygen that would be used if all the organic matter in one litre of water were oxidised by bacteria</mark>. In the aeration tank <u>aerobic microbes</u> grew as <u>flocs</u> and consumed most of the organic matter, so BOD fell from 310 to 24 mg/L.\n\n:::tip Your answer must contain\n- R most polluted\n- all three matched\n- <mark>BOD</mark> defined; aerobic <u>flocs</u>\n:::\n\n**Marks are lost for:** reading a high BOD as clean water; crediting filtration for the fall."
+  },
+  {
+    "id": "bio-08-q40",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Biocontrol",
+    "stem": "*A farmer sprayed a strong insecticide on brinjal to kill aphids. A month later there were more aphids than before, and hardly any ladybirds. A neighbour who had not sprayed had a few aphids and many ladybirds.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Why did the aphids come back in larger numbers?",
+        "model_answer": "The spray also killed the ladybirds that eat aphids, and aphids multiply faster.",
+        "scheme": [
+          {
+            "step": "Predators (ladybirds) were killed too",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "What is the neighbour’s method called? State its aim.",
+        "model_answer": "Biocontrol; pests are kept at manageable levels, not eradicated.",
+        "scheme": [
+          {
+            "step": "Biocontrol; manageable levels",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Caterpillars now appear on the brinjal. Suggest one bacterium and one virus the neighbour could use, and say why bees will be safe.",
+        "model_answer": "Bacillus thuringiensis and a Nucleopolyhedrovirus. Bt toxin acts only in the gut of the caterpillars that eat it, and baculoviruses are species-specific.",
+        "scheme": [
+          {
+            "step": "Bacillus thuringiensis; Nucleopolyhedrovirus",
+            "marks": 1
+          },
+          {
+            "step": "Specific: only the target insect is harmed",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Who eats the aphids, and who breeds faster?",
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** The insecticide killed the <mark>ladybirds</mark>, the natural predators, as well. The aphids that arrived or survived met <u>no enemy</u> and multiplied.\n\n**(B)** <mark>Biocontrol</mark>: pests are not eradicated but kept at <u>manageable levels</u> by natural checks and balances.\n\n**(C)** Bacterium: <mark>*Bacillus thuringiensis*</mark>. Virus: a <mark>*Nucleopolyhedrovirus*</mark> (baculovirus). Bees are safe because Bt toxin works in the gut of the <u>caterpillars that eat it</u>, and baculoviruses are <u>species-specific, narrow-spectrum</u>.\n\n:::tip Your answer must contain\n- predators killed too\n- <mark>biocontrol</mark>, manageable levels\n- both names; <u>specific</u>\n:::\n\n**Marks are lost for:** saying the aphids became immune, which the passage does not show; naming *Trichoderma* for caterpillars."
+  },
+  {
+    "id": "bio-08-q41",
+    "chapter": "ch-08",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Curd",
+    "stem": "*Two sisters add the same spoon of curd to the same volume of milk in Leh and in Kochi. In Kochi the curd is ready in five hours. In Leh the milk is still liquid next morning. A third pot, to which boiling milk was added with the starter, never set at all.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Name the bacteria in the spoon of curd and the term for the spoonful itself.",
+        "model_answer": "Lactic acid bacteria (Lactobacillus); inoculum or starter.",
+        "scheme": [
+          {
+            "step": "LAB; inoculum/starter",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Why was the curd slower in Leh?",
+        "model_answer": "In the cold the bacteria multiply slowly and make acid slowly.",
+        "scheme": [
+          {
+            "step": "Low temperature, slow multiplication",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Why did the third pot fail? How does milk protein change when curd forms?",
+        "model_answer": "Boiling milk killed the LAB, so no acid was made. In curd the acid coagulates and partially digests the milk proteins.",
+        "scheme": [
+          {
+            "step": "LAB killed by heat, no lactic acid",
+            "marks": 1
+          },
+          {
+            "step": "Acid coagulates and partially digests proteins",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "What does warmth do to the time for one doubling?",
+    "model_answer": "*How much to write: 1 line each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** <mark>Lactic acid bacteria</mark> (<u>*Lactobacillus*</u>); the spoonful is the <mark>inoculum</mark> or starter.\n\n**(B)** The bacteria multiply only at a <u>suitable temperature</u>. In the cold each doubling takes longer, so acid forms slowly.\n\n**(C)** Boiling milk <u>killed the bacteria</u>, so no lactic acid was made. In a good pot the <mark>acid coagulates and partially digests the milk proteins</mark>.\n\n:::tip Your answer must contain\n- LAB; <u>inoculum</u>\n- temperature and growth\n- <mark>acid coagulates protein</mark>\n:::\n\n**Marks are lost for:** saying that cold kills the bacteria; saying that heat makes curd set faster."
+  },
+  {
+    "id": "bio-08-q42",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Fewer chemicals on the farm",
+    "stem": "Microbes can reduce the use of chemical fertilisers and pesticides. Explain, with examples.",
+    "hint": "Two halves: feeding the soil, fighting the pest.",
+    "model_answer": "*How much to write: about one page · 10 minutes*\n\n**A. In place of fertilisers: biofertilisers** (organisms that <u>enrich the nutrient quality of the soil</u>)\n\n1. <mark>*Rhizobium*</mark> in the root nodules of legumes fixes atmospheric nitrogen into organic forms.\n2. <u>*Azospirillum* and *Azotobacter*</u> fix nitrogen while living free in the soil.\n3. **Mycorrhiza** (<mark>*Glomus*</mark>) absorbs <u>phosphorus</u> for the plant; the plant also resists root pathogens, salinity and drought.\n4. **Cyanobacteria** (<u>*Anabaena*, *Nostoc*, *Oscillatoria*</u>) fix nitrogen in <mark>paddy fields</mark> and add organic matter.\n\n**B. In place of pesticides: biocontrol agents**\n\n1. <mark>*Bacillus thuringiensis*</mark>: spores sprayed on brassicas and fruit trees; the toxin released in the gut kills <u>caterpillars</u>.\n2. <u>*Trichoderma*</u>: a free-living fungus that controls several <u>plant pathogens</u>.\n3. <mark>Baculoviruses</mark> (*Nucleopolyhedrovirus*): species-specific, narrow-spectrum; ideal for <u>IPM</u>.\n\n**Gain:** less pollution of soil and water, and useful insects are spared.\n\n:::tip Your answer must contain\n- definition of biofertiliser\n- three biofertilisers with the <mark>nutrient</mark>\n- three biocontrol agents with the <mark>target</mark>\n:::\n\n**Marks are lost for:** listing names without what each does; putting *Glomus* under nitrogen fixers.",
+    "scheme": [
+      {
+        "step": "Biofertilisers: meaning",
+        "marks": 0.5
+      },
+      {
+        "step": "Bacteria and cyanobacteria fix nitrogen, with examples",
+        "marks": 1.5
+      },
+      {
+        "step": "Glomus: phosphorus",
+        "marks": 0.5
+      },
+      {
+        "step": "Bt, Trichoderma, baculoviruses with targets",
+        "marks": 2
+      },
+      {
+        "step": "Advantage over chemicals",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q43",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Fermentation in the kitchen",
+    "stem": "(a) With a flow diagram, show how the same glucose gives lactic acid in one microbe and ethanol with CO₂ in another. [2]<br>(b) Explain how curd, bread and Swiss cheese are made, naming the microbe and the product that matters in each. [3]",
+    "hint": "Glycolysis is common to both; then two exits.",
+    "model_answer": "*How much to write: about one page with a flow diagram · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"One glucose gives two pyruvic acids; lactic acid bacteria turn them into lactic acid, yeast into ethanol and carbon dioxide\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"118\" y=\"8\" width=\"124\" height=\"26\" rx=\"13\" class=\"uf\" fill-opacity=\"0.35\"/><path d=\"M180,34L180,54M182.9,48.7L180,54L177.1,48.7\" /><rect x=\"104\" y=\"56\" width=\"152\" height=\"26\" rx=\"13\" class=\"uf\" fill-opacity=\"0.18\"/><path d=\"M140,82L88,112M94,111.9L88,112L91.1,106.9\" /><path d=\"M220,82L272,112M268.9,106.9L272,112L266,111.9\" /><rect x=\"16\" y=\"116\" width=\"140\" height=\"28\" rx=\"14\" fill=\"#E0B400\" fill-opacity=\"0.55\"/><rect x=\"204\" y=\"116\" width=\"148\" height=\"28\" rx=\"14\" fill=\"#E0B400\" fill-opacity=\"0.55\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"180\" y=\"25\" text-anchor=\"middle\">1 glucose (6 C)</text><text x=\"180\" y=\"73\" text-anchor=\"middle\">2 pyruvic acid (3 C)</text><text x=\"86\" y=\"134\" text-anchor=\"middle\">2 lactic acid (3 C)</text><text x=\"278\" y=\"134\" text-anchor=\"middle\">2 ethanol + 2 CO₂</text><text x=\"250\" y=\"50\">glycolysis</text><text x=\"76\" y=\"98\" text-anchor=\"end\">LAB</text><text x=\"76\" y=\"110\" text-anchor=\"end\"></text><text x=\"286\" y=\"98\">yeast</text><text x=\"86\" y=\"162\" text-anchor=\"middle\">curd</text><text x=\"278\" y=\"162\" text-anchor=\"middle\">bread, wine, fuel ethanol</text></g>\n</svg>\n<figcaption>Glycolysis is common; without oxygen, pyruvic acid leaves by one of two exits.</figcaption>\n</figure>\n\nBoth ways are <mark>anaerobic</mark> and give <u>2 ATP</u> for each glucose.\n\n**(b)**\n\n1. **Curd:** <mark>*Lactobacillus*</mark> and other LAB in the starter multiply in warm milk. Their <u>lactic acid coagulates and partly digests</u> the milk protein.\n2. **Bread:** <mark>*Saccharomyces cerevisiae*</mark> (baker’s yeast) ferments the dough. The <u>CO₂</u> raises it; the ethanol is lost in baking.\n3. **Swiss cheese:** <mark>*Propionibacterium sharmanii*</mark>, a bacterium, gives off much <u>CO₂</u>, which leaves the large holes.\n\n:::tip Your answer must contain\n- glucose → pyruvic acid → <u>two products</u>\n- microbe for each food\n- <mark>acid</mark> for curd, <mark>CO₂</mark> for bread and cheese\n:::\n\n**Marks are lost for:** showing CO₂ from lactic acid fermentation; saying yeast makes the holes in Swiss cheese.",
+    "scheme": [
+      {
+        "step": "Glycolysis to pyruvic acid",
+        "marks": 0.5
+      },
+      {
+        "step": "Two exits with products",
+        "marks": 1.5
+      },
+      {
+        "step": "Curd",
+        "marks": 1
+      },
+      {
+        "step": "Bread",
+        "marks": 1
+      },
+      {
+        "step": "Swiss cheese",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q44",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Biofertilisers",
+    "stem": "(a) Draw a labelled sketch to show how a mycorrhizal fungus helps a root, and list three benefits to the plant. [3]<br>(b) How do *Rhizobium* and *Anabaena* enrich the soil, and in which crops is each useful? [2]",
+    "hint": "The threads go where root hairs cannot.",
+    "model_answer": "*How much to write: about one page with a sketch · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"A root whose hairs have emptied the phosphate close to it, and threads of a fungus reaching phosphate much further away\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M0,22H360\" stroke-width=\"1\" stroke-opacity=\"0.4\" stroke-dasharray=\"4 4\"/><path d=\"M170,4V150M190,4V150\" stroke-width=\"1.8\"/><path d=\"M170,4H190V150Q180,162 170,150Z\" class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M170,40q-8,2 -15,-1M190,45q8,2 15,-1M170,52q-8,2 -15,-1M190,57q8,2 15,-1M170,64q-8,2 -15,-1M190,69q8,2 15,-1M170,76q-8,2 -15,-1M190,81q8,2 15,-1M170,88q-8,2 -15,-1M190,93q8,2 15,-1M170,100q-8,2 -15,-1M190,105q8,2 15,-1M170,112q-8,2 -15,-1M190,117q8,2 15,-1M170,124q-8,2 -15,-1M190,129q8,2 15,-1M170,136q-8,2 -15,-1M190,141q8,2 15,-1\" stroke-width=\"1.1\"/><rect x=\"152\" y=\"30\" width=\"56\" height=\"128\" rx=\"24\" stroke-width=\"1\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.7\"/><path d=\"M182,48Q230,44 262,60T340,44M182,48M262,60Q290,80 330,82M182,92Q226,90 250,112T336,130M250,112Q270,98 300,104M178,66Q130,62 100,48T22,58M100,48Q80,72 40,88M178,110Q136,112 110,128T26,136M110,128Q90,108 56,112\" stroke=\"#E0B400\" stroke-width=\"2\"/><circle cx=\"282.7\" cy=\"130.3\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"5.2\" cy=\"110.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"135.6\" cy=\"124\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"100.4\" cy=\"127.8\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"260.4\" cy=\"80.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"72.5\" cy=\"97.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"286.8\" cy=\"62.4\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"286.2\" cy=\"113.7\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"300.5\" cy=\"70.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"37.6\" cy=\"127.6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"286.7\" cy=\"84.3\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"37.8\" cy=\"54.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"227.2\" cy=\"65.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"338\" cy=\"101.8\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"75.3\" cy=\"110\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"131.1\" cy=\"143.8\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"323.3\" cy=\"92.8\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"230.6\" cy=\"115.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"286.9\" cy=\"149.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.9\" cy=\"74.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"215.6\" cy=\"67.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"313\" cy=\"94.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"45.9\" cy=\"110.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"114.3\" cy=\"53.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"78.5\" cy=\"135.6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"249.4\" cy=\"31.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"277.3\" cy=\"32.1\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"121.5\" cy=\"140.3\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"222.1\" cy=\"67.3\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"137.1\" cy=\"77.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"49.4\" cy=\"152\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"23.8\" cy=\"81.6\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"266.2\" cy=\"78.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"348.3\" cy=\"59.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"347.7\" cy=\"138.9\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"239.6\" cy=\"138.5\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"283.6\" cy=\"93\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"266.3\" cy=\"62.4\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"30\" cy=\"170\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M116,170h16\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M224,170h16\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"38\" y=\"174\">phosphate</text><text x=\"138\" y=\"174\">fungal thread</text><text x=\"246\" y=\"174\">reach of root hairs</text></g>\n</svg>\n<figcaption>Threads of the fungus reach phosphate beyond the root hairs.</figcaption>\n</figure>\n\nThe fungus (e.g. <mark>*Glomus*</mark>) lives in <u>symbiosis</u> with the root and gets sugar from it.\n\n**Benefits to the plant**\n1. <mark>Phosphorus</mark> is absorbed from the soil and passed to it.\n2. <u>Resistance to root-borne pathogens</u>.\n3. <u>Tolerance to salinity and drought</u>, and better overall growth.\n\n**(b)**\n- <mark>*Rhizobium*</mark>: a symbiotic bacterium in the <u>root nodules of legumes</u> (gram, pea, bean). It fixes nitrogen of the air into organic forms.\n- <mark>*Anabaena*</mark>: an autotrophic <u>cyanobacterium</u> of flooded <u>paddy fields</u>. It fixes nitrogen and adds organic matter.\n\n:::tip Your answer must contain\n- sketch with root and <u>fungal threads</u>\n- <mark>phosphorus</mark> + two more benefits\n- legumes; <mark>paddy</mark>\n:::\n\n**Marks are lost for:** a sketch without labels; saying that *Glomus* fixes nitrogen.",
+    "scheme": [
+      {
+        "step": "Labelled sketch",
+        "marks": 1
+      },
+      {
+        "step": "Three benefits",
+        "marks": 2
+      },
+      {
+        "step": "Rhizobium: legumes, nitrogen",
+        "marks": 1
+      },
+      {
+        "step": "Anabaena: paddy, nitrogen and organic matter",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q45",
+    "chapter": "ch-08",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Industrial products",
+    "stem": "(a) Name the microbe that gives each: citric acid, acetic acid, butyric acid, cyclosporin A, statins, streptokinase. [3]<br>(b) How does a statin lower blood cholesterol? Show it with a sketch. [2]",
+    "hint": "Three acids, three medicines. A statin sits where the substrate should.",
+    "model_answer": "*How much to write: about three-quarters of a page · 10 minutes*\n\n**(a)**\n\n1. Citric acid: <mark>*Aspergillus niger*</mark> (fungus)\n2. Acetic acid: <u>*Acetobacter aceti*</u> (bacterium)\n3. Butyric acid: <u>*Clostridium butylicum*</u> (bacterium)\n4. Cyclosporin A: <mark>*Trichoderma polysporum*</mark> (fungus)\n5. Statins: <mark>*Monascus purpureus*</mark> (yeast)\n6. Streptokinase: <u>*Streptococcus*</u> (bacterium)\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 140\" role=\"img\" aria-label=\"The enzyme for cholesterol with its own substrate in the active site, and with a statin in the same place\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M22,40Q18,24 40,22Q52,22 58,34L68,52L82,52L92,34Q100,22 114,24Q132,26 128,46Q130,92 76,94Q22,92 22,40Z\" class=\"uf\" fill-opacity=\"0.18\"/><path d=\"M58.5,34L68,51H82L91.5,34Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M212,40Q208,24 230,22Q242,22 248,34L258,52L272,52L282,34Q290,22 304,24Q322,26 318,46Q320,92 266,94Q212,92 212,40Z\" class=\"uf\" fill-opacity=\"0.18\"/><path d=\"M248.5,34L258,51H272L281.5,34V22H248.5Z\" fill=\"#E0B400\" fill-opacity=\"0.9\"/><path d=\"M298,8L307.5,25H321.5L331,8Z\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M311,44l8,8M319,44l-8,8\" stroke-width=\"0\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"75\" y=\"112\" text-anchor=\"middle\">substrate fits:</text><text x=\"75\" y=\"125\" text-anchor=\"middle\">cholesterol is made</text><text x=\"265\" y=\"112\" text-anchor=\"middle\">statin sits there:</text><text x=\"265\" y=\"125\" text-anchor=\"middle\">less is made</text><text x=\"75\" y=\"20\" text-anchor=\"middle\">substrate</text><text x=\"236\" y=\"14\" text-anchor=\"middle\">statin</text><text x=\"76\" y=\"74\" text-anchor=\"middle\">enzyme</text><text x=\"266\" y=\"74\" text-anchor=\"middle\">enzyme</text></g>\n</svg>\n<figcaption>Statin and substrate compete for the active site.</figcaption>\n</figure>\n\nA statin resembles the <u>substrate</u> of the enzyme that makes cholesterol. It occupies the <u>active site</u>, so the substrate cannot bind and less cholesterol is made: <mark>competitive inhibition</mark>.\n\n:::tip Your answer must contain\n- six names, <u>genus and species</u> where known\n- <mark>competitive inhibition</mark>\n- sketch with the <u>active site</u>\n:::\n\n**Marks are lost for:** swapping *Trichoderma* and *Monascus*; saying that a statin dissolves cholesterol.",
+    "scheme": [
+      {
+        "step": "Six sources, half a mark each",
+        "marks": 3
+      },
+      {
+        "step": "Statin competes for the active site; less cholesterol made",
+        "marks": 1
+      },
+      {
+        "step": "Sketch",
+        "marks": 1
+      }
+    ]
   }
 ]

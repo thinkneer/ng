@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-08 Microbes in Human Welfare (29 Dec 2026)**
+- A chapter that is a list of names (microbe → product) becomes a story when every entry answers the same question: what does it take, and what does it leave behind? The odd one out (sewage, where the eating is the service) is what students remember.
+- Redraw an old figure when its labels cross its lines; moving the pins only hides the problem.
+- Look for near-copies before adding questions: q05 and q16 asked the same thing. Rewrite the older one, keep its id.
+- BOD clicks as a measurement (a sealed bottle, five days, the oxygen that went missing) before the definition.
+- Photograph an `ng-figure` by its SVG's `aria-label`; the block's id is not on the page.
+
 **Class 12 Biology ch-07 Human Health and Disease (29 Dec 2026)**
 - A chapter of many small topics (diseases, immunity, AIDS, cancer, drugs) holds together when each one leaves a *line on a chart*: six unnamed charts on page one, named one by one, solved on the last page.
 - Give one colour one meaning for the whole chapter (gold = the intruder: parasite, antigen, tumour cell, drug). Check old figures against it: the antibody's bonds were gold and had to change.

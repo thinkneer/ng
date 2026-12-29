@@ -8,6 +8,18 @@ BOD = oxygen consumed if all organic matter in 1 litre of water were oxidised by
 Mainly methane (CH₄) with CO₂ and H₂ (plant) · digesters also give H₂S.
 :::
 
+:::formula Oxygen demand removed
+kg a day = million litres a day × fall in BOD (mg/L)
+:::
+
+:::formula Growth of a starter
+$N=N_0\times2^{n}$, with $n$ = time ÷ doubling time
+:::
+
+:::formula Two exits of fermentation
+Glucose → 2 pyruvic acid, then<br>LAB: 2 lactic acid · yeast: 2 ethanol + 2 CO₂
+:::
+
 ## Microbe → product
 
 | Product | Microbe |
