@@ -2339,6 +2339,30 @@
    ]
   },
   {
+   "id": "fundamental-theorem-of-calculus",
+   "word": "fundamental theorem of calculus",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fun-duh-MEN-tul THEE-uh-rum",
+   "short": "the link between slopes and areas",
+   "senses": [
+    {
+     "meaning": "For a continuous function f, the area up to x grows at the rate f(x). So the definite integral of f from a to b is F(b) − F(a), where F is any antiderivative of f.",
+     "example": "By the fundamental theorem of calculus, ∫ from 0 to 3 of x² dx is 27/3 − 0 = 9.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "The function must be continuous on the whole interval: check for a break first.",
+   "related": [
+    "definite-integral",
+    "antiderivative",
+    "area-function"
+   ]
+  },
+  {
    "id": "fuse",
    "word": "fuse",
    "kind": "term",

@@ -21,21 +21,18 @@
   },
   {
     "id": "hook-uses",
-    "kind": "event",
-    "title": "Where integrals work for you",
-    "svg": "<svg viewBox=\"0 0 300 180\" role=\"img\" aria-label=\"Speed-time graph with the area under it shaded\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M34,150 H280 M44,160 V18\" stroke-width=\"1\"/><polygon points=\"44,150 44,110 120,60 200,60 260,150\" fill=\"#E0B400\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M44,110 L120,60 L200,60 L260,150\" class=\"u\" stroke-width=\"2\"/><text x=\"276\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">time</text><text x=\"40\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">speed</text><text x=\"150\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">area = distance</text></svg>",
-    "back": "Area under a speed–time graph is distance. Power over time gives the units on an electricity bill; force over distance gives work.",
-    "tags": [
-      "story"
-    ]
+    "kind": "figure",
+    "title": "Why every integral ends with + C",
+    "svg": "ref: notes#ch07-family",
+    "back": "All three curves have the same slope at every x. The slope gives the shape, never the height."
   },
   {
     "id": "integral-tan-sec",
-    "kind": "formula",
-    "title": "Integrals of tan x and sec x",
-    "tex": "\\int\\tan x\\,dx=\\log|\\sec x|+C",
-    "back": "$\\int\\sec x\\,dx=\\log\\lvert\\sec x+\\tan x\\rvert+C$; $\\int\\cot x\\,dx=\\log\\lvert\\sin x\\rvert+C$; $\\int\\operatorname{cosec}x\\,dx=\\log\\lvert\\operatorname{cosec}x-\\cot x\\rvert+C$.",
-    "stars": 2
+    "kind": "figure",
+    "title": "A modulus: split and fold up",
+    "back": "Find where the inside changes sign, split there, and make every piece positive. Here $\\frac43+\\frac43+\\frac43=4$.",
+    "stars": 3,
+    "svg": "ref: notes#ch07-modulus"
   },
   {
     "id": "integral-x2-plus-a2",
@@ -63,22 +60,19 @@
   },
   {
     "id": "integral-of-root",
-    "kind": "formula",
-    "title": "√(a² − x²)",
-    "tex": "\\begin{gathered}\\int\\sqrt{a^2-x^2}\\,dx\\\\ =\\dfrac x2\\sqrt{a^2-x^2}\\\\ +\\dfrac{a^2}{2}\\sin^{-1}\\dfrac xa+C\\end{gathered}",
-    "back": "The area integral for circles and ellipses. Starts with half of $x$ times the same root.",
-    "stars": 3
+    "kind": "figure",
+    "title": "√(a² − x²): a triangle and a slice",
+    "back": "$\\frac x2\\sqrt{a^2-x^2}+\\frac{a^2}{2}\\sin^{-1}\\frac xa+C$: first the triangle, then the slice of the circle.",
+    "stars": 3,
+    "svg": "ref: notes#ch07-circle"
   },
   {
     "id": "by-parts",
-    "kind": "formula",
-    "title": "Integration by parts",
-    "tex": "\\begin{gathered}\\int u\\,v\\,dx=u\\int v\\,dx\\\\ -\\int\\left(\\dfrac{du}{dx}\\int v\\,dx\\right)dx\\end{gathered}",
-    "legend": [
-      "u = first function, chosen by ILATE"
-    ],
-    "back": "First × integral of second − integral of (derivative of first × integral of second).",
-    "stars": 3
+    "kind": "figure",
+    "title": "By parts: two areas fill u × v",
+    "back": "$\\int u\\,dv=uv-\\int v\\,du$. First × integral of second, minus the integral of (derivative of first × integral of second). First by ILATE.",
+    "stars": 3,
+    "svg": "ref: notes#ch07-parts"
   },
   {
     "id": "ex-f-plus-fdash",
@@ -101,42 +95,39 @@
   },
   {
     "id": "king-property",
-    "kind": "formula",
-    "title": "Property: x → a + b − x",
-    "tex": "\\int_a^bf(x)\\,dx=\\int_a^bf(a+b-x)\\,dx",
-    "back": "With lower limit 0: $\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx$. Apply, add the two forms, and $2I$ becomes easy.",
+    "kind": "figure",
+    "title": "Turn the graph round: x → a + b − x",
+    "back": "The area does not change: $\\int_a^bf(x)\\,dx=\\int_a^bf(a+b-x)\\,dx$. Add the two forms, then halve.",
     "stars": 3,
     "tags": [
       "5-mark"
-    ]
+    ],
+    "svg": "ref: notes#ch07-king"
   },
   {
     "id": "even-odd-property",
-    "kind": "formula",
-    "title": "Limits −a to a",
-    "tex": "\\begin{gathered}\\int_{-a}^{a}f\\,dx=2\\int_0^a f\\,dx\\\\ \\text{if } f \\text{ is even}\\\\ \\int_{-a}^{a}f\\,dx=0\\\\ \\text{if } f \\text{ is odd}\\end{gathered}",
-    "back": "Check $f(-x)$ first. $\\int_{-\\pi/2}^{\\pi/2}\\sin^5x\\,dx=0$ in one line.",
+    "kind": "figure",
+    "title": "Limits −a to a: fold it",
+    "back": "Even: $2\\int_0^af(x)\\,dx$. Odd: 0. Find $f(-x)$ before you integrate.",
     "stars": 3,
     "tags": [
       "1-mark"
-    ]
+    ],
+    "svg": "ref: notes#ch07-even-odd"
   },
   {
     "id": "definite-integral",
-    "kind": "formula",
-    "title": "Second fundamental theorem",
-    "tex": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
-    "legend": [
-      "F = any antiderivative of f"
-    ],
-    "back": "No $+C$. If you substitute, change the limits too. Split the integral where a modulus changes sign.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Why area is slope run backwards",
+    "back": "The new strip is $f(x)\\times h$, so $A'(x)=f(x)$. Hence $\\int_a^bf(x)\\,dx=F(b)-F(a)$, with no $+C$.",
+    "stars": 2,
+    "svg": "ref: notes#ch07-area-function"
   },
   {
     "id": "half-angle-identities",
-    "kind": "formula",
-    "title": "Squares of sine and cosine",
-    "tex": "\\begin{gathered}\\sin^2x=\\dfrac{1-\\cos2x}{2}\\\\ \\cos^2x=\\dfrac{1+\\cos2x}{2}\\end{gathered}",
-    "back": "Lower the power before integrating. Products: $2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)$."
+    "kind": "figure",
+    "title": "sin²x and cos²x share 1 equally",
+    "back": "$\\sin^2x=\\frac{1-\\cos2x}{2}$, $\\cos^2x=\\frac{1+\\cos2x}{2}$. From 0 to $\\pi$ each has the area $\\frac\\pi2$.",
+    "svg": "ref: notes#ch07-share"
   }
 ]

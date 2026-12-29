@@ -40,6 +40,10 @@ $\displaystyle\int e^x\sin x\,dx=\dfrac12e^x(\sin x-\cos x)+C$
 | $\sin^3x$, $\cos^3x$ | $\dfrac{3\sin x-\sin3x}{4}$, $\dfrac{3\cos x+\cos3x}{4}$ |
 | $\dfrac{1}{ax^2+bx+c}$, $\dfrac{1}{\sqrt{ax^2+bx+c}}$ | complete the square |
 | $\dfrac{px+q}{ax^2+bx+c}$, $\dfrac{px+q}{\sqrt{ax^2+bx+c}}$ | $px+q=A\,\dfrac{d}{dx}(ax^2+bx+c)+B$ |
+| two roots of $x$ | $x=t^n$ to clear both |
+| $\dfrac{a\sin x+b\cos x}{c\sin x+d\cos x}$ | top $=A$(bottom) $+B$(its derivative) |
+| only $\sin^2x$, $\cos^2x$ below | divide by $\cos^2x$, $\tan x=t$ |
+| $\dfrac{x^2\pm1}{x^4+1}$ | divide by $x^2$, put $x\mp\dfrac1x=t$ |
 | rational, factorable denominator | partial fractions (divide first if improper) |
 | product of two kinds of function | by parts |
 | $e^x\times(\text{sum})$ | look for $f+f'$ |
@@ -60,6 +64,8 @@ P5: $\displaystyle\int_0^{2a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f(2a-x)=f(x)$;  $=0
 P6: $\displaystyle\int_{-a}^{a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is even;  $=0$ if $f$ is odd
 :::
 
+- **Fundamental theorem:** if $A(x)=\displaystyle\int_a^xf(t)\,dt$ then $A'(x)=f(x)$, and $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$, for $f$ continuous on $[a,b]$.
+
 ## Results worth knowing
 
 | Integral | Value |
@@ -67,6 +73,7 @@ P6: $\displaystyle\int_{-a}^{a}f(x)\,dx=2\int_0^af(x)\,dx$ if $f$ is even;  $=0$
 | $\displaystyle\int_0^{\pi/2}\dfrac{\sqrt{\sin x}}{\sqrt{\sin x}+\sqrt{\cos x}}\,dx$ | $\dfrac\pi4$ |
 | $\displaystyle\int_0^\pi\dfrac{x\sin x}{1+\cos^2x}\,dx$ | $\dfrac{\pi^2}{4}$ |
 | $\displaystyle\int_0^{\pi/4}\log(1+\tan x)\,dx$ | $\dfrac\pi8\log2$ |
+| $\displaystyle\int_0^a\sqrt{a^2-x^2}\,dx$ | $\dfrac{\pi a^2}{4}$ |
 | $\displaystyle\int_0^{\pi/2}\log\sin x\,dx$ | $-\dfrac\pi2\log2$ |
 | $\displaystyle\int_0^\pi\dfrac{x\tan x}{\sec x+\tan x}\,dx$ | $\dfrac{\pi(\pi-2)}{2}$ |
 | $\displaystyle\int_0^\pi\dfrac{x\,dx}{a^2\cos^2x+b^2\sin^2x}$ | $\dfrac{\pi^2}{2ab}$ |

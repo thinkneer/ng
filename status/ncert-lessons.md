@@ -288,6 +288,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **29 Dec, Class 12 Maths ch-07:** a chapter of ten methods holds together when each method is named by the rule it *undoes*. Name sections by the act (*Undo the product rule*), not by the topic.
+  - Look at the Read page at 390 px and scroll all of it. A long inline formula is put on its own line, and its full stop is left alone on the next one: put the stop inside the `$…$`, or use a display line. content-check does not see this.
+  - The reader scrolls inside its own box, so a full-page screenshot shows one screen. Open the app once with `?autologin` at `/ng/`, then scroll the tallest scrolling element and take a picture each step.
+  - A formula card can keep its id and become a picture from the notes (`svg: ref: notes#…`), with the formula on the back.
+  - A long chapter goes over the 3,600-word limit by its examples' talk: cut the prose around the display lines, never the working.
 - **29 Dec, Class 12 Maths ch-06:** three separate topics (rates, intervals, maxima) became one by asking three things of the same number: its size, its sign, its zeros. Say it in the first paragraph and let each section answer one of the three.
 - A shared picture beats a formula for "best" questions: three cans of one volume with their metal written below, or a circle grown until it touches the curve.
 - A famous problem can show where the method *fails*: the ladder whose top passes the speed of light teaches that a derivative is only as good as the equation behind it.

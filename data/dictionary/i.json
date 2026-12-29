@@ -2793,6 +2793,33 @@
    ]
   },
   {
+   "id": "integration-by-substitution",
+   "word": "integration by substitution",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ti-GRAY-shun by sub-sti-TYOO-shun",
+   "short": "changing the letter of an integral to make it simpler",
+   "senses": [
+    {
+     "meaning": "A method that undoes the chain rule: a part of the integrand is called t, dx is written in terms of dt, and the integral becomes an easier one in t.",
+     "example": "Integration by substitution with t = x² + 1 turns ∫ 2x cos(x² + 1) dx into ∫ cos t dt.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "change of variable"
+   ],
+   "tip": "With limits, change the limits to the new letter as well.",
+   "related": [
+    "chain-rule",
+    "integration",
+    "integrand"
+   ]
+  },
+  {
    "id": "integrity",
    "word": "integrity",
    "kind": "word",
