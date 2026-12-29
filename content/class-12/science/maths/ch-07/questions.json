@@ -1595,5 +1595,31 @@
   "topic": "Integration by parts",
   "hint": "By parts: $t$ first, $e^{-t}$ second. Mind the minus signs.",
   "model_answer": "*How much to write: about 9 lines · 7 minutes in all.*\n\n**(i)** $c'(t)=6e^{-t}(1-t)=0$ at $t=1$, and $c'$ changes from $+$ to $-$. The highest value is $6e^{-1}\\approx\\boxed{2.2\\text{ mg per litre}}$, after 1 hour.\n\n**(ii)** By parts, <u>$t$ first, $e^{-t}$ second</u>:\n\n$$\\begin{aligned}\\int6te^{-t}\\,dt&=6\\left[-te^{-t}+\\int e^{-t}\\,dt\\right]\\\\&=-6te^{-t}-6e^{-t}+C\\end{aligned}$$\n\n$$\\boxed{-6(t+1)e^{-t}+C}$$\n\n**(iii)** Exposure in the first 6 hours:\n\n$$\\begin{aligned}\\int_0^6c\\,dt&=\\left[-6(t+1)e^{-t}\\right]_0^6\\\\&=6-42e^{-6}\\end{aligned}$$\n\n<mark>The lower limit gives $-(-6)=+6$.</mark>\n\n$$\\boxed{\\approx5.9\\text{ mg·h per litre}}$$\n\n:::tip Your answer must contain\n- $t$ chosen as the first function\n- both limits put in\n- the unit: amount × time\n:::\n\n**Marks are lost for:** thinking that $F(0)=0$. Here $F(0)=-6$."
+ },
+ {
+  "id": "maths-ch-07-q52",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find $\\displaystyle\\int x\\tan^{-1}x\\,dx$.",
+  "topic": "Integration by parts",
+  "hint": "Choose the first function by ILATE. In the integral that is left, the top and the bottom have the same degree.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{x^2}{2}\\tan^{-1}x-\\dfrac12\\displaystyle\\int\\dfrac{x^2}{1+x^2}\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{x^2}{1+x^2}=1-\\dfrac{1}{1+x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{x^2+1}{2}\\tan^{-1}x-\\dfrac x2+C$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Method:** integration by parts, <u>first function $\\tan^{-1}x$, second function $x$</u> (ILATE).\n\n$$\\begin{aligned}I&=\\tan^{-1}x\\cdot\\frac{x^2}{2}\\\\&\\quad-\\int\\frac{1}{1+x^2}\\cdot\\frac{x^2}{2}\\,dx\\\\&=\\frac{x^2}{2}\\tan^{-1}x-\\frac12\\int\\frac{x^2}{1+x^2}\\,dx\\end{aligned}$$\n\nThe top and the bottom have the same degree, so <u>add 1 and take away 1</u> on top:\n\n<mark>$\\dfrac{x^2}{1+x^2}=\\dfrac{(1+x^2)-1}{1+x^2}=1-\\dfrac{1}{1+x^2}$</mark>\n\n$$\\begin{aligned}I&=\\frac{x^2}{2}\\tan^{-1}x\\\\&\\quad-\\frac12\\left(x-\\tan^{-1}x\\right)+C\\end{aligned}$$\n\nCollect the two $\\tan^{-1}x$ terms:\n\n$$\\boxed{I=\\frac{x^2+1}{2}\\tan^{-1}x-\\frac x2+C}$$\n\n:::tip Your answer must contain\n- $\\tan^{-1}x$ named as the first function\n- the split of $\\dfrac{x^2}{1+x^2}$\n- the $\\dfrac12$ on both terms of the bracket\n- $+C$\n:::\n\n**Marks are lost for:** the sign of the last $\\tan^{-1}x$ term: minus a minus is plus."
  }
 ]

@@ -835,7 +835,7 @@
   "label": "PYQ-style",
   "stem": "Find the intervals in which $f(x)=2x^3-9x^2+12x+5$ is increasing or decreasing.",
   "topic": "Increasing and decreasing functions",
-  "hint": "$f'(x)=6(x-1)(x-2)$.",
+  "hint": "Differentiate, take out the common number and factorise. Then test one value of $x$ in each interval.",
   "scheme": [
    {
     "step": "$f'(x)=6(x-1)(x-2)$ and its zeros",
@@ -850,7 +850,7 @@
     "marks": 1
    }
   ],
-  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n$f'(x)=6x^2-18x+12=6(x-1)(x-2)$\n\n$f'(x)=0$ at $x=1$ and $x=2$. These points make three intervals.\n\n- On $(-\\infty,1)$: $f'(0)=12>0$\n- On $(1,2)$: $f'(1.5)=-1.5<0$\n- On $(2,\\infty)$: $f'(3)=12>0$\n\n<mark>$f'>0$: increasing; $f'<0$: decreasing.</mark>\n\n$$\\boxed{\\begin{aligned}&\\text{increasing: }(-\\infty,1],\\ [2,\\infty)\\\\&\\text{decreasing: }[1,2]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $f'(x)$ <u>factorised</u>\n- a sign line or one test value per interval\n- both conclusions\n:::\n\n**Marks are lost for:** giving the critical points without the sign in each interval."
+  "model_answer": "*How much to write: 7 lines and a sign line · 5 minutes.*\n\n$$\\begin{aligned}f'(x)&=6x^2-18x+12\\\\&=6(x-1)(x-2)\\end{aligned}$$\n\n$f'(x)=0$ at $x=1$ and $x=2$. These points make three intervals.\n\n- On $(-\\infty,1)$: $f'(0)=12>0$\n- On $(1,2)$: $f'(1.5)=-1.5<0$\n- On $(2,\\infty)$: $f'(3)=12>0$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 104\" role=\"img\" aria-label=\"Sign line of the derivative: plus before 1, minus between 1 and 2, plus after 2\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16,44L284,44\"/><path d=\"M278,40L284,44L278,48\"/><path d=\"M110,38L110,50M190,38L190,50\"/><text x=\"110\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"190\" y=\"68\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"60\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+</text><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−</text><text x=\"236\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">+</text><path d=\"M42,94L78,78M72,77L78,78L76,84\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M132,78L168,94M166,88L168,94L162,95\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><path d=\"M218,94L254,78M248,77L254,78L252,84\" class=\"u\" stroke-width=\"2.2\"/><text x=\"16\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">sign of f ′(x)</text></svg>\n<figcaption>Sign line: f rises, falls, then rises again.</figcaption>\n</figure>\n\n<mark>$f'>0$: increasing; $f'<0$: decreasing.</mark>\n\n$$\\boxed{\\begin{aligned}&\\text{increasing: }(-\\infty,1],\\ [2,\\infty)\\\\&\\text{decreasing: }[1,2]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $f'(x)$ <u>factorised</u>\n- a sign line or one test value per interval\n- both conclusions\n:::\n\n**Marks are lost for:** giving the critical points without the sign in each interval."
  },
  {
   "id": "maths-ch-06-q26",
@@ -991,7 +991,7 @@
   "label": "PYQ-style",
   "stem": "A square sheet of tin of side 24 cm is made into an open box by cutting equal squares from the corners and folding up the sides. What should be the side of each square so that the volume is maximum? Find that volume.",
   "topic": "Optimisation",
-  "hint": "$V=x(24-2x)^2$; differentiate it as a product.",
+  "hint": "Cutting $x$ from each corner shortens the side twice. Write the volume in $x$ alone, and say which values of $x$ are possible before you differentiate.",
   "scheme": [
    {
     "step": "Figure, variable, $0<x<12$",
