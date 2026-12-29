@@ -12,64 +12,50 @@
   },
   {
     "id": "ch04-test-cross",
-    "kind": "process",
+    "kind": "figure",
     "title": "Test cross",
-    "tex": "\\text{tall (?)}\\times tt\\to\\begin{cases}\\text{all tall}\\Rightarrow TT\\\\1:1\\Rightarrow Tt\\end{cases}",
-    "back": "Cross the unknown with the homozygous recessive parent. Dihybrid test cross gives 1 : 1 : 1 : 1.",
-    "stars": 3
+    "back": "Cross the unknown with the homozygous recessive. All dominant: VV. 1 : 1: Vv.",
+    "stars": 3,
+    "svg": "ref: notes#ch04-testcross"
   },
   {
     "id": "ch04-ratios",
-    "kind": "formula",
-    "title": "Mendelian ratios",
-    "tex": "\\begin{gathered}3:1\\quad 1:2:1\\quad 9:3:3:1\\\\1:1:1:1\\end{gathered}",
-    "legend": [
-      "3:1 = monohybrid F2 phenotype",
-      "1:2:1 = F2 genotype; incomplete dominance phenotype",
-      "9:3:3:1 = dihybrid F2",
-      "1:1:1:1 = dihybrid test cross"
-    ],
-    "back": "1 : 1 is the monohybrid test cross."
+    "kind": "figure",
+    "title": "Dihybrid cross",
+    "back": "9 : 3 : 3 : 1 is two 3 : 1 ratios multiplied. Test cross of RrYy: 1 : 1 : 1 : 1.",
+    "svg": "ref: notes#ch04-dihybrid-square"
   },
   {
     "id": "ch04-incomplete-vs-co",
-    "kind": "compare",
-    "title": "Incomplete vs co-dominance",
-    "tex": "\\begin{gathered}\\text{pink snapdragon}\\quad\\\\\\quad \\text{blood group AB}\\end{gathered}",
-    "back": "Incomplete: a new blended phenotype. Co-dominance: both alleles fully expressed. Both give 1 : 2 : 1 in F2.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Incomplete dominance",
+    "back": "Pink hybrid, F2 1 : 2 : 1. Co-dominance is different: both traits show (blood group AB).",
+    "stars": 3,
+    "svg": "ref: notes#ch04-snapdragon"
   },
   {
     "id": "ch04-abo",
-    "kind": "formula",
+    "kind": "figure",
     "title": "ABO blood groups",
-    "tex": "I^A=I^B>i",
-    "legend": [
-      "Iᴬ, Iᴮ = co-dominant alleles",
-      "i = recessive (no sugar)",
-      "6 : 4 = genotypes : phenotypes"
-    ],
-    "back": "AB = I^A I^B; O = ii. Multiple alleles (three) at one gene.",
-    "stars": 3
+    "back": "Three alleles, six genotypes, four groups. Iᴬ and Iᴮ are co-dominant; i is recessive.",
+    "stars": 3,
+    "svg": "ref: notes#ch04-abo-cells"
   },
   {
     "id": "ch04-linkage",
-    "kind": "formula",
-    "title": "Morgan's linkage numbers",
-    "tex": "1.3\\%\\ \\text{(tight)}\\qquad37.2\\%\\ \\text{(loose)}",
-    "legend": [
-      "% = recombinants in Drosophila crosses"
-    ],
-    "back": "Linked genes stay together; recombination gives new types. Sturtevant mapped genes by it.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Linkage: tight and loose",
+    "back": "Gold = recombinants. y–w 1.3 % (tight), w–m 37.2 % (loose). Sturtevant mapped genes by it.",
+    "stars": 2,
+    "svg": "ref: notes#ch04-linkage"
   },
   {
     "id": "ch04-sex-determination",
-    "kind": "compare",
-    "title": "Sex determination",
-    "tex": "XO\\ \\big|\\ XY\\ \\big|\\ ZW\\ \\big|\\ \\text{haplodiploid}",
-    "back": "Grasshopper male XO; human male XY; bird female ZW (female heterogamety); honey bee drone haploid, from an unfertilised egg.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Who decides the sex?",
+    "back": "Gold = the different gamete. XO and XY: the male decides. ZW birds: the female decides.",
+    "stars": 3,
+    "svg": "ref: notes#ch04-sexsystems"
   },
   {
     "id": "ch04-pedigree-symbols",
@@ -84,26 +70,57 @@
   },
   {
     "id": "ch04-sickle-cell",
-    "kind": "process",
+    "kind": "figure",
     "title": "Sickle-cell anaemia",
-    "tex": "\\begin{gathered}\\text{GAG}\\to \\text{GUG}:\\ \\text{Glu}\\\\\\to \\text{Val (6th, }\\beta\\text{-globin)}\\end{gathered}",
-    "back": "Autosomal recessive point mutation; Hb polymerises at low O₂ and RBCs sickle. Only HbˢHbˢ is ill.",
-    "stars": 3
+    "back": "GAG → GUG: glutamic acid → valine at position 6 of β-globin. Autosomal recessive.",
+    "stars": 3,
+    "svg": "ref: notes#ch04-sickle"
   },
   {
     "id": "ch04-chromosomal-disorders",
-    "kind": "compare",
-    "title": "Down vs Klinefelter vs Turner",
-    "tex": "\\begin{gathered}\\text{trisomy 21 (47)}\\\\\\text{XXY (47)}\\\\\\text{XO (45)}\\end{gathered}",
-    "back": "Aneuploidy from failed chromatid separation. Klinefelter: sterile male with gynaecomastia. Turner: sterile female, rudimentary ovaries.",
-    "stars": 3
+    "kind": "figure",
+    "title": "A pair that did not part",
+    "back": "Aneuploidy. Trisomy 21: Down’s. XXY: Klinefelter’s, sterile male. XO: Turner’s, sterile female.",
+    "stars": 3,
+    "svg": "ref: notes#ch04-nondisj"
   },
   {
     "id": "ch04-x-linked",
-    "kind": "mnemonic",
+    "kind": "figure",
     "title": "X-linked recessive",
-    "tex": "\\textbf{H}\\text{aemophilia}\\cdot\\textbf{C}\\text{olour blindness}",
-    "back": "Commoner in males (8% of males colour blind, 0.4% of females). An affected daughter needs an affected father and a carrier mother."
+    "back": "Carrier mother: half the sons affected, half the daughters carriers. Haemophilia, colour blindness.",
+    "svg": "ref: notes#ch04-xlinked"
   },
-  {"id": "ch04-two-pedigrees", "kind": "figure", "title": "Dominant or recessive?", "svg": "ref: notes#ch04-two-pedigrees", "back": "Unaffected parents with an affected child: recessive. Every affected child has an affected parent: probably dominant.", "stars": 3}
+  {
+    "id": "ch04-two-pedigrees",
+    "kind": "figure",
+    "title": "Dominant or recessive?",
+    "svg": "ref: notes#ch04-two-pedigrees",
+    "back": "Unaffected parents with an affected child: recessive. Every affected child has an affected parent: probably dominant.",
+    "stars": 3
+  },
+  {
+    "id": "ch04-bee-card",
+    "kind": "figure",
+    "title": "Honey bee",
+    "svg": "ref: notes#ch04-bee",
+    "back": "Fertilised egg: female, 32. Unfertilised: drone, 16. He makes sperms by mitosis and has no father.",
+    "stars": 2
+  },
+  {
+    "id": "ch04-globins-card",
+    "kind": "figure",
+    "title": "Too few, or faulty?",
+    "svg": "ref: notes#ch04-globins",
+    "back": "Thalassaemia: too few chains (quantitative). Sickle-cell: faulty β chains (qualitative).",
+    "stars": 2
+  },
+  {
+    "id": "ch04-assort-card",
+    "kind": "figure",
+    "title": "Independent assortment",
+    "svg": "ref: notes#ch04-assort",
+    "back": "Two chromosome pairs line up either way, so RY, Ry, rY and ry are equally common.",
+    "stars": 2
+  }
 ]

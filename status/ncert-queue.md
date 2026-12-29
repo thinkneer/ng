@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 biology ch-04 · 2026-12-29 13:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -341,7 +340,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] biology ch-01 · 29 Dec 2026
 - [x] biology ch-02 · 29 Dec 2026
 - [x] biology ch-03 · 29 Dec 2026
-- [ ] biology ch-04
+- [x] biology ch-04 · 29 Dec 2026
 - [ ] biology ch-05
 - [ ] biology ch-06
 - [ ] biology ch-09
@@ -565,3 +564,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 10:37 UTC · Class 12 · biology ch-01 Sexual Reproduction in Flowering Plants (detailed pass) · 8 → 25 sections on one question (whose cells are these, the mother tree's or the child's?), one mango carried to the end, 12 new drawings, first Sheets page of the chapter (meioses for N seeds, what selfing does, one cob two colours, the vanilla flower), 29 → 44 questions, deck stays 15 (5 formula cards became pictures), 2 new videos (Khan Academy India, Smithsonian Channel), 9 new dictionary entries, 3 timeline events, recipe 24 sections linked; X: not searched · next: biology ch-02
 - 2026-12-29 11:45 UTC · Class 12 · biology ch-02 Human Reproduction (detailed pass) · 9 → 26 sections on one question (who is waiting, and what signal ends the wait?), one egg followed from the grandmother to birth, 15 new or redrawn figures, a living graph of cycle length, first Sheets page of the chapter (2⁴⁶ children, how big is an egg, the mealworm's 20 and 19, the mouse that knew), 24 → 44 questions, deck stays 15 (7 formula cards became pictures), 2 new videos (Nucleus Medical Media, Khan Academy India), 9 new dictionary entries, 2 timeline events, recipe 23 sections linked; X: not searched · next: biology ch-03
 - 2026-12-29 12:33 UTC · Class 12 · biology ch-03 Reproductive Health (detailed pass) · 6 → 21 sections on one question (where on the road does it act?), one road of the gametes drawn first and closed or bypassed on the last page, 12 new figures, 2 living graphs, first Sheets page of the chapter (doubling time, a 7 % failure over ten years, stop at the first boy, one embryo or two), 18 → 43 questions, deck 11 → 15 (5 formula cards became pictures), 1 new video (TED-Ed on IVF), 7 new dictionary entries, 4 timeline events, recipe 19 sections linked; X: not searched · next: biology ch-04
+- 2026-12-29 13:38 UTC · Class 12 · biology ch-04 Principles of Inheritance and Variation (detailed pass) · 9 → 28 sections on one question (two carried, one given: which one?), one imagined family set as a puzzle on the first page and solved on the last, about 24 new figures, a living graph (how many seedlings prove a parent pure), first Sheets page of the chapter (9 : 3 : 3 : 1 without boxes, the drone's family tree, eight per cent but not 0.64, ten seedlings each), 27 → 46 questions, deck 12 → 15 (formula cards became pictures), 2 new videos (Khan Academy India, TED-Ed), 9 new dictionary entries, 4 timeline events, recipe 27 sections linked; X: not searched · next: biology ch-05

@@ -18,6 +18,8 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Phenotype of an organism:** its observable traits.
 - **True-breeding line:** shows stable trait inheritance over several generations of selfing.
 - **Test cross:** cross of an organism with the homozygous recessive parent.
+- **Homozygous organism:** two identical alleles; makes one kind of gamete.
+- **Heterozygous organism:** two different alleles; makes two kinds of gametes.
 - **Law of dominance:** in a dissimilar pair, one factor (dominant) masks the other (recessive).
 - **Law of segregation:** alleles separate in gamete formation; each gamete gets one.
 - **Law of independent assortment:** segregation of one pair is independent of the other pair.
@@ -29,6 +31,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Linkage of genes:** physical association of genes on one chromosome (Morgan).
 - **Recombination of genes:** generation of non-parental gene combinations.
 - **Genetic map:** genes mapped by recombination frequency (Sturtevant).
+- **Effect of linkage on F2:** parental types far more than expected, recombinants fewer.
 - **Polygenic inheritance:** one trait controlled by three or more genes (skin colour).
 - **Pleiotropic gene:** one gene affects several phenotypes (phenylketonuria).
 - **X body:** structure seen by Henking (1891); the X chromosome.
@@ -41,6 +44,9 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Pedigree analysis:** tracing a trait through a family tree with standard symbols.
 - **Aneuploidy in chromosomes:** gain or loss of chromosomes from failed chromatid separation.
 - **Polyploidy in chromosomes:** extra whole sets of chromosomes from failed cytokinesis.
+- **Mendelian disorder:** caused by mutation in a single gene; traced by pedigree.
+- **Haemophilia defect:** one protein of the blood-clotting cascade is affected.
+- **Colour blindness defect:** red or green cones of the eye.
 - **Sickle-cell mutation:** GAG → GUG; glutamic acid → valine at position 6 of β-globin.
 - **α-thalassaemia genes:** HBA1, HBA2 on chromosome 16.
 - **β-thalassaemia gene:** HBB on chromosome 11.
@@ -57,6 +63,14 @@ Phenotype 3 : 1 · genotype 1 : 2 : 1 · monohybrid test cross 1 : 1.
 
 :::formula Dihybrid F2 ratios
 Phenotype 9 : 3 : 3 : 1 · dihybrid test cross 1 : 1 : 1 : 1 · gametes from AaBb = 4 kinds.
+:::
+
+:::formula Kinds of gametes
+$2^n$, where $n$ = number of heterozygous gene pairs. AaBBCc gives 4.
+:::
+
+:::formula Recombination frequency
+Recombinants ÷ total offspring × 100. 1 % = one map unit.
 :::
 
 :::formula Incomplete dominance F2
@@ -85,6 +99,7 @@ Definition + example of each (snapdragon pink; AB blood group) [1 + 1]
 
 - Mendel's experiment years: 1856–1863.
 - Contrasting trait pairs studied: seven.
+- True-breeding pea varieties used: 14.
 - Mendel's work rediscovered in: 1900 (de Vries, Correns, von Tschermak).
 - *Drosophila* life cycle: about two weeks.
 - Recombination, white eye–yellow body: 1.3%.
@@ -94,6 +109,8 @@ Definition + example of each (snapdragon pink; AB blood group) [1 + 1]
 - Who decides sex in birds: the female (Z or W egg).
 - Honey bee male makes sperms by: mitosis.
 - Honey bee male has no: father or sons.
+- Tall F2 plants that breed true: one in three.
+- F2 genotypes in a dihybrid cross: nine kinds.
 - Colour blindness frequency: about 8% males, 0.4% females.
 - Haemophilia carrier ancestor in history: Queen Victoria.
 - Sickle-cell inheritance: autosomal recessive.
@@ -124,4 +141,12 @@ In birds the female is heterogametic (ZW) and decides sex; in humans the male do
 
 :::tip Turner vs Klinefelter
 Turner = XO female (45); Klinefelter = XXY male (47).
+:::
+
+:::tip One third, not one quarter
+Of the **tall** F2 plants, ⅓ are TT and ⅔ are Tt. One quarter is the share of **all** F2 plants.
+:::
+
+:::tip Healthy brother of an affected child
+Both parents are carriers and he is not ill, so his chance of being a carrier is ⅔, not ½.
 :::

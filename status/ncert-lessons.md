@@ -301,6 +301,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Biology ch-04:** a chapter of crosses is one sentence repeated, "two carried, one given: which one?". Open with a family that looks impossible (O child of A and B, a colour-blind son of parents who see well) and solve it on the last page with that sentence.
+  - Teach multiplying chances right after the 16 boxes. Students then do any cross without a grid, and the sheet proves 9 : 3 : 3 : 1 in eight lines.
+  - "One recessive offspring proves it, many dominant ones only suggest it" is the most missed step of the test cross; a curve of the chance of being fooled makes it stick.
+  - In pedigrees teach which clue *proves* (unaffected parents with an affected child) and which only *suggests* (mostly males).
+  - Ratios and percentages break at line ends on a phone ("9 :" / "3 : 3 : 1"): put no-break spaces inside them. Text before `$2n=32$` in brackets breaks too; write it as plain text.
+  - Blocks near the ceiling of 3 600 words: write short from the start. Trimming 700 words took longer than any figure.
 - **29 Dec, Class 12 Biology ch-03:** a chapter of lists (methods, techniques) becomes one map: draw the road once, then every contraceptive is a gate on it and every ART a way round a block. The student places a method instead of memorising it.
   - Reuse one base drawing for the opening, the closing and the ART figure: only the gold changes, so the difference is the lesson.
   - 100 dots a method beat a table of percentages; add the slider for ten years, because a small yearly risk is what people misjudge.

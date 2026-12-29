@@ -14,6 +14,14 @@ F2 phenotype 9 : 3 : 3 : 1. Test cross AaBb × aabb → 1 : 1 : 1 : 1.
 Number of gamete types = 2ⁿ, where n = number of heterozygous gene pairs (AaBb → 4).
 :::
 
+:::formula Genotypes in F2
+Kinds of genotypes = 3ⁿ and, with full dominance, kinds of phenotypes = 2ⁿ, for n heterozygous pairs selfed.
+:::
+
+:::formula Recombination frequency
+RF = recombinants ÷ total offspring × 100 %. 1 % is one unit of map distance.
+:::
+
 :::formula Incomplete dominance
 F2 = 1 red : 2 pink : 1 white (phenotype ratio = genotype ratio).
 :::
