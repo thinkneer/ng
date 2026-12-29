@@ -39,7 +39,7 @@ export async function guideCards(sub) {
   const made = madeCards(), sets = [...deck.sets.filter((s) => s.id !== 'extra'), ...(made.length ? [{ id: 'own', hi: 'मेरे', en: 'My own', colour: '#F08FA8', cards: made }] : [])];
   return {
     title: guideName(), tab: 'home', back: '#/guide', fullscreen: true,
-    html: html`<div class="pk pk--${raw(page)}"><header class="pk__top"><button class="pk__x" type="button" aria-label="Close. Hold to leave">${raw(icon('x', { size: 24 }))}</button><h1>${def[1]}</h1><button class="pk__lang" type="button" aria-label="Hindi or English"></button><button class="pk__x" type="button" data-tip aria-label="For the grown-up">${raw(icon('info', { size: 24 }))}</button></header><main class="pk__main" data-main></main></div>`,
+    html: html`<div class="pk pk--${raw(page)}"><header class="pk__top"><button class="pk__x" type="button" data-x aria-label="Close">${raw(icon('x', { size: 24 }))}</button><h1>${def[1]}</h1><button class="pk__lang" type="button" aria-label="Hindi or English"></button><button class="pk__x" type="button" data-tip aria-label="For the grown-up">${raw(icon('info', { size: 24 }))}</button><div class="pk__out" role="group" aria-label="Close the cards?" hidden><b>Close?</b><button class="pk__soft" type="button" data-stay>Stay</button><button class="pk__go" type="button" data-leave>Yes, close</button></div></header><main class="pk__main" data-main></main></div>`,
     mount(el) {
       const box = el.querySelector('[data-main]'), L = el.querySelector('.pk__lang');
       let again = () => {}, live = null, alive = true, step = 0; // step: whatever was under way before the last page() is over
@@ -48,13 +48,12 @@ export async function guideCards(sub) {
       const showLang = () => { L.innerHTML = `<b aria-hidden="true">${lang() === 'hi' ? 'हि' : 'En'}</b>`; };
       showLang();
       L.onclick = () => { setLang(lang() === 'hi' ? 'en' : 'hi'); showLang(); haptic('light'); again(); };
-      // leaving takes a held finger, so nobody leaves by chance
-      const x = el.querySelector('.pk__x'), leave = () => { const to = store.get('guide.back', '') || '#/guide'; store.set('guide.back', undefined); location.hash = to; };
-      let hold = 0;
-      x.onpointerdown = () => { x.classList.add('is-held'); hold = setTimeout(leave, 700); };
-      x.onpointerup = x.onpointerleave = x.onpointercancel = () => { clearTimeout(hold); x.classList.remove('is-held'); };
-      x.onclick = (e) => { if (e.detail === 0) leave(); else toast('Hold it a moment to leave'); };
-      x.oncontextmenu = (e) => e.preventDefault();
+      // two taps, at the two ends of the top bar: plain to a grown-up the first time, and a busy finger on the cross alone does not leave
+      const out = el.querySelector('.pk__out'); let stay = 0;
+      const ask = (open) => { clearTimeout(stay); out.hidden = !open; if (open) stay = setTimeout(() => ask(false), 8000); };
+      el.querySelector('[data-x]').onclick = () => ask(true);
+      el.querySelector('[data-stay]').onclick = () => ask(false);
+      el.querySelector('[data-leave]').onclick = () => { clearTimeout(stay); const to = store.get('guide.back', '') || '#/guide'; store.set('guide.back', undefined); location.hash = to; };
       el.querySelector('[data-tip]').onclick = async () => {
         const { renderMarkdown } = await import('../markdown.js'), d = document.createElement('div');
         d.append(await renderMarkdown(deck.tip(page) || 'Sit beside each other and touch it together.', { eager: true }));
