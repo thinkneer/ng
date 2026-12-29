@@ -47,6 +47,8 @@ export async function guideCards(sub) {
       const page_ = (inner, cls = '') => { step++; since = performance.now(); live?.stop?.(); live = null; hush(); box.className = `pk__main ${cls}`; box.innerHTML = inner; box.scrollTop = 0; return step; };
       const on = (n) => alive && n === step && el.isConnected;
       const early = (ms) => performance.now() - since < ms; // a second quick tap was meant for the page before
+      // in the day and in first-then a second quick tap would skip a card, take it back or choose one nobody meant
+      if (page === 'day' || page === 'then') box.addEventListener('click', (e) => { if (early(500)) e.stopPropagation(); }, true);
       const showLang = () => { L.innerHTML = `<b aria-hidden="true">${lang() === 'hi' ? 'हि' : 'En'}</b>`; };
       showLang();
       L.onclick = () => { setLang(lang() === 'hi' ? 'en' : 'hi'); showLang(); haptic('light'); again(); };
