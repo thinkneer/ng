@@ -1,105 +1,130 @@
 [
-  {
-    "id": "ch06-miller",
-    "kind": "figure",
-    "title": "Miller's experiment",
-    "svg": "ref: notes#ch06-miller",
-    "back": "1953: CH₄, H₂, NH₃ + water vapour at 800 °C with electric discharge → amino acids. Supports Oparin–Haldane chemical evolution.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch06-homologous-vs-analogous",
-    "kind": "compare",
-    "title": "Homologous vs analogous",
-    "tex": "\\begin{gathered}\\text{same origin, different use}\\\\\\text{different origin, same use}\\end{gathered}",
-    "back": "Homologous (divergent): vertebrate forelimbs. Analogous (convergent): bird and butterfly wings.",
-    "stars": 3
-  },
-  {
-    "id": "ch06-peppered-moth",
-    "kind": "process",
-    "title": "Industrial melanism",
-    "tex": "\\begin{gathered}\\text{white moths (1850)}\\\\\\xrightarrow{\\text{soot}} \\text{dark moths (1920)}\\end{gathered}",
-    "back": "Birds ate the moths that stood out. Natural selection in action, like antibiotic and herbicide resistance.",
-    "stars": 2
-  },
-  {
-    "id": "ch06-adaptive-radiation",
-    "kind": "compare",
-    "title": "Adaptive radiation",
-    "tex": "\\text{one ancestor}\\to\\text{many forms}",
-    "back": "Darwin's finches (Galapagos), Australian marsupials. Placental–marsupial look-alikes (wolf / Tasmanian wolf) show convergent evolution.",
-    "stars": 3
-  },
-  {
-    "id": "ch06-hardy-weinberg",
-    "kind": "formula",
-    "title": "Hardy–Weinberg equation",
-    "tex": "p^2+2pq+q^2=1",
-    "legend": [
-      "p, q = allele frequencies (p + q = 1)",
-      "2pq = carrier (heterozygote) frequency"
-    ],
-    "back": "Frequencies stay constant unless gene flow, drift, mutation, recombination or selection act.",
-    "stars": 3
-  },
-  {
-    "id": "ch06-selection",
-    "kind": "figure",
-    "title": "Types of natural selection",
-    "svg": "ref: notes#ch06-selection",
-    "back": "Stabilising favours the mean; directional favours one extreme; disruptive favours both extremes (two peaks).",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch06-darwin-devries",
-    "kind": "compare",
-    "title": "Darwin vs de Vries",
-    "tex": "\\begin{gathered}\\text{Darwin: small,}\\\\\\text{directional variation}\\\\\\text{de Vries: large,}\\\\\\text{random mutation}\\end{gathered}",
-    "back": "Darwin: natural selection, fitness = reproductive fitness. de Vries worked on Oenothera lamarckiana.",
-    "stars": 2
-  },
-  {
-    "id": "ch06-founder-effect",
-    "kind": "formula",
-    "title": "Founder effect",
-    "tex": "\\begin{gathered}\\text{small founding group}\\\\\\Rightarrow \\text{different allele frequencies}\\end{gathered}",
-    "legend": [
-      "drift = chance change in small populations"
-    ],
-    "back": "A form of genetic drift: the new population may become a different species.",
-    "stars": 2
-  },
-  {
-    "id": "ch06-human-ancestors",
-    "kind": "compare",
-    "title": "Brain capacity",
-    "tex": "650\\text{–}800\\ \\big|\\ 900\\ \\big|\\ 1400\\ \\text{cc}",
-    "back": "Homo habilis | Homo erectus | Neanderthal. Dryopithecus and Ramapithecus about 15 million years ago.",
-    "stars": 3
-  },
-  {
-    "id": "ch06-hw-factors",
-    "kind": "mnemonic",
-    "title": "Hardy–Weinberg disturbers",
-    "tex": "\\textbf{G}\\text{ood }\\textbf{G}\\text{enes }\\textbf{M}\\text{ake }\\textbf{R}\\text{eal }\\textbf{N}\\text{ews}",
-    "back": "Gene flow, genetic drift, mutation, recombination, natural selection."
-  },
-  {
-    "id": "ch06-forelimbs",
-    "kind": "figure",
-    "title": "Same bones, new jobs",
-    "svg": "ref: notes#ch06-forelimbs",
-    "back": "Humerus, radius, ulna, carpals, metacarpals, phalanges in all four: homologous organs, divergent evolution.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  }
+ {
+  "id": "ch06-miller",
+  "kind": "figure",
+  "title": "Miller's experiment",
+  "svg": "ref: notes#ch06-miller",
+  "back": "1953: CH₄, H₂, NH₃ + water vapour at 800 °C with electric discharge → amino acids. Supports Oparin–Haldane chemical evolution.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch06-homologous-vs-analogous",
+  "kind": "figure",
+  "title": "Analogous: same job, two plans",
+  "back": "Bird: bones inside. Butterfly: none. Different structure, same function: convergent evolution.",
+  "stars": 3,
+  "svg": "ref: notes#ch06-wings"
+ },
+ {
+  "id": "ch06-peppered-moth",
+  "kind": "figure",
+  "title": "Which moth does the bird see?",
+  "back": "1850s: white common. 1920: dark common. Birds ate the ones that showed. No moth changed colour.",
+  "stars": 2,
+  "svg": "ref: notes#ch06-moths"
+ },
+ {
+  "id": "ch06-adaptive-radiation",
+  "kind": "figure",
+  "title": "Adaptive radiation",
+  "back": "One seed-eating ancestor, many habitats, many species: Darwin’s finches, Galapagos.",
+  "stars": 3,
+  "svg": "ref: notes#ch06-finches"
+ },
+ {
+  "id": "ch06-hardy-weinberg",
+  "kind": "figure",
+  "title": "Hardy–Weinberg as a square",
+  "back": "p² + 2pq + q² = 1. Two boxes are Aa, so 2pq. The shares stay constant unless disturbed.",
+  "stars": 3,
+  "svg": "ref: notes#ch06-square"
+ },
+ {
+  "id": "ch06-selection",
+  "kind": "figure",
+  "title": "Types of natural selection",
+  "svg": "ref: notes#ch06-selection",
+  "back": "Stabilising favours the mean; directional favours one extreme; disruptive favours both extremes (two peaks).",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch06-darwin-devries",
+  "kind": "figure",
+  "title": "Lamarck and Darwin",
+  "back": "Lamarck: stretched necks are inherited (rejected). Darwin: necks already vary; the longer leave more young.",
+  "stars": 2,
+  "svg": "ref: notes#ch06-giraffe"
+ },
+ {
+  "id": "ch06-founder-effect",
+  "kind": "figure",
+  "title": "Founder effect",
+  "back": "A few individuals start a new population. Its allele frequencies differ by chance: genetic drift.",
+  "stars": 2,
+  "svg": "ref: notes#ch06-founders"
+ },
+ {
+  "id": "ch06-human-ancestors",
+  "kind": "figure",
+  "title": "Brain capacity",
+  "back": "habilis 650–800 cc, erectus 900 cc, Neanderthal 1400 cc.",
+  "stars": 3,
+  "svg": "ref: notes#ch06-brain"
+ },
+ {
+  "id": "ch06-hw-factors",
+  "kind": "mnemonic",
+  "title": "Hardy–Weinberg disturbers",
+  "tex": "\\textbf{G}\\text{ood }\\textbf{G}\\text{enes }\\textbf{M}\\text{ake }\\textbf{R}\\text{eal }\\textbf{N}\\text{ews}",
+  "back": "Gene flow, genetic drift, mutation, recombination, natural selection."
+ },
+ {
+  "id": "ch06-forelimbs",
+  "kind": "figure",
+  "title": "Same bones, new jobs",
+  "svg": "ref: notes#ch06-forelimbs",
+  "back": "Humerus, radius, ulna, carpals, metacarpals, phalanges in all four: homologous organs, divergent evolution.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch06-card-resistance",
+  "kind": "figure",
+  "title": "A drug selects",
+  "svg": "ref: notes#ch06-resistance",
+  "back": "Resistant cells were there before the drug. It kills the rest; they multiply.",
+  "stars": 3
+ },
+ {
+  "id": "ch06-card-pairs",
+  "kind": "figure",
+  "title": "Two radiations, look-alikes",
+  "svg": "ref: notes#ch06-pairs",
+  "back": "Placental and marsupial mammals: convergent evolution, e.g. wolf and Tasmanian wolf.",
+  "stars": 3
+ },
+ {
+  "id": "ch06-card-vertebrates",
+  "kind": "figure",
+  "title": "The backbone family",
+  "svg": "ref: notes#ch06-vertebrates",
+  "back": "Jawless fish and lobefins 350 mya, amphibians, reptiles, then birds and mammals. Dinosaurs end 65 mya.",
+  "stars": 2
+ },
+ {
+  "id": "ch06-card-arm",
+  "kind": "figure",
+  "title": "Earth’s story on an arm",
+  "svg": "ref: notes#ch06-arm",
+  "back": "4500 million years = 72 cm. Dinosaurs end 1 cm from the tip; humans begin 0.3 mm from it.",
+  "stars": 1
+ }
 ]
