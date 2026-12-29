@@ -154,6 +154,8 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 
 ## Claimed
 
+- class 12 maths ch-07 · 2026-12-29 03:25 UTC
+
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
