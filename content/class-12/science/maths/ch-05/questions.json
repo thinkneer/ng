@@ -426,7 +426,7 @@
   "stars": 3,
   "label": "PYQ (2025)",
   "stem": "If $\\sqrt{1-x^2}+\\sqrt{1-y^2}=a(x-y)$, prove that $\\dfrac{dy}{dx}=\\sqrt{\\dfrac{1-y^2}{1-x^2}}$.",
-  "model_answer": "*How much to write: about 15 lines · 9 minutes.*\n\nPut $x=\\sin A$ and $y=\\sin B$. Then $\\cos A+\\cos B=a(\\sin A-\\sin B)$.\n\n$2\\cos\\dfrac{A+B}{2}\\cos\\dfrac{A-B}{2}=2a\\cos\\dfrac{A+B}{2}\\sin\\dfrac{A-B}{2}$\n\n<mark>$\\cot\\dfrac{A-B}{2}=a\\Rightarrow A-B=2\\cot^{-1}a$</mark>\n\nSo $\\sin^{-1}x-\\sin^{-1}y=2\\cot^{-1}a$, a constant. Differentiate with respect to $x$: $\\dfrac{1}{\\sqrt{1-x^2}}-\\dfrac{1}{\\sqrt{1-y^2}}\\dfrac{dy}{dx}=0$\n\n$\\dfrac{dy}{dx}=\\dfrac{\\sqrt{1-y^2}}{\\sqrt{1-x^2}}=\\sqrt{\\dfrac{1-y^2}{1-x^2}}$. **Hence proved.**\n\n:::tip Your answer must contain\n- the substitution\n- both sum-to-product formulas\n- the word 'constant'\n- 'Hence proved'\n:::\n\n**Marks are lost for:** differentiating the square roots directly: possible, but long and error-prone.",
+  "model_answer": "*How much to write: about 15 lines · 9 minutes.*\n\n**Substitute** $x=\\sin A$ and $y=\\sin B$. Then\n\n$$\\cos A+\\cos B=a(\\sin A-\\sin B)$$\n\n**Sum-to-product formulas** on both sides:\n\n$$\\begin{aligned}&2\\cos\\dfrac{A+B}{2}\\cos\\dfrac{A-B}{2}\\\\[4pt]&\\quad=2a\\cos\\dfrac{A+B}{2}\\sin\\dfrac{A-B}{2}\\end{aligned}$$\n\nDivide by $2\\cos\\dfrac{A+B}{2}\\sin\\dfrac{A-B}{2}$:\n\n$$\\cot\\dfrac{A-B}{2}=a$$\n\n<mark>So $A-B=2\\cot^{-1}a$</mark>, that is,\n\n$$\\sin^{-1}x-\\sin^{-1}y=2\\cot^{-1}a$$\n\n**Differentiate with respect to $x$.** The right side is a <u>constant</u>:\n\n$$\\dfrac{1}{\\sqrt{1-x^2}}-\\dfrac{1}{\\sqrt{1-y^2}}\\,\\dfrac{dy}{dx}=0$$\n\n$$\\boxed{\\dfrac{dy}{dx}=\\sqrt{\\dfrac{1-y^2}{1-x^2}}}$$\n\n**Hence proved.**\n\n:::tip Your answer must contain\n- the substitution\n- both sum-to-product formulas\n- the word 'constant'\n- 'Hence proved'\n:::\n\n**Marks are lost for:** differentiating the square roots directly: possible, but long and error-prone.",
   "scheme": [
    {
     "step": "Substitution $x=\\sin A$, $y=\\sin B$",
@@ -1183,5 +1183,173 @@
    }
   ],
   "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 176\" role=\"img\" aria-label=\"Bill against units: slope 3 up to 100 units, slope 5 after that, joined at 300 rupees\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M36,150L322,150\" stroke-opacity=\"0.6\"/><path d=\"M44,158L44,10\" stroke-opacity=\"0.6\"/><path d=\"M44,150L169,103.5L294,26\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"169\" cy=\"103.5\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M169,103.5L169,150\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M169,103.5L44,103.5\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><text x=\"169\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">100</text><text x=\"38\" y=\"107.5\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">300</text><text x=\"104\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope 3</text><text x=\"256\" y=\"92\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">slope 5</text><text x=\"320\" y=\"166\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">units</text></svg>\n<figcaption>The bill: joined at 100, with a corner.</figcaption>\n</figure>\n\n**(i)** LHL $=B(100)=300$ and RHL $=500-k$. <u>Continuous</u>, so\n\n$$\\boxed{k=200}$$\n\n**(ii)** $B(160)=5(160)-200=600$\n\n**The bill is ₹600.**\n\n**(iii)** LHD $=3$ and RHD $=5$.\n\n<mark>LHD ≠ RHD, so $B$ is not differentiable at 100.</mark>\n\nThe derivative is the price of the next unit: ₹3 just before 100, ₹5 just after it. The corner is where the price changes.\n\n**OR (iii)** With the fixed charge, RHL $=300+50=350$, but LHL $=B(100)=300$. The new bill is **not continuous** at 100. It jumps by ₹50.\n\n:::tip Your answer must contain\n- all three numbers for continuity\n- both one-sided derivatives\n- the meaning in words\n:::\n\n**Marks are lost for:** saying \"not continuous\" because there is a corner. A corner is joined."
+ },
+ {
+  "id": "maths-ch-05-q35",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find $k$ so that $f(x)=\\begin{cases}\\dfrac{1-\\cos6x}{x^2},&x\\ne0\\\\ k,&x=0\\end{cases}$ is continuous at $x=0$.",
+  "topic": "Continuity",
+  "hint": "Turn $1-\\cos6x$ into a square with $1-\\cos2\\theta=2\\sin^2\\theta$.",
+  "scheme": [
+   {
+    "step": "$1-\\cos6x=2\\sin^23x$",
+    "marks": 0.5
+   },
+   {
+    "step": "Limit $=18\\left(\\dfrac{\\sin3x}{3x}\\right)^2\\to18$",
+    "marks": 1
+   },
+   {
+    "step": "Limit $=f(0)$, so $k=18$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n**Given:** $f$ is continuous at 0, and $f(0)=k$.<br>\n**To find:** $k$\n\n**Formula:** $1-\\cos2\\theta=2\\sin^2\\theta$, with $\\theta=3x$\n\n**Solution**\n\n$$\\begin{aligned}\\lim_{x\\to0}\\dfrac{1-\\cos6x}{x^2}&=\\lim_{x\\to0}\\dfrac{2\\sin^23x}{x^2}\\\\[4pt]&=\\lim_{x\\to0}2\\cdot9\\left(\\dfrac{\\sin3x}{3x}\\right)^2\\\\[4pt]&=18(1)^2=18\\end{aligned}$$\n\n<mark>For continuity, $\\displaystyle\\lim_{x\\to0}f(x)=f(0)$</mark>, so\n\n$$\\boxed{k=18}$$\n\n:::tip Your answer must contain\n- $1-\\cos6x=2\\sin^23x$\n- $3x$ under the sine, and the 9 this brings out\n- the line limit $=f(0)$\n:::\n\n**Marks are lost for:** writing $\\dfrac{\\sin3x}{x}\\to1$. That limit is 3."
+ },
+ {
+  "id": "maths-ch-05-q36",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Show that $f(x)=|x-5|$ is continuous at $x=5$ but not differentiable there.",
+  "topic": "Differentiability",
+  "hint": "Continuity compares three numbers. Differentiability compares two slopes.",
+  "scheme": [
+   {
+    "step": "LHL $=$ RHL $=f(5)=0$, so continuous",
+    "marks": 1
+   },
+   {
+    "step": "LHD $=-1$ and RHD $=1$",
+    "marks": 0.5
+   },
+   {
+    "step": "LHD $\\ne$ RHD, so not differentiable",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines and a small graph · 3 minutes.*\n\n$$f(x)=\\begin{cases}5-x,&x<5\\\\ x-5,&x\\ge5\\end{cases}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 140\" role=\"img\" aria-label=\"Graph of mod of x minus 5, a V with its corner at x = 5\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10,112L290,112\" stroke-opacity=\"0.6\"/><path d=\"M60,26L150,112L240,26\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"150\" cy=\"112\" r=\"4.5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"150\" y=\"130\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"286\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"80\" y=\"82\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">slope −1</text><text x=\"222\" y=\"82\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">slope +1</text></svg>\n<figcaption>y = |x − 5|: joined at 5, but with a corner</figcaption>\n</figure>\n\n**Continuity at 5**\n\nLHL $=\\displaystyle\\lim_{x\\to5^-}(5-x)=0$<br>\nRHL $=\\displaystyle\\lim_{x\\to5^+}(x-5)=0$<br>\n$f(5)=0$\n\n<u>LHL = RHL = $f(5)$</u>, so $f$ is **continuous** at 5.\n\n**Differentiability at 5:** here $f(5+h)-f(5)=|h|$.\n\nLHD $=\\displaystyle\\lim_{h\\to0^-}\\dfrac{-h}{h}=-1$\n\nRHD $=\\displaystyle\\lim_{h\\to0^+}\\dfrac{h}{h}=1$\n\n<mark>LHD ≠ RHD</mark>, so $f$ is **not differentiable** at 5.\n\n:::tip Your answer must contain\n- LHL, RHL and $f(5)$, all three\n- LHD and RHD as limits\n- both conclusions in words\n:::\n\n**Marks are lost for:** calling the graph's corner a proof. The two one-sided derivatives are the proof."
+ },
+ {
+  "id": "maths-ch-05-q37",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $y=(\\tan^{-1}x)^2$, show that $(1+x^2)^2\\dfrac{d^2y}{dx^2}+2x(1+x^2)\\dfrac{dy}{dx}=2$.",
+  "topic": "Second-order derivatives",
+  "hint": "Clear the fraction in $\\dfrac{dy}{dx}$ before you differentiate a second time.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dy}{dx}=\\dfrac{2\\tan^{-1}x}{1+x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$(1+x^2)y_1=2\\tan^{-1}x$, differentiated: $(1+x^2)y_2+2xy_1=\\dfrac{2}{1+x^2}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Multiply by $(1+x^2)$: proved",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nWrite $y_1$ for $\\dfrac{dy}{dx}$ and $y_2$ for $\\dfrac{d^2y}{dx^2}$.\n\n**First derivative** (chain rule)\n\n$$y_1=2\\tan^{-1}x\\cdot\\dfrac{1}{1+x^2}$$\n\n**Clear the fraction**\n\n<mark>$(1+x^2)\\,y_1=2\\tan^{-1}x$</mark>\n\n**Differentiate again**, with the <u>product rule</u> on the left:\n\n$$(1+x^2)\\,y_2+2x\\,y_1=\\dfrac{2}{1+x^2}$$\n\n**Multiply both sides by $(1+x^2)$**\n\n$$\\boxed{(1+x^2)^2y_2+2x(1+x^2)y_1=2}$$\n\n**Hence proved.**\n\n:::tip Your answer must contain\n- $y_1$ from the chain rule\n- the cross-multiplied line\n- the product rule on the left\n- 'Hence proved'\n:::\n\n**Marks are lost for:** using the quotient rule on $y_1$ and stopping half-way. It works, but it is twice as long."
+ },
+ {
+  "id": "maths-ch-05-q38",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $y=x^x+(\\sin x)^{\\cos x}$, $0<x<\\dfrac\\pi2$, find $\\dfrac{dy}{dx}$.",
+  "topic": "Logarithmic differentiation",
+  "hint": "Name the two terms $u$ and $v$. Take the log of each one separately.",
+  "scheme": [
+   {
+    "step": "$y=u+v$, so $\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{du}{dx}=x^x(1+\\log x)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac1v\\dfrac{dv}{dx}=\\cos x\\cot x-\\sin x\\log\\sin x$",
+    "marks": 1
+   },
+   {
+    "step": "Sum of the two",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 5 minutes.*\n\nLet $u=x^x$ and $v=(\\sin x)^{\\cos x}$. Then <u>$\\dfrac{dy}{dx}=\\dfrac{du}{dx}+\\dfrac{dv}{dx}$</u>.\n\n**For $u$:** $\\log u=x\\log x$\n\n$$\\dfrac1u\\dfrac{du}{dx}=\\log x+x\\cdot\\dfrac1x$$\n\n$$\\dfrac{du}{dx}=x^x(1+\\log x)$$\n\n**For $v$:** <mark>$\\log v=\\cos x\\log\\sin x$</mark>\n\n$$\\begin{aligned}\\dfrac1v\\dfrac{dv}{dx}&=\\cos x\\cdot\\dfrac{\\cos x}{\\sin x}-\\sin x\\log\\sin x\\\\[4pt]&=\\cos x\\cot x-\\sin x\\log\\sin x\\end{aligned}$$\n\n**Add:**\n\n$$\\boxed{\\begin{aligned}\\dfrac{dy}{dx}&=x^x(1+\\log x)\\\\&\\quad+(\\sin x)^{\\cos x}\\big[\\cos x\\cot x\\\\&\\qquad-\\sin x\\log\\sin x\\big]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- the two terms kept apart\n- the log of each term\n- the product rule in each\n- $u$ and $v$ put back in terms of $x$\n:::\n\n**Marks are lost for:** writing $\\log y=\\log u+\\log v$. The log of a sum does not split."
+ },
+ {
+  "id": "maths-ch-05-q39",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $x^y+y^x=a^b$, where $x,y>0$ and $a$, $b$ are constants ($a>0$), find $\\dfrac{dy}{dx}$.",
+  "topic": "Logarithmic differentiation",
+  "hint": "The right side is only a number. On the left, take the log of each term separately.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{du}{dx}+\\dfrac{dv}{dx}=0$, since $a^b$ is constant",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{du}{dx}=x^y\\left[\\dfrac yx+\\log x\\dfrac{dy}{dx}\\right]$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{dv}{dx}=y^x\\left[\\log y+\\dfrac xy\\dfrac{dy}{dx}\\right]$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{dy}{dx}$ collected",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 11 lines · 5 minutes.*\n\nLet $u=x^y$ and $v=y^x$, so $u+v=a^b$. <u>$a^b$ is a constant</u>, so\n\n<mark>$\\dfrac{du}{dx}+\\dfrac{dv}{dx}=0$</mark>\n\n**For $u$:** $\\log u=y\\log x$\n\n$$\\dfrac{du}{dx}=x^y\\left[\\dfrac yx+\\log x\\,\\dfrac{dy}{dx}\\right]$$\n\n**For $v$:** $\\log v=x\\log y$\n\n$$\\dfrac{dv}{dx}=y^x\\left[\\log y+\\dfrac xy\\,\\dfrac{dy}{dx}\\right]$$\n\n**Add and equate to 0**, using $x^y\\cdot\\dfrac yx=y\\,x^{y-1}$ and $y^x\\cdot\\dfrac xy=x\\,y^{x-1}$:\n\n$$\\begin{aligned}&\\left(x^y\\log x+x\\,y^{x-1}\\right)\\dfrac{dy}{dx}\\\\&\\quad=-\\left(y\\,x^{y-1}+y^x\\log y\\right)\\end{aligned}$$\n\n$$\\boxed{\\dfrac{dy}{dx}=-\\dfrac{y\\,x^{y-1}+y^x\\log y}{x^y\\log x+x\\,y^{x-1}}}$$\n\n:::tip Your answer must contain\n- derivative of $a^b$ is 0\n- two separate logs\n- $\\dfrac{dy}{dx}$ inside both brackets\n- the terms in $\\dfrac{dy}{dx}$ collected on one side\n:::\n\n**Marks are lost for:** writing $y\\log x+x\\log y=b\\log a$ as the first line. That is the log of a product, not of a sum."
+ },
+ {
+  "id": "maths-ch-05-q40",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $x=a(\\theta-\\sin\\theta)$ and $y=a(1-\\cos\\theta)$, $a>0$, find $\\dfrac{d^2y}{dx^2}$ at $\\theta=\\dfrac\\pi2$.",
+  "topic": "Parametric functions",
+  "hint": "Simplify $\\dfrac{dy}{dx}$ to one trigonometric ratio of $\\dfrac\\theta2$. Then use the chain rule, with $\\dfrac{d\\theta}{dx}$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dx}{d\\theta}=a(1-\\cos\\theta)$ and $\\dfrac{dy}{d\\theta}=a\\sin\\theta$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\dfrac{dy}{dx}=\\cot\\dfrac\\theta2$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{d^2y}{dx^2}=-\\dfrac12\\operatorname{cosec}^2\\dfrac\\theta2\\cdot\\dfrac{1}{a(1-\\cos\\theta)}$",
+    "marks": 1
+   },
+   {
+    "step": "Value $-\\dfrac1a$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**First derivatives**\n\n$$\\dfrac{dx}{d\\theta}=a(1-\\cos\\theta),\\qquad\\dfrac{dy}{d\\theta}=a\\sin\\theta$$\n\n$$\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{\\sin\\theta}{1-\\cos\\theta}\\\\[4pt]&=\\dfrac{2\\sin\\frac\\theta2\\cos\\frac\\theta2}{2\\sin^2\\frac\\theta2}=\\cot\\dfrac\\theta2\\end{aligned}$$\n\n**Second derivative**\n\n<mark>$\\dfrac{d^2y}{dx^2}=\\dfrac{d}{d\\theta}\\left(\\dfrac{dy}{dx}\\right)\\cdot\\dfrac{d\\theta}{dx}$</mark>\n\n$$=-\\dfrac12\\operatorname{cosec}^2\\dfrac\\theta2\\cdot\\dfrac{1}{a(1-\\cos\\theta)}$$\n\n**At $\\theta=\\dfrac\\pi2$:** <u>$\\operatorname{cosec}^2\\dfrac\\pi4=2$ and $\\cos\\dfrac\\pi2=0$</u>, so\n\n$$\\dfrac{d^2y}{dx^2}=-\\dfrac12(2)\\cdot\\dfrac1a$$\n\n$$\\boxed{\\dfrac{d^2y}{dx^2}=-\\dfrac1a}$$\n\n:::tip Your answer must contain\n- $\\dfrac{dy}{dx}$ simplified to $\\cot\\dfrac\\theta2$\n- the factor $\\dfrac{d\\theta}{dx}$\n- the value with its minus sign\n:::\n\n**Marks are lost for:** dividing $\\dfrac{d^2y}{d\\theta^2}$ by $\\dfrac{d^2x}{d\\theta^2}$. The second derivative is never found that way."
  }
 ]
