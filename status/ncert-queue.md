@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 12 maths ch-08 · 2026-12-29 04:25 UTC
 
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
