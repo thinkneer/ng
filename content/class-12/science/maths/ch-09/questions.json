@@ -821,7 +821,7 @@
   "label": "PYQ-style",
   "stem": "Find the particular solution of $\\dfrac{dy}{dx}+2y\\tan x=\\sin x$, given that $y=0$ when $x=\\dfrac\\pi3$.",
   "topic": "Linear equation",
-  "hint": "I.F. $=e^{2\\log\\sec x}$.",
+  "hint": "It is linear in $y$. Read off $P$, and remember that a number in front of a log goes up as a power.",
   "scheme": [
    {
     "step": "I.F. $=\\sec^2x$",
