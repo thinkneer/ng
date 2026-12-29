@@ -79,19 +79,19 @@
   },
   {
     "id": "ch01-embryo-sac-development",
-    "kind": "process",
-    "title": "Megaspore mother cell to embryo sac",
-    "tex": "\\begin{gathered}\\text{MMC (2n)}\\\\\\xrightarrow{\\text{meiosis}} 4\\text{ megaspores}\\\\\\xrightarrow{3\\text{ die}} 1\\\\\\xrightarrow{3\\text{ mitoses}} 8\\text{ nuclei}\\\\\\to 7\\text{ cells}\\end{gathered}",
-    "back": "One functional megaspore, three free-nuclear mitoses, then walls: monosporic, 7-celled, 8-nucleate.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Mother cell to embryo sac",
+    "back": "Meiosis: 4 megaspores, 3 die. Three free-nuclear mitoses: 8 nuclei. Then walls: 7 cells.",
+    "stars": 3,
+    "svg": "ref: notes#ch01-embryo-sac-development"
   },
   {
     "id": "ch01-double-fertilisation",
-    "kind": "process",
+    "kind": "figure",
     "title": "Double fertilisation",
-    "tex": "\\begin{gathered}\\text{gamete}+\\text{egg}\\\\\\to\\text{zygote (2n)}\\\\\\text{gamete}+2\\text{ polar nuclei}\\\\\\to\\text{PEN (3n)}\\end{gathered}",
-    "back": "Syngamy + triple fusion in one embryo sac: unique to flowering plants. The pollen tube enters a synergid first.",
-    "stars": 3
+    "back": "Gamete + egg → zygote (2n). Gamete + 2 polar nuclei → PEN (3n). Both enter through a synergid.",
+    "stars": 3,
+    "svg": "ref: notes#ch01-double-sac"
   },
   {
     "id": "ch01-hybridisation",
@@ -103,31 +103,26 @@
   },
   {
     "id": "ch01-ploidy",
-    "kind": "formula",
-    "title": "Ploidy in the embryo sac",
-    "tex": "\\begin{gathered}\\text{egg}=n\\quad \\text{zygote}=2n\\\\\\text{PEN}=3n\\end{gathered}",
-    "legend": [
-      "n = antipodals, synergids, egg, each polar nucleus",
-      "2n = nucellus, integuments, zygote, embryo",
-      "3n = primary endosperm nucleus and endosperm"
-    ],
-    "back": "If the nucellus has 24 chromosomes: endosperm 36, antipodal 12, embryo 24."
+    "kind": "figure",
+    "title": "Whose cells are these?",
+    "back": "Peel, flesh, stone, seed coat: the mother’s, 2n. Embryo: the child, 2n. Endosperm, before it is used up: 3n.",
+    "svg": "ref: notes#ch01-mango"
   },
   {
     "id": "ch01-kinds-of-pollination",
-    "kind": "compare",
-    "title": "Autogamy vs geitonogamy vs xenogamy",
-    "tex": "\\begin{gathered}\\text{same flower}\\\\\\text{same plant}\\\\\\text{different plant}\\end{gathered}",
-    "back": "Geitonogamy needs an agent like cross-pollination but is genetically self; only xenogamy brings new gene combinations.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Three ways pollen travels",
+    "back": "1 autogamy, 2 geitonogamy (needs an agent, genetically self), 3 xenogamy: the only one with new genes.",
+    "stars": 3,
+    "svg": "ref: notes#ch01-three-ways"
   },
   {
     "id": "ch01-apomixis-parthenocarpy",
-    "kind": "compare",
-    "title": "Apomixis vs parthenocarpy",
-    "tex": "\\begin{gathered}\\text{apomixis}\\to \\text{seed}\\\\\\text{parthenocarpy}\\\\\\to \\text{seedless fruit}\\end{gathered}",
-    "back": "Both skip fertilisation. Apomixis: Asteraceae, grasses (citrus, mango show polyembryony). Parthenocarpy: banana.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Many embryos in one seed",
+    "back": "Polyembryony (citrus, mango): nucellar embryos are clones of the mother. Seed without fertilisation = apomixis.",
+    "stars": 2,
+    "svg": "ref: notes#ch01-nucellar"
   },
   {
     "id": "ch01-anther-wall",

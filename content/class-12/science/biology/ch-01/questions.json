@@ -357,17 +357,17 @@
     "marks": 1,
     "stars": 2,
     "label": "PYQ-style",
-    "topic": "Geitonogamy",
-    "stem": "**Assertion (A):** Geitonogamy is functionally cross-pollination but genetically similar to autogamy.<br>**Reason (R):** In geitonogamy, pollen comes from another flower of the same plant.",
+    "topic": "Cleistogamy",
+    "stem": "**Assertion (A):** Cleistogamous flowers set seed even when there are no pollinators.<br>**Reason (R):** Their pollen is carried to the stigma by wind.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
       "A is true, but R is false.",
       "A is false, but R is true."
     ],
-    "answer": "A",
-    "hint": "Think of where the pollen comes from and whose genes it carries.",
-    "model_answer": "**(a).** An agent carries pollen between flowers (like cross-pollination), but both flowers are on one plant, so the genes are the same: R explains A."
+    "answer": "C",
+    "hint": "Does anything from outside ever get into a flower that never opens?",
+    "model_answer": "**(c).** A is true: the anthers open beside the stigma inside a flower that never opens, so seed set is assured. R is false: no outside agent, wind included, is involved."
   },
   {
     "id": "bio-01-q15",
@@ -768,5 +768,468 @@
       }
     ],
     "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. The board question was based on a figure; it is described in words here."
+  },
+  {
+    "id": "bio-01-q16",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Fruit and seed",
+    "stem": "A mango tree has 2n = 40. How many chromosomes are in a cell of the edible flesh and in a cell of the endosperm of the same fruit?",
+    "options": [
+      "20 and 40",
+      "40 and 60",
+      "60 and 40",
+      "40 and 40"
+    ],
+    "answer": "B",
+    "hint": "The flesh is the wall of the ovary. The endosperm needs three nuclei.",
+    "model_answer": "**(b) 40 and 60.** The flesh is pericarp, from the ovary wall of the mother (2n = 40). The endosperm is 3n = 3 × 20 = 60."
+  },
+  {
+    "id": "bio-01-q17",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Wind pollination",
+    "stem": "Which set of features fits a wind-pollinated flower?",
+    "options": [
+      "Sticky pollen, nectar, bright petals",
+      "Ribbon-like pollen in mucilage, submerged stigma",
+      "Foul smell, sticky pollen",
+      "Light dry pollen, exposed stamens, feathery stigma"
+    ],
+    "answer": "D",
+    "hint": "Nothing to attract, everything to catch.",
+    "model_answer": "**(d).** Light, non-sticky pollen travels on air; feathery stigmas trap it. Nectar, scent and sticky pollen belong to animal-pollinated flowers."
+  },
+  {
+    "id": "bio-01-q18",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Seed",
+    "stem": "The persistent nucellus found in the seeds of black pepper and beet is called:",
+    "options": [
+      "Perisperm",
+      "Pericarp",
+      "Scutellum",
+      "Endosperm"
+    ],
+    "answer": "A",
+    "hint": "Peri- means around.",
+    "model_answer": "**(a) Perisperm.** It is leftover nucellus (2n). Pericarp is the fruit wall, scutellum the cotyledon of a grass, endosperm the 3n food tissue."
+  },
+  {
+    "id": "bio-01-q19",
+    "chapter": "ch-01",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Counting divisions",
+    "stem": "What is the smallest number of meiotic divisions needed to produce 80 seeds in a flowering plant with a monosporic embryo sac?",
+    "options": [
+      "20",
+      "80",
+      "100",
+      "160"
+    ],
+    "answer": "C",
+    "hint": "One megaspore mother cell gives one working sac; one pollen mother cell gives four grains.",
+    "model_answer": "**(c) 100.** 80 embryo sacs need 80 meioses. 80 pollen grains need 80 ÷ 4 = 20 meioses. Total = 80 + 20 = 100."
+  },
+  {
+    "id": "bio-01-q20",
+    "chapter": "ch-01",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Tapetum",
+    "stem": "**Assertion (A):** If the tapetum of an anther fails to develop, the pollen is usually sterile.<br>**Reason (R):** The tapetum nourishes the developing pollen and helps to form its wall.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What does the innermost wall layer give the pollen?",
+    "model_answer": "**(a).** Pollen starved of food and wall material cannot develop normally, so R explains A."
+  },
+  {
+    "id": "bio-01-q21",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Pollen–pistil interaction",
+    "stem": "Pollen of a mustard plant falls on the stigma of a pea flower. No seed forms. Explain what the pistil does, and name two places where it can stop the pollen.",
+    "hint": "The pistil recognises pollen before it accepts it.",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\nThe pistil can <u>recognise</u> pollen through chemical signals exchanged between the two. Mustard pollen is of another species, so it is <mark>incompatible and is rejected</mark>.\n\nIt can be stopped:\n1. on the <u>stigma</u>, where the grain is not allowed to <u>germinate</u>;\n2. in the <u>style</u>, where the <u>pollen tube</u> stops growing.\n\nNo male gametes reach the ovules, so no seed forms.\n\n:::tip Your answer must contain\n- <mark>recognition</mark> of incompatible pollen\n- stigma: no germination\n- style: no tube growth\n:::\n\n**Marks are lost for:** writing only \"wrong pollen\" without saying where and how it is stopped.",
+    "scheme": [
+      {
+        "step": "Pistil recognises pollen as incompatible by chemical signals and rejects it",
+        "marks": 1
+      },
+      {
+        "step": "Germination blocked on the stigma",
+        "marks": 0.5
+      },
+      {
+        "step": "Pollen-tube growth blocked in the style",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q22",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Embryo",
+    "stem": "Differentiate between (a) hypocotyl and epicotyl; (b) coleoptile and coleorhiza.",
+    "hint": "Use the cotyledons as the dividing line; pt = plumule top, rh = root holder.",
+    "model_answer": "*How much to write: 4 lines in two pairs · 3 minutes*\n\n**(a)** <u>Epicotyl:</u> embryonal axis <mark>above the cotyledons</mark>, ending in the plumule.<br><u>Hypocotyl:</u> embryonal axis <mark>below the cotyledons</mark>, ending in the radicle.\n\n**(b)** <u>Coleoptile:</u> hollow sheath over the <mark>shoot apex and leaf primordia</mark> of a grass embryo.<br><u>Coleorhiza:</u> sheath over the <mark>radicle and root cap</mark>.\n\n:::tip Your answer must contain\n- above and below the cotyledons\n- plumule and radicle as the two ends\n- shoot sheath and root sheath, in a grass embryo\n:::\n\n**Marks are lost for:** swapping coleoptile and coleorhiza; describing only one of a pair.",
+    "scheme": [
+      {
+        "step": "Epicotyl above the cotyledons, ends in plumule",
+        "marks": 0.5
+      },
+      {
+        "step": "Hypocotyl below, ends in radicle",
+        "marks": 0.5
+      },
+      {
+        "step": "Coleoptile covers shoot apex and leaf primordia",
+        "marks": 0.5
+      },
+      {
+        "step": "Coleorhiza covers radicle and root cap",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q23",
+    "chapter": "ch-01",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "PYQ-style",
+    "topic": "Parthenocarpy",
+    "stem": "A grower can induce parthenocarpy with growth hormones. Name two fruits worth treating and one that is not, with a reason.",
+    "hint": "In which fruits are the seeds a nuisance, and in which are they the food?",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Worth treating:** <u>guava</u> and <u>watermelon</u> (or orange, grapes). Parthenocarpic fruits form without fertilisation, so they are <mark>seedless</mark> and easier to eat and to use for juice.\n\n**Not worth it:** <u>pomegranate</u> (or almond), because the <mark>part we eat belongs to the seed</mark>; without seeds there is nothing to eat.\n\n:::tip Your answer must contain\n- two suitable fruits\n- seedless, because there is no fertilisation\n- one unsuitable fruit with its reason\n:::\n\n**Marks are lost for:** choosing a fruit grown for its seeds; giving no reason.",
+    "scheme": [
+      {
+        "step": "Two suitable fruits",
+        "marks": 0.5
+      },
+      {
+        "step": "Reason: no fertilisation, so seedless",
+        "marks": 0.5
+      },
+      {
+        "step": "One unsuitable fruit",
+        "marks": 0.5
+      },
+      {
+        "step": "Reason: the seed is the useful part",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q24",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Sporogenesis",
+    "stem": "Differentiate between microsporogenesis and megasporogenesis on three points. Which type of division occurs in both, and why is it needed?",
+    "hint": "Where, from what, and how many survive.",
+    "model_answer": "*How much to write: three pairs of lines + 2 lines · 5 minutes*\n\n1. **Where:** micro in the <u>microsporangium of the anther</u>; mega in the <u>nucellus of the ovule</u>.\n2. **Starts from:** micro from many <u>pollen mother cells</u>; mega from usually <u>one megaspore mother cell</u>.\n3. **Ends with:** micro gives a <u>tetrad, all four microspores</u> functional; mega gives four megaspores, usually <u>one functional</u>.\n\n**Division:** <mark>meiosis</mark> in both. It halves the chromosome number (2n → n), so that <mark>fertilisation restores 2n</mark> and the number stays the same in every generation.\n\n:::tip Your answer must contain\n- place, mother cell and result for both\n- <mark>meiosis</mark>\n- 2n → n, restored by fertilisation\n:::\n\n**Marks are lost for:** writing mitosis; saying all four megaspores work.",
+    "scheme": [
+      {
+        "step": "Place: anther / ovule",
+        "marks": 0.5
+      },
+      {
+        "step": "Mother cell: PMC / MMC",
+        "marks": 0.5
+      },
+      {
+        "step": "Result: 4 functional microspores / usually 1 functional megaspore",
+        "marks": 1
+      },
+      {
+        "step": "Meiosis in both",
+        "marks": 0.5
+      },
+      {
+        "step": "Halves the number so fertilisation restores 2n",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q25",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Fruit",
+    "stem": "A sweet mango variety is pollinated with pollen from a sour variety. (a) Will the flesh of the fruits formed be sour? Give a reason. (b) Which part of the fruit carries genes of the sour variety? (c) The seedlings of one such fruit are all exactly like the mother tree. Explain.",
+    "hint": "Which tissue of which plant becomes the flesh? For (c), think of the nucellus.",
+    "model_answer": "*How much to write: 5–6 lines, point by point · 6 minutes*\n\n**(a)** <mark>No.</mark> The flesh is <u>pericarp</u>, which develops from the <mark>ovary wall of the mother plant</mark>. It carries only her genes.\n\n**(b)** The <u>embryo</u>, formed by syngamy: half its chromosomes come from the sour parent. (The endosperm, used up as the seed ripens, also had one set from it.)\n\n**(c)** These seedlings grew from <u>nucellar embryos</u>. In many mango varieties <u>nucellar cells</u> (2n) divide by <u>mitosis</u>, push into the embryo sac and form embryos without fertilisation, so they are <mark>clones of the mother</mark>. This is polyembryony by apomixis.\n\n:::tip Your answer must contain\n- flesh = <u>pericarp</u> = mother’s ovary wall\n- embryo carries both parents’ genes\n- nucellar embryos, mitosis, clones\n:::\n\n**Marks are lost for:** saying the flesh is formed by fertilisation; explaining (c) by self-pollination alone.",
+    "scheme": [
+      {
+        "step": "(a) No; pericarp develops from the ovary wall of the mother",
+        "marks": 1
+      },
+      {
+        "step": "(b) Embryo (from the zygote)",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) Nucellar embryos",
+        "marks": 0.5
+      },
+      {
+        "step": "Formed by mitosis without fertilisation, so clones",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q26",
+    "chapter": "ch-01",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Pollination by water",
+    "stem": "How is pollination achieved in *Vallisneria* and in sea grasses such as *Zostera*? Name one adaptation of their pollen, and one aquatic plant that does not use water.",
+    "hint": "One meets at the surface, the other below it.",
+    "model_answer": "*How much to write: 5 lines · 5 minutes*\n\n- ***Vallisneria:*** the <u>female flower reaches the surface</u> on a long stalk. <u>Male flowers or pollen</u> are released on to the surface and <mark>drift passively with the water</mark> to the stigma.\n- ***Zostera:*** the female flowers <mark>stay submerged</mark>. <u>Long, ribbon-like pollen</u> is released inside the water and carried to the stigma.\n- **Adaptation:** a <u>mucilaginous covering</u> protects the pollen from wetting.\n- **Not by water:** <u>water hyacinth</u> or water lily, whose flowers stand above the water and are pollinated by insects or wind.\n\n:::tip Your answer must contain\n- female flower at the surface / submerged\n- passive transport by water\n- mucilage; water hyacinth or water lily\n:::\n\n**Marks are lost for:** saying *Zostera* flowers come to the surface; naming *Hydrilla* as insect-pollinated.",
+    "scheme": [
+      {
+        "step": "Vallisneria: female flower at surface, male flowers or pollen drift",
+        "marks": 1
+      },
+      {
+        "step": "Zostera: submerged flowers, ribbon-like pollen inside water",
+        "marks": 1
+      },
+      {
+        "step": "Mucilaginous covering",
+        "marks": 0.5
+      },
+      {
+        "step": "Water hyacinth or water lily",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q27",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Endosperm and seed",
+    "stem": "*Riya opens a tender coconut and drinks the water. Weeks later she opens a ripe one: there is less water and a thick white kernel. She then splits a soaked pea and a castor seed. The pea has two fat halves; the castor seed has thin leaf-like cotyledons lying in white tissue.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "What is the water of a tender coconut, in terms of endosperm?",
+        "model_answer": "Free-nuclear endosperm: thousands of nuclei without cell walls between them.",
+        "scheme": [
+          {
+            "step": "Free-nuclear endosperm",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "How does the white kernel form?",
+        "model_answer": "Cell walls form after the nuclear divisions, so the endosperm becomes cellular.",
+        "scheme": [
+          {
+            "step": "Cell wall formation makes it cellular endosperm",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Which of the two seeds is albuminous? Compare where the food is stored in each.",
+        "model_answer": "Castor is albuminous: its endosperm persists and stores the food. Pea is non-albuminous: the endosperm is used up and the food is in the cotyledons.",
+        "scheme": [
+          {
+            "step": "Castor albuminous; endosperm persists",
+            "marks": 1
+          },
+          {
+            "step": "Pea non-albuminous; food in cotyledons",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Water and kernel are one tissue at two stages. In which seed has the embryo already eaten it?",
+    "model_answer": "*How much to write: one line each for (i) and (ii), 3 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Free-nuclear endosperm</mark>: thousands of nuclei with no cell walls between them.\n\n**(ii)** <u>Cell wall formation</u> follows the nuclear divisions, so the endosperm becomes <mark>cellular</mark>: the kernel.\n\n**(iii)** In pea the endosperm is <u>completely used up</u> by the embryo and food lies in the <u>cotyledons</u>: <mark>non-albuminous</mark>. In castor the <u>endosperm persists</u> (the white tissue) and is used during germination: <mark>albuminous</mark>.\n\n:::tip Your answer must contain\n- free-nuclear, then cellular\n- walls form after nuclear divisions\n- where the food lies in each seed, with the right term\n:::\n\n**Marks are lost for:** calling the kernel a cotyledon; swapping albuminous and non-albuminous."
+  },
+  {
+    "id": "bio-01-q28",
+    "chapter": "ch-01",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Outbreeding and crossing",
+    "stem": "*A plant breeder studies three plants. Plant P has bisexual flowers; when it is dusted with its own pollen, the pollen tubes stop halfway down the style. Plant Q bears separate male and female flowers on the same plant. Plant R bears only female flowers.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Name the outbreeding device in plant P.",
+        "model_answer": "Self-incompatibility.",
+        "scheme": [
+          {
+            "step": "Self-incompatibility",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Which kind of genetically self-pollination is still possible in plant Q? Why?",
+        "model_answer": "Geitonogamy, because male and female flowers are on the same plant (monoecious).",
+        "scheme": [
+          {
+            "step": "Geitonogamy",
+            "marks": 0.5
+          },
+          {
+            "step": "Both kinds of flower on one plant",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "The breeder uses plant R as the female parent. Which step of artificial hybridisation is not needed? Write the remaining steps in order.",
+        "model_answer": "Emasculation is not needed. Bag the female buds before they open, dust the chosen pollen when the stigma is receptive, then rebag.",
+        "scheme": [
+          {
+            "step": "No emasculation, as there are no anthers",
+            "marks": 0.5
+          },
+          {
+            "step": "Bagging before the flowers open",
+            "marks": 0.5
+          },
+          {
+            "step": "Pollination when receptive",
+            "marks": 0.5
+          },
+          {
+            "step": "Rebagging",
+            "marks": 0.5
+          }
+        ]
+      }
+    ],
+    "hint": "Look for the genetic block in P. Q can still pollinate itself between flowers. R has no anthers.",
+    "model_answer": "*How much to write: one line each for (i) and (ii), 3–4 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Self-incompatibility</mark>: a genetic mechanism that stops self-pollen, here by blocking tube growth in the style.\n\n**(ii)** <u>Geitonogamy</u>. Q is <u>monoecious</u>, so pollen of a male flower can still reach a female flower of the <mark>same plant</mark>.\n\n**(iii)** R needs <mark>no emasculation</mark>, because female flowers have no anthers. Steps: <u>bag</u> the female buds before they open → <u>dust</u> the chosen pollen when the stigma is receptive → <u>rebag</u> and let the fruit develop.\n\n:::tip Your answer must contain\n- self-incompatibility for P\n- geitonogamy; monoecious\n- no emasculation for R, but <u>bag before opening</u> and rebag\n:::\n\n**Marks are lost for:** emasculating a female flower; saying Q prevents all self-pollination."
+  },
+  {
+    "id": "bio-01-q29",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Double fertilisation",
+    "stem": "(a) Draw a labelled diagram of an embryo sac at the time of fertilisation, showing the pollen tube and the paths of the two male gametes. [2]<br>(b) Trace what each of these becomes after fertilisation: zygote, primary endosperm nucleus, integuments, ovary wall. [2]<br>(c) A plant has 2n = 24. How many chromosomes are in its PEN and in its seed coat? [1]",
+    "hint": "Two arrows from one synergid. Then ask of each part: whose tissue is it?",
+    "model_answer": "*How much to write: a large labelled sketch, 4 short lines, 2 numbers · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 252\" role=\"img\" aria-label=\"Embryo sac at fertilisation: a pollen tube in a synergid, one male gamete going to the egg and one to the polar nuclei\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<ellipse cx=\"120\" cy=\"120\" rx=\"58\" ry=\"98\"/><g fill=\"#B0204F\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.1\"><circle cx=\"120\" cy=\"38\" r=\"11\"/><circle cx=\"102\" cy=\"52\" r=\"11\"/><circle cx=\"138\" cy=\"52\" r=\"11\"/><path d=\"M116,212Q90,196,96,168Q108,160,114,180Z\"/><path d=\"M124,212Q150,196,146,172Q134,162,126,180Z\"/><ellipse cx=\"121\" cy=\"156\" rx=\"13\" ry=\"18\"/></g><circle cx=\"120\" cy=\"38\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"102\" cy=\"52\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"138\" cy=\"52\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"136\" cy=\"190\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"121\" cy=\"150\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle fill=\"#B0204F\" cx=\"112\" cy=\"100\" r=\"6.5\" stroke=\"currentColor\"/><circle fill=\"#B0204F\" cx=\"128\" cy=\"100\" r=\"6.5\" stroke=\"currentColor\"/><path stroke-width=\"1.6\" d=\"M100,242Q104,222,110,206M112,246Q114,226,116,210\"/><circle cx=\"106\" cy=\"186\" r=\"4.5\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><circle cx=\"92\" cy=\"140\" r=\"4.5\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><path stroke=\"#E0B400\" stroke-width=\"2.4\" d=\"M108,180L116,156M110.9,160.8L116,156L117.2,162.9\"/><path stroke=\"#E0B400\" stroke-width=\"2.4\" d=\"M94,134L108,108M102.1,111.8L108,108L108.0,115.0\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M149,48L200,32M134,98L200,84M134,152L200,136M108,186L200,172M114,232L200,220\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"204\" y=\"36\">Antipodals</text><text x=\"204\" y=\"82\">Polar nuclei: triple</text><text x=\"204\" y=\"96\">fusion → PEN, 3n</text><text x=\"204\" y=\"134\">Egg: syngamy →</text><text x=\"204\" y=\"148\">zygote, 2n</text><text x=\"204\" y=\"176\">Synergid</text><text x=\"204\" y=\"224\">Pollen tube</text></g>\n</svg>\n<figcaption>Embryo sac at fertilisation: one gamete to the egg, one to the polar nuclei.</figcaption>\n</figure>\n\n**(b)**\n- Zygote → <u>embryo</u>\n- PEN (in the primary endosperm cell) → <u>endosperm</u>\n- Integuments → <u>seed coat</u>\n- Ovary wall → <u>pericarp</u> (fruit wall)\n\n**(c)** n = 12, so PEN = 3n = <mark>36</mark>. The seed coat comes from the mother’s integuments: 2n = <mark>24</mark>.\n\n:::tip Your answer must contain\n- tube entering a <u>synergid</u>, gametes to <u>egg</u> and <u>polar nuclei</u>\n- four correct products\n- PEN 36, seed coat 24\n:::\n\n**Marks are lost for:** taking the tube into the egg; giving the seed coat 36 or 12.",
+    "scheme": [
+      {
+        "step": "Diagram with tube in a synergid and both gamete paths",
+        "marks": 1
+      },
+      {
+        "step": "Any four correct labels",
+        "marks": 1
+      },
+      {
+        "step": "Zygote → embryo; PEN → endosperm",
+        "marks": 1
+      },
+      {
+        "step": "Integuments → seed coat; ovary wall → pericarp",
+        "marks": 1
+      },
+      {
+        "step": "PEN 36; seed coat 24",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-01-q30",
+    "chapter": "ch-01",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Selfing and outbreeding",
+    "stem": "(a) Why do plants avoid continued self-pollination? Show with numbers what happens to the heterozygous share over three generations of selfing, starting at 100 %. [2]<br>(b) Explain self-incompatibility and separate sexes as outbreeding devices, saying which kinds of pollination each prevents. [2]<br>(c) *Viola* also makes flowers that are always selfed. What does it gain? [1]",
+    "hint": "Half the offspring of a heterozygous plant that is selfed are heterozygous. For (b), test each device against autogamy and geitonogamy.",
+    "model_answer": "*How much to write: 12–14 lines · 10 minutes*\n\n**(a)** Continued selfing leads to <mark>inbreeding depression</mark>: loss of vigour and fertility. When Aa is selfed, only <u>half</u> the offspring are Aa, so the heterozygous share falls:\n\n$$100\\to 50\\to 25\\to 12.5\\ \\%$$\n\nHarmful recessive alleles come together as aa and show themselves.\n\n**(b)** <u>Self-incompatibility:</u> a genetic mechanism; the pistil stops self-pollen from germinating or its tube from growing. It prevents <mark>autogamy and geitonogamy</mark>.<br><u>Unisexual flowers:</u> in <u>monoecious</u> plants (castor, maize) autogamy is prevented but <mark>not geitonogamy</mark>; in <u>dioecious</u> plants (papaya) both are prevented.\n\n**(c)** Its <u>cleistogamous</u> flowers give <mark>assured seed set</mark> even when no pollinator comes.\n\n:::tip Your answer must contain\n- inbreeding depression; 50, 25, 12.5 %\n- both devices, tested against autogamy <u>and</u> geitonogamy\n- assured seed set\n:::\n\n**Marks are lost for:** saying monoecious plants prevent geitonogamy; giving no numbers in (a).",
+    "scheme": [
+      {
+        "step": "Inbreeding depression explained",
+        "marks": 1
+      },
+      {
+        "step": "100 → 50 → 25 → 12.5 %",
+        "marks": 1
+      },
+      {
+        "step": "Self-incompatibility stops autogamy and geitonogamy",
+        "marks": 1
+      },
+      {
+        "step": "Monoecious: autogamy only; dioecious: both",
+        "marks": 1
+      },
+      {
+        "step": "Cleistogamous flowers: assured seed set",
+        "marks": 1
+      }
+    ]
   }
 ]
