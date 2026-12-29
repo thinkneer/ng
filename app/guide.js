@@ -79,7 +79,8 @@ export async function load() {
     starter: words('today'), // the plan before the first nightly run
     taps: dayRows(words('day')), check: rowsOf(words('week')),
     startTitle: all.find((r) => r.slug === 'start')?.title || 'Your notes',
-    questions: words('start').split('\n').map((l) => l.match(/^([^:]+):\s*(.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), text: m[2].trim() })),
+    ...startRows(words('start')),
+    sum: all.find((r) => r.slug === 'summary') || null,
     asks: said.filter((r) => !isDaily(r)).sort((a, b) => String(b.created_at).localeCompare(String(a.created_at))),
     start: said.find((r) => r.about === 'start') || null, days: dated('day'), weeks: dated('week'), plans: dated('plan'),
   };
@@ -87,21 +88,35 @@ export async function load() {
 
 // Pages that are not read but give the front page its words, so they stay out of the repo: 'today' (a plan), 'day' and 'week'
 // (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question"), 'rules' (for the nightly run),
-// 'tile' (the picture of the door on Home, and its line).
-const FORMS = ['today', 'day', 'week', 'start', 'rules', 'tile'];
+// 'tile' (the picture of the door on Home, and its line), 'summary' (the title and line of the page to print).
+const FORMS = ['today', 'day', 'week', 'start', 'rules', 'tile', 'summary'];
+/** The first questions, "Label: question". After "## Name | option | option …" the rows are a sheet of taps, each with a page of its own
+ *  (sheet-<n>): "Label: examples | what to try after the first option | … after the third"; a line without a colon is its introduction. */
+function startRows(text) {
+  const questions = [], sheets = [];
+  for (const line of text.split('\n')) {
+    const h = line.match(/^## (.+)$/), m = line.match(/^([^:|]{1,40}):\s*(.+)$/), now = sheets.at(-1);
+    if (h) { const [name, ...options] = h[1].split('|').map((x) => x.trim()); sheets.push({ name, options, intro: '', rows: [] }); continue; }
+    if (!m) { if (now && line.trim()) now.intro += `${line.trim()} `; continue; }
+    if (!now) { questions.push({ label: m[1].trim(), text: m[2].trim() }); continue; }
+    const [examples, ...tries] = m[2].split('|').map((x) => x.trim());
+    now.rows.push({ label: m[1].trim(), text: examples, tries });
+  }
+  return { questions, sheets };
+}
 const rowsOf = (t) => t.split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) }));
 
-/** The rows of a day. After a "## Name" line they belong to that group (a card of its own, one choice a row). A row is taps
+/** The rows of a day. After a "## Name" line they belong to that group (a card of its own, one choice a row; "+ " in front allows several). A row is taps
  *  ("Label: one | two"), a clock time ("Label: time") or a few words ("Label: words"). In front of the label, "* " also shows it in
  *  the last seven days as words, "o " as a dot (first option full, last one empty). */
 export function dayRows(text) {
   const rows = [];
   let group = '';
   for (const line of text.split('\n')) {
-    const h = line.match(/^## (.+)$/), m = line.match(/^([*o] )?([^:]+):\s*(.+)$/);
+    const h = line.match(/^## (.+)$/), m = line.match(/^([*o+]{1,2} )?([^:]+):\s*(.+)$/), mark = m?.[1] || '';
     if (h) { group = h[1].trim(); continue; }
     if (!m) continue;
-    const row = { label: m[2].trim(), group, one: !!group, week: (m[1] || '').trim(), kind: 'taps', options: [] };
+    const row = { label: m[2].trim(), group, one: !!group && !mark.includes('+'), week: mark.replace('+', '').trim(), kind: 'taps', options: [] };
     if (/^(time|words)$/.test(m[3].trim())) row.kind = m[3].trim();
     else if (m[3].includes('|')) row.options = m[3].split('|').map((o) => o.trim()).filter(Boolean);
     else continue;
@@ -140,6 +155,8 @@ export async function deckRows() {
 
 const slugOf = (kind, name) => `${kind}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`.slice(0, 60);
 const howSlug = (name) => slugOf('how', name);
+/** A group with one clock time is something that happens now and then (two times are a start and an end): noted when it does, and listed one by one. */
+export const isMoment = (rows) => rows.filter((t) => t.kind === 'time').length === 1;
 export const logoFor = (st, name) => st.logos[slugOf('logo', name)] || '';
 /** { activity name: { art, body } } for those that have one; none when it cannot be asked (the words are enough to play). */
 export async function howTo(names) {
