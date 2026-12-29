@@ -42,9 +42,10 @@ export async function guideCards(sub) {
     html: html`<div class="pk pk--${raw(page)}"><header class="pk__top"><button class="pk__x" type="button" data-x aria-label="Close">${raw(icon('x', { size: 24 }))}</button><h1>${def[1]}</h1><button class="pk__lang" type="button" aria-label="Hindi or English"></button><button class="pk__x" type="button" data-tip aria-label="For the grown-up">${raw(icon('info', { size: 24 }))}</button><div class="pk__out" role="group" aria-label="Close the cards?" hidden><b>Close?</b><button class="pk__soft" type="button" data-stay>Stay</button><button class="pk__go" type="button" data-leave>Yes, close</button></div></header><main class="pk__main" data-main></main></div>`,
     mount(el) {
       const box = el.querySelector('[data-main]'), L = el.querySelector('.pk__lang');
-      let again = () => {}, live = null, alive = true, step = 0; // step: whatever was under way before the last page() is over
-      const page_ = (inner, cls = '') => { step++; live?.stop?.(); live = null; hush(); box.className = `pk__main ${cls}`; box.innerHTML = inner; box.scrollTop = 0; return step; };
+      let again = () => {}, live = null, alive = true, step = 0, since = 0; // step: whatever was under way before the last page() is over
+      const page_ = (inner, cls = '') => { step++; since = performance.now(); live?.stop?.(); live = null; hush(); box.className = `pk__main ${cls}`; box.innerHTML = inner; box.scrollTop = 0; return step; };
       const on = (n) => alive && n === step && el.isConnected;
+      const early = (ms) => performance.now() - since < ms; // a second quick tap was meant for the page before
       const showLang = () => { L.innerHTML = `<b aria-hidden="true">${lang() === 'hi' ? 'हि' : 'En'}</b>`; };
       showLang();
       L.onclick = () => { setLang(lang() === 'hi' ? 'en' : 'hi'); showLang(); haptic('light'); again(); };
@@ -54,7 +55,10 @@ export async function guideCards(sub) {
       el.querySelector('[data-x]').onclick = () => ask(true);
       el.querySelector('[data-stay]').onclick = () => ask(false);
       el.querySelector('[data-leave]').onclick = () => { clearTimeout(stay); const to = store.get('guide.back', '') || '#/guide'; store.set('guide.back', undefined); location.hash = to; };
+      let tipOpen = false;
       el.querySelector('[data-tip]').onclick = async () => {
+        if (tipOpen) return;
+        tipOpen = true; setTimeout(() => { tipOpen = false; }, 1000); // by then the sheet covers the button
         const { renderMarkdown } = await import('../markdown.js'), d = document.createElement('div');
         d.append(await renderMarkdown(deck.tip(page) || 'Sit beside each other and touch it together.', { eager: true }));
         if (lang() === 'hi' && lacksHindi()) d.insertAdjacentHTML('beforeend', '<p><b>This phone has no Hindi voice.</b> Add one in the phone’s text-to-speech settings, or record your own voice for the cards.</p>');
@@ -65,11 +69,11 @@ export async function guideCards(sub) {
       const face = (s) => ({ ...s, card: s.cards[0] });
       const theEnd = (hi, en, more) => {
         page_(`<div class="pk__end"><img alt="" src="${picture(deck.card('finished') || { art: '' })}"><h2>${esc(en)}</h2><p lang="hi">${esc(hi)}</p><button class="pk__go" type="button" data-again>${lang() === 'hi' ? 'एक बार और' : 'Once more'}</button></div>`, 'is-mid');
-        box.querySelector('[data-again]').onclick = more; sayText(lang() === 'hi' ? 'बस। हो गया।' : 'All finished.');
+        box.querySelector('[data-again]').onclick = () => { if (!early(1500)) more(); }; sayText(lang() === 'hi' ? 'बस। हो गया।' : 'All finished.');
       };
 
       const talk = () => {
-        const n = store.get('guide.show', 12), said = [];
+        const n = store.get('guide.show', 12), said = []; let taps = 0;
         let set = sets.find((s) => s.id === arg) || sets[0];
         const line = () => { const s = box.querySelector('[data-line]'); if (s) s.innerHTML = said.length ? `<button type="button" class="pk__said" data-all aria-label="Say it all">${said.map((c) => `<img alt="${esc(c[lang()])}" src="${picture(c)}">`).join('')}${icon('speaker', { size: 24 })}</button><button type="button" class="pk__x" data-wipe aria-label="Clear">${icon('x', { size: 22 })}</button>` : '<span></span>'; };
         const draw = () => {
@@ -86,8 +90,8 @@ export async function guideCards(sub) {
           if (target.closest('[data-all]')) { sayAll(said.flatMap((c, i) => (i ? [', ', c] : [c]))); return; }
           if (!b) return;
           const c = set.cards.find((k) => k.id === b.dataset.id); said.push(c); if (said.length > 4) said.shift(); line();
-          const s = step; await pick(c, b);
-          if (c.go && on(s)) { set = sets.find((k) => k.id === c.go) || set; draw(); } // "food" says it, then opens the food
+          const s = step, t_ = ++taps; await pick(c, b);
+          if (c.go && on(s) && t_ === taps) { set = sets.find((k) => k.id === c.go) || set; draw(); } // "food" says it, then opens the food
         };
         draw(); again = draw;
       };
@@ -125,9 +129,9 @@ export async function guideCards(sub) {
             const asking = () => sayAll([c, WHERE[lang()]]); asking();
             box.querySelector('.pk__ask').onclick = asking;
             for (const b of box.querySelectorAll('.pk__card')) b.onclick = async () => {
+              if (box.querySelector('.is-found')) return; // found: the next one is on its way
               const k = list.find((q) => q.id === b.dataset.id), right = box.querySelector(`[data-id="${c.id}"]`);
               if (k !== c) { tries++; right.classList.add('is-turn'); await sayCard(c); return; } // shown, never "wrong"
-              if (b.classList.contains('is-found')) return;
               b.classList.add('is-found'); right.classList.remove('is-turn'); haptic('success'); await pick(c, b); await wait(900); if (!on(n)) return;
               row = tries ? 0 : row + 1; if (row >= 3 && size < 4) { size++; row = 0; } if (tries > 1 && size > 2) size--;
               round++; show();
@@ -139,7 +143,7 @@ export async function guideCards(sub) {
       };
 
       const doIt = () => {
-        const acts = shown(sets.find((s) => s.id === 'do') || sets[0]), low = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+        const all = sets.find((s) => s.id === 'do') || sets[0], some = shown(all), acts = some.length > 2 ? some : all.cards, low = (s) => s.charAt(0).toLowerCase() + s.slice(1);
         const LEVELS = [['one', T('एक काम', 'One thing'), 'clap'], ['two', T('दो काम', 'Two things'), 'jump'], ['memory', T('याद रखो', 'From memory'), 'peek'], ['change', T('बदल गया!', 'It changed!'), 'changed'], ['boss', T('तुम बॉस हो', 'You are the boss'), 'me']];
         const choose = () => { chooser(LEVELS.map(([id, w, pic]) => ({ id, ...w, colour: '#3FAE6A', card: deck.card(pic) })), (x) => play(x.id)); again = choose; };
         const play = (level) => {
@@ -157,7 +161,7 @@ export async function guideCards(sub) {
             let b = two ? next() : null; while (two && b === a) b = next();
             const n = page_(`<div class="pk__pair" data-pair>${two ? `<span class="pk__no">1</span>${tile(a)}<span class="pk__no">2</span>${tile(b)}` : tile(a)}</div><button type="button" class="pk__go" data-done>${icon('check', { size: 26 })} ${lang() === 'hi' ? 'कर लिया' : 'Done it'}</button>`, 'is-mid');
             box.onclick = ({ target }) => { const t = target.closest('.pk__card'); if (!t) return; t.classList.remove('is-down'); pick([a, b].find((c) => c?.id === t.dataset.id), t); };
-            box.querySelector('[data-done]').onclick = (e) => { e.stopPropagation(); box.onclick = null; haptic('success'); round++; show(); };
+            box.querySelector('[data-done]').onclick = (e) => { e.stopPropagation(); if (early(600)) return; box.onclick = null; haptic('success'); round++; show(); };
             await say_(a, b); if (!on(n)) return;
             if (level === 'memory') { await wait(1200); if (on(n)) for (const t of box.querySelectorAll('.pk__card')) t.classList.add('is-down'); }
             if (level === 'change') {
@@ -201,7 +205,7 @@ export async function guideCards(sub) {
         const list = deck.songs.map((s) => ({ ...s, colour: '#8A6BD1', card: deck.card(s.pic) }));
         const choose = () => { chooser(list, play); again = choose; };
         const play = (s) => {
-          const box_ = music(); live = null; let i = 0;
+          let box_ = music(), i = 0; live = null;
           const line = async () => {
             if (i >= s.lines.length) { return theEnd('गाना हो गया।', 'The song is over', () => play(s)); }
             const l = s.lines[i], g = lang(), c = deck.card(l.pic), [a, b = ''] = l[g];
@@ -219,7 +223,7 @@ export async function guideCards(sub) {
             await wait(Math.max(rest, 1300)); if (!on(n)) return;
             i++; line();
           };
-          again = () => line(); line();
+          again = () => { box_.stop(); box_ = music(); line(); }; line(); // the other language: never two tunes at once
           stops.push(() => box_.stop());
         };
         const s = list.find((k) => k.id === arg); if (s) { page_(`<button type="button" class="pk__go" data-start>${esc(s[lang()])}</button>`, 'is-mid'); box.querySelector('[data-start]').onclick = () => play(s); again = songs; } else choose();

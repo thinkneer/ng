@@ -90,7 +90,7 @@ export function sayCard(c, l = lang()) {
   const v = ownOf(c.id)[l === 'hi' ? 'voiceHi' : 'voiceEn'];
   if (!v) return sayText(c[l], l);
   hush();
-  return new Promise((ok) => { playing = new Audio(urlOf(v)); playing.onended = playing.onerror = ok; playing.play().catch(() => sayText(c[l], l).then(ok)); });
+  return new Promise((ok) => { playing = new Audio(urlOf(v)); playing.onended = playing.onerror = playing.onpause = ok; playing.play().catch(() => sayText(c[l], l).then(ok)); });
 }
 /** Words and cards one after another; stops when something else is said. */
 export async function sayAll(list, l = lang()) {
