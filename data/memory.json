@@ -5713,13 +5713,13 @@
    "prompt": "List the features a good cloning vector needs."
   },
   {
-   "id": "ch09-pcr-steps",
-   "title": "The three steps of a PCR cycle",
-   "trick": "**D**on't **A**sk, **E**xtend: **D**-**A**-**E**",
+   "id": "ch09-pbr-sites",
+   "title": "Which site is in which gene?",
+   "trick": "**P**ut **P**ens in the **Amp**; **B**ring **S**alt to the **T**able",
    "meaning": [
-    "**D**enaturation (heat) → **A**nnealing (primers bind) → **E**xtension (Taq polymerase, from *Thermus aquaticus*)."
+    "**P**stI and **P**vuI cut **amp**ᴿ; **B**amHI and **S**alI cut **t**etᴿ."
    ],
-   "prompt": "Name the three steps of a PCR cycle in order."
+   "prompt": "Which two sites of pBR322 lie in ampᴿ, and which two in tetᴿ?"
   },
   {
    "id": "ch09-lysis-enzymes",
@@ -5729,6 +5729,15 @@
     "**B**acteria–**L**ysozyme; **P**lants–**C**ellulase; **F**ungi–**C**hitinase."
    ],
    "prompt": "Which enzyme is used to break fungal cells?"
+  },
+  {
+   "id": "ch09-pcr-steps",
+   "title": "The three steps of a PCR cycle",
+   "trick": "**D**on't **A**sk, **E**xtend: **D**-**A**-**E**",
+   "meaning": [
+    "**D**enaturation (heat) → **A**nnealing (primers bind) → **E**xtension (Taq polymerase, from *Thermus aquaticus*)."
+   ],
+   "prompt": "Name the three steps of a PCR cycle in order."
   }
  ],
  "biology/ch-10": [

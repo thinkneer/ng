@@ -12,6 +12,18 @@ DNA (–) moves to anode (+); distance travelled ∝ 1/size (smaller goes farthe
 5′-G↓AATTC-3′ / 3′-CTTAA↑G-5′ → sticky ends AATT.
 :::
 
+:::formula Six-base cutter
+One site in about 4⁶ = 4096 bases of random DNA. Expected sites = length ÷ 4096.
+:::
+
+:::formula Pieces after cutting
+A linear DNA with s sites gives s + 1 pieces; a circular plasmid with s sites gives s pieces.
+:::
+
+:::formula Bubble surface
+Total surface = 6 × volume of air ÷ bubble width: half the width, twice the surface.
+:::
+
 ## Steps of recombinant DNA technology
 
 1. Isolate DNA (lysozyme / cellulase / chitinase; RNase; protease; chilled ethanol).

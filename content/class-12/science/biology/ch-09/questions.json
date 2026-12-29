@@ -754,5 +754,411 @@
       }
     ],
     "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  },
+  {
+    "id": "bio-09-q16",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Palindromes",
+    "stem": "Which of these double-stranded sequences (one strand shown, 5′→3′) could be the site of a restriction endonuclease?",
+    "options": [
+      "GACTAG",
+      "TCGCAA",
+      "CATATG",
+      "AACCTT"
+    ],
+    "answer": "C",
+    "hint": "Write the partner strand and read it 5′→3′.",
+    "model_answer": "**(c).** The partner of 5′-CATATG-3′, read 5′→3′, is also CATATG. The partners of the others read CTAGTC, TTGCGA and AAGGTT."
+  },
+  {
+    "id": "bio-09-q17",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Gel electrophoresis",
+    "stem": "A circular plasmid of 6000 base pairs has two sites for an enzyme, 1500 base pairs apart. After complete digestion the gel shows bands of:",
+    "options": [
+      "6000 only",
+      "1500 and 4500",
+      "1500, 1500 and 3000",
+      "3000 only"
+    ],
+    "answer": "B",
+    "hint": "Two cuts in a ring make two pieces.",
+    "model_answer": "**(b).** Two cuts in a circle give two pieces: 1500 and 6000 − 1500 = <mark>4500 base pairs</mark>."
+  },
+  {
+    "id": "bio-09-q18",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Restriction enzymes",
+    "stem": "The bacterium that makes EcoRI does not cut its own DNA because:",
+    "options": [
+      "its DNA has no GAATTC sequence",
+      "its DNA is circular",
+      "the enzyme works only outside the cell",
+      "its own recognition sites carry methyl groups"
+    ],
+    "answer": "D",
+    "hint": "Two enzymes were isolated in 1963. What did the other one do?",
+    "model_answer": "**(d).** A second enzyme adds <mark>methyl groups</mark> to the cell’s own recognition sites, and EcoRI leaves methylated sites alone."
+  },
+  {
+    "id": "bio-09-q19",
+    "chapter": "ch-09",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Bioreactors",
+    "stem": "An advantage of a stirred-tank bioreactor over a shake flask, besides better mixing and aeration, is that:",
+    "options": [
+      "pH and temperature are controlled and samples can be drawn",
+      "no sterile conditions are needed",
+      "the product needs no purification",
+      "cells do not need oxygen"
+    ],
+    "answer": "A",
+    "hint": "Think of what an operator can do without opening the vessel.",
+    "model_answer": "**(a).** Probes and controls hold pH, temperature and foam, and <u>sampling ports</u> let small volumes be drawn. The product still needs purifying."
+  },
+  {
+    "id": "bio-09-q20",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "PCR",
+    "stem": "**Assertion (A):** Taq polymerase need not be added afresh in every cycle of PCR.<br>**Reason (R):** Taq polymerase remains active at the high temperature that separates the DNA strands.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "Where does *Thermus aquaticus* live?",
+    "model_answer": "**(a).** The enzyme is thermostable, so it survives each denaturation, and that is why one dose is enough."
+  },
+  {
+    "id": "bio-09-q21",
+    "chapter": "ch-09",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Competent hosts",
+    "stem": "**Assertion (A):** DNA cannot pass through a cell membrane by itself.<br>**Reason (R):** DNA is stained by ethidium bromide.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "B",
+    "hint": "Is the reason about crossing membranes at all?",
+    "model_answer": "**(b).** Both are true. But DNA cannot cross because it is <u>hydrophilic</u>; the stain has nothing to do with it."
+  },
+  {
+    "id": "bio-09-q22",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Origin of replication",
+    "stem": "A scientist puts a piece of DNA without an ori into *E. coli*. After ten divisions almost no cell has it. Explain, and suggest a remedy.",
+    "hint": "What does DNA polymerase need in order to start?",
+    "model_answer": "*How much to write: 3–4 lines · 4 minutes*\n\n**Why it is lost:** replication starts only at a specific sequence, the <mark>origin of replication (*ori*)</mark>. The piece has none, so it is <u>not copied</u>. At each division it goes to only one daughter cell. After 10 divisions about 1 cell in 2¹⁰ = 1024 has it.\n\n**Remedy:** <u>link the piece to a vector</u> (a plasmid) that has an *ori*, so that it is copied with the vector.\n\n:::tip Your answer must contain\n- *ori* = where replication starts\n- not copied, so <u>diluted</u> as cells divide\n- link to a <mark>vector with an *ori*</mark>\n:::\n\n**Marks are lost for:** saying only “DNA was destroyed” with no word about *ori*.",
+    "scheme": [
+      {
+        "step": "No ori, so not replicated and lost as cells divide",
+        "marks": 1
+      },
+      {
+        "step": "Link it to a vector with an ori",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q23",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Enzymes and DNA",
+    "stem": "Which is larger, a restriction enzyme or the DNA molecule it cuts? Give two pieces of evidence.",
+    "hint": "How much of the DNA does the enzyme cover when it cuts?",
+    "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n<mark>DNA is much larger.</mark>\n\n1. A restriction enzyme such as EcoRI sits on <u>six base pairs</u> of a molecule that is thousands to millions of base pairs long.\n2. <u>Three base pairs</u> of DNA are needed to code for one amino acid. So even the gene for an enzyme is far heavier than the enzyme, and a DNA molecule carries many genes.\n\n:::tip Your answer must contain\n- DNA is larger\n- <u>six base pairs</u> against thousands\n- three base pairs for one amino acid\n:::\n\n**Marks are lost for:** giving the answer without evidence.",
+    "scheme": [
+      {
+        "step": "DNA is larger, with one piece of evidence",
+        "marks": 1
+      },
+      {
+        "step": "A second piece of evidence",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q24",
+    "chapter": "ch-09",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Plasmid and chromosome",
+    "stem": "Write two differences between plasmid DNA and chromosomal DNA of a bacterium. Why is a plasmid preferred as a vector?",
+    "hint": "Size, copies, and whether the cell can live without it.",
+    "model_answer": "*How much to write: 4 lines · 4 minutes*\n\n1. **Size and number:** a plasmid is a <u>small</u> ring, often in <u>many copies</u>; the chromosome is one very large molecule.\n2. **Role:** the chromosome carries genes <u>essential</u> for life; plasmid genes are extra, such as antibiotic resistance.\n\n**As a vector:** a plasmid <mark>replicates on its own, independent of the chromosome</mark>, so a linked gene is copied many times.\n\n:::tip Your answer must contain\n- two <u>paired</u> differences\n- <mark>independent replication</mark>\n:::\n\n**Marks are lost for:** writing about one of the two only.",
+    "scheme": [
+      {
+        "step": "Two differences",
+        "marks": 1
+      },
+      {
+        "step": "Replicates independently, giving many copies of the gene",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q25",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Selecting recombinants",
+    "stem": "A student ligates a foreign gene at the BamHI site of pBR322 and transforms *E. coli*. Colonies 1–12 grow on ampicillin. When they are copied to tetracycline, colonies 4, 7 and 11 do not grow. (a) Which are the recombinants? (b) Explain why. (c) From which plate should she pick them?",
+    "hint": "In which resistance gene does the BamHI site lie?",
+    "model_answer": "*How much to write: 6 lines + a sketch · 6 minutes*\n\n**(a)** <mark>Colonies 4, 7 and 11.</mark>\n\n**(b)** All twelve grew on ampicillin, so all have the plasmid: they are <u>transformants</u>. BamHI cuts inside <u>tetᴿ</u>. A gene inserted there breaks tetᴿ, so these cells cannot live on tetracycline. This is <mark>insertional inactivation</mark>.\n\n**(c)** From the <u>ampicillin plate</u>, at the same positions. On the tetracycline plate they are dead.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 172\" role=\"img\" aria-label=\"Three kinds of cell after transformation and how each behaves on ampicillin and on tetracycline\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"22\" y=\"28\" width=\"80\" height=\"62\" rx=\"28\" fill=\"#1F5FAD\" fill-opacity=\"0.15\"/><rect x=\"132\" y=\"28\" width=\"80\" height=\"62\" rx=\"28\" fill=\"#1F5FAD\" fill-opacity=\"0.15\"/><circle cx=\"172\" cy=\"59\" r=\"19\" stroke-width=\"2\"/><path d=\"M153.6,54.1A19,19,0,0,1,165.5,41.1\" stroke-width=\"6\" stroke-opacity=\"0.55\"/><path d=\"M175.3,40.3A19,19,0,0,1,190.7,62.3\" stroke-width=\"6\" stroke=\"#1F5FAD\"/><rect x=\"246\" y=\"28\" width=\"80\" height=\"62\" rx=\"28\" fill=\"#1F5FAD\" fill-opacity=\"0.15\"/><circle cx=\"286\" cy=\"59\" r=\"19\" stroke-width=\"2\"/><path d=\"M267.6,54.1A19,19,0,0,1,279.5,41.1\" stroke-width=\"6\" stroke-opacity=\"0.55\"/><path d=\"M289.3,40.3A19,19,0,0,1,297.7,44.0\" stroke-width=\"6\" stroke=\"#1F5FAD\"/><path d=\"M297.7,44.0A19,19,0,0,1,304.4,54.4\" stroke-width=\"7\" stroke=\"#E0B400\"/><path d=\"M304.4,54.4A19,19,0,0,1,304.7,62.3\" stroke-width=\"6\" stroke=\"#1F5FAD\"/><path d=\"M20,106H130M214,106H326M20,142H124M220,142H326\" stroke-width=\"0.8\" stroke-opacity=\"0.35\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"62\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">no plasmid</text><text x=\"172\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">plain pBR322</text><text x=\"286\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">recombinant</text><text x=\"62\" y=\"128\" text-anchor=\"middle\">dies</text><text x=\"62\" y=\"164\" text-anchor=\"middle\">dies</text><text x=\"172\" y=\"128\" text-anchor=\"middle\">grows</text><text x=\"172\" y=\"164\" text-anchor=\"middle\">grows</text><text x=\"286\" y=\"128\" text-anchor=\"middle\">grows</text><text x=\"286\" y=\"164\" text-anchor=\"middle\" font-weight=\"700\">dies</text><text x=\"172\" y=\"110\" text-anchor=\"middle\" font-size=\"11\">on ampicillin</text><text x=\"172\" y=\"146\" text-anchor=\"middle\" font-size=\"11\">on tetracycline</text></g>\n</svg>\n<figcaption>Three kinds of cell on two antibiotics.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- 4, 7 and 11\n- BamHI is in <u>tetᴿ</u>\n- <mark>insertional inactivation</mark>\n- pick from the <u>ampicillin</u> plate\n:::\n\n**Marks are lost for:** calling the nine that grew on both plates recombinant.",
+    "scheme": [
+      {
+        "step": "Colonies 4, 7 and 11",
+        "marks": 1
+      },
+      {
+        "step": "Insertion at BamHI inactivates tetᴿ; ampᴿ still works",
+        "marks": 1
+      },
+      {
+        "step": "Pick from the ampicillin plate",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q26",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Vectors for plants and animals",
+    "stem": "“We have learnt to transfer genes into plants and animals from pathogens.” Justify with one example each. What does “disarmed” mean?",
+    "hint": "Which bacterium makes a tumour in dicot plants?",
+    "model_answer": "*How much to write: 6 lines + a sketch · 6 minutes*\n\n**Plants:** <u>*Agrobacterium tumefaciens*</u> infects dicots. It delivers <mark>T-DNA from its Ti plasmid</mark> into plant cells, which become a tumour and make chemicals the pathogen needs.\n\n**Animals:** <mark>retroviruses</mark> carry their genes into animal cells and can turn normal cells cancerous.\n\n**Disarmed:** the disease-causing genes are <u>removed</u>, so the vector is no longer harmful, but it can still <u>deliver</u> a gene of interest.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 160\" role=\"img\" aria-label=\"Agrobacterium sends the T-DNA of its Ti plasmid into a chromosome of a plant cell\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"8\" y=\"34\" width=\"112\" height=\"84\" rx=\"36\" fill=\"#1F5FAD\" fill-opacity=\"0.15\"/><circle cx=\"64\" cy=\"76\" r=\"25\" stroke-width=\"2.4\"/><path d=\"M72.6,52.5A25,25,0,0,1,89.0,76.0\" stroke-width=\"7\" stroke=\"#E0B400\"/><path d=\"M128,76L168,76M162.7,73.1L168,76L162.7,78.9\" stroke-width=\"2\"/><rect x=\"178\" y=\"22\" width=\"158\" height=\"112\" rx=\"8\" stroke-width=\"3.4\"/><rect x=\"184\" y=\"28\" width=\"146\" height=\"100\" rx=\"5\" stroke-width=\"1\"/><ellipse cx=\"258\" cy=\"78\" rx=\"56\" ry=\"34\" fill=\"#1F5FAD\" fill-opacity=\"0.15\"/><path d=\"M214,76C224,66 232,88 244,78\" stroke-width=\"3\"/><path d=\"M244,78C252,70 258,88 268,80\" stroke-width=\"6\" stroke=\"#E0B400\"/><path d=\"M268,80C280,70 288,90 302,78\" stroke-width=\"3\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"64\" y=\"24\" text-anchor=\"middle\" font-weight=\"700\" font-style=\"italic\">Agrobacterium</text><text x=\"257\" y=\"14\" text-anchor=\"middle\" font-weight=\"700\">plant cell</text><text x=\"64\" y=\"136\" text-anchor=\"middle\">Ti plasmid with</text><text x=\"64\" y=\"151\" text-anchor=\"middle\">its T-DNA (gold)</text><text x=\"257\" y=\"151\" text-anchor=\"middle\">gold now in the chromosome</text></g>\n</svg>\n<figcaption>T-DNA (gold) moves from the Ti plasmid to a plant chromosome.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- *Agrobacterium*, <mark>Ti plasmid, T-DNA</mark>\n- <mark>retrovirus</mark>\n- disarmed: harm removed, <u>delivery kept</u>\n:::\n\n**Marks are lost for:** saying that the disarmed plasmid still makes a tumour.",
+    "scheme": [
+      {
+        "step": "Agrobacterium, Ti plasmid, T-DNA into plants",
+        "marks": 1
+      },
+      {
+        "step": "Retroviruses into animal cells",
+        "marks": 1
+      },
+      {
+        "step": "Disarmed: not pathogenic, still delivers genes",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q27",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Bioreactors",
+    "stem": "Why are bioreactors needed? Give three advantages of a stirred-tank bioreactor over a shake flask.",
+    "hint": "Volume first. Then list what an operator can control.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**Need:** small cultures <u>cannot yield appreciable quantities</u> of product. Bioreactors process <mark>100–1000 litres</mark> under optimum conditions.\n\n**Advantages over a shake flask:**\n\n1. <u>Temperature and pH</u> are measured and controlled.\n2. A <u>stirrer and sterile air</u> give even mixing and oxygen; foam is controlled.\n3. <u>Sampling ports</u> let small volumes be taken without spoiling the culture.\n\n:::tip Your answer must contain\n- large volume, <mark>100–1000 litres</mark>\n- three <u>different</u> advantages\n:::\n\n**Marks are lost for:** writing “better mixing” in three ways.",
+    "scheme": [
+      {
+        "step": "Large-scale production, 100–1000 litres",
+        "marks": 1
+      },
+      {
+        "step": "Temperature, pH and foam controlled",
+        "marks": 1
+      },
+      {
+        "step": "Oxygen and mixing; sampling ports",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q28",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Obtaining the product",
+    "stem": "A human gene is put into *E. coli* by a correct vector, yet no human protein is formed. Suggest two reasons and a remedy for each. What is the protein called when the experiment works?",
+    "hint": "Can bacteria remove introns? Can they read a human promoter?",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n1. **Introns:** the human gene has introns and <u>bacteria cannot remove them</u>. *Remedy:* use a DNA copy of the finished mRNA (<mark>cDNA</mark>), which has no introns.\n2. **Promoter:** the bacterium does not recognise the human promoter, so the gene is <u>not transcribed</u>. *Remedy:* put a <mark>bacterial promoter</mark> in front of the gene.\n\nThe product of a gene expressed in a different (heterologous) host is a <mark>recombinant protein</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 168\" role=\"img\" aria-label=\"A human gene with introns, its spliced messenger RNA, and the DNA copy made from it, joined to a bacterial promoter\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M100,24H336\" stroke-width=\"2\" stroke-opacity=\"0.5\"/><rect x=\"100\" y=\"16\" width=\"22\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"150\" y=\"16\" width=\"36\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"206\" y=\"16\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"256\" y=\"16\" width=\"32\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"306\" y=\"16\" width=\"30\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><path d=\"M218,40L218,58M220.9,52.7L218,58L215.1,52.7\" stroke-width=\"1.5\"/><rect x=\"148\" y=\"66\" width=\"22\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"170\" y=\"66\" width=\"36\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"206\" y=\"66\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"230\" y=\"66\" width=\"32\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"262\" y=\"66\" width=\"30\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><path d=\"M218,90L218,108M220.9,102.7L218,108L215.1,102.7\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"116\" width=\"46\" height=\"16\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.5\" stroke-width=\"1\"/><rect x=\"148\" y=\"116\" width=\"144\" height=\"16\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"8\" y=\"28\" font-weight=\"700\">human gene</text><text x=\"8\" y=\"78\" font-weight=\"700\">mRNA</text><text x=\"8\" y=\"128\" font-weight=\"700\">cDNA</text><text x=\"228\" y=\"54\" font-size=\"11\">introns cut out</text><text x=\"228\" y=\"104\" font-size=\"11\">reverse transcriptase</text><text x=\"123\" y=\"148\" text-anchor=\"middle\" font-size=\"11\">bacterial</text><text x=\"123\" y=\"161\" text-anchor=\"middle\" font-size=\"11\">promoter</text></g>\n</svg>\n<figcaption>From a gene with introns to a copy that a bacterium can use.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- introns → <u>cDNA</u>\n- promoter → <u>bacterial promoter</u>\n- <mark>recombinant protein</mark>\n:::\n\n**Marks are lost for:** saying that the genetic code of humans and bacteria is different: it is nearly universal.",
+    "scheme": [
+      {
+        "step": "Introns not removed; use cDNA",
+        "marks": 1
+      },
+      {
+        "step": "Human promoter not read; use a bacterial promoter",
+        "marks": 1
+      },
+      {
+        "step": "Recombinant protein",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q29",
+    "chapter": "ch-09",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "PCR",
+    "stem": "*A laboratory receives a throat swab. The virus carries RNA. The technician first makes DNA from it, then runs a PCR. Patient P’s sample gives a visible signal after 20 cycles, patient Q’s after 30 cycles. The signal appears when about 10¹⁰ copies are present.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Which enzyme makes DNA from the RNA of the virus?",
+        "model_answer": "Reverse transcriptase.",
+        "scheme": [
+          {
+            "step": "Reverse transcriptase",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Why is Taq polymerase used in the PCR and not the DNA polymerase of *E. coli*?",
+        "model_answer": "It is thermostable: it stays active at the high temperature that separates the strands.",
+        "scheme": [
+          {
+            "step": "Thermostable at denaturation temperature",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Which patient had more virus in the sample, and about how many times more?",
+        "model_answer": "P. Q needed 10 more cycles, and each cycle doubles the DNA, so P had about 2¹⁰, or 1000, times more.",
+        "scheme": [
+          {
+            "step": "Patient P",
+            "marks": 1
+          },
+          {
+            "step": "2¹⁰ ≈ 1000 times",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Each cycle doubles the copies, and 2¹⁰ is about 1000.",
+    "model_answer": "*How much to write: 1 line each for (A) and (B), 4 lines for (C) · 7 minutes*\n\n**(A)** <mark>Reverse transcriptase</mark> makes DNA from the viral RNA.\n\n**(B)** <u>Taq polymerase</u> is <mark>thermostable</mark>: it stays active at about 94 °C, when the strands are separated.\n\n**(C)** Copies at the end = copies at the start × 2ⁿ.\n\nPatient P: $N_0=\\dfrac{10^{10}}{2^{20}}\\approx\\dfrac{10^{10}}{10^{6}}=10^4$\n\nPatient Q: $N_0=\\dfrac{10^{10}}{2^{30}}\\approx\\dfrac{10^{10}}{10^{9}}=10$\n\nP had about <mark>1000 times more</mark> virus DNA at the start: a difference of 10 cycles is 2¹⁰.\n\n:::tip Your answer must contain\n- (A) <u>reverse transcriptase</u>\n- (B) thermostable at the denaturation step\n- (C) 2¹⁰ ≈ <mark>1000 times</mark>, P has more\n:::\n\n**Marks are lost for:** saying that Q has more virus because Q needed more cycles."
+  },
+  {
+    "id": "bio-09-q30",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Restriction enzymes and ligase",
+    "stem": "(a) Draw two DNA molecules from different sources cut by EcoRI and show how they form recombinant DNA. [3]<br>(b) What would happen if the two were cut by different enzymes, EcoRI and BamHI? [1]<br>(c) Name the bonds that hold the sticky ends before and after ligase acts. [1]",
+    "hint": "Sticky ends of EcoRI read AATT; those of BamHI read GATC.",
+    "model_answer": "*How much to write: a labelled drawing + 6 lines · 10 minutes*\n\n**(a)** EcoRI recognises <u>5′-GAATTC-3′</u> and cuts between <mark>G and A on both strands</mark>. Both DNAs get the same sticky ends (AATT). When mixed, the ends pair and <u>DNA ligase</u> joins them.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 180\" role=\"img\" aria-label=\"A gene with sticky ends fits between two matching ends of a cut vector, and ligase seals four gaps in the backbones\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"8\" y=\"34\" width=\"50\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"8\" y=\"54\" width=\"88\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"108\" y=\"34\" width=\"88\" height=\"17\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"146\" y=\"54\" width=\"88\" height=\"17\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"248\" y=\"34\" width=\"88\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"286\" y=\"54\" width=\"50\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M172,82L172,100M174.9,94.7L172,100L169.1,94.7\" stroke-width=\"1.5\"/><rect x=\"28\" y=\"112\" width=\"67\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"28\" y=\"132\" width=\"105\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"95\" y=\"112\" width=\"116\" height=\"17\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"133\" y=\"132\" width=\"116\" height=\"17\" rx=\"2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke-width=\"1\"/><rect x=\"211\" y=\"112\" width=\"105\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><rect x=\"249\" y=\"132\" width=\"67\" height=\"17\" rx=\"2\" fill=\"#1F5FAD\" fill-opacity=\"0.35\" stroke-width=\"1\"/><path d=\"M95,109V132\" stroke-width=\"2.6\"/><path d=\"M211,109V132\" stroke-width=\"2.6\"/><path d=\"M133,129V152\" stroke-width=\"2.6\"/><path d=\"M249,129V152\" stroke-width=\"2.6\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"77\" y=\"67\" text-anchor=\"middle\" font-size=\"11\">TTAA</text><text x=\"127\" y=\"47\" text-anchor=\"middle\" font-size=\"11\">AATT</text><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-size=\"11\">TTAA</text><text x=\"267\" y=\"47\" text-anchor=\"middle\" font-size=\"11\">AATT</text><text x=\"30\" y=\"24\" text-anchor=\"middle\" font-weight=\"700\">vector</text><text x=\"171\" y=\"24\" text-anchor=\"middle\" font-weight=\"700\">our gene</text><text x=\"314\" y=\"24\" text-anchor=\"middle\" font-weight=\"700\">vector</text><text x=\"172\" y=\"172\" text-anchor=\"middle\">dark marks: the four gaps ligase must seal</text></g>\n</svg>\n<figcaption>Vector and foreign gene, cut by the same enzyme, before and after ligase.</figcaption>\n</figure>\n\n**(b)** EcoRI leaves AATT and BamHI leaves GATC. These are <u>not complementary</u>, so the ends <mark>do not pair and no recombinant forms</mark>.\n\n**(c)** Before: <u>hydrogen bonds</u> between bases. After: <mark>phosphodiester bonds</mark> of the sugar–phosphate backbone.\n\n:::tip Your answer must contain\n- GAATTC with the cut shown on <u>both strands</u>\n- sticky ends drawn single-stranded\n- <u>ligase</u> named on the drawing\n- (b) ends do not match\n- (c) hydrogen, then <mark>phosphodiester</mark> bonds\n:::\n\n**Marks are lost for:** drawing the cut straight across both strands, which leaves no overhang.",
+    "scheme": [
+      {
+        "step": "Recognition site and cut on both strands",
+        "marks": 1
+      },
+      {
+        "step": "Sticky ends of both sources drawn and paired",
+        "marks": 1
+      },
+      {
+        "step": "Ligase joins them; recombinant DNA labelled",
+        "marks": 1
+      },
+      {
+        "step": "Different enzymes: ends do not match",
+        "marks": 1
+      },
+      {
+        "step": "Hydrogen bonds, then phosphodiester bonds",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q31",
+    "chapter": "ch-09",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "From gene to product",
+    "stem": "A company wants to make human growth hormone in *E. coli*. (a) Write the steps from the gene to a growing recombinant colony, naming the enzyme or method at each step. [3]<br>(b) How is the culture kept in its most active phase, and in what vessel? [1]<br>(c) What must be done before the hormone can be sold? [1]",
+    "hint": "Isolate, cut, amplify, join, transform, select.",
+    "model_answer": "*How much to write: 10–12 lines · 10 minutes*\n\n**(a)**\n\n1. **Isolate** pure DNA with the gene: <u>protease</u> and <u>ribonuclease</u> clean it, <u>chilled ethanol</u> precipitates it.\n2. **Amplify** the gene by <u>PCR</u> with *Taq* polymerase.\n3. **Cut** gene and plasmid with the <mark>same restriction enzyme</mark>.\n4. **Join** them with <mark>DNA ligase</mark>.\n5. **Transform** *E. coli* made competent with <u>Ca²⁺</u>: ice, 42 °C, ice.\n6. **Select** on <u>ampicillin</u>, then pick the recombinants by insertional inactivation.\n\n**(b)** <mark>Continuous culture</mark>: used medium is drained from one side as fresh medium enters from the other, so cells stay in the <u>log phase</u>. Vessel: a <u>stirred-tank bioreactor</u>.\n\n**(c)** <mark>Downstream processing</mark>: separation, purification and formulation with preservatives, then <u>clinical trials</u> and <u>quality control</u>.\n\n:::tip Your answer must contain\n- six steps <u>in order</u>, each with its enzyme or method\n- <mark>same enzyme</mark> for gene and vector\n- continuous culture, <u>log phase</u>, bioreactor\n- <mark>downstream processing</mark>, clinical trials\n:::\n\n**Marks are lost for:** steps without names of enzymes; leaving out selection.",
+    "scheme": [
+      {
+        "step": "Isolation and amplification",
+        "marks": 1
+      },
+      {
+        "step": "Same restriction enzyme and ligase",
+        "marks": 1
+      },
+      {
+        "step": "Transformation and selection",
+        "marks": 1
+      },
+      {
+        "step": "Continuous culture, log phase, bioreactor",
+        "marks": 1
+      },
+      {
+        "step": "Downstream processing, trials, quality control",
+        "marks": 1
+      }
+    ]
   }
 ]

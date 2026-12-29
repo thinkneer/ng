@@ -23,23 +23,28 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **EcoRI name:** *Escherichia coli*, strain RY13, first enzyme isolated.
 - **Exonuclease action:** removes nucleotides from DNA ends.
 - **Endonuclease action:** cuts at specific positions within DNA.
+- **Methyl groups on DNA:** protect the bacterium’s own sites from its restriction enzyme.
 - **Palindromic sequence:** sequence reading the same on both strands, 5′→3′.
 - **EcoRI recognition sequence:** 5′-GAATTC-3′; cuts between G and A.
 - **Sticky ends:** single-stranded overhangs that pair with complementary ends.
 - **DNA ligase:** joins DNA fragments; molecular glue.
+- **Hydrogen bonds in sticky ends:** hold matching ends until ligase seals the backbones.
 - **Agarose gel:** natural polymer from sea weeds; gel matrix for electrophoresis.
 - **DNA moves towards:** anode (DNA is negatively charged).
 - **Electrophoresis stain:** ethidium bromide; bright orange bands under UV.
 - **Elution of DNA:** extracting separated DNA bands from the gel.
+- **Copy number of plasmids:** one or two in some, 15–100 or more in others.
 - **Selectable marker:** identifies transformants; e.g. ampicillin, tetracycline resistance.
 - **Cloning site:** single recognition site for a restriction enzyme.
 - **pBR322 genes:** ampᴿ, tetᴿ, ori, rop.
 - **rop gene:** codes proteins for plasmid replication.
 - **Insertional inactivation:** foreign DNA inside a gene inactivates it.
+- **Replica plating:** copying colonies to the same positions on a second plate.
 - **Blue–white screening:** recombinants colourless; non-recombinants blue (β-galactosidase).
 - **Ti plasmid:** tumour-inducing plasmid of *Agrobacterium tumefaciens*; disarmed as vector.
 - **Animal vector:** disarmed retroviruses.
 - **Competent cells:** treated (e.g. Ca²⁺) to take up DNA.
+- **DNA and membranes:** DNA is hydrophilic, so it cannot cross a cell membrane.
 - **Heat shock:** ice → 42 °C → ice, helps DNA entry.
 - **Micro-injection method:** DNA injected into the animal cell nucleus.
 - **Biolistics (gene gun):** gold or tungsten particles coated with DNA, for plants.
@@ -49,9 +54,11 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **PCR primers:** small chemically synthesised oligonucleotides complementary to target ends.
 - **Taq polymerase:** thermostable DNA polymerase from *Thermus aquaticus*.
 - **Recombinant protein:** protein expressed from a foreign gene in a host.
+- **Heterologous host:** a different species in which a foreign gene is expressed.
 - **Continuous culture:** keeps cells in active log (exponential) phase.
 - **Bioreactor size, use:** vessel of 100–1000 L for large-scale biological production.
 - **Sparged stirred-tank:** sterile air bubbled for better oxygen transfer.
+- **Stirred tank over shake flask:** controls temperature, pH, foam; allows sampling and large volume.
 - **Downstream processing:** separation, purification, formulation, quality control.
 
 ## Key formulas
@@ -89,6 +96,8 @@ ori (copy number) [1] → selectable marker (antibiotic resistance) [1] → sing
 - PCR amplification: about one billion times.
 - Bioreactor systems: agitator, oxygen delivery, foam control, temperature, pH, sampling ports.
 - Drugs need before marketing: clinical trials and quality control.
+- Crossing over makes recombinant DNA in: pachytene of prophase I.
+- A circular plasmid with one site gives after cutting: one linear piece.
 
 ## Mark-losing traps
 
@@ -110,4 +119,12 @@ Insert at BamHI inactivates tetᴿ; the cells stay ampicillin-resistant.
 
 :::tip Taq polymerase source
 *Thermus aquaticus*, a heat-loving bacterium, not *E. coli*.
+:::
+
+:::tip Dead on the second plate
+Recombinants are the colonies missing on tetracycline. Pick the living cells from the ampicillin plate.
+:::
+
+:::tip Same on both strands
+A DNA palindrome is read 5′→3′ on both strands, not backwards along one strand.
 :::

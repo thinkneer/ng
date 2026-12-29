@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-09 Biotechnology: Principles (29 Dec 2026)**
+- A chapter of tools clicks when each tool is tied to its *sign*: a band, a thread, a colour, a colony that is missing. One fill on the last page lists step → sign.
+- Set the hardest exam idea (insertional inactivation) as the opening puzzle: two plates, the same picture solved at the end.
+- Follow one gene of fixed length (600 bp in pBR322's 4361) so that digests, gels and copies can all be worked out.
+- Plot map sites at their published positions; the crowded ones get leader lines. A pin fits well inside a plasmid ring.
+- Book exercises with no answer on our page: enzyme or DNA bigger, eukaryotic restriction enzymes, molar concentration (a Sheets problem: state the cell volume), crossing over as natural recombination, reporter enzymes.
+
 **Class 12 Biology ch-06 Evolution (29 Dec 2026)**
 - The student's own body is the best specimen: the same arm opens the chapter (bones shared with a dolphin) and closes it (72 cm = 4.5 billion years). Look for such an object before drawing anything.
 - Compare our old numbers with the *current* reprint: the book now prints 13.8 billion years, and a side note of ours was "correcting" a line that no longer exists.
