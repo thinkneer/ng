@@ -2,7 +2,7 @@
   {
     "id": "ch06-sign-line",
     "kind": "figure",
-    "title": "Sign line of f′(x)",
+    "title": "A curve over its sign line",
     "svg": "ref: notes#ch06-sign-line",
     "back": "Sign of $f'$ in each interval: + rising, − falling. + to − is a maximum; − to + a minimum.",
     "stars": 3,
@@ -16,7 +16,7 @@
     "kind": "figure",
     "title": "Open box from a square sheet",
     "svg": "ref: notes#ch06-open-box",
-    "back": "Cut squares of side $x$: $V=x(a-2x)^2$. Maximum at $x=\\dfrac a6$. For an 18 cm sheet: $x=3$ cm, $V=432$ cm³.",
+    "back": "Cut $x$: $V=x(a-2x)^2$, greatest at $x=\\dfrac a6$. For a 30 cm sheet: 5 cm, 2000 cm³.",
     "stars": 2,
     "tags": [
       "diagram",
@@ -101,5 +101,51 @@
     ],
     "back": "Maximum volume $=\\dfrac{2a^3}{27}$.",
     "stars": 2
+  },
+  {
+    "id": "three-readings",
+    "kind": "figure",
+    "title": "Three readings of one slope",
+    "svg": "ref: notes#ch06-three",
+    "back": "Size: how fast. Sign: up or down. Zero: stop and test.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "hills-and-corners",
+    "kind": "figure",
+    "title": "Hill, valley, step, corner",
+    "svg": "ref: notes#ch06-hills",
+    "back": "+ to − is a maximum, − to + a minimum. No sign change: neither. A corner counts too.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "water-in-a-cone",
+    "kind": "figure",
+    "title": "Water in a conical tank",
+    "svg": "ref: notes#ch06-cone-tank",
+    "back": "Similar triangles: $\\dfrac rh=\\dfrac RH$. Remove $r$, then differentiate.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "3-mark"
+    ]
+  },
+  {
+    "id": "cylinder-in-sphere",
+    "kind": "figure",
+    "title": "Cylinder inside a sphere",
+    "svg": "ref: notes#ch06-cylinder-sphere",
+    "back": "$r^2+\\dfrac{h^2}{4}=R^2$. Greatest volume at $h=\\dfrac{2R}{\\sqrt3}$.",
+    "stars": 3,
+    "tags": [
+      "diagram",
+      "5-mark"
+    ]
   }
 ]

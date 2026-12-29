@@ -288,6 +288,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **29 Dec, Class 12 Maths ch-06:** three separate topics (rates, intervals, maxima) became one by asking three things of the same number: its size, its sign, its zeros. Say it in the first paragraph and let each section answer one of the three.
+- A shared picture beats a formula for "best" questions: three cans of one volume with their metal written below, or a circle grown until it touches the curve.
+- A famous problem can show where the method *fails*: the ladder whose top passes the speed of light teaches that a derivative is only as good as the equation behind it.
+- Inline maths with several terms jumps to its own line on a phone and strands the next word or full stop. Keep the running sentence to short maths; put long expressions at the end of a line.
+- In JSON written from Python, look for a backslash before a prime (`C\\'(4)`): KaTeX reads it as an accent and prints it wrongly without an error.
 - **29 Dec, Class 12 Maths ch-05:** one act carries a long calculus chapter: *zoom in on the graph*. Joined, straight and steep become three looks at the same point, and the rules are only ways to answer "how steep?" when the formula is awkward.
 - Show the magnification as a slider with a smooth curve and a corner side by side: "the corner stays a corner" explains differentiability before any LHD or RHD.
 - Recipe anchors are searched one after another in the **book's** order. When a section will not link, its anchor usually sits earlier in the PDF than the one before it (exercise questions come after the next heading): swap the two lines.

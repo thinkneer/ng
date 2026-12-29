@@ -154,7 +154,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 
 ## Claimed
 
-- Class 12 maths ch-06 · 2026-12-29 02:41 UTC
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
@@ -330,7 +329,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] maths ch-03 · 28 Dec 2026
 - [x] maths ch-04 · 29 Dec 2026
 - [x] maths ch-05 · 29 Dec 2026
-- [ ] maths ch-06 (was ticked by mistake with Class 9 ch-06 on 14 Dec)
+- [x] maths ch-06 · 29 Dec 2026
 - [ ] maths ch-07
 - [ ] maths ch-08
 - [ ] maths ch-09
@@ -554,3 +553,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-28 21:35 UTC · Class 12 · maths ch-03 Matrices (detailed pass) · 4 → 21 sections on one question (who is in the rows, what is in the columns?), 12 own drawings, 1 living graph, first Sheets page of the chapter (routes on a map, a message locked by a matrix), 22 → 41 questions, deck 10 → 15, 2 new videos (Khan Academy India) + 1 admin-only, 4 new dictionary entries, 2 timeline events (1925, 1929), recipe 21/21 · X: not searched · next: maths ch-04
 - 2026-12-28 23:45 UTC · Class 12 · maths ch-04 Determinants (detailed pass) · 5 → 22 sections on one question (how much does this matrix stretch area, and is the answer zero?), 12 own drawings, 1 living graph, first Sheets page of the chapter (why a scanner must go round you, the answer that runs away), 20 → 42 questions, deck 10 → 15, 3 new videos (3Blue1Brown, Khan Academy India) + 1 admin-only, 3 new dictionary entries, 2 timeline events (1812, 1866), recipe 20/20 · X: not searched · next: maths ch-05
 - 2026-12-29 01:35 UTC · Class 12 · maths ch-05 Continuity and Differentiability (detailed pass) · 7 → 23 sections on one question (zoom in: is it joined, is it straight, how steep is it?), 11 own drawings, 2 new living graphs, first Sheets page of the chapter (the money that grows every instant, a curve made only of corners), 21 → 43 questions, deck 11 → 15, 3 new videos (3Blue1Brown, Khan Academy) + 1 admin-only, 5 new dictionary entries, 2 timeline events (1683, 1872), recipe 21/21 · X: not searched · next: maths ch-06
+- 2026-12-29 02:41 UTC · Class 12 · maths ch-06 Application of Derivatives (detailed pass) · 5 → 23 sections on one question (how big is the slope, which sign has it, where is it zero?), 13 own drawings (5 with pins), first Sheets page of the chapter (largest cone in a sphere, the ladder that breaks the speed of light, where an artery should branch), 20 → 45 questions, deck 11 → 15, 3 new videos (Khan Academy), 3 new dictionary entries, 2 timeline events (1615, 1926), recipe 21/21 · X: not searched · next: maths ch-07

@@ -14584,34 +14584,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "about 9 marks in the 2026–27 sample paper (Unit III Calculus: 35)",
-                      "summary": "Rate of change · increasing and decreasing functions · local and absolute maxima and minima · optimisation word problems",
-                      "questions": 20,
+                      "summary": "How big, which sign, where zero? · rates of change · increasing and decreasing · local and absolute maxima and minima · optimisation: boxes, cans, solids inside solids, nearest points, prices",
+                      "questions": 45,
                       "question_types": {
-                        "mcq": 6,
-                        "ar": 2,
-                        "vsa2": 4,
-                        "sa3": 3,
-                        "la5": 2,
-                        "case": 3
+                        "mcq": 11,
+                        "ar": 4,
+                        "vsa2": 7,
+                        "sa3": 11,
+                        "la5": 7,
+                        "case": 5
                       },
                       "diagrams": [],
                       "blocks": {
-                        "video": 3,
-                        "numerical": 4,
+                        "figure": 5,
+                        "fill": 7,
                         "mnemonic": 2,
-                        "graph": 1,
+                        "video": 6,
+                        "numerical": 12,
+                        "explain": 2,
+                        "draw": 5,
+                        "graph": 2,
                         "steps": 2,
-                        "draw": 2,
-                        "fill": 1,
-                        "compare": 1
+                        "compare": 1,
+                        "derive": 1
                       },
-                      "words": 2685,
-                      "read_minutes": 7,
+                      "words": 4944,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
                       "likely": 3,
                       "book": {
                         "file": "lemh106",
@@ -14625,27 +14633,91 @@
                         "sections": [
                           {
                             "at": "6.2 Rate of Change of",
-                            "notes": "Rate of change"
+                            "notes": "How fast, compared with what?"
+                          },
+                          {
+                            "at": "Example 2 The volume",
+                            "notes": "Two rates tied together"
+                          },
+                          {
+                            "at": "Example 5 The total cost",
+                            "notes": "The cost of one more"
                           },
                           {
                             "at": "6.3 Increasing and Decreasing Functions",
-                            "notes": "Increasing and decreasing functions"
+                            "notes": "Up, down, or neither"
+                          },
+                          {
+                            "at": "Theorem 1 Let f be",
+                            "notes": "The sign test"
+                          },
+                          {
+                            "at": "Example 9 Prove that",
+                            "notes": "Once round the circle"
+                          },
+                          {
+                            "at": "Example 10 Find the intervals",
+                            "notes": "The sign line"
+                          },
+                          {
+                            "at": "For what values of a",
+                            "notes": "Look at the worst point"
                           },
                           {
                             "at": "6.4 Maxima and Minima",
-                            "notes": "Local maxima and minima"
+                            "notes": "Highest and lowest without calculus"
+                          },
+                          {
+                            "at": "Definition 4 Let f be",
+                            "notes": "Hills, valleys, steps and corners"
+                          },
+                          {
+                            "at": "Theorem 4 (Second Derivative Test)",
+                            "notes": "Let the bend decide"
+                          },
+                          {
+                            "at": "Example 22 Find two positive",
+                            "notes": "Five lines for every word problem"
                           },
                           {
                             "at": "Example 23 Find the shortest distance",
-                            "notes": "Optimisation word problems"
+                            "notes": "The nearest point"
+                          },
+                          {
+                            "at": "Example 26 Prove that",
+                            "notes": "One solid inside another"
                           },
                           {
                             "at": "6.4.1 Maximum and Minimum Values",
-                            "notes": "Absolute maximum and minimum on a closed interval"
+                            "notes": "Check the ends too"
+                          },
+                          {
+                            "at": "Show that the right circular cylinder",
+                            "notes": "Same volume, less metal"
+                          },
+                          {
+                            "at": "Example 31 A water tank",
+                            "notes": "A cone: lose one letter first"
+                          },
+                          {
+                            "at": "Example 32 A man",
+                            "notes": "A shadow has two speeds"
+                          },
+                          {
+                            "at": "Example 33 Find intervals",
+                            "notes": "Squares do not change the sign"
+                          },
+                          {
+                            "at": "Example 36 An open topped",
+                            "notes": "The open box"
+                          },
+                          {
+                            "at": "Example 37 Manufacturer",
+                            "notes": "Price, profit and the case study"
                           }
                         ]
                       },
-                      "cards": 11,
+                      "cards": 15,
                       "mnemonics": 9
                     },
                     {

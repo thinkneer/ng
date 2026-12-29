@@ -20,17 +20,27 @@ Type tags: `S` solve / find · `P` prove / show · `W` word problem · `MCQ` 1-m
 - **Marginal revenue:** $\dfrac{dR}{dx}$.
 - **Increasing on $I$:** $x_1<x_2\Rightarrow f(x_1)\le f(x_2)$.
 - **Strictly increasing on $I$:** $x_1<x_2\Rightarrow f(x_1)<f(x_2)$.
+- **Three readings of a slope:** size, how fast; sign, up or down; zero, stop and test.
+- **Rate of area of a circle with respect to $r$:** $2\pi r$, its circumference.
+- **Rate of volume of a sphere with respect to $r$:** $4\pi r^2$, its surface area.
+- **Even power of a factor in $f'$:** the sign does not change there.
 - **Critical point:** $c$ in the domain where $f'(c)=0$ or $f$ is not differentiable.
 - **Point of inflection:** $f'$ does not change sign as $x$ passes through $c$.
 - **First derivative test, maximum:** $f'$ changes from $+$ to $-$ at $c$.
 - **First derivative test, minimum:** $f'$ changes from $-$ to $+$ at $c$.
 - **Absolute extremes on $[a,b]$:** compare $f$ at critical points and at $a$, $b$.
+- **Closed interval, continuous function:** always has a greatest and a least value.
+- **Shortest distance problems:** make $D^2$ least, then take the root.
 - **Not in boards 2026–27:** tangents and normals, approximations.
 
 ## Key formulas
 
 :::formula Related rates (chain rule)
 $\dfrac{dy}{dt}=\dfrac{dy}{dx}\cdot\dfrac{dx}{dt}$
+:::
+
+:::formula Level in a filling tank
+$\dfrac{dh}{dt}=\dfrac{\text{inflow}}{\text{area of the water surface}}$
 :::
 
 :::formula Test for a strictly increasing function
@@ -65,12 +75,16 @@ $V=\dfrac13\pi r^2h$,   CSA $=\pi rl$,   $l^2=r^2+h^2$
 $h=2r$ (height equals diameter)
 :::
 
-:::formula Cylinder of maximum volume in a sphere of radius $R$
-$h=\dfrac{2R}{\sqrt3}$,   $V_{\max}=\dfrac{4\pi R^3}{3\sqrt3}$
+:::formula Cylinder of maximum volume in a sphere
+Sphere of radius $R$: $h=\dfrac{2R}{\sqrt3}$,   $V_{\max}=\dfrac{4\pi R^3}{3\sqrt3}$
 :::
 
-:::formula Cone of maximum volume in a sphere of radius $R$
-$h=\dfrac{4R}{3}$,   $V_{\max}=\dfrac{8}{27}$ of the sphere's volume
+:::formula Cone of maximum volume in a sphere
+Sphere of radius $R$: $h=\dfrac{4R}{3}$,   $V_{\max}=\dfrac{8}{27}$ of the sphere's volume
+:::
+
+:::formula Cylinder of maximum volume in a cone
+height $=\dfrac h3$,   volume $=\dfrac49$ of the cone
 :::
 
 :::formula Cone of given slant height, maximum volume
@@ -81,12 +95,12 @@ semi-vertical angle $=\tan^{-1}\sqrt2$,   $h=\dfrac{l}{\sqrt3}$
 a square
 :::
 
-:::formula Open box from a square sheet of side $a$
-cut squares of side $x=\dfrac a6$
+:::formula Open box from a square sheet
+Sheet of side $a$: cut squares of side $x=\dfrac a6$
 :::
 
-:::formula Window (rectangle + semicircle) of perimeter $P$, maximum light
-radius $r=\dfrac{P}{\pi+4}$, height of rectangle $=r$
+:::formula Window (rectangle + semicircle), maximum light
+Perimeter $P$: radius $r=\dfrac{P}{\pi+4}$, height of rectangle $=r$
 :::
 
 ## Answer skeletons
@@ -105,12 +119,16 @@ Figure, variables, condition [1] → function of one variable [1] → derivative
 $f'(x)$ factorised, zeros [1] → sign of $f'$ in each interval (number line) [1] → state the intervals [1].
 :::
 
-:::skeleton S · Absolute maximum / minimum on $[a,b]$ (3 marks)
+:::skeleton S · Absolute maximum / minimum on a closed interval (3 marks)
 $f'(x)=0$, critical points in $[a,b]$ [1] → $f$ at critical points and at $a$, $b$ [1] → largest and smallest, with where they occur [1].
 :::
 
 :::skeleton S · Local maximum / minimum values (3 marks)
 $f'(x)=0$ [1] → sign of $f''$ at each point [1] → the values $f(c)$ [1].
+:::
+
+:::skeleton W · Shortest distance (3 marks)
+Point on the curve in one letter, $Z=D^2$ [1] → $Z'=0$, solve [1] → $Z''>0$, the point **and** the distance [1].
 :::
 
 ## Quick 1-mark facts (MCQ, A–R)
@@ -127,6 +145,9 @@ $f'(x)=0$ [1] → sign of $f''$ at each point [1] → the values $f(c)$ [1].
 - Maximum value of $\sin x\cos x$: $\dfrac12$.
 - Extrema of $x+\dfrac1x$: local minimum 2 at $x=1$, local maximum $-2$ at $x=-1$.
 - Maximum value of $\dfrac{\log x}{x}$: $\dfrac1e$, at $x=e$.
+- Interval where $xe^{-x}$ increases: $x\le1$.
+- $x^4$ at $x=0$: $f''=0$, yet a minimum.
+- $f(x)=x$ on the open interval $(0,1)$: no greatest value, no least value.
 - Stationary point of $x^x$: $x=\dfrac1e$.
 
 ## Mark-losing traps
@@ -149,4 +170,12 @@ A decreasing quantity has a negative rate; state "decreases at" with cm/s, cm²/
 
 :::tip End points
 For absolute extremes, evaluate $f$ at both end points and drop critical points outside $[a,b]$.
+:::
+
+:::tip Shadow or its tip
+The tip of a shadow moves at the walker's speed **plus** the rate at which the shadow lengthens.
+:::
+
+:::tip Zero slope proves nothing
+$f'(c)=0$ gives a suspect only. $x^3$ at 0 is level and still climbing.
 :::
