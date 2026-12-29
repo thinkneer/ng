@@ -5,7 +5,7 @@
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
-import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName } from '../guide.js';
+import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo } from '../guide.js';
 
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
 const dated = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
@@ -146,6 +146,7 @@ function mountDay(box, st, renderMarkdown, again, openGroup) {
     form('#gd-week', async (f) => { const t = write(st.check, checked, f.querySelector('textarea').value); if (!t) { toast('Tap at least one'); return false; } await saveNote(`week:${ymd()}`, t); return true; });
     for (const [i, g] of groups.entries()) if (plan.notes[g]) { const note = await renderMarkdown(plan.notes[g], { eager: true }); if (when === date) box.querySelector(`[data-group="${i}"] [data-note]`)?.replaceChildren(note); }
     for (const [i, a] of plan.acts.entries()) { const how = await renderMarkdown(a.body, { eager: true }); if (when === date) box.querySelector(`[data-act="${i}"] [data-how]`)?.replaceChildren(how); }
+    if (when === date) await addHow(box, plan.acts, renderMarkdown, () => when === date);
   };
   return show().then(() => { if (openGroup) box.querySelector(`[data-group="${openGroup}"]`)?.scrollIntoView({ block: 'start' }); });
 }
@@ -186,6 +187,20 @@ function homeHtml(st, mine) {
     <p class="gd__label">More</p><div class="list">${link('log', "The day's notes", 'One line about today, and the days before')}${st.questions.length ? link('notes', st.startTitle, st.start ? 'The plan is made from these' : 'Tell us a little, and the plan starts from there') : ''}${link('pages', 'Learn', mine ? 'Short pages, and ask anything' : 'Short pages')}</div>`;
 }
 
+/** The bottom of an activity: a line drawing of how it is done, then a video. '' when there is none yet. */
+export async function howNode(how, renderMarkdown) {
+  const box = document.createElement('div');
+  if (!how) return box;
+  box.className = 'gd__see';
+  if (how.art) { const { cleanSvg } = await import('../markdown.js'); box.innerHTML = `<div class="gd__draw">${await cleanSvg(how.art)}</div>`; }
+  if (how.body.trim()) box.append(await renderMarkdown(how.body, { eager: true }));
+  return box;
+}
+async function addHow(box, acts, renderMarkdown, still = () => true) {
+  const how = await howTo(acts.map((a) => a.name));
+  for (const [i, a] of acts.entries()) if (how[a.name]) { const node = await howNode(how[a.name], renderMarkdown); if (still()) box.querySelector(`[data-act="${i}"] [data-how]`)?.append(node); }
+}
+
 /** One day's plan, to read before it comes or look back at. */
 async function mountPlan(box, st, date, renderMarkdown) {
   const x = dayOf(st, date), today = date === ymd();
@@ -195,6 +210,7 @@ async function mountPlan(box, st, date, renderMarkdown) {
   box.querySelector('[data-intro]').replaceChildren(await renderMarkdown(x.plan.intro, { eager: true }));
   for (const [i, a] of x.plan.acts.entries()) box.querySelector(`[data-act="${i}"] [data-how]`).replaceChildren(await renderMarkdown(a.body, { eager: true }));
   for (const [i, t] of Object.values(x.plan.notes).entries()) box.querySelector(`[data-note="${i}"]`).replaceChildren(await renderMarkdown(t, { eager: true }));
+  await addHow(box, x.plan.acts, renderMarkdown);
 }
 
 /** The pages that are about the days, for the admin and the helper. */

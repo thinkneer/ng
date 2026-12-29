@@ -11,7 +11,7 @@ import * as T from '../timetable.js';
 import { todaysRead } from '../daily.js';
 import { goalGrid, miniGrid } from '../goal.js';
 import * as GW from '../goal-week.js';
-import { canSee as admin, mayRead, mayHelp, guideName, freshName } from '../guide.js';
+import { canSee as admin, mayRead, mayHelp, guideName, guideTile, freshDoor } from '../guide.js';
 
 function greeting() {
   const h = new Date().getHours();
@@ -105,7 +105,14 @@ async function dailyCard() {
     <a class="daily__all" href="#/topics">All articles by topic</a></section>`;
 }
 
-const guideDoor = (line) => `<a class="door door--guide pressable" href="#/guide"><span class="door__ic">${icon('lock', { size: 22 })}</span><span class="door__txt"><span class="door__t">${esc(guideName())}</span><span class="door__s">${line}</span></span></a>`;
+// The private guide's door: a large picture when its owner has given it one (kept with the guide, not in the repo), else a quiet strip.
+const guideDoor = (line) => {
+  const t = guideTile();
+  return t ? `<a class="door door--guide door--pic pressable" href="#/guide"><img class="door__pic" alt="" src="data:image/svg+xml,${encodeURIComponent(t.art)}"><span class="door__txt"><span class="door__t">${esc(guideName())}</span><span class="door__s">${esc(t.line || line)}</span></span></a>`
+    : quietDoor(line);
+};
+const OWNER = 'Only you and those you choose';
+const quietDoor = (line) => `<a class="door door--guide pressable" href="#/guide"><span class="door__ic">${icon('lock', { size: 22 })}</span><span class="door__txt"><span class="door__t">${esc(guideName())}</span><span class="door__s">${line}</span></span></a>`;
 
 export async function home() {
   const s = store.settings;
@@ -141,13 +148,13 @@ export async function home() {
         <a class="door door--library pressable" href="#/library"><span class="door__ic">${raw(icon('book', { size: 26 }))}</span><span class="door__t">Library</span><span class="door__s">Stories, poems and big ideas</span><span class="door__s">English and हिन्दी</span></a>
         <a class="door door--career pressable" href="#/career"><span class="door__ic">${raw(icon('route', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Career</span><span class="door__s">${career ? `Your class: ${mineName}` : 'Fields to work in, deep study, study abroad'}</span></span></a>
         <a class="door door--goal pressable" href="#/goal"><span class="door__txt"><span class="door__t">Goal grid</span><span class="door__s">${grid.goal.trim() || 'One goal, the eight things it needs, 64 small steps'}</span>${week.of ? raw(`<span class="door__score"><b>${week.got}</b> of ${week.of} this week</span>`) : ''}</span><span class="door__grid">${raw(miniGrid(grid, (id) => GW.depth(kept[id])))}</span></a>
-        ${admin() ? raw(guideDoor('Only you and those you choose')) : ''}
+        ${admin() ? raw(guideDoor(OWNER)) : ''}
       </nav>
       ${raw(await dailyCard())}
       ${pwa.installable && !store.flag('install-dismissed') ? raw(`<div class="card mt-6 install-banner" id="install-card"><div class="row"><span class="list__leading list__leading--soft">${icon('install')}</span><div class="grow"><div class="t-headline">Install ng on this device</div><div class="t-2 t-footnote">Opens full-screen and works offline.</div></div></div><div class="row mt-4"><button class="btn btn--sm" type="button" data-install>Install</button><button class="btn btn--sm btn--ghost" type="button" data-install-later>Not now</button></div></div>`) : ''}`,
     mount(el) {
-      const named = () => freshName().then((n) => { const t = el.querySelector('.door--guide .door__t'); if (t) t.textContent = n; }).catch(() => {});
-      if (admin()) named(); else mayRead().then(async (ok) => { if (!ok) return; const help = await mayHelp(); if (el.isConnected && !el.querySelector('.door--guide')) el.querySelector('.doors').insertAdjacentHTML(help ? 'afterbegin' : 'beforeend', guideDoor(help ? 'Today, and how it went' : 'Shared with you')); named(); }); // asked after the page shows, so Home never waits for it
+      const fresh = (line) => freshDoor().then(() => { const d = el.querySelector('.door--guide'), now = guideDoor(line); if (d && d.dataset.was !== now) { d.insertAdjacentHTML('afterend', now); d.nextElementSibling.dataset.was = now; d.remove(); } }).catch(() => {});
+      if (admin()) fresh(OWNER); else mayRead().then(async (ok) => { if (!ok) return; const help = await mayHelp(), line = help ? 'Today, and how it went' : 'Shared with you'; if (el.isConnected && !el.querySelector('.door--guide')) el.querySelector('.doors').insertAdjacentHTML(help ? 'afterbegin' : 'beforeend', guideDoor(line)); fresh(line); }); // asked after the page shows, so Home never waits for it
       el.querySelector('[data-install]')?.addEventListener('click', () => pwa.promptInstall());
       el.querySelector('[data-install-later]')?.addEventListener('click', () => { store.setFlag('install-dismissed', true); el.querySelector('#install-card')?.remove(); });
     },

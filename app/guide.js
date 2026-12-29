@@ -1,6 +1,6 @@
 // The private guide (#/guide: the admin, and the member or two the admin lets read its pages). The repo and the site are public, so this file holds no word of what the guide
 // says: its pages, the admin's questions and the answers live only in Supabase (supabase/migrations/018_private_notes.sql,
-// admin-only rows; 019_private_readers.sql, who else may read the pages; 020_private_helper.sql, who also keeps the days). Only the guide's title is kept on the phone, for its door on Home. The local test server uses invented rows on the device.
+// admin-only rows; 019_private_readers.sql, who else may read the pages; 020_private_helper.sql, who also keeps the days). Only what its door on Home shows (title, picture, line) is kept on the phone. The local test server uses invented rows on the device.
 import { store } from './store.js';
 import { db, enabled } from './db.js';
 import { TOYS } from './toys.js';
@@ -60,16 +60,16 @@ const isMissing = (e) => /PGRST20[245]|42P01|42703|could not find the table/i.te
 /** The pages in reading order and the admin's questions, newest first: { pages, asks, missing } (missing = 018 has not been run yet). */
 export async function load() {
   let rows;
-  if (!(await enabled())) rows = store.get(LOCAL, []);
+  if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => !isHow(r.slug));
   else {
-    const { data, error } = await (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at');
+    const { data, error } = await (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,slug.not.like.how-*');
     if (error) { if (isMissing(error)) return { pages: [], asks: [], missing: true }; throw error; }
     rows = data || [];
   }
   const helper = !canSee() && await mayHelp();
   if (!canSee()) rows = rows.filter((r) => r.kind === 'page' || (helper && isDaily(r))); // the database sends them nothing else
   const all = rows.filter((r) => r.kind === 'page').sort((a, b) => a.sort - b.sort), said = rows.filter((r) => r.kind === 'ask');
-  keepName(all.find((r) => r.slug === 'home')?.section);
+  keepDoor(all);
   const words = (slug) => all.find((r) => r.slug === slug)?.body || '';
   const dated = (k) => said.filter((r) => isDaily(r) && r.about.startsWith(`${k}:`)).map((r) => ({ ...r, date: r.about.slice(k.length + 1) })).sort((a, b) => b.date.localeCompare(a.date));
   return {
@@ -85,8 +85,9 @@ export async function load() {
 }
 
 // Pages that are not read but give the front page its words, so they stay out of the repo: 'today' (a plan), 'day' and 'week'
-// (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question"), 'rules' (for the nightly run).
-const FORMS = ['today', 'day', 'week', 'start', 'rules'];
+// (rows of taps, "Label: one | two"), 'start' (the first questions, "Label: question"), 'rules' (for the nightly run),
+// 'tile' (the picture of the door on Home, and its line).
+const FORMS = ['today', 'day', 'week', 'start', 'rules', 'tile'];
 const rowsOf = (t) => t.split('\n').map((l) => l.match(/^([^:]+):\s*(.+\|.+)$/)).filter(Boolean).map((m) => ({ label: m[1].trim(), options: m[2].split('|').map((o) => o.trim()).filter(Boolean) }));
 
 /** The rows of a day. After a "## Name" line they belong to that group (a card of its own, one choice a row). A row is taps
@@ -108,15 +109,32 @@ export function dayRows(text) {
   return rows;
 }
 
-// The guide's own title is the 'section' of its front page, so it too stays out of the repo.
-const NAME = 'guide.name';
-const keepName = (n) => { if (n) store.set(NAME, n); return n || guideName(); };
+// The guide's own title is the 'section' of its front page, and the picture of its door is the 'art' of the page 'tile', so they too stay out of the repo.
+const NAME = 'guide.name', TILE = 'guide.tile';
+function keepDoor(rows) {
+  const n = rows.find((r) => r.slug === 'home')?.section, t = rows.find((r) => r.slug === 'tile');
+  if (n) store.set(NAME, n);
+  if (n) store.set(TILE, t?.art ? { art: t.art, line: t.line || '' } : null);
+}
 export const guideName = () => store.get(NAME, '') || 'Private guide';
-/** The title as it is now (Home shows the kept one first). */
-export async function freshName() {
-  if (!(await enabled())) return keepName(store.get(LOCAL, []).find((r) => r.slug === 'home')?.section);
-  const { data } = await (await db()).from('private_notes').select('section').eq('slug', 'home').maybeSingle();
-  return keepName(data?.section);
+export const guideTile = () => store.get(TILE, null);
+/** The door as it is now (Home shows the kept one first). */
+export async function freshDoor() {
+  if (!(await enabled())) return keepDoor(store.get(LOCAL, []));
+  const { data } = await (await db()).from('private_notes').select('slug, section, line, art').in('slug', ['home', 'tile']);
+  return keepDoor(data || []);
+}
+
+// How to do an activity: a page 'how-<its name>' with a drawing (art) and a video (body, Markdown). Asked for only when a plan is opened.
+const isHow = (slug) => /^how-/.test(slug || '');
+export const howSlug = (name) => `how-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`.slice(0, 60);
+/** { activity name: { art, body } } for those that have one; none when it cannot be asked (the words are enough to play). */
+export async function howTo(names) {
+  const slugs = names.map(howSlug);
+  let rows;
+  if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => slugs.includes(r.slug));
+  else { try { rows = (await (await db()).from('private_notes').select('slug, art, body').in('slug', slugs)).data || []; } catch { rows = []; } }
+  return Object.fromEntries(names.map((n, i) => [n, rows.find((r) => r.slug === slugs[i])]).filter(([, r]) => r));
 }
 
 // What the days are made of (020): one row (kind 'ask') for each 'about', so plain readers never get it: 'start' (the first

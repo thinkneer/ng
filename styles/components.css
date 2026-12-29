@@ -773,7 +773,12 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .door--guide::after { display: none; }
 .door--guide .door__ic { margin: 0; padding: 0; line-height: 0; }
 .door--guide .door__t, .door--guide .door__s { display: block; }
+.door--pic { flex-direction: column; justify-content: flex-end; align-items: flex-start; aspect-ratio: 6 / 5; max-height: 21rem; width: 100%; box-sizing: border-box; color: #fff; background: linear-gradient(165deg, #2B1B5E, #5B2E86 48%, #8A3D7E 78%, #24123F); }
+.door__pic { position: absolute; z-index: -1; right: 0; bottom: 0; height: 100%; aspect-ratio: 6 / 5; }
+.door--pic .door__t { font-size: 1.75rem; line-height: 1.15; } .door--pic .door__s { color: rgba(255,255,255,.88); }
+@media (min-width: 430px) { .door__pic { -webkit-mask: linear-gradient(90deg, transparent, #000 22%); mask: linear-gradient(90deg, transparent, #000 22%); } }
 .gd { max-width: 42rem; }
+.gd__see { margin-top: var(--s-4); } .gd__draw svg { display: block; width: 100%; height: auto; border-radius: 14px; }
 .gd__art { margin: 0 0 var(--s-4); } .gd__art svg { display: block; width: 100%; height: auto; }
 .gd__h { margin: var(--s-6) 0 var(--s-3); font-size: 1.15rem; }
 .gd__asks { display: grid; gap: var(--s-3); margin-top: var(--s-3); }
