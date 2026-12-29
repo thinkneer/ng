@@ -9000,12 +9000,12 @@
       "id": "11",
       "name": "Class 11",
       "board_year": false,
-      "status": "coming-soon",
+      "status": "live",
       "streams": [
         {
           "id": "science",
           "name": "Science",
-          "status": "coming-soon",
+          "status": "live",
           "subjects": [
             {
               "id": "physics",
@@ -9035,9 +9035,444 @@
               "id": "biology",
               "name": "Biology",
               "short": "Biology",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "044",
+              "status": "live",
+              "path": "content/class-11/science/biology",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "Diversity of Living Organisms",
+                  "colour": "2E8B3A",
+                  "marks": 15,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "The Living World",
+                      "unit": "I",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit I Diversity of Living Organisms = 15 marks (shared by Ch 1–4, CBSE 2026–27)",
+                      "summary": "Species and biodiversity · identification and nomenclature · binomial names and their rules · taxonomy and systematics · seven ranks from species to kingdom · three domains, all held by one question: how far up must two living things climb before they meet?",
+                      "questions": 26,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "case": 2,
+                        "la5": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 9,
+                        "numerical": 2,
+                        "fill": 15,
+                        "figure": 7,
+                        "draw": 4,
+                        "mnemonic": 3,
+                        "steps": 1,
+                        "compare": 1,
+                        "video": 2,
+                        "graph": 1
+                      },
+                      "words": 3493,
+                      "read_minutes": 13,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kebo101",
+                        "pages": [
+                          3,
+                          9
+                        ],
+                        "drop": [
+                          "Organisms with their Taxonomic",
+                          "Genus Family Order Class",
+                          "Homo sapiens Homo",
+                          "Musca Muscidae",
+                          "Mangifera Anacardiaceae",
+                          "Triticum Poaceae",
+                          "Angiospermae"
+                        ],
+                        "end_before": "=SUMMARY",
+                        "sections": [
+                          {
+                            "at": "If you look around you",
+                            "notes": "Each different kind is a species"
+                          },
+                          {
+                            "at": "As stated earlier, there are",
+                            "notes": "One plant, many names"
+                          },
+                          {
+                            "at": "Hence, there is a need",
+                            "notes": "Know it before you name it"
+                          },
+                          {
+                            "at": "In order to facilitate the",
+                            "notes": "One rule book for everyone"
+                          },
+                          {
+                            "at": "Biologists follow universally accepted",
+                            "notes": "Two words for every species"
+                          },
+                          {
+                            "at": "Biological names are generally",
+                            "notes": "Write it without losing the mark"
+                          },
+                          {
+                            "at": "Since it is nearly impossible",
+                            "notes": "Why put things in groups at all?"
+                          },
+                          {
+                            "at": "For example, we easily recognise",
+                            "notes": "A taxon is a group you can name"
+                          },
+                          {
+                            "at": "Hence, based on characteristics, all",
+                            "notes": "Taxonomy: four jobs in a row"
+                          },
+                          {
+                            "at": "Human beings were, since long,",
+                            "notes": "Systematics: who is related to whom?"
+                          },
+                          {
+                            "at": "1.2 TAXONOMIC CATEGORIES",
+                            "notes": "Boxes inside boxes"
+                          },
+                          {
+                            "at": "1.2.1 Species",
+                            "notes": "Species: the smallest box"
+                          },
+                          {
+                            "at": "1.2.2 Genus",
+                            "notes": "Genus: close relatives together"
+                          },
+                          {
+                            "at": "1.2.3 Family",
+                            "notes": "Family: related genera"
+                          },
+                          {
+                            "at": "1.2.4 Order",
+                            "notes": "Order: families that share a little"
+                          },
+                          {
+                            "at": "1.2.5 Class",
+                            "notes": "Class: related orders"
+                          },
+                          {
+                            "at": "1.2.6 Phylum",
+                            "notes": "Phylum, or division in plants"
+                          },
+                          {
+                            "at": "1.2.7 Kingdom",
+                            "notes": "Kingdom: the largest of the seven"
+                          },
+                          {
+                            "at": "Look at the hierarchy in",
+                            "notes": "Each step up: more members, less in common"
+                          },
+                          {
+                            "at": "Table 1.1 indicates the taxonomic",
+                            "notes": "Four living things on the ladder"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 10
+                    },
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Biological Classification",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Plant Kingdom",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Animal Kingdom",
+                      "unit": "I",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "Structural Organisation in Plants and Animals",
+                  "colour": "B0204F",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Morphology of Flowering Plants",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "Anatomy of Flowering Plants",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Structural Organisation in Animals",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 7
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "Cell: Structure and Functions",
+                  "colour": "6A3FA0",
+                  "marks": 15,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Cell: The Unit of Life",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Biomolecules",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Cell Cycle and Cell Division",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "Plant Physiology",
+                  "colour": "0E8A7E",
+                  "marks": 12,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Photosynthesis in Higher Plants",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Respiration in Plants",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 4
+                    },
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Plant Growth and Development",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "Human Physiology",
+                  "colour": "1F5FAD",
+                  "marks": 18,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Breathing and Exchange of Gases",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-15",
+                      "number": 15,
+                      "title": "Body Fluids and Circulation",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-16",
+                      "number": 16,
+                      "title": "Excretory Products and their Elimination",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-17",
+                      "number": 17,
+                      "title": "Locomotion and Movement",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-18",
+                      "number": 18,
+                      "title": "Neural Control and Coordination",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 2
+                    },
+                    {
+                      "id": "ch-19",
+                      "number": 19,
+                      "title": "Chemical Coordination and Integration",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                }
+              ],
+              "colour": "2E8B3A",
+              "theory_marks": 70,
+              "internal_marks": 30,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "What is ‘living’? (characteristics of living organisms)",
+                "Taxonomical aids (herbarium, botanical gardens, museums, zoological parks, keys)",
+                "Transport in Plants",
+                "Mineral Nutrition",
+                "Digestion and Absorption (formative only, not in the annual paper)"
+              ],
+              "links": {
+                "ncert": "https://ncert.nic.in/textbook.php",
+                "syllabus": "https://cbseacademic.nic.in/"
+              },
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 19
+              },
+              "exam_mode": "built"
             },
             {
               "id": "english-core",
@@ -16028,7 +16463,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 6
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-02",
@@ -30546,6 +30981,7 @@
   },
   "patterns": {
     "10/maths": "data/patterns/class-10/maths.json",
+    "11/biology": "data/patterns/class-11/biology.json",
     "12/biology": "data/patterns/class-12/biology.json",
     "12/chemistry": "data/patterns/class-12/chemistry.json",
     "12/english-core": "data/patterns/class-12/english-core.json",

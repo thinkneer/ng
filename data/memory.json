@@ -3666,6 +3666,98 @@
    "prompt": "\"घर की याद\" के छह मुहावरे कौन-से हैं?"
   }
  ],
+ "biology/ch-01": [
+  {
+   "id": "caps-small",
+   "title": "Which letter is capital?",
+   "trick": "**G**enus is **G**rand, **s**pecies is **s**mall.",
+   "meaning": [
+    "The **genus** takes a capital letter; the **specific epithet** takes a small one."
+   ],
+   "prompt": "In a scientific name, which word starts with a capital letter?"
+  },
+  {
+   "id": "chin-c",
+   "title": "The four processes",
+   "trick": "**C**lever **I**ndians **N**ame **C**arefully",
+   "meaning": [
+    "**C**haracterisation, **I**dentification, **N**omenclature, **C**lassification."
+   ],
+   "prompt": "Name the four processes basic to taxonomy, in order."
+  },
+  {
+   "id": "king-philip-11",
+   "title": "Kingdom to species",
+   "trick": "**K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup",
+   "meaning": [
+    "**K**ingdom, **P**hylum, **C**lass, **O**rder, **F**amily, **G**enus, **S**pecies."
+   ],
+   "prompt": "Write the seven categories in descending order."
+  },
+  {
+   "id": "ch01-anther-wall",
+   "title": "Anther wall layers, outside to inside",
+   "trick": "**E**very **E**lephant **M**ust **T**rumpet",
+   "meaning": [
+    "**E**pidermis → **E**ndothecium → **M**iddle layers → **T**apetum (innermost; feeds the pollen)."
+   ],
+   "prompt": "Name the four wall layers of a microsporangium from outside to inside."
+  },
+  {
+   "id": "ch01-seven-rooms",
+   "title": "How many cells, how many nuclei?",
+   "trick": "**7 rooms, 8 people**",
+   "meaning": [
+    "The embryo sac has **7 cells** (rooms) but **8 nuclei** (people): the big central room shares two polar nuclei."
+   ],
+   "prompt": "How many cells and how many nuclei does a mature embryo sac have?"
+  },
+  {
+   "id": "ch01-voc",
+   "title": "Plants with both chasmogamous and cleistogamous flowers",
+   "trick": "**VOC**: the plant's **V**oice **O**f **C**ertainty",
+   "meaning": [
+    "***V**iola* (common pansy), ***O**xalis*, ***C**ommelina*: their closed flowers make seed set certain."
+   ],
+   "prompt": "Name three plants that bear cleistogamous flowers."
+  },
+  {
+   "id": "ch01-ebdr",
+   "title": "Order of steps in artificial hybridisation",
+   "trick": "**E**very **B**ud **D**eserves **R**espect",
+   "meaning": [
+    "**E**masculate → **B**ag → **D**ust pollen → **R**ebag."
+   ],
+   "prompt": "List the steps of artificial hybridisation in order."
+  },
+  {
+   "id": "ch01-coleo",
+   "title": "Coleoptile or coleorhiza?",
+   "trick": "Coleo-**PT**-ile = **P**lumule **T**op · Coleo-**RH**-iza = **R**oot **H**older",
+   "meaning": [
+    "The coleoptile sheathes the shoot apex; the coleorhiza sheathes the radicle and root cap."
+   ],
+   "prompt": "Which sheath covers the radicle in a grass embryo?"
+  },
+  {
+   "id": "ch01-false-fruits",
+   "title": "False fruits",
+   "trick": "**A**pples and **S**trawberries **C**heat",
+   "meaning": [
+    "**A**pple, **S**trawberry and **C**ashew are false fruits: the thalamus joins the ovary in forming the fruit."
+   ],
+   "prompt": "Name three false fruits."
+  },
+  {
+   "id": "king-philip-card",
+   "title": "Seven ranks in order",
+   "trick": "Seven ranks in order",
+   "meaning": [
+    "King Philip Came Over For Good Soup."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5351,62 +5443,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-01": [
-  {
-   "id": "ch01-anther-wall",
-   "title": "Anther wall layers, outside to inside",
-   "trick": "**E**very **E**lephant **M**ust **T**rumpet",
-   "meaning": [
-    "**E**pidermis → **E**ndothecium → **M**iddle layers → **T**apetum (innermost; feeds the pollen)."
-   ],
-   "prompt": "Name the four wall layers of a microsporangium from outside to inside."
-  },
-  {
-   "id": "ch01-seven-rooms",
-   "title": "How many cells, how many nuclei?",
-   "trick": "**7 rooms, 8 people**",
-   "meaning": [
-    "The embryo sac has **7 cells** (rooms) but **8 nuclei** (people): the big central room shares two polar nuclei."
-   ],
-   "prompt": "How many cells and how many nuclei does a mature embryo sac have?"
-  },
-  {
-   "id": "ch01-voc",
-   "title": "Plants with both chasmogamous and cleistogamous flowers",
-   "trick": "**VOC**: the plant's **V**oice **O**f **C**ertainty",
-   "meaning": [
-    "***V**iola* (common pansy), ***O**xalis*, ***C**ommelina*: their closed flowers make seed set certain."
-   ],
-   "prompt": "Name three plants that bear cleistogamous flowers."
-  },
-  {
-   "id": "ch01-ebdr",
-   "title": "Order of steps in artificial hybridisation",
-   "trick": "**E**very **B**ud **D**eserves **R**espect",
-   "meaning": [
-    "**E**masculate → **B**ag → **D**ust pollen → **R**ebag."
-   ],
-   "prompt": "List the steps of artificial hybridisation in order."
-  },
-  {
-   "id": "ch01-coleo",
-   "title": "Coleoptile or coleorhiza?",
-   "trick": "Coleo-**PT**-ile = **P**lumule **T**op · Coleo-**RH**-iza = **R**oot **H**older",
-   "meaning": [
-    "The coleoptile sheathes the shoot apex; the coleorhiza sheathes the radicle and root cap."
-   ],
-   "prompt": "Which sheath covers the radicle in a grass embryo?"
-  },
-  {
-   "id": "ch01-false-fruits",
-   "title": "False fruits",
-   "trick": "**A**pples and **S**trawberries **C**heat",
-   "meaning": [
-    "**A**pple, **S**trawberry and **C**ashew are false fruits: the thalamus joins the ovary in forming the fruit."
-   ],
-   "prompt": "Name three false fruits."
   }
  ],
  "biology/ch-02": [
