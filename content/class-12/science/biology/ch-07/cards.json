@@ -16,7 +16,7 @@
     "kind": "figure",
     "title": "Antibody structure",
     "svg": "ref: notes#ch07-antibody",
-    "back": "H₂L₂: two heavy and two light chains held by disulphide bonds; antigen-binding sites at the arm tips. IgA, IgM, IgE, IgG.",
+    "back": "H₂L₂: two heavy and two light chains, disulphide bonds, an antigen-binding site at each tip. IgA, IgM, IgE, IgG.",
     "stars": 3,
     "tags": [
       "diagram"
@@ -24,38 +24,34 @@
   },
   {
     "id": "ch07-diseases",
-    "kind": "compare",
-    "title": "Bacterial, viral, protozoan",
-    "tex": "\\begin{gathered}\\textit{Salmonella}\\\\\\text{rhinovirus}\\\\\\textit{Plasmodium},\\ \\textit{Entamoeba}\\end{gathered}",
-    "back": "Typhoid (Widal test) | common cold (not the lungs) | malaria, amoebiasis. Worms: Ascaris, Wuchereria. Fungi: ringworm.",
+    "kind": "figure",
+    "title": "Eight infections, eight addresses",
+    "svg": "ref: notes#ch07-sites",
+    "back": "Bacteria: typhoid, pneumonia. Virus: cold. Protozoa: malaria, amoebiasis. Worms: Ascaris, Wuchereria. Fungi: ringworm.",
     "stars": 3
   },
   {
     "id": "ch07-innate-vs-acquired",
-    "kind": "compare",
-    "title": "Innate vs acquired immunity",
-    "tex": "\\begin{gathered}\\text{non-specific, from birth}\\\\\\text{specific, with memory}\\end{gathered}",
-    "back": "Innate barriers: physical, physiological, cellular, cytokine (interferons). Acquired: primary then stronger secondary response.",
+    "kind": "figure",
+    "title": "Four walls of innate immunity",
+    "svg": "ref: notes#ch07-walls",
+    "back": "Physical, physiological, cellular, cytokine. Present at birth, non-specific, no memory.",
     "stars": 3
   },
   {
     "id": "ch07-active-vs-passive",
-    "kind": "compare",
-    "title": "Active vs passive immunity",
-    "tex": "\\begin{gathered}\\text{own antibodies}\\\\\\text{ready-made antibodies}\\end{gathered}",
-    "back": "Active: infection, vaccine (slow, long). Passive: colostrum IgA, placenta, antitoxin (quick, short).",
+    "kind": "figure",
+    "title": "Primary and secondary response",
+    "svg": "ref: notes#ch07-two-humps",
+    "back": "Same germ, second time: faster, higher, longer. That is memory, and why vaccines work.",
     "stars": 3
   },
   {
     "id": "ch07-lymphoid-organs",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Lymphoid organs",
-    "tex": "\\begin{gathered}\\text{primary: marrow, thymus}\\\\\\text{secondary: spleen,}\\\\\\text{nodes, MALT}\\end{gathered}",
-    "legend": [
-      "1° = lymphocytes form and mature",
-      "2° = lymphocytes meet antigens"
-    ],
-    "back": "MALT is about 50% of lymphoid tissue. The thymus is large at birth and shrinks with age.",
+    "svg": "ref: notes#ch07-lymphoid",
+    "back": "Primary: bone marrow, thymus. Secondary: spleen, nodes, tonsils, Peyer’s patches, appendix. MALT is about 50%.",
     "stars": 2
   },
   {
@@ -68,26 +64,26 @@
   },
   {
     "id": "ch07-benign-vs-malignant",
-    "kind": "compare",
-    "title": "Benign vs malignant",
-    "tex": "\\text{confined}\\ \\big|\\ \\text{invasive + metastasis}",
-    "back": "Cancer cells lose contact inhibition. Carcinogens: X-rays, γ-rays, UV, tobacco, oncogenic viruses. α-interferon in immunotherapy.",
+    "kind": "figure",
+    "title": "Benign and malignant",
+    "svg": "ref: notes#ch07-tumour",
+    "back": "Benign stays. Malignant invades, starves normal cells and spreads by blood: metastasis.",
     "stars": 2
   },
   {
     "id": "ch07-drugs",
-    "kind": "compare",
-    "title": "Opioids, cannabinoids, cocaine",
-    "tex": "\\begin{gathered}\\textit{Papaver}\\\\\\textit{Cannabis}\\\\\\textit{Erythroxylum}\\end{gathered}",
-    "back": "Heroin = diacetylmorphine (depressant); cannabinoids affect the heart and vessels; cocaine blocks dopamine transport.",
+    "kind": "figure",
+    "title": "Four plants, four drugs",
+    "svg": "ref: notes#ch07-plants",
+    "back": "Poppy: opioids, depressant. Cannabis: heart and vessels. Coca: dopamine transport, stimulant. Datura: hallucinogen.",
     "stars": 2
   },
   {
     "id": "ch07-vector-control",
-    "kind": "process",
-    "title": "Controlling mosquito vectors",
-    "tex": "\\begin{gathered}\\text{no stagnant water}\\to \\text{nets}\\\\\\to \\textit{Gambusia}\\text{ in ponds}\\end{gathered}",
-    "back": "Anopheles: malaria. Aedes: dengue and chikungunya. Gambusia fish eat mosquito larvae.",
+    "kind": "figure",
+    "title": "Four chances to stop a mosquito",
+    "svg": "ref: notes#ch07-mosquito",
+    "back": "No still water, Gambusia for larvae, nets for adults. Anopheles: malaria. Aedes: dengue, chikungunya.",
     "stars": 2
   },
   {
@@ -96,5 +92,37 @@
     "title": "Allergy",
     "tex": "\\begin{gathered}\\text{IgE}\\to \\text{mast cells}\\\\\\to \\text{histamine, serotonin}\\end{gathered}",
     "back": "Allergens: dust mites, pollen, animal dander. Relief: anti-histamines, adrenalin, steroids."
+  },
+  {
+    "id": "ch07-arms-card",
+    "kind": "figure",
+    "title": "Two arms and a captain",
+    "svg": "ref: notes#ch07-arms",
+    "back": "B-cells: antibodies, humoral. T-cells: cell-mediated. Helper T-cells run both, and HIV destroys them.",
+    "stars": 3
+  },
+  {
+    "id": "ch07-clone-card",
+    "kind": "figure",
+    "title": "How a vaccine leaves a memory",
+    "svg": "ref: notes#ch07-clone",
+    "back": "The antigen picks the B-cell that fits. It gives plasma cells now and memory cells for later.",
+    "stars": 2
+  },
+  {
+    "id": "ch07-synapse-card",
+    "kind": "figure",
+    "title": "Cocaine at a synapse",
+    "svg": "ref: notes#ch07-synapse",
+    "back": "It blocks the transport of dopamine back into the cell, so the signal goes on: a CNS stimulant.",
+    "stars": 2
+  },
+  {
+    "id": "ch07-contact-card",
+    "kind": "figure",
+    "title": "Contact inhibition",
+    "svg": "ref: notes#ch07-contact",
+    "back": "Normal cells touch and stop. Cancer cells have lost this property and pile up as a tumour.",
+    "stars": 2
   }
 ]

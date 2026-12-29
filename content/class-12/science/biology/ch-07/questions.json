@@ -1,736 +1,1313 @@
 [
-  {
-    "id": "bio-07-q01",
-    "chapter": "ch-07",
-    "type": "mcq",
+ {
+  "id": "bio-07-q01",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Malaria",
+  "stem": "The chill and high fever recurring every three to four days in malaria is caused by:",
+  "options": [
+   "sporozoites entering the liver",
+   "haemozoin released when infected RBCs burst",
+   "gametocytes in the blood",
+   "fertilisation in the mosquito"
+  ],
+  "answer": "B",
+  "hint": "A toxin released from red cells.",
+  "model_answer": "**(b).** Rupture of infected RBCs releases haemozoin, which causes the recurring chill and fever."
+ },
+ {
+  "id": "bio-07-q02",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Pathogens",
+  "stem": "Which pathogen is correctly matched with its disease?",
+  "options": [
+   "Wuchereria – ringworm",
+   "Entamoeba histolytica – amoebiasis",
+   "Haemophilus influenzae – typhoid",
+   "Trichophyton – filariasis"
+  ],
+  "answer": "B",
+  "hint": "Amoebic dysentery.",
+  "model_answer": "**(b).** Wuchereria causes filariasis, Haemophilus causes pneumonia, Trichophyton causes ringworm."
+ },
+ {
+  "id": "bio-07-q03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Drugs",
+  "stem": "Which drug interferes with the transport of the neurotransmitter dopamine?",
+  "options": [
+   "Heroin",
+   "Cocaine",
+   "Marijuana",
+   "Nicotine"
+  ],
+  "answer": "B",
+  "hint": "From Erythroxylum coca.",
+  "model_answer": "**(b) Cocaine.**"
+ },
+ {
+  "id": "bio-07-q04",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Immunity",
+  "stem": "**Assertion (A):** Colostrum provides passive immunity to a newborn.<br>**Reason (R):** Colostrum contains IgA antibodies made by the mother.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "Ready-made antibodies.",
+  "model_answer": "**(a).** The infant receives ready-made IgA antibodies; it does not make them, so the immunity is passive."
+ },
+ {
+  "id": "bio-07-q05",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "AIDS",
+  "stem": "**Assertion (A):** In AIDS, the number of helper T-lymphocytes falls progressively.<br>**Reason (R):** HIV is a retrovirus with a DNA genome.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "hint": "What is a retrovirus's genome made of?",
+  "model_answer": "**(c).** A is true; R is false: HIV has an RNA genome, copied into DNA by reverse transcriptase."
+ },
+ {
+  "id": "bio-07-q06",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Antibody",
+  "stem": "Draw or describe the structure of an antibody molecule and name any two types of antibodies.",
+  "hint": "Y shape, four chains.",
+  "model_answer": "*How much to write: a labelled sketch + 2 lines · 4 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 160\" role=\"img\" aria-label=\"Structure of an antibody with two heavy and two light chains\">\n<path stroke=\"#0E8A7E\" fill=\"none\" stroke-width=\"7\" stroke-linecap=\"round\" d=\"M150,150V88L102,30M170,150V88L218,30\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M136,86L92,36M184,86L228,36\"/>\n<path stroke=\"#E0B400\" stroke-width=\"2\" d=\"M150,108H170M150,120H170\"/>\n<g fill=\"#E0B400\"><circle cx=\"94\" cy=\"26\" r=\"6\"/><circle cx=\"226\" cy=\"26\" r=\"6\"/></g>\n<path stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.7\" fill=\"none\" d=\"M112,58L58,52M150,132L60,92M88,24L66,12M170,114L230,120M170,140L230,146\"/>\n<g font-size=\"9\" fill=\"currentColor\"><text x=\"4\" y=\"55\">Light chain</text><text x=\"4\" y=\"95\">Heavy chain</text><text x=\"4\" y=\"10\">Antigen-binding site</text><text x=\"234\" y=\"123\">Disulphide bonds</text><text x=\"234\" y=\"149\">H₂L₂ (Y-shaped)</text></g>\n</svg>\n<figcaption>An antibody: two heavy and two light chains (H₂L₂) joined by disulphide bonds.</figcaption>\n</figure>\n\n- Each antibody molecule has <mark>four peptide chains: two small light chains and two longer heavy chains</mark>, so it is written as <u>H₂L₂</u>.\n- The chains are held together by <u>disulphide bonds</u>, giving a <u>Y shape</u>; the <u>antigen-binding sites</u> lie at the tips of the arms.\n\n**Types (any two):** <mark>IgA, IgM, IgE, IgG</mark>.\n\n:::tip Your answer must contain\n- <mark>H₂L₂</mark>: two heavy + two light chains\n- Y shape, disulphide bonds, antigen-binding sites\n- two types named\n:::\n\n**Marks are lost for:** drawing one chain only; naming \"IgB\".",
+  "scheme": [
+   {
+    "step": "Two heavy + two light chains, H₂L₂, Y shape with binding sites",
+    "marks": 1.5
+   },
+   {
+    "step": "Two types named",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q07",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Cancer",
+  "stem": "Differentiate between benign and malignant tumours. What is metastasis?",
+  "hint": "Confined vs invading.",
+  "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n| Benign tumour | Malignant tumour |\n|---|---|\n| <mark>remains confined to its original location</mark> | grows rapidly and <mark>invades and damages surrounding normal tissue</mark> |\n| does not spread; causes little damage | cells sloughed off reach distant sites through blood |\n\n**Metastasis:** the property of malignant tumours by which their cells <mark>spread through the blood to distant sites</mark> in the body and start new tumours there.\n\n:::tip Your answer must contain\n- benign = <u>confined</u>; malignant = <u>invasive</u>\n- metastasis = <mark>spread to distant sites</mark>\n:::\n\n**Marks are lost for:** calling a benign tumour cancer; defining metastasis as fast growth.",
+  "scheme": [
+   {
+    "step": "Benign vs malignant difference",
+    "marks": 1
+   },
+   {
+    "step": "Metastasis defined",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q08",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Plasmodium",
+  "stem": "Describe the life cycle of Plasmodium, naming its two hosts and where sexual and asexual stages occur.",
+  "hint": "Human: liver, RBC; mosquito: gut, salivary glands.",
+  "model_answer": "*How much to write: 6–8 lines or a labelled cycle · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 190\" role=\"img\" aria-label=\"Life cycle of Plasmodium in human and mosquito\">\n<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"10\" y=\"8\" width=\"140\" height=\"174\" rx=\"8\"/><rect x=\"180\" y=\"8\" width=\"140\" height=\"174\" rx=\"8\"/></g>\n<g font-size=\"10\" fill=\"currentColor\" font-weight=\"bold\"><text x=\"44\" y=\"24\">In the human</text><text x=\"206\" y=\"24\">In the mosquito</text></g>\n<g font-size=\"9\" fill=\"currentColor\"><text x=\"20\" y=\"48\">1 Sporozoites enter</text><text x=\"20\" y=\"80\">2 Multiply in liver cells</text><text x=\"20\" y=\"112\">3 Attack RBCs; RBCs burst</text><text x=\"28\" y=\"124\">→ haemozoin → fever</text><text x=\"20\" y=\"160\">4 Gametocytes in blood</text><text x=\"190\" y=\"160\">5 Fertilisation in gut</text><text x=\"190\" y=\"112\">6 Sporozoites formed</text><text x=\"190\" y=\"80\">7 Stored in salivary</text><text x=\"200\" y=\"92\">glands</text><text x=\"190\" y=\"48\">8 Bite injects them</text></g>\n<path stroke=\"#0E8A7E\" fill=\"none\" stroke-width=\"1.4\" d=\"M60,54V68M60,86V100M60,130V148M150,158H180M250,150V122M250,100V96M250,70V56M180,44H150\"/>\n<path fill=\"#0E8A7E\" d=\"M60,70l-4,-6h8zM60,102l-4,-6h8zM60,150l-4,-6h8zM182,158l-6,-4v8zM250,120l-4,6h8zM250,94l-4,6h8zM250,54l-4,6h8zM148,44l6,-4v8z\"/>\n</svg>\n<figcaption>Life cycle of Plasmodium: asexual in the human, sexual in the mosquito.</figcaption>\n</figure>\n\n1. A <u>female *Anopheles*</u> mosquito bites and injects <mark>sporozoites</mark> (the infectious form) into the human.\n2. The parasites multiply <u>asexually in liver cells</u>, then attack <u>red blood cells</u> and multiply there, causing them to rupture.\n3. Ruptured RBCs release <mark>haemozoin</mark>, which causes chill and high fever recurring every 3–4 days.\n4. Some parasites form <u>gametocytes</u> (sexual stages) in the blood.\n5. When a female *Anopheles* bites the patient, the gametocytes enter the mosquito; <mark>fertilisation and development take place in the mosquito's stomach (gut)</mark>.\n6. Sporozoites formed move to the mosquito's <u>salivary glands</u>, ready for the next bite.\n\n**Hosts:** human (asexual stages) and female *Anopheles* mosquito (sexual stage).\n\n:::tip Your answer must contain\n- sporozoites → <u>liver</u> → <u>RBCs</u>; haemozoin → fever\n- gametocytes; <mark>fertilisation in the mosquito gut</mark>; salivary glands\n- <mark>asexual in human, sexual in mosquito</mark>\n:::\n\n**Marks are lost for:** reversing the hosts' roles; saying the male mosquito transmits malaria.",
+  "scheme": [
+   {
+    "step": "Sporozoites → liver → RBCs; haemozoin, fever",
+    "marks": 1
+   },
+   {
+    "step": "Gametocytes taken up; fertilisation in mosquito gut; sporozoites to salivary glands",
+    "marks": 1
+   },
+   {
+    "step": "Two hosts named; asexual in human, sexual in mosquito",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q09",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Allergy and immunity",
+  "stem": "*Every spring, a student starts sneezing, gets watery eyes and a running nose whenever she walks past flowering trees. Her doctor says her immune system is over-reacting to something harmless and prescribes a tablet. Her brother had chickenpox as a child and never got it again.*",
+  "parts": [
+   {
+    "id": "A",
     "marks": 1,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Malaria",
-    "stem": "The chill and high fever recurring every three to four days in malaria is caused by:",
-    "options": [
-      "sporozoites entering the liver",
-      "haemozoin released when infected RBCs burst",
-      "gametocytes in the blood",
-      "fertilisation in the mosquito"
-    ],
-    "answer": "B",
-    "hint": "A toxin released from red cells.",
-    "model_answer": "**(b).** Rupture of infected RBCs releases haemozoin, which causes the recurring chill and fever."
-  },
-  {
-    "id": "bio-07-q02",
-    "chapter": "ch-07",
-    "type": "mcq",
+    "stem": "Name the condition and the class of antibody involved.",
+    "model_answer": "Allergy (to pollen, an allergen); IgE antibodies.",
+    "scheme": [
+     {
+      "step": "Allergy; IgE",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Pathogens",
-    "stem": "Which pathogen is correctly matched with its disease?",
-    "options": [
-      "Wuchereria – ringworm",
-      "Entamoeba histolytica – amoebiasis",
-      "Haemophilus influenzae – typhoid",
-      "Trichophyton – filariasis"
-    ],
-    "answer": "B",
-    "hint": "Amoebic dysentery.",
-    "model_answer": "**(b).** Wuchereria causes filariasis, Haemophilus causes pneumonia, Trichophyton causes ringworm."
-  },
-  {
-    "id": "bio-07-q03",
-    "chapter": "ch-07",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Drugs",
-    "stem": "Which drug interferes with the transport of the neurotransmitter dopamine?",
-    "options": [
-      "Heroin",
-      "Cocaine",
-      "Marijuana",
-      "Nicotine"
-    ],
-    "answer": "B",
-    "hint": "From Erythroxylum coca.",
-    "model_answer": "**(b) Cocaine.**"
-  },
-  {
-    "id": "bio-07-q04",
-    "chapter": "ch-07",
-    "type": "ar",
-    "marks": 1,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Immunity",
-    "stem": "**Assertion (A):** Colostrum provides passive immunity to a newborn.<br>**Reason (R):** Colostrum contains IgA antibodies made by the mother.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "A",
-    "hint": "Ready-made antibodies.",
-    "model_answer": "**(a).** The infant receives ready-made IgA antibodies; it does not make them, so the immunity is passive."
-  },
-  {
-    "id": "bio-07-q05",
-    "chapter": "ch-07",
-    "type": "ar",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "AIDS",
-    "stem": "**Assertion (A):** In AIDS, the number of helper T-lymphocytes falls progressively.<br>**Reason (R):** HIV is a retrovirus with a DNA genome.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "C",
-    "hint": "What is a retrovirus's genome made of?",
-    "model_answer": "**(c).** A is true; R is false: HIV has an RNA genome, copied into DNA by reverse transcriptase."
-  },
-  {
-    "id": "bio-07-q06",
-    "chapter": "ch-07",
-    "type": "vsa2",
+    "stem": "Which cells release the chemicals that cause her symptoms, and what are the chemicals?",
+    "model_answer": "Mast cells release histamine and serotonin.",
+    "scheme": [
+     {
+      "step": "Mast cells; histamine and serotonin",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Antibody",
-    "stem": "Draw or describe the structure of an antibody molecule and name any two types of antibodies.",
-    "hint": "Y shape, four chains.",
-    "model_answer": "*How much to write: a labelled sketch + 2 lines · 4 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 160\" role=\"img\" aria-label=\"Structure of an antibody with two heavy and two light chains\">\n<path stroke=\"#0E8A7E\" fill=\"none\" stroke-width=\"7\" stroke-linecap=\"round\" d=\"M150,150V88L102,30M170,150V88L218,30\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M136,86L92,36M184,86L228,36\"/>\n<path stroke=\"#E0B400\" stroke-width=\"2\" d=\"M150,108H170M150,120H170\"/>\n<g fill=\"#E0B400\"><circle cx=\"94\" cy=\"26\" r=\"6\"/><circle cx=\"226\" cy=\"26\" r=\"6\"/></g>\n<path stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.7\" fill=\"none\" d=\"M112,58L58,52M150,132L60,92M88,24L66,12M170,114L230,120M170,140L230,146\"/>\n<g font-size=\"9\" fill=\"currentColor\"><text x=\"4\" y=\"55\">Light chain</text><text x=\"4\" y=\"95\">Heavy chain</text><text x=\"4\" y=\"10\">Antigen-binding site</text><text x=\"234\" y=\"123\">Disulphide bonds</text><text x=\"234\" y=\"149\">H₂L₂ (Y-shaped)</text></g>\n</svg>\n<figcaption>An antibody: two heavy and two light chains (H₂L₂) joined by disulphide bonds.</figcaption>\n</figure>\n\n- Each antibody molecule has <mark>four peptide chains: two small light chains and two longer heavy chains</mark>, so it is written as <u>H₂L₂</u>.\n- The chains are held together by <u>disulphide bonds</u>, giving a <u>Y shape</u>; the <u>antigen-binding sites</u> lie at the tips of the arms.\n\n**Types (any two):** <mark>IgA, IgM, IgE, IgG</mark>.\n\n:::tip Your answer must contain\n- <mark>H₂L₂</mark>: two heavy + two light chains\n- Y shape, disulphide bonds, antigen-binding sites\n- two types named\n:::\n\n**Marks are lost for:** drawing one chain only; naming \"IgB\".",
+    "stem": "Explain why the brother did not get chickenpox again, naming the type of immunity.",
+    "model_answer": "Acquired (active) immunity has memory: the first infection produced a primary response and memory cells; on re-exposure a rapid, intense secondary (anamnestic) response destroys the virus before disease develops.",
     "scheme": [
-      {
-        "step": "Two heavy + two light chains, H₂L₂, Y shape with binding sites",
-        "marks": 1.5
-      },
-      {
-        "step": "Two types named",
-        "marks": 0.5
-      }
+     {
+      "step": "Acquired active immunity with memory",
+      "marks": 1
+     },
+     {
+      "step": "Secondary (anamnestic) response is faster and stronger",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-07-q07",
-    "chapter": "ch-07",
-    "type": "vsa2",
+   }
+  ],
+  "hint": "An exaggerated response to pollen involves one antibody class and one kind of cell. Then: what does the immune system remember?",
+  "model_answer": "*How much to write: one line each for (i) and (ii), 3 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Allergy</mark>: an exaggerated response of the immune system to an allergen (here pollen). The antibodies produced are of the <mark>IgE</mark> type.\n\n**(ii)** <u>Mast cells</u> release chemicals such as <mark>histamine and serotonin</mark>, which cause sneezing, watery eyes and a running nose. (Anti-histamines, adrenalin and steroids reduce the symptoms.)\n\n**(iii)** <mark>Acquired (active) immunity</mark> has <u>memory</u>. The first chickenpox infection produced a low-intensity <u>primary response</u> and memory cells. On re-exposure, a highly intensified <mark>secondary (anamnestic) response</mark> destroys the virus quickly, before disease can develop.\n\n:::tip Your answer must contain\n- (i) <mark>allergy</mark>, <mark>IgE</mark>\n- (ii) <u>mast cells</u>, histamine and serotonin\n- (iii) acquired immunity, <u>memory</u>, secondary response\n:::\n\n**Marks are lost for:** naming IgG in (i); calling the brother's protection innate immunity."
+ },
+ {
+  "id": "bio-07-q10",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Immunity",
+  "stem": "(a) Distinguish between innate and acquired immunity. Describe the four types of barriers of innate immunity with an example each. [3]<br>(b) Distinguish between humoral and cell-mediated immunity. [2]",
+  "hint": "Physical, physiological, cellular, cytokine.",
+  "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)**\n\n| Innate immunity | Acquired immunity |\n|---|---|\n| <mark>non-specific</mark>; present at birth | <mark>pathogen-specific</mark>; develops after contact |\n| no memory | has <u>memory</u> (primary and secondary responses) |\n\n**Barriers of innate immunity:**\n1. **Physical:** <u>skin</u>; <u>mucus coating</u> of the respiratory, gastrointestinal and urogenital tracts traps microbes.\n2. **Physiological:** <u>acid in the stomach</u>, saliva in the mouth, tears from the eyes.\n3. **Cellular:** leucocytes such as <u>neutrophils (PMNL), monocytes, natural killer cells</u> and macrophages phagocytose and destroy microbes.\n4. **Cytokine:** virus-infected cells secrete <mark>interferons</mark>, which protect non-infected cells from further viral infection.\n\n**(b)**\n\n| Humoral immunity | Cell-mediated immunity (CMI) |\n|---|---|\n| mediated by <mark>antibodies made by B-lymphocytes</mark>, found in the blood | mediated by <mark>T-lymphocytes</mark>, without antibodies |\n| fights pathogens in body fluids | responsible for <u>graft rejection</u> |\n\n:::tip Your answer must contain\n- innate vs acquired (specificity, memory)\n- <u>four barriers</u>, each with an example\n- humoral = <mark>B cells, antibodies</mark>; CMI = <mark>T cells</mark>, graft rejection\n:::\n\n**Marks are lost for:** listing only three barriers; giving antibodies as a cellular barrier; reversing B and T cells.",
+  "scheme": [
+   {
+    "step": "Innate vs acquired difference",
+    "marks": 1
+   },
+   {
+    "step": "Four barriers with examples (½ each)",
+    "marks": 2
+   },
+   {
+    "step": "Humoral: B cells, antibodies",
+    "marks": 1
+   },
+   {
+    "step": "Cell-mediated: T cells, graft rejection",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q11",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "HIV and AIDS",
+  "stem": "What does AIDS stand for? Describe how HIV multiplies in the human body and explain why an infected person becomes immunodeficient.",
+  "hint": "Macrophage first, then reverse transcription, then helper T cells.",
+  "model_answer": "*How much to write: 7–9 lines · 6 minutes*\n\n**AIDS:** <u>Acquired Immuno Deficiency Syndrome</u>, caused by <u>HIV</u>, a <u>retrovirus</u> with an RNA genome.\n\n**Multiplication:**\n1. HIV enters a <mark>macrophage</mark>.\n2. Its RNA is copied into viral DNA by the enzyme <mark>reverse transcriptase</mark>.\n3. The viral DNA <u>joins the host cell's DNA</u> and directs the cell to make virus particles: the macrophage becomes an \"<u>HIV factory</u>\".\n4. New viruses enter <u>helper T-lymphocytes (T<sub>H</sub>)</u>, multiply and are released, attacking more T<sub>H</sub> cells.\n\n**Immunodeficiency:** the <mark>number of helper T cells falls progressively</mark>. As T<sub>H</sub> cells are needed for both antibody and cell-mediated responses, the person cannot fight even ordinary infections and gets <u>opportunistic infections</u> (bacteria such as *Mycobacterium*, viruses, fungi, parasites such as *Toxoplasma*). Diagnosis is by <u>ELISA</u>.\n\n:::tip Your answer must contain\n- the full form and <u>retrovirus</u>\n- <mark>macrophage → reverse transcriptase → viral DNA in host DNA</mark>\n- <mark>fall in helper T cells</mark> → opportunistic infections\n:::\n\n**Marks are lost for:** saying HIV attacks B cells or red blood cells; leaving out reverse transcriptase.",
+  "scheme": [
+   {
+    "step": "Full form; HIV a retrovirus enters macrophage",
+    "marks": 1
+   },
+   {
+    "step": "Reverse transcription, integration, HIV factory",
+    "marks": 1
+   },
+   {
+    "step": "Helper T cells decrease → immunodeficiency, opportunistic infections",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q12",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Human diseases",
+  "stem": "Name the causative organism and give two symptoms each of (a) typhoid, (b) pneumonia and (c) filariasis.",
+  "hint": "One bacterium that lives in the intestine, one that infects the alveoli, and a worm that lives in lymphatic vessels.",
+  "model_answer": "*How much to write: three short paragraphs · 5 minutes*\n\n**(a) Typhoid** — <mark>*Salmonella typhi*</mark> (bacterium). Sustained high fever (39–40 °C), weakness, stomach pain, constipation, headache, loss of appetite; intestinal perforation in severe cases.\n\n**(b) Pneumonia** — <mark>*Streptococcus pneumoniae*</mark> and *Haemophilus influenzae* (bacteria). Alveoli fill with fluid, so breathing is difficult; fever, chills, cough, headache; lips and finger nails may turn grey to bluish.\n\n**(c) Filariasis (elephantiasis)** — <mark>*Wuchereria bancrofti* / *W. malayi*</mark> (filarial worms). Chronic inflammation of the <u>lymphatic vessels of the lower limbs</u>; gross deformities of the limbs and genital organs.\n\nTyphoid is confirmed by the <u>Widal test</u>; filariasis is spread by the bite of <u>female mosquito vectors</u>.\n\n:::tip Your answer must contain\n- the correct <mark>genus and species</mark> for each\n- two symptoms per disease\n:::\n\n**Marks are lost for:** writing \"virus\" for typhoid or pneumonia; naming *Ascaris* for filariasis.",
+  "scheme": [
+   {
+    "step": "Typhoid: Salmonella typhi + two symptoms",
+    "marks": 1
+   },
+   {
+    "step": "Pneumonia: Streptococcus / Haemophilus + two symptoms",
+    "marks": 1
+   },
+   {
+    "step": "Filariasis: Wuchereria + two symptoms",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q13",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Autoimmunity",
+  "stem": "Which of the following is an autoimmune disease?",
+  "options": [
+   "Rheumatoid arthritis",
+   "Typhoid",
+   "Asthma",
+   "Malaria"
+  ],
+  "answer": "A",
+  "hint": "The body attacks its own cells.",
+  "model_answer": "**(a) Rheumatoid arthritis.** The immune system attacks self cells. Asthma is an allergy."
+ },
+ {
+  "id": "bio-07-q14",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Cancer",
+  "stem": "(a) How does a normal cell become a cancer cell? Distinguish between benign and malignant tumours, and name two kinds of carcinogens. [2]<br>(b) Describe the methods used to detect and treat cancer. [3]",
+  "hint": "(a) Contact inhibition is lost. (b) Detection: biopsy, imaging, antibodies, molecular tests. Treatment: surgery, radiation, chemotherapy, immunotherapy.",
+  "model_answer": "*How much to write: about one page · 10 minutes*\n\n**(a)** Normal cells show <u>contact inhibition</u>: contact with other cells stops their growth. <mark>Cancer cells lose this property</mark>, divide uncontrollably and form masses called <u>tumours</u>.\n- **Benign tumours** stay confined to their original location and cause little damage.\n- **Malignant tumours** grow rapidly, invade surrounding tissue and spread through the blood to distant sites (<mark>metastasis</mark>).\n- **Carcinogens:** physical (<u>ionising radiation</u> such as X-rays and γ-rays; <u>non-ionising UV</u>), chemical (<u>tobacco smoke</u>), biological (<u>oncogenic viruses</u>). Cellular oncogenes (c-onc), when activated, also cause transformation.\n\n**(b) Detection:**\n- <u>Biopsy and histopathology</u>: a piece of suspected tissue is cut into thin sections, stained and examined; blood and bone-marrow tests show increased cell counts in leukaemia.\n- <u>Radiography (X-rays), CT and MRI</u> detect cancers of internal organs.\n- <u>Antibodies against cancer-specific antigens</u>; <u>molecular biology techniques</u> detect genes that make a person prone to certain cancers.\n\n**Treatment:**\n- <u>Surgery</u>, <u>radiation therapy</u> (tumour cells irradiated lethally, normal tissue protected) and <u>chemotherapy</u> (drugs that kill cancer cells; side effects such as hair loss and anaemia). Most cancers are treated with a combination.\n- <mark>Immunotherapy</mark>: biological response modifiers such as <u>α-interferon</u> activate the immune system to destroy the tumour.\n\n:::tip Your answer must contain\n- loss of <mark>contact inhibition</mark>\n- benign vs malignant with <u>metastasis</u>\n- two carcinogen types\n- detection: <u>biopsy</u>, imaging, antibodies\n- treatment: surgery, radiation, chemotherapy, <mark>α-interferon</mark>\n:::\n\n**Marks are lost for:** not mentioning contact inhibition; calling a benign tumour cancerous; leaving out immunotherapy.",
+  "scheme": [
+   {
+    "step": "Loss of contact inhibition; benign vs malignant (metastasis)",
+    "marks": 1
+   },
+   {
+    "step": "Two types of carcinogens",
+    "marks": 1
+   },
+   {
+    "step": "Detection: biopsy/histopathology, imaging",
+    "marks": 1
+   },
+   {
+    "step": "Detection: antibodies or molecular methods",
+    "marks": 0.5
+   },
+   {
+    "step": "Treatment: surgery, radiation, chemotherapy",
+    "marks": 1
+   },
+   {
+    "step": "Immunotherapy with α-interferon",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q15",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Immunological memory",
+  "stem": "**Assertion (A):** A person who has had chickenpox rarely gets it again.<br>**Reason (R):** Acquired immunity has memory, so a second exposure gives a fast, strong secondary response.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "What is special about acquired immunity?",
+  "model_answer": "**(a).** Both true; memory of the first infection explains the protection."
+ },
+ {
+  "id": "bio-w20261115-ch-07-01",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Vaccination and memory",
+  "stem": "Explain how a vaccine produces active immunity. Why does a second dose of the same vaccine give a faster and stronger response?",
+  "hint": "The body makes its own antibodies and keeps memory cells.",
+  "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\nA vaccine contains a <u>weakened or killed pathogen</u>, or only its <u>antigen</u>. The body treats it as foreign: <u>B-lymphocytes</u> are activated and make <mark>specific antibodies</mark> (the <u>primary response</u>). Some activated cells remain as <u>memory B and T cells</u>.\n\nOn a second dose the <u>memory cells</u> recognise the antigen at once, so the <mark>secondary response is faster and stronger</mark>: more antibodies are made in less time. This is why <u>booster doses</u> are given.\n\n:::tip Your answer must contain\n- the vaccine's <u>antigen</u> and the body's own <u>antibodies</u> (active immunity)\n- <mark>memory cells</mark> that persist after the first dose\n- the second dose: <mark>faster and stronger</mark> response\n:::\n\n**Marks are lost for:** saying the vaccine gives ready-made antibodies (that is passive immunity); not linking the faster response to memory cells.",
+  "scheme": [
+   {
+    "step": "Vaccine contains antigen; body makes its own antibodies (active immunity)",
+    "marks": 1.5
+   },
+   {
+    "step": "Memory cells formed; second dose gives faster, stronger secondary response",
+    "marks": 1.5
+   }
+  ]
+ },
+ {
+  "id": "bio-pyq25-03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ (2025)",
+  "topic": "Drugs and tobacco",
+  "stem": "Which statement about drugs and tobacco is correct?",
+  "options": [
+   "Cocaine is given after surgery because it speeds recovery.",
+   "Chewing tobacco lowers blood pressure and heart rate.",
+   "Barbiturates make criminals tell the truth.",
+   "Morphine is often given to patients after surgery as a painkiller."
+  ],
+  "answer": "D",
+  "hint": "One of these is a genuine medical use of an opioid.",
+  "model_answer": "**(d).** Morphine is a very effective sedative and painkiller, useful after surgery. Cocaine is a stimulant; tobacco (nicotine) raises blood pressure and heart rate; barbiturates are medicines for depression and insomnia.",
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-08",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ (2025)",
+  "topic": "Immunity",
+  "stem": "Which component of the immune system is **wrongly** matched with its role?",
+  "options": [
+   "Interferons: made by virus-infected cells; protect uninfected cells from viral infection",
+   "Macrophages: mucus-secreting cells that trap microbes entering the body",
+   "B-lymphocytes: produce antibodies into the blood in response to pathogens",
+   "IgA: present in colostrum; protects the infant in the first days of lactation"
+  ],
+  "answer": "B",
+  "hint": "Which cell's real job is phagocytosis?",
+  "model_answer": "**(b).** Macrophages are a **cellular barrier**: they engulf and destroy microbes by phagocytosis. Trapping in mucus is a physiological/physical barrier.",
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-20a",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ (2025)",
+  "topic": "Vaccination",
+  "stem": "How does the human body respond when a vaccine is introduced into it? \"Vaccination is a must for a healthy society.\" Justify.",
+  "hint": "Antibodies now, memory cells for later.",
+  "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\nA vaccine contains <u>antigenic proteins</u> of a pathogen or the <u>inactivated/weakened pathogen</u>. The body makes <mark>antibodies</mark> against these antigens, and also forms <mark>memory B and T cells</mark>. On a real infection the memory cells recognise the pathogen quickly and produce a massive antibody response.\n\n**Why a must:** vaccination prevents infectious diseases and their spread; it has <u>eradicated smallpox</u> and brought polio, diphtheria, pneumonia and tetanus largely under control.\n\n:::tip Your answer must contain\n- antigen/weakened pathogen → <mark>antibodies</mark>\n- <mark>memory B and T cells</mark>\n- prevents and controls infectious diseases in the community\n:::\n\n**Marks are lost for:** leaving out memory cells; calling vaccination passive immunity (it is active).",
+  "scheme": [
+   {
+    "step": "Antigen/inactivated pathogen → antibodies",
+    "marks": 0.5
+   },
+   {
+    "step": "Memory B and T cells give a quick, massive response later",
+    "marks": 1
+   },
+   {
+    "step": "Controls/prevents spread of infectious diseases (e.g. smallpox eradicated)",
+    "marks": 0.5
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-20b",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ (2025)",
+  "topic": "Innate immunity",
+  "stem": "Innate immunity protects us against pathogens that enter the gut with food. Name and explain the two barriers that do this.",
+  "hint": "One is a lining, the other is a secretion of the stomach.",
+  "model_answer": "*How much to write: 3–4 lines · 2 minutes*\n\n1. **Physical barrier:** the <mark>mucus coating</mark> of the epithelium lining the <u>gastro-intestinal tract</u> traps microbes.\n2. **Physiological barrier:** <mark>acid in the stomach</mark> (and <u>saliva</u> in the mouth) prevents microbial growth.\n\n:::tip Your answer must contain\n- <mark>mucus</mark> lining of the gut (physical)\n- <mark>stomach acid</mark>, saliva (physiological)\n:::\n\n**Marks are lost for:** naming skin (not the route of food) or antibodies (acquired, not innate).",
+  "scheme": [
+   {
+    "step": "Physical barrier: mucus coating of gut epithelium",
+    "marks": 1
+   },
+   {
+    "step": "Physiological barrier: acid in stomach / saliva",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq25-25",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ (2025)",
+  "topic": "Common diseases",
+  "stem": "A person has high fever. Which symptoms would tell you whether it is typhoid, pneumonia or malaria?",
+  "hint": "One has sustained fever with stomach trouble, one hits breathing, one comes in cycles.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes*\n\n- **Typhoid:** <mark>sustained high fever (39–40 °C)</mark>, weakness, <u>stomach pain, constipation</u>, headache and loss of appetite.\n- **Pneumonia:** fever with chills, cough and headache; <mark>difficulty in breathing</mark> as the alveoli fill with fluid; in severe cases lips and finger nails turn <u>grey to bluish</u>.\n- **Malaria:** <mark>chill and high fever recurring every three to four days</mark>, caused by haemozoin released when RBCs rupture.\n\n:::tip Your answer must contain\n- typhoid: <u>sustained</u> fever + stomach pain, constipation\n- pneumonia: <u>breathing</u> trouble, bluish lips/nails\n- malaria: <u>recurring</u> chill and fever every 3–4 days\n:::\n\n**Marks are lost for:** listing only 'fever' for all three; mixing up the Widal test (a test, not a symptom).",
+  "scheme": [
+   {
+    "step": "Typhoid symptoms",
+    "marks": 1
+   },
+   {
+    "step": "Pneumonia symptoms",
+    "marks": 1
+   },
+   {
+    "step": "Malaria symptoms",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-08",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Pneumonia",
+  "stem": "A patient has an infection of the alveoli with fever, chills, cough, headache, and bluish lips and finger nails. The infecting organism is:",
+  "options": [
+   "*Epidermophyton*",
+   "*Entamoeba histolytica*",
+   "*Haemophilus influenzae*",
+   "*Salmonella typhi*"
+  ],
+  "answer": "C",
+  "hint": "Which disease fills the alveoli with fluid?",
+  "model_answer": "**(c).** These are the symptoms of **pneumonia**, caused by *Streptococcus pneumoniae* and *Haemophilus influenzae*.",
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-16",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ (2024)",
+  "topic": "Alcohol abuse",
+  "stem": "**Assertion (A):** Chronic use of alcohol leads to cirrhosis.<br>**Reason (R):** Alcohol addiction can cause mental and financial distress to the whole family of the addict.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "hint": "Both true; is one the cause of the other?",
+  "model_answer": "**(b).** Both are true, but family distress does not explain liver damage (cirrhosis), which is a direct effect of alcohol on the liver.",
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-21",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Vaccine",
+  "stem": "What is a vaccine? State the basis on which it acts when given to a person.",
+  "hint": "The property of the immune system that it relies on.",
+  "model_answer": "*How much to write: 3–4 lines · 2 minutes*\n\nA vaccine is a preparation of <u>antigenic proteins</u> of a pathogen or the <mark>inactivated/weakened pathogen</mark>.\n\n**Basis:** the <mark>memory</mark> of the immune system. The antigens make the body produce antibodies and <u>memory B and T cells</u>; on later exposure these recognise the pathogen quickly and overwhelm it with a massive antibody response.\n\n:::tip Your answer must contain\n- antigen or weakened pathogen\n- <mark>memory</mark>: memory B and T cells\n:::\n\n**Marks are lost for:** calling it ready-made antibodies (that is passive immunisation).",
+  "scheme": [
+   {
+    "step": "Preparation of antigenic proteins / inactivated or weakened pathogen",
+    "marks": 1
+   },
+   {
+    "step": "Works on memory of the immune system (memory B and T cells)",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-32a",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Life cycle of Plasmodium",
+  "stem": "(i) Describe the life cycle of *Plasmodium* from the time it enters the human body until a female *Anopheles* mosquito bites the infected person. (ii) Mention two events of the life cycle that take place inside the female *Anopheles*.",
+  "hint": "Sporozoites → liver → RBC → gametocytes.",
+  "model_answer": "*How much to write: 10 lines, as a numbered flow · 9 minutes*\n\n**(i) In the human:**\n1. *Plasmodium* enters as <mark>sporozoites</mark> (the infective form) with the saliva of an infected female *Anopheles*.\n2. The sporozoites reach the <u>liver</u> and multiply asexually in liver cells.\n3. They then attack the <u>red blood cells</u>, multiply asexually and <u>rupture</u> them.\n4. Rupture releases the toxic <mark>haemozoin</mark>, which causes chill and high fever every three to four days.\n5. Released parasites infect fresh RBCs; some develop into <u>gametocytes</u> (sexual stages) in the RBCs.\n6. When a female *Anopheles* bites this person, she takes up the gametocytes with the blood meal.\n\n**(ii) In the mosquito:**\n- <mark>Fertilisation</mark> and development take place in the mosquito's gut (intestine).\n- <u>Sporozoites</u> mature and move to the <u>salivary glands</u>, ready for the next bite.\n\n:::tip Your answer must contain\n- sporozoites → liver → RBC\n- haemozoin and the fever cycle\n- gametocytes taken up\n- fertilisation in gut; sporozoites in salivary glands\n:::\n\n**Marks are lost for:** calling the mosquito the secondary host (it is where sexual reproduction occurs); leaving out the liver stage.",
+  "scheme": [
+   {
+    "step": "Sporozoites enter with the bite; multiply in liver cells",
+    "marks": 1
+   },
+   {
+    "step": "Attack and rupture RBCs; haemozoin causes chill and fever",
+    "marks": 1
+   },
+   {
+    "step": "Gametocytes develop in RBCs; taken up by female Anopheles",
+    "marks": 1
+   },
+   {
+    "step": "Fertilisation and development in mosquito gut",
+    "marks": 1
+   },
+   {
+    "step": "Sporozoites stored in salivary glands",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq24-32b",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ (2024)",
+  "topic": "Cancer",
+  "stem": "(i) Write two differences between a malignant tumour and a benign tumour. (ii) Explain any three techniques used to detect cancer.",
+  "hint": "Does it spread? Then: tissue, images, molecules.",
+  "model_answer": "*How much to write: a 2-row table + 6 lines · 9 minutes*\n\n**(i)**\n\n| Benign tumour | Malignant tumour |\n|---|---|\n| stays <u>confined</u> to its original place | cells invade and damage surrounding tissue |\n| does not spread; causes little damage | cells break off and spread by blood to distant sites: <mark>metastasis</mark> |\n\n**(ii) Detection (any three):**\n1. **Biopsy and histopathology:** a piece of the suspected tissue is cut into thin sections, stained and examined under the microscope; blood and bone-marrow tests for leukaemia.\n2. **Radiography (X-rays), CT and MRI:** <u>CT</u> uses X-rays to build a three-dimensional image; <u>MRI</u> uses strong magnetic fields and non-ionising radiation to show changes in living tissue.\n3. **Antibodies** against <u>cancer-specific antigens</u>.\n4. **Molecular biology techniques** to detect genes in people with inherited susceptibility to certain cancers.\n\n:::tip Your answer must contain\n- confined vs invasive; <mark>metastasis</mark>\n- three techniques, each with one line of how it works\n:::\n\n**Marks are lost for:** listing techniques by name only; calling chemotherapy a detection method.",
+  "scheme": [
+   {
+    "step": "Two differences between benign and malignant tumours",
+    "marks": 2
+   },
+   {
+    "step": "Biopsy/histopathology",
+    "marks": 1
+   },
+   {
+    "step": "Radiography / CT / MRI",
+    "marks": 1
+   },
+   {
+    "step": "Antibodies against cancer-specific antigens or molecular techniques",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq23-25",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ (2023)",
+  "topic": "Tumours",
+  "stem": "(a) Differentiate between malignant and benign tumours. (b) Name and explain the most feared property of a malignant tumour.",
+  "hint": "Does it stay put?",
+  "model_answer": "*How much to write: 5–6 lines · 4 minutes*\n\n**(a)** A <u>benign</u> tumour stays confined to its original location, does not spread and causes little damage. A <u>malignant</u> tumour is a mass of proliferating <u>neoplastic cells</u> that grow rapidly, invade and damage the surrounding normal tissue and starve it of nutrients.\n\n**(b)** <mark>Metastasis</mark>: cells sloughed off from the tumour travel through the <u>blood</u> to distant sites, lodge there and start <u>new tumours</u>.\n\n:::tip Your answer must contain\n- confined vs invasive\n- <mark>metastasis</mark>: spread by blood to distant sites\n:::\n\n**Marks are lost for:** naming metastasis without explaining it.",
+  "scheme": [
+   {
+    "step": "Benign: confined, little damage",
+    "marks": 1
+   },
+   {
+    "step": "Malignant: neoplastic cells invade and damage tissue",
+    "marks": 1
+   },
+   {
+    "step": "Metastasis named and explained",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-pyq23-32a",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ (2023)",
+  "topic": "Vaccination and immunity",
+  "stem": "A graph shows the antibody concentration in a child's blood: a small rise after a vaccine is given, and a much higher, faster rise after infection by the same pathogen about four months later. (i) Why does the vaccine raise the antibody concentration? (ii) Why does it rise very fast after the later infection? (iii) Complete the table by identifying P, Q, R, S and T:<br>1. Natural active: antibodies made – yes; memory cells – **P**; attained by – **Q**.<br>2. Natural passive: antibodies made – no; memory cells – **R**; attained across the placenta or by breast-feeding.<br>3. Acquired (artificial) active: antibodies made – **S**; memory cells – yes; attained by vaccination.<br>4. Acquired (artificial) passive: antibodies made – **T**; memory cells – no; attained by an injection of antibodies.",
+  "hint": "Primary vs secondary response; active = the body makes its own antibodies.",
+  "model_answer": "*How much to write: 3 lines each for (i) and (ii), five short entries for (iii) · 9 minutes*\n\n**(i)** The vaccine carries the pathogen's <u>antigens</u> (or the weakened pathogen). B-lymphocytes respond by making antibodies: a <mark>primary response</mark>, slow and of low intensity.\n\n**(ii)** The first exposure also left <mark>memory B and T cells</mark>. On meeting the same pathogen again they recognise it at once and produce a rapid, massive <u>secondary (anamnestic) response</u>.\n\n**(iii)** P: <u>yes</u>. Q: <u>natural infection</u> (exposure to the pathogen). R: <u>no</u>. S: <u>yes</u>. T: <u>no</u>.\n\n:::tip Your answer must contain\n- primary response to antigen\n- <mark>memory cells</mark> → secondary response\n- P yes, Q infection, R no, S yes, T no\n:::\n\n**Marks are lost for:** saying passive immunity leaves memory cells.",
+  "scheme": [
+   {
+    "step": "Vaccine antigens cause a primary antibody response",
+    "marks": 1
+   },
+   {
+    "step": "Memory cells give a fast, strong secondary response",
+    "marks": 1.5
+   },
+   {
+    "step": "P, Q, R, S, T (½ each)",
+    "marks": 2.5
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. The board question was based on a figure; it is described in words here."
+ },
+ {
+  "id": "bio-pyq23-32b",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ (2023)",
+  "topic": "Drug abuse",
+  "stem": "(i) What is the chemical name of 'smack'? Why is taking it called abuse? (ii) Name the source plant and one effect on the human body of: marijuana, cocaine, morphine.",
+  "hint": "Poppy, hemp, coca.",
+  "model_answer": "*How much to write: 8 lines or a 3-row table · 8 minutes*\n\n**(i)** Smack is <mark>heroin, chemically diacetylmorphine</mark> (made by acetylation of morphine). It is a <u>depressant</u> that slows body functions. Taking it for a purpose other than medicinal use, in amounts or frequency that impair physical, physiological or psychological functions, is <u>drug abuse</u>; it is highly addictive.\n\n**(ii)**\n\n| Drug | Source plant | Effect |\n|---|---|---|\n| Marijuana | <u>*Cannabis sativa*</u> | affects the cardiovascular system |\n| Cocaine | <u>*Erythroxylum coca*</u> | stimulates the CNS: euphoria, more energy; hallucinations in excess |\n| Morphine | <u>*Papaver somniferum*</u> (poppy latex) | sedative and painkiller |\n\n:::tip Your answer must contain\n- <mark>diacetylmorphine</mark>; depressant; non-medical use\n- three source plants\n- one effect each\n:::\n\n**Marks are lost for:** mixing up the three plants; calling cocaine a depressant.",
+  "scheme": [
+   {
+    "step": "Smack = heroin = diacetylmorphine",
+    "marks": 1
+   },
+   {
+    "step": "Why abuse: non-medical use impairing functions; depressant, addictive",
+    "marks": 1
+   },
+   {
+    "step": "Marijuana: Cannabis sativa, effect",
+    "marks": 1
+   },
+   {
+    "step": "Cocaine: Erythroxylum coca, effect",
+    "marks": 1
+   },
+   {
+    "step": "Morphine: Papaver somniferum, effect",
+    "marks": 1
+   }
+  ],
+  "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "bio-07-q16",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Lymphoid organs",
+  "stem": "Which pair names only **primary** lymphoid organs?",
+  "options": [
+   "Spleen and tonsils",
+   "Bone marrow and thymus",
+   "Thymus and lymph nodes",
+   "Bone marrow and appendix"
+  ],
+  "answer": "B",
+  "hint": "Where are lymphocytes born, and where are they trained?",
+  "model_answer": "**(b) Bone marrow and thymus.** Lymphocytes develop and mature here. Spleen, tonsils, lymph nodes and appendix are secondary: lymphocytes meet antigens there."
+ },
+ {
+  "id": "bio-07-q17",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Passive immunity",
+  "stem": "A farmer bitten by a snake is given an injection at once. What does it contain?",
+  "options": [
+   "Weakened snake venom",
+   "Memory B-cells",
+   "An antibiotic",
+   "Preformed antibodies against the venom"
+  ],
+  "answer": "D",
+  "hint": "There is no time for the body to make its own.",
+  "model_answer": "**(d) Preformed antibodies against the venom.** This is passive immunisation. The farmer’s own antibodies would come days too late."
+ },
+ {
+  "id": "bio-07-q18",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Drugs",
+  "stem": "A plant has trumpet-shaped flowers and spiny fruits, and its seeds can cause hallucinations. It is:",
+  "options": [
+   "*Datura*",
+   "*Papaver somniferum*",
+   "*Erythroxylum coca*",
+   "*Cannabis sativa*"
+  ],
+  "answer": "A",
+  "hint": "The textbook shows its flowering branch.",
+  "model_answer": "**(a) *Datura*.** *Papaver* has a crowned capsule with latex, *Cannabis* a leaf of toothed leaflets."
+ },
+ {
+  "id": "bio-07-q19",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "HIV",
+  "stem": "HIV can pass from one person to another by:",
+  "options": [
+   "sharing a towel",
+   "a mosquito bite",
+   "sharing an infected needle",
+   "sitting in the same classroom"
+  ],
+  "answer": "C",
+  "hint": "It travels only in body fluids.",
+  "model_answer": "**(c) sharing an infected needle.** Blood left in the needle carries the virus. Touch, air and insects do not spread HIV."
+ },
+ {
+  "id": "bio-07-q20",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "PYQ-style",
+  "topic": "Cancer detection",
+  "stem": "Which technique uses a strong magnetic field and non-ionising radiation to image the inside of the body?",
+  "options": [
+   "Radiography",
+   "CT",
+   "Biopsy",
+   "MRI"
+  ],
+  "answer": "D",
+  "hint": "The word is in its name.",
+  "model_answer": "**(d) MRI.** Radiography and CT use X-rays. A biopsy examines a piece of tissue under a microscope."
+ },
+ {
+  "id": "bio-07-q21",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Graft rejection",
+  "stem": "**Assertion (A):** A person with a transplanted kidney must take immunosuppressants for life.<br>**Reason (R):** The cell-mediated immune response can tell self from non-self and rejects the graft.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "Which response rejects a graft? Does it ever forget?",
+  "model_answer": "**(a) Both A and R are true, and R is the correct explanation of A.** The kidney stays non-self for ever, so the T-cell response has to be held down for ever."
+ },
+ {
+  "id": "bio-07-q22",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Interferon",
+  "stem": "**Assertion (A):** Interferons save the virus-infected cell that secretes them.<br>**Reason (R):** Interferons protect non-infected cells from further viral infection.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "hint": "Who sends the warning, and who hears it?",
+  "model_answer": "**(d) A is false, but R is true.** The infected cell cannot be saved by its own interferon; the cells around it are protected."
+ },
+ {
+  "id": "bio-07-q23",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Active and passive immunity",
+  "stem": "A boy has a deep, dirty wound. The doctor gives him an antitoxin and also a vaccine against tetanus. What does each one do?",
+  "hint": "One works today, the other next year.",
+  "model_answer": "*How much to write: 2 points · 3 minutes*\n\n1. **Antitoxin:** contains <mark>preformed antibodies</mark> against the toxin. It acts <u>at once</u>: <u>passive immunity</u>, which soon fades.\n2. **Vaccine:** contains the antigen in a harmless form. The body <mark>makes its own antibodies and memory cells</mark>: <u>active immunity</u>, slow but <u>long-lasting</u>.\n\n:::tip Your answer must contain\n- antitoxin = ready-made antibodies, <mark>passive</mark>, immediate\n- vaccine = own antibodies and memory, <mark>active</mark>, lasting\n:::\n\n**Marks are lost for:** saying both injections contain the same thing; giving no reason why both are needed.",
+  "scheme": [
+   {
+    "step": "Antitoxin: preformed antibodies, immediate, passive",
+    "marks": 1
+   },
+   {
+    "step": "Vaccine: own antibodies and memory, lasting, active",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q24",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "HIV transmission",
+  "stem": "List any four routes or conditions by which a person may get HIV. Why should an infected person not be isolated?",
+  "hint": "Think of body fluids. Then of what touch cannot do.",
+  "model_answer": "*How much to write: 4 short points and 1 line · 3 minutes*\n\n**Routes**\n\n1. <u>Sexual contact</u> with an infected person.\n2. <u>Transfusion</u> of contaminated blood or blood products.\n3. <u>Sharing infected needles</u>.\n4. From an <u>infected mother to her child</u> through the placenta.\n\n**Why no isolation:** HIV does <mark>not spread by touch or physical contact, only through body fluids</mark>. The person needs help and sympathy.\n\n:::tip Your answer must contain\n- four routes (½ mark for two)\n- not by touch: <mark>only body fluids</mark>\n:::\n\n**Marks are lost for:** writing “by contact” without the word sexual; adding mosquitoes or shared food.",
+  "scheme": [
+   {
+    "step": "Four routes",
+    "marks": 1
+   },
+   {
+    "step": "Spreads only through body fluids, not touch",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q25",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Tolerance",
+  "stem": "Why does a person who takes a drug regularly need a larger and larger dose?",
+  "hint": "What changes: the drug, or the receptors?",
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\nWith repeated use the <mark>tolerance level of the receptors</mark> in the body rises. They <u>respond only to higher doses</u>, so the old dose no longer gives the same effect. The person takes more, which leads to <mark>addiction</mark> and brings an overdose closer.\n\n:::tip Your answer must contain\n- <mark>tolerance</mark> of receptors rises\n- they respond only to <u>higher doses</u>\n- greater intake, addiction\n:::\n\n**Marks are lost for:** writing only “he becomes addicted”; saying the drug gets weaker.",
+  "scheme": [
+   {
+    "step": "Tolerance level of receptors increases",
+    "marks": 1
+   },
+   {
+    "step": "Respond only to higher doses; greater intake",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q26",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Lymphoid organs",
+  "stem": "State one function each of the thymus and the spleen, and say which is primary and which is secondary.",
+  "hint": "One trains, one filters.",
+  "model_answer": "*How much to write: 2 lines · 2 minutes*\n\n- **Thymus (<mark>primary</mark>):** provides the environment in which <u>T-lymphocytes develop and mature</u>.\n- **Spleen (<mark>secondary</mark>):** acts as a <u>filter of the blood</u> by trapping blood-borne microbes; also a reservoir of erythrocytes.\n\n:::tip Your answer must contain\n- thymus: primary, T-cells mature\n- spleen: secondary, filters blood\n:::\n\n**Marks are lost for:** saying the spleen filters lymph (that is the lymph node); calling the thymus secondary.",
+  "scheme": [
+   {
+    "step": "Thymus: primary; maturation of T-lymphocytes",
+    "marks": 1
+   },
+   {
+    "step": "Spleen: secondary; filters blood",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q27",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Oncogenes",
+  "stem": "Distinguish between a viral oncogene and a proto-oncogene.",
+  "hint": "One comes from outside.",
+  "model_answer": "*How much to write: a two-row table · 3 minutes*\n\n| Viral oncogene | Proto-oncogene (c-onc) |\n|---|---|\n| carried by an <mark>oncogenic virus</mark> | present in <mark>normal cells</mark> |\n| causes cancer when it enters a cell | can cause cancer only when <u>activated</u> under certain conditions |\n\n:::tip Your answer must contain\n- source: <mark>virus</mark> against <mark>normal cell</mark>\n- a proto-oncogene needs <u>activation</u>\n:::\n\n**Marks are lost for:** saying that proto-oncogenes are found only in cancer patients.",
+  "scheme": [
+   {
+    "step": "Viral oncogene: carried by oncogenic viruses",
+    "marks": 1
+   },
+   {
+    "step": "Proto-oncogene: in normal cells; harmful when activated",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q28",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Public health measures",
+  "stem": "In a town after the rains, cases of typhoid, malaria and the common cold go up. Suggest one main public health measure against each and give the reason.",
+  "hint": "Ask how each one travels: water, insect, air.",
+  "model_answer": "*How much to write: 3 points, two lines each · 5 minutes*\n\n1. **Typhoid:** <mark>clean and disinfect the water tanks</mark> and dispose of sewage properly, as *Salmonella typhi* spreads through <u>contaminated food and water</u>.\n2. **Malaria:** <mark>remove stagnant water</mark>, use nets, put *Gambusia* fish in ponds, as the <u>female *Anopheles*</u> breeds in still water.\n3. **Common cold:** <mark>avoid close contact</mark> and shared objects, as rhinoviruses spread by <u>droplets</u> and contaminated things.\n\n:::tip Your answer must contain\n- one measure for each\n- the <u>road of transmission</u> as the reason\n:::\n\n**Marks are lost for:** writing “keep clean” for all three; a measure with no reason.",
+  "scheme": [
+   {
+    "step": "Typhoid: safe water, sewage; spread by food and water",
+    "marks": 1
+   },
+   {
+    "step": "Malaria: control of vector and breeding places",
+    "marks": 1
+   },
+   {
+    "step": "Common cold: avoid contact; spread by droplets",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q29",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "AIDS and the immune system",
+  "stem": "“HIV attacks one kind of cell, yet the whole of acquired immunity fails.” Explain.",
+  "hint": "Which cell stands between the B-cells and the T-cells?",
+  "model_answer": "*How much to write: 6 lines and a small flow diagram · 5 minutes*\n\n1. HIV multiplies in macrophages and enters <mark>helper T-lymphocytes (T<sub>H</sub>)</mark>. New viruses attack more of them, so their <u>number falls progressively</u>.\n2. **Humoral arm:** <u>B-cells need help from T-cells</u> to make antibodies, so fewer antibodies are made.\n3. **Cell-mediated arm:** the T-cell response itself is weakened.\n4. The person cannot resist infections that others overcome, e.g. by <u>*Mycobacterium*</u> and <u>*Toxoplasma*</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 348 204\" role=\"img\" aria-label=\"The helper T-cell destroyed by HIV: both arms of the defence fail and the gold microbes stay\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<circle cx=\"174\" cy=\"40\" r=\"22\" class=\"uf\" fill-opacity=\"0.06\" stroke-dasharray=\"4 3\"/><path d=\"M150,50L96,74M103,74.6L96,74L100.3,68.4\" stroke-opacity=\"0.35\" stroke-dasharray=\"4 3\"/><path d=\"M198,50L252,74M247.7,68.4L252,74L245,74.6\" stroke-opacity=\"0.35\" stroke-dasharray=\"4 3\"/><g opacity=\"0.4\"><circle cx=\"78\" cy=\"92\" r=\"17\" class=\"uf\" fill-opacity=\"0.2\"/><circle cx=\"270\" cy=\"92\" r=\"17\" class=\"uf\" fill-opacity=\"0.2\"/><path d=\"M78,113L78,130M80.9,124.7L78,130L75.1,124.7\"/><path d=\"M270,113L270,130M272.9,124.7L270,130L267.1,124.7\"/></g><circle cx=\"36\" cy=\"152\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"58\" cy=\"146\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"80\" cy=\"156\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"102\" cy=\"148\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"120\" cy=\"158\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"52\" cy=\"164\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"92\" cy=\"166\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"270\" cy=\"152\" r=\"17\" fill=\"#E0B400\" fill-opacity=\"0.3\"/><circle cx=\"265\" cy=\"148\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"276\" cy=\"155\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"306\" cy=\"152\" r=\"14\" fill=\"#E0B400\" fill-opacity=\"0.3\"/><circle cx=\"304\" cy=\"150\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"205\" cy=\"40\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"195.9\" cy=\"61.2\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"174\" cy=\"70\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"152.1\" cy=\"61.2\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"143\" cy=\"40\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"152.1\" cy=\"18.8\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"174\" cy=\"10\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"195.9\" cy=\"18.8\" r=\"2.6\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\"><text x=\"174\" y=\"44\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"13\">T<tspan dy=\"3\" font-size=\"9\">H</tspan></text><text x=\"78\" y=\"96\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"13\">B</text><text x=\"270\" y=\"96\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"13\">T</text><text x=\"174\" y=\"82\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"11\">helper T-cell lost</text><text x=\"78\" y=\"192\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"11\">few antibodies</text><text x=\"270\" y=\"192\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"11\">infected cells live on</text></g>\n</svg>\n<figcaption>Without helper T-cells both arms fail.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- helper T-cells fall\n- B-cells then make <mark>fewer antibodies</mark>\n- cell-mediated response weak\n- one opportunistic infection\n:::\n\n**Marks are lost for:** naming B-cells as the target of HIV; stopping at “immunity decreases”.",
+  "scheme": [
+   {
+    "step": "HIV destroys helper T-cells; number falls",
+    "marks": 1
+   },
+   {
+    "step": "Both humoral and cell-mediated responses fail, with reason",
+    "marks": 1
+   },
+   {
+    "step": "Infections such as Mycobacterium, Toxoplasma",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q30",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Tobacco",
+  "stem": "How does smoking harm (a) the heart, (b) the oxygen supply of the body and (c) the lungs?",
+  "hint": "An alkaloid, a gas, and a list of diseases.",
+  "model_answer": "*How much to write: 3 points · 5 minutes*\n\n**(a) Heart:** <mark>nicotine</mark> stimulates the adrenal gland to release <u>adrenaline and nor-adrenaline</u>, which raise <u>blood pressure and heart rate</u>. Smoking is linked to coronary heart disease.\n\n**(b) Oxygen:** smoke raises <mark>carbon monoxide</mark> in the blood and reduces <u>haem-bound oxygen</u>, so the body is short of oxygen.\n\n**(c) Lungs:** <mark>lung cancer</mark>, <u>bronchitis and emphysema</u>.\n\n:::tip Your answer must contain\n- nicotine → adrenaline → BP, heart rate\n- <mark>CO</mark> → less haem-bound oxygen\n- cancer, bronchitis, emphysema\n:::\n\n**Marks are lost for:** writing that nicotine reduces oxygen; naming diseases without a cause.",
+  "scheme": [
+   {
+    "step": "Nicotine, adrenaline and nor-adrenaline, BP and heart rate",
+    "marks": 1
+   },
+   {
+    "step": "CO rises, haem-bound oxygen falls",
+    "marks": 1
+   },
+   {
+    "step": "Lung cancer, bronchitis, emphysema",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q31",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Allergy",
+  "stem": "A child sneezes in one house but not in another. (a) Name the condition and its antibody. (b) Explain how the sneezing is caused. (c) How is the cause found and the child relieved?",
+  "hint": "Follow the dust to a mast cell.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** <mark>Allergy</mark>, for example to mites in dust; <mark>IgE</mark>.\n\n**(b)** The allergen reaches IgE on <u>mast cells</u>, which release <mark>histamine and serotonin</mark>. These cause sneezing, watery eyes and a running nose.\n\n**(c)** <u>Very small doses of possible allergens</u> are given and the reactions studied. <u>Anti-histamines, adrenalin or steroids</u> give quick relief.\n\n:::tip Your answer must contain\n- allergy, IgE\n- <mark>mast cells</mark>: histamine, serotonin\n- test doses; one drug\n:::\n\n**Marks are lost for:** calling dust the antibody; offering an antibiotic.",
+  "scheme": [
+   {
+    "step": "Allergy; IgE",
+    "marks": 1
+   },
+   {
+    "step": "Mast cells release histamine and serotonin",
+    "marks": 1
+   },
+   {
+    "step": "Test with small doses; anti-histamine, adrenalin, steroids",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q32",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Tracing an outbreak",
+  "stem": "*In one month 40 people in a hill village fall ill with fever of 39–40 °C that does not come down, stomach pain and loss of appetite. All 40 drink from tank X. Families who use tank Y are well. A health worker also finds that a man who cooks for the village school feels perfectly healthy but passes the same bacterium in his stool.*",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Name the disease and the test that confirms it.",
+    "model_answer": "Typhoid; Widal test.",
+    "scheme": [
+     {
+      "step": "Typhoid and Widal test",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "What does the comparison of tank X and tank Y suggest?",
+    "model_answer": "The bacteria spread through the contaminated water of tank X.",
+    "scheme": [
+     {
+      "step": "Water of tank X is the source",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Cancer",
-    "stem": "Differentiate between benign and malignant tumours. What is metastasis?",
-    "hint": "Confined vs invading.",
-    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n| Benign tumour | Malignant tumour |\n|---|---|\n| <mark>remains confined to its original location</mark> | grows rapidly and <mark>invades and damages surrounding normal tissue</mark> |\n| does not spread; causes little damage | cells sloughed off reach distant sites through blood |\n\n**Metastasis:** the property of malignant tumours by which their cells <mark>spread through the blood to distant sites</mark> in the body and start new tumours there.\n\n:::tip Your answer must contain\n- benign = <u>confined</u>; malignant = <u>invasive</u>\n- metastasis = <mark>spread to distant sites</mark>\n:::\n\n**Marks are lost for:** calling a benign tumour cancer; defining metastasis as fast growth.",
+    "stem": "What is the school cook called? Give one measure for the cook and one for the tank.",
+    "model_answer": "He is a carrier. He should not cook until treated and cleared; tank X should be cleaned and disinfected, with sewage kept away from it.",
     "scheme": [
-      {
-        "step": "Benign vs malignant difference",
-        "marks": 1
-      },
-      {
-        "step": "Metastasis defined",
-        "marks": 1
-      }
+     {
+      "step": "Carrier",
+      "marks": 1
+     },
+     {
+      "step": "One measure for each",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-07-q08",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Plasmodium",
-    "stem": "Describe the life cycle of Plasmodium, naming its two hosts and where sexual and asexual stages occur.",
-    "hint": "Human: liver, RBC; mosquito: gut, salivary glands.",
-    "model_answer": "*How much to write: 6–8 lines or a labelled cycle · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 190\" role=\"img\" aria-label=\"Life cycle of Plasmodium in human and mosquito\">\n<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"10\" y=\"8\" width=\"140\" height=\"174\" rx=\"8\"/><rect x=\"180\" y=\"8\" width=\"140\" height=\"174\" rx=\"8\"/></g>\n<g font-size=\"10\" fill=\"currentColor\" font-weight=\"bold\"><text x=\"44\" y=\"24\">In the human</text><text x=\"206\" y=\"24\">In the mosquito</text></g>\n<g font-size=\"9\" fill=\"currentColor\"><text x=\"20\" y=\"48\">1 Sporozoites enter</text><text x=\"20\" y=\"80\">2 Multiply in liver cells</text><text x=\"20\" y=\"112\">3 Attack RBCs; RBCs burst</text><text x=\"28\" y=\"124\">→ haemozoin → fever</text><text x=\"20\" y=\"160\">4 Gametocytes in blood</text><text x=\"190\" y=\"160\">5 Fertilisation in gut</text><text x=\"190\" y=\"112\">6 Sporozoites formed</text><text x=\"190\" y=\"80\">7 Stored in salivary</text><text x=\"200\" y=\"92\">glands</text><text x=\"190\" y=\"48\">8 Bite injects them</text></g>\n<path stroke=\"#0E8A7E\" fill=\"none\" stroke-width=\"1.4\" d=\"M60,54V68M60,86V100M60,130V148M150,158H180M250,150V122M250,100V96M250,70V56M180,44H150\"/>\n<path fill=\"#0E8A7E\" d=\"M60,70l-4,-6h8zM60,102l-4,-6h8zM60,150l-4,-6h8zM182,158l-6,-4v8zM250,120l-4,6h8zM250,94l-4,6h8zM250,54l-4,6h8zM148,44l6,-4v8z\"/>\n</svg>\n<figcaption>Life cycle of Plasmodium: asexual in the human, sexual in the mosquito.</figcaption>\n</figure>\n\n1. A <u>female *Anopheles*</u> mosquito bites and injects <mark>sporozoites</mark> (the infectious form) into the human.\n2. The parasites multiply <u>asexually in liver cells</u>, then attack <u>red blood cells</u> and multiply there, causing them to rupture.\n3. Ruptured RBCs release <mark>haemozoin</mark>, which causes chill and high fever recurring every 3–4 days.\n4. Some parasites form <u>gametocytes</u> (sexual stages) in the blood.\n5. When a female *Anopheles* bites the patient, the gametocytes enter the mosquito; <mark>fertilisation and development take place in the mosquito's stomach (gut)</mark>.\n6. Sporozoites formed move to the mosquito's <u>salivary glands</u>, ready for the next bite.\n\n**Hosts:** human (asexual stages) and female *Anopheles* mosquito (sexual stage).\n\n:::tip Your answer must contain\n- sporozoites → <u>liver</u> → <u>RBCs</u>; haemozoin → fever\n- gametocytes; <mark>fertilisation in the mosquito gut</mark>; salivary glands\n- <mark>asexual in human, sexual in mosquito</mark>\n:::\n\n**Marks are lost for:** reversing the hosts' roles; saying the male mosquito transmits malaria.",
-    "scheme": [
-      {
-        "step": "Sporozoites → liver → RBCs; haemozoin, fever",
-        "marks": 1
-      },
-      {
-        "step": "Gametocytes taken up; fertilisation in mosquito gut; sporozoites to salivary glands",
-        "marks": 1
-      },
-      {
-        "step": "Two hosts named; asexual in human, sexual in mosquito",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-07-q09",
-    "chapter": "ch-07",
-    "type": "case",
-    "marks": 4,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Allergy and immunity",
-    "stem": "*Every spring, a student starts sneezing, gets watery eyes and a running nose whenever she walks past flowering trees. Her doctor says her immune system is over-reacting to something harmless and prescribes a tablet. Her brother had chickenpox as a child and never got it again.*",
-    "parts": [
-      {
-        "id": "A",
-        "marks": 1,
-        "stem": "Name the condition and the class of antibody involved.",
-        "model_answer": "Allergy (to pollen, an allergen); IgE antibodies.",
-        "scheme": [
-          {
-            "step": "Allergy; IgE",
-            "marks": 1
-          }
-        ]
-      },
-      {
-        "id": "B",
-        "marks": 1,
-        "stem": "Which cells release the chemicals that cause her symptoms, and what are the chemicals?",
-        "model_answer": "Mast cells release histamine and serotonin.",
-        "scheme": [
-          {
-            "step": "Mast cells; histamine and serotonin",
-            "marks": 1
-          }
-        ]
-      },
-      {
-        "id": "C",
-        "marks": 2,
-        "stem": "Explain why the brother did not get chickenpox again, naming the type of immunity.",
-        "model_answer": "Acquired (active) immunity has memory: the first infection produced a primary response and memory cells; on re-exposure a rapid, intense secondary (anamnestic) response destroys the virus before disease develops.",
-        "scheme": [
-          {
-            "step": "Acquired active immunity with memory",
-            "marks": 1
-          },
-          {
-            "step": "Secondary (anamnestic) response is faster and stronger",
-            "marks": 1
-          }
-        ]
-      }
-    ],
-    "hint": "An exaggerated response to pollen involves one antibody class and one kind of cell. Then: what does the immune system remember?",
-    "model_answer": "*How much to write: one line each for (i) and (ii), 3 lines for (iii) · 6 minutes*\n\n**(i)** <mark>Allergy</mark>: an exaggerated response of the immune system to an allergen (here pollen). The antibodies produced are of the <mark>IgE</mark> type.\n\n**(ii)** <u>Mast cells</u> release chemicals such as <mark>histamine and serotonin</mark>, which cause sneezing, watery eyes and a running nose. (Anti-histamines, adrenalin and steroids reduce the symptoms.)\n\n**(iii)** <mark>Acquired (active) immunity</mark> has <u>memory</u>. The first chickenpox infection produced a low-intensity <u>primary response</u> and memory cells. On re-exposure, a highly intensified <mark>secondary (anamnestic) response</mark> destroys the virus quickly, before disease can develop.\n\n:::tip Your answer must contain\n- (i) <mark>allergy</mark>, <mark>IgE</mark>\n- (ii) <u>mast cells</u>, histamine and serotonin\n- (iii) acquired immunity, <u>memory</u>, secondary response\n:::\n\n**Marks are lost for:** naming IgG in (i); calling the brother's protection innate immunity."
-  },
-  {
-    "id": "bio-07-q10",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Immunity",
-    "stem": "(a) Distinguish between innate and acquired immunity. Describe the four types of barriers of innate immunity with an example each. [3]<br>(b) Distinguish between humoral and cell-mediated immunity. [2]",
-    "hint": "Physical, physiological, cellular, cytokine.",
-    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)**\n\n| Innate immunity | Acquired immunity |\n|---|---|\n| <mark>non-specific</mark>; present at birth | <mark>pathogen-specific</mark>; develops after contact |\n| no memory | has <u>memory</u> (primary and secondary responses) |\n\n**Barriers of innate immunity:**\n1. **Physical:** <u>skin</u>; <u>mucus coating</u> of the respiratory, gastrointestinal and urogenital tracts traps microbes.\n2. **Physiological:** <u>acid in the stomach</u>, saliva in the mouth, tears from the eyes.\n3. **Cellular:** leucocytes such as <u>neutrophils (PMNL), monocytes, natural killer cells</u> and macrophages phagocytose and destroy microbes.\n4. **Cytokine:** virus-infected cells secrete <mark>interferons</mark>, which protect non-infected cells from further viral infection.\n\n**(b)**\n\n| Humoral immunity | Cell-mediated immunity (CMI) |\n|---|---|\n| mediated by <mark>antibodies made by B-lymphocytes</mark>, found in the blood | mediated by <mark>T-lymphocytes</mark>, without antibodies |\n| fights pathogens in body fluids | responsible for <u>graft rejection</u> |\n\n:::tip Your answer must contain\n- innate vs acquired (specificity, memory)\n- <u>four barriers</u>, each with an example\n- humoral = <mark>B cells, antibodies</mark>; CMI = <mark>T cells</mark>, graft rejection\n:::\n\n**Marks are lost for:** listing only three barriers; giving antibodies as a cellular barrier; reversing B and T cells.",
-    "scheme": [
-      {
-        "step": "Innate vs acquired difference",
-        "marks": 1
-      },
-      {
-        "step": "Four barriers with examples (½ each)",
-        "marks": 2
-      },
-      {
-        "step": "Humoral: B cells, antibodies",
-        "marks": 1
-      },
-      {
-        "step": "Cell-mediated: T cells, graft rejection",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-07-q11",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "HIV and AIDS",
-    "stem": "What does AIDS stand for? Describe how HIV multiplies in the human body and explain why an infected person becomes immunodeficient.",
-    "hint": "Macrophage first, then reverse transcription, then helper T cells.",
-    "model_answer": "*How much to write: 7–9 lines · 6 minutes*\n\n**AIDS:** <u>Acquired Immuno Deficiency Syndrome</u>, caused by <u>HIV</u>, a <u>retrovirus</u> with an RNA genome.\n\n**Multiplication:**\n1. HIV enters a <mark>macrophage</mark>.\n2. Its RNA is copied into viral DNA by the enzyme <mark>reverse transcriptase</mark>.\n3. The viral DNA <u>joins the host cell's DNA</u> and directs the cell to make virus particles: the macrophage becomes an \"<u>HIV factory</u>\".\n4. New viruses enter <u>helper T-lymphocytes (T<sub>H</sub>)</u>, multiply and are released, attacking more T<sub>H</sub> cells.\n\n**Immunodeficiency:** the <mark>number of helper T cells falls progressively</mark>. As T<sub>H</sub> cells are needed for both antibody and cell-mediated responses, the person cannot fight even ordinary infections and gets <u>opportunistic infections</u> (bacteria such as *Mycobacterium*, viruses, fungi, parasites such as *Toxoplasma*). Diagnosis is by <u>ELISA</u>.\n\n:::tip Your answer must contain\n- the full form and <u>retrovirus</u>\n- <mark>macrophage → reverse transcriptase → viral DNA in host DNA</mark>\n- <mark>fall in helper T cells</mark> → opportunistic infections\n:::\n\n**Marks are lost for:** saying HIV attacks B cells or red blood cells; leaving out reverse transcriptase.",
-    "scheme": [
-      {
-        "step": "Full form; HIV a retrovirus enters macrophage",
-        "marks": 1
-      },
-      {
-        "step": "Reverse transcription, integration, HIV factory",
-        "marks": 1
-      },
-      {
-        "step": "Helper T cells decrease → immunodeficiency, opportunistic infections",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-07-q12",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Human diseases",
-    "stem": "Name the causative organism and give two symptoms each of (a) typhoid, (b) pneumonia and (c) filariasis.",
-    "hint": "One bacterium that lives in the intestine, one that infects the alveoli, and a worm that lives in lymphatic vessels.",
-    "model_answer": "*How much to write: three short paragraphs · 5 minutes*\n\n**(a) Typhoid** — <mark>*Salmonella typhi*</mark> (bacterium). Sustained high fever (39–40 °C), weakness, stomach pain, constipation, headache, loss of appetite; intestinal perforation in severe cases.\n\n**(b) Pneumonia** — <mark>*Streptococcus pneumoniae*</mark> and *Haemophilus influenzae* (bacteria). Alveoli fill with fluid, so breathing is difficult; fever, chills, cough, headache; lips and finger nails may turn grey to bluish.\n\n**(c) Filariasis (elephantiasis)** — <mark>*Wuchereria bancrofti* / *W. malayi*</mark> (filarial worms). Chronic inflammation of the <u>lymphatic vessels of the lower limbs</u>; gross deformities of the limbs and genital organs.\n\nTyphoid is confirmed by the <u>Widal test</u>; filariasis is spread by the bite of <u>female mosquito vectors</u>.\n\n:::tip Your answer must contain\n- the correct <mark>genus and species</mark> for each\n- two symptoms per disease\n:::\n\n**Marks are lost for:** writing \"virus\" for typhoid or pneumonia; naming *Ascaris* for filariasis.",
-    "scheme": [
-      {
-        "step": "Typhoid: Salmonella typhi + two symptoms",
-        "marks": 1
-      },
-      {
-        "step": "Pneumonia: Streptococcus / Haemophilus + two symptoms",
-        "marks": 1
-      },
-      {
-        "step": "Filariasis: Wuchereria + two symptoms",
-        "marks": 1
-      }
-    ]
-  },
-  {
-    "id": "bio-07-q13",
-    "chapter": "ch-07",
-    "type": "mcq",
+   }
+  ],
+  "hint": "The fever tells you the disease, the tanks tell you the road.",
+  "model_answer": "*How much to write: one or two lines a part · 7 minutes*\n\n**(A)** <mark>Typhoid</mark>, caused by *Salmonella typhi*; confirmed by the <mark>Widal test</mark>.\n\n**(B)** Only users of tank X are ill, so the <u>water of tank X is contaminated</u>.\n\n**(C)** He is a <mark>carrier</mark>, like Typhoid Mary. He must <u>stop handling food</u> until he is treated. Tank X must be <u>emptied, cleaned and disinfected</u>, and waste kept away from it.\n\n:::tip Your answer must contain\n- typhoid, <mark>Widal test</mark>\n- water of X as the road\n- <mark>carrier</mark>; two measures\n:::\n\n**Marks are lost for:** calling the cook a vector; writing malaria because of the fever."
+ },
+ {
+  "id": "bio-07-q33",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Helper T-cells over time",
+  "stem": "*A clinic records the helper T-cells of one untreated person: 900 per mm³ at infection, 660 after 3 years, 420 after 6 years and 180 after 9 years. The person felt well until year 8. Then came fever, diarrhoea, weight loss and tuberculosis.*",
+  "parts": [
+   {
+    "id": "A",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Autoimmunity",
-    "stem": "Which of the following is an autoimmune disease?",
-    "options": [
-      "Rheumatoid arthritis",
-      "Typhoid",
-      "Asthma",
-      "Malaria"
-    ],
-    "answer": "A",
-    "hint": "The body attacks its own cells.",
-    "model_answer": "**(a) Rheumatoid arthritis.** The immune system attacks self cells. Asthma is an allergy."
-  },
-  {
-    "id": "bio-07-q14",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ-style",
-    "topic": "Cancer",
-    "stem": "(a) How does a normal cell become a cancer cell? Distinguish between benign and malignant tumours, and name two kinds of carcinogens. [2]<br>(b) Describe the methods used to detect and treat cancer. [3]",
-    "hint": "(a) Contact inhibition is lost. (b) Detection: biopsy, imaging, antibodies, molecular tests. Treatment: surgery, radiation, chemotherapy, immunotherapy.",
-    "model_answer": "*How much to write: about one page · 10 minutes*\n\n**(a)** Normal cells show <u>contact inhibition</u>: contact with other cells stops their growth. <mark>Cancer cells lose this property</mark>, divide uncontrollably and form masses called <u>tumours</u>.\n- **Benign tumours** stay confined to their original location and cause little damage.\n- **Malignant tumours** grow rapidly, invade surrounding tissue and spread through the blood to distant sites (<mark>metastasis</mark>).\n- **Carcinogens:** physical (<u>ionising radiation</u> such as X-rays and γ-rays; <u>non-ionising UV</u>), chemical (<u>tobacco smoke</u>), biological (<u>oncogenic viruses</u>). Cellular oncogenes (c-onc), when activated, also cause transformation.\n\n**(b) Detection:**\n- <u>Biopsy and histopathology</u>: a piece of suspected tissue is cut into thin sections, stained and examined; blood and bone-marrow tests show increased cell counts in leukaemia.\n- <u>Radiography (X-rays), CT and MRI</u> detect cancers of internal organs.\n- <u>Antibodies against cancer-specific antigens</u>; <u>molecular biology techniques</u> detect genes that make a person prone to certain cancers.\n\n**Treatment:**\n- <u>Surgery</u>, <u>radiation therapy</u> (tumour cells irradiated lethally, normal tissue protected) and <u>chemotherapy</u> (drugs that kill cancer cells; side effects such as hair loss and anaemia). Most cancers are treated with a combination.\n- <mark>Immunotherapy</mark>: biological response modifiers such as <u>α-interferon</u> activate the immune system to destroy the tumour.\n\n:::tip Your answer must contain\n- loss of <mark>contact inhibition</mark>\n- benign vs malignant with <u>metastasis</u>\n- two carcinogen types\n- detection: <u>biopsy</u>, imaging, antibodies\n- treatment: surgery, radiation, chemotherapy, <mark>α-interferon</mark>\n:::\n\n**Marks are lost for:** not mentioning contact inhibition; calling a benign tumour cancerous; leaving out immunotherapy.",
+    "stem": "By how much does the count fall each year?",
+    "model_answer": "(900 − 180) ÷ 9 = 80 per mm³ each year.",
     "scheme": [
-      {
-        "step": "Loss of contact inhibition; benign vs malignant (metastasis)",
-        "marks": 1
-      },
-      {
-        "step": "Two types of carcinogens",
-        "marks": 1
-      },
-      {
-        "step": "Detection: biopsy/histopathology, imaging",
-        "marks": 1
-      },
-      {
-        "step": "Detection: antibodies or molecular methods",
-        "marks": 0.5
-      },
-      {
-        "step": "Treatment: surgery, radiation, chemotherapy",
-        "marks": 1
-      },
-      {
-        "step": "Immunotherapy with α-interferon",
-        "marks": 0.5
-      }
+     {
+      "step": "80 per mm³ a year",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-07-q15",
-    "chapter": "ch-07",
-    "type": "ar",
+   },
+   {
+    "id": "B",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Immunological memory",
-    "stem": "**Assertion (A):** A person who has had chickenpox rarely gets it again.<br>**Reason (R):** Acquired immunity has memory, so a second exposure gives a fast, strong secondary response.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "A",
-    "hint": "What is special about acquired immunity?",
-    "model_answer": "**(a).** Both true; memory of the first infection explains the protection."
-  },
-  {
-    "id": "bio-w20261115-ch-07-01",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Vaccination and memory",
-    "stem": "Explain how a vaccine produces active immunity. Why does a second dose of the same vaccine give a faster and stronger response?",
-    "hint": "The body makes its own antibodies and keeps memory cells.",
-    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\nA vaccine contains a <u>weakened or killed pathogen</u>, or only its <u>antigen</u>. The body treats it as foreign: <u>B-lymphocytes</u> are activated and make <mark>specific antibodies</mark> (the <u>primary response</u>). Some activated cells remain as <u>memory B and T cells</u>.\n\nOn a second dose the <u>memory cells</u> recognise the antigen at once, so the <mark>secondary response is faster and stronger</mark>: more antibodies are made in less time. This is why <u>booster doses</u> are given.\n\n:::tip Your answer must contain\n- the vaccine's <u>antigen</u> and the body's own <u>antibodies</u> (active immunity)\n- <mark>memory cells</mark> that persist after the first dose\n- the second dose: <mark>faster and stronger</mark> response\n:::\n\n**Marks are lost for:** saying the vaccine gives ready-made antibodies (that is passive immunity); not linking the faster response to memory cells.",
+    "stem": "Name the virus and the test usually used to detect the infection.",
+    "model_answer": "HIV; ELISA.",
     "scheme": [
-      {
-        "step": "Vaccine contains antigen; body makes its own antibodies (active immunity)",
-        "marks": 1.5
-      },
-      {
-        "step": "Memory cells formed; second dose gives faster, stronger secondary response",
-        "marks": 1.5
-      }
+     {
+      "step": "HIV and ELISA",
+      "marks": 1
+     }
     ]
-  },
-  {
-    "id": "bio-pyq25-03",
-    "chapter": "ch-07",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ (2025)",
-    "topic": "Drugs and tobacco",
-    "stem": "Which statement about drugs and tobacco is correct?",
-    "options": [
-      "Cocaine is given after surgery because it speeds recovery.",
-      "Chewing tobacco lowers blood pressure and heart rate.",
-      "Barbiturates make criminals tell the truth.",
-      "Morphine is often given to patients after surgery as a painkiller."
-    ],
-    "answer": "D",
-    "hint": "One of these is a genuine medical use of an opioid.",
-    "model_answer": "**(d).** Morphine is a very effective sedative and painkiller, useful after surgery. Cocaine is a stimulant; tobacco (nicotine) raises blood pressure and heart rate; barbiturates are medicines for depression and insomnia.",
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-08",
-    "chapter": "ch-07",
-    "type": "mcq",
-    "marks": 1,
-    "stars": 2,
-    "label": "PYQ (2025)",
-    "topic": "Immunity",
-    "stem": "Which component of the immune system is **wrongly** matched with its role?",
-    "options": [
-      "Interferons: made by virus-infected cells; protect uninfected cells from viral infection",
-      "Macrophages: mucus-secreting cells that trap microbes entering the body",
-      "B-lymphocytes: produce antibodies into the blood in response to pathogens",
-      "IgA: present in colostrum; protects the infant in the first days of lactation"
-    ],
-    "answer": "B",
-    "hint": "Which cell's real job is phagocytosis?",
-    "model_answer": "**(b).** Macrophages are a **cellular barrier**: they engulf and destroy microbes by phagocytosis. Trapping in mucus is a physiological/physical barrier.",
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-20a",
-    "chapter": "ch-07",
-    "type": "vsa2",
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 3,
-    "label": "PYQ (2025)",
-    "topic": "Vaccination",
-    "stem": "How does the human body respond when a vaccine is introduced into it? \"Vaccination is a must for a healthy society.\" Justify.",
-    "hint": "Antibodies now, memory cells for later.",
-    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\nA vaccine contains <u>antigenic proteins</u> of a pathogen or the <u>inactivated/weakened pathogen</u>. The body makes <mark>antibodies</mark> against these antigens, and also forms <mark>memory B and T cells</mark>. On a real infection the memory cells recognise the pathogen quickly and produce a massive antibody response.\n\n**Why a must:** vaccination prevents infectious diseases and their spread; it has <u>eradicated smallpox</u> and brought polio, diphtheria, pneumonia and tetanus largely under control.\n\n:::tip Your answer must contain\n- antigen/weakened pathogen → <mark>antibodies</mark>\n- <mark>memory B and T cells</mark>\n- prevents and controls infectious diseases in the community\n:::\n\n**Marks are lost for:** leaving out memory cells; calling vaccination passive immunity (it is active).",
+    "stem": "Why did the person feel well for years, and why did tuberculosis appear in the end?",
+    "model_answer": "While enough helper T-cells remained, immunity still worked. When they were very few, both arms failed and Mycobacterium could no longer be resisted.",
     "scheme": [
-      {
-        "step": "Antigen/inactivated pathogen → antibodies",
-        "marks": 0.5
-      },
-      {
-        "step": "Memory B and T cells give a quick, massive response later",
-        "marks": 1
-      },
-      {
-        "step": "Controls/prevents spread of infectious diseases (e.g. smallpox eradicated)",
-        "marks": 0.5
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-20b",
-    "chapter": "ch-07",
-    "type": "vsa2",
-    "marks": 2,
-    "stars": 2,
-    "label": "PYQ (2025)",
-    "topic": "Innate immunity",
-    "stem": "Innate immunity protects us against pathogens that enter the gut with food. Name and explain the two barriers that do this.",
-    "hint": "One is a lining, the other is a secretion of the stomach.",
-    "model_answer": "*How much to write: 3–4 lines · 2 minutes*\n\n1. **Physical barrier:** the <mark>mucus coating</mark> of the epithelium lining the <u>gastro-intestinal tract</u> traps microbes.\n2. **Physiological barrier:** <mark>acid in the stomach</mark> (and <u>saliva</u> in the mouth) prevents microbial growth.\n\n:::tip Your answer must contain\n- <mark>mucus</mark> lining of the gut (physical)\n- <mark>stomach acid</mark>, saliva (physiological)\n:::\n\n**Marks are lost for:** naming skin (not the route of food) or antibodies (acquired, not innate).",
-    "scheme": [
-      {
-        "step": "Physical barrier: mucus coating of gut epithelium",
-        "marks": 1
-      },
-      {
-        "step": "Physiological barrier: acid in stomach / saliva",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq25-25",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 2,
-    "label": "PYQ (2025)",
-    "topic": "Common diseases",
-    "stem": "A person has high fever. Which symptoms would tell you whether it is typhoid, pneumonia or malaria?",
-    "hint": "One has sustained fever with stomach trouble, one hits breathing, one comes in cycles.",
-    "model_answer": "*How much to write: 6 lines · 4 minutes*\n\n- **Typhoid:** <mark>sustained high fever (39–40 °C)</mark>, weakness, <u>stomach pain, constipation</u>, headache and loss of appetite.\n- **Pneumonia:** fever with chills, cough and headache; <mark>difficulty in breathing</mark> as the alveoli fill with fluid; in severe cases lips and finger nails turn <u>grey to bluish</u>.\n- **Malaria:** <mark>chill and high fever recurring every three to four days</mark>, caused by haemozoin released when RBCs rupture.\n\n:::tip Your answer must contain\n- typhoid: <u>sustained</u> fever + stomach pain, constipation\n- pneumonia: <u>breathing</u> trouble, bluish lips/nails\n- malaria: <u>recurring</u> chill and fever every 3–4 days\n:::\n\n**Marks are lost for:** listing only 'fever' for all three; mixing up the Widal test (a test, not a symptom).",
-    "scheme": [
-      {
-        "step": "Typhoid symptoms",
-        "marks": 1
-      },
-      {
-        "step": "Pneumonia symptoms",
-        "marks": 1
-      },
-      {
-        "step": "Malaria symptoms",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2025 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-08",
-    "chapter": "ch-07",
-    "type": "mcq",
+     {
+      "step": "Enough helper T-cells left at first (time-lag of 5–10 years)",
+      "marks": 1
+     },
+     {
+      "step": "Few helper T-cells: Mycobacterium not resisted",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "hint": "Divide the fall by the years. Then ask what helper T-cells do.",
+  "model_answer": "*How much to write: one or two lines a part · 7 minutes*\n\n**(A)** Fall $=900-180=720$ in 9 years, so $720\\div9=$ <mark>80 per mm³ a year</mark>.\n\n**(B)** <mark>HIV</mark>; <mark>ELISA</mark>.\n\n**(C)** For years enough <u>helper T-cells</u> were left for immunity to work; this is the <u>time-lag, usually 5–10 years</u>. When the count became very low, antibodies and T-cells both failed, and <mark>*Mycobacterium*</mark>, which a healthy body resists, caused tuberculosis.\n\n:::tip Your answer must contain\n- 80 per mm³ a year\n- HIV, ELISA\n- time-lag; <mark>helper T-cells</mark> too few\n:::\n\n**Marks are lost for:** giving 240 (that is for three years); writing that HIV itself causes tuberculosis."
+ },
+ {
+  "id": "bio-07-q34",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Three patients, one doctor",
+  "stem": "*Three people see a doctor on the same day. Meera has a small lump under the skin that has not changed in ten years. Arif has a lump that has doubled in three months, and a second one has appeared in his liver. Leela’s blood test shows a very high count of immature white cells.*",
+  "parts": [
+   {
+    "id": "A",
     "marks": 1,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Pneumonia",
-    "stem": "A patient has an infection of the alveoli with fever, chills, cough, headache, and bluish lips and finger nails. The infecting organism is:",
-    "options": [
-      "*Epidermophyton*",
-      "*Entamoeba histolytica*",
-      "*Haemophilus influenzae*",
-      "*Salmonella typhi*"
-    ],
-    "answer": "C",
-    "hint": "Which disease fills the alveoli with fluid?",
-    "model_answer": "**(c).** These are the symptoms of **pneumonia**, caused by *Streptococcus pneumoniae* and *Haemophilus influenzae*.",
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-16",
-    "chapter": "ch-07",
-    "type": "ar",
+    "stem": "Whose tumour is benign? Give the reason.",
+    "model_answer": "Meera’s: it has stayed small and in its original place.",
+    "scheme": [
+     {
+      "step": "Meera; confined to its original location",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
     "marks": 1,
-    "stars": 2,
-    "label": "PYQ (2024)",
-    "topic": "Alcohol abuse",
-    "stem": "**Assertion (A):** Chronic use of alcohol leads to cirrhosis.<br>**Reason (R):** Alcohol addiction can cause mental and financial distress to the whole family of the addict.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A.",
-      "Both A and R are true, but R is not the correct explanation of A.",
-      "A is true, but R is false.",
-      "A is false, but R is true."
-    ],
-    "answer": "B",
-    "hint": "Both true; is one the cause of the other?",
-    "model_answer": "**(b).** Both are true, but family distress does not explain liver damage (cirrhosis), which is a direct effect of alcohol on the liver.",
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-21",
-    "chapter": "ch-07",
-    "type": "vsa2",
+    "stem": "What is the name for the second lump in Arif’s liver, and how did the cells get there?",
+    "model_answer": "Metastasis; cells broke off and travelled in the blood.",
+    "scheme": [
+     {
+      "step": "Metastasis through blood",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
     "marks": 2,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Vaccine",
-    "stem": "What is a vaccine? State the basis on which it acts when given to a person.",
-    "hint": "The property of the immune system that it relies on.",
-    "model_answer": "*How much to write: 3–4 lines · 2 minutes*\n\nA vaccine is a preparation of <u>antigenic proteins</u> of a pathogen or the <mark>inactivated/weakened pathogen</mark>.\n\n**Basis:** the <mark>memory</mark> of the immune system. The antigens make the body produce antibodies and <u>memory B and T cells</u>; on later exposure these recognise the pathogen quickly and overwhelm it with a massive antibody response.\n\n:::tip Your answer must contain\n- antigen or weakened pathogen\n- <mark>memory</mark>: memory B and T cells\n:::\n\n**Marks are lost for:** calling it ready-made antibodies (that is passive immunisation).",
+    "stem": "What may Leela have, and which test will help to confirm it? Name two ways in which cancers are treated.",
+    "model_answer": "Leukaemia; a bone marrow test. Any two of surgery, radiotherapy, chemotherapy, immunotherapy.",
     "scheme": [
-      {
-        "step": "Preparation of antigenic proteins / inactivated or weakened pathogen",
-        "marks": 1
-      },
-      {
-        "step": "Works on memory of the immune system (memory B and T cells)",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-32a",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Life cycle of Plasmodium",
-    "stem": "(i) Describe the life cycle of *Plasmodium* from the time it enters the human body until a female *Anopheles* mosquito bites the infected person. (ii) Mention two events of the life cycle that take place inside the female *Anopheles*.",
-    "hint": "Sporozoites → liver → RBC → gametocytes.",
-    "model_answer": "*How much to write: 10 lines, as a numbered flow · 9 minutes*\n\n**(i) In the human:**\n1. *Plasmodium* enters as <mark>sporozoites</mark> (the infective form) with the saliva of an infected female *Anopheles*.\n2. The sporozoites reach the <u>liver</u> and multiply asexually in liver cells.\n3. They then attack the <u>red blood cells</u>, multiply asexually and <u>rupture</u> them.\n4. Rupture releases the toxic <mark>haemozoin</mark>, which causes chill and high fever every three to four days.\n5. Released parasites infect fresh RBCs; some develop into <u>gametocytes</u> (sexual stages) in the RBCs.\n6. When a female *Anopheles* bites this person, she takes up the gametocytes with the blood meal.\n\n**(ii) In the mosquito:**\n- <mark>Fertilisation</mark> and development take place in the mosquito's gut (intestine).\n- <u>Sporozoites</u> mature and move to the <u>salivary glands</u>, ready for the next bite.\n\n:::tip Your answer must contain\n- sporozoites → liver → RBC\n- haemozoin and the fever cycle\n- gametocytes taken up\n- fertilisation in gut; sporozoites in salivary glands\n:::\n\n**Marks are lost for:** calling the mosquito the secondary host (it is where sexual reproduction occurs); leaving out the liver stage.",
-    "scheme": [
-      {
-        "step": "Sporozoites enter with the bite; multiply in liver cells",
-        "marks": 1
-      },
-      {
-        "step": "Attack and rupture RBCs; haemozoin causes chill and fever",
-        "marks": 1
-      },
-      {
-        "step": "Gametocytes develop in RBCs; taken up by female Anopheles",
-        "marks": 1
-      },
-      {
-        "step": "Fertilisation and development in mosquito gut",
-        "marks": 1
-      },
-      {
-        "step": "Sporozoites stored in salivary glands",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq24-32b",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ (2024)",
-    "topic": "Cancer",
-    "stem": "(i) Write two differences between a malignant tumour and a benign tumour. (ii) Explain any three techniques used to detect cancer.",
-    "hint": "Does it spread? Then: tissue, images, molecules.",
-    "model_answer": "*How much to write: a 2-row table + 6 lines · 9 minutes*\n\n**(i)**\n\n| Benign tumour | Malignant tumour |\n|---|---|\n| stays <u>confined</u> to its original place | cells invade and damage surrounding tissue |\n| does not spread; causes little damage | cells break off and spread by blood to distant sites: <mark>metastasis</mark> |\n\n**(ii) Detection (any three):**\n1. **Biopsy and histopathology:** a piece of the suspected tissue is cut into thin sections, stained and examined under the microscope; blood and bone-marrow tests for leukaemia.\n2. **Radiography (X-rays), CT and MRI:** <u>CT</u> uses X-rays to build a three-dimensional image; <u>MRI</u> uses strong magnetic fields and non-ionising radiation to show changes in living tissue.\n3. **Antibodies** against <u>cancer-specific antigens</u>.\n4. **Molecular biology techniques** to detect genes in people with inherited susceptibility to certain cancers.\n\n:::tip Your answer must contain\n- confined vs invasive; <mark>metastasis</mark>\n- three techniques, each with one line of how it works\n:::\n\n**Marks are lost for:** listing techniques by name only; calling chemotherapy a detection method.",
-    "scheme": [
-      {
-        "step": "Two differences between benign and malignant tumours",
-        "marks": 2
-      },
-      {
-        "step": "Biopsy/histopathology",
-        "marks": 1
-      },
-      {
-        "step": "Radiography / CT / MRI",
-        "marks": 1
-      },
-      {
-        "step": "Antibodies against cancer-specific antigens or molecular techniques",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2024 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq23-25",
-    "chapter": "ch-07",
-    "type": "sa3",
-    "marks": 3,
-    "stars": 3,
-    "label": "PYQ (2023)",
-    "topic": "Tumours",
-    "stem": "(a) Differentiate between malignant and benign tumours. (b) Name and explain the most feared property of a malignant tumour.",
-    "hint": "Does it stay put?",
-    "model_answer": "*How much to write: 5–6 lines · 4 minutes*\n\n**(a)** A <u>benign</u> tumour stays confined to its original location, does not spread and causes little damage. A <u>malignant</u> tumour is a mass of proliferating <u>neoplastic cells</u> that grow rapidly, invade and damage the surrounding normal tissue and starve it of nutrients.\n\n**(b)** <mark>Metastasis</mark>: cells sloughed off from the tumour travel through the <u>blood</u> to distant sites, lodge there and start <u>new tumours</u>.\n\n:::tip Your answer must contain\n- confined vs invasive\n- <mark>metastasis</mark>: spread by blood to distant sites\n:::\n\n**Marks are lost for:** naming metastasis without explaining it.",
-    "scheme": [
-      {
-        "step": "Benign: confined, little damage",
-        "marks": 1
-      },
-      {
-        "step": "Malignant: neoplastic cells invade and damage tissue",
-        "marks": 1
-      },
-      {
-        "step": "Metastasis named and explained",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  },
-  {
-    "id": "bio-pyq23-32a",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ (2023)",
-    "topic": "Vaccination and immunity",
-    "stem": "A graph shows the antibody concentration in a child's blood: a small rise after a vaccine is given, and a much higher, faster rise after infection by the same pathogen about four months later. (i) Why does the vaccine raise the antibody concentration? (ii) Why does it rise very fast after the later infection? (iii) Complete the table by identifying P, Q, R, S and T:<br>1. Natural active: antibodies made – yes; memory cells – **P**; attained by – **Q**.<br>2. Natural passive: antibodies made – no; memory cells – **R**; attained across the placenta or by breast-feeding.<br>3. Acquired (artificial) active: antibodies made – **S**; memory cells – yes; attained by vaccination.<br>4. Acquired (artificial) passive: antibodies made – **T**; memory cells – no; attained by an injection of antibodies.",
-    "hint": "Primary vs secondary response; active = the body makes its own antibodies.",
-    "model_answer": "*How much to write: 3 lines each for (i) and (ii), five short entries for (iii) · 9 minutes*\n\n**(i)** The vaccine carries the pathogen's <u>antigens</u> (or the weakened pathogen). B-lymphocytes respond by making antibodies: a <mark>primary response</mark>, slow and of low intensity.\n\n**(ii)** The first exposure also left <mark>memory B and T cells</mark>. On meeting the same pathogen again they recognise it at once and produce a rapid, massive <u>secondary (anamnestic) response</u>.\n\n**(iii)** P: <u>yes</u>. Q: <u>natural infection</u> (exposure to the pathogen). R: <u>no</u>. S: <u>yes</u>. T: <u>no</u>.\n\n:::tip Your answer must contain\n- primary response to antigen\n- <mark>memory cells</mark> → secondary response\n- P yes, Q infection, R no, S yes, T no\n:::\n\n**Marks are lost for:** saying passive immunity leaves memory cells.",
-    "scheme": [
-      {
-        "step": "Vaccine antigens cause a primary antibody response",
-        "marks": 1
-      },
-      {
-        "step": "Memory cells give a fast, strong secondary response",
-        "marks": 1.5
-      },
-      {
-        "step": "P, Q, R, S, T (½ each)",
-        "marks": 2.5
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers. The board question was based on a figure; it is described in words here."
-  },
-  {
-    "id": "bio-pyq23-32b",
-    "chapter": "ch-07",
-    "type": "la5",
-    "marks": 5,
-    "stars": 3,
-    "label": "PYQ (2023)",
-    "topic": "Drug abuse",
-    "stem": "(i) What is the chemical name of 'smack'? Why is taking it called abuse? (ii) Name the source plant and one effect on the human body of: marijuana, cocaine, morphine.",
-    "hint": "Poppy, hemp, coca.",
-    "model_answer": "*How much to write: 8 lines or a 3-row table · 8 minutes*\n\n**(i)** Smack is <mark>heroin, chemically diacetylmorphine</mark> (made by acetylation of morphine). It is a <u>depressant</u> that slows body functions. Taking it for a purpose other than medicinal use, in amounts or frequency that impair physical, physiological or psychological functions, is <u>drug abuse</u>; it is highly addictive.\n\n**(ii)**\n\n| Drug | Source plant | Effect |\n|---|---|---|\n| Marijuana | <u>*Cannabis sativa*</u> | affects the cardiovascular system |\n| Cocaine | <u>*Erythroxylum coca*</u> | stimulates the CNS: euphoria, more energy; hallucinations in excess |\n| Morphine | <u>*Papaver somniferum*</u> (poppy latex) | sedative and painkiller |\n\n:::tip Your answer must contain\n- <mark>diacetylmorphine</mark>; depressant; non-medical use\n- three source plants\n- one effect each\n:::\n\n**Marks are lost for:** mixing up the three plants; calling cocaine a depressant.",
-    "scheme": [
-      {
-        "step": "Smack = heroin = diacetylmorphine",
-        "marks": 1
-      },
-      {
-        "step": "Why abuse: non-medical use impairing functions; depressant, addictive",
-        "marks": 1
-      },
-      {
-        "step": "Marijuana: Cannabis sativa, effect",
-        "marks": 1
-      },
-      {
-        "step": "Cocaine: Erythroxylum coca, effect",
-        "marks": 1
-      },
-      {
-        "step": "Morphine: Papaver somniferum, effect",
-        "marks": 1
-      }
-    ],
-    "source_note": "CBSE Class 12 Biology board paper 2023 (one set), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
-  }
+     {
+      "step": "Leukaemia; bone marrow test",
+      "marks": 1
+     },
+     {
+      "step": "Two treatments",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "hint": "Stays, travels, or runs in the blood.",
+  "model_answer": "*How much to write: one or two lines a part · 7 minutes*\n\n**(A)** <mark>Meera’s</mark>. A benign tumour <u>remains confined to its original location</u> and does little damage.\n\n**(B)** <mark>Metastasis</mark>: cells sloughed from the first tumour reached the liver through the <u>blood</u> and began a new tumour.\n\n**(C)** <mark>Leukaemia</mark>, a cancer of blood cells; a <u>bone marrow test</u>. Treatment: <u>chemotherapy</u>, <u>radiotherapy</u> (also surgery and immunotherapy for other cancers).\n\n:::tip Your answer must contain\n- Meera, with the reason\n- <mark>metastasis</mark> by blood\n- leukaemia, bone marrow test, two treatments\n:::\n\n**Marks are lost for:** calling every lump cancer; suggesting surgery as the main treatment for leukaemia."
+ },
+ {
+  "id": "bio-07-q35",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Antibody and immunity",
+  "stem": "(a) Draw a labelled diagram of an antibody molecule and explain why it is written H₂L₂. [3]<br>(b) Colostrum is called a baby’s first vaccine. Is that correct? Explain with the type of immunity and antibody. [2]",
+  "hint": "Four chains, two ends that grip. Then: whose antibodies are in the milk?",
+  "model_answer": "*How much to write: a drawing and 7 lines · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 348 186\" role=\"img\" aria-label=\"An antibody: two long heavy chains and two short light chains joined by disulphide bonds, with an antigen held at the tip of each arm\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M162,176V104L112,40M178,176V104L228,40\" class=\"u\" stroke-width=\"8\"/><path d=\"M142,108L96,50M198,108L244,50\" stroke-width=\"6\" stroke-opacity=\"0.75\"/><path d=\"M166,122L174,122\" stroke-width=\"2\"/><path d=\"M166,136L174,136\" stroke-width=\"2\"/><path d=\"M147,99L155,95\" stroke-width=\"2\"/><path d=\"M193,99L185,95\" stroke-width=\"2\"/><path d=\"M88,30l12,10l6,-14z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M252,30l-12,10l-6,-14z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"97\" cy=\"31\" r=\"9\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"243\" cy=\"31\" r=\"9\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M62,28L84,30\" stroke-width=\"0.8\" stroke-opacity=\"0.6\"/><path d=\"M70,82L114,78\" stroke-width=\"0.8\" stroke-opacity=\"0.6\"/><path d=\"M76,152L156,152\" stroke-width=\"0.8\" stroke-opacity=\"0.6\"/><path d=\"M244,128L180,128\" stroke-width=\"0.8\" stroke-opacity=\"0.6\"/><path d=\"M258,62L247,46\" stroke-width=\"0.8\" stroke-opacity=\"0.6\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11.5\"><text x=\"6\" y=\"32\" font-weight=\"700\">antigen</text><text x=\"6\" y=\"86\" font-weight=\"700\">light chain</text><text x=\"6\" y=\"156\" font-weight=\"700\">heavy chain</text><text x=\"248\" y=\"132\" font-weight=\"700\">disulphide bond</text><text x=\"262\" y=\"68\" font-weight=\"700\">binding site</text><text x=\"248\" y=\"160\" font-size=\"11\">2 H + 2 L = H₂L₂</text></g>\n</svg>\n<figcaption>An antibody molecule.</figcaption>\n</figure>\n\nAn antibody has <u>four peptide chains</u>: two long <mark>heavy (H)</mark> and two small <mark>light (L)</mark> chains, held by <u>disulphide bonds</u>. So it is written <mark>H₂L₂</mark>. The tip of each arm is an <u>antigen-binding site</u>.\n\n**(b)** Not correct. Colostrum gives the baby <u>ready-made antibodies</u> (<mark>IgA</mark>) from the mother: <mark>passive immunity</mark>, immediate but short-lived. A vaccine contains an <u>antigen</u>; the baby’s own body makes antibodies and memory cells: <u>active immunity</u>.\n\n:::tip Your answer must contain\n- Y-shaped drawing with <u>four labels</u>\n- two heavy, two light: <mark>H₂L₂</mark>\n- colostrum: IgA, <mark>passive</mark>\n- vaccine: antigen, active, memory\n:::\n\n**Marks are lost for:** light chains drawn along the stem; no binding site; agreeing with the statement in (b).",
+  "scheme": [
+   {
+    "step": "Drawing with heavy and light chains",
+    "marks": 1
+   },
+   {
+    "step": "Labels: disulphide bond, antigen-binding site",
+    "marks": 1
+   },
+   {
+    "step": "H₂L₂ explained",
+    "marks": 1
+   },
+   {
+    "step": "Colostrum: IgA, ready-made, passive",
+    "marks": 1
+   },
+   {
+    "step": "Vaccine: antigen, own antibodies and memory, active",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-07-q36",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Drug and alcohol abuse",
+  "stem": "(a) What motivates adolescents to try drugs or alcohol? [1]<br>(b) Explain addiction, dependence and withdrawal syndrome. [2]<br>(c) How can parents, friends and the young person prevent abuse? [2]",
+  "hint": "Curiosity first. Then the mind, the body, and what happens on stopping.",
+  "model_answer": "*How much to write: two-thirds of a page · 9 minutes*\n\n**(a)** <u>Curiosity</u>, the need for <u>adventure and excitement</u>, <mark>peer pressure</mark>, stress, and the idea that it is “cool”.\n\n**(b)**\n\n- **Addiction:** a <mark>psychological attachment</mark> to effects such as euphoria. Tolerance of the receptors rises, so more is taken.\n- **Dependence:** the tendency of the <u>body</u> to show a withdrawal syndrome when the regular dose is <u>abruptly stopped</u>.\n- **Withdrawal syndrome:** <mark>anxiety, shakiness, nausea and sweating</mark>, relieved when use is resumed. This is why stopping is hard.\n\n**(c)**\n\n1. <u>Avoid undue peer pressure</u>; do not push a child beyond their limits.\n2. <u>Education and counselling</u>; energy into sport, music, reading, yoga.\n3. <u>Seek help from parents and peers</u>.\n4. Look for <u>danger signs</u> and report them.\n5. <u>Professional and medical help</u>: de-addiction and rehabilitation.\n\n:::tip Your answer must contain\n- two or more reasons, with peer pressure\n- addiction = <mark>mind</mark>, dependence = <mark>body</mark>\n- signs of withdrawal\n- four measures\n:::\n\n**Marks are lost for:** using addiction and dependence as the same word; a list of harms instead of measures in (c).",
+  "scheme": [
+   {
+    "step": "Reasons",
+    "marks": 1
+   },
+   {
+    "step": "Addiction, with tolerance",
+    "marks": 1
+   },
+   {
+    "step": "Dependence and withdrawal syndrome",
+    "marks": 1
+   },
+   {
+    "step": "Two preventive measures",
+    "marks": 1
+   },
+   {
+    "step": "Two more, including professional help",
+    "marks": 1
+   }
+  ]
+ }
 ]
