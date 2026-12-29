@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 biology ch-08 · 2026-12-29 19:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -347,7 +346,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] biology ch-09 · 29 Dec 2026
 - [x] biology ch-10 · 29 Dec 2026
 - [x] biology ch-07 · 29 Dec 2026
-- [ ] biology ch-08
+- [x] biology ch-08 · 29 Dec 2026
 - [ ] biology ch-11
 - [ ] biology ch-12
 - [ ] biology ch-13
@@ -571,3 +570,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 16:34 UTC · Class 12 · biology ch-09 Biotechnology: Principles and Processes (detailed pass) · 7 → 26 sections on one question (what did we do to the DNA, and how would we know it worked?), two plates with three missing colonies set as a puzzle on the first page and read on the last, about 20 new or redrawn figures, a living graph of PCR, first Sheets page of the chapter, 29 → 45 questions, deck 12 → 15 (4 text cards became pictures), 2 new videos (Khan Academy India), 5 new dictionary entries, 4 timeline events, recipe 22 sections linked; X: not searched · next: biology ch-10
 - 2026-12-29 17:35 UTC · Class 12 · biology ch-10 Biotechnology and its Applications (detailed pass) · 7 → 29 sections on one question (which gene, put into which cell, to do what?), five living things with one gold gene each set as a puzzle on the first page and filled in on the last, 16 new drawings, a living graph of resistance against refuge, first Sheets page of the chapter (how a refuge buys time, insulin's fifteen ways, one test for eight people, what a positive test means), 25 → 47 questions, deck 11 → 15 (5 text cards became pictures), 2 new videos (Khan Academy India), 7 new dictionary entries (+1 sense), 4 timeline events, recipe 21 sections linked; X: not searched · next: biology ch-07
 - 2026-12-29 18:41 UTC · Class 12 · biology ch-07 Human Health and Disease (detailed pass) · 6 → 36 sections on one question (what got past the body, and what noticed?), six unnamed charts (a fever, two humps, a borrowed antibody, a falling count, a doubling cell, a rising dose) set as a puzzle on the first page and named on the last, about 28 new or redrawn figures in which gold is always the intruder, 3 new living graphs, first Sheets page of the chapter, 29 → 50 questions, deck 11 → 15, 2 new videos (TED-Ed), 8 new dictionary entries, 4 timeline events, recipe 27 sections linked; corrected LSD (it was listed as a medicine) and the antibody figure; X: not searched · next: biology ch-08
+- 2026-12-29 19:35 UTC · Class 12 · biology ch-08 Microbes in Human Welfare (detailed pass) · 6 → 29 sections on one question (what does the microbe take, and what does it leave behind?), six unnamed places set as a puzzle on the first page and filled in on the last, about 20 new or redrawn figures in which gold is always what is left behind, 2 living graphs (curd setting, a river's oxygen below a sewage pipe), first Sheets page of the chapter, 23 → 52 questions, deck 10 → 15, 1 new video (Ekeeda, biogas), 7 new dictionary entries, 4 timeline events, recipe 22 sections linked; X: not searched · next: biology ch-11

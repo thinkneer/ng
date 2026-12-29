@@ -1,10 +1,34 @@
 [
   {
     "id": "ch08-curd",
-    "kind": "process",
-    "title": "Curd formation",
-    "tex": "\\begin{gathered}\\text{milk}\\\\\\xrightarrow{\\textit{Lactobacillus}\\ (\\text{LAB})} \\text{curd}+\\text{vit. }B_{12}\\end{gathered}",
-    "back": "Lactic acid coagulates and partly digests milk proteins. LAB in the stomach also check harmful microbes.",
+    "kind": "figure",
+    "title": "How milk sets",
+    "svg": "ref: notes#ch08-casein",
+    "back": "LAB leave lactic acid. It coagulates and partly digests milk protein. Vitamin B₁₂ goes up.",
+    "stars": 2
+  },
+  {
+    "id": "ch08-fork",
+    "kind": "figure",
+    "title": "One sugar, two exits",
+    "svg": "ref: notes#ch08-fork",
+    "back": "Without oxygen: LAB leave lactic acid; yeast leaves ethanol and CO₂.",
+    "stars": 2
+  },
+  {
+    "id": "ch08-swiss-cheese",
+    "kind": "figure",
+    "title": "Two cheeses",
+    "svg": "ref: notes#ch08-cheese",
+    "back": "Swiss: Propionibacterium sharmanii, CO₂. Roquefort: a fungus.",
+    "stars": 2
+  },
+  {
+    "id": "ch08-penicillin",
+    "kind": "figure",
+    "title": "Penicillin",
+    "svg": "ref: notes#ch08-fleming-plate",
+    "back": "First antibiotic, found by chance on a Staphylococcus plate. Nobel Prize 1945.",
     "stars": 2
   },
   {
@@ -24,33 +48,38 @@
     "stars": 3
   },
   {
-    "id": "ch08-penicillin",
+    "id": "ch08-statin",
     "kind": "figure",
-    "title": "Penicillin",
-    "svg": "ref: notes#ch08-fleming-plate",
-    "back": "First antibiotic, found by chance on a Staphylococcus plate. Nobel Prize 1945.",
-    "stars": 2
+    "title": "How a statin works",
+    "svg": "ref: notes#ch08-statin",
+    "back": "It competes with the substrate for the active site: less cholesterol is made.",
+    "stars": 3
   },
   {
     "id": "ch08-sewage",
     "kind": "figure",
     "title": "Sewage treatment",
     "svg": "ref: notes#ch08-sewage",
-    "back": "Primary (physical) → aeration tank (flocs, BOD falls) → settling tank (activated sludge; some returns) → anaerobic digester (biogas).",
+    "back": "Primary: filter, settle. Aeration: flocs lower BOD. Settling: activated sludge. Digester: biogas.",
     "stars": 3,
     "tags": [
       "diagram"
     ]
   },
   {
+    "id": "ch08-floc",
+    "kind": "figure",
+    "title": "What a floc is",
+    "svg": "ref: notes#ch08-floc",
+    "back": "Bacteria on a mesh of fungal filaments. They need air, eat organic matter and lower the BOD.",
+    "stars": 3
+  },
+  {
     "id": "ch08-bod",
-    "kind": "formula",
+    "kind": "figure",
     "title": "BOD",
-    "tex": "\\begin{gathered}\\text{BOD}=\\text{O}_2\\text{ needed}\\\\\\text{to oxidise organic}\\\\\\text{matter in 1 L}\\end{gathered}",
-    "legend": [
-      "high = more organic pollution"
-    ],
-    "back": "Secondary treatment continues until BOD is reduced. Ganga and Yamuna Action Plans built STPs.",
+    "svg": "ref: notes#ch08-bod-bars",
+    "back": "Oxygen bacteria need to oxidise the organic matter in 1 L. Higher BOD, dirtier water.",
     "stars": 3
   },
   {
@@ -66,11 +95,11 @@
   },
   {
     "id": "ch08-biocontrol",
-    "kind": "compare",
-    "title": "Biocontrol agents",
-    "tex": "\\begin{gathered}\\text{ladybird}\\to \\text{aphids}\\quad \\text{Bt}\\\\\\to \\text{caterpillars}\\\\\\textit{Trichoderma}\\\\\\to \\text{pathogens}\\end{gathered}",
-    "back": "Baculoviruses (Nucleopolyhedrovirus) are species-specific, narrow-spectrum: ideal for IPM.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Three microbes that hunt",
+    "svg": "ref: notes#ch08-hunters",
+    "back": "Bt: caterpillars. Trichoderma: plant pathogens. Baculovirus: one insect, ideal for IPM.",
+    "stars": 3
   },
   {
     "id": "ch08-biofertilisers",
@@ -81,10 +110,19 @@
     "stars": 3
   },
   {
-    "id": "ch08-swiss-cheese",
-    "kind": "mnemonic",
-    "title": "Swiss cheese holes",
-    "tex": "\\begin{gathered}\\textit{Propionibacterium sharmanii}\\\\\\to \\text{CO}_2\\end{gathered}",
-    "back": "Large holes from lots of CO₂. Roquefort cheese is ripened by fungi."
+    "id": "ch08-mycorrhiza",
+    "kind": "figure",
+    "title": "Mycorrhiza",
+    "svg": "ref: notes#ch08-myco",
+    "back": "Glomus brings phosphorus from beyond the root hairs. The plant pays in sugar.",
+    "stars": 3
+  },
+  {
+    "id": "ch08-heterocyst",
+    "kind": "figure",
+    "title": "Anabaena in the paddy field",
+    "svg": "ref: notes#ch08-anabaena",
+    "back": "The gold cell fixes nitrogen for the chain. Also Nostoc, Oscillatoria.",
+    "stars": 2
   }
 ]

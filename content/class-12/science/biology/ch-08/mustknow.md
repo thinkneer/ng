@@ -14,6 +14,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 ## Must-know lines and definitions
 
 - **LAB in curd:** *Lactobacillus*; acids coagulate milk proteins; increase vitamin B₁₂.
+- **Agents smaller than viruses:** viroids (RNA only), prions (protein only).
 - **Inoculum (starter):** small amount of curd added to milk.
 - **Bread dough yeast:** baker's yeast, *Saccharomyces cerevisiae*.
 - **Idli–dosa batter puffs:** due to CO₂ from bacterial fermentation.
@@ -36,16 +37,21 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Streptokinase source, use:** from *Streptococcus*; clot buster for heart-attack patients.
 - **Cyclosporin A:** from *Trichoderma polysporum*; immunosuppressant for transplants.
 - **Statins source, use:** from *Monascus purpureus*; lower blood cholesterol.
+- **Sewage, meaning:** municipal waste water, mainly human excreta.
+- **Harm of raw sewage:** spreads pathogens; uses up dissolved oxygen.
 - **Primary treatment:** physical removal of particles by filtration and sedimentation.
 - **Flocs in sewage:** bacteria with fungal filaments forming mesh in aeration tanks.
 - **BOD of water:** oxygen bacteria would use to oxidise all organic matter in 1 L.
 - **Activated sludge:** flocs settled in the settling tank.
+- **Returned activated sludge:** serves as inoculum for the aeration tank.
 - **Anaerobic sludge digester:** bacteria digest sludge, producing biogas.
 - **Biogas from digesters:** methane, hydrogen sulphide, carbon dioxide.
 - **Methanogenic bacteria:** anaerobic bacteria making methane, e.g. *Methanobacterium*.
 - **Where methanogens live:** anaerobic sludge and cattle rumen.
+- **Spent slurry of biogas plant:** used as fertiliser.
 - **Biogas technology in India:** IARI and KVIC.
-- **Biological control:** biological control of plant diseases and pests.
+- **Biocontrol, meaning:** biological methods to control plant diseases and pests.
+- **Aim of biocontrol:** pests at manageable levels, not wiped out.
 - **Ladybird and dragonflies:** control aphids and mosquitoes.
 - **Bt as biocontrol:** *Bacillus thuringiensis*; controls butterfly caterpillars.
 - **Trichoderma fungus:** free-living fungus controlling plant pathogens.
@@ -54,12 +60,17 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Rhizobium bacterium:** symbiotic nitrogen fixer in legume root nodules.
 - **Free-living nitrogen fixers:** *Azospirillum*, *Azotobacter*.
 - **Mycorrhiza (Glomus):** fungus–root symbiosis; *Glomus* absorbs phosphorus for the plant.
+- **Fungus gains in mycorrhiza:** sugars and shelter from the plant.
 - **Cyanobacterial biofertilisers:** *Anabaena*, *Nostoc*, *Oscillatoria* in paddy fields.
 
 ## Key formulas
 
 :::formula BOD and pollution
 Higher BOD → more organic matter → more polluting water; secondary treatment lowers BOD.
+:::
+
+:::formula Two exits of fermentation
+Glucose → 2 pyruvic acid (glycolysis)<br>LAB: → 2 lactic acid<br>Yeast: → 2 ethanol + 2 CO₂
 :::
 
 ## Answer skeletons
@@ -82,6 +93,8 @@ Primary: filtration + sedimentation → primary sludge, effluent [1] → aeratio
 - Statins act as: competitive inhibitors of the enzyme for cholesterol synthesis.
 - Streptokinase is produced by: genetically modified *Streptococcus*.
 - Baculoviruses harm: insects only (no effect on plants, mammals, birds, fish).
+- Fungi that make penicillin: *Penicillium notatum*, *P. chrysogenum*.
+- Single cell protein example: *Spirulina*.
 - Bt spores sprayed on: brassicas and fruit trees.
 
 ## Mark-losing traps
@@ -100,6 +113,10 @@ Cyclosporin A (*Trichoderma polysporum*) suppresses immunity; statins (*Monascus
 
 :::tip Primary sludge vs activated sludge
 Primary sludge settles in primary treatment; activated sludge is settled flocs after aeration.
+:::
+
+:::tip Aeration tank vs digester
+Aeration tank: aerobic flocs, no biogas. Digester: anaerobic bacteria, biogas.
 :::
 
 :::tip BOD direction
