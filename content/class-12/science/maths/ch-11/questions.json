@@ -91,7 +91,8 @@
   ],
   "answer": "A",
   "model_answer": "**(A)** Equal direction cosines mean equal angles with the axes. R is the reason for A.",
-  "topic": "Direction cosines"
+  "topic": "Direction cosines",
+  "hint": "Put $l=m=n$ into $l^2+m^2+n^2=1$."
  },
  {
   "id": "maths-ch-11-q06",
@@ -120,7 +121,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the angle between the lines $\\dfrac x2=\\dfrac y2=\\dfrac z1$ and $\\dfrac{x-5}{4}=\\dfrac{y-2}{1}=\\dfrac{z-3}{8}$.",
-  "model_answer": "Direction ratios are $2,2,1$ and $4,1,8$; $\\cos\\theta=\\dfrac{|2(4)+2(1)+1(8)|}{\\sqrt{4+4+1}\\,\\sqrt{16+1+64}}$ [1]<br>\n$=\\dfrac{18}{3\\times9}=\\dfrac23$, so $\\theta=\\cos^{-1}\\dfrac23$ [1]",
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\n**Given:** direction ratios $2,2,1$ and $4,1,8$<br>\n**To find:** the angle $\\theta$ between the lines\n\n**Formula:**\n\n$$\\cos\\theta=\\frac{|\\vec b_1\\cdot\\vec b_2|}{|\\vec b_1|\\,|\\vec b_2|}$$\n\n$\\vec b_1\\cdot\\vec b_2=8+2+8=18$\n\n<u>Lengths</u>: $\\sqrt{4+4+1}=3$ and $\\sqrt{16+1+64}=9$\n\n<mark>$\\cos\\theta=\\dfrac{18}{3\\times9}=\\dfrac23$</mark>\n\n$$\\boxed{\\theta=\\cos^{-1}\\frac23\\approx48.2°}$$\n\n:::tip Your answer must contain\n- the direction ratios of both lines\n- the dot product and the two lengths\n- the angle as an inverse cosine\n:::\n\n**Marks are lost for:** using the points $(5,2,3)$ in the dot product; stopping at $\\cos\\theta$.",
   "scheme": [
    {
     "step": "Direction ratios are $2,2,1$ and $4,1,8$; $\\cos\\theta=\\dfrac{|2(4)+2(1)+1(8)|}{\\sqrt{4+4+1}\\,\\sqrt{16+1+64}}$",
@@ -142,7 +143,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Find the vector and Cartesian equations of the line through the point $(5,2,-4)$ which is parallel to the vector $3\\hat i+2\\hat j-8\\hat k$.",
-  "model_answer": "Vector form: $\\vec r=(5\\hat i+2\\hat j-4\\hat k)+\\lambda(3\\hat i+2\\hat j-8\\hat k)$ [1]<br>\nCartesian form: $\\dfrac{x-5}{3}=\\dfrac{y-2}{2}=\\dfrac{z+4}{-8}$ [1]",
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n**Given:** the point $(5,2,-4)$ and the direction $3\\hat i+2\\hat j-8\\hat k$\n\n**Vector form**, <u>point plus $\\lambda$ times direction</u>:\n\n$$\\boxed{\\begin{aligned}\\vec r&=(5\\hat i+2\\hat j-4\\hat k)\\\\&\\quad+\\lambda(3\\hat i+2\\hat j-8\\hat k)\\end{aligned}}$$\n\n**Cartesian form:**\n\n$$\\boxed{\\frac{x-5}{3}=\\frac{y-2}{2}=\\frac{z+4}{-8}}$$\n\n:::tip Your answer must contain\n- $\\vec r=\\vec a+\\lambda\\vec b$ with brackets\n- both forms\n- $z+4$, because the point has $z=-4$\n:::\n\n**Marks are lost for:** writing $z-4$; leaving out $\\vec r=$.",
   "scheme": [
    {
     "step": "Vector form: $\\vec r=(5\\hat i+2\\hat j-4\\hat k)+\\lambda(3\\hat i+2\\hat j-8\\hat k)$",
@@ -164,7 +165,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Find the distance between the parallel lines $\\vec r=\\hat i+2\\hat j-4\\hat k+\\lambda(2\\hat i+3\\hat j+6\\hat k)$ and $\\vec r=3\\hat i+3\\hat j-5\\hat k+\\mu(2\\hat i+3\\hat j+6\\hat k)$.",
-  "model_answer": "$\\vec a_1=\\hat i+2\\hat j-4\\hat k$, $\\vec a_2=3\\hat i+3\\hat j-5\\hat k$, $\\vec b=2\\hat i+3\\hat j+6\\hat k$; $\\vec a_2-\\vec a_1=2\\hat i+\\hat j-\\hat k$ [½]<br>\n$\\vec b\\times(\\vec a_2-\\vec a_1)=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&3&6\\\\2&1&-1\\end{vmatrix}=-9\\hat i+14\\hat j-4\\hat k$ [1½]<br>\n$d=\\dfrac{|\\vec b\\times(\\vec a_2-\\vec a_1)|}{|\\vec b|}=\\dfrac{\\sqrt{81+196+16}}{\\sqrt{4+9+36}}=\\dfrac{\\sqrt{293}}{7}$ units [1]",
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n**Given:** $\\vec a_1=\\hat i+2\\hat j-4\\hat k$, $\\vec a_2=3\\hat i+3\\hat j-5\\hat k$, $\\vec b=2\\hat i+3\\hat j+6\\hat k$\n\nThe two lines have the <u>same direction</u> $\\vec b$, so they are parallel.\n\n**Formula:**\n\n$$d=\\frac{|\\vec b\\times(\\vec a_2-\\vec a_1)|}{|\\vec b|}$$\n\n$\\vec a_2-\\vec a_1=2\\hat i+\\hat j-\\hat k$\n\n$$\\begin{aligned}\\vec b\\times(\\vec a_2-\\vec a_1)&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&3&6\\\\2&1&-1\\end{vmatrix}\\\\&=-9\\hat i+14\\hat j-4\\hat k\\end{aligned}$$\n\n<mark>Its length is $\\sqrt{81+196+16}=\\sqrt{293}$</mark>, and $|\\vec b|=\\sqrt{4+9+36}=7$\n\n$$\\boxed{d=\\frac{\\sqrt{293}}{7}\\text{ units}}$$\n\n:::tip Your answer must contain\n- the reason the lines are parallel\n- the determinant\n- both lengths\n- units\n:::\n\n**Marks are lost for:** using the skew-line formula, which gives $\\dfrac00$ here.",
   "scheme": [
    {
     "step": "$\\vec a_1=\\hat i+2\\hat j-4\\hat k$, $\\vec a_2=3\\hat i+3\\hat j-5\\hat k$, $\\vec b=2\\hat i+3\\hat j+6\\hat k$; $\\vec a_2-\\vec a_1=2\\hat i+\\hat j-\\hat k$",
@@ -190,7 +191,7 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Show that the lines $\\dfrac{x-1}{2}=\\dfrac{y-2}{3}=\\dfrac{z-3}{4}$ and $\\dfrac{x-4}{5}=\\dfrac{y-1}{2}=z$ intersect. Also find their point of intersection.",
-  "model_answer": "General points: $(1+2\\lambda,\\ 2+3\\lambda,\\ 3+4\\lambda)$ on the first line and $(4+5\\mu,\\ 1+2\\mu,\\ \\mu)$ on the second [1]<br>\nEquating $x$ and $y$: $2\\lambda-5\\mu=3$ and $3\\lambda-2\\mu=-1$, which give $\\lambda=-1$, $\\mu=-1$ [1]<br>\nCheck $z$: $3+4(-1)=-1=\\mu$, so the lines intersect, at the point $(-1,-1,-1)$ [1]",
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n**General points**, with <u>two different parameters</u>:\n\nFirst line: $(1+2\\lambda,\\ 2+3\\lambda,\\ 3+4\\lambda)$\n\nSecond line: $(4+5\\mu,\\ 1+2\\mu,\\ \\mu)$\n\n**Equate $x$ and $y$:**\n\n$$\\begin{aligned}2\\lambda-5\\mu&=3\\\\3\\lambda-2\\mu&=-1\\end{aligned}$$\n\nSolving, $\\lambda=-1$ and $\\mu=-1$\n\n**Check $z$:** <mark>$3+4(-1)=-1$ and $\\mu=-1$. They agree</mark>, so the lines intersect.\n\n$$\\boxed{(-1,-1,-1)}$$\n\n:::tip Your answer must contain\n- two parameters\n- the two equations and their solution\n- the check of the third coordinate, said in words\n- the point\n:::\n\n**Marks are lost for:** using $\\lambda$ for both lines; leaving out the check of $z$, which is the proof.",
   "scheme": [
    {
     "step": "General points: $(1+2\\lambda,\\ 2+3\\lambda,\\ 3+4\\lambda)$ on the first line and $(4+5\\mu,\\ 1+2\\mu,\\ \\mu)$ on the second",
@@ -216,7 +217,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the foot of the perpendicular drawn from the point $P(1,6,3)$ to the line $\\dfrac x1=\\dfrac{y-1}{2}=\\dfrac{z-2}{3}$. Also find the length of the perpendicular and the image of $P$ in the line.",
-  "model_answer": "Let $\\dfrac x1=\\dfrac{y-1}{2}=\\dfrac{z-2}{3}=\\lambda$; the general point on the line is $Q(\\lambda,\\ 1+2\\lambda,\\ 2+3\\lambda)$ [1]<br>\nDirection ratios of $PQ$: $\\lambda-1,\\ 2\\lambda-5,\\ 3\\lambda-1$ [1]<br>\n$PQ\\perp$ line: $1(\\lambda-1)+2(2\\lambda-5)+3(3\\lambda-1)=0\\Rightarrow14\\lambda=14\\Rightarrow\\lambda=1$ [1]<br>\nFoot of the perpendicular $Q(1,3,5)$; length $PQ=\\sqrt{0+9+4}=\\sqrt{13}$ units [1]<br>\n$Q$ is the mid-point of $PP'$, so the image is $P'=2Q-P=(1,0,7)$ [1]",
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**Given:** $P(1,6,3)$ and the line through $(0,1,2)$ with direction ratios $1,2,3$<br>\n**To find:** the foot $Q$, the length $PQ$, the image $P'$\n\nLet each ratio be $\\lambda$. The <u>general point</u> is $Q(\\lambda,\\ 1+2\\lambda,\\ 2+3\\lambda)$\n\nDirection ratios of $PQ$: $\\lambda-1,\\ 2\\lambda-5,\\ 3\\lambda-1$\n\n<mark>$PQ$ is perpendicular to the line:</mark>\n\n$$\\begin{aligned}(\\lambda-1)&+2(2\\lambda-5)\\\\&+3(3\\lambda-1)=0\\end{aligned}$$\n\n$14\\lambda=14$, so $\\lambda=1$\n\n$$\\boxed{Q=(1,3,5)}$$\n\n$$\\boxed{PQ=\\sqrt{0+9+4}=\\sqrt{13}\\text{ units}}$$\n\n$Q$ is the <u>mid-point</u> of $PP'$, so $P'=2Q-P$:\n\n$$\\boxed{P'=(1,0,7)}$$\n\n<svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"P above the line, foot Q, image P dash below\" fill=\"none\" stroke=\"currentColor\"><line x1=\"20\" y1=\"92\" x2=\"280\" y2=\"62\" class=\"u\" stroke-width=\"2.5\"/><line x1=\"142\" y1=\"18\" x2=\"158\" y2=\"136\" stroke-width=\"1.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\"><circle cx=\"142\" cy=\"18\" r=\"3.5\"/><circle cx=\"150\" cy=\"77\" r=\"3.5\"/><circle cx=\"158\" cy=\"136\" r=\"3.5\"/><text x=\"152\" y=\"22\">P</text><text x=\"126\" y=\"98\">Q</text><text x=\"168\" y=\"141\">P′</text></g></svg>\n\n:::tip Check in one line\n$1(0)+2(-3)+3(2)=0$, so $PQ$ is square to the line.\n:::\n\n:::tip Your answer must contain\n- the general point\n- the dot product set to zero\n- the foot, the length with units, the image\n- a small sketch\n:::\n\n**Marks are lost for:** giving the foot as the image; taking the dot product with $P$ instead of $PQ$.",
   "scheme": [
    {
     "step": "Let $\\dfrac x1=\\dfrac{y-1}{2}=\\dfrac{z-2}{3}=\\lambda$; the general point on the line is $Q(\\lambda,\\ 1+2\\lambda,\\ 2+3\\lambda)$",
@@ -255,7 +256,7 @@
     "id": "i",
     "stem": "Write the direction ratios of $L_1$ and of $L_2$.",
     "marks": 1,
-    "model_answer": "$L_1$: $1,\\ -1,\\ 1$; $L_2$: $2,\\ 1,\\ 2$ [1]",
+    "model_answer": "$L_1$: $1,\\ -1,\\ 1$; $L_2$: $2,\\ 1,\\ 2$",
     "scheme": [
      {
       "step": "$L_1$: $1,\\ -1,\\ 1$; $L_2$: $2,\\ 1,\\ 2$",
@@ -267,7 +268,7 @@
     "id": "ii",
     "stem": "Find the cosine of the angle between the two paths.",
     "marks": 1,
-    "model_answer": "$\\cos\\theta=\\dfrac{|2-1+2|}{\\sqrt3\\times3}=\\dfrac{1}{\\sqrt3}$ [1]",
+    "model_answer": "$\\cos\\theta=\\dfrac{|2-1+2|}{\\sqrt3\\times3}=\\dfrac{1}{\\sqrt3}$",
     "scheme": [
      {
       "step": "$\\cos\\theta=\\dfrac{|2-1+2|}{\\sqrt3\\times3}=\\dfrac{1}{\\sqrt3}$",
@@ -279,7 +280,7 @@
     "id": "iii",
     "stem": "Find the shortest distance between the two paths.<br>**OR** Find the point where the path $L_1$ meets the $xy$-plane.",
     "marks": 2,
-    "model_answer": "$\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$; $\\vec b_1\\times\\vec b_2=-3\\hat i+3\\hat k$, with magnitude $3\\sqrt2$ [1]<br>\n$d=\\left|\\dfrac{(1)(-3)+(-3)(0)+(-2)(3)}{3\\sqrt2}\\right|=\\dfrac{9}{3\\sqrt2}=\\dfrac{3\\sqrt2}{2}$ km [1]<br>\n**OR:** a general point of $L_1$ is $(1+\\lambda,\\ 2-\\lambda,\\ 1+\\lambda)$; on the $xy$-plane $z=0$, so $\\lambda=-1$ [1]; the point is $(0,3,0)$ [1].",
+    "model_answer": "$\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$; $\\vec b_1\\times\\vec b_2=-3\\hat i+3\\hat k$, with magnitude $3\\sqrt2$<br>\n$d=\\left|\\dfrac{(1)(-3)+(-3)(0)+(-2)(3)}{3\\sqrt2}\\right|=\\dfrac{9}{3\\sqrt2}=\\dfrac{3\\sqrt2}{2}$ km<br>\n**OR:** a general point of $L_1$ is $(1+\\lambda,\\ 2-\\lambda,\\ 1+\\lambda)$; on the $xy$-plane $z=0$, so $\\lambda=-1$; the point is $(0,3,0)$.",
     "scheme": [
      {
       "step": "$\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$; $\\vec b_1\\times\\vec b_2=-3\\hat i+3\\hat k$, with magnitude $3\\sqrt2$",
@@ -293,7 +294,8 @@
    }
   ],
   "topic": "Lines in space",
-  "hint": "Shortest distance: $\\left|\\dfrac{(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)}{|\\vec b_1\\times\\vec b_2|}\\right|$."
+  "hint": "Shortest distance: $\\left|\\dfrac{(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)}{|\\vec b_1\\times\\vec b_2|}\\right|$.",
+  "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** $L_1$: $1,\\ -1,\\ 1$ and $L_2$: $2,\\ 1,\\ 2$\n\n**(ii)** $\\vec b_1\\cdot\\vec b_2=2-1+2=3$, with lengths $\\sqrt3$ and $3$\n\n$$\\boxed{\\cos\\theta=\\frac{3}{3\\sqrt3}=\\frac{1}{\\sqrt3}}$$\n\n**(iii)** $\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$\n\n$\\vec b_1\\times\\vec b_2=-3\\hat i+3\\hat k$, of length $3\\sqrt2$\n\n<mark>$d=\\left|\\dfrac{-3+0-6}{3\\sqrt2}\\right|$</mark>\n\n$$\\boxed{d=\\frac{3\\sqrt2}{2}\\approx2.12\\text{ km}}$$\n\n**OR:** the general point of $L_1$ is $(1+\\lambda,\\ 2-\\lambda,\\ 1+\\lambda)$. On the $xy$-plane <u>$z=0$</u>, so $\\lambda=-1$ and the point is $\\boxed{(0,3,0)}$\n\n:::tip Your answer must contain\n- the ratios with their signs\n- the modulus in the distance\n- km in the answer\n:::\n\n**Marks are lost for:** leaving a negative distance; forgetting the unit."
  },
  {
   "id": "maths-w20261115-ch-11-01",
@@ -537,5 +539,670 @@
   ],
   "topic": "Foot of perpendicular from a point to a line",
   "hint": "Write the foot with one parameter, then make the line from $P$ to the foot perpendicular to the line."
+ },
+ {
+  "id": "maths-ch-11-q13",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A line makes an angle of $60°$ with the $y$-axis and $60°$ with the $z$-axis. The acute angle it makes with the $x$-axis is",
+  "topic": "Direction angles",
+  "hint": "$l^2=1-m^2-n^2$.",
+  "options": [
+   "$30°$",
+   "$45°$",
+   "$60°$",
+   "$90°$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $l^2=1-\\dfrac14-\\dfrac14=\\dfrac12$, so $l=\\dfrac{1}{\\sqrt2}$ and the angle is $45°$. The three angles do not add to $180°$: that rule is for triangles."
+ },
+ {
+  "id": "maths-ch-11-q14",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The foot of the perpendicular from $(2,-3,6)$ to the $z$-axis is",
+  "topic": "Foot on an axis",
+  "hint": "On the $z$-axis, which two coordinates are zero?",
+  "options": [
+   "$(2,-3,0)$",
+   "$(2,0,0)$",
+   "$(0,0,6)$",
+   "$(0,-3,6)$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** On the $z$-axis $x=0$ and $y=0$, and the nearest point keeps the same height, 6. Option A is the foot on the $xy$-plane."
+ },
+ {
+  "id": "maths-ch-11-q15",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "Which point lies on the line $\\dfrac{x-1}{2}=\\dfrac{y+2}{3}=\\dfrac{z-4}{-1}$?",
+  "topic": "Point on a line",
+  "hint": "All three fractions must come out equal.",
+  "options": [
+   "$(3,1,5)$",
+   "$(5,4,2)$",
+   "$(2,3,-1)$",
+   "$(-1,2,-4)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $\\dfrac{5-1}{2}=2$, $\\dfrac{4+2}{3}=2$, $\\dfrac{2-4}{-1}=2$. For A the values are $1,1,-1$. C is the direction, not a point."
+ },
+ {
+  "id": "maths-ch-11-q16",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The line through $(3,-1,2)$ parallel to the $y$-axis is given by",
+  "topic": "Lines parallel to an axis",
+  "hint": "Which coordinate is free to change along this line?",
+  "options": [
+   "$y=-1$",
+   "$x=3,\\ y=-1$",
+   "$y=-1,\\ z=2$",
+   "$x=3,\\ z=2$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Moving parallel to the $y$-axis changes only $y$. So $x$ stays 3 and $z$ stays 2."
+ },
+ {
+  "id": "maths-ch-11-q17",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Two lines have direction ratios $3,k,2$ and $2,-4,k$. They are perpendicular when $k$ equals",
+  "topic": "Perpendicular lines",
+  "hint": "Set the dot product to zero.",
+  "options": [
+   "$3$",
+   "$-3$",
+   "$1$",
+   "$6$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $6-4k+2k=0$ gives $k=3$."
+ },
+ {
+  "id": "maths-ch-11-q18",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** Two lines in space that never meet must be parallel.<br>**Reason (R):** Skew lines are neither parallel nor intersecting.",
+  "topic": "Skew lines",
+  "hint": "Think of a floor line and a ceiling line.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is true only in a plane. In space the lines may be skew, as R says. So A is false and R is true."
+ },
+ {
+  "id": "maths-ch-11-q19",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** If two lines are not parallel and the shortest distance between them is zero, they intersect.<br>**Reason (R):** For lines that are not parallel, $(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)=0$ means that the lines lie in one plane.",
+  "topic": "Shortest distance zero",
+  "hint": "In one plane, what can two lines that are not parallel do?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Shortest distance zero means the product in R is zero, so the lines lie in one plane. Lines in one plane that are not parallel must meet. R explains A."
+ },
+ {
+  "id": "maths-ch-11-q20",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The points $A(1,-1,3)$, $B(3,2,4)$ and $C(7,8,k)$ are collinear. Find $k$.",
+  "topic": "Collinear points",
+  "hint": "Compare the steps $AB$ and $AC$.",
+  "scheme": [
+   {
+    "step": "$AB$: $2,3,1$ and $AC$: $6,9,k-3$",
+    "marks": 1
+   },
+   {
+    "step": "Proportional: $\\dfrac62=\\dfrac93=\\dfrac{k-3}{1}$, so $k=6$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nDirection ratios of $AB$: $2,\\ 3,\\ 1$\n\nDirection ratios of $AC$: $6,\\ 9,\\ k-3$\n\n$A$, $B$, $C$ are collinear, so these are <u>proportional</u>:\n\n$$\\frac62=\\frac93=\\frac{k-3}{1}$$\n\n<mark>Each ratio is 3</mark>, so $k-3=3$\n\n$$\\boxed{k=6}$$\n\n:::tip Your answer must contain\n- both sets of direction ratios\n- the word proportional\n- $k$\n:::\n\n**Marks are lost for:** subtracting in one order for $AB$ and the other for $AC$."
+ },
+ {
+  "id": "maths-ch-11-q21",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The equations of a line are $4x-8=6y+6=3z-9$. Find a point on the line, its direction ratios and its vector equation.",
+  "topic": "Standard form",
+  "hint": "Take out the coefficient of $x$, $y$ and $z$, then divide by 12.",
+  "scheme": [
+   {
+    "step": "Standard form $\\dfrac{x-2}{3}=\\dfrac{y+1}{2}=\\dfrac{z-3}{4}$",
+    "marks": 1
+   },
+   {
+    "step": "Point $(2,-1,3)$; $\\vec r=(2\\hat i-\\hat j+3\\hat k)+\\lambda(3\\hat i+2\\hat j+4\\hat k)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\n<u>Take out the coefficients:</u>\n\n$$4(x-2)=6(y+1)=3(z-3)$$\n\nDivide by 12, the L.C.M. of 4, 6 and 3:\n\n$$\\frac{x-2}{3}=\\frac{y+1}{2}=\\frac{z-3}{4}$$\n\n<mark>Point $(2,-1,3)$, direction ratios $3,2,4$</mark>\n\n$$\\boxed{\\begin{aligned}\\vec r&=(2\\hat i-\\hat j+3\\hat k)\\\\&\\quad+\\lambda(3\\hat i+2\\hat j+4\\hat k)\\end{aligned}}$$\n\n:::tip Your answer must contain\n- standard form with coefficients $+1$\n- the point with $y=-1$\n- the vector equation\n:::\n\n**Marks are lost for:** giving $4,6,3$ as the direction ratios."
+ },
+ {
+  "id": "maths-ch-11-q22",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the angle between the lines $\\vec r=(2\\hat i-\\hat j)+\\lambda(\\hat i+\\hat k)$ and $\\vec r=(\\hat i+5\\hat k)+\\mu(\\hat j+\\hat k)$.",
+  "topic": "Angle between lines",
+  "hint": "Use only the vectors beside $\\lambda$ and $\\mu$.",
+  "scheme": [
+   {
+    "step": "$\\vec b_1\\cdot\\vec b_2=1$; both lengths $\\sqrt2$",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos\\theta=\\dfrac12$, so $\\theta=60°$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n<u>Directions only:</u> $\\vec b_1=\\hat i+\\hat k$ and $\\vec b_2=\\hat j+\\hat k$\n\n$\\vec b_1\\cdot\\vec b_2=0+0+1=1$ and $|\\vec b_1|=|\\vec b_2|=\\sqrt2$\n\n<mark>$\\cos\\theta=\\dfrac{1}{\\sqrt2\\times\\sqrt2}=\\dfrac12$</mark>\n\n$$\\boxed{\\theta=60°}$$\n\n:::tip Your answer must contain\n- the two direction vectors\n- the dot product and both lengths\n- the angle in degrees\n:::\n\n**Marks are lost for:** mixing in the points $2\\hat i-\\hat j$ and $\\hat i+5\\hat k$."
+ },
+ {
+  "id": "maths-ch-11-q23",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Show that the line through $(1,2,3)$ and $(4,3,1)$ is perpendicular to the line through $(0,1,-1)$ and $(2,-1,1)$.",
+  "topic": "Perpendicular lines",
+  "hint": "End minus start for each line, then the dot product.",
+  "scheme": [
+   {
+    "step": "Direction ratios $3,1,-2$ and $2,-2,2$",
+    "marks": 1
+   },
+   {
+    "step": "$6-2-4=0$, so perpendicular",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 4 lines · 3 minutes.*\n\nFirst line, <u>end minus start</u>: $3,\\ 1,\\ -2$\n\nSecond line: $2,\\ -2,\\ 2$\n\n$$\\begin{aligned}a_1a_2&+b_1b_2+c_1c_2\\\\&=6-2-4=0\\end{aligned}$$\n\n<mark>The sum is zero, so the lines are perpendicular.</mark>\n\n:::tip Your answer must contain\n- both sets of ratios\n- the sum worked out, not only stated\n- a closing sentence\n:::\n\n**Marks are lost for:** writing \"$=0$\" without showing $6-2-4$."
+ },
+ {
+  "id": "maths-ch-11-q24",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find where the line through $(2,-1,4)$ and $(4,3,-2)$ crosses the $zx$-plane.",
+  "topic": "Line meeting a plane",
+  "hint": "On the $zx$-plane, $y=0$.",
+  "scheme": [
+   {
+    "step": "General point $(2+\\lambda,\\ -1+2\\lambda,\\ 4-3\\lambda)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda=\\dfrac12$; point $\\left(\\dfrac52,0,\\dfrac52\\right)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\nDirection ratios: $2,4,-6$, that is $1,2,-3$\n\nGeneral point: $(2+\\lambda,\\ -1+2\\lambda,\\ 4-3\\lambda)$\n\nOn the $zx$-plane <u>$y=0$</u>, so $-1+2\\lambda=0$ and <mark>$\\lambda=\\dfrac12$</mark>\n\n$$\\boxed{\\left(\\frac52,\\ 0,\\ \\frac52\\right)}$$\n\n:::tip Your answer must contain\n- the general point\n- the condition $y=0$\n- all three coordinates of the point\n:::\n\n**Marks are lost for:** putting $x=0$ and $z=0$, which are the two that do vary on this plane."
+ },
+ {
+  "id": "maths-ch-11-q25",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the points on the line $\\dfrac{x+1}{2}=\\dfrac{y-1}{2}=\\dfrac{z-3}{1}$ that are 6 units from the point $(-1,1,3)$.",
+  "topic": "Distance along a line",
+  "hint": "The given point is on the line. How long is one step of $\\lambda$?",
+  "scheme": [
+   {
+    "step": "One step is $\\sqrt{4+4+1}=3$ units, so $\\lambda=\\pm2$",
+    "marks": 1
+   },
+   {
+    "step": "Points $(3,5,5)$ and $(-5,-3,1)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\nGeneral point: $(-1+2\\lambda,\\ 1+2\\lambda,\\ 3+\\lambda)$\n\n$(-1,1,3)$ is <u>on the line</u>, at $\\lambda=0$. Its distance from the general point is\n\n$$\\sqrt{4\\lambda^2+4\\lambda^2+\\lambda^2}=3|\\lambda|$$\n\n<mark>$3|\\lambda|=6$, so $\\lambda=\\pm2$</mark>\n\n$$\\boxed{(3,5,5)\\text{ and }(-5,-3,1)}$$\n\n:::tip Your answer must contain\n- the general point\n- $\\lambda=\\pm2$, both signs\n- both points\n:::\n\n**Marks are lost for:** giving only one point."
+ },
+ {
+  "id": "maths-ch-11-q26",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Find $p$ so that the lines $\\dfrac{1-x}{3}=\\dfrac{7y-14}{2p}=\\dfrac{z-3}{2}$ and $\\dfrac{7-7x}{3p}=\\dfrac{y-5}{1}=\\dfrac{6-z}{5}$ are at right angles.",
+  "topic": "Perpendicular lines with an unknown",
+  "hint": "Bring every numerator to the form $x-x_1$ before you read the ratios.",
+  "scheme": [
+   {
+    "step": "Standard forms of both lines",
+    "marks": 1
+   },
+   {
+    "step": "Ratios $-3,\\dfrac{2p}{7},2$ and $-\\dfrac{3p}{7},1,-5$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{9p}{7}+\\dfrac{2p}{7}-10=0$, so $p=\\dfrac{70}{11}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n<u>Standard form</u>, every coefficient $+1$:\n\n$$\\frac{x-1}{-3}=\\frac{y-2}{2p/7}=\\frac{z-3}{2}$$\n\n$$\\frac{x-1}{-3p/7}=\\frac{y-5}{1}=\\frac{z-6}{-5}$$\n\nDirection ratios: $-3,\\ \\dfrac{2p}{7},\\ 2$ and $-\\dfrac{3p}{7},\\ 1,\\ -5$\n\nAt right angles the <mark>dot product is zero</mark>:\n\n$$\\frac{9p}{7}+\\frac{2p}{7}-10=0$$\n\n$11p=70$\n\n$$\\boxed{p=\\frac{70}{11}}$$\n\n:::tip Your answer must contain\n- both lines in standard form\n- the ratios with their signs\n- the equation and $p$\n:::\n\n**Marks are lost for:** reading $3$, $2p$, $2$ straight from the question."
+ },
+ {
+  "id": "maths-ch-11-q27",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the vector and Cartesian equations of the line through $(3,1,-2)$ that is perpendicular to both $\\dfrac{x-1}{1}=\\dfrac{y}{2}=\\dfrac{z+3}{1}$ and $\\dfrac{x}{2}=\\dfrac{y-4}{1}=\\dfrac{z-1}{-1}$.",
+  "topic": "Line perpendicular to two lines",
+  "hint": "The cross product of the two directions is at right angles to both.",
+  "scheme": [
+   {
+    "step": "Direction is $\\vec b_1\\times\\vec b_2$ with $1,2,1$ and $2,1,-1$",
+    "marks": 1
+   },
+   {
+    "step": "$-3\\hat i+3\\hat j-3\\hat k$, that is ratios $1,-1,1$",
+    "marks": 1
+   },
+   {
+    "step": "Both equations of the line",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n**Given:** the point $(3,1,-2)$; directions $\\vec b_1=\\hat i+2\\hat j+\\hat k$ and $\\vec b_2=2\\hat i+\\hat j-\\hat k$\n\nThe line is <u>perpendicular to both</u>, so it runs along $\\vec b_1\\times\\vec b_2$:\n\n$$\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&1\\\\2&1&-1\\end{vmatrix}=-3\\hat i+3\\hat j-3\\hat k$$\n\n<mark>Divide by $-3$: direction ratios $1,-1,1$</mark>\n\n$$\\boxed{\\begin{aligned}\\vec r&=(3\\hat i+\\hat j-2\\hat k)\\\\&\\quad+\\lambda(\\hat i-\\hat j+\\hat k)\\end{aligned}}$$\n\n$$\\boxed{\\frac{x-3}{1}=\\frac{y-1}{-1}=\\frac{z+2}{1}}$$\n\nCheck: $1-2+1=0$ and $2-1-1=0$\n\n:::tip Your answer must contain\n- the determinant\n- the direction, reduced if you like\n- both forms of the equation\n:::\n\n**Marks are lost for:** the sign of the $\\hat j$ term in the determinant."
+ },
+ {
+  "id": "maths-ch-11-q28",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Show that the lines $\\dfrac{x-1}{2}=\\dfrac{y+2}{-1}=\\dfrac{z-3}{2}$ and $\\dfrac{2-x}{2}=\\dfrac{y-2}{1}=\\dfrac{4-z}{2}$ are parallel, and find the distance between them.",
+  "topic": "Distance between parallel lines",
+  "hint": "Tidy the second line first. Then use $\\vec b\\times(\\vec a_2-\\vec a_1)$.",
+  "scheme": [
+   {
+    "step": "Second line has ratios $-2,1,-2$, proportional to $2,-1,2$: parallel",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec b\\times(\\vec a_2-\\vec a_1)=-9\\hat i+9\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "$d=\\dfrac{9\\sqrt2}{3}=3\\sqrt2$ units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\nSecond line in standard form: $\\dfrac{x-2}{-2}=\\dfrac{y-2}{1}=\\dfrac{z-4}{-2}$\n\nIts ratios are $-1$ times $2,-1,2$, so the lines are <u>parallel</u>. Take $\\vec b=2\\hat i-\\hat j+2\\hat k$, with $|\\vec b|=3$\n\nPoints $(1,-2,3)$ and $(2,2,4)$ give $\\vec a_2-\\vec a_1=\\hat i+4\\hat j+\\hat k$\n\n$$\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&-1&2\\\\1&4&1\\end{vmatrix}=-9\\hat i+0\\hat j+9\\hat k$$\n\n<mark>Its length is $9\\sqrt2$</mark>\n\n$$\\boxed{d=\\frac{9\\sqrt2}{3}=3\\sqrt2\\text{ units}}$$\n\n:::tip Your answer must contain\n- the second line tidied\n- the reason for parallel\n- the cross product and its length\n- units\n:::\n\n**Marks are lost for:** dividing by $|\\vec b|^2$, or not at all."
+ },
+ {
+  "id": "maths-ch-11-q29",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Find the shortest distance between the lines $\\vec r=(\\hat i+2\\hat j+\\hat k)+\\lambda(\\hat i-\\hat j+\\hat k)$ and $\\vec r=(2\\hat i-\\hat j-\\hat k)+\\mu(2\\hat i+\\hat j+2\\hat k)$.",
+  "topic": "Shortest distance between skew lines",
+  "hint": "Join, cross, dot, divide.",
+  "scheme": [
+   {
+    "step": "$\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$ and the formula",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec b_1\\times\\vec b_2=-3\\hat i+3\\hat k$, length $3\\sqrt2$",
+    "marks": 1
+   },
+   {
+    "step": "$d=\\dfrac{9}{3\\sqrt2}=\\dfrac{3}{\\sqrt2}$ units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n**Given:** $\\vec a_1=\\hat i+2\\hat j+\\hat k$, $\\vec b_1=\\hat i-\\hat j+\\hat k$; $\\vec a_2=2\\hat i-\\hat j-\\hat k$, $\\vec b_2=2\\hat i+\\hat j+2\\hat k$\n\n**Formula:**\n\n$$d=\\left|\\frac{(\\vec a_2-\\vec a_1)\\cdot(\\vec b_1\\times\\vec b_2)}{|\\vec b_1\\times\\vec b_2|}\\right|$$\n\n$\\vec a_2-\\vec a_1=\\hat i-3\\hat j-2\\hat k$\n\n$$\\begin{aligned}\\vec b_1\\times\\vec b_2&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&1\\\\2&1&2\\end{vmatrix}\\\\&=-3\\hat i+3\\hat k\\end{aligned}$$\n\nIts <u>length</u> is $\\sqrt{9+9}=3\\sqrt2$\n\n<mark>$d=\\left|\\dfrac{-3+0-6}{3\\sqrt2}\\right|=\\dfrac{9}{3\\sqrt2}$</mark>\n\n$$\\boxed{d=\\frac{3}{\\sqrt2}=\\frac{3\\sqrt2}{2}\\text{ units}}$$\n\n:::tip Your answer must contain\n- the four vectors read off\n- the determinant and its length\n- the modulus\n- units\n:::\n\n**Marks are lost for:** a wrong sign in the $\\hat j$ term; a negative distance."
+ },
+ {
+  "id": "maths-ch-11-q30",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Show that the lines $\\vec r=(\\hat i+2\\hat k)+\\lambda(\\hat i+2\\hat j-\\hat k)$ and $\\vec r=(3\\hat i+\\hat j)+\\mu(\\hat i-\\hat j+2\\hat k)$ are skew.",
+  "topic": "Lines that do not meet",
+  "hint": "There are two things to rule out.",
+  "scheme": [
+   {
+    "step": "Ratios $1,2,-1$ and $1,-1,2$ not proportional: not parallel",
+    "marks": 1
+   },
+   {
+    "step": "General points; $x$ and $y$ give $\\lambda=1$, $\\mu=-1$",
+    "marks": 1
+   },
+   {
+    "step": "$z$ gives $1$ and $-2$, so they do not meet; hence skew",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n**Not parallel:** $1,2,-1$ and $1,-1,2$ are <u>not proportional</u>.\n\n**General points:** $(1+\\lambda,\\ 2\\lambda,\\ 2-\\lambda)$ and $(3+\\mu,\\ 1-\\mu,\\ 2\\mu)$\n\nIf they meet, $x$ and $y$ agree:\n\n$$\\begin{aligned}\\lambda-\\mu&=2\\\\2\\lambda+\\mu&=1\\end{aligned}$$\n\nAdding, $3\\lambda=3$, so $\\lambda=1$ and $\\mu=-1$\n\n**Third coordinate:** <mark>$2-\\lambda=1$ but $2\\mu=-2$. They differ</mark>, so the lines never meet.\n\nNeither parallel nor intersecting, so the lines are **skew**.\n\n:::tip Your answer must contain\n- the reason they are not parallel\n- two parameters and their values\n- the failed check in $z$\n- the final sentence\n:::\n\n**Marks are lost for:** showing only that they do not meet: parallel lines do not meet either."
+ },
+ {
+  "id": "maths-ch-11-q31",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The vertices of a triangle are $A(0,1,2)$, $B(2,3,3)$ and $C(1,-1,4)$. Show that it is right-angled at $A$ and isosceles, and find the direction cosines of $BC$.",
+  "topic": "Triangle by direction ratios",
+  "hint": "Find the steps $AB$, $AC$ and $BC$ first.",
+  "scheme": [
+   {
+    "step": "$AB$: $2,2,1$; $AC$: $1,-2,2$; dot product 0",
+    "marks": 1
+   },
+   {
+    "step": "$AB=AC=3$",
+    "marks": 1
+   },
+   {
+    "step": "$BC$: $-1,-4,1$, length $3\\sqrt2$; the three cosines",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\n$AB$: $2,2,1$ and $AC$: $1,-2,2$\n\n$2-4+2=0$, so <u>$AB\\perp AC$</u>: the angle at $A$ is $90°$\n\n$AB=\\sqrt{4+4+1}=3$ and $AC=\\sqrt{1+4+4}=3$. <mark>Equal sides, so isosceles.</mark>\n\n$BC$: $-1,\\ -4,\\ 1$, of length $\\sqrt{18}=3\\sqrt2$\n\n$$\\boxed{\\frac{-1}{3\\sqrt2},\\ \\frac{-4}{3\\sqrt2},\\ \\frac{1}{3\\sqrt2}}$$\n\n:::tip Your answer must contain\n- the ratios of all three sides\n- the dot product\n- both lengths\n- the length of $BC$ in the cosines\n:::\n\n**Marks are lost for:** dividing by 18 instead of $\\sqrt{18}$."
+ },
+ {
+  "id": "maths-ch-11-q32",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the foot of the perpendicular from $P(4,3,5)$ to the line $\\dfrac{x}{1}=\\dfrac{y-5}{-2}=\\dfrac{z}{2}$. Hence find the distance of $P$ from the line, the image of $P$ in the line, and the equation of the perpendicular.",
+  "topic": "Foot, distance and image",
+  "hint": "Write the general point $Q$ and make $PQ$ square to $1,-2,2$.",
+  "scheme": [
+   {
+    "step": "$Q(\\lambda,\\ 5-2\\lambda,\\ 2\\lambda)$ and ratios of $PQ$",
+    "marks": 1
+   },
+   {
+    "step": "Dot product zero gives $\\lambda=2$; $Q(2,1,4)$",
+    "marks": 1.5
+   },
+   {
+    "step": "$PQ=3$ units",
+    "marks": 0.5
+   },
+   {
+    "step": "Image $(0,-1,3)$",
+    "marks": 1
+   },
+   {
+    "step": "Line $PQ$: $\\dfrac{x-4}{2}=\\dfrac{y-3}{2}=\\dfrac{z-5}{1}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\nLet each ratio be $\\lambda$. The <u>general point</u> is $Q(\\lambda,\\ 5-2\\lambda,\\ 2\\lambda)$\n\n$PQ$: $\\lambda-4,\\ 2-2\\lambda,\\ 2\\lambda-5$\n\n<mark>$PQ$ is perpendicular to the line:</mark>\n\n$$\\begin{aligned}(\\lambda-4)&-2(2-2\\lambda)\\\\&+2(2\\lambda-5)=0\\end{aligned}$$\n\n$9\\lambda-18=0$, so $\\lambda=2$\n\n$$\\boxed{Q=(2,1,4)}$$\n\n$PQ$ has steps $-2,-2,-1$:\n\n$$\\boxed{PQ=\\sqrt{4+4+1}=3\\text{ units}}$$\n\n$Q$ is the <u>mid-point</u> of $PP'$, so $P'=2Q-P$:\n\n$$\\boxed{P'=(0,-1,3)}$$\n\nThe perpendicular passes through $P$ with ratios $2,2,1$:\n\n$$\\boxed{\\frac{x-4}{2}=\\frac{y-3}{2}=\\frac{z-5}{1}}$$\n\n:::tip Your answer must contain\n- the general point\n- the equation for $\\lambda$\n- foot, distance, image, line: four answers\n:::\n\n**Marks are lost for:** writing $5+2\\lambda$ for $y$; stopping after the image."
+ },
+ {
+  "id": "maths-ch-11-q33",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "(a) Find the shortest distance between the lines $\\vec r=(-\\hat j+2\\hat k)+\\lambda(\\hat i+2\\hat j)$ and $\\vec r=(4\\hat i+3\\hat k)+\\mu(\\hat i-\\hat k)$. (b) Show that $S(1,1,2)$ is on the first line, $T(3,0,4)$ is on the second, and that $ST$ is the shortest segment between the lines.",
+  "topic": "Shortest distance and its ends",
+  "hint": "For (b), $ST$ must be square to both lines.",
+  "scheme": [
+   {
+    "step": "$\\vec a_2-\\vec a_1=4\\hat i+\\hat j+\\hat k$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\vec b_1\\times\\vec b_2=-2\\hat i+\\hat j-2\\hat k$, length 3",
+    "marks": 1.5
+   },
+   {
+    "step": "$d=\\dfrac{|-9|}{3}=3$ units",
+    "marks": 1
+   },
+   {
+    "step": "$S$ at $\\lambda=1$, $T$ at $\\mu=-1$",
+    "marks": 1
+   },
+   {
+    "step": "$\\overrightarrow{ST}=2\\hat i-\\hat j+2\\hat k$ is perpendicular to both; length 3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**(a)** $\\vec a_2-\\vec a_1=4\\hat i+\\hat j+\\hat k$\n\n$$\\begin{aligned}\\vec b_1\\times\\vec b_2&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&0\\\\1&0&-1\\end{vmatrix}\\\\&=-2\\hat i+\\hat j-2\\hat k\\end{aligned}$$\n\nIts length is $\\sqrt{4+1+4}=3$\n\n$$d=\\left|\\frac{-8+1-2}{3}\\right|$$\n\n$$\\boxed{d=3\\text{ units}}$$\n\n**(b)** First line, $\\lambda=1$: $(1,\\ -1+2,\\ 2)=(1,1,2)$, which is $S$\n\nSecond line, $\\mu=-1$: $(4-1,\\ 0,\\ 3+1)=(3,0,4)$, which is $T$\n\n$\\overrightarrow{ST}=2\\hat i-\\hat j+2\\hat k$\n\n$\\overrightarrow{ST}\\cdot\\vec b_1=2-2=0$ and $\\overrightarrow{ST}\\cdot\\vec b_2=2-2=0$\n\n<mark>$ST$ is <u>perpendicular to both lines</u></mark>, so it is the shortest segment. Its length is $\\sqrt{4+1+4}=3$, which agrees with (a).\n\n:::tip Your answer must contain\n- the determinant and its length\n- the modulus\n- $\\lambda$ and $\\mu$ for $S$ and $T$\n- two dot products equal to zero\n:::\n\n**Marks are lost for:** reading $-\\hat j+2\\hat k$ as $(-1,2,0)$: the missing $\\hat i$ is a zero."
+ },
+ {
+  "id": "maths-ch-11-q34",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Show that the lines $\\dfrac{x+2}{2}=\\dfrac{y-1}{1}=\\dfrac{3-z}{1}$ and $\\dfrac{x-3}{1}=\\dfrac{2-y}{1}=\\dfrac{z-3}{2}$ intersect. Find their point of intersection, and the equation of the line through it that is perpendicular to both.",
+  "topic": "Intersection and common perpendicular direction",
+  "hint": "General points first. The last part needs a cross product.",
+  "scheme": [
+   {
+    "step": "General points $(-2+2\\lambda,1+\\lambda,3-\\lambda)$ and $(3+\\mu,2-\\mu,3+2\\mu)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda=2$, $\\mu=-1$ from $x$ and $y$",
+    "marks": 1
+   },
+   {
+    "step": "$z$: both are 1; point $(2,3,1)$",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec b_1\\times\\vec b_2=\\hat i-5\\hat j-3\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{x-2}{1}=\\dfrac{y-3}{-5}=\\dfrac{z-1}{-3}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 15 lines · 10 minutes.*\n\n**Tidy both lines:** directions $2,1,-1$ and $1,-1,2$\n\n**General points:** $(-2+2\\lambda,\\ 1+\\lambda,\\ 3-\\lambda)$ and $(3+\\mu,\\ 2-\\mu,\\ 3+2\\mu)$\n\n$$\\begin{aligned}x:\\quad 2\\lambda-\\mu&=5\\\\ y:\\quad \\lambda+\\mu&=1\\end{aligned}$$\n\nAdding, $3\\lambda=6$. So $\\lambda=2$ and $\\mu=-1$\n\n<u>Check $z$</u>: $3-2=1$ and $3-2=1$. <mark>They agree, so the lines intersect.</mark>\n\n$$\\boxed{(2,3,1)}$$\n\n**Perpendicular to both:**\n\n$$\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&-1\\\\1&-1&2\\end{vmatrix}=\\hat i-5\\hat j-3\\hat k$$\n\n$$\\boxed{\\frac{x-2}{1}=\\frac{y-3}{-5}=\\frac{z-1}{-3}}$$\n\n:::tip Your answer must contain\n- both lines tidied\n- two parameters\n- the check in $z$\n- the cross product\n- the line through the point just found\n:::\n\n**Marks are lost for:** missing the sign in $3-z$ and $2-y$."
+ },
+ {
+  "id": "maths-ch-11-q35",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the points $B$ and $C$ on the line $\\dfrac{x-2}{1}=\\dfrac{y+1}{2}=\\dfrac{z-3}{2}$ that are $3\\sqrt2$ units from $P(5,-1,6)$. Find also the distance of $P$ from the line and the area of triangle $PBC$.",
+  "topic": "Points at a given distance",
+  "hint": "Square the distance from $P$ to the general point.",
+  "scheme": [
+   {
+    "step": "General point $(2+\\lambda,\\ -1+2\\lambda,\\ 3+2\\lambda)$",
+    "marks": 1
+   },
+   {
+    "step": "$(\\lambda-3)^2+4\\lambda^2+(2\\lambda-3)^2=18$, so $9\\lambda^2-18\\lambda=0$",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\lambda=0,2$: $(2,-1,3)$ and $(4,3,7)$",
+    "marks": 1
+   },
+   {
+    "step": "Foot at $\\lambda=1$; distance 3",
+    "marks": 1
+   },
+   {
+    "step": "Area $=\\dfrac12\\times6\\times3=9$ sq. units",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 15 lines · 10 minutes.*\n\n**General point:** $(2+\\lambda,\\ -1+2\\lambda,\\ 3+2\\lambda)$\n\n<u>Square of its distance from $P$</u>:\n\n$$\\begin{aligned}(\\lambda-3)^2&+(2\\lambda)^2\\\\&+(2\\lambda-3)^2=18\\end{aligned}$$\n\n$9\\lambda^2-18\\lambda+18=18$\n\n<mark>$9\\lambda(\\lambda-2)=0$</mark>, so $\\lambda=0$ or $2$\n\n$$\\boxed{B(2,-1,3),\\quad C(4,3,7)}$$\n\n$PB=PC$, so the foot of the perpendicular is the mid-point of $BC$: $Q(3,1,5)$\n\n$$\\boxed{PQ=\\sqrt{4+4+1}=3\\text{ units}}$$\n\n$BC=\\sqrt{4+16+16}=6$\n\n$$\\boxed{\\text{Area}=\\frac12\\times6\\times3=9\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the general point\n- the quadratic and both roots\n- both points\n- the foot, the height and the base\n:::\n\n**Marks are lost for:** writing $3\\sqrt2$ squared as 6; keeping only one root."
+ },
+ {
+  "id": "maths-ch-11-q36",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Two cameras, one ball.** A tracking system has cameras at $A(0,0,6)$ and $B(8,0,8)$ (in metres; the floor is $z=0$). At one instant camera $A$ sees the ball in the direction $2\\hat i+3\\hat j-2\\hat k$, and camera $B$ sees it in the direction $-2\\hat i+3\\hat j-3\\hat k$.",
+  "topic": "Intersecting lines",
+  "hint": "Each camera gives a line. The ball is on both.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the Cartesian equation of the line of sight of camera $A$.",
+    "marks": 1,
+    "model_answer": "$\\dfrac x2=\\dfrac y3=\\dfrac{z-6}{-2}$",
+    "scheme": [
+     {
+      "step": "$\\dfrac x2=\\dfrac y3=\\dfrac{z-6}{-2}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the cosine of the acute angle between the two lines of sight.",
+    "marks": 1,
+    "model_answer": "$\\dfrac{|-4+9+6|}{\\sqrt{17}\\sqrt{22}}=\\dfrac{11}{\\sqrt{374}}$",
+    "scheme": [
+     {
+      "step": "$\\dfrac{11}{\\sqrt{374}}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Show that the two lines meet, and find the position of the ball.<br>**OR** The ball is now hidden from $B$. If it lay on the floor on the line of sight of $A$, where would it be?",
+    "marks": 2,
+    "model_answer": "$(2\\lambda,3\\lambda,6-2\\lambda)$ and $(8-2\\mu,3\\mu,8-3\\mu)$: $y$ gives $\\lambda=\\mu$, then $x$ gives $\\lambda=2$. Heights $2$ and $2$ agree, so the ball is at $(4,6,2)$.<br>**OR:** $6-2\\lambda=0$ gives $\\lambda=3$: $(6,9,0)$.",
+    "scheme": [
+     {
+      "step": "$\\lambda=\\mu=2$ (OR: $\\lambda=3$)",
+      "marks": 1
+     },
+     {
+      "step": "$z$ checked; ball at $(4,6,2)$ (OR: $(6,9,0)$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n**(i)** A point and a direction:\n\n$$\\boxed{\\frac x2=\\frac y3=\\frac{z-6}{-2}}$$\n\n**(ii)** Dot product: $-4+9+6=11$. Lengths: $\\sqrt{4+9+4}=\\sqrt{17}$ and $\\sqrt{4+9+9}=\\sqrt{22}$\n\n$$\\boxed{\\cos\\theta=\\frac{11}{\\sqrt{374}}}$$\n\n**(iii)** <u>General points</u>: $(2\\lambda,\\ 3\\lambda,\\ 6-2\\lambda)$ and $(8-2\\mu,\\ 3\\mu,\\ 8-3\\mu)$\n\n$y$: $\\lambda=\\mu$. Then $x$: $2\\lambda=8-2\\lambda$, so $\\lambda=\\mu=2$\n\n$z$: <mark>$6-4=2$ and $8-6=2$ agree</mark>, so the lines meet.\n\n$$\\boxed{\\text{Ball at }(4,6,2)}$$\n\n**OR:** on the floor $6-2\\lambda=0$, so $\\lambda=3$ and the point is $\\boxed{(6,9,0)}$\n\n:::tip Your answer must contain\n- two parameters\n- the check of the third coordinate\n- the ball as a point in metres\n:::\n\n**Marks are lost for:** using one letter for both cameras. Here $\\lambda=\\mu$ comes out of the work; it must not be assumed."
+ },
+ {
+  "id": "maths-ch-11-q37",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A rescue tunnel.** A straight mine gallery runs along the line $\\dfrac{x-1}{2}=\\dfrac y1=\\dfrac{z+6}{-2}$ (1 unit = 10 m; the ground is $z=0$). Rescuers at $P(7,9,0)$ must dig the shortest straight tunnel to the gallery.",
+  "topic": "Shortest distance from a point to a line",
+  "hint": "The shortest tunnel is square to the gallery.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write a point on the gallery and its direction ratios.",
+    "marks": 1,
+    "model_answer": "$(1,0,-6)$; $2,1,-2$",
+    "scheme": [
+     {
+      "step": "$(1,0,-6)$ and $2,1,-2$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the general point of the gallery, and the direction ratios of the segment from $P$ to it.",
+    "marks": 1,
+    "model_answer": "$(1+2\\lambda,\\lambda,-6-2\\lambda)$; ratios $2\\lambda-6,\\ \\lambda-9,\\ -6-2\\lambda$",
+    "scheme": [
+     {
+      "step": "Point and ratios",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find where the tunnel should reach the gallery, and its length in metres.<br>**OR** Find the acute angle that the gallery makes with the vertical.",
+    "marks": 2,
+    "model_answer": "$2(2\\lambda-6)+(\\lambda-9)-2(-6-2\\lambda)=0$ gives $\\lambda=1$: $(3,1,-8)$. Length $\\sqrt{16+64+64}=12$ units $=120$ m.<br>**OR:** $\\cos\\theta=\\dfrac{|-2|}{3}=\\dfrac23$, so $\\theta\\approx48.2°$.",
+    "scheme": [
+     {
+      "step": "$\\lambda=1$, point $(3,1,-8)$ (OR: $\\cos\\theta=\\dfrac23$)",
+      "marks": 1
+     },
+     {
+      "step": "12 units $=120$ m (OR: $\\approx48.2°$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n**(i)** Point $(1,0,-6)$, direction ratios $2,1,-2$\n\n**(ii)** General point $Q(1+2\\lambda,\\ \\lambda,\\ -6-2\\lambda)$\n\n$PQ$: $2\\lambda-6,\\ \\lambda-9,\\ -6-2\\lambda$\n\n**(iii)** The shortest tunnel is <u>perpendicular to the gallery</u>:\n\n$$\\begin{aligned}2(2\\lambda-6)&+(\\lambda-9)\\\\&-2(-6-2\\lambda)=0\\end{aligned}$$\n\n$9\\lambda-9=0$, so $\\lambda=1$\n\n$$\\boxed{Q=(3,1,-8)}$$\n\n$PQ$ has steps $-4,-8,-8$, of length $\\sqrt{144}=12$ units\n\n<mark>$12\\times10=120$</mark>\n\n$$\\boxed{\\text{Tunnel }=120\\text{ m}}$$\n\n**OR:** the vertical has ratios $0,0,1$, so $\\cos\\theta=\\dfrac{|-2|}{3}=\\dfrac23$ and $\\boxed{\\theta\\approx48.2°}$\n\n:::tip Your answer must contain\n- $z+6$ read as $z=-6$\n- the dot product set to zero\n- the length changed to metres\n:::\n\n**Marks are lost for:** forgetting that 1 unit is 10 m; digging straight down, which is not the shortest way."
  }
 ]

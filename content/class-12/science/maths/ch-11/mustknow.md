@@ -12,6 +12,7 @@ Type tags: `S` solve / find · `P` prove / show · `MCQ` 1-mark objective / A–
 4. ★★ `S` Equation of a line through a point parallel to a vector, through two points, or perpendicular to two lines. [2–3]
 5. ★★ `P` Show two lines intersect and find the point. [3–5]
 6. ★★ `S` Distance between two parallel lines. [3]
+7. ★★ `S` Points on a line at a given distance from a point. [3–5]
 
 ## Must-know lines and definitions
 
@@ -24,6 +25,10 @@ Type tags: `S` solve / find · `P` prove / show · `MCQ` 1-mark objective / A–
 - **Image of $P$ in a line:** $P'$ with the foot $Q$ as mid-point of $PP'$, so $P'=2Q-P$.
 - **Standard form of a line:** coefficients of $x$, $y$, $z$ in the numerators are $+1$.
 - **A line meets the $xy$-plane where:** $z=0$.
+- **Direction ratios of a line perpendicular to two lines:** $\vec b_1\times\vec b_2$.
+- **Three points are collinear when:** the steps are proportional and a point is shared.
+- **Angle between two lines uses:** the directions only, never the points.
+- **A zero in a Cartesian denominator means:** that coordinate stays fixed.
 - **Not in boards 2026–27:** planes.
 
 ## Key formulas
@@ -40,7 +45,7 @@ $\dfrac{x-x_1}{a}=\dfrac{y-y_1}{b}=\dfrac{z-z_1}{c}$
 $\vec r=\vec a+\lambda(\vec b-\vec a)$
 :::
 
-:::formula General point on $\dfrac{x-x_1}{a}=\dfrac{y-y_1}{b}=\dfrac{z-z_1}{c}$
+:::formula General point on a line
 $(x_1+a\lambda,\ y_1+b\lambda,\ z_1+c\lambda)$
 :::
 
@@ -64,7 +69,11 @@ $d=\left|\dfrac{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)}{|\vec b_1\time
 $d=\dfrac{|\vec b\times(\vec a_2-\vec a_1)|}{|\vec b|}$
 :::
 
-:::formula Direction cosines from direction ratios $a$, $b$, $c$
+:::formula Image of a point in a line
+$P'=2Q-P$, where $Q$ is the foot of the perpendicular
+:::
+
+:::formula Direction cosines from direction ratios
 $$\begin{gathered}\pm\dfrac{a}{s}\quad\pm\dfrac{b}{s}\quad\pm\dfrac{c}{s}\\ s=\sqrt{a^2+b^2+c^2}\end{gathered}$$
 :::
 
@@ -88,6 +97,10 @@ General points with $\lambda$ and $\mu$ [1] → equate two coordinates, solve [1
 $\vec a_2-\vec a_1$ and the common $\vec b$ [½] → $\vec b\times(\vec a_2-\vec a_1)$ [1½] → divide its magnitude by $|\vec b|$ [1].
 :::
 
+:::skeleton S · Points at a given distance (3 marks)
+General point [1] → square of its distance from the given point = square of the distance [1] → solve for $\lambda$, write both points [1].
+:::
+
 ## Quick 1-mark facts (MCQ, A–R)
 
 - Direction cosines of the $x$-axis: $1,0,0$.
@@ -96,6 +109,8 @@ $\vec a_2-\vec a_1$ and the common $\vec b$ [½] → $\vec b\times(\vec a_2-\vec
 - Sum of $\cos^2\alpha+\cos^2\beta+\cos^2\gamma$: equals $1$.
 - Sum of $\sin^2\alpha+\sin^2\beta+\sin^2\gamma$: equals $2$.
 - The numbers $1,1,1$: can be direction ratios but not direction cosines.
+- Foot of the perpendicular from $(a,b,c)$ on the $z$-axis: $(0,0,c)$.
+- Shortest distance is zero, lines not parallel: they intersect.
 - Distance of $(a,b,c)$ from the $x$-axis: $\sqrt{b^2+c^2}$.
 - Distance of $(a,b,c)$ from the $y$-axis: $\sqrt{a^2+c^2}$.
 - Direction ratios of $3x-1=6y+2=1-z$: $2,\ 1,\ -6$.
@@ -103,6 +118,14 @@ $\vec a_2-\vec a_1$ and the common $\vec b$ [½] → $\vec b\times(\vec a_2-\vec
 - Vector form of $\dfrac{x-5}{3}=\dfrac{y+4}{7}=\dfrac{z-6}{2}$: $\vec r=5\hat i-4\hat j+6\hat k+\lambda(3\hat i+7\hat j+2\hat k)$.
 
 ## Mark-losing traps
+
+:::tip One letter for two lines
+Use $\lambda$ on one line and $\mu$ on the other. The same letter forces a false answer.
+:::
+
+:::tip Missing components
+$-\hat j+2\hat k$ is $(0,-1,2)$. Write the zero.
+:::
 
 :::tip Standard form
 Read direction ratios only after rewriting $1-x$, $2x-1$, $7y-14$ with coefficient $+1$.

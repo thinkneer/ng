@@ -9,25 +9,37 @@
 ## Line
 
 :::formula Equation of a line
-Vector: $\vec r=\vec a+\lambda\vec b$   Cartesian: $\dfrac{x-x_1}{a}=\dfrac{y-y_1}{b}=\dfrac{z-z_1}{c}$<br>
-Two points: $\vec r=\vec a+\lambda(\vec b-\vec a)$,  $\dfrac{x-x_1}{x_2-x_1}=\dfrac{y-y_1}{y_2-y_1}=\dfrac{z-z_1}{z_2-z_1}$<br>
+Vector: $\vec r=\vec a+\lambda\vec b$
+
+Cartesian: $\dfrac{x-x_1}{a}=\dfrac{y-y_1}{b}=\dfrac{z-z_1}{c}$
+
+Two points: $\vec r=\vec a+\lambda(\vec b-\vec a)$
+
 General point: $(x_1+a\lambda,\ y_1+b\lambda,\ z_1+c\lambda)$
 :::
 
 ## Angle
 
 :::formula Angle between two lines
-$\cos\theta=\dfrac{|\vec b_1\cdot\vec b_2|}{|\vec b_1||\vec b_2|}=\dfrac{|a_1a_2+b_1b_2+c_1c_2|}{\sqrt{a_1^2+b_1^2+c_1^2}\,\sqrt{a_2^2+b_2^2+c_2^2}}$<br>
-Perpendicular: $a_1a_2+b_1b_2+c_1c_2=0$   Parallel: $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$
+$$\cos\theta=\frac{|a_1a_2+b_1b_2+c_1c_2|}{\sqrt{a_1^2+b_1^2+c_1^2}\,\sqrt{a_2^2+b_2^2+c_2^2}}$$
+
+Perpendicular: $a_1a_2+b_1b_2+c_1c_2=0$
+
+Parallel: $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$
 :::
 
 ## Distance
 
 :::formula Shortest distance
-Skew lines: $d=\left|\dfrac{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)}{|\vec b_1\times\vec b_2|}\right|$<br>
-Cartesian numerator: $\begin{vmatrix}x_2-x_1&y_2-y_1&z_2-z_1\\a_1&b_1&c_1\\a_2&b_2&c_2\end{vmatrix}$, denominator $|\vec b_1\times\vec b_2|$<br>
-Parallel lines: $d=\dfrac{|\vec b\times(\vec a_2-\vec a_1)|}{|\vec b|}$<br>
-Non-parallel lines intersect $\iff d=0$
+Skew lines: $d=\left|\dfrac{(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)}{|\vec b_1\times\vec b_2|}\right|$
+
+Parallel lines: $d=\dfrac{|\vec b\times(\vec a_2-\vec a_1)|}{|\vec b|}$
+
+Zero, and not parallel: the lines intersect.
+:::
+
+:::formula The top of the skew formula, in coordinates
+$$\begin{vmatrix}x_2-x_1&y_2-y_1&z_2-z_1\\a_1&b_1&c_1\\a_2&b_2&c_2\end{vmatrix}$$
 :::
 
 ## Standard procedures
@@ -40,6 +52,8 @@ Non-parallel lines intersect $\iff d=0$
 | Points at a given distance | distance from the general point, square, solve for $\lambda$ |
 | Line meets a coordinate plane | set that coordinate of the general point to 0 |
 | Line perpendicular to two lines | direction $\vec b=\vec b_1\times\vec b_2$ |
+| Three points collinear | $AB$ and $BC$ proportional, $B$ shared |
+| Third axis angle | $n^2=1-l^2-m^2$ |
 
 ## Quick values
 
