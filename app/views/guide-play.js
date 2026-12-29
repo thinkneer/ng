@@ -1,15 +1,15 @@
 // #/guide/play: the day's activities as a small game for two, one at a time. First a picture to touch (app/toys.js) that says the
-// word at each touch and falls asleep after a few turns; then the real thing, away from the phone, and a tap for how it went
+// word at each touch and falls asleep after a few turns; then the real thing, away from the phone: the steps, a quiet clock
+// (the friend goes down behind a hill), why, easier and harder one tap away, and a tap for how it went
 // (kept in the same day's note as on Today). It ends: a star for each game played, and the phone goes away.
 import { html, raw, icon, esc, emptyState, toast, haptic, ensureCss } from '../ui.js';
 import { errText } from '../db.js';
 import { load, saveNote, planFor, mayHelp, guideName } from '../guide.js';
 import { store } from '../store.js';
 import { speak, canSpeak } from '../speak.js';
-import { toy } from '../toys.js';
-import { WENT, read, write, ymd } from './guide.js';
+import { toy, sunset } from '../toys.js';
+import { WENT, HUES, read, write, ymd } from './guide.js';
 
-const HUES = [265, 205, 160, 340, 190, 25, 290]; // one colour a day, Sunday first
 const isHindi = (t) => /[\u0900-\u097F]/.test(t);
 
 export async function guidePlay() {
@@ -44,16 +44,27 @@ export async function guidePlay() {
       };
       const real = async (i) => {
         const a = plan.acts[i];
-        page(i, `<h1 class="gp__h">${esc(a.name)}</h1><p class="gp__hint">Put the phone down and play. Come back when you are done.</p><div class="gp__how" data-how></div>${sayRow(a)}<p class="gp__ask">How did it go?</p><div class="gp__went">${WENT.map((o) => `<button type="button" data-went="${esc(o)}">${esc(o)}</button>`).join('')}</div>`);
+        page(i, `<h1 class="gp__h">${esc(a.name)}</h1>${a.aim ? `<p class="gp__hint">${esc(a.aim)}</p>` : ''}<div class="gp__how" data-how></div>${sayRow(a)}
+          ${a.mins ? `<div class="gp__sun" data-sun><button type="button">${icon('sun', { size: 20 })} Start ${a.mins} min</button></div>` : ''}
+          ${a.more.length ? `<div class="gp__more">${a.more.map((m, n) => `<button type="button" data-more="${n}" aria-expanded="false">${esc(m.name)}</button>`).join('')}</div><div class="gp__how" data-extra hidden></div>` : ''}<p class="gp__ask">How did it go?</p><div class="gp__went">${WENT.map((o) => `<button type="button" data-went="${esc(o)}">${esc(o)}</button>`).join('')}</div>`);
         hear(a);
-        box.onclick = null;
+        const sun = box.querySelector('[data-sun]');
+        if (sun) sun.firstElementChild.onclick = () => {
+          sun.innerHTML = `<canvas role="img" aria-label="A quiet clock of ${a.mins} minutes"></canvas><p class="gp__hint">When it goes down, you finish. Stop sooner if it is no longer fun.</p>`;
+          live = sunset(sun.firstElementChild, { hue, ms: a.mins * 6e4, onEnd: () => { haptic('success'); sun.lastElementChild.textContent = 'It is down. Finish with a hug or a clap.'; } });
+        };
+        for (const b of box.querySelectorAll('[data-more]')) b.onclick = async () => {
+          const out = box.querySelector('[data-extra]'), was = b.getAttribute('aria-expanded') === 'true';
+          for (const x of box.querySelectorAll('[data-more]')) x.setAttribute('aria-expanded', x === b && !was);
+          out.hidden = was; if (!was) out.replaceChildren(await renderMarkdown(a.more[+b.dataset.more].text, { eager: true }));
+        };
         for (const b of box.querySelectorAll('[data-went]')) b.onclick = async () => {
           for (const x of box.querySelectorAll('[data-went]')) x.disabled = true;
           on.add(`${a.name}|${b.dataset.went}`);
           try { await saveNote(`day:${date}`, write(taps, on, words, val)); haptic('success'); next(); }
           catch (err) { on.delete(`${a.name}|${b.dataset.went}`); toast(errText(err)); for (const x of box.querySelectorAll('[data-went]')) x.disabled = false; }
         };
-        const how = await renderMarkdown(a.body, { eager: true });
+        const how = await renderMarkdown(a.steps, { eager: true });
         box.querySelector('[data-how]')?.replaceChildren(how);
       };
       const end = () => {

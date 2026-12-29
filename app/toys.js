@@ -140,6 +140,23 @@ const KINDS = {
   },
 };
 
+/** A quiet clock for an activity: the friend crosses the sky and goes down behind the hill. → { stop } */
+export function sunset(canvas, { hue = 220, ms, onEnd }) {
+  const c = canvas.getContext('2d'), t0 = Date.now();
+  let timer = 0;
+  const draw = () => {
+    if (!canvas.isConnected) return clearInterval(timer);
+    const k = clamp((Date.now() - t0) / ms), r = canvas.getBoundingClientRect(), d = Math.min(3, devicePixelRatio || 1);
+    canvas.width = Math.round(r.width * d); canvas.height = Math.round(r.height * d);
+    const q = canvas.width / W, H = canvas.height / q, x = 40 + k * (W - 80), y = H * 0.36 + (2 * k - 0.6) ** 2 * H * 0.45;
+    c.setTransform(q, 0, 0, q, 0, 0); friend(c, x, y, 17, { asleep: k >= 1 });
+    c.fillStyle = `hsl(${hue} 40% 30%)`; c.beginPath(); c.ellipse(W * 0.75, H + 34, W * 0.7, 62, 0, 0, 7); c.fill();
+    if (k >= 1) { clearInterval(timer); onEnd?.(); }
+  };
+  timer = setInterval(draw, 200); draw();
+  return { stop: () => clearInterval(timer) };
+}
+
 export function toy(canvas, kind, { hue = 220, stars = 0, onTouch, onAsleep } = {}) {
   const k = KINDS[kind], c = canvas.getContext('2d'), s = k.start({ stars }), look = { solid: `hsl(${hue} 62% 58%)`, light: `hsl(${hue} 78% 78%)` };
   let turns = 0, asleep = false, stopped = false, drawn = 0;

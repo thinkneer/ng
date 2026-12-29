@@ -778,12 +778,20 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .gd__h { margin: var(--s-6) 0 var(--s-3); font-size: 1.15rem; }
 .gd__asks { display: grid; gap: var(--s-3); margin-top: var(--s-3); }
 .gd__ask summary { display: grid; gap: var(--s-1); cursor: pointer; list-style: none; } .gd__ask summary::-webkit-details-marker { display: none; }
+/* The front page: today's tasks and one button, then the week */
+.gd__label { margin: var(--s-6) 0 var(--s-3); font-size: var(--fs-footnote); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); } .large-title + .title-sentinel + .gd__today > .gd__label:first-child { margin-top: 0; }
+.gd__hero { padding: var(--s-4); border-radius: 24px; border: 2px solid var(--accent); background: var(--surface); box-shadow: var(--shadow-1); }
+.gd__herotop { display: flex; align-items: center; gap: var(--s-4); margin-bottom: var(--s-4); } .gd__hero h2 { margin: 0; font-size: 1.45rem; line-height: 1.2; } .gd__hero p { margin: 2px 0 0; color: var(--text-2); }
+.gd__hero i, .gd__wk i { flex: none; display: grid; place-items: center; border-radius: 16px; background: hsl(var(--h) 48% 24%); } .gd__hero i { width: 4.25rem; height: 4.25rem; } .gd__hero i svg { width: 2.75rem; } .gd__wk i { width: 3rem; height: 3rem; } .gd__wk i svg { width: 1.9rem; }
+.gd__startbtn { display: grid; place-items: center; min-height: 3.75rem; border-radius: 18px; background: var(--accent); color: var(--on-accent, #fff); font-size: 1.3rem; font-weight: 700; text-decoration: none; }
+.gd__logs { display: flex; gap: var(--s-2); margin-top: var(--s-3); } .gd__log { flex: 1; min-width: 0; display: grid; place-items: center; align-content: center; min-height: 3.5rem; padding: var(--s-1) var(--s-2); border-radius: 16px; background: color-mix(in srgb, var(--text) 8%, transparent); color: var(--text); text-decoration: none; text-align: center; line-height: 1.25; } .gd__log span { color: var(--text-2); font-size: var(--fs-footnote); font-variant-numeric: tabular-nums; }
+.gd__wk { display: flex; align-items: center; gap: var(--s-3); min-height: 5rem; margin-bottom: var(--s-3); padding: var(--s-3) var(--s-4); border-radius: 20px; border: 2px solid transparent; background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); text-decoration: none; } .gd__wk[aria-current] { border-color: var(--accent); }
+.gd__date { flex: 0 0 2.5rem; text-align: center; font-size: 1.4rem; font-weight: 700; line-height: 1.15; } .gd__date small { display: block; font-size: .75rem; color: var(--text-2); text-transform: uppercase; }
+.gd__wkt { flex: 1; min-width: 0; } .gd__wkt b, .gd__wkt small { display: block; } .gd__wkt small { color: var(--text-2); font-size: var(--fs-subhead); } .gd__wk em { font-style: normal; font-weight: 700; font-size: var(--fs-footnote); color: var(--accent); } .gd__wk .chev { color: var(--text-3); }
+.gd__today > .gd__startbtn { margin: 0 0 var(--s-4); } .gd__today .gd__sub { margin: var(--s-6) 0 var(--s-3); }
 /* Today: a few small activities, one open at a time, how each went, and a line about the day */
 .gd__today { margin-bottom: var(--s-6); } .gd__today > .card { margin-bottom: var(--s-3); } .gd__today .gd__h { margin: 0; }
 .gd__intro { margin: var(--s-2) 0 var(--s-4); } .gd__act .prose { margin-top: var(--s-3); } .gd__start summary { cursor: pointer; } .gd__start form > p { margin: var(--s-2) 0 0; } .gd__start .req__label { display: block; margin-top: var(--s-4); } .gd__week p { margin: var(--s-2) 0 0; }
-.gd__play { display: flex; align-items: center; gap: var(--s-4); min-height: 6rem; margin-bottom: var(--s-3); padding: var(--s-4); border-radius: var(--r-lg); background: linear-gradient(120deg, #2A2359, #4A3C94); color: #fff; text-decoration: none; }
-.gd__play svg { flex: 0 0 3.25rem; width: 3.25rem; height: 3.25rem; border-radius: 50%; box-shadow: 0 0 24px rgba(255,211,107,.55); }
-.gd__play b { display: block; font-size: 1.25rem; } .gd__play small { display: block; margin-top: 2px; font-size: var(--fs-subhead); color: rgba(255,255,255,.86); }
 .gd__dayhead { margin-bottom: var(--s-3); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
 .gd__act summary { display: flex; align-items: center; gap: var(--s-3); cursor: pointer; list-style: none; } .gd__act summary::-webkit-details-marker { display: none; }
 .gd__num { display: grid; place-items: center; flex: 0 0 2rem; height: 2rem; border-radius: 50%; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-weight: 700; }

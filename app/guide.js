@@ -135,20 +135,27 @@ export const saveNote = (about, text) => (last = last.catch(() => {}).then(async
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
 }));
 
-// An activity may name a picture to touch in a line of its own, "play: <toy>"; its words are the line "**Say:** one · two".
+// Lines of its own in an activity: "play: <toy>" (a picture to touch), "time: 4" (minutes), "for: …" (what it helps).
+// Its words are "**Say:** one · two"; every other line that starts "**Name:**" is an extra, one tap away while playing.
 const toyOf = (body) => ({
   toy: TOYS.find((t) => t === body.match(/^play:\s*(\w+)\s*$/m)?.[1]) || '',
-  body: body.replace(/^play:.*$\n?/m, '').trim(),
+  mins: +(body.match(/^time:\s*(\d+)\s*$/m)?.[1] || 0),
+  aim: (body.match(/^for:\s*(.+)$/m)?.[1] || '').trim(),
+  body: body.replace(/^(play|time|for):.*$\n?/gm, '').trim(),
+  steps: body.replace(/^((play|time|for):|\*\*[^*]+:\*\*).*$\n?/gm, '').trim(),
+  more: [...body.matchAll(/^\*\*([^*]+):\*\*\s*(.+)$/gm)].filter((m) => m[1] !== 'Say').map((m) => ({ name: m[1], text: m[2] })),
   say: (body.match(/^\*\*Say:\*\*\s*(.+)$/m)?.[1] || '').split('·').map((w) => w.trim()).filter(Boolean),
 });
 
-/** The plan for a date: the newest one written for that day or before, or the starter. { date, intro, acts: [{ name, body, toy, say }], notes: { group: words } }.
+/** The plan for a date: the newest one written for that day or before, or the starter. { date, title, intro, acts: [{ name, body, toy, say, mins, aim, steps, more }], notes: { group: words } }.
+ *  A first line "# Name" is the day's name.
  *  After the activities, "## Name" and its words belong to the group of that name; a plan that leaves one out keeps the starter's. */
 export function planFor(st, date) {
-  const row = st.plans.find((d) => d.date <= date), [main, ...own] = (row?.body || st.starter).split(/^## /m), [intro, ...acts] = main.split(/^### /m);
+  const row = st.plans.find((d) => d.date <= date), [main, ...own] = (row?.body || st.starter).split(/^## /m), [top, ...acts] = main.split(/^### /m);
+  const title = top.match(/^# (.+)$/m)?.[1].trim() || '', intro = top.replace(/^# .+$/m, '');
   const cut = (a) => { const i = `${a}\n`.indexOf('\n'); return [a.slice(0, i).trim(), a.slice(i).trim()]; };
   const notes = Object.fromEntries([...st.starter.split(/^## /m).slice(1), ...own].map(cut));
-  return { notes, date: row?.date || '', intro: intro.trim(), acts: acts.map(cut).map(([name, body]) => ({ name: name.replace(/[:|]/g, '').trim(), ...toyOf(body) })).filter((a) => a.name) };
+  return { notes, title, date: row?.date || '', intro: intro.trim(), acts: acts.map(cut).map(([name, body]) => ({ name: name.replace(/[:|]/g, '').trim(), ...toyOf(body) })).filter((a) => a.name) };
 }
 
 export async function ask(text, about = '') {
