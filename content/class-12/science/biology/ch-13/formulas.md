@@ -8,6 +8,10 @@ $\log S = \log C + Z \log A$, equivalently $S = CA^Z$. S = species richness, A =
 0.1–0.2 (most taxa and regions) · 0.6–1.2 (entire continents) · 1.15 (frugivorous birds and mammals, tropical forests).
 :::
 
+:::formula Comparing two areas
+$\dfrac{S_2}{S_1}=\left(\dfrac{A_2}{A_1}\right)^Z$. C cancels. Two points give $Z=\dfrac{\log S_2-\log S_1}{\log A_2-\log A_1}$.
+:::
+
 ## Numbers to remember
 
 | Fact | Value |

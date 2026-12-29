@@ -1,11 +1,14 @@
 [
   {
     "id": "ch13-levels",
-    "kind": "compare",
+    "kind": "figure",
     "title": "Levels of biodiversity",
-    "tex": "\\text{genetic}\\ \\big|\\ \\text{species}\\ \\big|\\ \\text{ecological}",
-    "back": "Rauwolfia reserpine; Western vs Eastern Ghats amphibians; India vs Norway ecosystems.",
-    "stars": 3
+    "back": "Genetic: 50,000 rice strains. Species: Western Ghats amphibians. Ecological: India against Norway.",
+    "stars": 3,
+    "svg": "ref: notes#ch13-three-levels",
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-species-numbers",
@@ -44,20 +47,37 @@
     ]
   },
   {
+    "id": "ch13-slopes",
+    "kind": "figure",
+    "title": "Gentle slope, steep slope",
+    "svg": "ref: notes#ch13-slopes",
+    "back": "Z is 0.1–0.2 in a region, 0.6–1.2 across continents: each continent has its own species.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "ch13-latitudinal-birds",
-    "kind": "compare",
+    "kind": "figure",
     "title": "Latitudinal gradient",
-    "tex": "1400\\ \\big|\\ 105\\ \\big|\\ 56\\ \\text{bird species}",
-    "back": "Colombia | New York (41° N) | Greenland (71° N). Tropics: long time, steady climate, more sunlight.",
-    "stars": 3
+    "back": "Kinds fall towards the poles. Tropics: long time, steady climate, more sunlight.",
+    "stars": 3,
+    "svg": "ref: notes#ch13-latitude",
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-rivet-popper",
-    "kind": "process",
+    "kind": "figure",
     "title": "Rivet popper hypothesis",
-    "tex": "\\begin{gathered}\\text{rivets}=\\text{species}\\\\\\text{wing rivets}=\\\\\\text{key species}\\end{gathered}",
-    "back": "Paul Ehrlich. Tilman's plots: more species → more stable biomass and higher productivity.",
-    "stars": 2
+    "back": "Paul Ehrlich: ecosystem = plane, species = rivets. Wing rivets are the key species.",
+    "stars": 2,
+    "svg": "ref: notes#ch13-plane",
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-evil-quartet",
@@ -80,14 +100,36 @@
   },
   {
     "id": "ch13-extinction-rate",
-    "kind": "formula",
-    "title": "Extinction numbers",
-    "tex": "\\begin{gathered}784\\text{ extinctions}\\\\\\text{in 500 years}\\\\\\text{(IUCN 2004)}\\end{gathered}",
-    "legend": [
-      "now = 100–1,000 times faster than before humans"
-    ],
-    "back": "338 vertebrates, 359 invertebrates, 87 plants. We may be in a sixth extinction.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Gone in 500 years",
+    "back": "IUCN (2004): 784 species. Losses now run 100 to 1,000 times faster than before humans.",
+    "stars": 2,
+    "svg": "ref: notes#ch13-gone",
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch13-venn",
+    "kind": "figure",
+    "title": "What makes a hotspot",
+    "svg": "ref: notes#ch13-venn",
+    "back": "Rich + endemic + losing habitat. 34 in the world; 3 in India: Western Ghats and Sri Lanka, Indo-Burma, Himalaya.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch13-zones",
+    "kind": "figure",
+    "title": "Biosphere reserve",
+    "svg": "ref: notes#ch13-zones",
+    "back": "Core: no human activity. Buffer: research, regulated use. Transition: people farm and live.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "ch13-in-situ-vs-ex-situ",

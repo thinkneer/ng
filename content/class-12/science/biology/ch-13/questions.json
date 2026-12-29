@@ -319,8 +319,8 @@
     "marks": 1,
     "stars": 2,
     "label": "PYQ-style",
-    "topic": "Latitudinal gradient",
-    "stem": "**Assertion (A):** Tropical regions have greater species diversity than temperate regions.<br>**Reason (R):** Tropical latitudes have remained relatively undisturbed for millions of years, giving long evolutionary time.",
+    "topic": "Importance of diversity",
+    "stem": "**Assertion (A):** Losing a key species can harm an ecosystem more than losing several others.<br>**Reason (R):** Key species drive major ecosystem functions, like the rivets on the wings of an airplane.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
@@ -328,8 +328,8 @@
       "A is false, but R is true."
     ],
     "answer": "A",
-    "hint": "One of the three NCERT explanations.",
-    "model_answer": "**(a).** Both true; a long undisturbed time for speciation is one explanation of tropical richness."
+    "hint": "Think of Ehrlich’s airplane.",
+    "model_answer": "**(a).** Both are true and R explains A: in the rivet popper hypothesis, rivets lost from the wings are a more serious threat than a few lost from the seats or windows."
   },
   {
     "id": "bio-13-q14",
@@ -546,6 +546,820 @@
       },
       {
         "step": "Reason: isolation stops gene flow; separate evolution",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q15",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Number of species",
+    "stem": "Robert May placed the number of species on Earth at about 7 million. This means that the share recorded so far is about:",
+    "options": [
+      "2.4%",
+      "8.1%",
+      "22%",
+      "70%"
+    ],
+    "answer": "C",
+    "hint": "Recorded: about 1.5 million.",
+    "model_answer": "**(c) 22%.** 1.5 ÷ 7 ≈ 0.21. The other figures are India’s land, India’s species and the share of animals."
+  },
+  {
+    "id": "bio-13-q16",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Species–area",
+    "stem": "For a group with Z = 0.15, the area searched is made 100 times larger. The number of species becomes about:",
+    "options": [
+      "2 times",
+      "15 times",
+      "50 times",
+      "100 times"
+    ],
+    "answer": "A",
+    "hint": "Take 100 to the power 0.15.",
+    "model_answer": "**(a) 2 times.** $100^{0.15}=10^{0.3}\\approx2$. A gentle slope means that a very large rise in area brings only a few new species."
+  },
+  {
+    "id": "bio-13-q17",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Loss of biodiversity",
+    "stem": "Which pair of extinct animal and place is **not** correct?",
+    "options": [
+      "Dodo: Mauritius",
+      "Quagga: Africa",
+      "Thylacine: Russia",
+      "Steller’s sea cow: Russia"
+    ],
+    "answer": "C",
+    "hint": "One of them was a striped, pouched animal.",
+    "model_answer": "**(c) Thylacine: Russia.** The thylacine lived in **Australia**."
+  },
+  {
+    "id": "bio-13-q18",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Levels of biodiversity",
+    "stem": "*Rauwolfia vomitoria* from different Himalayan ranges differs in the strength of its reserpine. This is an example of:",
+    "options": [
+      "species diversity",
+      "genetic diversity",
+      "ecological diversity",
+      "a latitudinal gradient"
+    ],
+    "answer": "B",
+    "hint": "How many species are being compared?",
+    "model_answer": "**(b) genetic diversity.** Only one species is involved, so the variety is genetic."
+  },
+  {
+    "id": "bio-13-q19",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Number of species",
+    "stem": "Among the species recorded so far, the number of species of fungi is:",
+    "options": [
+      "less than that of mammals",
+      "equal to that of fishes",
+      "more than that of fishes, amphibians, reptiles and mammals together",
+      "more than that of insects"
+    ],
+    "answer": "C",
+    "hint": "Compare fungi with the vertebrate groups.",
+    "model_answer": "**(c) more than that of fishes, amphibians, reptiles and mammals together.** Insects are still far ahead: they are 7 of every 10 animals."
+  },
+  {
+    "id": "bio-13-q20",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Hotspots",
+    "stem": "Four forests are compared. Which one is most like a biodiversity hotspot?",
+    "options": [
+      "900 kinds of plant, 10 endemic, forest safe",
+      "700 kinds of plant, 300 endemic, forest shrinking fast",
+      "60 kinds of plant, 40 endemic, forest safe",
+      "800 kinds of plant, none endemic, forest shrinking fast"
+    ],
+    "answer": "B",
+    "hint": "Three tests: rich, found nowhere else, under threat.",
+    "model_answer": "**(b) 700 kinds of plant, 300 endemic, forest shrinking fast.** Only (b) passes all three: high richness, high endemism and accelerated loss of habitat."
+  },
+  {
+    "id": "bio-13-q21",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Loss of biodiversity",
+    "stem": "A host fish dies out, and with it the parasites that lived only on that fish. This is:",
+    "options": [
+      "over-exploitation",
+      "alien species invasion",
+      "co-extinction",
+      "habitat fragmentation"
+    ],
+    "answer": "C",
+    "hint": "The parasites were tied to one host.",
+    "model_answer": "**(c) co-extinction.** Species bound to another in an obligatory way are lost with it."
+  },
+  {
+    "id": "bio-13-q22",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ex situ conservation",
+    "stem": "Gametes of a threatened animal can be kept viable and fertile for long periods by:",
+    "options": [
+      "tissue culture",
+      "bioprospecting",
+      "a sacred grove",
+      "cryopreservation"
+    ],
+    "answer": "D",
+    "hint": "“Cryo” means icy cold.",
+    "model_answer": "**(d) cryopreservation.** They are stored at a very low temperature, usually in liquid nitrogen at −196 °C."
+  },
+  {
+    "id": "bio-13-q23",
+    "chapter": "ch-13",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "World efforts",
+    "stem": "At the World Summit on Sustainable Development (Johannesburg, 2002), 190 countries pledged to:",
+    "options": [
+      "end all hunting by 2010",
+      "reduce the rate of biodiversity loss significantly by 2010",
+      "set up 34 hotspots by 2010",
+      "name every species by 2010"
+    ],
+    "answer": "B",
+    "hint": "The pledge was about a rate.",
+    "model_answer": "**(b) reduce the rate of biodiversity loss significantly by 2010.** The Convention on Biological Diversity itself came from Rio de Janeiro in 1992."
+  },
+  {
+    "id": "bio-13-q24",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Species–area",
+    "stem": "**Assertion (A):** The slope of the species–area line is steeper for whole continents than for areas within one region.<br>**Reason (R):** Different continents share few of their species.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What is new when you add a second continent?",
+    "model_answer": "**(a).** Both true. Each continent adds many species of its own, so richness rises quickly with area."
+  },
+  {
+    "id": "bio-13-q25",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Loss of biodiversity",
+    "stem": "**Assertion (A):** Cutting a large forest into small pieces harms animals that need large territories.<br>**Reason (R):** Cutting a forest into pieces always reduces the total area of forest by half.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "Is the second statement always so?",
+    "model_answer": "**(c).** A is true. R is false: pieces can add up to almost the same area, but they have much more edge and little deep forest."
+  },
+  {
+    "id": "bio-13-q26",
+    "chapter": "ch-13",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Mass extinction",
+    "stem": "**Assertion (A):** The present extinction is called the sixth extinction.<br>**Reason (R):** The earlier five mass extinctions were also caused by human activities.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "When did humans appear?",
+    "model_answer": "**(c).** A is true. R is false: the five earlier ones happened before humans appeared."
+  },
+  {
+    "id": "bio-13-q27",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Number of species",
+    "stem": "How do ecologists estimate the total number of species present in the world?",
+    "hint": "They borrow a ratio from a group that is fully known.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nSpecies lists are more complete for temperate countries than for tropical ones. So biologists\n\n1. take <u>one group of insects that has been studied exhaustively</u> and compare its <mark>temperate and tropical species richness</mark>;\n2. <mark>extrapolate this ratio</mark> to other groups of animals and plants.\n\nThis gives a gross estimate. Extreme values are 20 to 50 million; **Robert May**’s estimate is about <u>7 million</u>.\n\n:::tip Your answer must contain\n- <u>temperate–tropical ratio</u> of a well-studied insect group\n- the word <u>extrapolate</u>\n- May: about 7 million\n:::\n\n**Marks are lost for:** writing only a number; saying that all species are counted.",
+    "scheme": [
+      {
+        "step": "Ratio of temperate to tropical richness in a well-studied insect group",
+        "marks": 1
+      },
+      {
+        "step": "Ratio extrapolated to other groups; May’s 7 million",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q28",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Species–area",
+    "stem": "What is the significance of the slope of regression in a species–area relationship?",
+    "hint": "What does a steeper line say about new land?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe slope **Z** (regression coefficient) shows <mark>how fast species richness rises with area</mark>.\n\n- Within a region Z is <u>0.1 to 0.2</u>, whatever the group: larger areas mostly hold the same species.\n- For <u>entire continents</u> Z is <u>0.6 to 1.2</u> (1.15 for frugivorous birds and mammals). The steep slope means that <mark>each new area adds many different species</mark>, so losing it also costs many species.\n\n:::tip Your answer must contain\n- what Z measures\n- <u>0.1–0.2</u> and <u>0.6–1.2</u>\n- meaning of a steep slope\n:::\n\n**Marks are lost for:** giving the values without saying what they mean.",
+    "scheme": [
+      {
+        "step": "Z = rate at which richness rises with area",
+        "marks": 1
+      },
+      {
+        "step": "Values, and meaning of the steep slope",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q29",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Number of species",
+    "stem": "Animals make up about 72% of recorded species and plants only 22%. Suggest two explanations for the greater diversification of animals.",
+    "hint": "What can an animal do that a plant cannot?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nPossible reasons (any two):\n\n1. Animals have a <mark>nervous system and can move</mark>. They can find food, escape and <u>settle in new habitats</u>, where new species form.\n2. Insects, the largest group, are <mark>small and breed fast</mark>, so one tree offers them <u>many niches</u>.\n3. Many insects change form (<u>metamorphosis</u>): larva and adult use different foods.\n\n:::tip Your answer must contain\n- two separate reasons\n- each linked to <u>new habitats or niches</u>\n:::\n\n**Marks are lost for:** saying that animals are “more advanced”.",
+    "scheme": [
+      {
+        "step": "First reason explained",
+        "marks": 1
+      },
+      {
+        "step": "Second reason explained",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q30",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Why conserve",
+    "stem": "Control of floods and of soil erosion is an ecosystem service. How do the living components of the ecosystem achieve it?",
+    "hint": "Follow one raindrop from the leaf to the stream.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n- **Leaves** of trees and herbs <mark>break the force of the rain</mark>, so soil is not splashed away.\n- **Litter and humus** act like a sponge: water <mark>soaks in and is released slowly</mark>, which prevents <u>floods</u>.\n- **Roots** <u>hold the soil</u> particles together, which prevents <u>erosion</u>.\n\n:::tip Your answer must contain\n- leaves, litter and roots, each with its job\n- <u>slow release</u> of water\n- soil held by <u>roots</u>\n:::\n\n**Marks are lost for:** writing only “trees stop floods”.",
+    "scheme": [
+      {
+        "step": "Floods: rain intercepted, water soaks in and is released slowly",
+        "marks": 1
+      },
+      {
+        "step": "Erosion: roots hold the soil, cover protects it",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q31",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "India’s biodiversity",
+    "stem": "Nearly 45,000 plant species are recorded from India. If only 22% of all species have been recorded, estimate how many Indian plant species are still undiscovered.",
+    "hint": "Recorded = 22% of the total.",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** recorded = 45,000 = 22% of the total<br>\n**To find:** species not yet discovered\n\n**Solution:**\n\n$$\\text{total}=\\frac{45000}{0.22}\\approx204500$$\n\n$$204500-45000=\\boxed{159500}$$\n\nAbout <mark>1,60,000 plant species</mark> are still to be found. This agrees with the usual statement, <u>more than 1,00,000</u>.\n\n:::tip Your answer must contain\n- total found by dividing by 0.22\n- the <u>subtraction</u>\n:::\n\n**Marks are lost for:** taking 22% of 45,000; giving the total as the answer.",
+    "scheme": [
+      {
+        "step": "Total ≈ 2,04,500",
+        "marks": 1
+      },
+      {
+        "step": "Undiscovered ≈ 1,60,000",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q32",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Sacred groves",
+    "stem": "What are sacred groves? What is their role in conservation?",
+    "hint": "Belief does the work of a law.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Sacred groves** are tracts of forest <mark>set aside for religious and cultural reasons</mark>, in which <u>all trees and wildlife are venerated and given total protection</u>.\n\n**Role:** they are a form of <u>in situ conservation</u>. Because nothing is cut, they are the <mark>last refuges of many rare and threatened plants</mark>, for example in the <u>Khasi and Jaintia Hills</u> of Meghalaya.\n\n:::tip Your answer must contain\n- meaning, with <u>total protection</u>\n- <u>last refuge</u> of rare plants\n- one place\n:::\n\n**Marks are lost for:** giving only a list of places.",
+    "scheme": [
+      {
+        "step": "Definition",
+        "marks": 1
+      },
+      {
+        "step": "Role, with one example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q33",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Latitudinal gradient",
+    "stem": "Give three hypotheses to explain why the tropics show the greatest levels of species richness.",
+    "hint": "Time, steadiness, sunlight.",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\n1. **Time for speciation.** Temperate regions faced <u>frequent glaciations</u>; tropical latitudes remained <mark>relatively undisturbed for millions of years</mark>. They had a long evolutionary time for species to diversify.\n2. **A steady environment.** Tropical environments are <u>less seasonal, more constant and predictable</u>. This promotes <mark>niche specialisation</mark>, so more species can live side by side.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 160\" role=\"img\" aria-label=\"In a seasonal temperate forest three species have wide niches; in a steady tropical forest eight species have narrow ones\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M14,96H168M192,96H346\" /><path d=\"M14,96C31.6,96 33.2,46 46,46S60.4,96 78,96Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"1.2\"/><path d=\"M59,96C76.6,96 78.2,46 91,46S105.4,96 123,96Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"1.2\"/><path d=\"M104,96C121.6,96 123.2,46 136,46S150.4,96 168,96Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"1.2\"/><path d=\"M191,96C198.2,96 198.8,46 204,46S209.8,96 217,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M210,96C217.2,96 217.8,46 223,46S228.8,96 236,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M229,96C236.2,96 236.8,46 242,46S247.8,96 255,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M248,96C255.2,96 255.8,46 261,46S266.9,96 274,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M267,96C274.1,96 274.8,46 280,46S285.9,96 293,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M286,96C293.1,96 293.8,46 299,46S304.9,96 312,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M305,96C312.1,96 312.8,46 318,46S323.9,96 331,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M324,96C331.1,96 331.8,46 337,46S342.9,96 350,96Z\" fill=\"#2E8B3A\" fill-opacity=\"0.32\" stroke-width=\"1.2\"/><path d=\"M14,122.0L17,119.1L20,116.3L23,113.9L26,112.0L29,110.7L32,110.1L35,110.1L38,110.9L41,112.4L44,114.5L47,117.0L50,119.8L53,122.7L56,125.6L59,128.3L62,130.6L65,132.4L68,133.5L71,134.0L74,133.7L77,132.7L80,131.1L83,128.9L86,126.3L89,123.5L92,120.5L95,117.7L98,115.1L101,112.9L104,111.3L107,110.3L110,110.0L113,110.5L116,111.6L119,113.4L122,115.7L125,118.4L128,121.3L131,124.2L134,127.0L137,129.5L140,131.6L143,133.1L146,133.9L149,133.9L152,133.3L155,132.0L158,130.1L161,127.7L164,124.9L167,122.0\" stroke-width=\"1.6\"/><path d=\"M192,122.0L195,121.4L198,120.8L201,120.3L204,119.9L207,119.6L210,119.5L213,119.5L216,119.7L219,120.0L222,120.4L225,121.0L228,121.5L231,122.2L234,122.8L237,123.3L240,123.8L243,124.2L246,124.4L249,124.5L252,124.4L255,124.2L258,123.9L261,123.4L264,122.9L267,122.3L270,121.7L273,121.1L276,120.6L279,120.1L282,119.8L285,119.6L288,119.5L291,119.6L294,119.8L297,120.2L300,120.7L303,121.2L306,121.8L309,122.5L312,123.0L315,123.6L318,124.0L321,124.3L324,124.5L327,124.5L330,124.4L333,124.1L336,123.7L339,123.2L342,122.6L345,122.0\" stroke=\"#2E8B3A\" stroke-width=\"1.8\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"91\" y=\"20\" text-anchor=\"middle\" font-weight=\"bold\">Temperate forest</text><text x=\"269\" y=\"20\" text-anchor=\"middle\" font-weight=\"bold\">Tropical forest</text><text x=\"91\" y=\"34\" text-anchor=\"middle\">3 kinds, wide niches</text><text x=\"269\" y=\"34\" text-anchor=\"middle\">8 kinds, narrow niches</text><text x=\"91\" y=\"152\" text-anchor=\"middle\">warmth through the year</text><text x=\"269\" y=\"152\" text-anchor=\"middle\">warmth through the year</text></g>\n</svg>\n<figcaption>Steady warmth, narrow niches, more kinds.</figcaption>\n</figure>\n\n3. **More solar energy** gives <mark>higher productivity</mark>, which may contribute indirectly to greater diversity.\n\n:::tip Your answer must contain\n- long <u>undisturbed</u> time\n- constant climate → <u>niche specialisation</u>\n- solar energy → <u>productivity</u>\n:::\n\n**Marks are lost for:** writing “good climate” without the consequence; three versions of the same reason.",
+    "scheme": [
+      {
+        "step": "Long evolutionary time, no glaciations",
+        "marks": 1
+      },
+      {
+        "step": "Constant environment, niche specialisation",
+        "marks": 1
+      },
+      {
+        "step": "More solar energy, higher productivity",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q34",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Importance of diversity",
+    "stem": "How is biodiversity important for the functioning of an ecosystem? Refer to Tilman’s experiments and to the meaning of stability.",
+    "hint": "Three signs of stability; two results from the plots.",
+    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\nA **stable** community\n- shows <u>little variation in productivity</u> from year to year,\n- is <u>resistant or resilient</u> to disturbances, and\n- is <u>resistant to invasion</u> by alien species.\n\n**David Tilman**, in long-term outdoor plots, found that\n1. plots with <mark>more species showed less year-to-year variation in total biomass</mark>;\n2. <mark>increased diversity gave higher productivity</mark>.\n\nSo a rich community works more steadily. When species are lost, production falls, resistance to drought falls, and processes such as water use and pest cycles become more variable.\n\n:::tip Your answer must contain\n- meaning of <u>stability</u>\n- both of <u>Tilman’s</u> results\n- one effect of loss\n:::\n\n**Marks are lost for:** describing the rivet popper story instead of the experiment.",
+    "scheme": [
+      {
+        "step": "Stability explained",
+        "marks": 1
+      },
+      {
+        "step": "Tilman’s two findings",
+        "marks": 1
+      },
+      {
+        "step": "Effect of losing species",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q35",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Species–area",
+    "stem": "A forest of 1,000 km² has 200 species of birds. It is cut down to 125 km². Taking Z = 0.15, estimate how many bird species will remain. (log 2 = 0.301, antilog 0.1355 = 1.366)",
+    "hint": "Divide one equation by the other: C cancels.",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** $A_1=1000$, $A_2=125$ km²; $S_1=200$; $Z=0.15$<br>\n**To find:** $S_2$\n\n**Formula:** $S=CA^Z$, so\n\n$$\\frac{S_1}{S_2}=\\left(\\frac{A_1}{A_2}\\right)^{Z}=8^{0.15}$$\n\n**Solution:** $\\log 8^{0.15}=0.15\\times0.903=0.1355$\n\n$$\\frac{S_1}{S_2}=1.366$$\n\n$$S_2=\\frac{200}{1.366}\\approx\\boxed{146}$$\n\nAbout <mark>146 species remain and 54 are lost</mark>: 87.5% of the area goes, and with it about <u>27% of the species</u>.\n\n:::tip Your answer must contain\n- <u>S = CA<sup>Z</sup></u> used twice\n- ratio of areas = 8\n- species left and lost\n:::\n\n**Marks are lost for:** reducing species in the same ratio as the area (25 species).",
+    "scheme": [
+      {
+        "step": "Formula and ratio of areas",
+        "marks": 1
+      },
+      {
+        "step": "8 to the power 0.15 = 1.366",
+        "marks": 1
+      },
+      {
+        "step": "About 146 species left",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q36",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Loss of biodiversity",
+    "stem": "“Habitat fragmentation can harm wildlife even when little forest is felled.” Explain with the help of a diagram.",
+    "hint": "Compare one large piece with many small ones.",
+    "model_answer": "*How much to write: 5–6 lines + a sketch · 6 minutes*\n\n**Fragmentation** is the breaking up of a large habitat into <u>small, separate pieces</u> by roads, fields and towns.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 130\" role=\"img\" aria-label=\"One large forest with a deep centre, and four small pieces with little deep forest\" fill=\"none\" stroke=\"currentColor\" font-family=\"sans-serif\"><path fill=\"currentColor\" fill-opacity=\"0.14\" d=\"M20,14h84v84h-84ZM180,10h42v42h-42ZM232,10h42v42h-42ZM180,62h42v42h-42ZM232,62h42v42h-42Z\"/><path fill=\"#2E8B3A\" fill-opacity=\"0.6\" d=\"M28.4,22.4h67.2v67.2h-67.2ZM188.4,18.4h25.2v25.2h-25.2ZM240.4,18.4h25.2v25.2h-25.2ZM188.4,70.4h25.2v25.2h-25.2ZM240.4,70.4h25.2v25.2h-25.2Z\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\" text-anchor=\"middle\"><text x=\"62\" y=\"118\">one piece: 64% deep</text><text x=\"227\" y=\"122\">four pieces: 36% deep</text></g></svg>\n<figcaption>The same area of forest. Dark: deep forest; pale: edge.</figcaption>\n</figure>\n\n- The pieces have <mark>more edge and less deep forest</mark>; edges are hotter, drier and open to hunters and weeds.\n- <mark>Mammals and birds that need large territories</mark> cannot live in a small piece.\n- Animals with <u>migratory habits</u> are cut off from their routes.\n\nPopulations become small and isolated, and they decline.\n\n:::tip Your answer must contain\n- meaning of <u>fragmentation</u>\n- <u>large territories</u> and <u>migratory habits</u>\n- a sketch with edge and centre\n:::\n\n**Marks are lost for:** describing deforestation only.",
+    "scheme": [
+      {
+        "step": "Fragmentation defined, with diagram",
+        "marks": 1
+      },
+      {
+        "step": "Large territories; edge effect",
+        "marks": 1
+      },
+      {
+        "step": "Migratory animals; population decline",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q37",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Why conserve",
+    "stem": "Can you think of a situation in which we would deliberately make a species extinct? Justify it, and state the ethical argument that must be answered first.",
+    "hint": "A virus that infected only humans.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**Case:** the <mark>smallpox virus</mark>. It killed about three in ten of those it infected. Vaccination ended it, and the world was declared free of it in <u>1980</u>.\n\n**Why it can be defended:**\n- it did <u>great harm</u> and lived <u>only in humans</u>;\n- <mark>no other species depended on it</mark>, so no co-extinction followed.\n\n**The ethical argument** says that every species has an <mark>intrinsic value</mark>, even without economic use, and that we have a <u>moral duty</u> to pass on our biological legacy. So such a step needs very strong reasons, and it can never be used against a species that is only a nuisance.\n\n:::tip Your answer must contain\n- one clear example\n- <u>two reasons</u>\n- <u>intrinsic value</u>\n:::\n\n**Marks are lost for:** choosing mosquitoes or snakes without thinking of their predators and prey.",
+    "scheme": [
+      {
+        "step": "Example",
+        "marks": 1
+      },
+      {
+        "step": "Justification",
+        "marks": 1
+      },
+      {
+        "step": "Ethical argument",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q38",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Ex situ conservation",
+    "stem": "“Ex situ conservation has advanced beyond keeping threatened species in enclosures.” Justify with four modern methods, and state one limitation of ex situ conservation.",
+    "hint": "Freezer, glass dish, glass jar, seed store.",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\nZoological parks, botanical gardens and safari parks keep whole organisms. Newer methods are:\n\n1. **Cryopreservation:** gametes are kept <mark>viable and fertile for long periods</mark> at very low temperature.\n2. **In vitro fertilisation:** eggs are fertilised <u>outside the body</u>.\n3. **Tissue culture:** many plants are raised from a small piece.\n4. **Seed banks:** seeds of <u>different genetic strains</u> of commercially important plants are stored.\n\n**Limitation:** only <mark>chosen species</mark> are saved, not the <u>ecosystem</u> with all its levels of diversity.\n\n:::tip Your answer must contain\n- four methods, each with its use\n- <u>one limitation</u>\n:::\n\n**Marks are lost for:** listing zoos and gardens as modern methods.",
+    "scheme": [
+      {
+        "step": "Any two methods with use",
+        "marks": 1
+      },
+      {
+        "step": "Two more methods with use",
+        "marks": 1
+      },
+      {
+        "step": "Limitation",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q39",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Hotspots",
+    "stem": "*Three valleys were surveyed for birds. Valley P: 90 species, 2 endemic, forest safe. Valley Q: 60 species, 20 endemic, half the forest cut in 40 years. Valley R: 25 species, 5 endemic, little change. There is money to protect one valley.*",
+    "hint": "Which birds could not be found again anywhere else?",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "What is meant by an endemic species?",
+        "model_answer": "A species confined to one region and not found anywhere else.",
+        "scheme": [
+          {
+            "step": "Definition",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Which valley has the greatest species richness, and which the greatest number of endemics?",
+        "model_answer": "Richness: P (90 species). Endemics: Q (20 species).",
+        "scheme": [
+          {
+            "step": "P and Q",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Which valley should be protected first? Justify with the features of a biodiversity hotspot. **OR** Suggest one ex situ step for the endemic plants of valley R.",
+        "model_answer": "Valley Q. Like a hotspot it has many species, a high degree of endemism and accelerated loss of habitat. If it is lost, 20 species are lost for ever. **OR** Store their seeds in a seed bank, or multiply them by tissue culture in a botanical garden, so that they survive if the valley is damaged.",
+        "scheme": [
+          {
+            "step": "Valley Q chosen OR a suitable method named",
+            "marks": 1
+          },
+          {
+            "step": "Endemism and habitat loss used OR its purpose explained",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** A species <mark>confined to one region and not found anywhere else</mark>.\n\n**(B)** Richness: <u>P</u> (90 species). Endemics: <u>Q</u> (20 species).\n\n**(C)** <mark>Valley Q</mark>. Like a hotspot it has <u>many species</u>, a <u>high degree of endemism</u> and <u>accelerated loss of habitat</u>. If it is lost, 20 species are lost for ever. **OR** Store their seeds in a seed bank, or multiply them by tissue culture in a botanical garden, so that they survive if the valley is damaged.\n\n:::tip Your answer must contain\n- <u>confined to that region</u>\n- the choice tied to <u>endemism and threat</u>, not to the largest number\n:::\n\n**Marks are lost for:** choosing P because it has the most species."
+  },
+  {
+    "id": "bio-13-q40",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Alien species",
+    "stem": "*A lake held about 300 kinds of small cichlid fish, most of them found nowhere else. A large predatory fish was released there to improve fishing. Catches of the new fish rose for some years, and more than 200 kinds of cichlid disappeared.*",
+    "hint": "East Africa; a perch.",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Name the lake and the fish that was released.",
+        "model_answer": "Lake Victoria (East Africa); the Nile perch.",
+        "scheme": [
+          {
+            "step": "Lake Victoria and Nile perch",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Which cause of biodiversity loss does this show? Give one plant example from India.",
+        "model_answer": "Alien species invasion. Example: water hyacinth (*Eichhornia*), *Lantana* or *Parthenium*.",
+        "scheme": [
+          {
+            "step": "Cause and one plant",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Why was the loss of the cichlids permanent? What may happen to parasites that lived only on them?",
+        "model_answer": "The cichlids were found nowhere else, so there was no other population from which they could return. Parasites that lived only on them would also die out: co-extinction.",
+        "scheme": [
+          {
+            "step": "Endemic, no other population",
+            "marks": 1
+          },
+          {
+            "step": "Co-extinction of parasites",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 1 line each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** <mark>Lake Victoria</mark> (East Africa); the <mark>Nile perch</mark>.\n\n**(B)** <u>Alien species invasion</u>. Example: <u>water hyacinth</u> (*Eichhornia*), *Lantana* or *Parthenium*.\n\n**(C)** The cichlids were <mark>found nowhere else</mark>, so there was no other population from which they could return. Parasites that lived only on them would also die out: <mark>co-extinction</mark>.\n\n:::tip Your answer must contain\n- both names in (A)\n- the words <u>alien</u> and <u>co-extinction</u>\n:::\n\n**Marks are lost for:** calling it over-exploitation."
+  },
+  {
+    "id": "bio-13-q41",
+    "chapter": "ch-13",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Species–area",
+    "stem": "*A student plots log S against log A for two sets of data. Set 1 (plots in one forest): log A rises from 2 to 4 and log S from 1.50 to 1.80. Set 2 (fruit-eating birds and mammals on different continents): log A rises from 4 to 5 and log S from 1.20 to 2.35.*",
+    "hint": "Slope = rise ÷ run.",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 2,
+        "stem": "Calculate Z for each set.",
+        "model_answer": "Z is the slope. Set 1: (1.80 − 1.50) ÷ (4 − 2) = 0.15. Set 2: (2.35 − 1.20) ÷ (5 − 4) = 1.15.",
+        "scheme": [
+          {
+            "step": "Set 1: 0.15",
+            "marks": 1
+          },
+          {
+            "step": "Set 2: 1.15",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Write the equation of the line and say who first described the pattern.",
+        "model_answer": "log S = log C + Z log A; Alexander von Humboldt.",
+        "scheme": [
+          {
+            "step": "Equation and Humboldt",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 1,
+        "stem": "What does the steeper slope mean?",
+        "model_answer": "Richness rises much faster with area, because each continent has many species of its own.",
+        "scheme": [
+          {
+            "step": "Meaning",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: working for (A), 2 lines each for (B) and (C) · 6 minutes*\n\n**(A)** Z is the slope. Set 1: (1.80 − 1.50) ÷ (4 − 2) = <mark>0.15</mark>. Set 2: (2.35 − 1.20) ÷ (5 − 4) = <mark>1.15</mark>.\n\n**(B)** <u>log S = log C + Z log A</u>; <u>Alexander von Humboldt</u>.\n\n**(C)** Richness rises <mark>much faster with area</mark>, because each continent has many species of its own.\n\n:::tip Your answer must contain\n- slope = <u>rise ÷ run</u>\n- the equation with <u>Z</u>\n:::\n\n**Marks are lost for:** dividing log S by log A at one point."
+  },
+  {
+    "id": "bio-13-q42",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Why and how to conserve",
+    "stem": "(a) Explain the three groups of reasons for conserving biodiversity, with examples. [3]<br>(b) “We save the entire forest to save the tiger.” Name and explain this approach, and give four examples from India. [2]",
+    "hint": "(a) Use, service, duty. (b) On site.",
+    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)**\n1. **Narrowly utilitarian:** <mark>direct economic benefits</mark>: food, firewood, fibre, dyes, resins. More than <u>25% of drugs</u> come from plants; <u>bioprospecting</u> searches for new products.\n2. **Broadly utilitarian:** <mark>ecosystem services</mark>: oxygen (the Amazon is estimated to give 20%), <u>pollination</u>, control of floods and erosion, and the pleasure of nature.\n3. **Ethical:** every species has an <mark>intrinsic value</mark>, whatever its use. It is our <u>moral duty</u> to pass on this legacy in good order.\n\n**(b)** This is **in situ (on site) conservation**: when the <mark>whole ecosystem is protected, its biodiversity at all levels is protected</mark>. The tiger needs prey, prey needs plants, and all need space.\n\nExamples: <u>biosphere reserves (14), national parks (90), wildlife sanctuaries (448)</u> and <u>sacred groves</u>, such as those of the Khasi and Jaintia Hills.\n\n:::tip Your answer must contain\n- three headings, an example under each\n- <u>in situ</u> and <u>all levels</u>\n- four examples\n:::\n\n**Marks are lost for:** mixing narrow and broad reasons; giving zoos as in situ.",
+    "scheme": [
+      {
+        "step": "Narrowly utilitarian with example",
+        "marks": 1
+      },
+      {
+        "step": "Broadly utilitarian with example",
+        "marks": 1
+      },
+      {
+        "step": "Ethical",
+        "marks": 1
+      },
+      {
+        "step": "In situ explained",
+        "marks": 1
+      },
+      {
+        "step": "Four examples",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q43",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Species–area",
+    "stem": "(a) State the species–area relationship. Draw the graph on ordinary and on log scales, and write its equation. [3]<br>(b) In a region, 10 km² has 20 species of a group and 1,000 km² has 40. Find Z, and say whether the value is normal. (log 2 = 0.301) [2]",
+    "hint": "(b) Take logs and subtract.",
+    "model_answer": "*How much to write: two graphs + working · 10 minutes*\n\n**(a)** **Humboldt** observed that within a region <mark>species richness increases with explored area, but only up to a limit</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 152\" role=\"img\" aria-label=\"Species–area curve, a rectangular hyperbola, and its straight line on log–log axes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M34,10V130H160M210,10V130H336\" stroke-width=\"1.3\"/><path d=\"M34,130C40,66 66,40 158,30\" stroke=\"#2E8B3A\" stroke-width=\"2.4\"/><path d=\"M210,108L330,34\" stroke=\"#2E8B3A\" stroke-width=\"2.4\"/><path d=\"M258,78.4H298V53.7\" stroke-width=\"0.9\" stroke-dasharray=\"3 2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"97\" y=\"146\" text-anchor=\"middle\">area, A</text><text x=\"273\" y=\"146\" text-anchor=\"middle\">log A</text><text x=\"6\" y=\"12\">S</text><text x=\"172\" y=\"14\">log S</text><text x=\"112\" y=\"82\" text-anchor=\"middle\">levels off</text><text x=\"302\" y=\"72\" font-weight=\"bold\">slope Z</text><text x=\"214\" y=\"124\" font-weight=\"bold\">log C</text></g>\n</svg>\n<figcaption>Left: a rectangular hyperbola. Right: a straight line on log scales.</figcaption>\n</figure>\n\n$$\\log S=\\log C+Z\\log A$$\n\nS = species richness, A = area, <u>Z = slope</u> (regression coefficient), C = Y-intercept.\n\n**(b)** **Given:** $A_1=10$, $S_1=20$; $A_2=1000$, $S_2=40$<br>\n**To find:** Z\n\n$$Z=\\frac{\\log40-\\log20}{\\log1000-\\log10}$$\n\n$$Z=\\frac{0.301}{2}\\approx\\boxed{0.15}$$\n\nYes, it is <mark>normal</mark>: within a region Z lies between <u>0.1 and 0.2</u>. Whole continents give 0.6 to 1.2.\n\n:::tip Your answer must contain\n- both graphs with <u>labelled axes</u>\n- equation and symbols\n- Z = 0.15 with the range\n:::\n\n**Marks are lost for:** no labels on the axes; dividing 40 by 1,000.",
+    "scheme": [
+      {
+        "step": "Statement",
+        "marks": 1
+      },
+      {
+        "step": "Two labelled graphs",
+        "marks": 1
+      },
+      {
+        "step": "Equation with symbols",
+        "marks": 1
+      },
+      {
+        "step": "Z = 0.15",
+        "marks": 1
+      },
+      {
+        "step": "Normal range stated",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q44",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Loss of biodiversity",
+    "stem": "(a) What is the IUCN Red List? State four facts it gives about extinct or threatened species. [2]<br>(b) How is the sixth extinction different from the previous five? [1]<br>(c) State the effects of the loss of biodiversity in a region. [2]",
+    "hint": "(a) 784; 15,500; percentages. (b) Rate. (c) Three effects.",
+    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)** The **IUCN Red List** is a <mark>register of species and their risk of extinction</mark>, kept by the International Union for Conservation of Nature. Its figures (2004):\n- <u>784 species</u> extinct in the last 500 years (338 vertebrates, 359 invertebrates, 87 plants);\n- more than <u>15,500 species</u> threatened;\n- <u>12% of birds and 23% of mammals</u> threatened;\n- <u>32% of amphibians and 31% of gymnosperms</u> threatened.\n\n**(b)** In its **rate**: species are now being lost <mark>100 to 1,000 times faster than in pre-human times</mark>, and <u>human activities</u> are responsible. The earlier five happened before humans appeared.\n\n**(c)** Loss of biodiversity may lead to\n1. a <mark>decline in plant production</mark>;\n2. <mark>lowered resistance to disturbances</mark> such as drought;\n3. <u>increased variability</u> in ecosystem processes such as productivity, water use, and pest and disease cycles.\n\n:::tip Your answer must contain\n- what the Red List is\n- <u>100 to 1,000 times</u>\n- three effects\n:::\n\n**Marks are lost for:** giving causes of loss in place of effects.",
+    "scheme": [
+      {
+        "step": "Red List explained",
+        "marks": 1
+      },
+      {
+        "step": "Four facts",
+        "marks": 1
+      },
+      {
+        "step": "Rate, human cause",
+        "marks": 1
+      },
+      {
+        "step": "Decline in production; lowered resistance",
+        "marks": 1
+      },
+      {
+        "step": "Increased variability with an example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q45",
+    "chapter": "ch-13",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "In situ conservation",
+    "stem": "(a) Draw a labelled diagram of a biosphere reserve and state what is allowed in each zone. [3]<br>(b) How does a sacred grove differ from a national park? What do both have in common? [2]",
+    "hint": "(a) Three rings. (b) Law and belief.",
+    "model_answer": "*How much to write: a diagram + 8 lines · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 166\" role=\"img\" aria-label=\"A biosphere reserve as three rings: core in the middle, buffer around it, transition zone outside\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,84Q20,22 100,16Q196,10 206,78Q210,150 120,156Q24,158 20,84Z\" fill=\"currentColor\" fill-opacity=\"0.12\"/><path d=\"M50,84Q50,44 104,40Q172,38 176,82Q176,130 116,132Q52,132 50,84Z\" fill=\"#2E8B3A\" fill-opacity=\"0.18\"/><path d=\"M84,86Q84,64 110,62Q142,62 142,86Q142,110 112,110Q84,110 84,86Z\" fill=\"#2E8B3A\" fill-opacity=\"0.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"222\" y=\"36\" font-weight=\"bold\">Transition zone</text><text x=\"222\" y=\"49\">people farm and live here</text></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"222\" y=\"84\" font-weight=\"bold\">Core zone</text><text x=\"222\" y=\"97\">no human activity</text></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"222\" y=\"132\" font-weight=\"bold\">Buffer zone</text><text x=\"222\" y=\"145\">research, regulated use</text></g><path d=\"M192,36H218\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"/><path d=\"M130,80H218\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"/><path d=\"M156,120L218,130\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"/>\n</svg>\n<figcaption>Zones of a biosphere reserve.</figcaption>\n</figure>\n\n- **Core zone:** legally protected; <mark>no human activity</mark>.\n- **Buffer zone:** surrounds the core; <u>research, education and regulated use</u>.\n- **Transition zone:** outermost; <u>settlements, crops and forestry</u> in cooperation with the managers.\n\n**(b)** **Difference:** a national park is protected by <mark>law</mark>; a sacred grove by <mark>religious and cultural belief</mark>, usually by the village around it. Parks are large; groves are often a few hectares.\n\n**Common:** both are <u>in situ conservation</u>: the whole ecosystem is protected, and both shelter rare species.\n\n:::tip Your answer must contain\n- three zones <u>labelled in order</u>\n- law against <u>belief</u>\n- <u>in situ</u>\n:::\n\n**Marks are lost for:** placing the buffer zone outside; no labels.",
+    "scheme": [
+      {
+        "step": "Labelled diagram",
+        "marks": 1
+      },
+      {
+        "step": "Core zone",
+        "marks": 1
+      },
+      {
+        "step": "Buffer and transition zones",
+        "marks": 1
+      },
+      {
+        "step": "Difference",
+        "marks": 1
+      },
+      {
+        "step": "Both in situ",
         "marks": 1
       }
     ]

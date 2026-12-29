@@ -312,55 +312,21 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Phone:** `ng-fill` cells must be wholly `[[…]]`; no-break spaces inside ratios; no `$…$` in box titles; step marks on a Conclusion line; variables of fresh numbers start at 2 where a 1 would print. Never name the unit colour.
 - **Method:** save the old files to `/tmp` first and rebuild with a template (`{{B:id}}` keeps old blocks); compare worked examples and question stems with the book and the bank; write short from the start, since trimming 700 words takes longer than any figure.
 
+### Class 12 Biology ch-06 to ch-13, detailed pass (condensed 29 Dec 2026)
+- **Open with one object or choice, close by reading it again:** the student's own arm, two plates with missing colonies, five gold genes, six unnamed charts, a sealed jar, three valleys and money for one. A *choice* works best of all: the student commits on page one and has a reason to change their mind.
+- **One test turns a list into a story:** what does it take and leave behind (microbes); take the partner away and count (interactions); of what? (per cents of light); could we find it anywhere else? (biodiversity: it explains Z on continents, hotspots, extinction and seed banks at once).
+- **One colour, one meaning, old figures included:** gold = intruder, gene, energy passed on, a kind found nowhere else. Recolour old drawings that break it.
+- **Tie each tool to its sign** (a band, a thread, a missing colony) and each idea to a number that agrees with the book's other numbers; look for two numbers that turn out equal or two that disagree.
+- **Two pictures with one difference** teach a trap faster than a tip (Lamarck and Darwin, epiphyte and parasite, one forest whole and in pieces). Two printed sentences the student doubts make good Sheets problems (*20 to 50 million* = Erwin's beetles; *100 to 1,000 times* = which normal rate?).
+- **Compare with the current reprint and the syllabus list:** the reprint holds things the syllabus does not name (tissue culture), and the syllabus names things the book does not explain (Red Data Book, Ramsar sites). Exam answer first, correction in a side note.
+- **Look for near-copies before adding questions**, rewrite the older one and keep its id; check that `likely.json` practice ids exist.
+- **Figures:** one script with small actors (bird, fish, frog, tree, bee as functions) draws 20 in one go; a contact sheet first, then photograph every `ng-figure` with its pins by the SVG's `aria-label`. Pins go to the corner of a box, beside a label or outside a bar, never on the gold spot they name. `font-family="sans-serif"` on every svg. Assert in the script what the picture claims (kinds counted in each square).
+- **Length:** 28 to 36 sections fit when a section is about 90 words, tables are `ng-fill` and one-fact stories are side notes.
+- **Method that fits one hour:** figures script → notes template with `{{B:old-id}}` → questions through helpers that assert the marks → build, content-check, pins.
+
+### Carry into Class 11
+- School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
+- Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
+
 ## Run notes (newest first)
-_Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
-
-**Class 12 Biology ch-12 Ecosystem (29 Dec 2026)**
-- A closed system is the best opening for a chapter on flows: seal it and ask what still crosses the wall. Two answers (matter no, energy yes) carry every section.
-- Choose one set of numbers that agrees with every per cent the book prints (10,000 of light, 4,500 PAR, 180 GPP, 100 NPP, 10, 1); then the sections check one another. PAR's 50% and the plants' 2–10% are one trap: say "of what?" each time.
-- One budget bar (not eaten, droppings, heat, body) explains the 10 per cent law, the detritus chain and the first law together.
-- An inverted pyramid clicks as stock against sales; the rule behind it (T₂ > 10 T₁) is one line of algebra for Sheets.
-- Pins on stacked bars go left and right by turns, outside the bars.
-
-**Class 12 Biology ch-11 Organisms and Populations (29 Dec 2026)**
-- A table of signs (+, −, 0) becomes one experiment: take the partner away and count the other. Paine, Connell and the cactus moth are all that same test, so the chapter's famous studies stop being separate facts.
-- Join the sums to the stories: r of Darwin's elephants (0.0216) is almost India's r in 1981 (0.0205). Look for two numbers in a chapter that turn out equal.
-- Epiphyte and parasite side by side (roots on the bark, sucker in the pipes) settles the commonest wrong answer in one look.
-- Actors as small functions (bird, bee, fish, wasp) let one script draw 25 figures; old drawings need `font-family="sans-serif"` on the svg or they print in the reader's serif.
-- When a plot the book asks for exists (census), make it, then ask what it seems to show and what it really shows (more people added at a lower r).
-
-**Class 12 Biology ch-08 Microbes in Human Welfare (29 Dec 2026)**
-- A chapter that is a list of names (microbe → product) becomes a story when every entry answers the same question: what does it take, and what does it leave behind? The odd one out (sewage, where the eating is the service) is what students remember.
-- Redraw an old figure when its labels cross its lines; moving the pins only hides the problem.
-- Look for near-copies before adding questions: q05 and q16 asked the same thing. Rewrite the older one, keep its id.
-- BOD clicks as a measurement (a sealed bottle, five days, the oxygen that went missing) before the definition.
-- Photograph an `ng-figure` by its SVG's `aria-label`; the block's id is not on the page.
-
-**Class 12 Biology ch-07 Human Health and Disease (29 Dec 2026)**
-- A chapter of many small topics (diseases, immunity, AIDS, cancer, drugs) holds together when each one leaves a *line on a chart*: six unnamed charts on page one, named one by one, solved on the last page.
-- Give one colour one meaning for the whole chapter (gold = the intruder: parasite, antigen, tumour cell, drug). Check old figures against it: the antibody's bonds were gold and had to change.
-- If a drawing's own labels are numbered, give it the same number of pins in the same order, or pin 6 lands on label 7.
-- 36 sections fit under 3 600 words only when tables are `ng-fill` and one-fact stories are side notes; draft at 100 words a section, not 110.
-- `likely.json` practice ids can point at questions that do not exist; check them against the bank whenever questions are added.
-
-**Class 12 Biology ch-10 Biotechnology and its Applications (29 Dec 2026)**
-- A chapter of applications is one form filled five times: gene, cell, job. Draw all five on page one with blanks, fill them on the last page, and look for the odd one out (tobacco's gene makes no protein; the girl's gene is not foreign).
-- Put the same molecule in three places (bacterium, caterpillar, person) in one drawing: it answers three exam questions at once.
-- The reprint may hold more than the syllabus names (tissue culture is back in 10.1 and Exercises 1–3, and the 2025 paper asked it). Teach it short, say honestly where it stands, and correct old "not in boards" labels.
-- Sheets problems that explain a line of the book work best: "getting insulin into its mature form was the challenge" becomes 5 × 3 × 1 ways to pair six sulphurs.
-- Khan Academy India video ids turn up with an extended web search for the exact NCERT title; oEmbed each one.
-
-**Class 12 Biology ch-09 Biotechnology: Principles (29 Dec 2026)**
-- A chapter of tools clicks when each tool is tied to its *sign*: a band, a thread, a colour, a colony that is missing. One fill on the last page lists step → sign.
-- Set the hardest exam idea (insertional inactivation) as the opening puzzle: two plates, the same picture solved at the end.
-- Follow one gene of fixed length (600 bp in pBR322's 4361) so that digests, gels and copies can all be worked out.
-- Plot map sites at their published positions; the crowded ones get leader lines. A pin fits well inside a plasmid ring.
-- Book exercises with no answer on our page: enzyme or DNA bigger, eukaryotic restriction enzymes, molar concentration (a Sheets problem: state the cell volume), crossing over as natural recombination, reporter enzymes.
-
-**Class 12 Biology ch-06 Evolution (29 Dec 2026)**
-- The student's own body is the best specimen: the same arm opens the chapter (bones shared with a dolphin) and closes it (72 cm = 4.5 billion years). Look for such an object before drawing anything.
-- Compare our old numbers with the *current* reprint: the book now prints 13.8 billion years, and a side note of ours was "correcting" a line that no longer exists.
-- Two pictures with one difference teach a trap faster than a tip: Lamarck's row and Darwin's row of giraffes, one line of descendants against three.
-- Keep the first two numericals and drawings in file order the board favourites: use `ng-fill` for the early checks and put a new numerical after the old favourite.
-- Hardy–Weinberg: count twenty alleles in ten people, then the square, then the formula. Say when √ of the recessive share is not allowed.
-- Generate all figures in one script and look at them on one contact sheet, then photograph them again with pins: 6 of 20 needed a pin moved.
+_Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
