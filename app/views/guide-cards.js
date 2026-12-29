@@ -2,6 +2,7 @@
 //   talk      a board: a touch says the word; always the same place, so the hand learns the way
 //   say       see a card, hear it, a quiet turn, hear it again · find: hear a word, touch its card (nothing is ever wrong)
 //   do        listen and do: one thing, two, from memory, a change on the way, and "you are the boss"
+//   day       the day in order: what is now, big, and what comes after it; touched when it is done
 //   then      first this, then that; and a card for when it changes
 //   songs     a music box that stops before the last word and waits · stories  a few pages, read aloud · calm  slow breaths
 //   mine      for the grown-up: own photos, own voice, own cards, how many show
@@ -14,7 +15,7 @@ import { sunset } from '../toys.js';
 
 const T = (hi, en) => ({ hi, en });
 const FIRST = T('पहले', 'First'), THEN = T('फिर', 'then'), WHERE = T('कहाँ है?', 'Where is it?'), CHANGE = T('बदल गया! अब', 'It changed! Now');
-export const PAGES = [['talk', 'Talk', 'want'], ['say', 'See and say', 'ball'], ['do', 'Listen and do', 'jump'], ['then', 'First, then', 'shoes'], ['songs', 'Songs', 'song'], ['stories', 'Stories', 'book'], ['calm', 'Calm', 'breathe']];
+export const PAGES = [['talk', 'Talk', 'want'], ['day', 'My day', 'home'], ['say', 'See and say', 'ball'], ['do', 'Listen and do', 'jump'], ['then', 'First, then', 'shoes'], ['songs', 'Songs', 'song'], ['stories', 'Stories', 'book'], ['calm', 'Calm', 'breathe']];
 const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const mix = (a) => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
 const words = (c) => { const l = lang(); return `<b lang="${l}">${esc(c[l])}</b><small lang="${l === 'hi' ? 'en' : 'hi'}">${esc(c[l === 'hi' ? 'en' : 'hi'])}</small>`; };
@@ -23,7 +24,7 @@ const tile = (c, attrs = '', cls = '') => `<button type="button" class="pk__card
 /** The front page's door to the cards: Talk wide, the others below. '' when there are none yet. */
 export function cardDoors(deck) {
   if (!deck) return '';
-  const one = ([id, name, pic], i) => { const c = deck.card(pic); return `<a class="pk-door ${i ? '' : 'pk-door--wide'}" href="#/guide/cards-${id}">${c ? `<img alt="" src="${picture(c)}">` : ''}<b>${name}</b>${i ? '' : '<small>Touch a picture, and it says the word</small>'}</a>`; };
+  const one = ([id, name, pic], i) => { const c = deck.card(pic); return `<a class="pk-door ${i > 1 ? '' : i ? 'pk-door--wide pk-door--day' : 'pk-door--wide'}" href="#/guide/cards-${id}">${c ? `<img alt="" src="${picture(c)}">` : ''}<b>${name}</b>${['<small>Touch a picture, and it says the word</small>', '<small>What comes now, and what comes next</small>'][i] || ''}</a>`; };
   return `<div class="pk-doors">${PAGES.map(one).join('')}</div><a class="pk-mine" href="#/guide/cards-mine">Use your own photos and voices</a>`;
 }
 
@@ -201,6 +202,44 @@ export async function guideCards(sub) {
         show(); if (st.a && st.b) tell();
       };
 
+      // The day in up to eight cards. The order and what is done stay on this phone; a new day starts at the top.
+      const myDay = () => {
+        const NOW = T('अभी', 'Now'), NEXT = T('फिर', 'Then'), find = (id) => deck.card(id) || made.find((c) => c.id === id), kept = store.get('guide.myday', null), today = new Date(Date.now() - 4 * 3600e3).toDateString();
+        let list = (kept?.list || ['brush', 'food', 'play', 'bath', 'bed']).filter(find), n = kept?.on === today ? Math.min(kept.n, list.length) : 0, was = null;
+        const save = () => store.set('guide.myday', { list, n, on: today });
+        const tell = () => { const a = find(list[n]), b = find(list[n + 1]); if (a) sayAll([NOW[lang()], a, ...(b ? [`, ${NEXT[lang()]}`, b] : [])]); };
+        const show = () => {
+          box.onclick = null;
+          if (!list.length) return edit();
+          if (n >= list.length) return theEnd('आज का दिन पूरा।', 'The day is done', () => { n = 0; save(); show(); });
+          const now = find(list[n]), rest = list.map(find);
+          page_(`<p class="pk__now" lang="${lang()}">${NOW[lang()]}</p>${tile(now, 'data-now', 'pk__big')}
+            ${was ? `<p class="pk__was"><img alt="" src="${picture(was)}"><img alt="" src="${picture(deck.card('changed'))}"><span lang="${lang()}">${esc(CHANGE[lang()].replace(/!.*/, '!'))}</span></p>` : ''}
+            <button type="button" class="pk__go" data-done>${icon('check', { size: 24 })} ${lang() === 'hi' ? 'हो गया' : 'Done'}</button>
+            <ol class="pk__line2" style="--n:${rest.length > 5 ? 4 : rest.length}">${rest.map((c, i) => `<li class="${i < n ? 'is-past' : i === n ? 'is-now' : ''}"><img alt="${esc(c[lang()])}${i < n ? ', done' : ''}" src="${picture(c)}">${i < n ? icon('check', { size: 18 }) : ''}</li>`).join('')}</ol>
+            <div class="pk__row"><button type="button" class="pk__soft" data-change>It changed</button><button type="button" class="pk__soft" data-edit>Set the day</button></div>`, 'is-mid');
+          box.querySelector('[data-now]').onclick = tell;
+          box.querySelector('[data-done]').onclick = () => { n++; was = null; save(); haptic('success'); show(); if (n < list.length) sayAll([lang() === 'hi' ? 'हो गया!' : 'Finished!', ' ', NOW[lang()], find(list[n])]); };
+          box.querySelector('[data-edit]').onclick = edit;
+          box.querySelector('[data-change]').onclick = () => pickOne((c) => { was = now.id === c.id ? null : now; list[n] = c.id; save(); show(); sayAll([CHANGE[lang()], c]); });
+          again = show;
+        };
+        const cardsToPick = () => sets.filter((s) => !['main', 'feel', 'body', 'do'].includes(s.id)).map((s) => `<h2 lang="${lang()}">${esc(s[lang()])}</h2><div class="pk__pick">${shown(s).map((c) => tile(c)).join('')}</div>`).join('') + `<h2 lang="${lang()}">${esc(sets[0][lang()])}</h2><div class="pk__pick">${shown(sets[0]).filter((c) => ['food', 'toilet', 'play', 'water'].includes(c.id)).map((c) => tile(c)).join('')}</div>`;
+        const pickOne = (go) => { box.onclick = null; page_(`<div class="pk__all">${cardsToPick()}</div>`); for (const b of box.querySelectorAll('[data-id]')) b.onclick = () => go(find(b.dataset.id)); again = () => pickOne(go); };
+        const edit = () => {
+          page_(`<div class="pk__set2"><p class="pk__tell">For the grown-up: touch the cards in the order of the day, up to eight. Touch one in the row to take it out.</p><ol class="pk__line2" data-line></ol><button type="button" class="pk__go" data-ok>${icon('check', { size: 24 })} Show the day</button></div><div class="pk__all">${cardsToPick()}</div>`);
+          const line = () => { const ol = box.querySelector('[data-line]'); ol.style.setProperty('--n', list.length > 5 ? 4 : list.length || 1); ol.innerHTML = list.map((id, i) => `<li><button type="button" data-out="${i}" aria-label="Take out ${esc(find(id).en)}"><img alt="" src="${picture(find(id))}"></button></li>`).join(''); box.querySelector('[data-ok]').disabled = !list.length; };
+          box.onclick = ({ target }) => {
+            const add = target.closest('[data-id]'), out = target.closest('[data-out]');
+            if (add) { if (list.length >= 8) { toast('Eight is enough for one day'); return; } list.push(add.dataset.id); } else if (out) list.splice(+out.dataset.out, 1); else return;
+            n = 0; was = null; save(); haptic('light'); line();
+          };
+          box.querySelector('[data-ok]').onclick = () => { box.onclick = null; show(); };
+          line(); again = edit;
+        };
+        show();
+      };
+
       const songs = () => {
         const list = deck.songs.map((s) => ({ ...s, colour: '#8A6BD1', card: deck.card(s.pic) }));
         const choose = () => { chooser(list, play); again = choose; };
@@ -263,7 +302,7 @@ export async function guideCards(sub) {
       };
 
       const stops = [];
-      ({ talk, say, do: doIt, then, songs, stories, calm })[page]();
+      ({ talk, day: myDay, say, do: doIt, then, songs, stories, calm })[page]();
       const off = () => { if (el.isConnected && location.hash === here) return; alive = false; step++; live?.stop?.(); stops.forEach((f) => f()); hush(); window.removeEventListener('hashchange', off); }, here = location.hash;
       window.addEventListener('hashchange', off);
     },

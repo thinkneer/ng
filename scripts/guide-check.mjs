@@ -30,7 +30,7 @@ for (const [s, at] of [['deck-songs', 3], ['deck-stories', 3]]) for (const l of 
   (head || s === 'deck-songs' ? c[at] : c[0]).split('+').forEach((id) => pic(s, id));
   if (!head && s === 'deck-songs') { if (c[0].split('*').length !== 2 || c[1].split('*').length !== 2 || c[2].split('*').length !== 2) fail(`deck-songs: one * in the notes and in both lines: "${l.slice(0, 50)}"`); for (const n of c[0].replace('*', '').split(/\s+/)) if (!/^[A-G]#?\d(:\d*\.?\d+)?$/.test(n)) fail(`deck-songs: note "${n}"`); }
 }
-const openTo = new Set(['talk', 'then', 'calm', 'say', 'do', 'songs', 'stories', ...['one', 'two', 'memory', 'change', 'boss'].map((x) => `do-${x}`), ...lines('deck-cards').filter((l) => l.startsWith('## ')).map((l) => l.slice(3).split('|')[0].trim()).flatMap((x) => [`say-${x}`, `talk-${x}`]), ...lines('deck-songs').filter((l) => l.startsWith('## ')).map((l) => `songs-${l.slice(3).split('|')[0].trim()}`), ...lines('deck-stories').filter((l) => l.startsWith('## ')).map((l) => `stories-${l.slice(3).split('|')[0].trim()}`)]);
+const openTo = new Set(['talk', 'day', 'then', 'calm', 'say', 'do', 'songs', 'stories', ...['one', 'two', 'memory', 'change', 'boss'].map((x) => `do-${x}`), ...lines('deck-cards').filter((l) => l.startsWith('## ')).map((l) => l.slice(3).split('|')[0].trim()).flatMap((x) => [`say-${x}`, `talk-${x}`]), ...lines('deck-songs').filter((l) => l.startsWith('## ')).map((l) => `songs-${l.slice(3).split('|')[0].trim()}`), ...lines('deck-stories').filter((l) => l.startsWith('## ')).map((l) => `stories-${l.slice(3).split('|')[0].trim()}`)]);
 const today = new Date(Date.now() + 4 * 36e5).toISOString().slice(0, 10), plans = rows.filter((r) => /^plan:/.test(r.about || '')).map((r) => ({ date: r.about.slice(5), text: r.body })).sort((a, b) => a.date.localeCompare(b.date));
 for (let i = 0; i < 7; i++) { const d = new Date(`${today}T12:00Z`); d.setUTCDate(d.getUTCDate() + i); const k = d.toISOString().slice(0, 10); if (!plans.some((p) => p.date === k)) (i < 3 ? fail : warn)(`no plan for ${k}`); }
 for (const p of plans.filter((x) => x.date >= today)) {
@@ -45,7 +45,7 @@ for (const p of plans.filter((x) => x.date >= today)) {
     if (!page(slug('how', n))) warn(`${at}, ${n}: no drawing or video`);
     const o = a.match(/^open:\s*(.+)$/m)?.[1].trim(); if (o && !openTo.has(o)) fail(`${at}, ${n}: open: ${o} does not exist`);
   }
-  for (const g of body('day').match(/^## .+$/gm) || []) if (!p.text.includes(`\n${g}`) && g !== '## Progress') warn(`${at}: nothing under ${g}`);
+  for (const g of body('day').match(/^## .+$/gm) || []) if (!p.text.includes(`\n${g}`) && !body('today').includes(g) && g !== '## Progress') warn(`${at}: nothing under ${g}`);
 }
 
 // ---- every page in the app, on a phone
@@ -70,13 +70,17 @@ for (const [w, h, scheme] of [[360, 640, 'light'], [390, 844, 'dark'], [844, 390
     if (shots) await p.screenshot({ path: `${shots}/${w}-${at.replace(/\W+/g, '-')}.png` });
   };
   await go('', '.gd__hero'); await look();
-  for (const r of w === 390 ? rows.filter((x) => x.kind === 'page' && !/^(how|logo|deck)-|^(today|day|week|start|rules|tile|home)$/.test(x.slug)) : []) { await go(r.slug, '[data-body] .prose'); await look(); }
+  for (const r of w === 390 ? rows.filter((x) => x.kind === 'page' && !/^(how|logo|deck)-|^(today|day|week|start|rules|tile|home|summary)$/.test(x.slug)) : []) { await go(r.slug, '[data-body] .prose'); await look(); }
   for (const x of w === 844 ? [] : plans.filter((q) => q.date >= today).slice(0, 7)) { await go(`day-${x.date}`, '[data-act] .prose'); await look(); }
+  if (w !== 844) { // the sheets of taps, the day's notes and the page to print
+    for (let i = 0; i < (body('start').match(/^## /gm) || []).length; i++) { await go(`sheet-${i}`, '[data-row]'); await look(); }
+    await go('log-0', '[data-group="0"][open]'); await look(); if (page('summary')) { await go('summary', '.gd__paper'); await look(); }
+  }
   if (cards.size) {
     for (const s of [...openTo].filter((x) => /^talk-/.test(x) && x !== 'talk-extra' && x !== 'talk-do')) { await go(`cards-${s}`, '.pk__board'); await look(); }
     for (const s of ['say', 'songs', 'stories', 'do']) { await go(`cards-${s}`, '.pk__set'); await look(); }
     for (const s of [...openTo].filter((x) => /^stories-/.test(x))) { await go(`cards-${s}`, '.pk__page'); for (let i = 1; await p.locator('.pk__page').count(); i++) { at = `cards-${s} page ${i}`; await look(); await p.click('[data-next]'); } if (!await p.locator('.pk__end').count()) fail(`${at}: no end`); }
-    for (const s of ['do-two', 'do-boss', 'do-change', 'say-play', 'then', 'calm']) { await go(`cards-${s}`, '.pk__main > *'); if (s === 'do-change') await p.waitForTimeout(3500); await look(); }
+    for (const s of ['do-two', 'do-boss', 'do-change', 'say-play', 'then', 'day', 'calm']) { await go(`cards-${s}`, '.pk__main > *'); if (s === 'do-change') await p.waitForTimeout(3500); await look(); }
     await p.click('.pk__lang'); await look();
     if (w === 390) { await go('cards-mine', '.pk-mine-page'); await look(); }
   }
