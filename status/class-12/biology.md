@@ -92,6 +92,8 @@ Paper: **Thu 25 Mar 2027** (date sheet of 6 Nov 2026). Biology-only days 10–24
 - Practical chapters renamed from `prac-…` to `ch-14`–`ch-19` (15 Nov evening): a named chapter id makes build-index number chapters per unit, which turned Ch 7 into "Ch 1" on cards. Keep every Biology chapter id in the `ch-NN` form.
 - **Latest-rules pass, Ch 1 + Ch 2 (23 Dec 2026).** "You need from earlier" boxes, a quick check in every section, 6 checked Khan Academy videos (Ch 1: pollen formation, embryo sac; Ch 2: spermatogenesis, luteal phase, cleavage and implantation, labour), 5 side notes (pollen allergy, undescended testis, luteal phase length, hCG strip, borrowed antibodies) and 31 dictionary links each. Next in this pass: Ch 3 + Ch 4.
 
+- **Detailed pass, Ch 2 (29 Dec 2026).** 26 short sections on one question (*who is waiting, and what signal ends the wait?*); every old block kept by id; new figures: three generations, testis opened, hormone chain, 1000 follicles, two trees, two endings of the corpus luteum, girl or boy, twins, cleavage, blastocyst, villus, oxytocin loop, egg diary; sperm and mammary gland redrawn. 44 questions, Sheets page, recipe with 23 sections. Next: Ch 3.
+
 ## What's next
 1. **Practicals**: done for the 2026–27 list (5 experiments, 11 spots, project/record/exam day). Teachers decide locally which experiment is major and the project topic list; add any school-specific experiment as a new `prac-` chapter.
 2. **More practice**: MCQ/A–R depth done (≥ 7 per chapter). Case questions now 16 (units VI–IX have 3 each, Unit X 4). Next: one more case in each of Units VI–VII, so papers can vary their case section.

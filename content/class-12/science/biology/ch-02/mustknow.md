@@ -35,6 +35,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Primary follicle:** primary oocyte with one layer of granulosa cells.
 - **Tertiary follicle:** has a fluid-filled antrum; meiosis I completes here.
 - **Zona pellucida:** membrane formed by the secondary oocyte in the Graafian follicle.
+- **First polar body:** tiny cell from the unequal meiosis I, before ovulation.
 - **Ovulation in humans:** rupture of Graafian follicle releasing the secondary oocyte.
 - **Menarche in girls:** first menstruation at puberty.
 - **Menopause in women:** end of menstrual cycles, around 50 years.
@@ -44,6 +45,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Morula stage:** embryo with 8–16 blastomeres.
 - **Blastocyst structure:** outer trophoblast plus inner cell mass.
 - **Implantation of blastocyst:** blastocyst embedded in the endometrium.
+- **hCG and corpus luteum:** hCG from the embryo keeps the corpus luteum alive.
 - **Placenta structure:** chorionic villi interlocked with uterine tissue; foetus–mother exchange unit.
 - **Pregnancy-only hormones:** hCG, hPL and relaxin.
 - **Relaxin source:** ovary, late in pregnancy.
@@ -58,6 +60,10 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 
 :::formula Products of one primary oocyte
 1 primary oocyte (2n) → secondary oocyte (n) + 1st polar body → ovum (n) + 2nd polar body: 1 ovum only.
+:::
+
+:::formula Day of ovulation
+Day ≈ length of the cycle − 14. For 32 days: day 18. The luteal phase stays near 14 days.
 :::
 
 :::formula Normal fertility numbers
@@ -99,6 +105,8 @@ Ampulla; zona pellucida blocks other sperms; acrosome enzymes; meiosis II comple
 - Hormone injected to induce delivery: oxytocin.
 - Hormones inducing parturition (NCERT): cortisol, estrogens and oxytocin.
 - Ova released per month: one; fraternal twins need two.
+- Identical twins: one ovum; the zygote splits.
+- Dog with six puppies: at least six ova released.
 - Hymen as indicator of virginity: not reliable.
 - Germ layers from inner cell mass: ectoderm, endoderm, then mesoderm.
 - Pregnancy test hormone: hCG.
@@ -123,6 +131,10 @@ Mainly progesterone, which maintains the endometrium; not mainly estrogen.
 
 :::tip Who becomes the embryo
 The inner cell mass becomes the embryo; the trophoblast forms placental villi.
+:::
+
+:::tip Bloods in the placenta
+Maternal and foetal blood do not mix; substances cross the wall of the villi.
 :::
 
 :::tip Relaxin source
