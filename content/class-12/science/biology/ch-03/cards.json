@@ -1,5 +1,21 @@
 [
   {
+    "id": "ch03-gates",
+    "kind": "figure",
+    "title": "Where each method acts",
+    "stars": 3,
+    "svg": "ref: notes#ch03-gates",
+    "back": "Ovary, tube, uterus, cervix, vas deferens: name the gate, then the method."
+  },
+  {
+    "id": "ch03-art-map",
+    "kind": "figure",
+    "title": "Where each ART delivers",
+    "stars": 3,
+    "svg": "ref: notes#ch03-art-map",
+    "back": "Tube: ZIFT, GIFT. Uterus: IUT, IUI. Vagina: AI."
+  },
+  {
     "id": "ch03-fertile-window",
     "kind": "figure",
     "title": "Periodic abstinence",
@@ -9,19 +25,19 @@
   },
   {
     "id": "ch03-iud-types",
-    "kind": "compare",
+    "kind": "figure",
     "title": "Kinds of IUD",
-    "tex": "\\begin{gathered}\\text{Lippes loop}\\\\\\text{CuT, Cu7, Multiload 375}\\\\\\text{Progestasert, LNG-20}\\end{gathered}",
-    "back": "Non-medicated | copper-releasing (Cu ions cut sperm motility) | hormone-releasing (hostile uterus and cervix).",
-    "stars": 3
+    "back": "Lippes loop: non-medicated. CuT, Cu7, Multiload 375: copper. LNG-20, Progestasert: hormone.",
+    "stars": 3,
+    "svg": "ref: notes#ch03-iud-shapes"
   },
   {
     "id": "ch03-pills",
-    "kind": "process",
-    "title": "Oral pills",
-    "tex": "21\\text{ days on}\\to7\\text{ days off}\\to\\text{repeat}",
-    "back": "Progestogen ± estrogen; stop ovulation and implantation. Saheli: weekly, non-steroidal (CDRI).",
-    "stars": 2
+    "kind": "figure",
+    "title": "Pills and the LH surge",
+    "back": "21 days on, 7 off: no LH surge, no ovum. Saheli: non-steroidal, weekly.",
+    "stars": 2,
+    "svg": "ref: notes#ch03-pill-month"
   },
   {
     "id": "ch03-emergency",
@@ -44,14 +60,11 @@
   },
   {
     "id": "ch03-mtp-rule",
-    "kind": "formula",
+    "kind": "figure",
     "title": "MTP rule (NCERT)",
-    "tex": "\\begin{gathered}\\le12\\text{ wk}: 1\\text{ RMP}\\\\12\\text{–}24\\text{ wk}: 2\\text{ RMPs}\\end{gathered}",
-    "legend": [
-      "RMP = registered medical practitioner"
-    ],
-    "back": "Legalised in India in 1971; safest in the first trimester. Dangers: quacks, female foeticide.",
-    "stars": 2
+    "back": "Up to 12 weeks: one RMP. 12 to 24: two. Legal in India since 1971.",
+    "stars": 2,
+    "svg": "ref: notes#ch03-mtp-weeks"
   },
   {
     "id": "ch03-not-curable",
@@ -63,11 +76,11 @@
   },
   {
     "id": "ch03-ivf-et",
-    "kind": "process",
+    "kind": "figure",
     "title": "IVF–ET",
-    "tex": "\\begin{gathered}\\text{ovum}+\\text{sperm (lab)}\\\\\\to\\text{zygote}\\\\\\le8\\text{ cells}\\to\\text{ZIFT}\\\\>8\\text{ cells}\\to\\text{IUT}\\end{gathered}",
-    "back": "The test-tube baby programme: fertilisation in vitro, then embryo transfer.",
-    "stars": 3
+    "back": "Up to 8 blastomeres: tube (ZIFT). More than 8: uterus (IUT).",
+    "stars": 3,
+    "svg": "ref: notes#ch03-ivf-et"
   },
   {
     "id": "ch03-zift-vs-gift",
@@ -79,11 +92,34 @@
   },
   {
     "id": "ch03-icsi-ai",
-    "kind": "compare",
-    "title": "ICSI vs AI / IUI",
-    "tex": "\\begin{gathered}\\text{ICSI: sperm}\\to \\text{ovum (lab)}\\\\\\text{IUI: semen}\\to \\text{uterus}\\end{gathered}",
-    "back": "ICSI for very low sperm count or motility; AI/IUI when the man cannot inseminate or has a low sperm count.",
+    "kind": "figure",
+    "title": "ICSI",
+    "back": "One sperm injected into the ovum in the lab. AI and IUI only place semen in the tract.",
+    "stars": 2,
+    "svg": "ref: notes#ch03-icsi"
+  },
+  {
+    "id": "ch03-sterilisation",
+    "kind": "figure",
+    "title": "Vasectomy and tubectomy",
+    "svg": "ref: notes#ch03-sterilisation",
+    "back": "Vas deferens or fallopian tube cut and tied. Gametes blocked; hormones unchanged; poorly reversible.",
     "stars": 2
   },
-  {"id": "ch03-sterilisation", "kind": "figure", "title": "Vasectomy and tubectomy", "svg": "ref: notes#ch03-sterilisation", "back": "Vas deferens or fallopian tube cut and tied. Gametes blocked; hormones unchanged; poorly reversible.", "stars": 2}
+  {
+    "id": "ch03-amniocentesis",
+    "kind": "figure",
+    "title": "Amniocentesis",
+    "stars": 3,
+    "svg": "ref: notes#ch03-amniocentesis",
+    "back": "Foetal cells show genetic disorders. Banned for finding the sex, to check female foeticide."
+  },
+  {
+    "id": "ch03-scarred-tube",
+    "kind": "figure",
+    "title": "What an STI does to the tube",
+    "stars": 3,
+    "svg": "ref: notes#ch03-scarred-tube",
+    "back": "Untreated STI → PID → scars. Narrow tube: ectopic pregnancy. Closed tube: infertility."
+  }
 ]

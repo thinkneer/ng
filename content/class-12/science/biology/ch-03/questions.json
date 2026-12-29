@@ -125,11 +125,11 @@
     "label": "PYQ-style",
     "topic": "Amniocentesis and MTP",
     "stem": "What is amniocentesis? Why is there a statutory ban on its use for sex determination?",
-    "hint": "Fluid around the foetus; female foeticide.",
-    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Amniocentesis** is a <mark>foetal sex-determination test based on the chromosomal pattern in the amniotic fluid</mark> surrounding the developing embryo; it can also detect genetic disorders.\n\n**Statutory ban:** the test was <u>misused to find the sex of the foetus</u>, followed by MTP if the foetus was female. To check this <mark>female foeticide</mark>, its use for sex determination is legally banned.\n\n:::tip Your answer must contain\n- <u>amniotic fluid</u> + <u>chromosomal pattern</u>\n- misuse → <mark>female foeticide</mark>\n:::\n\n**Marks are lost for:** calling it a blood test; giving no reason for the ban.",
+    "hint": "What floats in the fluid round the foetus, and what else do its cells show?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Amniocentesis:** some <u>amniotic fluid</u> of the developing foetus is drawn out, and the <mark>foetal cells and dissolved substances</mark> in it are analysed. It tests for <u>genetic disorders</u> such as Down syndrome, haemophilia and sickle-cell anaemia.\n\n**Statutory ban:** the same cells show the <u>sex chromosomes</u>. The test was <u>misused to find the sex of the foetus</u>, followed by MTP if it was female. The ban on this use checks <mark>female foeticide</mark>.\n\n:::tip Your answer must contain\n- <u>amniotic fluid</u> and <u>foetal cells</u>\n- one genetic disorder\n- misuse → <mark>female foeticide</mark>\n:::\n\n**Marks are lost for:** calling it a blood test; giving no reason for the ban.",
     "scheme": [
       {
-        "step": "Definition: chromosomal pattern in amniotic fluid",
+        "step": "Definition: foetal cells in amniotic fluid tested for genetic disorders",
         "marks": 1
       },
       {
@@ -297,8 +297,8 @@
     "marks": 1,
     "stars": 2,
     "label": "PYQ-style",
-    "topic": "IUDs",
-    "stem": "**Assertion (A):** Copper-releasing IUDs help prevent conception.<br>**Reason (R):** Cu ions suppress sperm motility and the fertilising capacity of sperms.",
+    "topic": "IUDs and spacing",
+    "stem": "**Assertion (A):** IUDs suit women who want to space their children.<br>**Reason (R):** An IUD can be taken out by a doctor, and fertility then returns.",
     "options": [
       "Both A and R are true, and R is the correct explanation of A.",
       "Both A and R are true, but R is not the correct explanation of A.",
@@ -306,8 +306,8 @@
       "A is false, but R is true."
     ],
     "answer": "A",
-    "hint": "What do the copper ions do?",
-    "model_answer": "**(a).** Both true; the action of Cu ions is why copper IUDs work."
+    "hint": "What does \"spacing\" need that sterilisation cannot give?",
+    "model_answer": "**(a).** Spacing needs a method that is long-lasting but reversible. R states exactly that, so it explains A."
   },
   {
     "id": "bio-03-q13",
@@ -462,5 +462,743 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "bio-03-q14",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Site of action",
+    "stem": "Which pair of methods acts at the **same place** in the female tract?",
+    "options": [
+      "Copper-T and oral pill",
+      "Diaphragm and cervical cap",
+      "Tubectomy and Lippes loop",
+      "Implant and female condom"
+    ],
+    "answer": "B",
+    "hint": "Put each method on the road from vagina to ovary.",
+    "model_answer": "**(b).** Both cover the cervix. Copper-T and Lippes loop act in the uterus, pills and implants mainly at the ovary, tubectomy at the fallopian tube."
+  },
+  {
+    "id": "bio-03-q15",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Embryo transfer",
+    "stem": "An embryo of 16 blastomeres is ready in the laboratory. The correct next step is:",
+    "options": [
+      "ZIFT, into the fallopian tube",
+      "GIFT, into the fallopian tube",
+      "IUT, into the uterus",
+      "IUI, into the uterus"
+    ],
+    "answer": "C",
+    "hint": "Compare 16 with 8.",
+    "model_answer": "**(c).** An embryo of more than 8 blastomeres goes into the uterus: intra-uterine transfer. IUI places semen, not an embryo."
+  },
+  {
+    "id": "bio-03-q16",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "PYQ-style",
+    "topic": "Population growth",
+    "stem": "A population grows by 14 per 1000 each year. By the rule of 70 it doubles in about:",
+    "options": [
+      "5 years",
+      "14 years",
+      "50 years",
+      "70 years"
+    ],
+    "answer": "C",
+    "hint": "Turn 14 per 1000 into a per cent first.",
+    "model_answer": "**(c).** 14 per 1000 = 1.4 %. 70 ÷ 1.4 = 50 years."
+  },
+  {
+    "id": "bio-03-q17",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Contraception and STIs",
+    "stem": "Which method prevents pregnancy **and** lowers the risk of STIs?",
+    "options": [
+      "Vault",
+      "Copper-T",
+      "Condom",
+      "Oral pill"
+    ],
+    "answer": "C",
+    "hint": "Which one keeps body fluids apart?",
+    "model_answer": "**(c).** Only a condom keeps semen and the lining of the tract apart. The others leave the vagina exposed."
+  },
+  {
+    "id": "bio-03-q18",
+    "chapter": "ch-03",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "GIFT",
+    "stem": "GIFT is suitable for a woman who:",
+    "options": [
+      "has both fallopian tubes blocked",
+      "cannot produce an ovum but has a healthy tube and uterus",
+      "has a partner with no sperms",
+      "has had her uterus removed"
+    ],
+    "answer": "B",
+    "hint": "What is transferred, and where must it develop?",
+    "model_answer": "**(b).** A donor ovum is placed in her fallopian tube. She must be able to provide the place for fertilisation and development."
+  },
+  {
+    "id": "bio-03-q19",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Gonads and contraception",
+    "stem": "**Assertion (A):** Removal of the gonads is not used as a contraceptive method.<br>**Reason (R):** Gonads secrete hormones that the body needs, besides making gametes.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What else does a testis or an ovary make?",
+    "model_answer": "**(a).** Without gonads there are no gametes, but also no testosterone, estrogen or progesterone. That is why it is not an option."
+  },
+  {
+    "id": "bio-03-q20",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "ZIFT",
+    "stem": "**Assertion (A):** ZIFT is a good choice for a woman whose fallopian tubes are both blocked.<br>**Reason (R):** In ZIFT the zygote or early embryo is transferred into the fallopian tube.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "hint": "Where must the embryo travel after ZIFT?",
+    "model_answer": "**(d).** A is false: an embryo placed in a blocked tube cannot reach the uterus. She needs IVF followed by IUT. R is true."
+  },
+  {
+    "id": "bio-03-q21",
+    "chapter": "ch-03",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "STIs",
+    "stem": "**Assertion (A):** STIs in women are often detected late.<br>**Reason (R):** Infected women may show no symptoms for a long time.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "Who goes to a doctor without symptoms?",
+    "model_answer": "**(a).** With no symptoms and with social stigma, women are not tested early. R explains A."
+  },
+  {
+    "id": "bio-03-q22",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "True or false",
+    "stem": "State true or false, with a reason: (a) Abortions can happen spontaneously. (b) Infertility is always due to a defect in the female partner. (c) Full breastfeeding can work as a natural contraceptive. (d) Creating awareness about sex-related aspects improves reproductive health.",
+    "scheme": [
+      {
+        "step": "(a) True, with reason",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) False: either partner",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) True: no ovulation, up to 6 months",
+        "marks": 0.5
+      },
+      {
+        "step": "(d) True, with reason",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Only one of them is false.",
+    "model_answer": "*How much to write: 4 short lines · 3 minutes*\n\n**(a)** <u>True</u>. A pregnancy may end by itself (miscarriage); MTP is the induced kind.\n\n**(b)** <mark>False</mark>. The cause may lie in the <u>male or the female partner, or both</u>.\n\n**(c)** <u>True</u>. Ovulation does not occur during intense lactation, up to <u>six months</u> after delivery.\n\n**(d)** <u>True</u>. Correct information removes myths and prevents infections and unwanted pregnancies.\n\n:::tip Your answer must contain\n- true, false, true, true\n- one reason for each\n:::\n\n**Marks are lost for:** writing true or false without a reason; giving no time limit in (c)."
+  },
+  {
+    "id": "bio-03-q23",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Correct the statements",
+    "stem": "Correct these statements: (a) Surgical methods of contraception prevent gamete formation. (b) All sexually transmitted diseases are completely curable. (c) Oral pills are very popular among rural women. (d) In embryo transfer, embryos are always placed in the uterus.",
+    "scheme": [
+      {
+        "step": "(a) transport, not formation",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) three exceptions",
+        "marks": 0.5
+      },
+      {
+        "step": "(c) educated urban women",
+        "marks": 0.5
+      },
+      {
+        "step": "(d) tube up to 8, uterus above 8",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Change as few words as you can.",
+    "model_answer": "*How much to write: 4 short lines · 3 minutes*\n\n**(a)** Surgical methods prevent gamete <mark>transport</mark>, not formation.\n\n**(b)** Most are curable if treated early, <u>except hepatitis-B, genital herpes and HIV</u>.\n\n**(c)** Oral pills are popular among <u>educated urban</u> women.\n\n**(d)** Embryos of <u>up to 8 blastomeres</u> go into the <mark>fallopian tube</mark>; those with more than 8 go into the uterus.\n\n:::tip Your answer must contain\n- transport\n- the three STIs that stay\n- urban\n- 8 blastomeres\n:::\n\n**Marks are lost for:** writing only \"false\"; naming AIDS alone in (b)."
+  },
+  {
+    "id": "bio-03-q24",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Gonads and contraception",
+    "stem": "Removal of the gonads would certainly prevent pregnancy. Why is it still not a contraceptive option?",
+    "scheme": [
+      {
+        "step": "Hormones are lost",
+        "marks": 1
+      },
+      {
+        "step": "Irreversible; sterilisation spares hormones",
+        "marks": 1
+      }
+    ],
+    "hint": "Gonads have two jobs.",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\nGonads make gametes, but they also secrete <mark>sex hormones</mark>: testosterone in men, estrogen and progesterone in women. Without them the <u>sexual characters, the cycle and other body functions</u> suffer.\n\nThe loss is <u>permanent and cannot be reversed</u>. Vasectomy and tubectomy only <mark>block gamete transport</mark> and leave the hormones untouched.\n\n:::tip Your answer must contain\n- hormones as well as gametes\n- irreversible\n- what sterilisation does instead\n:::\n\n**Marks are lost for:** saying only that it is painful or costly."
+  },
+  {
+    "id": "bio-03-q25",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Kinds of pill",
+    "stem": "Give two differences between Saheli and an ordinary oral contraceptive pill.",
+    "scheme": [
+      {
+        "step": "Contents compared",
+        "marks": 1
+      },
+      {
+        "step": "Schedule compared",
+        "marks": 1
+      }
+    ],
+    "hint": "Contents and calendar.",
+    "model_answer": "*How much to write: 2 clear pairs · 3 minutes*\n\n1. **Contents:** Saheli is <mark>non-steroidal</mark>; an ordinary pill contains <u>progestogen, or progestogen with estrogen</u>, which are steroids.\n2. **Schedule:** Saheli is taken <mark>once a week</mark>; an ordinary pill is taken <u>daily for 21 days</u>, then a 7-day gap.\n\nSaheli was developed at the CDRI, Lucknow, and has very few side effects.\n\n:::tip Your answer must contain\n- non-steroidal against steroid\n- weekly against 21 + 7\n:::\n\n**Marks are lost for:** giving two facts about Saheli and none about the other pill."
+  },
+  {
+    "id": "bio-03-q26",
+    "chapter": "ch-03",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "IUDs",
+    "stem": "How does LNG-20 act differently from CuT? Name one action they share.",
+    "scheme": [
+      {
+        "step": "CuT action",
+        "marks": 0.5
+      },
+      {
+        "step": "LNG-20: uterus and cervix",
+        "marks": 1
+      },
+      {
+        "step": "Shared: phagocytosis",
+        "marks": 0.5
+      }
+    ],
+    "hint": "One releases ions, the other a hormone.",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**CuT** releases <u>copper ions</u>, which suppress <mark>sperm motility and fertilising capacity</mark>.\n\n**LNG-20** releases a <u>hormone</u>, which makes the <mark>uterus unsuitable for implantation</mark> and the <mark>cervix hostile to sperms</mark>.\n\n**Shared:** both increase <u>phagocytosis of sperms</u> in the uterus.\n\n:::tip Your answer must contain\n- copper ions: motility, fertilising capacity\n- hormone: uterus and cervix\n- phagocytosis in both\n:::\n\n**Marks are lost for:** writing \"kills sperms\" for both."
+  },
+  {
+    "id": "bio-03-q27",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Sites of action",
+    "stem": "For each method, name the place where it acts and how it prevents pregnancy: (a) oral pill, (b) tubectomy, (c) CuT, (d) diaphragm, (e) vasectomy, (f) male condom.",
+    "scheme": [
+      {
+        "step": "Pill, tubectomy",
+        "marks": 1
+      },
+      {
+        "step": "CuT, diaphragm",
+        "marks": 1
+      },
+      {
+        "step": "Vasectomy, condom",
+        "marks": 1
+      }
+    ],
+    "hint": "Walk the road: vas deferens, vagina, cervix, uterus, tube, ovary.",
+    "model_answer": "*How much to write: 6 lines, one for each · 5 minutes*\n\n- **(a) Oral pill:** <u>ovary</u>; <mark>no ovulation</mark> (it also stops implantation and alters cervical mucus).\n- **(b) Tubectomy:** <u>fallopian tube</u>; ovum and sperms cannot meet.\n- **(c) CuT:** <u>uterus</u>; more phagocytosis, and Cu ions suppress <mark>motility and fertilising capacity</mark> of sperms.\n- **(d) Diaphragm:** <u>cervix</u>; blocks the entry of sperms.\n- **(e) Vasectomy:** <u>vas deferens</u>; semen carries no sperms.\n- **(f) Male condom:** worn over the <u>penis</u>; semen does not enter the vagina.\n\n<svg viewBox=\"0 22 344 226\" role=\"img\" aria-label=\"The same road with a gold gate for each group of methods\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path class=\"uf\" fill-opacity=\"0.12\" stroke=\"currentColor\" d=\"M126,58Q160,46,194,58Q206,112,172,152H148Q114,112,126,58Z\"/><path class=\"uf\" fill-opacity=\"0.32\" stroke=\"none\" d=\"M138,66Q160,60,182,66Q188,106,166,138H154Q132,106,138,66Z\"/><path d=\"M148,152V178M172,152V178M148,178L140,240M172,178L180,240\"/><path class=\"u\" stroke-width=\"3\" d=\"M128,64C114,58,104,56,94,57M192,64C206,58,216,56,226,57\"/><path class=\"u\" stroke-width=\"7\" d=\"M94,57C80,58,68,62,60,70M226,57C240,58,252,62,260,70\"/><path d=\"M60,70L44,66M60,70L42,78M60,70L50,88M260,70L276,66M260,70L278,78M260,70L270,88\"/><ellipse class=\"uf\" cx=\"76\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><ellipse class=\"uf\" cx=\"244\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><ellipse class=\"uf\" cx=\"26\" cy=\"222\" rx=\"13\" ry=\"18\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><path class=\"u\" stroke-width=\"3\" d=\"M36,212C50,202,44,176,62,174C82,172,84,196,90,214\"/><path stroke-width=\"1.6\" stroke-dasharray=\"4 4\" d=\"M92,220C100,236,118,238,136,232\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M41,186L57,194M44,178L59,186\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M204,50V72M212,48V70\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M210,46L222,38\"/><path stroke-width=\"4\" stroke=\"#E0B400\" d=\"M146,84H174M160,84V116\"/><path stroke-width=\"1\" stroke=\"#E0B400\" d=\"M160,116V150\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M166,108L214,146\"/><path stroke-width=\"5\" stroke=\"#E0B400\" d=\"M142,186Q160,172,178,186\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M180,184L196,184\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M147,206V236M173,206V236\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M176,216L196,216\"/><path stroke-width=\"3\" stroke=\"#E0B400\" d=\"M62,98L90,126M90,98L62,126\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M66,126L56,138\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"224\" y=\"38\">Tubectomy</text><text x=\"216\" y=\"150\">IUD</text><text x=\"198\" y=\"188\">Diaphragm, cap, vault</text><text x=\"198\" y=\"220\">Condom</text><text x=\"4\" y=\"150\">Pill, injection, implant</text><text x=\"4\" y=\"168\">Vasectomy</text></g>\n</svg>\n\n:::tip Your answer must contain\n- six places\n- six actions\n- a sketch earns nothing extra, but fixes the order\n:::\n\n**Marks are lost for:** writing the place without the action."
+  },
+  {
+    "id": "bio-03-q28",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Population",
+    "stem": "India had about 350 million people at independence and crossed 1.2 billion in 2011. Give three reasons for this rise and three steps taken to check it.",
+    "scheme": [
+      {
+        "step": "Three reasons",
+        "marks": 1.5
+      },
+      {
+        "step": "Three steps",
+        "marks": 1.5
+      }
+    ],
+    "hint": "Think of deaths, not births, for the reasons.",
+    "model_answer": "*How much to write: 6 points · 5 minutes*\n\n**Reasons**\n1. Rapid fall in the <mark>death rate</mark>, with better health facilities and living conditions.\n2. Fall in the <u>maternal and infant mortality rates</u> (MMR and IMR).\n3. More people of <u>reproductive age</u>.\n\n**Steps**\n1. Motivating smaller families with <mark>contraceptive methods</mark> (slogan: *Hum Do Hamare Do*).\n2. Raising the <u>marriageable age</u>: 18 for females, 21 for males.\n3. <u>Incentives</u> for couples with small families.\n\n:::tip Your answer must contain\n- death rate, MMR, IMR\n- reproductive age\n- contraception, marriage age, incentives\n:::\n\n**Marks are lost for:** writing \"high birth rate\" alone; mixing up 18 and 21."
+  },
+  {
+    "id": "bio-03-q29",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Sex education",
+    "stem": "Should sex education be given in schools? Support your answer with four points, and name two topics it should cover.",
+    "scheme": [
+      {
+        "step": "Four points (½ each)",
+        "marks": 2
+      },
+      {
+        "step": "Two topics (½ each)",
+        "marks": 1
+      }
+    ],
+    "hint": "Myths, changes, infections, decisions.",
+    "model_answer": "*How much to write: 4 points and a line · 5 minutes*\n\n<mark>Yes.</mark>\n1. It gives <u>right information</u>, so the young do not believe in myths and misconceptions.\n2. It explains the <u>changes of adolescence</u> and removes fear about them.\n3. It teaches <u>safe and hygienic practices</u>, which prevent STIs and AIDS.\n4. It helps students to recognise <u>abuse</u>, and later to plan a family responsibly.\n\n**Topics:** reproductive organs and adolescence; STIs and how to avoid them.\n\n:::tip Your answer must contain\n- a clear yes\n- four different reasons\n- two topics\n:::\n\n**Marks are lost for:** four sentences that repeat one idea."
+  },
+  {
+    "id": "bio-03-q30",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Choosing an ART",
+    "stem": "Suggest one technique for each couple, expand its name and give the reason: (i) she cannot produce ova, but her tubes and uterus are healthy; (ii) his sperm count is very low and few sperms swim; (iii) he cannot inseminate, but his semen is normal.",
+    "scheme": [
+      {
+        "step": "GIFT, expanded, reason",
+        "marks": 1
+      },
+      {
+        "step": "ICSI, expanded, reason",
+        "marks": 1
+      },
+      {
+        "step": "AI or IUI, expanded, reason",
+        "marks": 1
+      }
+    ],
+    "hint": "What is missing: ovum, moving sperms, or delivery?",
+    "model_answer": "*How much to write: 3 × 2 lines · 5 minutes*\n\n**(i) GIFT**, gamete intra-fallopian transfer. An <mark>ovum from a donor</mark> is placed in her <u>fallopian tube</u>, where fertilisation and development can go on.\n\n**(ii) ICSI**, intra-cytoplasmic sperm injection. <mark>One sperm is injected directly into the ovum</mark> in the laboratory, so number and movement do not matter.\n\n**(iii) AI or IUI**, artificial or intra-uterine insemination. His semen is introduced into the <u>vagina or the uterus</u>.\n\n:::tip Your answer must contain\n- three names in full\n- donor ovum · one sperm · semen placed\n:::\n\n**Marks are lost for:** using short forms without expanding them."
+  },
+  {
+    "id": "bio-03-q31",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "STIs and infertility",
+    "stem": "Trace how an untreated STI can end in (a) an ectopic pregnancy and (b) infertility. Why is it often found too late?",
+    "scheme": [
+      {
+        "step": "PID and scarring",
+        "marks": 1
+      },
+      {
+        "step": "Ectopic; infertility",
+        "marks": 1
+      },
+      {
+        "step": "Mild symptoms; stigma",
+        "marks": 1
+      }
+    ],
+    "hint": "What does healing leave behind in a narrow tube?",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\nUntreated infection climbs to the uterus and fallopian tubes: <mark>pelvic inflammatory disease (PID)</mark>. It heals with <u>scars</u>, which narrow the tubes.\n\n**(a)** In a <u>narrowed</u> tube sperms can pass, but the embryo cannot. It <mark>implants in the tube</mark>: ectopic pregnancy.\n\n**(b)** In a <u>closed</u> tube ovum and sperms <mark>cannot meet</mark>: infertility.\n\n**Found late:** early symptoms are <u>mild or absent</u>, especially in women, and <u>social stigma</u> keeps people from being tested.\n\n:::tip Your answer must contain\n- PID\n- narrow → ectopic; closed → infertile\n- mild symptoms and stigma\n:::\n\n**Marks are lost for:** jumping from infection to infertility with no step between."
+  },
+  {
+    "id": "bio-03-q32",
+    "chapter": "ch-03",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Progress in reproductive health",
+    "stem": "Has reproductive health in India improved in the last 50 years? Support your answer with four signs, and name two problems that still need attention.",
+    "scheme": [
+      {
+        "step": "Four signs (½ each)",
+        "marks": 2
+      },
+      {
+        "step": "Two problems (½ each)",
+        "marks": 1
+      }
+    ],
+    "hint": "Think of mothers, babies, families, infections.",
+    "model_answer": "*How much to write: 4 signs and 2 problems · 5 minutes*\n\n<mark>Yes.</mark>\n1. <u>Maternal and infant mortality rates</u> have fallen.\n2. More deliveries are <u>medically assisted</u>, with better post-natal care.\n3. More couples have <u>small families</u>; many contraceptives are available.\n4. STIs are <u>detected and cured earlier</u>, and infertile couples get help.\n\n**Still needed:** ending <mark>illegal MTPs by quacks</mark> and sex-selective abortion; more awareness, since <u>stigma</u> delays the treatment of STIs.\n\n:::tip Your answer must contain\n- four signs\n- two real problems\n:::\n\n**Marks are lost for:** vague lines such as \"health has improved\"."
+  },
+  {
+    "id": "bio-03-q33",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Choosing a contraceptive",
+    "stem": "*At a health centre four women ask for advice. P has a six-week-old baby whom she breastfeeds fully. Q has one child and wants the next after four years. R has three children and wants no more. S often forgets to take tablets and is worried about infections.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1.0,
+        "stem": "Which natural method is already protecting P, and until when at the most?",
+        "model_answer": "Lactational amenorrhea; up to six months after delivery.",
+        "scheme": [
+          {
+            "step": "Lactational amenorrhea",
+            "marks": 0.5
+          },
+          {
+            "step": "Up to six months",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1.0,
+        "stem": "Suggest a method for Q, and give one reason.",
+        "model_answer": "An IUD such as CuT: it works for years and can be removed when she wants a child.",
+        "scheme": [
+          {
+            "step": "IUD",
+            "marks": 0.5
+          },
+          {
+            "step": "Long-lasting and reversible",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2.0,
+        "stem": "Name the operation for R, and the one for her husband. How do both work? Suggest a method for S, with a reason.",
+        "model_answer": "Tubectomy for R, vasectomy for her husband; both block gamete transport. For S, condoms: nothing to remember each day, and they protect from STIs.",
+        "scheme": [
+          {
+            "step": "Tubectomy and vasectomy",
+            "marks": 0.5
+          },
+          {
+            "step": "Block gamete transport",
+            "marks": 0.5
+          },
+          {
+            "step": "Condom for S",
+            "marks": 0.5
+          },
+          {
+            "step": "Protects from STIs",
+            "marks": 0.5
+          }
+        ]
+      }
+    ],
+    "hint": "Match each need: months, years, for ever, infection.",
+    "model_answer": "*How much to write: 1 + 1 + 3 lines · 6 minutes*\n\n**(i)** <mark>Lactational amenorrhea</mark>: no ovulation during full breastfeeding, for at most <u>six months</u> after delivery.\n\n**(ii)** An <mark>IUD</mark>, such as CuT. It lasts for years and is <u>reversible</u>, so it suits spacing.\n\n**(iii)** R: <u>tubectomy</u>. Her husband: <u>vasectomy</u>. Both <mark>block gamete transport</mark>. S: <u>condoms</u>, which need no daily tablet and also <mark>protect from STIs</mark>.\n\n:::tip Your answer must contain\n- six months\n- IUD: long-lasting and reversible\n- both operations, one action\n- condom and STIs\n:::\n\n**Marks are lost for:** sterilisation for Q; pills for S."
+  },
+  {
+    "id": "bio-03-q34",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "How well do methods work?",
+    "stem": "*In a survey, groups of 100 couples each used one method for a year. Pregnancies were: no method 85, withdrawal 20, condom 13, daily pill 7, CuT 1.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1.0,
+        "stem": "Which kind of method failed most often? Give one reason.",
+        "model_answer": "A natural method, withdrawal: it depends on the couple's control each time, and some sperms may leave early.",
+        "scheme": [
+          {
+            "step": "Withdrawal, a natural method",
+            "marks": 0.5
+          },
+          {
+            "step": "Reason",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1.0,
+        "stem": "The pill can stop ovulation almost completely. Why did 7 women on it conceive?",
+        "model_answer": "Tablets were missed or started late, so hormone levels fell and ovulation took place.",
+        "scheme": [
+          {
+            "step": "Tablets missed",
+            "marks": 0.5
+          },
+          {
+            "step": "Ovulation then occurs",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2.0,
+        "stem": "By what percentage of the no-method figure did CuT cut pregnancies? State two ways in which CuT acts.",
+        "model_answer": "(85 − 1)/85 × 100 = 98.8 %. It increases phagocytosis of sperms, and its Cu ions suppress sperm motility and fertilising capacity.",
+        "scheme": [
+          {
+            "step": "84/85 × 100",
+            "marks": 0.5
+          },
+          {
+            "step": "98.8 %",
+            "marks": 0.5
+          },
+          {
+            "step": "Phagocytosis",
+            "marks": 0.5
+          },
+          {
+            "step": "Cu ions: motility, fertilising capacity",
+            "marks": 0.5
+          }
+        ]
+      }
+    ],
+    "hint": "Who has to remember something every day?",
+    "model_answer": "*How much to write: 2 + 2 + 4 lines · 6 minutes*\n\n**(i)** <u>Withdrawal</u>, a <mark>natural method</mark>. It depends on control every time, and some sperms may leave early.\n\n**(ii)** Some women <mark>missed tablets</mark>. The hormone level fell, LH was no longer held back, and an <u>ovum was released</u>.\n\n**(iii)** Fall in pregnancies:\n\n$$\\dfrac{85-1}{85}\\times100=\\boxed{98.8\\,\\%}$$\n\nCuT increases <u>phagocytosis of sperms</u>, and its <u>Cu ions</u> suppress <mark>sperm motility and fertilising capacity</mark>.\n\n:::tip Your answer must contain\n- natural methods fail most\n- missed tablets → ovulation\n- 98.8 %\n- two actions of CuT\n:::\n\n**Marks are lost for:** dividing by 100 in place of 85; saying the pill \"did not work\"."
+  },
+  {
+    "id": "bio-03-q35",
+    "chapter": "ch-03",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "MTP and the law",
+    "stem": "*A woman 10 weeks pregnant and another 18 weeks pregnant ask for an MTP. A third asks a clinic to tell her the sex of her foetus by amniocentesis.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1.0,
+        "stem": "Whose MTP is relatively safer? Why?",
+        "model_answer": "The first woman's: she is in the first trimester, up to 12 weeks; second-trimester abortions are much riskier.",
+        "scheme": [
+          {
+            "step": "First woman",
+            "marks": 0.5
+          },
+          {
+            "step": "First trimester",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1.0,
+        "stem": "How many registered medical practitioners must agree in each case, as NCERT gives the law?",
+        "model_answer": "One at 10 weeks; two at 18 weeks.",
+        "scheme": [
+          {
+            "step": "One",
+            "marks": 0.5
+          },
+          {
+            "step": "Two",
+            "marks": 0.5
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2.0,
+        "stem": "What must the clinic tell the third woman, and why? For what purpose may the test be done?",
+        "model_answer": "It must refuse: there is a statutory ban on finding the sex, to check female foeticide. The test may be done to detect genetic disorders such as Down syndrome.",
+        "scheme": [
+          {
+            "step": "Refuse: statutory ban",
+            "marks": 0.5
+          },
+          {
+            "step": "To check female foeticide",
+            "marks": 0.5
+          },
+          {
+            "step": "Allowed for genetic disorders",
+            "marks": 0.5
+          },
+          {
+            "step": "One example",
+            "marks": 0.5
+          }
+        ]
+      }
+    ],
+    "hint": "The number 12 decides the first two parts.",
+    "model_answer": "*How much to write: 2 + 1 + 3 lines · 6 minutes*\n\n**(i)** The first woman's. She is in the <mark>first trimester</mark> (up to 12 weeks); later abortions are much riskier.\n\n**(ii)** At 10 weeks: <u>one</u>. At 18 weeks: <u>two</u>.\n\n**(iii)** It must <mark>refuse</mark>. There is a <u>statutory ban</u> on amniocentesis for sex determination, to check <u>female foeticide</u>. It may be done to find <mark>genetic disorders</mark>, such as Down syndrome, haemophilia or sickle-cell anaemia.\n\n:::tip Your answer must contain\n- 12 weeks\n- one, two\n- ban and its reason\n- the lawful use\n:::\n\n**Marks are lost for:** saying that amniocentesis itself is banned."
+  },
+  {
+    "id": "bio-03-q36",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "ART on one diagram",
+    "stem": "(a) What is infertility? Name three kinds of cause. (b) Draw an outline of the uterus and fallopian tubes, and mark where each of these places its material: ZIFT, IUT, GIFT, IUI. (c) What is ICSI, and why is it always followed by embryo transfer?",
+    "scheme": [
+      {
+        "step": "Definition",
+        "marks": 0.5
+      },
+      {
+        "step": "Three causes",
+        "marks": 0.5
+      },
+      {
+        "step": "Outline of uterus and tubes",
+        "marks": 1
+      },
+      {
+        "step": "Four techniques placed",
+        "marks": 2
+      },
+      {
+        "step": "ICSI and need for transfer",
+        "marks": 1
+      }
+    ],
+    "hint": "Two go to the tube, two to the uterus.",
+    "model_answer": "*How much to write: a definition, a labelled sketch and 5 lines · 9 minutes*\n\n**(a)** <mark>Inability to have children in spite of unprotected sexual co-habitation</mark> (for two years). Causes: <u>physical, congenital, disease</u> (also drugs, immunological, psychological). The defect may be in either partner.\n\n**(b)**\n\n<svg viewBox=\"0 22 344 226\" role=\"img\" aria-label=\"Where each technique places its material in the female tract\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path class=\"uf\" fill-opacity=\"0.12\" stroke=\"currentColor\" d=\"M126,58Q160,46,194,58Q206,112,172,152H148Q114,112,126,58Z\"/><path class=\"uf\" fill-opacity=\"0.32\" stroke=\"none\" d=\"M138,66Q160,60,182,66Q188,106,166,138H154Q132,106,138,66Z\"/><path d=\"M148,152V178M172,152V178M148,178L140,240M172,178L180,240\"/><path class=\"u\" stroke-width=\"3\" d=\"M128,64C114,58,104,56,94,57M192,64C206,58,216,56,226,57\"/><path class=\"u\" stroke-width=\"7\" d=\"M94,57C80,58,68,62,60,70M226,57C240,58,252,62,260,70\"/><path d=\"M60,70L44,66M60,70L42,78M60,70L50,88M260,70L276,66M260,70L278,78M260,70L270,88\"/><ellipse class=\"uf\" cx=\"76\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><ellipse class=\"uf\" cx=\"244\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><path stroke-width=\"2\" d=\"M14,204V214Q14,226,30,226H92Q108,226,108,214V204\"/><path stroke-width=\"1\" stroke-opacity=\"0.5\" d=\"M16,212H106\"/><circle cx=\"44\" cy=\"217\" r=\"5\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"74\" cy=\"213\" r=\"3.6\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><circle cx=\"82\" cy=\"213\" r=\"3.6\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><circle cx=\"74\" cy=\"220\" r=\"3.6\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><circle cx=\"82\" cy=\"220\" r=\"3.6\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.8\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M24,198C2,150,6,70,40,54L64,56\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M58.5,52L65,56L58,60\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M92,198L146,122M139.7,125.1L146,122L145.2,129.0\"/><circle cx=\"318\" cy=\"54\" r=\"5\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"1\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M310,55L268,64M274.7,66.0L268,64L273.3,59.4\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M226,146L172,112M175.4,118.1L172,112L179.0,112.4\"/><path stroke-width=\"2.4\" stroke=\"#E0B400\" d=\"M200,216L168,216M174.1,219.4L168,216L174.1,212.6\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"8\" y=\"38\">ZIFT: 8 cells or fewer</text><text x=\"236\" y=\"38\">GIFT: donor ovum</text><text x=\"230\" y=\"150\">IUI: semen</text><text x=\"204\" y=\"220\">AI: semen</text><text x=\"30\" y=\"172\">IUT: more</text><text x=\"30\" y=\"186\">than 8 cells</text><text x=\"10\" y=\"244\">IVF or ICSI: a dish</text></g>\n</svg>\n\n- <u>Fallopian tube</u>: **ZIFT**, zygote or embryo up to 8 blastomeres; **GIFT**, donor ovum.\n- <u>Uterus</u>: **IUT**, embryo of more than 8 blastomeres; **IUI**, semen.\n\n**(c)** **ICSI**, intra-cytoplasmic sperm injection: <mark>a sperm is injected directly into the ovum in the laboratory</mark>. The embryo is then in a dish, <u>outside the body</u>. It can develop further only if it is transferred to the tube or the uterus.\n\n:::tip Your answer must contain\n- the definition\n- tube: ZIFT, GIFT; uterus: IUT, IUI\n- ICSI in the lab, so transfer must follow\n:::\n\n**Marks are lost for:** sending GIFT to the uterus; a sketch without labels."
+  },
+  {
+    "id": "bio-03-q37",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Hormonal and surgical methods",
+    "stem": "(a) Explain how a combined oral pill prevents pregnancy, linking it to the LH surge. (b) Describe vasectomy and tubectomy with a labelled sketch. (c) A man fears that vasectomy will reduce his testosterone. Answer him.",
+    "scheme": [
+      {
+        "step": "(a) Feedback and LH surge",
+        "marks": 1.5
+      },
+      {
+        "step": "(a) Implantation, mucus",
+        "marks": 0.5
+      },
+      {
+        "step": "(b) Two operations",
+        "marks": 1
+      },
+      {
+        "step": "(b) Labelled sketch",
+        "marks": 1
+      },
+      {
+        "step": "(c) Leydig cells, blood",
+        "marks": 1
+      }
+    ],
+    "hint": "Feedback for (a); transport, not formation, for (b) and (c).",
+    "model_answer": "*How much to write: 6 lines, a sketch and 2 lines · 9 minutes*\n\n**(a)** The pill keeps <u>progestogen and estrogen</u> steady in the blood. By <u>negative feedback</u> they hold back FSH and LH from the pituitary. With <mark>no LH surge there is no ovulation</mark>. The pill also inhibits <u>implantation</u> and alters <u>cervical mucus</u>, so sperms are slowed.\n\n**(b)** **Vasectomy:** a small part of the <mark>vas deferens</mark> is removed or tied through a small cut in the scrotum. **Tubectomy:** a small part of the <mark>fallopian tube</mark> is removed or tied through a small cut in the abdomen, or through the vagina. Both block gamete transport; reversibility is very poor.\n\n<svg viewBox=\"0 22 344 226\" role=\"img\" aria-label=\"The same road with a gold gate for each group of methods\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path class=\"uf\" fill-opacity=\"0.12\" stroke=\"currentColor\" d=\"M126,58Q160,46,194,58Q206,112,172,152H148Q114,112,126,58Z\"/><path class=\"uf\" fill-opacity=\"0.32\" stroke=\"none\" d=\"M138,66Q160,60,182,66Q188,106,166,138H154Q132,106,138,66Z\"/><path d=\"M148,152V178M172,152V178M148,178L140,240M172,178L180,240\"/><path class=\"u\" stroke-width=\"3\" d=\"M128,64C114,58,104,56,94,57M192,64C206,58,216,56,226,57\"/><path class=\"u\" stroke-width=\"7\" d=\"M94,57C80,58,68,62,60,70M226,57C240,58,252,62,260,70\"/><path d=\"M60,70L44,66M60,70L42,78M60,70L50,88M260,70L276,66M260,70L278,78M260,70L270,88\"/><ellipse class=\"uf\" cx=\"76\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><ellipse class=\"uf\" cx=\"244\" cy=\"112\" rx=\"21\" ry=\"13\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><ellipse class=\"uf\" cx=\"26\" cy=\"222\" rx=\"13\" ry=\"18\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><path class=\"u\" stroke-width=\"3\" d=\"M36,212C50,202,44,176,62,174C82,172,84,196,90,214\"/><path stroke-width=\"1.6\" stroke-dasharray=\"4 4\" d=\"M92,220C100,236,118,238,136,232\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M41,186L57,194M44,178L59,186\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M204,50V72M212,48V70\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M210,46L222,38\"/><path stroke-width=\"4\" stroke=\"#E0B400\" d=\"M146,84H174M160,84V116\"/><path stroke-width=\"1\" stroke=\"#E0B400\" d=\"M160,116V150\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M166,108L214,146\"/><path stroke-width=\"5\" stroke=\"#E0B400\" d=\"M142,186Q160,172,178,186\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M180,184L196,184\"/><path stroke-width=\"3.5\" stroke=\"#E0B400\" d=\"M147,206V236M173,206V236\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M176,216L196,216\"/><path stroke-width=\"3\" stroke=\"#E0B400\" d=\"M62,98L90,126M90,98L62,126\"/><path stroke-width=\"0.8\" stroke-opacity=\"0.6\" d=\"M66,126L56,138\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"224\" y=\"38\">Tubectomy</text><text x=\"216\" y=\"150\">IUD</text><text x=\"198\" y=\"188\">Diaphragm, cap, vault</text><text x=\"198\" y=\"220\">Condom</text><text x=\"4\" y=\"150\">Pill, injection, implant</text><text x=\"4\" y=\"168\">Vasectomy</text></g>\n</svg>\n\n**(c)** Testosterone is made by <u>Leydig cells</u> and leaves by the <mark>blood</mark>, not by the vas deferens. The testis is untouched, so his hormone level stays the same.\n\n:::tip Your answer must contain\n- negative feedback, no LH surge\n- the right tube for each operation\n- hormones travel in blood\n:::\n\n**Marks are lost for:** writing that vasectomy stops sperm formation."
+  },
+  {
+    "id": "bio-03-q38",
+    "chapter": "ch-03",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Reproductive health and society",
+    "stem": "(a) Define reproductive health as WHO does. (b) Name the national programme that began in 1951 and the wider one that runs now. (c) Explain, with one measure for each, how society should deal with unwanted pregnancies, STIs and female foeticide.",
+    "scheme": [
+      {
+        "step": "(a) Definition with four aspects",
+        "marks": 1
+      },
+      {
+        "step": "(b) Two programmes",
+        "marks": 1
+      },
+      {
+        "step": "(c) Unwanted pregnancies",
+        "marks": 1
+      },
+      {
+        "step": "(c) STIs",
+        "marks": 1
+      },
+      {
+        "step": "(c) Female foeticide",
+        "marks": 1
+      }
+    ],
+    "hint": "Four aspects; two programmes; three measures with a reason.",
+    "model_answer": "*How much to write: 10–12 lines · 9 minutes*\n\n**(a)** Reproductive health is a <mark>total well-being in all aspects of reproduction: physical, emotional, behavioural and social</mark>.\n\n**(b)** <u>Family planning</u> (1951); now <u>Reproductive and Child Health Care (RCH)</u> programmes.\n\n**(c)**\n- **Unwanted pregnancies:** make <u>contraceptives</u> and counselling easy to get; safe, <u>legal MTP</u> by registered practitioners, so that no one goes to a quack.\n- **STIs:** <u>sex education</u> and the use of condoms; early testing without <u>stigma</u>, and complete treatment.\n- **Female foeticide:** enforce the <mark>statutory ban on sex determination</mark>, and give equal chances to the girl child.\n\n:::tip Your answer must contain\n- four aspects\n- 1951 and RCH\n- three problems, three measures\n:::\n\n**Marks are lost for:** listing measures with no link to the problem."
   }
 ]

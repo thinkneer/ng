@@ -301,6 +301,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Biology ch-03:** a chapter of lists (methods, techniques) becomes one map: draw the road once, then every contraceptive is a gate on it and every ART a way round a block. The student places a method instead of memorising it.
+  - Reuse one base drawing for the opening, the closing and the ART figure: only the gold changes, so the difference is the lesson.
+  - 100 dots a method beat a table of percentages; add the slider for ten years, because a small yearly risk is what people misjudge.
+  - Births and deaths drawn together show the growth as a gap. It corrects "people had more children" without a word.
+  - Reprints change definitions: amniocentesis is now a test for genetic disorders, no longer "a sex-determination test". Compare old answers and Must-know lines with this year's PDF.
+  - Never name the unit colour in a caption ("green"): it differs by unit. Two assertion questions here were the same; compare stems.
 - **29 Dec, Class 12 Biology ch-02:** a chapter of hormones is a chapter of *waits*: name the cell that waits, the signal, and who sends it. A last table of five waits then revises the whole chapter.
   - Open with a true fact about the reader (the egg you came from was made inside your grandmother). It teaches the arrest in prophase I before the term appears.
   - Draw time and size to scale: 25 years of waiting beside nine months, an ovum beside a sperm, 3 gold dots in 1000. No sentence does it as fast.
