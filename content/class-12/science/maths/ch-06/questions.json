@@ -110,7 +110,8 @@
   ],
   "answer": "B",
   "model_answer": "**(B)** Both are true, but the reason for A is $f'(x)=\\dfrac1x>0$ for $x>0$, not the domain.",
-  "topic": "Increasing and decreasing functions"
+  "topic": "Increasing and decreasing functions",
+  "hint": "What is the derivative of $\\log x$?"
  },
  {
   "id": "maths-ch-06-q07",
@@ -120,7 +121,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "A stone is dropped into a quiet lake and the waves move in circles at 4 cm/s. At the instant the radius of the circular wave is 10 cm, how fast is the enclosed area increasing?",
-  "model_answer": "Given $\\dfrac{dr}{dt}=4$ cm/s; $A=\\pi r^2$ [½]<br>\n$\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}$ [½]<br>\n$=2\\pi(10)(4)$ [½]<br>\n$=80\\pi$ cm²/s [½]",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n**Given:** $\\dfrac{dr}{dt}=4$ cm/s. <br>**To find:** $\\dfrac{dA}{dt}$ when $r=10$ cm.\n\n$A=\\pi r^2$, so <mark>$\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}$</mark>\n\n$=2\\pi(10)(4)$\n\n$$\\boxed{\\dfrac{dA}{dt}=80\\pi\\text{ cm}^2/\\text{s}}$$\n\n:::tip Your answer must contain\n- the relation $A=\\pi r^2$\n- <u>the chain rule</u> in $t$\n- the unit cm²/s\n:::\n\n**Marks are lost for:** putting $r=10$ in before differentiating.",
   "scheme": [
    {
     "step": "Given $\\dfrac{dr}{dt}=4$ cm/s; $A=\\pi r^2$",
@@ -150,7 +151,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Show that $f(x)=\\log(1+x)-\\dfrac{2x}{2+x}$ is an increasing function of $x$ for $x>-1$.",
-  "model_answer": "$f'(x)=\\dfrac{1}{1+x}-\\dfrac{2(2+x)-2x}{(2+x)^2}=\\dfrac{1}{1+x}-\\dfrac{4}{(2+x)^2}$ [1]<br>\n$=\\dfrac{(2+x)^2-4(1+x)}{(1+x)(2+x)^2}=\\dfrac{x^2}{(1+x)(2+x)^2}$ [½]<br>\nFor $x>-1$: $x^2\\ge0$, $1+x>0$ and $(2+x)^2>0$, so $f'(x)\\ge0$ and $f$ is increasing [½]",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$$\\begin{aligned}f'(x)&=\\dfrac{1}{1+x}-\\dfrac{2(2+x)-2x}{(2+x)^2}\\\\&=\\dfrac{1}{1+x}-\\dfrac{4}{(2+x)^2}\\end{aligned}$$\n\n<u>One fraction:</u> $f'(x)=\\dfrac{(2+x)^2-4(1+x)}{(1+x)(2+x)^2}$\n\n<mark>$f'(x)=\\dfrac{x^2}{(1+x)(2+x)^2}$</mark>\n\nFor $x>-1$: $x^2\\ge0$, $1+x>0$ and $(2+x)^2>0$. So $f'(x)\\ge0$, and it is zero only at $x=0$. Hence $f$ is increasing for $x>-1$.\n\n:::tip Your answer must contain\n- the quotient rule\n- a single fraction\n- the sign of every factor\n:::\n\n**Marks are lost for:** saying \"$f'(x)>0$\" without looking at the factor $1+x$.",
   "scheme": [
    {
     "step": "$f'(x)=\\dfrac{1}{1+x}-\\dfrac{2(2+x)-2x}{(2+x)^2}=\\dfrac{1}{1+x}-\\dfrac{4}{(2+x)^2}$",
@@ -176,7 +177,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the intervals in which $f(x)=(x+1)^3(x-3)^3$ is strictly increasing or strictly decreasing.",
-  "model_answer": "$f'(x)=3(x+1)^2(x-3)^3+3(x+1)^3(x-3)^2=6(x+1)^2(x-3)^2(x-1)$ [1]<br>\n$f'(x)=0$ at $x=-1,\\ 1,\\ 3$ [½]<br>\n$(x+1)^2(x-3)^2\\ge0$, so the sign of $f'(x)$ is the sign of $(x-1)$ [½]<br>\nStrictly increasing on $(1,3)\\cup(3,\\infty)$; strictly decreasing on $(-\\infty,-1)\\cup(-1,1)$ [1]<br>\nWriting $(1,\\infty)$ and $(-\\infty,1)$ is also accepted.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>Product rule, then take out the common factor:</u>\n\n$$\\begin{aligned}f'(x)&=3(x+1)^2(x-3)^3\\\\&\\quad+3(x+1)^3(x-3)^2\\\\&=6(x+1)^2(x-3)^2(x-1)\\end{aligned}$$\n\n$f'(x)=0$ at $x=-1,\\ 1,\\ 3$.\n\n$(x+1)^2(x-3)^2\\ge0$, so <mark>the sign of $f'(x)$ is the sign of $(x-1)$</mark>.\n\n$$\\boxed{\\begin{aligned}&\\text{increasing: }(1,3)\\cup(3,\\infty)\\\\&\\text{decreasing: }(-\\infty,-1)\\cup(-1,1)\\end{aligned}}$$\n\nThe answers $(1,\\infty)$ and $(-\\infty,1)$ are also accepted, since $f'$ is zero only at single points.\n\n:::tip Your answer must contain\n- $f'(x)$ fully factorised\n- the remark that squares keep their sign\n- both conclusions\n:::\n\n**Marks are lost for:** expanding the cubes, or changing the sign at $-1$ and 3.",
   "scheme": [
    {
     "step": "$f'(x)=3(x+1)^2(x-3)^3+3(x+1)^3(x-3)^2=6(x+1)^2(x-3)^2(x-1)$",
@@ -206,7 +207,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Find the absolute maximum and absolute minimum values of $f(x)=12x^{4/3}-6x^{1/3}$, $x\\in[-1,1]$.",
-  "model_answer": "$f'(x)=16x^{1/3}-2x^{-2/3}=\\dfrac{2(8x-1)}{x^{2/3}}$ [1]<br>\nCritical points: $x=\\dfrac18$ (where $f'=0$) and $x=0$ (where $f'$ is not defined) [½]<br>\n$f(-1)=18$, $f(0)=0$, $f\\left(\\dfrac18\\right)=\\dfrac34-3=-\\dfrac94$, $f(1)=6$ [1]<br>\nAbsolute maximum $18$ at $x=-1$; absolute minimum $-\\dfrac94$ at $x=\\dfrac18$ [½]",
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n$$\\begin{aligned}f'(x)&=16x^{1/3}-2x^{-2/3}\\\\&=\\dfrac{2(8x-1)}{x^{2/3}}\\end{aligned}$$\n\n<u>Critical points:</u> $x=\\dfrac18$, where $f'=0$, and $x=0$, where $f'$ does not exist.\n\nValues there and at the ends:\n\n$f(-1)=12+6=18$\n\n$f(0)=0$\n\n$f\\left(\\frac18\\right)=\\dfrac34-3=-\\dfrac94$\n\n$f(1)=12-6=6$\n\n<mark>Compare all four values.</mark>\n\n$$\\boxed{\\begin{aligned}&\\text{max }18\\text{ at }x=-1\\\\&\\text{min }-\\tfrac94\\text{ at }x=\\tfrac18\\end{aligned}}$$\n\n:::tip Your answer must contain\n- both critical points, with the reason for $x=0$\n- four values\n- where the extremes occur\n:::\n\n**Marks are lost for:** missing $x=0$, or taking $(-1)^{4/3}$ as $-1$.",
   "scheme": [
    {
     "step": "$f'(x)=16x^{1/3}-2x^{-2/3}=\\dfrac{2(8x-1)}{x^{2/3}}$",
@@ -236,7 +237,7 @@
   "stars": 3,
   "label": "PYQ-style",
   "stem": "Show that the semi-vertical angle of the right circular cone of maximum volume and given slant height is $\\tan^{-1}\\sqrt2$.",
-  "model_answer": "Figure: cone with constant slant height $l$ and semi-vertical angle $\\theta$; $r=l\\sin\\theta$, $h=l\\cos\\theta$ [1]<br>\n$V=\\dfrac13\\pi r^2h=\\dfrac13\\pi l^3\\sin^2\\theta\\cos\\theta$ [1]<br>\n$\\dfrac{dV}{d\\theta}=\\dfrac13\\pi l^3\\left(2\\sin\\theta\\cos^2\\theta-\\sin^3\\theta\\right)=\\dfrac13\\pi l^3\\sin\\theta\\left(2\\cos^2\\theta-\\sin^2\\theta\\right)$ [1]<br>\n$\\dfrac{dV}{d\\theta}=0\\Rightarrow\\tan^2\\theta=2\\Rightarrow\\tan\\theta=\\sqrt2$ $\\left(0<\\theta<\\dfrac\\pi2\\right)$ [1]<br>\n$\\dfrac{d^2V}{d\\theta^2}=\\dfrac13\\pi l^3\\cos\\theta\\left(2\\cos^2\\theta-7\\sin^2\\theta\\right)$; with $\\cos^2\\theta=\\dfrac13$, $\\sin^2\\theta=\\dfrac23$ this is negative, so $V$ is maximum [½]<br>\nHence the semi-vertical angle is $\\theta=\\tan^{-1}\\sqrt2$ [½]<br>\n*Alternative (same marks):* with $r^2=l^2-h^2$, $V=\\dfrac13\\pi(l^2-h^2)h$ is maximum at $h=\\dfrac{l}{\\sqrt3}$, giving $r=l\\sqrt{\\dfrac23}$ and $\\tan\\theta=\\dfrac rh=\\sqrt2$.",
+  "model_answer": "*How much to write: 14 lines and a figure · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 250 190\" role=\"img\" aria-label=\"A cone with slant height l and semi-vertical angle theta\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M110,14L40,150\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M110,14L180,150\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M40,150A70,12 0 0 0 180,150\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M40,150A70,12 0 0 1 180,150\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M110,14L110,150\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M110,150L180,150\" stroke=\"#E0B400\" stroke-width=\"3\"/><text x=\"146\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r</text><text x=\"103\" y=\"100\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"158\" y=\"82\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">l</text><text x=\"117\" y=\"68\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">θ</text></svg>\n</figure>\n\nLet the slant height $l$ be fixed and the semi-vertical angle be $\\theta$, with $0<\\theta<\\dfrac\\pi2$. Then $r=l\\sin\\theta$ and $h=l\\cos\\theta$.\n\n<u>Volume in one variable:</u> $V=\\dfrac13\\pi r^2h=\\dfrac13\\pi l^3\\sin^2\\theta\\cos\\theta$\n\n$$\\begin{aligned}\\dfrac{dV}{d\\theta}&=\\dfrac{\\pi l^3}{3}\\left(2\\sin\\theta\\cos^2\\theta-\\sin^3\\theta\\right)\\\\&=\\dfrac{\\pi l^3}{3}\\sin\\theta\\left(2\\cos^2\\theta-\\sin^2\\theta\\right)\\end{aligned}$$\n\n$\\dfrac{dV}{d\\theta}=0$ and $\\sin\\theta\\ne0$, so $\\tan^2\\theta=2$ and $\\tan\\theta=\\sqrt2$.\n\n**Test:** <mark>$\\dfrac{d^2V}{d\\theta^2}=\\dfrac{\\pi l^3}{3}\\cos\\theta\\left(2\\cos^2\\theta-7\\sin^2\\theta\\right)$</mark>\n\nHere $\\cos^2\\theta=\\dfrac13$ and $\\sin^2\\theta=\\dfrac23$, so the bracket is $\\dfrac23-\\dfrac{14}{3}=-4<0$. $V$ is maximum.\n\n$$\\boxed{\\theta=\\tan^{-1}\\sqrt2}$$\n\n*Another way (same marks):* $V=\\dfrac\\pi3(l^2-h^2)h$ is greatest at $h=\\dfrac{l}{\\sqrt3}$. Then $r=\\sqrt2\\,h$.\n\n:::tip Your answer must contain\n- a figure with $l$, $r$, $h$ and $\\theta$\n- $V$ with $l$ constant\n- the test\n- the conclusion in words of the question\n:::\n\n**Marks are lost for:** treating $l$ as a variable, or leaving out the test.",
   "scheme": [
    {
     "step": "Figure: cone with constant slant height $l$ and semi-vertical angle $\\theta$; $r=l\\sin\\theta$, $h=l\\cos\\theta$",
@@ -279,7 +280,7 @@
     "id": "i",
     "stem": "Express the volume $V$ of the box in terms of $x$.",
     "marks": 1,
-    "model_answer": "Length $45-2x$, breadth $24-2x$, height $x$: $V=x(45-2x)(24-2x)=4x^3-138x^2+1080x$ [1]",
+    "model_answer": "Length $45-2x$, breadth $24-2x$, height $x$: $V=x(45-2x)(24-2x)=4x^3-138x^2+1080x$",
     "scheme": [
      {
       "step": "Length $45-2x$, breadth $24-2x$, height $x$: $V=x(45-2x)(24-2x)=4x^3-138x^2+1080x$",
@@ -291,7 +292,7 @@
     "id": "ii",
     "stem": "Find $\\dfrac{dV}{dx}$ in factorised form.",
     "marks": 1,
-    "model_answer": "$\\dfrac{dV}{dx}=12x^2-276x+1080=12(x-5)(x-18)$ [1]",
+    "model_answer": "$\\dfrac{dV}{dx}=12x^2-276x+1080=12(x-5)(x-18)$",
     "scheme": [
      {
       "step": "$\\dfrac{dV}{dx}=12x^2-276x+1080=12(x-5)(x-18)$",
@@ -303,7 +304,7 @@
     "id": "iii",
     "stem": "Find the value of $x$ for which the volume is maximum, and the maximum volume.<br>**OR** Find the interval of $x$ in which $V$ is increasing, and explain why $x=18$ is not acceptable.",
     "marks": 2,
-    "model_answer": "$\\dfrac{dV}{dx}=0\\Rightarrow x=5$ or $18$; $x=18$ is rejected. $\\dfrac{d^2V}{dx^2}=24x-276=-156<0$ at $x=5$ [1]<br>\n$V_{\\max}=5\\times35\\times14=2450$ cm³ at $x=5$ cm [1]<br>\n**OR:** here $0<x<12$. $\\dfrac{dV}{dx}>0$ for $x<5$, so $V$ is increasing on $(0,5)$ [1]. At $x=18$ the breadth $24-2x=-12$ is negative, which is impossible [1].",
+    "model_answer": "$\\dfrac{dV}{dx}=0\\Rightarrow x=5$ or $18$; $x=18$ is rejected. $\\dfrac{d^2V}{dx^2}=24x-276=-156<0$ at $x=5$<br>\n$V_{\\max}=5\\times35\\times14=2450$ cm³ at $x=5$ cm<br>\n**OR:** here $0<x<12$. $\\dfrac{dV}{dx}>0$ for $x<5$, so $V$ is increasing on $(0,5)$. At $x=18$ the breadth $24-2x=-12$ is negative, which is impossible.",
     "scheme": [
      {
       "step": "$\\dfrac{dV}{dx}=0\\Rightarrow x=5$ or $18$; $x=18$ is rejected. $\\dfrac{d^2V}{dx^2}=24x-276=-156<0$ at $x=5$",
@@ -317,7 +318,8 @@
    }
   ],
   "topic": "Optimisation",
-  "hint": "After folding, the base is $(45-2x)$ by $(24-2x)$ and the height is $x$."
+  "hint": "After folding, the base is $(45-2x)$ by $(24-2x)$ and the height is $x$.",
+  "model_answer": "*How much to write: about 14 lines · 7 minutes.*\n\n**(i)** Length $45-2x$, breadth $24-2x$, height $x$: $V=x(45-2x)(24-2x)=4x^3-138x^2+1080x$\n\n**(ii)** $\\dfrac{dV}{dx}=12x^2-276x+1080=12(x-5)(x-18)$\n\n**(iii)** $\\dfrac{dV}{dx}=0\\Rightarrow x=5$ or $18$; $x=18$ is rejected. $\\dfrac{d^2V}{dx^2}=24x-276=-156<0$ at $x=5$<br>\n$V_{\\max}=5\\times35\\times14=2450$ cm³ at $x=5$ cm<br>\n**OR:** here $0<x<12$. $\\dfrac{dV}{dx}>0$ for $x<5$, so $V$ is increasing on $(0,5)$. At $x=18$ the breadth $24-2x=-12$ is negative, which is impossible.\n\n:::tip Your answer must contain\n- $V$ in $x$ alone\n- the derivative <u>in factors</u>\n- the reason for rejecting $x=18$\n:::\n\n**Marks are lost for:** keeping $x=18$, which would make the breadth negative."
  },
  {
   "id": "maths-pyq25-08",
@@ -472,7 +474,8 @@
   ],
   "topic": "Maxima and minima",
   "hint": "Count the lengths: the partition adds one more $y$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  "source_note": "CBSE Class 12 Mathematics board paper 2025 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers.",
+  "model_answer": "*How much to write: about 13 lines · 7 minutes.*\n\n**(i)** Two sides of length $x$, two of length $y$ and the <u>partition</u>, also $y$: $\\boxed{2x+3y=300}$\n\n**(ii)** $y=\\dfrac{300-2x}{3}$\n\n$$A(x)=xy=\\boxed{100x-\\frac23x^2}$$\n\n**(iii)** $A'(x)=100-\\dfrac43x=0$, so the <u>critical point</u> is $x=75$.\n\n$A''(x)=-\\dfrac43<0$: maximum.\n\n<mark>$y=50$, and the greatest area is $75\\times50=3750$ m²</mark>.\n\n**OR:** $A'(x)=\\dfrac43(75-x)$ is positive for $x<75$ and negative for $x>75$. The sign changes from $+$ to $-$, so $x=75$ gives the maximum, 3750 m².\n\n:::tip Your answer must contain\n- three lengths $y$, not two\n- the area in $x$ alone\n- one test, written out\n- the area with its unit, m²\n:::\n\n**Marks are lost for:** forgetting the partition; stopping at $x=75$ without the area."
  },
  {
   "id": "maths-pyq26-07",
@@ -569,6 +572,692 @@
   ],
   "topic": "Maxima and minima",
   "hint": "Revenue = (number of subscribers) × (fee).",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers.",
+  "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n**(i)** 10 leave for each rupee, so $\\boxed{10x}$ subscribers leave.\n\n**(ii)** Subscribers left: $5000-10x$. New fee: $300+x$.\n\n$$\\begin{aligned}R(x)&=(5000-10x)(300+x)\\\\&=\\boxed{1500000+2000x-10x^2}\\end{aligned}$$\n\n**(iii)** $R'(x)=2000-20x=0$, so the <u>critical point</u> is $x=100$.\n\n$R''(x)=-20<0$: <mark>$R$ is maximum at $x=100$</mark>.\n\nThe fee is then ₹400 and the revenue ₹16,00,000.\n\n**OR:** $R'(x)=20(100-x)$. It is positive on $(0,100)$ and negative on $(100,5000)$, so $R$ is <u>increasing</u> on $(0,100)$ and <u>decreasing</u> on $(100,5000)$.\n\n:::tip Your answer must contain\n- both brackets: subscribers left, and new fee\n- $R'(x)=0$ and its solution\n- the test, or the sign on each side\n:::\n\n**Marks are lost for:** multiplying by the old fee; giving ₹400 when $x$ is asked."
+ },
+ {
+  "id": "maths-ch-06-q13",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The volume of a sphere changes with its radius. The rate of change of the volume with respect to the radius, when $r=5$ cm, is",
+  "topic": "Rate of change",
+  "hint": "Differentiate $\\dfrac43\\pi r^3$.",
+  "options": [
+   "$20\\pi$ cm³/cm",
+   "$50\\pi$ cm³/cm",
+   "$100\\pi$ cm³/cm",
+   "$\\dfrac{500\\pi}{3}$ cm³/cm"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dr}=4\\pi r^2=100\\pi$ at $r=5$: the surface area."
+ },
+ {
+  "id": "maths-ch-06-q14",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The interval in which $f(x)=xe^{-x}$ is increasing is",
+  "topic": "Increasing and decreasing functions",
+  "hint": "$e^{-x}$ is always positive; look at the other factor.",
+  "options": [
+   "$(-\\infty,1]$",
+   "$[1,\\infty)$",
+   "$[0,\\infty)$",
+   "$(-\\infty,\\infty)$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $f'(x)=e^{-x}(1-x)$. Since $e^{-x}>0$, the sign is that of $1-x$: positive for $x<1$."
+ },
+ {
+  "id": "maths-ch-06-q15",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "At $x=3$, the function $f(x)=|x-3|+2$",
+  "topic": "Maxima and minima",
+  "hint": "Read the slope on each side of 3.",
+  "options": [
+   "has no critical point",
+   "has $f'(3)=0$",
+   "has a local maximum",
+   "has a local minimum, though it is not differentiable there"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The slope is $-1$ before 3 and $+1$ after it: $-$ to $+$, a local minimum. There is a corner, so $f'(3)$ does not exist."
+ },
+ {
+  "id": "maths-ch-06-q16",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The least value of $f(x)=x^2+\\dfrac{16}{x}$ for $x>0$ is",
+  "topic": "Maxima and minima",
+  "hint": "The question asks for the value, not for $x$.",
+  "options": [
+   "4",
+   "8",
+   "12",
+   "20"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $f'(x)=2x-\\dfrac{16}{x^2}=0$ gives $x^3=8$, $x=2$. $f''(x)=2+\\dfrac{32}{x^3}>0$, so it is the least value: $f(2)=4+8=12$."
+ },
+ {
+  "id": "maths-ch-06-q17",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "If $f'(x)=(x-1)^2(x-4)$, then $f$ has",
+  "topic": "Maxima and minima",
+  "hint": "An even power does not change the sign.",
+  "options": [
+   "a local maximum at 1 and a local minimum at 4",
+   "a local minimum at 4 only",
+   "a local minimum at 1 and a local maximum at 4",
+   "no local extreme point"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $(x-1)^2$ does not change sign at 1. At 4 the sign goes from $-$ to $+$: a local minimum. At 1 there is only a point of inflection."
+ },
+ {
+  "id": "maths-ch-06-q18",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** $f(x)=x^3$ has no local maximum or minimum at $x=0$.<br>**Reason (R):** For $f(x)=x^3$, $f'(0)=0$.",
+  "topic": "Maxima and minima",
+  "hint": "Would $f'(0)=0$ alone prove A?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But $f'(0)=0$ is not the reason: it would rather make us suspect an extreme point. The reason is that $f'(x)=3x^2$ does not change sign at 0."
+ },
+ {
+  "id": "maths-ch-06-q19",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** Every continuous function on the open interval $(0,1)$ has a greatest value.<br>**Reason (R):** Every continuous function on a closed interval $[a,b]$ has a greatest and a least value.",
+  "topic": "Absolute maximum and minimum",
+  "hint": "Try $f(x)=x$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is false: $f(x)=x$ on $(0,1)$ comes near 1 but never reaches it. R is true; it needs the end points."
+ },
+ {
+  "id": "maths-ch-06-q20",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The volume of a cube is increasing at 12 cm³/s. How fast is its surface area increasing when an edge is 6 cm?",
+  "topic": "Rate of change",
+  "hint": "Find $\\dfrac{dx}{dt}$ from the volume first.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dx}{dt}=\\dfrac{4}{x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{dS}{dt}=\\dfrac{48}{x}=8$ cm²/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n**Given:** $\\dfrac{dV}{dt}=12$ cm³/s. <br>**To find:** $\\dfrac{dS}{dt}$ at $x=6$ cm.\n\n$V=x^3$, so $12=3x^2\\dfrac{dx}{dt}$ and $\\dfrac{dx}{dt}=\\dfrac{4}{x^2}$\n\n$S=6x^2$, so <mark>$\\dfrac{dS}{dt}=12x\\cdot\\dfrac{4}{x^2}=\\dfrac{48}{x}$</mark>\n\nAt $x=6$:\n\n$$\\boxed{\\dfrac{dS}{dt}=8\\text{ cm}^2/\\text{s}}$$\n\n:::tip Your answer must contain\n- both relations, $V$ and $S$\n- <u>differentiation with respect to $t$</u>\n- the unit cm²/s\n:::\n\n**Marks are lost for:** using the rate of the volume as if it were the rate of the edge."
+ },
+ {
+  "id": "maths-ch-06-q21",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "For what values of $a$ is $f(x)=ax+\\sin x$ increasing on $\\mathbb R$?",
+  "topic": "Increasing and decreasing functions",
+  "hint": "What is the smallest value of $a+\\cos x$?",
+  "scheme": [
+   {
+    "step": "$f'(x)=a+\\cos x\\ge0$ for all $x$",
+    "marks": 1
+   },
+   {
+    "step": "Least value $a-1\\ge0$, so $a\\ge1$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$f'(x)=a+\\cos x$. It must be $\\ge0$ for <u>every</u> real $x$.\n\nThe smallest value of $\\cos x$ is $-1$, so <mark>the smallest value of $f'(x)$ is $a-1$</mark>.\n\n$$a-1\\ge0\\Rightarrow\\boxed{a\\ge1}$$\n\n:::tip Your answer must contain\n- $f'(x)$\n- the least value of $\\cos x$\n- the inequality with its conclusion\n:::\n\n**Marks are lost for:** testing only one point such as $x=0$, which gives $a\\ge-1$."
+ },
+ {
+  "id": "maths-ch-06-q22",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the least value and the greatest value, if any, of $f(x)=(2x-3)^2+4$ and of $g(x)=6-|x+1|$. Say where each occurs.",
+  "topic": "Maxima and minima",
+  "hint": "No derivative is needed: a square and a modulus are never negative.",
+  "scheme": [
+   {
+    "step": "$f$: least 4 at $x=\\frac32$, no greatest",
+    "marks": 1
+   },
+   {
+    "step": "$g$: greatest 6 at $x=-1$, no least",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>$(2x-3)^2\\ge0$</u>, so $f(x)\\ge4$. <mark>Least value 4 at $x=\\dfrac32$</mark>; no greatest value, since the square grows without limit.\n\n<u>$|x+1|\\ge0$</u>, so $g(x)\\le6$. <mark>Greatest value 6 at $x=-1$</mark>; no least value.\n\n:::tip Your answer must contain\n- the reason: a square or a modulus is at least 0\n- both values with their $x$\n- \"none\" stated for the other two\n:::\n\n**Marks are lost for:** leaving out the missing greatest and least values."
+ },
+ {
+  "id": "maths-ch-06-q23",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "An inverted conical tank has a radius equal to half its depth. Water runs in at 5 m³ per minute. How fast is the water level rising when the water is 10 m deep?",
+  "topic": "Rate of change",
+  "hint": "$r=\\dfrac h2$ at every moment, so write $V$ in $h$ alone.",
+  "scheme": [
+   {
+    "step": "$r=\\dfrac h2$ with figure",
+    "marks": 1
+   },
+   {
+    "step": "$V=\\dfrac{\\pi h^3}{12}$, differentiated",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{1}{5\\pi}$ m/min",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines and a figure · 5 minutes.*\n\n**Given:** $\\dfrac{dV}{dt}=5$ m³/min. <br>**To find:** $\\dfrac{dh}{dt}$ at $h=10$ m.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 236\" role=\"img\" aria-label=\"A cone standing on its point, partly filled, with two similar triangles\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,40A80,14 0 1 0 200,40A80,14 0 1 0 40,40Z\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M40,40L120,210\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M200,40L120,210\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M75.3,115L120,210L164.7,115Z\" class=\"uf\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M75.3,115A44.7,7 0 1 0 164.7,115A44.7,7 0 1 0 75.3,115Z\" class=\"uf\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M75.3,115A44.7,7 0 1 0 164.7,115A44.7,7 0 1 0 75.3,115Z\" class=\"u\" stroke-width=\"1.6\"/><path d=\"M120,40L120,210\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M120,40L200,40\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M120,115L164.7,115\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M222,40L222,210\" stroke-opacity=\"0.6\"/><path d=\"M217,40L227,40\" stroke-opacity=\"0.6\"/><path d=\"M217,210L227,210\" stroke-opacity=\"0.6\"/><text x=\"232\" y=\"130\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">full depth H</text><text x=\"160\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">R</text><path d=\"M58,115L58,210\" stroke-opacity=\"0.6\"/><path d=\"M53,115L63,115\" stroke-opacity=\"0.6\"/><path d=\"M53,210L63,210\" stroke-opacity=\"0.6\"/><text x=\"48\" y=\"167\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"180\" y=\"120\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r</text><path d=\"M174,115L167.7,115\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/></svg>\n</figure>\n\nBy <u>similar triangles</u>, $\\dfrac rh=\\dfrac RH=\\dfrac12$, so $r=\\dfrac h2$.\n\n$V=\\dfrac13\\pi r^2h=\\dfrac{\\pi h^3}{12}$\n\n<mark>$\\dfrac{dV}{dt}=\\dfrac{\\pi h^2}{4}\\cdot\\dfrac{dh}{dt}$</mark>\n\nAt $h=10$: $5=25\\pi\\cdot\\dfrac{dh}{dt}$\n\n$$\\boxed{\\dfrac{dh}{dt}=\\dfrac{1}{5\\pi}\\approx0.064\\text{ m/min}}$$\n\n:::tip Your answer must contain\n- the similar triangles\n- $V$ in one letter before differentiating\n- the unit and the word \"rising\"\n:::\n\n**Marks are lost for:** differentiating $\\dfrac13\\pi r^2h$ with $r$ treated as a constant."
+ },
+ {
+  "id": "maths-ch-06-q24",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A man 1.5 m tall walks away from a lamp post 6 m high at 1.5 m/s. Find (i) the rate at which his shadow lengthens, (ii) the speed of the tip of the shadow.",
+  "topic": "Rate of change",
+  "hint": "Similar triangles tie the shadow $s$ to the distance $l$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{s}{1.5}=\\dfrac{l+s}{6}$, so $l=3s$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{ds}{dt}=0.5$ m/s",
+    "marks": 1
+   },
+   {
+    "step": "Tip: 2 m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines and a figure · 5 minutes.*\n\nLet the man be $l$ m from the post and his shadow $s$ m long. (Draw the post, the man and the two similar triangles.)\n\n<u>Similar triangles:</u> $\\dfrac{s}{1.5}=\\dfrac{l+s}{6}$\n\n$6s=1.5l+1.5s$, so <mark>$l=3s$</mark>\n\n(i) $\\dfrac{dl}{dt}=3\\dfrac{ds}{dt}$, so $1.5=3\\dfrac{ds}{dt}$ and\n\n$$\\boxed{\\dfrac{ds}{dt}=0.5\\text{ m/s}}$$\n\n(ii) The tip is at distance $l+s$ from the post:\n\n$$\\boxed{\\dfrac{d}{dt}(l+s)=1.5+0.5=2\\text{ m/s}}$$\n\n:::tip Your answer must contain\n- the ratio of similar triangles\n- the relation between $l$ and $s$\n- two separate answers with units\n:::\n\n**Marks are lost for:** giving the speed of the tip as the rate of lengthening."
+ },
+ {
+  "id": "maths-ch-06-q25",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the intervals in which $f(x)=2x^3-9x^2+12x+5$ is increasing or decreasing.",
+  "topic": "Increasing and decreasing functions",
+  "hint": "$f'(x)=6(x-1)(x-2)$.",
+  "scheme": [
+   {
+    "step": "$f'(x)=6(x-1)(x-2)$ and its zeros",
+    "marks": 1
+   },
+   {
+    "step": "Sign in each interval",
+    "marks": 1
+   },
+   {
+    "step": "Both conclusions",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n$f'(x)=6x^2-18x+12=6(x-1)(x-2)$\n\n$f'(x)=0$ at $x=1$ and $x=2$. These points make three intervals.\n\n- On $(-\\infty,1)$: $f'(0)=12>0$\n- On $(1,2)$: $f'(1.5)=-1.5<0$\n- On $(2,\\infty)$: $f'(3)=12>0$\n\n<mark>$f'>0$: increasing; $f'<0$: decreasing.</mark>\n\n$$\\boxed{\\begin{aligned}&\\text{increasing: }(-\\infty,1],\\ [2,\\infty)\\\\&\\text{decreasing: }[1,2]\\end{aligned}}$$\n\n:::tip Your answer must contain\n- $f'(x)$ <u>factorised</u>\n- a sign line or one test value per interval\n- both conclusions\n:::\n\n**Marks are lost for:** giving the critical points without the sign in each interval."
+ },
+ {
+  "id": "maths-ch-06-q26",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the absolute maximum and absolute minimum values of $f(x)=\\sin2x-x$ on $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$.",
+  "topic": "Absolute maximum and minimum",
+  "hint": "Four values to compare: two critical points and two ends.",
+  "scheme": [
+   {
+    "step": "$f'(x)=2\\cos2x-1=0$, $x=\\pm\\dfrac\\pi6$",
+    "marks": 1
+   },
+   {
+    "step": "Four values",
+    "marks": 1
+   },
+   {
+    "step": "Maximum $\\dfrac\\pi2$, minimum $-\\dfrac\\pi2$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n$f'(x)=2\\cos2x-1=0\\Rightarrow\\cos2x=\\dfrac12$\n\nHere $2x$ lies in $[-\\pi,\\pi]$, so $2x=\\pm\\dfrac\\pi3$ and $x=\\pm\\dfrac\\pi6$.\n\nValues at the critical points <u>and the ends</u>:\n\n$f\\left(-\\frac\\pi2\\right)=0+\\dfrac\\pi2\\approx1.57$\n\n$f\\left(-\\frac\\pi6\\right)=-\\dfrac{\\sqrt3}{2}+\\dfrac\\pi6\\approx-0.34$\n\n$f\\left(\\frac\\pi6\\right)=\\dfrac{\\sqrt3}{2}-\\dfrac\\pi6\\approx0.34$\n\n$f\\left(\\frac\\pi2\\right)=0-\\dfrac\\pi2\\approx-1.57$\n\n<mark>Both extreme values are at the ends.</mark>\n\n$$\\boxed{\\begin{aligned}&\\text{max }\\tfrac\\pi2\\text{ at }x=-\\tfrac\\pi2\\\\&\\text{min }-\\tfrac\\pi2\\text{ at }x=\\tfrac\\pi2\\end{aligned}}$$\n\n:::tip Your answer must contain\n- both critical points\n- four values of $f$\n- where each extreme value occurs\n:::\n\n**Marks are lost for:** stopping at $x=\\pm\\dfrac\\pi6$ and calling those the absolute values."
+ },
+ {
+  "id": "maths-ch-06-q27",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the local maximum and local minimum values of $f(x)=3x^4-8x^3-18x^2+10$.",
+  "topic": "Maxima and minima",
+  "hint": "$f'(x)=12x(x-3)(x+1)$.",
+  "scheme": [
+   {
+    "step": "$f'(x)=12x(x-3)(x+1)$, zeros $-1,0,3$",
+    "marks": 1
+   },
+   {
+    "step": "Signs of $f''$",
+    "marks": 1
+   },
+   {
+    "step": "Values 10, 3 and −125",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n$f'(x)=12x^3-24x^2-36x=12x(x-3)(x+1)$\n\n$f'(x)=0$ at $x=-1,\\ 0,\\ 3$.\n\n$f''(x)=36x^2-48x-36$\n\n<mark>$f''(-1)=48>0$, $\\ f''(0)=-36<0$, $\\ f''(3)=144>0$</mark>\n\nSo $f$ has a <u>local maximum</u> at 0 and <u>local minima</u> at $-1$ and 3.\n\n$$\\boxed{\\begin{aligned}&\\text{local max }f(0)=10\\\\&\\text{local min }f(-1)=3\\\\&\\text{local min }f(3)=-125\\end{aligned}}$$\n\n:::tip Your answer must contain\n- all three critical points\n- the sign of $f''$ at each\n- the values, not only the points\n:::\n\n**Marks are lost for:** losing the root $x=0$ by dividing $f'(x)=0$ by $x$."
+ },
+ {
+  "id": "maths-ch-06-q28",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find two positive numbers $x$ and $y$ such that $x+y=20$ and $x^2y^3$ is maximum.",
+  "topic": "Optimisation",
+  "hint": "Put $x=20-y$ and factorise the derivative; do not expand.",
+  "scheme": [
+   {
+    "step": "$P=(20-y)^2y^3$",
+    "marks": 1
+   },
+   {
+    "step": "$P'=y^2(20-y)(60-5y)$, $y=12$",
+    "marks": 1
+   },
+   {
+    "step": "Test and $x=8$, $y=12$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n$x=20-y$, so $P=x^2y^3=(20-y)^2y^3$, with $0<y<20$.\n\n$$\\begin{aligned}P'&=-2(20-y)y^3+3(20-y)^2y^2\\\\&=y^2(20-y)(60-5y)\\end{aligned}$$\n\nIn $0<y<20$, $P'=0$ only at $y=12$.\n\n$y^2(20-y)>0$, so the sign of $P'$ is that of $60-5y$: <mark>$+$ before 12 and $-$ after 12, so $P$ is maximum</mark>.\n\n$$\\boxed{x=8,\\quad y=12}$$\n\n:::tip Your answer must contain\n- the product in <u>one variable</u>\n- the derivative in factors\n- a sign-change or second-derivative test\n- both numbers\n:::\n\n**Marks are lost for:** no test for the maximum, or giving only one number."
+ },
+ {
+  "id": "maths-ch-06-q29",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the point on the curve $y^2=4x$ that is nearest to the point $(2,-8)$, and the shortest distance.",
+  "topic": "Optimisation",
+  "hint": "Write the squared distance in $y$, using $x=\\dfrac{y^2}{4}$.",
+  "scheme": [
+   {
+    "step": "$Z=D^2$ in one variable",
+    "marks": 1
+   },
+   {
+    "step": "$Z'=0$ gives $y=-4$",
+    "marks": 1
+   },
+   {
+    "step": "Test, point $(4,-4)$, distance $2\\sqrt5$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\nA point on the curve is $\\left(\\dfrac{y^2}{4},y\\right)$. Distance is least when its <u>square</u> is least:\n\n$$Z=\\left(\\dfrac{y^2}{4}-2\\right)^2+(y+8)^2$$\n\n$$\\begin{aligned}\\dfrac{dZ}{dy}&=y\\left(\\dfrac{y^2}{4}-2\\right)+2(y+8)\\\\&=\\dfrac{y^3}{4}+16\\end{aligned}$$\n\n$\\dfrac{dZ}{dy}=0\\Rightarrow y^3=-64$, $y=-4$ and $x=4$.\n\n<mark>$\\dfrac{d^2Z}{dy^2}=\\dfrac{3y^2}{4}=12>0$, so $Z$ is least.</mark>\n\n$$\\boxed{\\text{point }(4,-4)}$$\n\n$$\\boxed{D=\\sqrt{2^2+4^2}=2\\sqrt5}$$\n\n:::tip Your answer must contain\n- $D^2$ and the reason for using it\n- one variable only\n- the test\n- the point <u>and</u> the distance\n:::\n\n**Marks are lost for:** forgetting the square root at the end, or stopping at $y=-4$."
+ },
+ {
+  "id": "maths-ch-06-q30",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "For what values of $a$ is $f(x)=x^3-ax^2+12x+7$ increasing on $\\mathbb R$?",
+  "topic": "Increasing and decreasing functions",
+  "hint": "A quadratic with positive leading coefficient is never negative when its discriminant is $\\le0$.",
+  "scheme": [
+   {
+    "step": "$f'(x)=3x^2-2ax+12\\ge0$ for all $x$",
+    "marks": 1
+   },
+   {
+    "step": "$4a^2-144\\le0$",
+    "marks": 1
+   },
+   {
+    "step": "$-6\\le a\\le6$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$f'(x)=3x^2-2ax+12$. It must be $\\ge0$ for <u>every</u> real $x$.\n\nThis parabola opens upwards, so <mark>it is never negative exactly when its discriminant is $\\le0$</mark>:\n\n$(2a)^2-4(3)(12)\\le0$\n\n$4a^2\\le144$, so $a^2\\le36$\n\n$$\\boxed{-6\\le a\\le6}$$\n\nAt $a=\\pm6$, $f'$ is zero at one point only, and $f$ is still increasing.\n\n:::tip Your answer must contain\n- the condition for all $x$\n- the discriminant\n- an interval as the answer\n:::\n\n**Marks are lost for:** writing $a\\le6$ only: $a^2\\le36$ has two ends."
+ },
+ {
+  "id": "maths-ch-06-q31",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A square sheet of tin of side 24 cm is made into an open box by cutting equal squares from the corners and folding up the sides. What should be the side of each square so that the volume is maximum? Find that volume.",
+  "topic": "Optimisation",
+  "hint": "$V=x(24-2x)^2$; differentiate it as a product.",
+  "scheme": [
+   {
+    "step": "Figure, variable, $0<x<12$",
+    "marks": 1
+   },
+   {
+    "step": "$V=x(24-2x)^2$",
+    "marks": 1
+   },
+   {
+    "step": "$V'=(24-2x)(24-6x)$, $x=4$",
+    "marks": 1.5
+   },
+   {
+    "step": "Second-derivative test",
+    "marks": 1
+   },
+   {
+    "step": "4 cm and 1024 cm³",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines and a figure · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 230 180\" role=\"img\" aria-label=\"Square sheet with a square cut from each corner\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"10\" width=\"138\" height=\"138\"/><rect x=\"40\" y=\"10\" width=\"23\" height=\"23\" fill=\"#E0B400\" fill-opacity=\"0.45\"/><rect x=\"40\" y=\"125\" width=\"23\" height=\"23\" fill=\"#E0B400\" fill-opacity=\"0.45\"/><rect x=\"155\" y=\"10\" width=\"23\" height=\"23\" fill=\"#E0B400\" fill-opacity=\"0.45\"/><rect x=\"155\" y=\"125\" width=\"23\" height=\"23\" fill=\"#E0B400\" fill-opacity=\"0.45\"/><rect x=\"63\" y=\"33\" width=\"92\" height=\"92\" class=\"u\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"51\" y=\"26\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"109\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">24 − 2x</text><text x=\"109\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">24 cm</text></svg>\n</figure>\n\nLet a square of side $x$ cm be cut from each corner, $0<x<12$. The box has a base of side $(24-2x)$ and height $x$.\n\n<u>Volume in one variable:</u> $V=x(24-2x)^2$\n\n$$\\begin{aligned}\\dfrac{dV}{dx}&=(24-2x)^2-4x(24-2x)\\\\&=(24-2x)(24-6x)\\end{aligned}$$\n\n$\\dfrac{dV}{dx}=0$ gives $x=12$ or $x=4$. At $x=12$ nothing is left for the base, so $x=4$.\n\n$\\dfrac{dV}{dx}=576-192x+12x^2$, so $\\dfrac{d^2V}{dx^2}=24x-192$\n\n<mark>At $x=4$: $\\dfrac{d^2V}{dx^2}=-96<0$, so $V$ is maximum.</mark>\n\n$V=4\\times16^2$\n\n$$\\boxed{\\begin{aligned}&\\text{square of side }4\\text{ cm}\\\\&\\text{volume }1024\\text{ cm}^3\\end{aligned}}$$\n\n:::tip Your answer must contain\n- a figure with $x$ marked\n- $V$ in one variable\n- the reason for rejecting $x=12$\n- the second-derivative test\n- both answers with units\n:::\n\n**Marks are lost for:** no reason for rejecting $x=12$, or no test."
+ },
+ {
+  "id": "maths-ch-06-q32",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A window is a rectangle with a semicircle on top. Its perimeter is 12 m. Find its dimensions so that it lets in the most light.",
+  "topic": "Optimisation",
+  "hint": "The width of the rectangle is $2r$; the line under the semicircle is not part of the perimeter.",
+  "scheme": [
+   {
+    "step": "Figure and perimeter condition",
+    "marks": 1
+   },
+   {
+    "step": "$A=12r-2r^2-\\dfrac{\\pi r^2}{2}$",
+    "marks": 1.5
+   },
+   {
+    "step": "$r=\\dfrac{12}{\\pi+4}$",
+    "marks": 1
+   },
+   {
+    "step": "Second-derivative test",
+    "marks": 0.5
+   },
+   {
+    "step": "Dimensions",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines and a figure · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 240 190\" role=\"img\" aria-label=\"A rectangle with a semicircle on top\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60,90V160H160V90A50,50 0 0 0 60,90\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M60,90L160,90\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M110,90L160,90\" stroke=\"#E0B400\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"90\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"134\" y=\"84\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r</text><text x=\"110\" y=\"178\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2r</text><text x=\"172\" y=\"130\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y</text></svg>\n</figure>\n\nLet the semicircle have radius $r$ and the rectangle be $2r$ by $y$ (in metres).\n\n<u>Perimeter:</u> $2r+2y+\\pi r=12$, so $2y=12-2r-\\pi r$\n\nMost light means the largest area:\n\n$$\\begin{aligned}A&=2ry+\\dfrac{\\pi r^2}{2}\\\\&=r(12-2r-\\pi r)+\\dfrac{\\pi r^2}{2}\\\\&=12r-2r^2-\\dfrac{\\pi r^2}{2}\\end{aligned}$$\n\n$\\dfrac{dA}{dr}=12-4r-\\pi r=0\\Rightarrow r=\\dfrac{12}{\\pi+4}$\n\n<mark>$\\dfrac{d^2A}{dr^2}=-(4+\\pi)<0$, so the area is maximum.</mark>\n\n$2y=12-\\dfrac{12(\\pi+2)}{\\pi+4}=\\dfrac{24}{\\pi+4}$, so $y=\\dfrac{12}{\\pi+4}$\n\n$$\\boxed{\\begin{aligned}\\text{width }2r&=\\tfrac{24}{\\pi+4}\\approx3.36\\text{ m}\\\\\\text{height }y&=\\tfrac{12}{\\pi+4}\\approx1.68\\text{ m}\\end{aligned}}$$\n\nThe semicircle has the same radius, about 1.68 m.\n\n:::tip Your answer must contain\n- a labelled figure\n- the <u>arc</u> $\\pi r$, not $2\\pi r$, in the perimeter\n- area in one variable\n- the test\n- width and height\n:::\n\n**Marks are lost for:** counting the line between the rectangle and the semicircle in the perimeter."
+ },
+ {
+  "id": "maths-ch-06-q33",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Show that the right circular cylinder of greatest volume inside a cone of radius $r$ and height $h$ has one third of the height of the cone. Show also that its volume is $\\dfrac49$ of the volume of the cone.",
+  "topic": "Optimisation",
+  "hint": "Similar triangles: $\\dfrac{h-y}{h}=\\dfrac xr$.",
+  "scheme": [
+   {
+    "step": "Figure and similar triangles",
+    "marks": 1
+   },
+   {
+    "step": "$V=\\pi h\\left(x^2-\\dfrac{x^3}{r}\\right)$",
+    "marks": 1
+   },
+   {
+    "step": "$x=\\dfrac{2r}{3}$",
+    "marks": 1
+   },
+   {
+    "step": "Test",
+    "marks": 1
+   },
+   {
+    "step": "$y=\\dfrac h3$ and the ratio $\\dfrac49$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines and a figure · 10 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 200\" role=\"img\" aria-label=\"A cylinder inside a cone\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M120,14L36,170\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M120,14L204,170\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M36,170A84,13 0 0 0 204,170\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M36,170A84,13 0 0 1 204,170\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M64,118L64,170\"/><path d=\"M176,118L176,170\"/><path d=\"M64,118A56,8 0 1 0 176,118A56,8 0 1 0 64,118Z\" stroke-opacity=\"0.6\"/><path d=\"M64,170A56,8 0 1 0 176,170A56,8 0 1 0 64,170Z\" stroke-opacity=\"0.6\"/><path d=\"M120,14L120,170\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M120,170L176,170\" stroke=\"#E0B400\" stroke-width=\"3\"/><text x=\"146\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"112\" y=\"64\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"168\" y=\"150\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"196\" y=\"190\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r</text></svg>\n</figure>\n\nLet the cylinder have radius $x$ and height $y$. The small cone above it is similar to the whole cone:\n\n<u>Similar triangles:</u> $\\dfrac{h-y}{h}=\\dfrac xr$, so $y=h\\left(1-\\dfrac xr\\right)$\n\n$V=\\pi x^2y=\\pi h\\left(x^2-\\dfrac{x^3}{r}\\right)$\n\n$\\dfrac{dV}{dx}=\\pi h\\left(2x-\\dfrac{3x^2}{r}\\right)=0$\n\nSince $x\\ne0$, $x=\\dfrac{2r}{3}$.\n\n$\\dfrac{d^2V}{dx^2}=\\pi h\\left(2-\\dfrac{6x}{r}\\right)$\n\n<mark>At $x=\\dfrac{2r}{3}$ it is $-2\\pi h<0$, so $V$ is maximum.</mark>\n\n$$\\boxed{y=h\\left(1-\\dfrac23\\right)=\\dfrac h3}$$\n\n$$\\begin{aligned}V&=\\pi\\cdot\\dfrac{4r^2}{9}\\cdot\\dfrac h3\\\\&=\\dfrac49\\cdot\\dfrac13\\pi r^2h\\end{aligned}$$\n\nSo the cylinder fills $\\boxed{\\dfrac49}$ of the cone. Hence proved.\n\n:::tip Your answer must contain\n- the similar triangles\n- $V$ in $x$ alone\n- the test\n- both results\n:::\n\n**Marks are lost for:** treating $r$ or $h$ of the given cone as a variable."
+ },
+ {
+  "id": "maths-ch-06-q34",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A wire 36 m long is cut into two pieces. One is bent into an equilateral triangle, the other into a square. How long should each piece be so that the total area is least?",
+  "topic": "Optimisation",
+  "hint": "Let the sides be $a$ and $b$: $3a+4b=36$.",
+  "scheme": [
+   {
+    "step": "$3a+4b=36$, $b=\\dfrac{36-3a}{4}$",
+    "marks": 1
+   },
+   {
+    "step": "Total area in one variable",
+    "marks": 1
+   },
+   {
+    "step": "$a=\\sqrt3\\,b$",
+    "marks": 1
+   },
+   {
+    "step": "Test",
+    "marks": 1
+   },
+   {
+    "step": "Two lengths",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\nLet the triangle have side $a$ m and the square side $b$ m.\n\n<u>Fixed length:</u> $3a+4b=36$, so $b=\\dfrac{36-3a}{4}$ and $\\dfrac{db}{da}=-\\dfrac34$\n\nTotal area: $A=\\dfrac{\\sqrt3}{4}a^2+b^2$, where $b$ depends on $a$\n\n$$\\begin{aligned}\\dfrac{dA}{da}&=\\dfrac{\\sqrt3}{2}a+2b\\left(-\\dfrac34\\right)\\\\&=\\dfrac{\\sqrt3\\,a-3b}{2}\\end{aligned}$$\n\n$\\dfrac{dA}{da}=0\\Rightarrow a=\\sqrt3\\,b$\n\n<mark>$\\dfrac{d^2A}{da^2}=\\dfrac{\\sqrt3}{2}+\\dfrac98>0$, so the area is least.</mark>\n\n$3\\sqrt3\\,b+4b=36$, so $b=\\dfrac{36}{4+3\\sqrt3}$\n\n$$\\boxed{\\begin{aligned}\\text{square: }4b&=\\tfrac{144}{4+3\\sqrt3}\\approx15.7\\text{ m}\\\\\\text{triangle: }3a&=\\tfrac{108\\sqrt3}{4+3\\sqrt3}\\approx20.3\\text{ m}\\end{aligned}}$$\n\nCheck: $15.7+20.3=36$.\n\n:::tip Your answer must contain\n- the length condition\n- both area formulas\n- $\\dfrac{db}{da}$ used correctly\n- the test\n- the lengths of the <u>pieces</u>, not the sides\n:::\n\n**Marks are lost for:** giving the sides $a$ and $b$ when the question asks for the pieces."
+ },
+ {
+  "id": "maths-ch-06-q35",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "An open tank with a square base and vertical sides must hold 32 m³ of water. Show that the metal needed is least when the depth is half the side of the base, and find that area of metal.",
+  "topic": "Optimisation",
+  "hint": "$S=x^2+4xy$ with $x^2y=32$. There is no lid.",
+  "scheme": [
+   {
+    "step": "$x^2y=32$, $y=\\dfrac{32}{x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$S=x^2+\\dfrac{128}{x}$",
+    "marks": 1
+   },
+   {
+    "step": "$x=4$",
+    "marks": 1
+   },
+   {
+    "step": "Test",
+    "marks": 1
+   },
+   {
+    "step": "$y=2$ is half of $x$; 48 m²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines and a figure · 8 minutes.*\n\nLet the base have side $x$ m and the depth be $y$ m. (Draw the tank with $x$, $x$ and $y$ marked.)\n\n<u>Fixed volume:</u> $x^2y=32$, so $y=\\dfrac{32}{x^2}$\n\nOne base and four sides, no lid:\n\n$S=x^2+4xy=x^2+\\dfrac{128}{x}$\n\n$\\dfrac{dS}{dx}=2x-\\dfrac{128}{x^2}=0\\Rightarrow x^3=64$, $x=4$\n\n<mark>$\\dfrac{d^2S}{dx^2}=2+\\dfrac{256}{x^3}=6>0$ at $x=4$, so $S$ is least.</mark>\n\n$y=\\dfrac{32}{16}=2=\\dfrac x2$: the depth is half the side. Hence shown.\n\n$$\\boxed{S=16+32=48\\text{ m}^2}$$\n\n:::tip Your answer must contain\n- the volume condition\n- <u>five</u> faces, not six\n- the test\n- the comparison of $y$ with $x$\n- the area with its unit\n:::\n\n**Marks are lost for:** adding a lid: the tank is open."
+ },
+ {
+  "id": "maths-ch-06-q36",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**A medicine in the blood.** After a tablet is taken, the concentration of a medicine in a patient's blood is modelled by $C(t)=\\dfrac{20t}{t^2+4}$ mg per litre, where $t$ is the time in hours, $t\\ge0$.",
+  "topic": "Maxima and minima",
+  "hint": "The sign of $C'$ is decided by its numerator.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $C'(t)$.",
+    "marks": 1,
+    "model_answer": "By the <u>quotient rule</u>, $C'(t)=\\dfrac{20(t^2+4)-20t\\cdot2t}{(t^2+4)^2}=\\dfrac{20(4-t^2)}{(t^2+4)^2}$.",
+    "scheme": [
+     {
+      "step": "$C'(t)=\\dfrac{20(4-t^2)}{(t^2+4)^2}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "In which interval of time is the concentration rising?",
+    "marks": 1,
+    "model_answer": "The denominator is positive, so the sign is that of $4-t^2$. $C'(t)>0$ for $0\\le t<2$: the concentration rises during the first 2 hours.",
+    "scheme": [
+     {
+      "step": "$0\\le t<2$ with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "When is the concentration greatest, and how large is it then?<br>**OR** Find how fast the concentration is changing at $t=4$ hours, and say what the sign means.",
+    "marks": 2,
+    "model_answer": "<mark>$C'$ changes from $+$ to $-$ at $t=2$</mark>, so $C$ is greatest there. $C(2)=\\dfrac{40}{8}=\\boxed{5\\text{ mg/L}}$, 2 hours after the tablet.<br>**OR:** $C'(4)=\\dfrac{20(4-16)}{20^2}=-\\dfrac{240}{400}=\\boxed{-0.6}$ mg/L per hour. The minus sign means that the concentration is falling at 0.6 mg/L each hour at that moment.",
+    "scheme": [
+     {
+      "step": "Sign change at $t=2$ (or: $C'(4)$ substituted)",
+      "marks": 1
+     },
+     {
+      "step": "5 mg/L at 2 hours (or: $-0.6$ mg/L per hour, falling)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 7 minutes.*\n\n**(i)** By the <u>quotient rule</u>, $C'(t)=\\dfrac{20(t^2+4)-20t\\cdot2t}{(t^2+4)^2}=\\dfrac{20(4-t^2)}{(t^2+4)^2}$.\n\n**(ii)** The denominator is positive, so the sign is that of $4-t^2$. $C'(t)>0$ for $0\\le t<2$: the concentration rises during the first 2 hours.\n\n**(iii)** <mark>$C'$ changes from $+$ to $-$ at $t=2$</mark>, so $C$ is greatest there. $C(2)=\\dfrac{40}{8}=\\boxed{5\\text{ mg/L}}$, 2 hours after the tablet.<br>**OR:** $C'(4)=\\dfrac{20(4-16)}{20^2}=-\\dfrac{240}{400}=\\boxed{-0.6}$ mg/L per hour. The minus sign means that the concentration is falling at 0.6 mg/L each hour at that moment.\n\n:::tip Your answer must contain\n- the derivative as one fraction\n- the sign of the numerator\n- units: mg/L for an amount, mg/L per hour for a rate\n:::\n\n**Marks are lost for:** giving the time when the greatest concentration is asked."
+ },
+ {
+  "id": "maths-ch-06-q37",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**The running track.** A school marks a 400 m running track round a sports ground. The ground is a rectangle with a semicircle at each short end. The straight sides are $x$ m long and the semicircles have radius $r$ m.<br><svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"A field with straight sides and semicircular ends\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M90,24H210A46,46 0 0 1 210,116H90A46,46 0 0 1 90,24Z\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M90,24L90,116\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M210,24L210,116\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M210,70L210,24\" stroke=\"#E0B400\" stroke-width=\"3\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"222\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r</text><text x=\"150\" y=\"75\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">field</text></svg>",
+  "topic": "Optimisation",
+  "hint": "The dashed lines inside the ground are not part of the track.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the relation between $x$ and $r$.",
+    "marks": 1,
+    "model_answer": "Two straights and two half circles: <u>$2x+2\\pi r=400$</u>, so $x=200-\\pi r$.",
+    "scheme": [
+     {
+      "step": "$2x+2\\pi r=400$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the area $A$ of the rectangular field in terms of $r$.",
+    "marks": 1,
+    "model_answer": "The rectangle is $x$ by $2r$: $A=2r(200-\\pi r)=400r-2\\pi r^2$.",
+    "scheme": [
+     {
+      "step": "$A=400r-2\\pi r^2$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find $r$ and $x$ so that the rectangular field is as large as possible.<br>**OR** Show that if the *whole* enclosed area is to be as large as possible, the ground must be a circle.",
+    "marks": 2,
+    "model_answer": "$\\dfrac{dA}{dr}=400-4\\pi r=0\\Rightarrow r=\\dfrac{100}{\\pi}$. <mark>$\\dfrac{d^2A}{dr^2}=-4\\pi<0$: maximum.</mark> $\\boxed{r=\\dfrac{100}{\\pi}\\approx31.8\\text{ m},\\ x=100\\text{ m}}$<br>**OR:** the whole area is $T=2rx+\\pi r^2=400r-\\pi r^2$. $\\dfrac{dT}{dr}=400-2\\pi r=0\\Rightarrow r=\\dfrac{200}{\\pi}$, and $\\dfrac{d^2T}{dr^2}=-2\\pi<0$: maximum. Then $x=200-\\pi r=0$: no straight sides are left, so the ground is a circle.",
+    "scheme": [
+     {
+      "step": "Derivative zero: $r=\\dfrac{100}{\\pi}$ (or: $r=\\dfrac{200}{\\pi}$)",
+      "marks": 1
+     },
+     {
+      "step": "Test, and $x=100$ m (or: test, and $x=0$, a circle)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 7 minutes.*\n\n**(i)** Two straights and two half circles: <u>$2x+2\\pi r=400$</u>, so $x=200-\\pi r$.\n\n**(ii)** The rectangle is $x$ by $2r$: $A=2r(200-\\pi r)=400r-2\\pi r^2$.\n\n**(iii)** $\\dfrac{dA}{dr}=400-4\\pi r=0\\Rightarrow r=\\dfrac{100}{\\pi}$. <mark>$\\dfrac{d^2A}{dr^2}=-4\\pi<0$: maximum.</mark> $\\boxed{r=\\dfrac{100}{\\pi}\\approx31.8\\text{ m},\\ x=100\\text{ m}}$<br>**OR:** the whole area is $T=2rx+\\pi r^2=400r-\\pi r^2$. $\\dfrac{dT}{dr}=400-2\\pi r=0\\Rightarrow r=\\dfrac{200}{\\pi}$, and $\\dfrac{d^2T}{dr^2}=-2\\pi<0$: maximum. Then $x=200-\\pi r=0$: no straight sides are left, so the ground is a circle.\n\n:::tip Your answer must contain\n- one length condition, one area formula\n- the area in $r$ alone\n- the second-derivative test\n:::\n\n**Marks are lost for:** using $4\\pi r$: two *half* circles make one circle."
  }
 ]
