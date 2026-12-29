@@ -119,11 +119,11 @@ async function privateGuide(page) {
   const kept = () => page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
   const saves = (n, text) => page.waitForFunction(async ([i, t]) => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about))[i]?.ask === t, [n, text]);
   // the tasks: a picture to touch, the real thing with its clock and extras, how it went, and an end
-  // the picture cards: a board that says the word and opens its page, a finger held to leave, a game, a song that waits, a story, an own card
+  // the picture cards: a board that says the word and opens its page, two taps to leave, a game, a song that waits, a story, an own card
   await page.click('.pk-door--wide'); await page.waitForSelector('.pk__board .pk__card');
   await page.click('[data-id="sun"]'); await page.waitForSelector('.pk__said img'); await page.click('[data-id="sky"]'); await page.waitForSelector('[data-id="star"]');
   say(await page.locator('.pk__said img').count() === 2 && /तारा/.test(await page.locator('.pk__board').innerText()), 'the board does not keep what was said, or does not open the page behind a card');
-  await page.click('.pk__x >> nth=0'); say(/cards-talk/.test(page.url()), 'one short tap leaves the cards'); await page.click('.pk__x >> nth=0', { delay: 900 }); await page.waitForSelector('.gd__hero');
+  await page.click('.pk__x >> nth=0'); say(/cards-talk/.test(page.url()), 'one short tap leaves the cards'); await page.click('[data-stay]'); await page.click('[data-x]'); say(await page.locator('.toast:has-text("leave")').count() === 0, 'a message covers the cards'); await page.click('[data-leave]'); await page.waitForSelector('.gd__hero');
   await page.goto(BASE + '#/guide/cards-do-two'); await page.waitForSelector('.pk__pair .pk__card >> nth=1'); for (let i = 0; i < 6; i++) await page.click('[data-done]'); await page.waitForSelector('.pk__end');
   await page.goto(BASE + '#/guide/cards-songs-la'); await page.click('[data-start]'); await page.waitForSelector('.pk__gap.is-turn'); await page.click('.pk__gap'); await page.waitForSelector('.pk__gap.is-full'); await page.waitForSelector('.pk__end');
   await page.goto(BASE + '#/guide/cards-stories-day'); await page.waitForSelector('.pk__pics[data-n="2"]'); await page.click('.pk__lang'); await page.waitForSelector('.pk__page b:text("It is morning.")'); await page.click('[data-next]'); await page.click('[data-next]'); await page.waitForSelector('.pk__end');
