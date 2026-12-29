@@ -15,6 +15,7 @@ Type tags: `S` solve / evaluate · `MCQ` 1-mark objective / A–R · `C` case st
 
 ## Must-know lines and definitions
 
+- **The question of the chapter:** what was differentiated to make this?
 - **Antiderivative of $f$:** a function $F$ with $F'(x)=f(x)$.
 - **Constant of integration:** every indefinite integral ends with $+C$.
 - **Two antiderivatives of the same function:** differ by a constant.
@@ -29,6 +30,13 @@ Type tags: `S` solve / evaluate · `MCQ` 1-mark objective / A–R · `C` case st
 - **Product like $\sin3x\cos2x$:** change it to a sum first.
 - **Integral returns after by parts twice:** call it $I$ and solve for it.
 - **$x$ times trig, limits 0 to $\pi$:** replace $x$ by $\pi-x$ and add.
+- **Two different roots of $x$:** put $x=t^n$, with $n$ clearing both roots.
+- **Top not the derivative of the bottom:** top $=A$(bottom) $+B$(its derivative).
+- **Repeated factor $(x-a)^2$:** two fractions, $\frac{A}{x-a}+\frac{B}{(x-a)^2}$.
+- **Only $x^2$ in a fraction:** write $x^2=y$ to find constants, then go back.
+- **Area function $A(x)=\int_a^xf(t)\,dt$:** its derivative is $f(x)$.
+- **Condition for the fundamental theorem:** $f$ is continuous on all of $[a,b]$.
+- **Only $\sin^2x$ and $\cos^2x$ below:** divide top and bottom by $\cos^2x$.
 - **Checking an indefinite integral:** differentiate the answer; you must get the integrand.
 - **Not in boards 2026–27:** definite integral as the limit of a sum.
 
@@ -145,7 +153,7 @@ Zeros and sign of the inside on each piece [1] → split the integral with the c
 ## Quick 1-mark facts (MCQ, A–R)
 
 - Value of $\int e^x\left(\dfrac1x-\dfrac1{x^2}\right)dx$: $\dfrac{e^x}{x}+C$.
-- Value of $\int e^x\sec x(1+\tan x)\,dx$: $e^x\sec x+C$.
+- Value of $\int e^x\sec x(1+\tan x)\,dx$: $e^x\sec x+C.$
 - Value of $\int\dfrac{dx}{\sin^2x\cos^2x}$: $\tan x-\cot x+C$.
 - Value of $\int\tan^2x\,dx$: $\tan x-x+C$.
 - Value of $\int\dfrac{dx}{e^x+e^{-x}}$: $\tan^{-1}(e^x)+C$.
@@ -157,6 +165,8 @@ Zeros and sign of the inside on each piece [1] → split the integral with the c
 - Value of $\int_0^{\pi/2}\log\sin x\,dx$: $-\dfrac\pi2\log2$.
 - Value of $\int_a^b\dfrac{f(x)}{f(x)+f(a+b-x)}\,dx$: $\dfrac{b-a}{2}$.
 - Value of $\dfrac{d}{dx}\int f(x)\,dx$: $f(x)$.
+- Value of $\dfrac{d}{dx}\int_0^xt\sin t\,dt$: $x\sin x$.
+- Value of $\int_0^a\sqrt{a^2-x^2}\,dx$: $\dfrac{\pi a^2}{4}$, a quarter circle.
 
 ## Mark-losing traps
 
@@ -182,6 +192,14 @@ The two log formulas differ: $\dfrac{x-a}{x+a}$ for $x^2-a^2$, $\dfrac{a+x}{a-x}
 
 :::tip Choosing the method
 Look before integrating: simplify, substitution, special forms, partial fractions, by parts. With limits, check for a property first.
+:::
+
+:::tip Integrating across a break
+$\int_{-1}^{1}\frac{dx}{x^2}$ is not $-2$: the curve breaks at 0, so the theorem fails.
+:::
+
+:::tip The squared fraction
+$\int\frac{dx}{(x-a)^2}=-\frac{1}{x-a}+C$, not a log.
 :::
 
 :::tip By parts twice
