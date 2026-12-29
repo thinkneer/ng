@@ -110,7 +110,8 @@
   ],
   "answer": "A",
   "model_answer": "**(A)** Symmetry about both axes means the whole area is 4 times the first-quadrant area. R explains A.",
-  "topic": "Area of a circle"
+  "topic": "Area of a circle",
+  "hint": "How many equal quarters does the circle have, and why?"
  },
  {
   "id": "maths-ch-08-q07",
@@ -120,27 +121,19 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the area of the region bounded by the curve $y^2=x$ and the lines $x=1$, $x=4$ and the $x$-axis in the first quadrant.",
-  "model_answer": "In the first quadrant $y=\\sqrt x$ (sketch) [½]<br>\n$A=\\displaystyle\\int_1^4\\sqrt x\\,dx$ [½]<br>\n$=\\left[\\dfrac23x^{3/2}\\right]_1^4=\\dfrac23(8-1)$ [½]<br>\n$=\\dfrac{14}{3}$ sq. units [½]",
+  "topic": "Area under a parabola",
+  "hint": "First quadrant means $y=+\\sqrt x$.",
   "scheme": [
    {
-    "step": "In the first quadrant $y=\\sqrt x$ (sketch)",
-    "marks": 0.5
+    "step": "$A=\\displaystyle\\int_1^4\\sqrt x\\,dx$, with a sketch",
+    "marks": 1
    },
    {
-    "step": "$A=\\displaystyle\\int_1^4\\sqrt x\\,dx$",
-    "marks": 0.5
-   },
-   {
-    "step": "$=\\left[\\dfrac23x^{3/2}\\right]_1^4=\\dfrac23(8-1)$",
-    "marks": 0.5
-   },
-   {
-    "step": "$=\\dfrac{14}{3}$ sq. units",
-    "marks": 0.5
+    "step": "$\\dfrac23(8-1)=\\dfrac{14}{3}$ sq. units",
+    "marks": 1
    }
   ],
-  "topic": "Area under a parabola",
-  "hint": "First quadrant means $y=+\\sqrt x$."
+  "model_answer": "*How much to write: about 6 lines, with a sketch · 3 minutes.*\n\nIn the first quadrant <u>$y=\\sqrt x$</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"y = root x from 1 to 4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,140L264,140\" stroke-opacity=\"0.6\"/><path d=\"M40,152L40,14\" stroke-opacity=\"0.6\"/><path d=\"M88,96L91,94.6L94,93.3L97,92.1L100,90.8L103,89.6L106,88.4L109,87.2L112,86.1L115,85L118,83.9L121,82.8L124,81.8L127,80.8L130,79.8L133,78.8L136,77.8L139,76.8L142,75.9L145,74.9L148,74L151,73.1L154,72.2L157,71.3L160,70.4L163,69.6L166,68.7L169,67.9L172,67L175,66.2L178,65.4L181,64.6L184,63.8L187,63L190,62.2L193,61.4L196,60.7L199,59.9L202,59.2L205,58.4L208,57.7L211,57L214,56.2L217,55.5L220,54.8L223,54.1L226,53.4L229,52.7L232,52L232,140L88,140Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"151.2\" y=\"71.8\" width=\"8\" height=\"68.2\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><path d=\"M40,140L44.5,126.5L49,120.9L53.5,116.7L58,113.1L62.5,109.9L67,107L71.5,104.4L76,101.9L80.5,99.6L85,97.4L89.5,95.3L94,93.3L98.5,91.4L103,89.6L107.5,87.8L112,86.1L116.5,84.5L121,82.8L125.5,81.3L130,79.8L134.5,78.3L139,76.8L143.5,75.4L148,74L152.5,72.6L157,71.3L161.5,70L166,68.7L170.5,67.5L175,66.2L179.5,65L184,63.8L188.5,62.6L193,61.4L197.5,60.3L202,59.2L206.5,58.1L211,57L215.5,55.9L220,54.8L224.5,53.7L229,52.7L233.5,51.7L238,50.6L242.5,49.6L247,48.6L251.5,47.6L256,46.7\" class=\"u\" stroke-width=\"2.4\"/><text x=\"88\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"232\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"155.2\" y=\"47.6\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y² = x</text></svg>\n</figure>\n\n$$\\begin{aligned}A&=\\int_1^4\\sqrt x\\,dx=\\left[\\frac23x^{3/2}\\right]_1^4\\\\&=\\frac23(8-1)\\end{aligned}$$\n\n$$\\boxed{\\frac{14}{3}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the sketch with one strip\n- both limits put in\n- \"sq. units\"\n:::\n\n**Marks are lost for:** writing $4^{3/2}=6$. It is $(\\sqrt4)^3=8$."
  },
  {
   "id": "maths-ch-08-q08",
@@ -150,27 +143,19 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Find the area bounded by the curve $y=\\sin x$ and the $x$-axis between $x=0$ and $x=\\dfrac{3\\pi}{2}$.",
-  "model_answer": "$\\sin x\\ge0$ on $[0,\\pi]$ and $\\sin x\\le0$ on $\\left[\\pi,\\dfrac{3\\pi}{2}\\right]$ [½]<br>\n$A=\\displaystyle\\int_0^\\pi\\sin x\\,dx+\\left|\\int_\\pi^{3\\pi/2}\\sin x\\,dx\\right|$ [½]<br>\n$=2+|-1|$ [½]<br>\n$=3$ sq. units [½]",
+  "topic": "Curve crossing the axis",
+  "hint": "Split the integral at $x=\\pi$, where the curve crosses the axis.",
   "scheme": [
    {
-    "step": "$\\sin x\\ge0$ on $[0,\\pi]$ and $\\sin x\\le0$ on $\\left[\\pi,\\dfrac{3\\pi}{2}\\right]$",
-    "marks": 0.5
+    "step": "Split at $x=\\pi$, with the modulus on the second part",
+    "marks": 1
    },
    {
-    "step": "$A=\\displaystyle\\int_0^\\pi\\sin x\\,dx+\\left|\\int_\\pi^{3\\pi/2}\\sin x\\,dx\\right|$",
-    "marks": 0.5
-   },
-   {
-    "step": "$=2+|-1|$",
-    "marks": 0.5
-   },
-   {
-    "step": "$=3$ sq. units",
-    "marks": 0.5
+    "step": "$2+|-1|=3$ sq. units",
+    "marks": 1
    }
   ],
-  "topic": "Curve crossing the axis",
-  "hint": "Split the integral at $x=\\pi$, where the curve crosses the axis."
+  "model_answer": "*How much to write: about 6 lines, with a sketch · 3 minutes.*\n\n<u>$\\sin x\\ge0$ on $[0,\\pi]$ and $\\sin x\\le0$ on $\\left[\\pi,\\dfrac{3\\pi}{2}\\right]$</u>, so split at $\\pi$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 152\" role=\"img\" aria-label=\"y = sin x from 0 to 3 pi by 2\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16,80L264,80\" stroke-opacity=\"0.6\"/><path d=\"M30,146L30,12\" stroke-opacity=\"0.6\"/><path d=\"M30,80L32.7,76.6L35.5,73.2L38.2,69.9L41,66.5L43.7,63.3L46.5,60.1L49.2,57L52,54L54.7,51.1L57.5,48.3L60.2,45.7L63,43.2L65.7,40.9L68.5,38.7L71.2,36.8L74,35L76.7,33.4L79.5,32L82.2,30.8L85,29.8L87.7,29L90.5,28.4L93.2,28.1L96,28L98.7,28.1L101.5,28.4L104.2,29L107,29.8L109.7,30.8L112.5,32L115.2,33.4L118,35L120.7,36.8L123.5,38.7L126.2,40.9L129,43.2L131.7,45.7L134.5,48.3L137.2,51.1L140,54L142.7,57L145.5,60.1L148.2,63.3L151,66.5L153.7,69.9L156.4,73.2L159.2,76.6L161.9,80L161.9,80L30,80Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M161.9,80L163.3,81.7L164.7,83.4L166.1,85.1L167.4,86.8L168.8,88.5L170.2,90.1L171.6,91.8L172.9,93.5L174.3,95.1L175.7,96.7L177.1,98.3L178.4,99.9L179.8,101.5L181.2,103L182.6,104.5L183.9,106L185.3,107.5L186.7,108.9L188.1,110.3L189.4,111.7L190.8,113L192.2,114.3L193.6,115.5L194.9,116.8L196.3,118L197.7,119.1L199.1,120.2L200.4,121.3L201.8,122.3L203.2,123.2L204.6,124.2L205.9,125L207.3,125.9L208.7,126.6L210.1,127.4L211.4,128L212.8,128.7L214.2,129.2L215.6,129.8L216.9,130.2L218.3,130.6L219.7,131L221,131.3L222.4,131.6L223.8,131.7L225.2,131.9L226.5,132L227.9,132L227.9,80L161.9,80Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M30,80L34.7,74.2L39.5,68.4L44.2,62.8L48.9,57.4L53.6,52.3L58.4,47.5L63.1,43.1L67.8,39.2L72.6,35.9L77.3,33.1L82,30.8L86.7,29.3L91.5,28.3L96.2,28L100.9,28.4L105.6,29.4L110.4,31L115.1,33.3L119.8,36.2L124.6,39.6L129.3,43.5L134,47.9L138.7,52.7L143.5,57.9L148.2,63.3L152.9,68.9L157.7,74.7L162.4,80.5L167.1,86.4L171.8,92.1L176.6,97.7L181.3,103.1L186,108.2L190.8,112.9L195.5,117.2L200.2,121.1L204.9,124.4L209.7,127.2L214.4,129.3L219.1,130.9L223.9,131.8L228.6,132L233.3,131.6L238,130.5L242.8,128.8L247.5,126.5L252.2,123.5L256.9,120.1\" class=\"u\" stroke-width=\"2.4\"/><text x=\"167.9\" y=\"74\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">π</text><text x=\"227.9\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3π/2</text></svg>\n</figure>\n\n$$A=\\int_0^{\\pi}\\sin x\\,dx+\\left|\\int_{\\pi}^{3\\pi/2}\\sin x\\,dx\\right|$$\n\n<mark>$A=2+|-1|$</mark>\n\n$$\\boxed{3\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the split at $\\pi$\n- the modulus on the second part\n:::\n\n**Marks are lost for:** integrating straight across, which gives 1."
  },
  {
   "id": "maths-ch-08-q09",
@@ -180,23 +165,23 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Sketch the graph of $y=|x-1|$ and, using integration, find the area bounded by it, the $x$-axis and the lines $x=-1$ and $x=3$.",
-  "model_answer": "Sketch: V-shaped graph with corner at $(1,0)$, passing through $(-1,2)$ and $(3,2)$; region shaded between $x=-1$ and $x=3$ [1]<br>\n$A=\\displaystyle\\int_{-1}^{1}(1-x)\\,dx+\\int_1^3(x-1)\\,dx$ [1]<br>\n$=\\left[x-\\dfrac{x^2}{2}\\right]_{-1}^{1}+\\left[\\dfrac{x^2}{2}-x\\right]_1^3=2+2=4$ sq. units [1]",
+  "topic": "Area under a modulus graph",
+  "hint": "$|x-1|=1-x$ for $x<1$ and $x-1$ for $x\\ge1$.",
   "scheme": [
    {
-    "step": "Sketch: V-shaped graph with corner at $(1,0)$, passing through $(-1,2)$ and $(3,2)$; region shaded between $x=-1$ and $x=3$",
+    "step": "V-shaped sketch with the region shaded",
     "marks": 1
    },
    {
-    "step": "$A=\\displaystyle\\int_{-1}^{1}(1-x)\\,dx+\\int_1^3(x-1)\\,dx$",
+    "step": "Two integrals, split at $x=1$",
     "marks": 1
    },
    {
-    "step": "$=\\left[x-\\dfrac{x^2}{2}\\right]_{-1}^{1}+\\left[\\dfrac{x^2}{2}-x\\right]_1^3=2+2=4$ sq. units",
+    "step": "$2+2=4$ sq. units",
     "marks": 1
    }
   ],
-  "topic": "Area under a modulus graph",
-  "hint": "$|x-1|=1-x$ for $x<1$ and $x-1$ for $x\\ge1$."
+  "model_answer": "*How much to write: about 8 lines, with a sketch · 5 minutes.*\n\n<u>$|x-1|=1-x$ for $x<1$, and $x-1$ for $x\\ge1$.</u> The graph is a V with its corner at $(1,0)$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"y = |x - 1| from -1 to 3\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,140L264,140\" stroke-opacity=\"0.6\"/><path d=\"M90,152L90,14\" stroke-opacity=\"0.6\"/><path d=\"M46,52L90,96L134,140L134,140L46,140Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M134,140L178,96L222,52L222,140L134,140Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M28.4,34.4L134,140L239.6,34.4\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M46,140L46,52\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M222,140L222,52\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><text x=\"46\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−1</text><text x=\"134\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"222\" y=\"156\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"229\" y=\"96\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"39\" y=\"96\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2</text></svg>\n</figure>\n\n<mark>$A=\\displaystyle\\int_{-1}^{1}(1-x)\\,dx+\\int_1^3(x-1)\\,dx$</mark>\n\n$$\\begin{aligned}&=\\left[x-\\frac{x^2}{2}\\right]_{-1}^{1}+\\left[\\frac{x^2}{2}-x\\right]_1^3\\\\&=2+2\\end{aligned}$$\n\n$$\\boxed{4\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the V with $-1$, 1 and 3 marked\n- two integrals\n- \"sq. units\"\n:::\n\n**Marks are lost for:** one integral of $x-1$ from $-1$ to 3, which gives 0."
  },
  {
   "id": "maths-ch-08-q10",
@@ -206,31 +191,23 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Using integration, find the area of the smaller region cut off from the circle $x^2+y^2=4$ by the line $x=1$.",
-  "model_answer": "Sketch: circle of radius 2, line $x=1$, smaller region to the right of the line shaded [½]<br>\nBy symmetry about the $x$-axis, $A=2\\displaystyle\\int_1^2\\sqrt{4-x^2}\\,dx$ [½]<br>\n$=2\\left[\\dfrac x2\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac x2\\right]_1^2$ [1]<br>\n$=2\\left[\\pi-\\dfrac{\\sqrt3}{2}-\\dfrac\\pi3\\right]$ [½]<br>\n$=\\left(\\dfrac{4\\pi}{3}-\\sqrt3\\right)$ sq. units [½]",
+  "topic": "Circle and a line",
+  "hint": "The region runs from $x=1$ to $x=2$; use $\\int\\sqrt{a^2-x^2}\\,dx$ with $a=2$.",
   "scheme": [
    {
-    "step": "Sketch: circle of radius 2, line $x=1$, smaller region to the right of the line shaded",
-    "marks": 0.5
-   },
-   {
-    "step": "By symmetry about the $x$-axis, $A=2\\displaystyle\\int_1^2\\sqrt{4-x^2}\\,dx$",
-    "marks": 0.5
-   },
-   {
-    "step": "$=2\\left[\\dfrac x2\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac x2\\right]_1^2$",
+    "step": "Sketch and $A=2\\displaystyle\\int_1^2\\sqrt{4-x^2}\\,dx$",
     "marks": 1
    },
    {
-    "step": "$=2\\left[\\pi-\\dfrac{\\sqrt3}{2}-\\dfrac\\pi3\\right]$",
-    "marks": 0.5
+    "step": "$2\\left[\\dfrac x2\\sqrt{4-x^2}+2\\sin^{-1}\\dfrac x2\\right]_1^2$",
+    "marks": 1
    },
    {
-    "step": "$=\\left(\\dfrac{4\\pi}{3}-\\sqrt3\\right)$ sq. units",
-    "marks": 0.5
+    "step": "$\\left(\\dfrac{4\\pi}{3}-\\sqrt3\\right)$ sq. units",
+    "marks": 1
    }
   ],
-  "topic": "Circle and a line",
-  "hint": "The region runs from $x=1$ to $x=2$; use $\\int\\sqrt{a^2-x^2}\\,dx$ with $a=2$."
+  "model_answer": "*How much to write: about 9 lines, with a sketch · 6 minutes.*\n\nThe smaller part runs from $x=1$ to $x=2$. <u>It is symmetric about the $x$-axis.</u>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Circle of radius 2 cut by x = 1\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,86L264,86\" stroke-opacity=\"0.6\"/><path d=\"M120,166L120,6\" stroke-opacity=\"0.6\"/><path d=\"M156,23.6L156.8,24.1L157.5,24.5L158.2,25L159,25.5L159.8,26L160.5,26.5L161.2,27L162,27.5L162.8,28.1L163.5,28.6L164.2,29.2L165,29.8L165.8,30.4L166.5,31L167.2,31.7L168,32.3L168.8,33L169.5,33.7L170.2,34.4L171,35.2L171.8,35.9L172.5,36.7L173.2,37.5L174,38.4L174.8,39.2L175.5,40.1L176.2,41.1L177,42L177.8,43L178.5,44L179.2,45.1L180,46.2L180.8,47.4L181.5,48.6L182.2,49.8L183,51.1L183.8,52.5L184.5,54L185.2,55.6L186,57.2L186.8,59L187.5,60.9L188.2,63.1L189,65.4L189.8,68.1L190.5,71.4L191.2,75.6L192,86L192,86L191.2,96.4L190.5,100.6L189.8,103.9L189,106.6L188.2,108.9L187.5,111.1L186.8,113L186,114.8L185.2,116.4L184.5,118L183.8,119.5L183,120.9L182.2,122.2L181.5,123.4L180.8,124.6L180,125.8L179.2,126.9L178.5,128L177.8,129L177,130L176.2,130.9L175.5,131.9L174.8,132.8L174,133.6L173.2,134.5L172.5,135.3L171.8,136.1L171,136.8L170.2,137.6L169.5,138.3L168.8,139L168,139.7L167.2,140.3L166.5,141L165.8,141.6L165,142.2L164.2,142.8L163.5,143.4L162.8,143.9L162,144.5L161.2,145L160.5,145.5L159.8,146L159,146.5L158.2,147L157.5,147.5L156.8,147.9L156,148.4Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"166.9\" y=\"34.6\" width=\"7\" height=\"51.4\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><circle cx=\"120\" cy=\"86\" r=\"72\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M156,8L156,164\"/><text x=\"163\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x = 1</text><text x=\"198\" y=\"102\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"112\" y=\"102\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>\n</figure>\n\n<mark>$A=2\\displaystyle\\int_1^2\\sqrt{4-x^2}\\,dx$</mark>\n\n$$\\begin{aligned}&=2\\left[\\frac x2\\sqrt{4-x^2}+2\\sin^{-1}\\frac x2\\right]_1^2\\\\&=2\\left[\\pi-\\frac{\\sqrt3}{2}-\\frac\\pi3\\right]\\end{aligned}$$\n\n$$\\boxed{\\left(\\frac{4\\pi}{3}-\\sqrt3\\right)\\text{ sq. units}}$$\n\nCheck: about 2.46, less than a quarter of the disc.\n\n:::tip Your answer must contain\n- the sketch with the smaller part shaded\n- the factor 2 \"by symmetry\"\n- both terms at the lower limit\n:::\n\n**Marks are lost for:** taking the lower limit as 0, or leaving out $\\dfrac{\\sqrt3}{2}$ at $x=1$."
  },
  {
   "id": "maths-ch-08-q11",
@@ -240,31 +217,27 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Using integration, find the area of the triangular region whose vertices are $A(-1,1)$, $B(0,5)$ and $C(3,2)$.",
-  "model_answer": "Sketch of triangle $ABC$ with the ordinate through $B$ ($x=0$) [½]<br>\nEquations of the sides: $AB$: $y=4x+5$; $BC$: $y=5-x$; $AC$: $y=\\dfrac14(x+5)$ [1½]<br>\nArea $=\\displaystyle\\int_{-1}^{0}(4x+5)\\,dx+\\int_0^3(5-x)\\,dx-\\int_{-1}^{3}\\dfrac14(x+5)\\,dx$ [1]<br>\n$=\\left[2x^2+5x\\right]_{-1}^{0}+\\left[5x-\\dfrac{x^2}{2}\\right]_0^3-\\dfrac14\\left[\\dfrac{x^2}{2}+5x\\right]_{-1}^{3}$ [1]<br>\n$=3+\\dfrac{21}{2}-6=\\dfrac{15}{2}$ sq. units [1]",
+  "topic": "Triangle by integration",
+  "hint": "Find the three lines. The area is (under $AB$) + (under $BC$) − (under $AC$).",
   "scheme": [
    {
-    "step": "Sketch of triangle $ABC$ with the ordinate through $B$ ($x=0$)",
-    "marks": 0.5
+    "step": "Sketch and the equations of the three sides",
+    "marks": 2
    },
    {
-    "step": "Equations of the sides: $AB$: $y=4x+5$; $BC$: $y=5-x$; $AC$: $y=\\dfrac14(x+5)$",
-    "marks": 1.5
-   },
-   {
-    "step": "Area $=\\displaystyle\\int_{-1}^{0}(4x+5)\\,dx+\\int_0^3(5-x)\\,dx-\\int_{-1}^{3}\\dfrac14(x+5)\\,dx$",
+    "step": "Area written as three integrals with the right limits",
     "marks": 1
    },
    {
-    "step": "$=\\left[2x^2+5x\\right]_{-1}^{0}+\\left[5x-\\dfrac{x^2}{2}\\right]_0^3-\\dfrac14\\left[\\dfrac{x^2}{2}+5x\\right]_{-1}^{3}$",
+    "step": "The integrals: 3, $\\dfrac{21}{2}$ and 6",
     "marks": 1
    },
    {
-    "step": "$=3+\\dfrac{21}{2}-6=\\dfrac{15}{2}$ sq. units",
+    "step": "$\\dfrac{15}{2}$ sq. units",
     "marks": 1
    }
   ],
-  "topic": "Triangle by integration",
-  "hint": "Find the three lines. The area is (under $AB$) + (under $BC$) − (under $AC$)."
+  "model_answer": "*How much to write: about 13 lines, with a sketch · 8 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 178\" role=\"img\" aria-label=\"Triangle with corners (-1, 1), (0, 5), (3, 2)\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,158L264,158\" stroke-opacity=\"0.6\"/><path d=\"M86,166L86,10\" stroke-opacity=\"0.6\"/><path d=\"M38,131L86,23L230,104Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M38,131L86,23L230,104Z\" class=\"u\" stroke-width=\"2.4\"/><text x=\"28\" y=\"135\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"98\" y=\"25\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"242\" y=\"108\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"38\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−1</text><text x=\"230\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M86,158L86,23\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/></svg>\n</figure>\n\n**Sides:**<br>$AB$: $y=4x+5$<br>$BC$: $y=5-x$<br>$AC$: $y=\\dfrac14(x+5)$\n\n<u>The top edge changes at B, where $x=0$.</u>\n\n$$\\begin{aligned}A&=\\int_{-1}^{0}(4x+5)\\,dx+\\int_0^3(5-x)\\,dx\\\\&\\quad-\\int_{-1}^{3}\\frac{x+5}{4}\\,dx\\end{aligned}$$\n\n1st: $\\left[2x^2+5x\\right]_{-1}^0=3$\n\n2nd: $\\left[5x-\\dfrac{x^2}{2}\\right]_0^3=\\dfrac{21}{2}$\n\n3rd: $\\dfrac14\\left[\\dfrac{x^2}{2}+5x\\right]_{-1}^3=6$\n\n<mark>$A=3+\\dfrac{21}{2}-6$</mark>\n\n$$\\boxed{\\frac{15}{2}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the sketch\n- three correct equations\n- top minus bottom\n- \"sq. units\"\n:::\n\n**Marks are lost for:** subtracting the area under $AC$ over only half of its length."
  },
  {
   "id": "maths-ch-08-q12",
@@ -279,7 +252,7 @@
     "id": "i",
     "stem": "Find the points where the line meets the parabola.",
     "marks": 1,
-    "model_answer": "$x^2=4\\Rightarrow x=\\pm2$: the points are $(-2,4)$ and $(2,4)$ [1]",
+    "model_answer": "$x^2=4\\Rightarrow x=\\pm2$: the points are $(-2,4)$ and $(2,4)$",
     "scheme": [
      {
       "step": "$x^2=4\\Rightarrow x=\\pm2$: the points are $(-2,4)$ and $(2,4)$",
@@ -291,7 +264,7 @@
     "id": "ii",
     "stem": "Using horizontal strips, write the area of the region as a definite integral.",
     "marks": 1,
-    "model_answer": "On the right half $x=\\sqrt y$; by symmetry about the $y$-axis, $A=2\\displaystyle\\int_0^4\\sqrt y\\,dy$ [1]",
+    "model_answer": "On the right half $x=\\sqrt y$; by symmetry about the $y$-axis, $A=2\\displaystyle\\int_0^4\\sqrt y\\,dy$",
     "scheme": [
      {
       "step": "On the right half $x=\\sqrt y$; by symmetry about the $y$-axis, $A=2\\displaystyle\\int_0^4\\sqrt y\\,dy$",
@@ -303,7 +276,7 @@
     "id": "iii",
     "stem": "Find the area of glass needed.<br>**OR** A horizontal bar is fixed along $y=1$. Find the area of glass above the bar.",
     "marks": 2,
-    "model_answer": "$A=2\\left[\\dfrac23y^{3/2}\\right]_0^4$ [1]<br>\n$=\\dfrac43\\times8=\\dfrac{32}{3}$ m² [1]<br>\n**OR:** $A=2\\displaystyle\\int_1^4\\sqrt y\\,dy=\\dfrac43\\left[y^{3/2}\\right]_1^4$ [1] $=\\dfrac43(8-1)=\\dfrac{28}{3}$ m² [1].",
+    "model_answer": "$A=2\\left[\\dfrac23y^{3/2}\\right]_0^4=\\dfrac43\\times8=\\dfrac{32}{3}$ m².<br>**OR:** $A=2\\displaystyle\\int_1^4\\sqrt y\\,dy=\\dfrac43(8-1)=\\dfrac{28}{3}$ m².",
     "scheme": [
      {
       "step": "$A=2\\left[\\dfrac23y^{3/2}\\right]_0^4$",
@@ -317,7 +290,8 @@
    }
   ],
   "topic": "Horizontal strips",
-  "hint": "A horizontal strip at height $y$ runs from $x=-\\sqrt y$ to $x=\\sqrt y$."
+  "hint": "A horizontal strip at height $y$ runs from $x=-\\sqrt y$ to $x=\\sqrt y$.",
+  "model_answer": "*How much to write: about 8 lines · 6 minutes in all.*\n\n**(i)** $x^2=4$ gives $x=\\pm2$. The points are $(-2,4)$ and $(2,4)$.\n\n**(ii)** <u>A sleeping strip at height $y$ runs from $-\\sqrt y$ to $\\sqrt y$.</u> So\n\n$$A=2\\int_0^4\\sqrt y\\,dy$$\n\n**(iii)** \n\n$$A=2\\left[\\frac23y^{3/2}\\right]_0^4=\\frac43\\times8$$\n\n$$\\boxed{\\frac{32}{3}\\text{ m}^2}$$\n\n<mark>Check: two thirds of the 4 × 4 box is $\\dfrac{32}{3}$.</mark>\n\n**OR:** above the bar, $2\\displaystyle\\int_1^4\\sqrt y\\,dy=\\dfrac43(8-1)=\\dfrac{28}{3}$ m².\n\n:::tip Your answer must contain\n- both points\n- the factor 2\n- the unit m²\n:::\n\n**Marks are lost for:** using $y$-limits for an integral in $dx$."
  },
  {
   "id": "maths-pyq25-17",
@@ -438,6 +412,662 @@
   ],
   "topic": "Area of a circle",
   "hint": "First quadrant × 4, with $\\int\\sqrt{a^2-x^2}\\,dx$.",
-  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+  "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers.",
+  "model_answer": "*How much to write: a diagram and about 7 lines · 6 minutes in all.*\n\n**(i)** Two concentric circles with centre at the origin: $C_1$ of radius 8 and $C_2$ of radius 2.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 230 216\" role=\"img\" aria-label=\"Two concentric circles of radius 8 and 2 centred at the origin\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M10,108 H222 M115,6 V212\" stroke-width=\"1\"/><circle cx=\"115\" cy=\"108\" r=\"96\"/><circle cx=\"115\" cy=\"108\" r=\"24\" fill=\"#E0B400\" fill-opacity=\"0.3\"/><text x=\"215\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">8</text><text x=\"143\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"108\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"150\" y=\"64\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C₁: x² + y² = 64</text><text x=\"115\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C₂</text><text x=\"224\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"121\" y=\"12\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">y</text></svg>\n<figcaption>Roundabout $C_1$ (radius 8) with the pond $C_2$ (radius 2) at its centre.</figcaption>\n</figure>\n\n**(ii)** $C_1$: <u>$y=\\pm\\sqrt{64-x^2}$</u>, and $C_2$: $y=\\pm\\sqrt{4-x^2}$ (+ for the upper half).\n\n**(iii)** By symmetry, <mark>area $=4\\displaystyle\\int_0^8\\sqrt{64-x^2}\\,dx$</mark>\n\n$$\\begin{aligned}&=4\\left[\\frac x2\\sqrt{64-x^2}+32\\sin^{-1}\\frac x8\\right]_0^8\\\\&=4\\times32\\times\\frac\\pi2\\end{aligned}$$\n\n$$\\boxed{64\\pi\\text{ sq. units}}$$\n\n**OR:** for the pond, $4\\displaystyle\\int_0^2\\sqrt{4-x^2}\\,dx=4\\times2\\times\\dfrac\\pi2=4\\pi$ sq. units.\n\n:::tip Your answer must contain\n- both circles with their radii\n- the $\\pm$ sign\n- the factor 4 \"by symmetry\"\n- the integration, not only $\\pi r^2$\n:::\n\n**Marks are lost for:** using 64 as the radius. $r^2=64$, so $r=8$."
+ },
+ {
+  "id": "maths-ch-08-q13",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The area of the region between the curve $y=x^2-4$ and the $x$-axis is",
+  "options": [
+   "$-\\dfrac{32}{3}$",
+   "$\\dfrac{16}{3}$",
+   "$\\dfrac{32}{3}$",
+   "$16$"
+  ],
+  "answer": "C",
+  "topic": "Area below the axis",
+  "hint": "Where does the curve meet the axis? On which side of the axis does it lie between those points?",
+  "model_answer": "**(C)** The curve meets the axis at $x=\\pm2$ and lies below it between them. $\\displaystyle\\int_{-2}^2(x^2-4)\\,dx=-\\dfrac{32}{3}$, so the area is $\\dfrac{32}{3}$. Check: two thirds of the $4\\times4$ box."
+ },
+ {
+  "id": "maths-ch-08-q14",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The area in the first quadrant enclosed by $4x^2+9y^2=36$ and the axes is",
+  "options": [
+   "$6\\pi$",
+   "$\\dfrac{3\\pi}{2}$",
+   "$9\\pi$",
+   "$36\\pi$"
+  ],
+  "answer": "B",
+  "topic": "Area of an ellipse",
+  "hint": "Divide by 36 first, and read $a$ and $b$.",
+  "model_answer": "**(B)** $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$, so $a=3$, $b=2$ and the whole area is $6\\pi$. One quadrant: $\\dfrac{3\\pi}{2}$."
+ },
+ {
+  "id": "maths-ch-08-q15",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Which integral gives the area bounded by $y^2=8x$, the $y$-axis and the line $y=4$?",
+  "options": [
+   "$\\displaystyle\\int_0^4\\sqrt{8x}\\,dx$",
+   "$\\displaystyle\\int_0^2\\sqrt{8x}\\,dx$",
+   "$\\displaystyle\\int_0^4\\dfrac{y^2}{8}\\,dy$",
+   "$\\displaystyle\\int_0^2\\dfrac{y^2}{8}\\,dy$"
+  ],
+  "answer": "C",
+  "topic": "Horizontal strips",
+  "hint": "The region leans on the $y$-axis. Which way does the strip lie?",
+  "model_answer": "**(C)** Sleeping strips, $x=\\dfrac{y^2}{8}$ long, from $y=0$ to $y=4$. The value is $\\dfrac83$. Option (B) is the area on the other side of the curve, against the $x$-axis."
+ },
+ {
+  "id": "maths-ch-08-q16",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The area bounded by the curve $y=x^3$, the $x$-axis and the lines $x=1$ and $x=3$ is",
+  "options": [
+   "$8$",
+   "$20$",
+   "$26$",
+   "$\\dfrac{81}{4}$"
+  ],
+  "answer": "B",
+  "topic": "Area under a curve",
+  "hint": "Is the curve above the axis all the way from 1 to 3?",
+  "model_answer": "**(B)** $\\displaystyle\\int_1^3x^3\\,dx=\\dfrac{81-1}{4}=20$. The curve stays above the axis, so no split is needed."
+ },
+ {
+  "id": "maths-ch-08-q17",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The area enclosed by the curve $y=\\sqrt{9-x^2}$ and the $x$-axis is",
+  "options": [
+   "$\\dfrac{9\\pi}{4}$",
+   "$3\\pi$",
+   "$\\dfrac{9\\pi}{2}$",
+   "$9\\pi$"
+  ],
+  "answer": "C",
+  "topic": "Area of a circle",
+  "hint": "Square both sides, and remember that a square root is never negative.",
+  "model_answer": "**(C)** $x^2+y^2=9$ with $y\\ge0$: the upper half of a circle of radius 3. Area $=\\dfrac12\\pi(3)^2=\\dfrac{9\\pi}{2}$."
+ },
+ {
+  "id": "maths-ch-08-q18",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** $\\displaystyle\\int_0^{2\\pi}\\cos x\\,dx=0$.<br>**Reason (R):** The area between $y=\\cos x$ and the $x$-axis from $x=0$ to $x=2\\pi$ is zero.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "topic": "Curve crossing the axis",
+  "hint": "The integral takes the sign into account. Does an area?",
+  "model_answer": "**(C)** $[\\sin x]_0^{2\\pi}=0$, so A is true. The area is $1+2+1=4$, so R is false."
+ },
+ {
+  "id": "maths-ch-08-q19",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The area of the ellipse $\\dfrac{x^2}{25}+\\dfrac{y^2}{4}=1$ is $\\dfrac25$ of the area of the circle $x^2+y^2=25$.<br>**Reason (R):** At every $x$, the height of the ellipse is $\\dfrac25$ of the height of the circle.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "topic": "Area of an ellipse",
+  "hint": "Solve both equations for $y$ and compare.",
+  "model_answer": "**(A)** $y=\\dfrac25\\sqrt{25-x^2}$, so every strip is $\\dfrac25$ as tall, and so is the total: $10\\pi$ against $25\\pi$. R explains A."
+ },
+ {
+  "id": "maths-ch-08-q20",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the area in the first quadrant bounded by $x^2=16y$, the $y$-axis and the lines $y=1$ and $y=4$.",
+  "topic": "Horizontal strips",
+  "hint": "The lines are $y=1$ and $y=4$, so use $\\int x\\,dy$.",
+  "scheme": [
+   {
+    "step": "$x=4\\sqrt y$ and $A=\\displaystyle\\int_1^44\\sqrt y\\,dy$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac83(8-1)=\\dfrac{56}{3}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines, with a sketch · 3 minutes.*\n\nIn the first quadrant <u>$x=4\\sqrt y$</u>. Sleeping strips:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"x squared = 16 y between y = 1 and y = 4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,144L264,144\" stroke-opacity=\"0.6\"/><path d=\"M40,152L40,12\" stroke-opacity=\"0.6\"/><path d=\"M40,116L136,116L141.8,112.5L147.3,109L152.6,105.5L157.6,102L162.4,98.5L167,95L171.5,91.5L175.8,88L179.9,84.5L184,81L187.9,77.5L191.8,74L195.5,70.5L199.2,67L202.8,63.5L206.3,60L209.7,56.5L213.1,53L216.4,49.5L219.6,46L222.8,42.5L225.9,39L229,35.5L232,32L40,32Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"40\" y=\"72.8\" width=\"148.7\" height=\"8\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><path d=\"M40,144L44.3,143.9L48.6,143.8L52.9,143.5L57.2,143.1L61.5,142.6L65.8,142L70.1,141.2L74.4,140.4L78.7,139.4L83,138.4L87.3,137.2L91.6,135.9L95.9,134.5L100.2,133L104.5,131.4L108.8,129.6L113.1,127.8L117.4,125.8L121.7,123.7L126,121.5L130.3,119.2L134.6,116.8L138.9,114.3L143.2,111.6L147.5,108.9L151.8,106L156.1,103L160.4,100L164.7,96.8L169,93.4L173.3,90L177.6,86.5L181.9,82.8L186.2,79.1L190.5,75.2L194.8,71.2L199.1,67.1L203.4,62.9L207.7,58.6L212,54.1L216.3,49.6L220.6,44.9L224.9,40.1L229.2,35.2L233.5,30.2L237.8,25.1L242.1,19.9L246.4,14.6\" class=\"u\" stroke-width=\"2.4\"/><text x=\"32\" y=\"120\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"32\" y=\"36\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"208\" y=\"99.2\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x² = 16y</text></svg>\n</figure>\n\n$$\\begin{aligned}A&=\\int_1^44\\sqrt y\\,dy=\\frac83\\left[y^{3/2}\\right]_1^4\\\\&=\\frac83(8-1)\\end{aligned}$$\n\n$$\\boxed{\\frac{56}{3}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- $x$ in terms of $y$\n- limits from the $y$-axis\n:::\n\n**Marks are lost for:** putting the limits 1 and 4 into an integral in $dx$."
+ },
+ {
+  "id": "maths-ch-08-q21",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the area bounded by the line $y=x-2$, the $x$-axis and the lines $x=0$ and $x=5$.",
+  "topic": "Curve crossing the axis",
+  "hint": "Where does the line cross the $x$-axis?",
+  "scheme": [
+   {
+    "step": "Crossing at $x=2$; the integral split there",
+    "marks": 1
+   },
+   {
+    "step": "$2+\\dfrac92=\\dfrac{13}{2}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines, with a sketch · 3 minutes.*\n\nThe line meets the axis at $x=2$. <u>It is below the axis before 2 and above it after.</u>\n\n$$\\begin{aligned}A&=\\left|\\int_0^2(x-2)\\,dx\\right|+\\int_2^5(x-2)\\,dx\\\\&=|-2|+\\frac92\\end{aligned}$$\n\n$$\\boxed{\\frac{13}{2}\\text{ sq. units}}$$\n\nCheck: triangles $\\dfrac12\\cdot2\\cdot2$ and $\\dfrac12\\cdot3\\cdot3$.\n\n:::tip Your answer must contain\n- the crossing point\n- the modulus on the first part\n:::\n\n**Marks are lost for:** $\\displaystyle\\int_0^5(x-2)\\,dx=\\dfrac52$, which lets the two parts cancel."
+ },
+ {
+  "id": "maths-ch-08-q22",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A student writes: “The area between $y=x^2-2x$ and the $x$-axis from $x=0$ to $x=3$ is $\\displaystyle\\int_0^3(x^2-2x)\\,dx=0$.” Find the mistake and the correct area.",
+  "topic": "Curve crossing the axis",
+  "hint": "Factorise $x^2-2x$ and look at its sign.",
+  "scheme": [
+   {
+    "step": "Mistake: the curve is below the axis from 0 to 2, so split at 2",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac43+\\dfrac43=\\dfrac83$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines, with a sketch · 4 minutes.*\n\n$x^2-2x=x(x-2)$ is <u>negative between 0 and 2</u> and positive from 2 to 3. The student let the two parts cancel.\n\n$$\\begin{aligned}A&=\\left|\\int_0^2(x^2-2x)\\,dx\\right|\\\\&\\quad+\\int_2^3(x^2-2x)\\,dx\\\\&=\\left|-\\frac43\\right|+\\frac43\\end{aligned}$$\n\n$$\\boxed{\\frac83\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the mistake in one sentence\n- the split at $x=2$\n:::\n\n**Marks are lost for:** only saying \"area cannot be zero\" without finding the split."
+ },
+ {
+  "id": "maths-ch-08-q23",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 1,
+  "label": "NCERT-based",
+  "stem": "The speed of a cyclist $t$ seconds after starting is $v=3\\sqrt t$ m/s. Find, as an area, the distance covered in the first 4 seconds.",
+  "topic": "Area under a rate",
+  "hint": "Speed × time: which axis is which?",
+  "scheme": [
+   {
+    "step": "$s=\\displaystyle\\int_0^43\\sqrt t\\,dt$",
+    "marks": 1
+   },
+   {
+    "step": "16 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines, with a sketch · 3 minutes.*\n\n<u>Distance is the area under the speed–time graph.</u>\n\n$$s=\\int_0^43\\sqrt t\\,dt=2\\left[t^{3/2}\\right]_0^4=2\\times8$$\n\n$$\\boxed{16\\text{ m}}$$\n\nCheck: the box is $4\\times6=24$, and a square-root curve fills two thirds of it.\n\n:::tip Your answer must contain\n- the integral with limits 0 and 4\n- the unit m, not sq. units\n:::\n\n**Marks are lost for:** multiplying the last speed, 6 m/s, by 4 s."
+ },
+ {
+  "id": "maths-ch-08-q24",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Sketch $y=\\cos x$ for $0\\le x\\le2\\pi$ and find the area bounded by the curve and the $x$-axis.",
+  "topic": "Curve crossing the axis",
+  "hint": "The curve crosses the axis twice.",
+  "scheme": [
+   {
+    "step": "Sketch with the crossings $\\dfrac\\pi2$, $\\dfrac{3\\pi}{2}$",
+    "marks": 1
+   },
+   {
+    "step": "Three integrals, modulus on the middle one",
+    "marks": 1
+   },
+   {
+    "step": "$1+2+1=4$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines, with a sketch · 5 minutes.*\n\nThe curve crosses the axis at <u>$x=\\dfrac\\pi2$ and $x=\\dfrac{3\\pi}{2}$</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 160\" role=\"img\" aria-label=\"y = cos x from 0 to 2 pi\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14,84L272,84\" stroke-opacity=\"0.6\"/><path d=\"M24,152L24,12\" stroke-opacity=\"0.6\"/><path d=\"M24,26L25.2,26L26.5,26.1L27.7,26.3L29,26.5L30.2,26.8L31.5,27.1L32.7,27.5L33.9,28L35.2,28.5L36.4,29.1L37.7,29.7L38.9,30.4L40.2,31.2L41.4,32L42.7,32.8L43.9,33.8L45.1,34.7L46.4,35.8L47.6,36.9L48.9,38L50.1,39.2L51.4,40.4L52.6,41.7L53.8,43L55.1,44.4L56.3,45.8L57.6,47.2L58.8,48.7L60.1,50.2L61.3,51.8L62.5,53.4L63.8,55L65,56.7L66.3,58.3L67.5,60.1L68.8,61.8L70,63.6L71.3,65.4L72.5,67.2L73.7,69L75,70.8L76.2,72.7L77.5,74.6L78.7,76.4L80,78.3L81.2,80.2L82.4,82.1L83.7,84L83.7,84L24,84Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M83.7,84L86.2,87.8L88.7,91.6L91.2,95.3L93.6,99L96.1,102.6L98.6,106.2L101.1,109.7L103.6,113L106.1,116.2L108.6,119.3L111,122.2L113.5,125L116,127.6L118.5,130L121,132.2L123.5,134.2L126,136L128.5,137.6L130.9,138.9L133.4,140L135.9,140.9L138.4,141.5L140.9,141.9L143.4,142L145.9,141.9L148.4,141.5L150.8,140.9L153.3,140L155.8,138.9L158.3,137.6L160.8,136L163.3,134.2L165.8,132.2L168.3,130L170.7,127.6L173.2,125L175.7,122.2L178.2,119.3L180.7,116.2L183.2,113L185.7,109.7L188.1,106.2L190.6,102.6L193.1,99L195.6,95.3L198.1,91.6L200.6,87.8L203.1,84L203.1,84L83.7,84Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M203.1,84L204.3,82.1L205.6,80.2L206.8,78.3L208,76.4L209.3,74.6L210.5,72.7L211.8,70.8L213,69L214.3,67.2L215.5,65.4L216.7,63.6L218,61.8L219.2,60.1L220.5,58.3L221.7,56.7L223,55L224.2,53.4L225.5,51.8L226.7,50.2L227.9,48.7L229.2,47.2L230.4,45.8L231.7,44.4L232.9,43L234.2,41.7L235.4,40.4L236.6,39.2L237.9,38L239.1,36.9L240.4,35.8L241.6,34.7L242.9,33.8L244.1,32.8L245.4,32L246.6,31.2L247.8,30.4L249.1,29.7L250.3,29.1L251.6,28.5L252.8,28L254.1,27.5L255.3,27.1L256.5,26.8L257.8,26.5L259,26.3L260.3,26.1L261.5,26L262.8,26L262.8,84L203.1,84Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M24,26L29,26.5L33.9,28L38.9,30.4L43.9,33.8L48.9,38L53.8,43L58.8,48.7L63.8,55L68.8,61.8L73.7,69L78.7,76.4L83.7,84L88.7,91.6L93.6,99L98.6,106.2L103.6,113L108.6,119.3L113.5,125L118.5,130L123.5,134.2L128.5,137.6L133.4,140L138.4,141.5L143.4,142L148.4,141.5L153.3,140L158.3,137.6L163.3,134.2L168.3,130L173.2,125L178.2,119.3L183.2,113L188.1,106.2L193.1,99L198.1,91.6L203.1,84L208,76.4L213,69L218,61.8L223,55L227.9,48.7L232.9,43L237.9,38L242.9,33.8L247.8,30.4L252.8,28L257.8,26.5L262.8,26\" class=\"u\" stroke-width=\"2.4\"/><text x=\"87.7\" y=\"78\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">π/2</text><text x=\"199.1\" y=\"78\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3π/2</text><text x=\"262.8\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2π</text></svg>\n</figure>\n\n$$\\begin{aligned}A&=\\int_0^{\\pi/2}\\cos x\\,dx+\\left|\\int_{\\pi/2}^{3\\pi/2}\\cos x\\,dx\\right|\\\\&\\quad+\\int_{3\\pi/2}^{2\\pi}\\cos x\\,dx\\end{aligned}$$\n\nWith $[\\sin x]$: <mark>$A=1+|-2|+1$</mark>\n\n$$\\boxed{4\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the sketch with both crossings marked\n- three integrals\n- the modulus on the middle one\n:::\n\n**Marks are lost for:** one integral from 0 to $2\\pi$, which gives 0."
+ },
+ {
+  "id": "maths-ch-08-q25",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the area of the region bounded by the parabola $y^2=12x$ and its latus rectum.",
+  "topic": "Parabola and a line",
+  "hint": "Compare with $y^2=4ax$ to find the line.",
+  "scheme": [
+   {
+    "step": "$a=3$, latus rectum $x=3$; sketch",
+    "marks": 1
+   },
+   {
+    "step": "$A=2\\displaystyle\\int_0^32\\sqrt3\\sqrt x\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "24 sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines, with a sketch · 5 minutes.*\n\nComparing with $y^2=4ax$: $4a=12$, so <u>$a=3$ and the latus rectum is $x=3$</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"y squared = 12 x and the line x = 3\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,86L264,86\" stroke-opacity=\"0.6\"/><path d=\"M50,166L50,8\" stroke-opacity=\"0.6\"/><path d=\"M50,86L53.2,75.6L56.5,71.3L59.8,68L63,65.2L66.2,62.8L69.5,60.5L72.8,58.5L76,56.6L79.2,54.8L82.5,53.1L85.8,51.5L89,50L92.2,48.5L95.5,47.1L98.8,45.8L102,44.4L105.2,43.2L108.5,41.9L111.8,40.7L115,39.5L118.2,38.4L121.5,37.3L124.8,36.2L128,35.1L131.2,34L134.5,33L137.8,32L141,31L144.2,30L147.5,29.1L150.8,28.1L154,27.2L157.2,26.3L160.5,25.4L163.8,24.5L167,23.6L170.2,22.8L173.5,21.9L176.8,21.1L180,20.3L183.2,19.5L186.5,18.7L189.8,17.9L193,17.1L196.2,16.3L199.5,15.5L202.8,14.8L206,14L206,158L202.8,157.2L199.5,156.5L196.2,155.7L193,154.9L189.8,154.1L186.5,153.3L183.2,152.5L180,151.7L176.8,150.9L173.5,150.1L170.2,149.2L167,148.4L163.8,147.5L160.5,146.6L157.2,145.7L154,144.8L150.8,143.9L147.5,142.9L144.2,142L141,141L137.8,140L134.5,139L131.2,138L128,136.9L124.8,135.8L121.5,134.7L118.2,133.6L115,132.5L111.8,131.3L108.5,130.1L105.2,128.8L102,127.6L98.8,126.2L95.5,124.9L92.2,123.5L89,122L85.8,120.5L82.5,118.9L79.2,117.2L76,115.4L72.8,113.5L69.5,111.5L66.2,109.2L63,106.8L59.8,104L56.5,100.7L53.2,96.4L50,86Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"139.6\" y=\"30.2\" width=\"8\" height=\"55.8\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><path d=\"M233.1,164L206,158L181.1,152L158.3,146L137.8,140L119.3,134L103.1,128L89,122L77.1,116L67.3,110L59.8,104L54.3,98L51.1,92L50,86L51.1,80L54.3,74L59.8,68L67.3,62L77.1,56L89,50L103.1,44L119.3,38L137.8,32L158.3,26L181.1,20L206,14L233.1,8\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M206,14L206,158\"/><text x=\"213\" y=\"80\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"218\" y=\"26\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x = 3</text></svg>\n</figure>\n\nThe region is symmetric about the $x$-axis. In the upper half $y=2\\sqrt3\\,\\sqrt x$.\n\n$$\\begin{aligned}A&=2\\int_0^32\\sqrt3\\,\\sqrt x\\,dx\\\\&=4\\sqrt3\\cdot\\frac23\\left[x^{3/2}\\right]_0^3\\\\&=\\frac{8\\sqrt3}{3}\\cdot3\\sqrt3\\end{aligned}$$\n\n$$\\boxed{24\\text{ sq. units}}$$\n\nCheck: two thirds of the box $3\\times12$.\n\n:::tip Your answer must contain\n- $a=3$ and the line $x=3$\n- the factor 2 \"by symmetry\"\n- \"sq. units\"\n:::\n\n**Marks are lost for:** forgetting the half below the axis (12 instead of 24)."
+ },
+ {
+  "id": "maths-ch-08-q26",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Sketch the graph of $y=|x+1|$. Using integration, find the area under it, above the $x$-axis, from $x=-3$ to $x=4$.",
+  "topic": "Area under a modulus graph",
+  "hint": "Where is the corner? What is the formula on each side?",
+  "scheme": [
+   {
+    "step": "V-shaped sketch, corner at $(-1,0)$",
+    "marks": 1
+   },
+   {
+    "step": "Two integrals split at $x=-1$ with the right signs",
+    "marks": 1
+   },
+   {
+    "step": "$2+\\dfrac{25}{2}=\\dfrac{29}{2}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines, with a sketch · 5 minutes.*\n\n<u>Corner at $(-1,0)$.</u> $y=-(x+1)$ for $x<-1$, and $y=x+1$ for $x\\ge-1$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"y = |x + 1| from -3 to 4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0,144L268,144\" stroke-opacity=\"0.6\"/><path d=\"M108,156L108,12\" stroke-opacity=\"0.6\"/><path d=\"M6,96L40,120L74,144L74,144L6,144Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M74,144L159,84L244,24L244,144L74,144Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M2.6,93.6L74,144L254.2,16.8\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M6,144L6,96\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><path d=\"M244,144L244,24\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><text x=\"10\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−3</text><text x=\"74\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−1</text><text x=\"244\" y=\"160\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"251\" y=\"84\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"14\" y=\"86.4\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2</text></svg>\n</figure>\n\n<mark>$A=-\\displaystyle\\int_{-3}^{-1}(x+1)\\,dx+\\int_{-1}^{4}(x+1)\\,dx$</mark>\n\n$$\\begin{aligned}&=-\\left[\\frac{x^2}{2}+x\\right]_{-3}^{-1}+\\left[\\frac{x^2}{2}+x\\right]_{-1}^{4}\\\\&=2+\\frac{25}{2}\\end{aligned}$$\n\n$$\\boxed{\\frac{29}{2}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the V with its corner\n- two integrals\n- the minus sign on the first\n:::\n\n**Marks are lost for:** splitting at $x=0$ or at $x=1$ instead of at $-1$."
+ },
+ {
+  "id": "maths-ch-08-q27",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the area bounded by the curve $y=x^3$, the $x$-axis and the lines $x=-1$ and $x=3$.",
+  "topic": "Curve crossing the axis",
+  "hint": "Cubes of negative numbers are negative.",
+  "scheme": [
+   {
+    "step": "Sketch; sign change at $x=0$",
+    "marks": 1
+   },
+   {
+    "step": "Two integrals, modulus on the first",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac14+\\dfrac{81}{4}=\\dfrac{41}{2}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines, with a sketch · 5 minutes.*\n\n<u>$x^3<0$ for $x<0$ and $x^3>0$ for $x>0$</u>, so split at 0.\n\n$$\\begin{aligned}A&=\\left|\\int_{-1}^{0}x^3\\,dx\\right|+\\int_0^3x^3\\,dx\\\\&=\\left|\\left[\\frac{x^4}{4}\\right]_{-1}^0\\right|+\\left[\\frac{x^4}{4}\\right]_0^3\\\\&=\\left|-\\frac14\\right|+\\frac{81}{4}\\end{aligned}$$\n\n$$\\boxed{\\frac{41}{2}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- a sketch of $y=x^3$ through O\n- the split at 0\n- the modulus\n:::\n\n**Marks are lost for:** $\\dfrac{81}{4}-\\dfrac14=20$, which is the integral, not the area."
+ },
+ {
+  "id": "maths-ch-08-q28",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The line $x=k$ divides the region bounded by $y^2=x$ and $x=4$ into two parts of equal area. Find $k$.",
+  "topic": "Parabola and a line",
+  "hint": "The part from 0 to $k$ is half of the part from 0 to 4.",
+  "scheme": [
+   {
+    "step": "$\\displaystyle\\int_0^k\\sqrt x\\,dx=\\dfrac12\\int_0^4\\sqrt x\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "$k^{3/2}=4$",
+    "marks": 1
+   },
+   {
+    "step": "$k=4^{2/3}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines, with a sketch · 5 minutes.*\n\nBoth parts are symmetric about the $x$-axis, so it is enough to halve the upper part, where <u>$y=\\sqrt x$</u>.\n\n$$\\int_0^k\\sqrt x\\,dx=\\frac12\\int_0^4\\sqrt x\\,dx$$\n\n$$\\frac23k^{3/2}=\\frac12\\cdot\\frac23\\cdot8$$\n\n<mark>$k^{3/2}=4$</mark>, so\n\n$$\\boxed{k=4^{2/3}=2\\sqrt[3]{2}\\approx2.52}$$\n\nCheck: more than 2, because the region is narrow near O.\n\n:::tip Your answer must contain\n- one equation for the two areas\n- $k^{3/2}=4$\n- the value of $k$\n:::\n\n**Marks are lost for:** taking $k=2$, the middle of the axis and not of the area."
+ },
+ {
+  "id": "maths-ch-08-q29",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Using integration, find the area of the region enclosed by the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}{9}=1$.",
+  "topic": "Area of an ellipse",
+  "hint": "One quadrant, times 4.",
+  "scheme": [
+   {
+    "step": "Sketch with the region and a strip",
+    "marks": 1
+   },
+   {
+    "step": "$y=\\dfrac34\\sqrt{16-x^2}$ and $A=4\\displaystyle\\int_0^4y\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "$3\\left[\\dfrac x2\\sqrt{16-x^2}+8\\sin^{-1}\\dfrac x4\\right]_0^4$",
+    "marks": 2
+   },
+   {
+    "step": "$12\\pi$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines, with a sketch · 7 minutes.*\n\nHere $a=4$ and $b=3$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Ellipse with semi-axes 4 and 3, first quadrant shaded\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12,86L264,86\" stroke-opacity=\"0.6\"/><path d=\"M130,168L130,4\" stroke-opacity=\"0.6\"/><path d=\"M130,8L132.2,8L134.3,8.1L136.5,8.2L138.7,8.3L140.8,8.4L143,8.6L145.2,8.8L147.3,9.1L149.5,9.4L151.7,9.7L153.8,10.1L156,10.5L158.2,10.9L160.3,11.4L162.5,11.9L164.7,12.5L166.8,13.1L169,13.7L171.2,14.4L173.3,15.1L175.5,15.9L177.7,16.7L179.8,17.5L182,18.5L184.2,19.4L186.3,20.4L188.5,21.5L190.7,22.6L192.8,23.8L195,25.1L197.2,26.4L199.3,27.9L201.5,29.4L203.7,30.9L205.8,32.6L208,34.4L210.2,36.3L212.3,38.3L214.5,40.5L216.7,42.9L218.8,45.4L221,48.2L223.2,51.3L225.3,54.8L227.5,58.9L229.7,63.7L231.8,70.2L234,86L234,86L130,86Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"178\" y=\"18.5\" width=\"8\" height=\"67.5\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><ellipse cx=\"130\" cy=\"86\" rx=\"104\" ry=\"78\" class=\"u\" stroke-width=\"2.4\"/><text x=\"240\" y=\"102\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"124\" y=\"26\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"122\" y=\"102\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"182\" y=\"102\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">dx</text></svg>\n</figure>\n\nIn the first quadrant <u>$y=\\dfrac34\\sqrt{16-x^2}$</u>. The ellipse is symmetric about both axes, so\n\n<mark>$A=4\\displaystyle\\int_0^4\\dfrac34\\sqrt{16-x^2}\\,dx$</mark>\n\n$$\\begin{aligned}&=3\\left[\\frac x2\\sqrt{16-x^2}+8\\sin^{-1}\\frac x4\\right]_0^4\\\\&=3\\left[(0+8\\sin^{-1}1)-(0+0)\\right]\\\\&=3\\times8\\times\\frac\\pi2\\end{aligned}$$\n\n$$\\boxed{12\\pi\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the shaded sketch with one strip\n- $y$ from the equation, with the $+$ root\n- \"by symmetry\" and the factor 4\n- the integration in full\n:::\n\n**Marks are lost for:** writing $\\pi ab=12\\pi$ with no integral: the question says \"using integration\"."
+ },
+ {
+  "id": "maths-ch-08-q30",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Using integration, find the area of the region in the first quadrant enclosed by the $x$-axis, the line $y=x$ and the circle $x^2+y^2=16$.",
+  "topic": "Circle and a line",
+  "hint": "Find where they meet. The top of the strip changes there.",
+  "scheme": [
+   {
+    "step": "Sketch and meeting point $x=2\\sqrt2$",
+    "marks": 1
+   },
+   {
+    "step": "Two integrals with the right limits",
+    "marks": 1
+   },
+   {
+    "step": "First integral: 4",
+    "marks": 1
+   },
+   {
+    "step": "Second integral: $2\\pi-4$",
+    "marks": 1
+   },
+   {
+    "step": "$2\\pi$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 13 lines, with a sketch · 8 minutes.*\n\n**Meeting point:** $2x^2=16$, so $x=2\\sqrt2$ in the first quadrant.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Region between the x-axis, the line y = x and the circle of radius 4\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,146L264,146\" stroke-opacity=\"0.6\"/><path d=\"M40,156L40,10\" stroke-opacity=\"0.6\"/><path d=\"M40,146L82.4,103.6L124.9,61.1L124.9,146L40,146Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M124.9,61.1L125.6,61.9L126.3,62.6L127,63.4L127.8,64.2L128.5,65L129.2,65.8L130,66.6L130.7,67.4L131.4,68.3L132.2,69.2L132.9,70.1L133.6,71L134.4,71.9L135.1,72.8L135.8,73.8L136.6,74.8L137.3,75.8L138,76.8L138.8,77.8L139.5,78.9L140.2,80L141,81.1L141.7,82.3L142.4,83.5L143.2,84.7L143.9,85.9L144.6,87.2L145.4,88.6L146.1,89.9L146.8,91.3L147.6,92.8L148.3,94.3L149,95.8L149.7,97.5L150.5,99.2L151.2,100.9L151.9,102.8L152.7,104.7L153.4,106.8L154.1,109L154.9,111.3L155.6,113.8L156.3,116.6L157.1,119.6L157.8,123.1L158.5,127.3L159.3,132.8L160,146L160,146L124.9,146Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M160,146L159.8,139.7L159.3,133.5L158.5,127.2L157.4,121.1L155.9,114.9L154.1,108.9L152,103L149.6,97.2L146.9,91.5L143.9,86L140.6,80.6L137.1,75.5L133.3,70.5L129.2,65.7L124.9,61.1L120.3,56.8L115.5,52.7L110.5,48.9L105.4,45.4L100,42.1L94.5,39.1L88.8,36.4L83,34L77.1,31.9L71.1,30.1L64.9,28.6L58.8,27.5L52.5,26.7L46.3,26.2L40,26\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M40,146L157,29\"/><path d=\"M124.9,146L124.9,61.1\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/><text x=\"120.9\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">2√2</text><text x=\"164\" y=\"162\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"160\" y=\"35\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">y = x</text><text x=\"32\" y=\"160\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>\n</figure>\n\n<u>Up to $x=2\\sqrt2$ the top is the line; after it, the circle.</u>\n\n<mark>$A=\\displaystyle\\int_0^{2\\sqrt2}x\\,dx+\\int_{2\\sqrt2}^4\\sqrt{16-x^2}\\,dx$</mark>\n\n1st: $\\left[\\dfrac{x^2}{2}\\right]_0^{2\\sqrt2}=4$\n\n2nd:\n\n$$\\begin{aligned}&\\left[\\frac x2\\sqrt{16-x^2}+8\\sin^{-1}\\frac x4\\right]_{2\\sqrt2}^4\\\\&=4\\pi-(4+2\\pi)=2\\pi-4\\end{aligned}$$\n\n$$A=4+2\\pi-4$$\n\n$$\\boxed{2\\pi\\text{ sq. units}}$$\n\nCheck: a $45^\\circ$ slice is one eighth of the disc, $\\dfrac{16\\pi}{8}$.\n\n:::tip Your answer must contain\n- the point $(2\\sqrt2,2\\sqrt2)$\n- two integrals, split there\n- $\\sin^{-1}\\dfrac{1}{\\sqrt2}=\\dfrac\\pi4$\n:::\n\n**Marks are lost for:** one integral of $\\sqrt{16-x^2}$ from 0 to 4: that is the whole quarter, $4\\pi$."
+ },
+ {
+  "id": "maths-ch-08-q31",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Using integration, find the area of the smaller region cut off from the circle $x^2+y^2=36$ by the line $x=3$.",
+  "topic": "Circle and a line",
+  "hint": "From the line to the edge of the circle; then double.",
+  "scheme": [
+   {
+    "step": "Sketch with the smaller part shaded",
+    "marks": 1
+   },
+   {
+    "step": "$A=2\\displaystyle\\int_3^6\\sqrt{36-x^2}\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "Correct integration",
+    "marks": 1
+   },
+   {
+    "step": "Values at both limits",
+    "marks": 1
+   },
+   {
+    "step": "$(12\\pi-9\\sqrt3)$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines, with a sketch · 8 minutes.*\n\nThe radius is 6. The smaller part runs from $x=3$ to $x=6$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Circle of radius 6 cut by x = 3\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,86L264,86\" stroke-opacity=\"0.6\"/><path d=\"M110,166L110,6\" stroke-opacity=\"0.6\"/><path d=\"M146,23.6L146.8,24.1L147.5,24.5L148.2,25L149,25.5L149.8,26L150.5,26.5L151.2,27L152,27.5L152.8,28.1L153.5,28.6L154.2,29.2L155,29.8L155.8,30.4L156.5,31L157.2,31.7L158,32.3L158.8,33L159.5,33.7L160.2,34.4L161,35.2L161.8,35.9L162.5,36.7L163.2,37.5L164,38.4L164.8,39.2L165.5,40.1L166.2,41.1L167,42L167.8,43L168.5,44L169.2,45.1L170,46.2L170.8,47.4L171.5,48.6L172.2,49.8L173,51.1L173.8,52.5L174.5,54L175.2,55.6L176,57.2L176.8,59L177.5,60.9L178.2,63.1L179,65.4L179.8,68.1L180.5,71.4L181.2,75.6L182,86L182,86L181.2,96.4L180.5,100.6L179.8,103.9L179,106.6L178.2,108.9L177.5,111.1L176.8,113L176,114.8L175.2,116.4L174.5,118L173.8,119.5L173,120.9L172.2,122.2L171.5,123.4L170.8,124.6L170,125.8L169.2,126.9L168.5,128L167.8,129L167,130L166.2,130.9L165.5,131.9L164.8,132.8L164,133.6L163.2,134.5L162.5,135.3L161.8,136.1L161,136.8L160.2,137.6L159.5,138.3L158.8,139L158,139.7L157.2,140.3L156.5,141L155.8,141.6L155,142.2L154.2,142.8L153.5,143.4L152.8,143.9L152,144.5L151.2,145L150.5,145.5L149.8,146L149,146.5L148.2,147L147.5,147.5L146.8,147.9L146,148.4Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"156.9\" y=\"34.6\" width=\"7\" height=\"51.4\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><circle cx=\"110\" cy=\"86\" r=\"72\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M146,8L146,164\"/><text x=\"153\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x = 3</text><text x=\"188\" y=\"102\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"112\" y=\"102\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>\n</figure>\n\nBy symmetry about the $x$-axis:\n\n<mark>$A=2\\displaystyle\\int_3^6\\sqrt{36-x^2}\\,dx$</mark>\n\n$$=2\\left[\\frac x2\\sqrt{36-x^2}+18\\sin^{-1}\\frac x6\\right]_3^6$$\n\nAt $x=6$: <u>$0+18\\cdot\\dfrac\\pi2=9\\pi$</u>\n\nAt $x=3$: <u>$\\dfrac32\\cdot3\\sqrt3+18\\cdot\\dfrac\\pi6=\\dfrac{9\\sqrt3}{2}+3\\pi$</u>\n\n$$A=2\\left[6\\pi-\\frac{9\\sqrt3}{2}\\right]$$\n\n$$\\boxed{(12\\pi-9\\sqrt3)\\text{ sq. units}}$$\n\nCheck: about 22.1, out of $36\\pi\\approx113$.\n\n:::tip Your answer must contain\n- the sketch with the smaller part shaded\n- limits 3 and 6\n- both terms at $x=3$\n- the factor 2\n:::\n\n**Marks are lost for:** $\\sin^{-1}\\dfrac12=\\dfrac\\pi3$. It is $\\dfrac\\pi6$."
+ },
+ {
+  "id": "maths-ch-08-q32",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Using integration, find the area of the triangle with vertices $A(-2,1)$, $B(0,5)$ and $C(4,3)$.",
+  "topic": "Triangle by integration",
+  "hint": "Top edges minus the bottom edge. The top changes at B.",
+  "scheme": [
+   {
+    "step": "Sketch and the equations of the three sides",
+    "marks": 2
+   },
+   {
+    "step": "Area as three integrals",
+    "marks": 1
+   },
+   {
+    "step": "6, 16 and 12",
+    "marks": 1
+   },
+   {
+    "step": "10 sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines, with a sketch · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 178\" role=\"img\" aria-label=\"Triangle with corners (-2, 1), (0, 5), (4, 3)\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,156L264,156\" stroke-opacity=\"0.6\"/><path d=\"M96,166L96,10\" stroke-opacity=\"0.6\"/><path d=\"M24,130L96,26L240,78Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M24,130L96,26L240,78Z\" class=\"u\" stroke-width=\"2.4\"/><text x=\"13\" y=\"134\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"108\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"252\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"24\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"240\" y=\"172\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M96,158L96,26\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.7\"/></svg>\n</figure>\n\n**Sides:**<br>$AB$: $y=2x+5$<br>$BC$: $y=5-\\dfrac x2$<br>$AC$: $y=\\dfrac{x+5}{3}$\n\n<u>The top edge is $AB$ up to $x=0$, then $BC$.</u>\n\n$$\\begin{aligned}A&=\\int_{-2}^0(2x+5)\\,dx+\\int_0^4\\left(5-\\frac x2\\right)dx\\\\&\\quad-\\int_{-2}^4\\frac{x+5}{3}\\,dx\\end{aligned}$$\n\n1st: $\\left[x^2+5x\\right]_{-2}^0=6$\n\n2nd: $\\left[5x-\\dfrac{x^2}{4}\\right]_0^4=16$\n\n3rd: $\\dfrac13\\left[\\dfrac{x^2}{2}+5x\\right]_{-2}^4=12$\n\n<mark>$A=6+16-12$</mark>\n\n$$\\boxed{10\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the sketch\n- the three equations\n- limits $-2$, 0, 4\n- top minus bottom\n:::\n\n**Marks are lost for:** a wrong slope for $AC$. Check each line with both of its points."
+ },
+ {
+  "id": "maths-ch-08-q33",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the area of the smaller part of the ellipse $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$ cut off by the line $x=\\dfrac32$.",
+  "topic": "Ellipse and a line",
+  "hint": "The same work as for a circle, with the factor $\\dfrac ba$ in front.",
+  "scheme": [
+   {
+    "step": "Sketch; $y=\\dfrac23\\sqrt{9-x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$A=2\\displaystyle\\int_{3/2}^3y\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "Correct integration",
+    "marks": 1
+   },
+   {
+    "step": "Values at both limits",
+    "marks": 1
+   },
+   {
+    "step": "$\\left(2\\pi-\\dfrac{3\\sqrt3}{2}\\right)$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines, with a sketch · 8 minutes.*\n\nHere $a=3$, $b=2$ and <u>$y=\\dfrac23\\sqrt{9-x^2}$</u> above the axis.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Ellipse cut by the line x = 3/2\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12,86L270,86\" stroke-opacity=\"0.6\"/><path d=\"M130,166L130,6\" stroke-opacity=\"0.6\"/><path d=\"M181,27.1L182.1,27.5L183.1,28L184.2,28.4L185.2,28.8L186.3,29.3L187.4,29.8L188.4,30.3L189.5,30.8L190.6,31.3L191.6,31.8L192.7,32.4L193.8,32.9L194.8,33.5L195.9,34.1L196.9,34.7L198,35.3L199.1,36L200.1,36.6L201.2,37.3L202.2,38L203.3,38.7L204.4,39.5L205.4,40.2L206.5,41L207.6,41.8L208.6,42.7L209.7,43.6L210.8,44.5L211.8,45.4L212.9,46.4L213.9,47.4L215,48.4L216.1,49.5L217.1,50.6L218.2,51.8L219.2,53.1L220.3,54.4L221.4,55.8L222.4,57.3L223.5,58.8L224.6,60.5L225.6,62.3L226.7,64.3L227.8,66.6L228.8,69.1L229.9,72.2L230.9,76.2L232,86L232,86L230.9,95.8L229.9,99.8L228.8,102.9L227.8,105.4L226.7,107.7L225.6,109.7L224.6,111.5L223.5,113.2L222.4,114.7L221.4,116.2L220.3,117.6L219.2,118.9L218.2,120.2L217.1,121.4L216.1,122.5L215,123.6L213.9,124.6L212.9,125.6L211.8,126.6L210.8,127.5L209.7,128.4L208.6,129.3L207.6,130.2L206.5,131L205.4,131.8L204.4,132.5L203.3,133.3L202.2,134L201.2,134.7L200.1,135.4L199.1,136L198,136.7L196.9,137.3L195.9,137.9L194.8,138.5L193.8,139.1L192.7,139.6L191.6,140.2L190.6,140.7L189.5,141.2L188.4,141.7L187.4,142.2L186.3,142.7L185.2,143.2L184.2,143.6L183.1,144L182.1,144.5L181,144.9Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><rect x=\"197.9\" y=\"37.4\" width=\"7\" height=\"48.6\" fill=\"#E0B400\" fill-opacity=\"0.85\" stroke=\"none\"/><ellipse cx=\"130\" cy=\"86\" rx=\"102\" ry=\"68\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M181,12L181,162\"/><text x=\"188\" y=\"22\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">x = 3/2</text><text x=\"238\" y=\"102\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"122\" y=\"102\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>\n</figure>\n\nBy symmetry about the $x$-axis:\n\n<mark>$A=2\\displaystyle\\int_{3/2}^3\\dfrac23\\sqrt{9-x^2}\\,dx$</mark>\n\n$$=\\frac43\\left[\\frac x2\\sqrt{9-x^2}+\\frac92\\sin^{-1}\\frac x3\\right]_{3/2}^3$$\n\nAt $x=3$: $\\dfrac{9\\pi}{4}$. At $x=\\dfrac32$: $\\dfrac{9\\sqrt3}{8}+\\dfrac{3\\pi}{4}$.\n\n$$A=\\frac43\\left[\\frac{3\\pi}{2}-\\frac{9\\sqrt3}{8}\\right]$$\n\n$$\\boxed{\\left(2\\pi-\\frac{3\\sqrt3}{2}\\right)\\text{ sq. units}}$$\n\nCheck: about 3.69. The part fits in a box $1.5\\times2\\sqrt3\\approx5.2$.\n\n:::tip Your answer must contain\n- $y$ with the factor $\\dfrac23$\n- the factor 2\n- both terms at $x=\\dfrac32$\n:::\n\n**Marks are lost for:** forgetting $\\dfrac ba$, which gives the slice of a circle."
+ },
+ {
+  "id": "maths-ch-08-q34",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The line $x=h$ cuts the parabola $y^2=4ax$ $(a>0,\\ h>0)$ at P and Q. Prove that the region between the parabola and the line fills two thirds of the rectangle that has PQ as one side and the $y$-axis along the opposite side. Hence write the area bounded by $y^2=16x$ and $x=4$.",
+  "topic": "Parabola and a line",
+  "hint": "Find the height of P first. Then the box, then the integral.",
+  "scheme": [
+   {
+    "step": "$PQ=4\\sqrt{ah}$ and the rectangle $4\\sqrt a\\,h^{3/2}$",
+    "marks": 1
+   },
+   {
+    "step": "$A=2\\displaystyle\\int_0^h2\\sqrt a\\sqrt x\\,dx$",
+    "marks": 1
+   },
+   {
+    "step": "$A=\\dfrac83\\sqrt a\\,h^{3/2}$",
+    "marks": 1
+   },
+   {
+    "step": "Ratio $\\dfrac23$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{128}{3}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 13 lines, with a sketch · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 170\" role=\"img\" aria-label=\"Parabola cut by x = h inside its rectangle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,86L264,86\" stroke-opacity=\"0.6\"/><path d=\"M50,166L50,8\" stroke-opacity=\"0.6\"/><path d=\"M50,86L52.9,76.2L55.8,72.1L58.8,69L61.7,66.4L64.6,64.1L67.5,62L70.4,60L73.3,58.2L76.2,56.6L79.2,55L82.1,53.4L85,52L87.9,50.6L90.8,49.3L93.8,48L96.7,46.7L99.6,45.5L102.5,44.4L105.4,43.2L108.3,42.1L111.2,41L114.2,40L117.1,38.9L120,37.9L122.9,36.9L125.8,36L128.8,35L131.7,34.1L134.6,33.1L137.5,32.2L140.4,31.4L143.3,30.5L146.2,29.6L149.2,28.8L152.1,27.9L155,27.1L157.9,26.3L160.8,25.5L163.8,24.7L166.7,23.9L169.6,23.2L172.5,22.4L175.4,21.6L178.3,20.9L181.2,20.2L184.2,19.4L187.1,18.7L190,18L190,154L187.1,153.3L184.2,152.6L181.2,151.8L178.3,151.1L175.4,150.4L172.5,149.6L169.6,148.8L166.7,148.1L163.8,147.3L160.8,146.5L157.9,145.7L155,144.9L152.1,144.1L149.2,143.2L146.2,142.4L143.3,141.5L140.4,140.6L137.5,139.8L134.6,138.9L131.7,137.9L128.8,137L125.8,136L122.9,135.1L120,134.1L117.1,133.1L114.2,132L111.2,131L108.3,129.9L105.4,128.8L102.5,127.6L99.6,126.5L96.7,125.3L93.8,124L90.8,122.7L87.9,121.4L85,120L82.1,118.6L79.2,117L76.2,115.4L73.3,113.8L70.4,112L67.5,110L64.6,107.9L61.7,105.6L58.8,103L55.8,99.9L52.9,95.8L50,86Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M50,18L190,18L190,154L50,154Z\" stroke-opacity=\"0.7\"/><path d=\"M190,154L173,149.8L157.2,145.5L142.4,141.2L128.8,137L116.2,132.8L104.7,128.5L94.3,124.2L85,120L76.8,115.8L69.7,111.5L63.7,107.2L58.8,103L54.9,98.8L52.2,94.5L50.5,90.2L50,86L50.5,81.8L52.2,77.5L54.9,73.2L58.8,69L63.7,64.8L69.7,60.5L76.8,56.2L85,52L94.3,47.8L104.7,43.5L116.2,39.2L128.8,35L142.4,30.8L157.2,26.5L173,22.2L190,18\" class=\"u\" stroke-width=\"2.4\"/><text x=\"197\" y=\"24\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"197\" y=\"156\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"197\" y=\"102\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">h</text><text x=\"42\" y=\"102\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">O</text></svg>\n</figure>\n\n**Rectangle.** At $x=h$, $y=\\pm2\\sqrt{ah}$. So <u>$PQ=4\\sqrt{ah}$</u>, and the rectangle has area\n\n$$h\\times4\\sqrt{ah}=4\\sqrt a\\,h^{3/2}$$\n\n**Region.** By symmetry about the $x$-axis:\n\n$$\\begin{aligned}A&=2\\int_0^h2\\sqrt a\\,\\sqrt x\\,dx\\\\&=4\\sqrt a\\cdot\\frac23h^{3/2}=\\frac83\\sqrt a\\,h^{3/2}\\end{aligned}$$\n\n**Ratio.** <mark>$\\dfrac{\\frac83\\sqrt a\\,h^{3/2}}{4\\sqrt a\\,h^{3/2}}=\\dfrac23$</mark>, whatever $a$ and $h$ are. Hence proved.\n\n**For $y^2=16x$, $x=4$:** $a=4$ and $h=4$, so $PQ=16$. The rectangle is $4\\times16=64$, and\n\n$$\\boxed{A=\\frac23\\times64=\\frac{128}{3}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- PQ from the equation\n- the integral with the factor 2\n- the ratio, free of $a$ and $h$\n- the last answer from the ratio\n:::\n\n**Marks are lost for:** taking the rectangle as $h\\times2\\sqrt{ah}$, only its upper half."
+ },
+ {
+  "id": "maths-ch-08-q35",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**One breath on a graph.** During quiet breathing the rate at which air flows into the lungs is modelled by $r(t)=0.5\\sin\\dfrac{\\pi t}{3}$ litres per second, for $0\\le t\\le6$. When $r$ is negative, air is flowing out.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 280 156\" role=\"img\" aria-label=\"Air flow against time over six seconds\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,80L268,80\" stroke-opacity=\"0.6\"/><path d=\"M30,150L30,10\" stroke-opacity=\"0.6\"/><path d=\"M30,80L32.4,76.4L34.8,72.8L37.1,69.3L39.5,65.8L41.9,62.3L44.2,59L46.6,55.7L49,52.5L51.4,49.4L53.8,46.5L56.1,43.7L58.5,41.1L60.9,38.6L63.2,36.4L65.6,34.3L68,32.4L70.4,30.7L72.8,29.2L75.1,27.9L77.5,26.9L79.9,26.1L82.2,25.5L84.6,25.1L87,25L89.4,25.1L91.8,25.5L94.1,26.1L96.5,26.9L98.9,27.9L101.2,29.2L103.6,30.7L106,32.4L108.4,34.3L110.8,36.4L113.1,38.6L115.5,41.1L117.9,43.7L120.2,46.5L122.6,49.4L125,52.5L127.4,55.7L129.8,59L132.1,62.3L134.5,65.8L136.9,69.3L139.2,72.8L141.6,76.4L144,80L144,80L30,80Z\" class=\"uf\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M144,80L146.4,83.6L148.8,87.2L151.1,90.7L153.5,94.2L155.9,97.7L158.2,101L160.6,104.3L163,107.5L165.4,110.6L167.8,113.5L170.1,116.3L172.5,118.9L174.9,121.4L177.2,123.6L179.6,125.7L182,127.6L184.4,129.3L186.8,130.8L189.1,132.1L191.5,133.1L193.9,133.9L196.2,134.5L198.6,134.9L201,135L203.4,134.9L205.8,134.5L208.1,133.9L210.5,133.1L212.9,132.1L215.2,130.8L217.6,129.3L220,127.6L222.4,125.7L224.8,123.6L227.1,121.4L229.5,118.9L231.9,116.3L234.2,113.5L236.6,110.6L239,107.5L241.4,104.3L243.8,101L246.1,97.7L248.5,94.2L250.9,90.7L253.2,87.2L255.6,83.6L258,80L258,80L144,80Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M30,80L34.8,72.8L39.5,65.8L44.2,59L49,52.5L53.8,46.5L58.5,41.1L63.2,36.4L68,32.4L72.8,29.2L77.5,26.9L82.2,25.5L87,25L91.8,25.5L96.5,26.9L101.2,29.2L106,32.4L110.8,36.4L115.5,41.1L120.2,46.5L125,52.5L129.8,59L134.5,65.8L139.2,72.8L144,80L148.8,87.2L153.5,94.2L158.2,101L163,107.5L167.8,113.5L172.5,118.9L177.2,123.6L182,127.6L186.8,130.8L191.5,133.1L196.2,134.5L201,135L205.8,134.5L210.5,133.1L215.2,130.8L220,127.6L224.8,123.6L229.5,118.9L234.2,113.5L239,107.5L243.8,101L248.5,94.2L253.2,87.2L258,80\" class=\"u\" stroke-width=\"2.4\"/><text x=\"148\" y=\"74\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"258\" y=\"74\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"276\" y=\"128\" text-anchor=\"end\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">t (s)</text><text x=\"38\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\">r (L/s)</text></svg>\n</figure>",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "At what time does the flow change direction?",
+    "marks": 1,
+    "model_answer": "$r=0$ when $\\dfrac{\\pi t}{3}=\\pi$, that is, at $t=3$ s.",
+    "scheme": [
+     {
+      "step": "$t=3$ s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What does $\\displaystyle\\int_0^6r(t)\\,dt=0$ tell you about the lungs?",
+    "marks": 1,
+    "model_answer": "As much air went out as came in: the lungs hold the same volume as at the start.",
+    "scheme": [
+     {
+      "step": "Net change in volume is zero",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the volume of air breathed in.<br>**OR** Find the total volume of air that passes through the nose in the 6 seconds. (Take $\\pi=3.14$.)",
+    "marks": 2,
+    "model_answer": "$V=\\displaystyle\\int_0^30.5\\sin\\dfrac{\\pi t}{3}\\,dt=\\dfrac{1.5}{\\pi}\\left[-\\cos\\dfrac{\\pi t}{3}\\right]_0^3=\\dfrac3\\pi\\approx0.96$ litre.<br>**OR:** in and out count with their size: $2\\times\\dfrac3\\pi=\\dfrac6\\pi\\approx1.91$ litres.",
+    "scheme": [
+     {
+      "step": "Correct integral with limits (OR: modulus on the second part)",
+      "marks": 1
+     },
+     {
+      "step": "$\\dfrac3\\pi\\approx0.96$ litre (OR: about 1.91 litres)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "topic": "Area under a rate",
+  "hint": "Area under a flow graph = volume of air.",
+  "model_answer": "*How much to write: about 8 lines · 6 minutes in all.*\n\n**(i)** $r(t)=0$ when $\\dfrac{\\pi t}{3}=\\pi$: at $\\boxed{t=3\\text{ s}}$.\n\n**(ii)** The integral is the <u>net change</u> of volume. It is 0, so the air breathed out equals the air breathed in.\n\n**(iii)** <mark>Volume in = area under the first arch.</mark>\n\n$$\\begin{aligned}V&=\\int_0^30.5\\sin\\frac{\\pi t}{3}\\,dt\\\\&=0.5\\cdot\\frac3\\pi\\left[-\\cos\\frac{\\pi t}{3}\\right]_0^3\\\\&=\\frac{1.5}{\\pi}(1+1)=\\frac3\\pi\\end{aligned}$$\n\n$$\\boxed{V\\approx0.96\\text{ litre}}$$\n\n**OR:** the total air is the area of both arches, $2\\times\\dfrac3\\pi\\approx1.91$ litres.\n\n:::tip Your answer must contain\n- the limits 0 and 3\n- the factor $\\dfrac3\\pi$ from integrating\n- the unit litre\n:::\n\n**Marks are lost for:** forgetting to divide by $\\dfrac\\pi3$ when integrating the sine."
+ },
+ {
+  "id": "maths-ch-08-q36",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**The elliptical garden.** A hospital garden has the shape of an ellipse 20 m long and 12 m wide. Its centre is taken as the origin and its length lies along the $x$-axis. Grass costs ₹50 per square metre. (Take $\\pi=3.14$, $\\sqrt3=1.73$.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the equation of the boundary.",
+    "marks": 1,
+    "model_answer": "$a=10$, $b=6$: $\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1$.",
+    "scheme": [
+     {
+      "step": "$\\dfrac{x^2}{100}+\\dfrac{y^2}{36}=1$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Express $y$ in terms of $x$ for the upper edge.",
+    "marks": 1,
+    "model_answer": "$y=\\dfrac35\\sqrt{100-x^2}$.",
+    "scheme": [
+     {
+      "step": "$y=\\dfrac35\\sqrt{100-x^2}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Using integration, find the area of the garden and the cost of the grass.<br>**OR** Only the part between the lines $x=0$ and $x=5$ is to be planted. Find its area.",
+    "marks": 2,
+    "model_answer": "$A=4\\displaystyle\\int_0^{10}\\dfrac35\\sqrt{100-x^2}\\,dx=\\dfrac{12}{5}\\cdot50\\cdot\\dfrac\\pi2=60\\pi\\approx188.4$ m²; cost ₹9,420.<br>**OR:** $2\\displaystyle\\int_0^5\\dfrac35\\sqrt{100-x^2}\\,dx=(15\\sqrt3+10\\pi)\\approx57.4$ m².",
+    "scheme": [
+     {
+      "step": "Correct integral and integration",
+      "marks": 1
+     },
+     {
+      "step": "$60\\pi\\approx188.4$ m², ₹9,420 (OR: about 57.4 m²)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "topic": "Area of an ellipse",
+  "hint": "Length 20 m means $a=10$, not 20.",
+  "model_answer": "*How much to write: about 9 lines · 7 minutes in all.*\n\n**(i)** <u>$a=10$ and $b=6$</u> (half the length, half the width):\n\n$$\\frac{x^2}{100}+\\frac{y^2}{36}=1$$\n\n**(ii)** Upper edge: $y=\\dfrac35\\sqrt{100-x^2}$.\n\n**(iii)** By symmetry, <mark>$A=4\\displaystyle\\int_0^{10}\\dfrac35\\sqrt{100-x^2}\\,dx$</mark>\n\n$$\\begin{aligned}&=\\frac{12}{5}\\left[\\frac x2\\sqrt{100-x^2}+50\\sin^{-1}\\frac{x}{10}\\right]_0^{10}\\\\&=\\frac{12}{5}\\cdot50\\cdot\\frac\\pi2=60\\pi\\end{aligned}$$\n\n$$\\boxed{A\\approx188.4\\text{ m}^2}$$\n\nCost: $188.4\\times50$ = **₹9,420**.\n\n**OR:** \n\n$$\\begin{aligned}A&=\\frac65\\left[\\frac x2\\sqrt{100-x^2}+50\\sin^{-1}\\frac{x}{10}\\right]_0^5\\\\&=\\frac65\\left[\\frac{25\\sqrt3}{2}+\\frac{25\\pi}{3}\\right]\\\\&=15\\sqrt3+10\\pi\\approx57.4\\text{ m}^2\\end{aligned}$$\n\n:::tip Your answer must contain\n- $a$ and $b$ as half-lengths\n- the integral with limits\n- units and the cost\n:::\n\n**Marks are lost for:** using $a=20$ and $b=12$, which makes the area four times too big."
  }
 ]

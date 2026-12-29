@@ -11,6 +11,8 @@ Below the axis: take $\left|\displaystyle\int\right|$ for that piece; split at e
 - Circle and ellipse centred at $O$: $4\times$ first-quadrant area. $y^2=4ax$: $2\times$ upper half.
 - Line with a curve: find the intersection, split where the boundary changes, add.
 - Triangle by integration: areas under the two upper sides minus the area under the lower side.
+- Thin rings: a disc is $\displaystyle\int_0^a2\pi r\,dr=\pi a^2$; a ring from $r$ to $R$ is $\pi(R^2-r^2)$.
+- Check: a parabola cut by a line across its axis fills $\dfrac23$ of the box around it; the area under $y=x^2$ is $\dfrac13$ of its box.
 
 ## Integrals used
 

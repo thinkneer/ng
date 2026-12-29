@@ -11,11 +11,47 @@
     ]
   },
   {
+    "id": "area-vertical-strips",
+    "kind": "formula",
+    "title": "Area with vertical strips",
+    "tex": "A=\\int_a^by\\,dx",
+    "legend": [
+      "y = height of the strip, from the curve",
+      "a, b = x-limits of the region"
+    ],
+    "back": "Use when the region stands on the $x$-axis.",
+    "stars": 3
+  },
+  {
+    "id": "area-horizontal-strips",
+    "kind": "figure",
+    "title": "The strip lies down",
+    "back": "The region leans on the $y$-axis: length $x$, thickness $dy$, limits in $y$. $A=\\int_c^dx\\,dy$.",
+    "stars": 2,
+    "svg": "ref: notes#ch08-horizontal"
+  },
+  {
+    "id": "ch08-third",
+    "kind": "figure",
+    "title": "One third and two thirds",
+    "svg": "ref: notes#ch08-third",
+    "back": "Under $y=x^2$ lies $\\frac{a^3}{3}$: one third of the box. Above it, two thirds.",
+    "stars": 2
+  },
+  {
+    "id": "circle-area",
+    "kind": "figure",
+    "title": "A circle: one quarter, four times",
+    "back": "$A=4\\int_0^a\\sqrt{a^2-x^2}\\,dx=\\pi a^2$. At the limits only $\\sin^{-1}1=\\frac\\pi2$ survives.",
+    "stars": 3,
+    "svg": "ref: notes#ch08-circle"
+  },
+  {
     "id": "ch08-ellipse",
     "kind": "figure",
-    "title": "Area of an ellipse by symmetry",
+    "title": "An ellipse is a squashed circle",
     "svg": "ref: notes#ch08-ellipse",
-    "back": "Find the first-quadrant area with $y=\\dfrac ba\\sqrt{a^2-x^2}$ and multiply by 4. Result $\\pi ab$; here $a=4$, $b=3$, so $12\\pi$.",
+    "back": "Every strip is $\\frac ba$ as tall as the circle's, so $\\pi a^2$ becomes $\\pi ab$. Here $a=6$, $b=4$: $24\\pi$.",
     "stars": 3,
     "tags": [
       "diagram",
@@ -23,15 +59,56 @@
     ]
   },
   {
+    "id": "ellipse-area",
+    "kind": "formula",
+    "title": "Area of an ellipse",
+    "tex": "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1:\\quad A=\\pi ab",
+    "back": "$4\\cdot\\dfrac ba\\int_0^a\\sqrt{a^2-x^2}\\,dx$. Show the integration; the formula alone earns only the last mark.",
+    "stars": 3,
+    "tags": [
+      "5-mark"
+    ]
+  },
+  {
+    "id": "ch08-cross",
+    "kind": "figure",
+    "title": "The strip turns over",
+    "svg": "ref: notes#ch08-cross",
+    "back": "Put $y=0$ first. Split at the crossing and add sizes: $\\frac94+\\frac{25}{4}=\\frac{17}{2}$, not 4.",
+    "stars": 3
+  },
+  {
     "id": "ch08-mod",
     "kind": "figure",
     "title": "A region with a corner",
     "svg": "ref: notes#ch08-mod",
-    "back": "$y=\\lvert x+3\\rvert$ from $x=-6$ to $x=0$: split at the corner $x=-3$. Two triangles of area $\\dfrac92$ each: total 9 sq. units.",
+    "back": "$y=\\lvert x-2\\rvert$ from $-1$ to 4: split at the corner. Triangles $\\frac92$ and 2, total $\\frac{13}{2}$.",
     "stars": 2,
     "tags": [
       "diagram",
       "3-mark"
+    ]
+  },
+  {
+    "id": "sine-area",
+    "kind": "formula",
+    "title": "Area under y = sin x",
+    "tex": "\\int_0^\\pi\\sin x\\,dx=2",
+    "back": "From $0$ to $2\\pi$ the area is 4, not 0: the lower loop is counted with its modulus.",
+    "stars": 2,
+    "tags": [
+      "1-mark"
+    ]
+  },
+  {
+    "id": "ch08-segment",
+    "kind": "figure",
+    "title": "A slice of a circle",
+    "svg": "ref: notes#ch08-segment",
+    "back": "$2\\int_2^4\\sqrt{16-x^2}\\,dx=\\frac{16\\pi}{3}-4\\sqrt3$. Both terms are alive at $x=2$.",
+    "stars": 3,
+    "tags": [
+      "5-mark"
     ]
   },
   {
@@ -47,65 +124,27 @@
     ]
   },
   {
-    "id": "area-vertical-strips",
-    "kind": "formula",
-    "title": "Area with vertical strips",
-    "tex": "A=\\int_a^by\\,dx",
-    "legend": [
-      "y = height of the strip, from the curve",
-      "a, b = x-limits of the region"
-    ],
-    "back": "Use when the region stands on the $x$-axis.",
-    "stars": 3
-  },
-  {
-    "id": "area-horizontal-strips",
-    "kind": "formula",
-    "title": "Area with horizontal strips",
-    "tex": "A=\\int_c^dx\\,dy",
-    "legend": [
-      "x = length of the strip, in terms of y",
-      "c, d = y-limits of the region"
-    ],
-    "back": "Use when the region is bounded by the $y$-axis, for example $x^2=4y$ between $y=2$ and $y=4$.",
-    "stars": 2
-  },
-  {
-    "id": "circle-area",
-    "kind": "formula",
-    "title": "Area of the circle x² + y² = a²",
-    "tex": "4\\int_0^a\\sqrt{a^2-x^2}\\,dx=\\pi a^2",
-    "back": "First quadrant × 4. The integral needs $\\int\\sqrt{a^2-x^2}\\,dx$; at the limits only the $\\sin^{-1}$ term survives.",
-    "stars": 3
-  },
-  {
-    "id": "ellipse-area",
-    "kind": "formula",
-    "title": "Area of an ellipse",
-    "tex": "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1:\\quad A=\\pi ab",
-    "back": "$4\\cdot\\dfrac ba\\int_0^a\\sqrt{a^2-x^2}\\,dx$. Show the integration; the formula alone earns only the last mark.",
-    "stars": 3,
-    "tags": [
-      "5-mark"
-    ]
-  },
-  {
     "id": "parabola-latus-rectum",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Parabola and its latus rectum",
-    "tex": "y^2=4ax,\\ x=a:\\quad A=\\dfrac83a^2",
-    "back": "$2\\int_0^a2\\sqrt a\\sqrt x\\,dx$. The factor 2 is for the half below the axis.",
-    "stars": 2
+    "back": "$2\\int_0^a2\\sqrt a\\sqrt x\\,dx=\\frac83a^2$: two thirds of the box $a\\times4a$.",
+    "stars": 3,
+    "svg": "ref: notes#ch08-latus"
   },
   {
-    "id": "sine-area",
-    "kind": "formula",
-    "title": "Area under y = sin x",
-    "tex": "\\int_0^\\pi\\sin x\\,dx=2",
-    "back": "From $0$ to $2\\pi$ the area is 4, not 0: the lower loop is counted with its modulus.",
-    "stars": 2,
-    "tags": [
-      "1-mark"
-    ]
+    "id": "ch08-triangle",
+    "kind": "figure",
+    "title": "A triangle by integration",
+    "svg": "ref: notes#ch08-triangle",
+    "back": "Under the top edges minus under the bottom edge. Split at the middle corner B.",
+    "stars": 1
+  },
+  {
+    "id": "ch08-breath",
+    "kind": "figure",
+    "title": "Integral or area?",
+    "svg": "ref: notes#ch08-breath",
+    "back": "The integral is the net change (0). The area is the total: all the air that moved.",
+    "stars": 1
   }
 ]

@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 12 maths ch-08 · 2026-12-29 04:25 UTC
 
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
@@ -333,7 +332,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] maths ch-05 · 29 Dec 2026
 - [x] maths ch-06 · 29 Dec 2026
 - [x] maths ch-07 · 29 Dec 2026
-- [ ] maths ch-08
+- [x] maths ch-08 · 29 Dec 2026
 - [ ] maths ch-09
 - [ ] maths ch-10
 - [ ] maths ch-11 (was ticked by mistake with Class 9 ch-11 on 15 Dec)
@@ -557,3 +556,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 01:35 UTC · Class 12 · maths ch-05 Continuity and Differentiability (detailed pass) · 7 → 23 sections on one question (zoom in: is it joined, is it straight, how steep is it?), 11 own drawings, 2 new living graphs, first Sheets page of the chapter (the money that grows every instant, a curve made only of corners), 21 → 43 questions, deck 11 → 15, 3 new videos (3Blue1Brown, Khan Academy) + 1 admin-only, 5 new dictionary entries, 2 timeline events (1683, 1872), recipe 21/21 · X: not searched · next: maths ch-06
 - 2026-12-29 02:41 UTC · Class 12 · maths ch-06 Application of Derivatives (detailed pass) · 5 → 23 sections on one question (how big is the slope, which sign has it, where is it zero?), 13 own drawings (5 with pins), first Sheets page of the chapter (largest cone in a sphere, the ladder that breaks the speed of light, where an artery should branch), 20 → 45 questions, deck 11 → 15, 3 new videos (Khan Academy), 3 new dictionary entries, 2 timeline events (1615, 1926), recipe 21/21 · X: not searched · next: maths ch-07
 - 2026-12-29 03:40 UTC · Class 12 · maths ch-07 Integrals (detailed pass) · 10 → 25 sections on one question (what was differentiated to make this?), 11 own drawings, first Sheets page of the chapter (two derivations, the map that waited for an integral, is 22/7 bigger than π?), 33 → 51 questions, 8 cards redrawn as pictures (15), 2 new videos (Khan Academy), 5 new dictionary entries, 2 timeline events (1599, 1944), recipe 25/25 · X: not searched · next: maths ch-08
+- 2026-12-29 04:55 UTC · Class 12 · maths ch-08 Application of Integrals (detailed pass) · 5 → 18 sections on one question (what does one strip look like, and where does it change?), 13 own drawings, first Sheets page of the chapter (two derivations, Archimedes' arch, the moon that equals a triangle), 16 → 40 questions, deck 10 → 15, 3 new videos (Khan Academy, 3Blue1Brown), 3 new dictionary entries, 3 timeline events, recipe 10/10 · X: not searched · next: maths ch-09
