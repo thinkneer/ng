@@ -1108,5 +1108,58 @@
    }
   ],
   "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\n**(i)** A pump that does not run has coefficient 0:\n\n$$\\begin{bmatrix}1&1&1\\\\2&0&1\\\\1&2&0\\end{bmatrix}\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}=\\begin{bmatrix}12\\\\11\\\\11\\end{bmatrix}$$\n\n**(ii)**\n\n$$|A|=1(-2)-1(-1)+1(4)=3$$\n\n<u>$|A|\\ne0$, so the solution is unique.</u>\n\n**(iii)** <mark>$X=\\dfrac13(\\operatorname{adj}A)B$</mark>\n\n$$X=\\dfrac13\\begin{bmatrix}-24+22+11\\\\12-11+11\\\\48-11-22\\end{bmatrix}=\\begin{bmatrix}3\\\\4\\\\5\\end{bmatrix}$$\n\n$$\\boxed{\\text{P 3, Q 4, R 5 kL per hour}}$$\n\n**OR (iii)** The third row is now $3,1,2$:\n\n$$\\begin{vmatrix}1&1&1\\\\2&0&1\\\\3&1&2\\end{vmatrix}=-1-1+2=0$$\n\nThe first two readings add up to\n\n$$3x+y+2z=12+11=23$$\n\nbut the meter says 24. No values of $x$, $y$, $z$ can satisfy both, so the system is **inconsistent**: at least one reading is wrong.\n\n:::tip Your answer must contain\n- zeros for the pumps that are off\n- $|A|\\ne0$ and the word *unique*\n- rates with their unit\n:::\n\n**Marks are lost for:** shifting the entries when a pump is missing from a sentence."
+ },
+ {
+  "id": "maths-ch-04-q35",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "If $A=\\begin{bmatrix}1&1&1\\\\1&-1&1\\\\2&1&-1\\end{bmatrix}$, find $A^{-1}$. Use it to solve the system $x+y+z=6$, $\\ x-y+z=2$, $\\ 2x+y-z=1$.",
+  "topic": "System of equations",
+  "hint": "Expand along row 1. Its first cofactor is 0, and $|A|$ comes out positive.",
+  "scheme": [
+   {
+    "step": "$|A|=6\\ne0$, so $A^{-1}$ exists",
+    "marks": 1
+   },
+   {
+    "step": "Nine cofactors",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\operatorname{adj}A$ and $A^{-1}$",
+    "marks": 1
+   },
+   {
+    "step": "$AX=B$, so $X=A^{-1}B$",
+    "marks": 0.5
+   },
+   {
+    "step": "$x=1$, $y=2$, $z=3$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\n**Step 1: the determinant**\n\n$$\\begin{aligned}|A|&=1(1-1)-1(-1-2)+1(1+2)\\\\&=0+3+3=6\\end{aligned}$$\n\n<u>$|A|\\ne0$, so $A^{-1}$ exists.</u>\n\n**Step 2: cofactors**\n\n$A_{11}=0,\\ A_{12}=3,\\ A_{13}=3$<br>\n$A_{21}=2,\\ A_{22}=-3,\\ A_{23}=1$<br>\n$A_{31}=2,\\ A_{32}=0,\\ A_{33}=-2$\n\n**Step 3: adjoint and inverse** (rows of cofactors become columns)\n\n$$\\operatorname{adj}A=\\begin{bmatrix}0&2&2\\\\3&-3&0\\\\3&1&-2\\end{bmatrix}$$\n\n$$\\boxed{A^{-1}=\\dfrac16\\begin{bmatrix}0&2&2\\\\3&-3&0\\\\3&1&-2\\end{bmatrix}}$$\n\n**Step 4: the system** is $AX=B$ with\n\n$$X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix},\\qquad B=\\begin{bmatrix}6\\\\2\\\\1\\end{bmatrix}$$\n\nSo <mark>$X=A^{-1}B$</mark>:\n\n$$X=\\dfrac16\\begin{bmatrix}0+4+2\\\\18-6+0\\\\18+2-2\\end{bmatrix}=\\dfrac16\\begin{bmatrix}6\\\\12\\\\18\\end{bmatrix}=\\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}$$\n\n$$\\boxed{x=1,\\ y=2,\\ z=3}$$\n\n**Check:** $1+2+3=6$, $\\ 1-2+3=2$, $\\ 2+2-3=1$.\n\n:::tip Your answer must contain\n- $|A|\\ne0$ stated in words\n- all nine cofactors, then the transpose\n- $X=A^{-1}B$ written before multiplying\n- the values of $x$, $y$, $z$ with a check\n:::\n\n**Marks are lost for:** forgetting to transpose the cofactors, or leaving out the $\\dfrac16$ in the last step."
+ },
+ {
+  "id": "maths-ch-04-q36",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "$A$ is a square matrix of order 3 with $|A|=-3$. The values of $|2A|$, $|\\operatorname{adj}A|$ and $|A^{-1}|$, in that order, are",
+  "options": [
+   "$-6,\\ 9,\\ -\\dfrac13$",
+   "$-24,\\ -27,\\ -\\dfrac13$",
+   "$-24,\\ 9,\\ -\\dfrac13$",
+   "$-24,\\ 9,\\ 3$"
+  ],
+  "answer": "C",
+  "topic": "Determinant facts",
+  "hint": "Only the last one is a simple reciprocal. For the first two, the order 3 goes into a power.",
+  "model_answer": "**(C)** $|2A|=2^3|A|=8(-3)=-24$. $\\ |\\operatorname{adj}A|=|A|^{3-1}=(-3)^2=9$. $\\ |A^{-1}|=\\dfrac{1}{|A|}=-\\dfrac13$."
  }
 ]

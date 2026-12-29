@@ -1,9 +1,9 @@
 {
-  "note": "The last one came in both 2024 and 2025. Put x = sin A, y = sin B.",
+  "note": "The proof with √(1 − x²) + √(1 − y²) came in both 2024 and 2025. Put x = sin A, y = sin B.",
   "questions": [
     {
       "id": "lk-01",
-      "ask": "Find k so that f(x) = (1 − cos 4x)/x² for x ≠ 0, f(0) = k is continuous. Is |x − 5| differentiable at 5?",
+      "ask": "Find k so that f(x) = (1 − cos 6x)/x² for x ≠ 0, f(0) = k is continuous at x = 0.",
       "marks": "1 or 2",
       "seen": [
         "2017",
@@ -15,11 +15,29 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "k = 8; no"
+      "answer": "k = 18",
+      "practice": "maths-ch-05-q35"
+    },
+    {
+      "id": "lk-06",
+      "ask": "Show that f(x) = |x − 5| is continuous but not differentiable at x = 5.",
+      "marks": "1 or 2",
+      "seen": [
+        "2017",
+        "2020",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "LHD = −1, RHD = 1",
+      "practice": "maths-ch-05-q36"
     },
     {
       "id": "lk-02",
-      "ask": "If y = (sin⁻¹x)², show that (1 − x²)y₂ − x y₁ = 2.",
+      "ask": "If y = (tan⁻¹x)², show that (1 + x²)²y₂ + 2x(1 + x²)y₁ = 2.",
       "marks": "3 or 5",
       "seen": [
         "2017",
@@ -29,11 +47,13 @@
         "2023",
         "2026"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "First write (1 + x²)y₁ = 2 tan⁻¹x, then differentiate again",
+      "practice": "maths-ch-05-q37"
     },
     {
       "id": "lk-03",
-      "ask": "Find dy/dx: y = xˣ + (sin x)^(cos x); or xʸ + yˣ = aᵇ.",
+      "ask": "Find dy/dx if y = xˣ + (sin x)^(cos x), 0 < x < π/2.",
       "marks": "3",
       "seen": [
         "2017",
@@ -42,7 +62,24 @@
         "2024",
         "SQP"
       ],
-      "stars": 3
+      "stars": 3,
+      "answer": "xˣ(1 + log x) + (sin x)^(cos x) [cos x cot x − sin x log sin x]",
+      "practice": "maths-ch-05-q38"
+    },
+    {
+      "id": "lk-07",
+      "ask": "If xʸ + yˣ = aᵇ, where a and b are constants, find dy/dx.",
+      "marks": "3",
+      "seen": [
+        "2017",
+        "2019",
+        "2020",
+        "2024",
+        "SQP"
+      ],
+      "stars": 3,
+      "answer": "dy/dx = −(y·xʸ⁻¹ + yˣ log y)/(xʸ log x + x·yˣ⁻¹)",
+      "practice": "maths-ch-05-q39"
     },
     {
       "id": "lk-04",
@@ -56,7 +93,8 @@
         "SQP"
       ],
       "stars": 3,
-      "answer": "−1/a"
+      "answer": "−1/a",
+      "practice": "maths-ch-05-q40"
     },
     {
       "id": "lk-05",
@@ -66,7 +104,9 @@
         "2024",
         "2025"
       ],
-      "stars": 1
+      "stars": 1,
+      "answer": "sin⁻¹x − sin⁻¹y = 2 cot⁻¹a, a constant; differentiate",
+      "practice": "maths-pyq25-32a"
     }
   ]
 }
