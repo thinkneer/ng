@@ -1166,6 +1166,30 @@
    ]
   },
   {
+   "id": "redundant-constraint",
+   "word": "redundant constraint",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-DUN-dunt kun-STRAYNT",
+   "short": "a limit that cuts nothing off the feasible region",
+   "senses": [
+    {
+     "meaning": "A constraint that is obeyed automatically once the others are. Removing it changes neither the feasible region nor the answer.",
+     "example": "If x + y never passes 10 in the region, the limit x + y ≤ 11 is redundant.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin redundare, to overflow: more than is needed.",
+   "tip": "Draw it all the same, and say that it is redundant.",
+   "related": [
+    "constraint",
+    "feasible-region"
+   ]
+  },
+  {
    "id": "reflexive",
    "word": "reflexive",
    "kind": "term",

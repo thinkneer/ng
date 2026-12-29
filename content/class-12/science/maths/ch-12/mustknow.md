@@ -24,6 +24,9 @@ Type tags: `S` solve graphically · `MCQ` 1-mark objective / A–R · `C` case s
 - **Optimal solution:** a feasible point giving the maximum or minimum of $Z$.
 - **Bounded region:** one that can be enclosed in a circle.
 - **Corner point:** a vertex of the feasible region.
+- **Redundant constraint:** a limit that cuts nothing off the feasible region.
+- **Convex region:** contains the whole segment joining any two of its points.
+- **Infeasible problem:** one whose constraints have no common point.
 - **Not in the 2026–27 list:** formulating constraints from a long word problem.
 
 ## Key formulas
@@ -36,11 +39,11 @@ If $Z$ has an optimal value, it occurs at a corner point of the feasible region.
 $Z$ has both a maximum and a minimum, each at a corner point.
 :::
 
-:::formula Unbounded region: when is $M$ the maximum?
+:::formula Unbounded region: when is M the maximum?
 Only if the open half-plane $ax+by>M$ has no point in common with the feasible region.
 :::
 
-:::formula Unbounded region: when is $m$ the minimum?
+:::formula Unbounded region: when is m the minimum?
 Only if the open half-plane $ax+by<m$ has no point in common with the feasible region.
 :::
 
@@ -48,12 +51,12 @@ Only if the open half-plane $ax+by<m$ has no point in common with the feasible r
 Every point on the segment joining them is optimal: infinitely many solutions.
 :::
 
-:::formula Origin test for shading $ax+by\le c$
-Put $(0,0)$: if $0\le c$ is true, shade the origin's side; otherwise the other side.
+:::formula Origin test for shading
+For $ax+by\le c$ put $(0,0)$: if $0\le c$ is true, shade the origin's side; otherwise the other side.
 :::
 
-:::formula $Z=px+qy$ has the same value at $(x_1,y_1)$ and $(x_2,y_2)$
-$px_1+qy_1=px_2+qy_2$
+:::formula Condition for a tie at two corners
+For $Z=px+qy$: $\ px_1+qy_1=px_2+qy_2$
 :::
 
 ## Answer skeletons
@@ -81,8 +84,10 @@ For a line through $(a,0)$ and $(0,b)$ write $\dfrac xa+\dfrac yb=1$ → choose 
 - The feasible region of an LPP is always: a convex region.
 - The objective function of an LPP is: a linear function of $x$ and $y$.
 - An optimal value, if it exists, occurs at: a corner point.
-- Corner points $(0,0),(5,0),(3,4),(0,5)$ with $Z=4x+6y$: maximum $36$ at $(3,4)$.
-- $Z=px+qy$ maximum at both $(15,15)$ and $(0,20)$ gives: $q=3p$.
+- Corner points $(0,0),(8,0),(6,4),(0,8)$ with $Z=40x+30y$: maximum $360$ at $(6,4)$.
+- $Z=px+qy$ maximum at both $(6,4)$ and $(0,8)$ gives: $3p=2q$.
+- Line cutting the axes at $a$ and $b$: $\dfrac xa+\dfrac yb=1$.
+- Two neighbouring corners tie for best: infinitely many solutions, the whole edge.
 - In a bounded feasible region: both maximum and minimum exist.
 - In an unbounded feasible region: the maximum or minimum may not exist.
 - Number of optimal solutions of an LPP: none, one, or infinitely many.
@@ -105,6 +110,14 @@ Check each "corner" in every constraint; a line crossing outside the region is n
 
 :::tip Half-plane check
 For an unbounded region, the table alone is incomplete; do the half-plane check.
+:::
+
+:::tip Origin written as a corner
+With a "≥" constraint the origin may lie outside the region; then $Z=0$ is not in the table.
+:::
+
+:::tip Shading by the sign
+"≤" is not always "below the line". Ask a test point every time.
 :::
 
 :::tip Incomplete conclusion

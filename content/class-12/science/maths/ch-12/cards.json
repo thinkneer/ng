@@ -2,9 +2,9 @@
   {
     "id": "ch12-bounded-region",
     "kind": "figure",
-    "title": "Bounded feasible region",
+    "title": "The potter's region",
     "svg": "ref: notes#ch12-bounded-region",
-    "back": "$x+2y\\le10$, $3x+y\\le15$, $x,y\\ge0$: region $OABC$ with $A(5,0)$, $B(4,3)$, $C(0,5)$. $Z=3x+2y$ is largest at $B$: 18.",
+    "back": "Four corners only. $Z=40x+30y$ is largest at $B(6,4)$: 360.",
     "stars": 3,
     "tags": [
       "diagram",
@@ -12,11 +12,19 @@
     ]
   },
   {
+    "id": "corner-point-theorem",
+    "kind": "figure",
+    "title": "Slide the line until it leaves",
+    "svg": "ref: notes#ch12-slide",
+    "back": "Lines of equal $Z$ are parallel. The last touch is a corner, so test only corners.",
+    "stars": 3
+  },
+  {
     "id": "ch12-unbounded-region",
     "kind": "figure",
-    "title": "Unbounded feasible region",
+    "title": "Unbounded region: the extra check",
     "svg": "ref: notes#ch12-unbounded-region",
-    "back": "Least corner value of $Z=3x+5y$: 7, at $B$. The half-plane $3x+5y<7$ misses the region, so 7 is the minimum.",
+    "back": "Least corner value 220. The half-plane below the dashed line misses the region, so 220 is the minimum.",
     "stars": 3,
     "tags": [
       "diagram",
@@ -26,13 +34,64 @@
   {
     "id": "ch12-edge-optimal",
     "kind": "figure",
-    "title": "A whole edge of optimal points",
+    "title": "A whole edge of winners",
     "svg": "ref: notes#ch12-edge-optimal",
-    "back": "$Z=3x+9y$ has the same value 180 at $C(15,15)$ and $D(0,20)$: every point of $CD$ gives the maximum. Minimum 60 at $B(5,5)$.",
+    "back": "$Z=3x+6y$ is parallel to $BC$: maximum 60 at every point of $BC$.",
     "stars": 2,
     "tags": [
       "diagram",
       "5-mark"
+    ]
+  },
+  {
+    "id": "one-region-four-answers",
+    "kind": "figure",
+    "title": "One region, four answers",
+    "svg": "ref: notes#ch12-four-answers",
+    "back": "Minimum of $2x+y$: 7. Of $x-3y$: none, because $(8,6)$ beats the corner value.",
+    "stars": 3
+  },
+  {
+    "id": "false-corners",
+    "kind": "figure",
+    "title": "Crossing or corner?",
+    "svg": "ref: notes#ch12-false-corners",
+    "back": "A crossing is a corner only if it obeys every constraint. Here 4 of 10 do.",
+    "stars": 2
+  },
+  {
+    "id": "origin-test",
+    "kind": "figure",
+    "title": "Which side to shade",
+    "svg": "ref: notes#ch12-half-plane",
+    "back": "Put in $(0,0)$. True: shade the origin's side. False: the other side.",
+    "stars": 2
+  },
+  {
+    "id": "price-turns-the-line",
+    "kind": "figure",
+    "title": "When the price changes",
+    "svg": "ref: notes#ch12-price",
+    "back": "The region stays, the line turns. $B$ is best while $\\frac23<\\frac pq<2$.",
+    "stars": 2
+  },
+  {
+    "id": "no-feasible-region",
+    "kind": "figure",
+    "title": "Nothing fits",
+    "svg": "ref: notes#ch12-no-region",
+    "back": "No common point: no feasible region, so no solution. Never write $Z=0$.",
+    "stars": 1
+  },
+  {
+    "id": "feasible-region",
+    "kind": "figure",
+    "title": "Convex or not?",
+    "svg": "ref: notes#ch12-convex",
+    "back": "Every feasible region is convex: join two of its points and you stay inside.",
+    "stars": 2,
+    "tags": [
+      "1-mark"
     ]
   },
   {
@@ -44,37 +103,21 @@
       "x, y = decision variables",
       "a, b = constants"
     ],
-    "back": "The linear function to be maximised or minimised, subject to linear constraints and $x\\ge0$, $y\\ge0$.",
+    "back": "The linear function to be maximised or minimised under linear constraints, with $x,y\\ge0$.",
     "stars": 2,
     "tags": [
       "1-mark"
     ]
   },
   {
-    "id": "feasible-region",
-    "kind": "formula",
-    "title": "Feasible region",
-    "tex": "\\begin{gathered}\\text{common region of all}\\\\ \\text{constraints, with } x,y\\ge0\\end{gathered}",
-    "back": "Every point in it is a feasible solution. It is always convex. Bounded = can be enclosed in a circle.",
-    "stars": 2
-  },
-  {
-    "id": "corner-point-theorem",
-    "kind": "formula",
-    "title": "Corner-point theorem",
-    "tex": "\\begin{gathered}\\text{optimal value of } Z\\\\ \\Rightarrow\\ \\text{at a corner point}\\end{gathered}",
-    "back": "If the region is bounded, both a maximum and a minimum exist, each at a corner.",
-    "stars": 3
-  },
-  {
     "id": "unbounded-check",
     "kind": "formula",
-    "title": "Unbounded region: the extra check",
-    "tex": "\\begin{gathered}ax+by>M\\\\ \\text{no point of the region}\\\\ \\Rightarrow\\ M\\text{ is the maximum}\\end{gathered}",
+    "title": "When is M the maximum?",
+    "tex": "\\begin{gathered}ax+by>M\\\\ \\text{has no point}\\\\ \\text{in the region}\\end{gathered}",
     "legend": [
       "M = largest corner value of Z"
     ],
-    "back": "For a minimum $m$: check $ax+by<m$. If the half-plane does contain feasible points, there is no maximum (or minimum).",
+    "back": "For a minimum $m$: $ax+by<m$ must miss the region. One feasible point beyond it means no optimum.",
     "stars": 3,
     "tags": [
       "3-mark"
@@ -85,7 +128,7 @@
     "kind": "formula",
     "title": "Same value at two corners",
     "tex": "px_1+qy_1=px_2+qy_2",
-    "back": "Every point on the edge joining them is optimal: infinitely many solutions.",
+    "back": "Gives the condition on $p$ and $q$. Then every point of the edge between them is optimal.",
     "stars": 2,
     "tags": [
       "1-mark"
@@ -93,22 +136,18 @@
   },
   {
     "id": "line-through-intercepts",
-    "kind": "formula",
-    "title": "Reading a constraint from a graph",
-    "tex": "\\dfrac xa+\\dfrac yb=1",
-    "legend": [
-      "a = x-intercept",
-      "b = y-intercept"
-    ],
-    "back": "Write the line, then choose $\\le$ or $\\ge$ by testing a point inside the shaded region.",
+    "kind": "figure",
+    "title": "Read the graph backwards",
+    "svg": "ref: notes#ch12-read-back",
+    "back": "$\\dfrac xa+\\dfrac yb=1$ gives the line. A point inside the shading gives the sign.",
     "stars": 2
   },
   {
-    "id": "origin-test",
-    "kind": "process",
-    "title": "Which side to shade",
-    "tex": "(0,0)\\ \\text{in}\\ ax+by\\le c:\\quad 0\\le c\\ ?",
-    "back": "True: shade the origin's side. False: the other side.",
-    "stars": 2
+    "id": "gctc",
+    "kind": "mnemonic",
+    "title": "Four parts of the answer",
+    "tex": "\\text{G · C · T · C}",
+    "back": "Graph, Corners, Table, Conclusion. If unbounded, the half-plane check comes before the conclusion.",
+    "stars": 3
   }
 ]

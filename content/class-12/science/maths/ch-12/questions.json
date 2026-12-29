@@ -120,7 +120,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "The corner points of the feasible region of an LPP are $A(0,10)$, $B(5,5)$, $C(15,15)$ and $D(0,20)$, and the region is bounded. For $Z=3x+9y$, find the minimum value and say where the maximum occurs.",
-  "model_answer": "$Z$ at $A$: 90; at $B$: 60; at $C$: 180; at $D$: 180 [1]<br>\nMinimum $Z=60$ at $(5,5)$; maximum $Z=180$ at both $C$ and $D$, so at every point of the segment $CD$ [1]",
+  "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$Z=3x+9y$ at the corners:\n\n| Corner | $Z$ |\n|---|---|\n| $A(0,10)$ | 90 |\n| $B(5,5)$ | 60 |\n| $C(15,15)$ | 180 |\n| $D(0,20)$ | 180 |\n\nThe region is <u>bounded</u>, so the smallest and largest corner values are the answers.\n\n$$\\boxed{Z_{\\min}=60\\text{ at }(5,5)}$$\n\n<mark>Maximum 180 at both $C$ and $D$, so at every point of the segment $CD$</mark>\n\n:::tip Your answer must contain\n- all four values\n- the word bounded\n- the whole segment $CD$\n:::\n\n**Marks are lost for:** giving only one of $C$ and $D$ for the maximum.",
   "scheme": [
    {
     "step": "$Z$ at $A$: 90; at $B$: 60; at $C$: 180; at $D$: 180",
@@ -142,7 +142,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "For the constraints $x\\ge3$, $x+y\\ge5$, $x+2y\\ge6$, $y\\ge0$, the feasible region is unbounded with corner points $(6,0)$, $(4,1)$ and $(3,2)$. Does $Z=-x+2y$ have a maximum value? Justify.",
-  "model_answer": "$Z$ at $(6,0)$: $-6$; at $(4,1)$: $-2$; at $(3,2)$: $1$. Largest corner value $M=1$ [1]<br>\nThe open half-plane $-x+2y>1$ has points in common with the feasible region (for example $(3,10)$, where $Z=17$), so $Z$ has no maximum value [1]",
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\n| Corner | $Z=-x+2y$ |\n|---|---|\n| $(6,0)$ | $-6$ |\n| $(4,1)$ | $-2$ |\n| $(3,2)$ | $1$ |\n\nLargest corner value $M=1$. The region is <u>unbounded</u>, so check $-x+2y>1$.\n\nTake $(3,10)$: $3\\ge3$, $13\\ge5$, $23\\ge6$, so it is feasible. <mark>There $Z=17>1$</mark>\n\n$$\\boxed{Z\\text{ has no maximum value}}$$\n\n:::tip Your answer must contain\n- the largest corner value\n- one feasible point with a larger $Z$\n- the conclusion in words\n:::\n\n**Marks are lost for:** writing \"maximum 1\" from the table; not showing that the point is feasible.",
   "scheme": [
    {
     "step": "$Z$ at $(6,0)$: $-6$; at $(4,1)$: $-2$; at $(3,2)$: $1$. Largest corner value $M=1$",
@@ -164,7 +164,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve graphically: maximise $Z=3x+2y$ subject to $x+2y\\le10$, $3x+y\\le15$, $x\\ge0$, $y\\ge0$.",
-  "model_answer": "Lines $x+2y=10$ through $(10,0)$, $(0,5)$ and $3x+y=15$ through $(5,0)$, $(0,15)$ drawn; feasible region $OABC$ shaded [1½]<br>\nCorner points $O(0,0)$, $A(5,0)$, $C(0,5)$ and $B(4,3)$ (solving the two equations) [½]<br>\n$Z$ at $O$: 0; at $A$: 15; at $B$: 18; at $C$: 10 [½]<br>\nMaximum $Z=18$ at $x=4$, $y=3$ [½]",
+  "model_answer": "*How much to write: about 10 lines · 5 minutes.*\n\n$L_1$: $x+2y=10$ through $(10,0)$ and $(0,5)$\n\n$L_2$: $3x+y=15$ through $(5,0)$ and $(0,15)$\n\nThe origin satisfies both, so shade its side of each line.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L148.8,184L125.8,153.2L34,132.8Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M148.8,184v4\" stroke-width=\"1\"/><text x=\"148.8\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M263.6,184v4\" stroke-width=\"1\"/><text x=\"263.6\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,132.8h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"136.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,81.5h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"85.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,30.2h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"34.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">15</text><path d=\"M34,132.8L263.6,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,30.2L148.8,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"132.8\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"121.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"125.8\" cy=\"153.2\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"141.8\" y=\"142.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"148.8\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"164.8\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"225.5\" y=\"166.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"56.6\" y=\"38.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing:** from $y=15-3x$, $x+30-6x=10$, so $x=4$, $y=3$\n\n| Corner | $Z=3x+2y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,5)$ | $10$ |\n| $B(4,3)$ | <mark>$18$</mark> |\n| $C(5,0)$ | $15$ |\n\nThe region is <u>bounded</u>, so the largest value is the maximum.\n\n$$\\boxed{Z_{\\max}=18\\text{ at }(4,3)}$$\n\n:::tip Your answer must contain\n- a labelled graph with the region shaded\n- the crossing found by solving\n- the corner-by-corner table\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** reading the crossing off the graph; leaving out the corner $(0,0)$.",
   "scheme": [
    {
     "step": "Lines $x+2y=10$ through $(10,0)$, $(0,5)$ and $3x+y=15$ through $(5,0)$, $(0,15)$ drawn; feasible region $OABC$ shaded",
@@ -194,7 +194,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve graphically: minimise $Z=3x+5y$ subject to $x+3y\\ge3$, $x+y\\ge2$, $x\\ge0$, $y\\ge0$.",
-  "model_answer": "Lines $x+3y=3$ through $(3,0)$, $(0,1)$ and $x+y=2$ through $(2,0)$, $(0,2)$ drawn; unbounded feasible region shaded; corner points $A(3,0)$, $B\\left(\\dfrac32,\\dfrac12\\right)$, $C(0,2)$ [1½]<br>\n$Z$ at $A$: 9; at $B$: 7; at $C$: 10; smallest value 7 [½]<br>\nThe region is unbounded; the open half-plane $3x+5y<7$ has no point in common with it [½]<br>\nMinimum $Z=7$ at $x=\\dfrac32$, $y=\\dfrac12$ [½]",
+  "model_answer": "*How much to write: about 11 lines · 5 minutes.*\n\n$L_1$: $x+3y=3$ through $(3,0)$ and $(0,1)$\n\n$L_2$: $x+y=2$ through $(2,0)$ and $(0,2)$\n\nThe origin fails both, so shade the far side.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M232,184L298,184L298,20L34,20L34,74.7L133,156.7Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M100,184v4\" stroke-width=\"1\"/><text x=\"100\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M166,184v4\" stroke-width=\"1\"/><text x=\"166\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M232,184v4\" stroke-width=\"1\"/><text x=\"232\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M34,129.3h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"133.3\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M34,74.7h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"78.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M34,129.3L232,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,74.7L166,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,107.5L188,184\" stroke=\"#E0B400\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><circle cx=\"34\" cy=\"74.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"69.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"133\" cy=\"156.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"149\" y=\"145.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"232\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"248\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"47.2\" y=\"151\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"96.2\" y=\"110.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>Unbounded region. The dashed line is 3x + 5y = 7.</figcaption>\n</figure>\n\n**Crossing:** subtract: $2y=1$, so $y=\\frac12$ and $x=\\frac32$\n\n| Corner | $Z=3x+5y$ |\n|---|---|\n| $A(0,2)$ | $10$ |\n| $B\\left(\\dfrac{3}{2},\\dfrac{1}{2}\\right)$ | <mark>$7$</mark> |\n| $C(3,0)$ | $9$ |\n\nThe region is <u>unbounded</u>. Draw $3x+5y=7$: the open half-plane $3x+5y<7$ has no point in common with the region.\n\n$$\\boxed{Z_{\\min}=7\\text{ at }\\left(\\tfrac32,\\tfrac12\\right)}$$\n\n:::tip Your answer must contain\n- the graph, open upwards\n- the table of $Z$\n- the half-plane check in words\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** stopping at the table; writing \"bounded\".",
   "scheme": [
    {
     "step": "Lines $x+3y=3$ through $(3,0)$, $(0,1)$ and $x+y=2$ through $(2,0)$, $(0,2)$ drawn; unbounded feasible region shaded; corner points $A(3,0)$, $B\\left(\\dfrac32,\\dfrac12\\right)$, $C(0,2)$",
@@ -224,7 +224,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve graphically: maximise $Z=5x+3y$ subject to $3x+5y\\le15$, $5x+2y\\le10$, $x\\ge0$, $y\\ge0$.",
-  "model_answer": "Lines $3x+5y=15$ through $(5,0)$, $(0,3)$ and $5x+2y=10$ through $(2,0)$, $(0,5)$; graph drawn with axes, lines and points labelled; feasible region shaded [2]<br>\nIntersection: solving $3x+5y=15$ and $5x+2y=10$ gives $x=\\dfrac{20}{19}$, $y=\\dfrac{45}{19}$. Corner points: $(0,0)$, $(2,0)$, $\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)$, $(0,3)$ [1]<br>\n$Z$ at $(0,0)$: 0; at $(2,0)$: 10; at $\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)$: $\\dfrac{100+135}{19}=\\dfrac{235}{19}$; at $(0,3)$: 9 [1]<br>\nMaximum $Z=\\dfrac{235}{19}$ at $x=\\dfrac{20}{19}$, $y=\\dfrac{45}{19}$ [1]",
+  "model_answer": "*How much to write: about 14 lines · 8 minutes.*\n\n$L_1$: $3x+5y=15$ through $(5,0)$ and $(0,3)$\n\n$L_2$: $5x+2y=10$ through $(2,0)$ and $(0,5)$\n\nThe origin satisfies both.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L128.3,184L83.6,114.6L34,96.1Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M128.3,184v4\" stroke-width=\"1\"/><text x=\"128.3\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M269.7,184v4\" stroke-width=\"1\"/><text x=\"269.7\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,96.1h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"100.1\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M34,37.6h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"41.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,96.1L269.7,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,37.6L128.3,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"96.1\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"91.1\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"83.6\" cy=\"114.6\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"99.6\" y=\"109.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"128.3\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"144.3\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"199.1\" y=\"147.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"56.6\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing:** multiply the first by 2 and the second by 5:\n\n$$\\begin{aligned}6x+10y&=30\\\\25x+10y&=50\\end{aligned}$$\n\nSubtract: $19x=20$, so\n\n$$x=\\frac{20}{19},\\quad y=\\frac{45}{19}$$\n\n| Corner | $Z=5x+3y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,3)$ | $9$ |\n| $B\\left(\\dfrac{20}{19},\\dfrac{45}{19}\\right)$ | <mark>$\\dfrac{235}{19}$</mark> |\n| $C(2,0)$ | $10$ |\n\nThe region is <u>bounded</u>. Since $\\frac{235}{19}\\approx12.4$, this is the largest.\n\n$$\\boxed{Z_{\\max}=\\frac{235}{19}\\text{ at }\\left(\\tfrac{20}{19},\\tfrac{45}{19}\\right)}$$\n\n:::tip Your answer must contain\n- a labelled graph\n- the exact fractions, with working\n- the corner-by-corner table\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** rounding $\\frac{20}{19}$ to 1; calling $(5,0)$ or $(0,5)$ a corner.",
   "scheme": [
    {
     "step": "Lines $3x+5y=15$ through $(5,0)$, $(0,3)$ and $5x+2y=10$ through $(2,0)$, $(0,5)$; graph drawn with axes, lines and points labelled; feasible region shaded",
@@ -253,13 +253,13 @@
   "marks": 4,
   "stars": 3,
   "label": "PYQ-style",
-  "stem": "**The workshop.** A small workshop makes $x$ tables and $y$ chairs in a week. The limits on labour and material give the constraints $x+y\\le8$ and $x+3y\\le18$, with $x\\ge0$, $y\\ge0$. The profit is ₹30 on each table and ₹50 on each chair (in hundreds of rupees), so the weekly profit is $Z=30x+50y$.",
+  "stem": "**The workshop.** A small workshop makes $x$ tables and $y$ chairs in a week. The limits on labour and material give the constraints $x+y\\le8$ and $x+3y\\le18$, with $x\\ge0$, $y\\ge0$. The profit is $Z=30x+50y$, in hundreds of rupees.",
   "parts": [
    {
     "id": "i",
     "stem": "Find the point of intersection of the lines $x+y=8$ and $x+3y=18$.",
     "marks": 1,
-    "model_answer": "Subtracting: $2y=10\\Rightarrow y=5$, $x=3$. The point is $(3,5)$ [1]",
+    "model_answer": "Subtracting: $2y=10$, so $y=5$, $x=3$. The point is $(3,5)$.",
     "scheme": [
      {
       "step": "Subtracting: $2y=10\\Rightarrow y=5$, $x=3$. The point is $(3,5)$",
@@ -271,7 +271,7 @@
     "id": "ii",
     "stem": "Write the corner points of the feasible region.",
     "marks": 1,
-    "model_answer": "$(0,0)$, $(8,0)$, $(3,5)$ and $(0,6)$ [1]",
+    "model_answer": "$(0,0)$, $(8,0)$, $(3,5)$ and $(0,6)$",
     "scheme": [
      {
       "step": "$(0,0)$, $(8,0)$, $(3,5)$ and $(0,6)$",
@@ -283,21 +283,22 @@
     "id": "iii",
     "stem": "Find the maximum weekly profit and the number of tables and chairs that give it.<br>**OR** If the profit were $Z=20x+20y$ instead, find its maximum value and say how many optimal solutions there are.",
     "marks": 2,
-    "model_answer": "$Z$ at $(0,0)$: 0; at $(8,0)$: 240; at $(3,5)$: 340; at $(0,6)$: 300 [1]<br>\nMaximum $Z=340$ at $(3,5)$: 3 tables and 5 chairs [1]<br>\n**OR:** $Z=20x+20y$ gives 0, 160, 160, 120 at the corners [1]; the maximum 160 occurs at both $(8,0)$ and $(3,5)$, so every point of the segment joining them is optimal: infinitely many solutions [1].",
+    "model_answer": "$Z$: 0, 240, 340, 300. Maximum 340 (₹34 000) at 3 tables and 5 chairs.<br>**OR:** $Z=20x+20y$ gives 0, 160, 160, 120. Maximum 160, at every point of the segment from $(8,0)$ to $(3,5)$: infinitely many solutions.",
     "scheme": [
      {
-      "step": "$Z$ at $(0,0)$: 0; at $(8,0)$: 240; at $(3,5)$: 340; at $(0,6)$: 300",
+      "step": "$Z$ at the corners: 0, 240, 340, 300 (OR: 0, 160, 160, 120)",
       "marks": 1
      },
      {
-      "step": "Maximum $Z=340$ at $(3,5)$: 3 tables and 5 chairs",
+      "step": "Maximum 340 at $(3,5)$ (OR: 160 along the whole edge, infinitely many)",
       "marks": 1
      }
     ]
    }
   ],
   "topic": "LPP in a real situation",
-  "hint": "The corners are the two intercepts nearer the origin, the origin and the intersection point."
+  "hint": "The corners are the two intercepts nearer the origin, the origin and the intersection point.",
+  "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** Subtract the equations: $2y=10$\n\n$$\\boxed{(3,5)}$$\n\n**(ii)** Both limits hold at the origin.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L145.2,184L75.7,92.9L34,74.7Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M145.2,184v4\" stroke-width=\"1\"/><text x=\"145.2\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M284.1,184v4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">18</text><path d=\"M34,74.7h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"78.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,38.2h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"42.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,38.2L145.2,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,74.7L284.1,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"74.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"43\" y=\"93.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"75.7\" cy=\"92.9\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"91.7\" y=\"87.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"145.2\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"161.2\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"98.6\" y=\"152.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"149\" y=\"113.7\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\nCorners: $(0,0)$, $(8,0)$, $(3,5)$, $(0,6)$\n\n**(iii)** \n\n| Corner | $Z=30x+50y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,6)$ | $300$ |\n| $B(3,5)$ | <mark>$340$</mark> |\n| $C(8,0)$ | $240$ |\n\n$$\\boxed{\\text{3 tables, 5 chairs: Rs 34 000}}$$\n\n**OR:** $Z=20(x+y)$ is <u>parallel to the edge</u> $x+y=8$, so the maximum 160 occurs at every point from $(8,0)$ to $(3,5)$: infinitely many solutions\n\n:::tip Your answer must contain\n- the crossing by solving\n- four corners, with the origin\n- the answer in tables and chairs\n:::\n\n**Marks are lost for:** taking $(0,8)$ or $(18,0)$ as a corner; forgetting \"in hundreds of rupees\"."
  },
  {
   "id": "maths-pyq25-14",
@@ -440,5 +441,688 @@
   "topic": "Corner-point method",
   "hint": "Four corners. Negative values of $Z$ are allowed: pick the smallest.",
   "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "maths-ch-12-q13",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "A bounded feasible region has corners $(0,0)$, $(9,0)$, $(6,3)$ and $(0,5)$. The maximum of $Z=2x+5y$ is",
+  "topic": "Corner-point method",
+  "hint": "Four substitutions.",
+  "options": [
+   "$18$",
+   "$25$",
+   "$27$",
+   "$45$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $Z$ at the corners: $0$, $18$, $27$, $25$. The largest is $27$, at $(6,3)$."
+ },
+ {
+  "id": "maths-ch-12-q14",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Which point is a feasible solution of $x+2y\\le16$, $x+y\\ge5$, $x-y\\le4$, $x,y\\ge0$?",
+  "topic": "Feasible region",
+  "hint": "One failed inequality is enough to reject a point.",
+  "options": [
+   "$(3,1)$",
+   "$(8,3)$",
+   "$(6,4)$",
+   "$(4,7)$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $(6,4)$: $14\\le16$, $10\\ge5$, $2\\le4$. The others fail one limit each: $3+1<5$; $8-3>4$; $4+14>16$."
+ },
+ {
+  "id": "maths-ch-12-q15",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The feasible region of an LPP has corners $(0,0)$, $(6,0)$, $(4,4)$ and $(0,6)$. $Z=px+qy$ with $p,q>0$ is maximum at both $(4,4)$ and $(0,6)$. Then",
+  "topic": "Condition for a tie",
+  "hint": "Equate the two corner values.",
+  "options": [
+   "$p=q$",
+   "$q=2p$",
+   "$p=2q$",
+   "$2p=3q$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $4p+4q=6q$, so $4p=2q$ and $q=2p$."
+ },
+ {
+  "id": "maths-ch-12-q16",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The shaded region, with $x,y\\ge0$, is given by\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M71.7,184L260.3,184L34,61L34,102Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M71.7,184v4\" stroke-width=\"1\"/><text x=\"71.7\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M260.3,184v4\" stroke-width=\"1\"/><text x=\"260.3\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,102h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"106\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M34,61h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"65\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M34,61L260.3,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,102L71.7,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"102\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"34\" cy=\"61\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"71.7\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"87.7\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"260.3\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"276.3\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"109.4\" y=\"89.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"67.1\" y=\"141.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>L₁ passes through (6, 0) and (0, 3); L₂ through (1, 0) and (0, 2).</figcaption>\n</figure>",
+  "topic": "Reading a graph",
+  "hint": "Find the lines from their intercepts, then test a point inside.",
+  "options": [
+   "$x+2y\\le6,\\ 2x+y\\le2$",
+   "$x+2y\\le6,\\ 2x+y\\ge2$",
+   "$x+2y\\ge6,\\ 2x+y\\ge2$",
+   "$2x+y\\le6,\\ x+2y\\ge2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Intercepts give $x+2y=6$ and $2x+y=2$. The point $(2,1)$ is inside: $4\\le6$ and $5\\ge2$."
+ },
+ {
+  "id": "maths-ch-12-q17",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A bounded feasible region has the edge from $(7,0)$ to $(4,3)$ on its outer side, and $Z=5x+5y$ is largest there. The number of optimal solutions is",
+  "topic": "Multiple optimal solutions",
+  "hint": "Work out $Z$ at both ends of the edge.",
+  "options": [
+   "one",
+   "two",
+   "four",
+   "infinitely many"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $Z=35$ at both ends, so at every point of the edge."
+ },
+ {
+  "id": "maths-ch-12-q18",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The feasible region of $3x+y\\ge6$, $x+y\\ge4$, $x,y\\ge0$ is unbounded. For $Z=2x+3y$",
+  "topic": "Unbounded feasible region",
+  "hint": "In which direction does the region run away?",
+  "options": [
+   "both a maximum and a minimum exist",
+   "a minimum exists but no maximum",
+   "a maximum exists but no minimum",
+   "neither exists"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both coefficients are positive, so $Z$ grows for ever as $x$ or $y$ grows, but it cannot fall below its least corner value: $(0,6)$ gives 18, $(1,3)$ gives 11, $(4,0)$ gives 8."
+ },
+ {
+  "id": "maths-ch-12-q19",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The number of feasible solutions of $x+y\\le3$, $x+y\\ge5$, $x\\ge0$, $y\\ge0$ is",
+  "topic": "No feasible region",
+  "hint": "Two parallel lines. Which sides?",
+  "options": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "infinitely many"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $x+y$ cannot be at most 3 and at least 5 at once."
+ },
+ {
+  "id": "maths-ch-12-q20",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "PYQ-style",
+  "stem": "Which of these can be the objective function of a linear programming problem?",
+  "topic": "Terminology",
+  "hint": "What does *linear* rule out?",
+  "options": [
+   "$Z=3x+2xy$",
+   "$Z=x^2+y$",
+   "$Z=5x-7y$",
+   "$Z=\\dfrac xy$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Only $5x-7y$ has $x$ and $y$ to the first power, with no product or quotient. A negative coefficient is allowed."
+ },
+ {
+  "id": "maths-ch-12-q21",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** If $(2,6)$ and $(8,0)$ are both optimal solutions of an LPP, then $(5,3)$ is optimal too.<br>**Reason (R):** $Z=ax+by$ takes the same value at every point of a segment whose ends give equal values of $Z$.",
+  "topic": "Multiple optimal solutions",
+  "hint": "Where does $(5,3)$ lie?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $(5,3)$ is the mid-point of the segment. The region is convex, so it is feasible, and $Z$ there equals the common value. R explains A."
+ },
+ {
+  "id": "maths-ch-12-q22",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** On the square $0\\le x\\le5$, $0\\le y\\le5$, the function $Z=x+y$ has its maximum at $(3,3)$.<br>**Reason (R):** The optimal value of a linear objective function on a bounded region occurs at a corner point.",
+  "topic": "Corner-point theorem",
+  "hint": "Is $(3,3)$ a corner?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $Z(5,5)=10$ is more than $Z(3,3)=6$, so A is false. R is Theorem 2."
+ },
+ {
+  "id": "maths-ch-12-q23",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** For $2x+3y\\le24$, $2x+y\\le16$, $x,y\\ge0$, the extra constraint $x+y\\le12$ does not change the feasible region.<br>**Reason (R):** An extra constraint always makes the feasible region smaller.",
+  "topic": "Redundant constraint",
+  "hint": "Find the largest $x+y$ in the region.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** At the corners $(0,0),(8,0),(6,4),(0,8)$ the sum $x+y$ is at most 10, so $x+y\\le12$ holds everywhere already. A is true. R is false: this constraint is redundant."
+ },
+ {
+  "id": "maths-ch-12-q24",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find all the corner points of the region $x+y\\le9$, $x+3y\\le15$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Corner points",
+  "hint": "Four corners: two on the axes, the origin and one crossing.",
+  "scheme": [
+   {
+    "step": "Crossing $(6,3)$ by solving",
+    "marks": 1
+   },
+   {
+    "step": "$(0,0)$, $(9,0)$ and $(0,5)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\nThe origin satisfies both limits.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L182.5,184L133,134.8L34,102Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M182.5,184v4\" stroke-width=\"1\"/><text x=\"182.5\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">9</text><path d=\"M281.5,184v4\" stroke-width=\"1\"/><text x=\"281.5\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">15</text><path d=\"M34,102h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"106\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,36.4h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"40.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">9</text><path d=\"M34,36.4L182.5,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,102L281.5,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"102\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"91\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"133\" cy=\"134.8\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"149\" y=\"123.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"182.5\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"191.5\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"104.1\" y=\"88.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"251.9\" y=\"164.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing:** subtract $x+y=9$ from $x+3y=15$: $2y=6$, so $y=3$, $x=6$\n\n<mark>$O(0,0)$, $(9,0)$, $(6,3)$, $(0,5)$</mark>\n\n:::tip Your answer must contain\n- a sketch\n- the crossing by solving\n- the origin in the list\n:::\n\n**Marks are lost for:** giving $(15,0)$ or $(0,9)$, which break a constraint."
+ },
+ {
+  "id": "maths-ch-12-q25",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The corners of a bounded feasible region are $(0,0)$, $(9,0)$, $(6,3)$ and $(0,5)$. Find the condition on $p,q>0$ for $Z=px+qy$ to be maximum at both $(6,3)$ and $(0,5)$. Check that $(9,0)$ does not beat them.",
+  "topic": "Condition for a tie",
+  "hint": "Equate two values, then compare the third.",
+  "scheme": [
+   {
+    "step": "$6p+3q=5q\\Rightarrow q=3p$",
+    "marks": 1
+   },
+   {
+    "step": "$Z(9,0)=9p<15p$, so the tie is the maximum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nEqual values: $6p+3q=5q$\n\n$$\\boxed{q=3p}$$\n\nThen $Z(0,5)=15p$ and $Z(6,3)=6p+9p=15p$\n\n$Z(9,0)=9p$, and <mark>$9p<15p$</mark>, so the maximum is at <u>every point of the segment</u> joining $(6,3)$ and $(0,5)$\n\n:::tip Your answer must contain\n- the equation of the two values\n- $q=3p$\n- the comparison with $9p$\n:::\n\n**Marks are lost for:** writing $p=3q$ by a slip."
+ },
+ {
+  "id": "maths-ch-12-q26",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Show without a graph that $x+2y\\le6$, $x+y\\ge8$, $x\\ge0$, $y\\ge0$ have no common point. What does this say about maximising $Z=4x+y$ under them?",
+  "topic": "No feasible region",
+  "hint": "Compare $x+2y$ with $x+y$ when $y\\ge0$.",
+  "scheme": [
+   {
+    "step": "$x+2y\\ge x+y\\ge8$ contradicts $x+2y\\le6$",
+    "marks": 1
+   },
+   {
+    "step": "No feasible region, so no solution",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nSince $y\\ge0$, $\\ x+2y\\ge x+y$\n\nSo $x+y\\ge8$ would force $x+2y\\ge8$, <mark>but $x+2y\\le6$</mark>. A contradiction.\n\n<u>There is no feasible region</u>, so the problem has no feasible solution and no maximum.\n\n:::tip Your answer must contain\n- the use of $y\\ge0$\n- the contradiction\n- \"no feasible region\"\n:::\n\n**Marks are lost for:** writing \"maximum $=0$\"."
+ },
+ {
+  "id": "maths-ch-12-q27",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The feasible region of $x-y\\ge-1$, $x+2y\\ge5$, $x,y\\ge0$ is unbounded, with corners $(1,2)$ and $(5,0)$. Does $Z=-x+2y$ have a maximum on it? Justify.",
+  "topic": "Unbounded feasible region",
+  "hint": "Walk along the line $y=x+1$, away from the corner.",
+  "scheme": [
+   {
+    "step": "Corner values 3 and $-5$; $M=3$",
+    "marks": 1
+   },
+   {
+    "step": "A feasible point with $Z>3$, so no maximum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$Z(1,2)=3$, $Z(5,0)=-5$, so $M=3$\n\nThe region is <u>unbounded</u>, so check $-x+2y>3$.\n\n$(3,4)$ is feasible: $3-4=-1\\ge-1$ and $3+8=11\\ge5$\n\n<mark>There $Z=-3+8=5>3$</mark>\n\n$$\\boxed{Z\\text{ has no maximum}}$$\n\n:::tip Your answer must contain\n- the candidate $M=3$\n- a feasible point with larger $Z$\n- the conclusion\n:::\n\n**Marks are lost for:** choosing a point such as $(0,4)$ that is not feasible."
+ },
+ {
+  "id": "maths-ch-12-q28",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Solve graphically: maximise $Z=3x+4y$ subject to $x+2y\\le8$, $3x+2y\\le12$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Corner-point method",
+  "hint": "The two lines meet at a whole-number point.",
+  "scheme": [
+   {
+    "step": "Both lines, region shaded",
+    "marks": 1.5
+   },
+   {
+    "step": "Corners, with $(2,3)$ by solving",
+    "marks": 0.5
+   },
+   {
+    "step": "Table of $Z$",
+    "marks": 0.5
+   },
+   {
+    "step": "Maximum 18 at $(2,3)$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 10 lines · 5 minutes.*\n\n$L_1$: $x+2y=8$ through $(8,0)$ and $(0,4)$\n\n$L_2$: $3x+2y=12$ through $(4,0)$ and $(0,6)$\n\nThe origin satisfies both, so shade its side.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L151.3,184L92.7,113.7L34,90.3Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M151.3,184v4\" stroke-width=\"1\"/><text x=\"151.3\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M268.7,184v4\" stroke-width=\"1\"/><text x=\"268.7\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,90.3h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"94.3\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M34,43.4h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"47.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,90.3L268.7,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,43.4L151.3,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"90.3\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"85.3\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"92.7\" cy=\"113.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"108.7\" y=\"108.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"151.3\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"167.3\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"225.5\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"109.1\" y=\"161.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing:** subtract: $2x=4$, so $x=2$, $y=3$\n\n| Corner | $Z=3x+4y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,4)$ | $16$ |\n| $B(2,3)$ | <mark>$18$</mark> |\n| $C(4,0)$ | $12$ |\n\nThe region is <u>bounded</u>, so the largest value is the maximum.\n\n$$\\boxed{Z_{\\max}=18\\text{ at }(2,3)}$$\n\n:::tip Your answer must contain\n- a labelled graph, region shaded\n- the crossing found by solving\n- the corner-by-corner table\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** shading only one constraint; a conclusion without the point."
+ },
+ {
+  "id": "maths-ch-12-q29",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Solve graphically: maximise $Z=5x+6y$ subject to $x+y\\le10$, $2x+y\\le16$, $x+3y\\le24$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Three constraints",
+  "hint": "Five corners. Two of them are crossings.",
+  "scheme": [
+   {
+    "step": "Three lines, region shaded",
+    "marks": 1.5
+   },
+   {
+    "step": "Crossings $(6,4)$ and $(3,7)$",
+    "marks": 0.5
+   },
+   {
+    "step": "Table for five corners",
+    "marks": 0.5
+   },
+   {
+    "step": "Maximum 57 at $(3,7)$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 6 minutes.*\n\n$L_1$: $x+y=10$ through $(10,0)$ and $(0,10)$\n\n$L_2$: $2x+y=16$ through $(8,0)$ and $(0,16)$\n\n$L_3$: $x+3y=24$ through $(24,0)$ and $(0,8)$\n\nThe origin satisfies all three.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,204L196.5,204L155.8,160.7L94.9,128.2L34,117.4Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,204H306M34,210V12\" stroke-width=\"1.2\"/><path d=\"M313,204l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"220\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M196.5,204v4\" stroke-width=\"1\"/><text x=\"196.5\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M237.1,204v4\" stroke-width=\"1\"/><text x=\"237.1\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,117.4h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"121.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,95.8h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"99.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,30.8h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"34.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">16</text><path d=\"M34,95.8L237.1,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,30.8L196.5,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,117.4L298,164.3\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"219\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"117.4\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"136.4\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"94.9\" cy=\"128.2\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"94.9\" y=\"147.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"155.8\" cy=\"160.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"146.8\" y=\"179.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"196.5\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"196.5\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"69.8\" y=\"102.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"56.6\" y=\"36.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text><text x=\"232\" y=\"143.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₃</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossings:** $L_1,L_2$: $x=6$, $y=4$\n\n$L_1,L_3$: $2y=14$, so $y=7$, $x=3$\n\n| Corner | $Z=5x+6y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,8)$ | $48$ |\n| $B(3,7)$ | <mark>$57$</mark> |\n| $C(6,4)$ | $54$ |\n| $D(8,0)$ | $40$ |\n\n<u>Bounded</u> region, so\n\n$$\\boxed{Z_{\\max}=57\\text{ at }(3,7)}$$\n\n:::tip Your answer must contain\n- three labelled lines\n- both crossings by solving\n- five corners in the table\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** using the crossing of $L_2$ and $L_3$, which lies outside; missing one corner."
+ },
+ {
+  "id": "maths-ch-12-q30",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Solve graphically: minimise $Z=5x+4y$ subject to $3x+y\\ge9$, $x+2y\\ge8$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Unbounded feasible region",
+  "hint": "The region lies away from the origin. The table is not the last step.",
+  "scheme": [
+   {
+    "step": "Graph and corners",
+    "marks": 1.5
+   },
+   {
+    "step": "Smallest corner value 22",
+    "marks": 0.5
+   },
+   {
+    "step": "Half-plane $5x+4y<22$ misses the region",
+    "marks": 0.5
+   },
+   {
+    "step": "Minimum 22 at $(2,3)$",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines · 5 minutes.*\n\n$L_1$: $3x+y=9$ through $(3,0)$ and $(0,9)$\n\n$L_2$: $x+2y=8$ through $(8,0)$ and $(0,4)$\n\nThe origin fails both, so shade the far side.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M245.2,184L298,184L298,20L34,20L34,49.8L86.8,139.3Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M113.2,184v4\" stroke-width=\"1\"/><text x=\"113.2\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M245.2,184v4\" stroke-width=\"1\"/><text x=\"245.2\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,124.4h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"128.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M34,49.8h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"53.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">9</text><path d=\"M34,49.8L113.2,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,124.4L245.2,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,102L150.2,184\" stroke=\"#E0B400\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><circle cx=\"34\" cy=\"49.8\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"44.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"86.8\" cy=\"139.3\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"102.8\" y=\"128.3\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"245.2\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"261.2\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"72.4\" y=\"88.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"159.5\" y=\"150.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>Unbounded region. The dashed line is 5x + 4y = 22.</figcaption>\n</figure>\n\n**Crossing:** $y=9-3x$ gives $x+18-6x=8$, so $x=2$, $y=3$\n\n| Corner | $Z=5x+4y$ |\n|---|---|\n| $A(0,9)$ | $36$ |\n| $B(2,3)$ | <mark>$22$</mark> |\n| $C(8,0)$ | $40$ |\n\nThe region is <u>unbounded</u>. The open half-plane $5x+4y<22$ has no point in common with it.\n\n$$\\boxed{Z_{\\min}=22\\text{ at }(2,3)}$$\n\n:::tip Your answer must contain\n- the word unbounded\n- the dashed line on the graph\n- the half-plane sentence\n- the value <u>and</u> the point\n:::\n\n**Marks are lost for:** stopping at the table."
+ },
+ {
+  "id": "maths-ch-12-q31",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Show graphically that $Z=2x+4y$ has infinitely many points of minimum on the region $x+2y\\ge8$, $3x+2y\\ge12$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Multiple optimal solutions",
+  "hint": "Compare $2x+4y$ with $x+2y$.",
+  "scheme": [
+   {
+    "step": "Graph and corners",
+    "marks": 1.5
+   },
+   {
+    "step": "Table: 24, 16, 16",
+    "marks": 0.5
+   },
+   {
+    "step": "Half-plane $2x+4y<16$ misses the region",
+    "marks": 0.5
+   },
+   {
+    "step": "Minimum on the whole segment",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines · 5 minutes.*\n\n$L_1$: $x+2y=8$ through $(8,0)$ and $(0,4)$\n\n$L_2$: $3x+2y=12$ through $(4,0)$ and $(0,6)$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M245.2,184L298,184L298,20L34,20L34,61L86.8,122.5Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M139.6,184v4\" stroke-width=\"1\"/><text x=\"139.6\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M245.2,184v4\" stroke-width=\"1\"/><text x=\"245.2\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,102h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"106\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M34,61h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"65\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,102L245.2,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,61L139.6,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"61\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"86.8\" cy=\"122.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"102.8\" y=\"117.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"245.2\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"261.2\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"144.9\" y=\"163.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"101.2\" y=\"167.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>Unbounded region. Z = 2x + 4y is parallel to L₁.</figcaption>\n</figure>\n\n**Crossing:** subtract: $2x=4$, so $x=2$, $y=3$\n\n| Corner | $Z=2x+4y$ |\n|---|---|\n| $A(0,6)$ | $24$ |\n| $B(2,3)$ | <mark>$16$</mark> |\n| $C(8,0)$ | <mark>$16$</mark> |\n\nThe region is <u>unbounded</u>. The half-plane $2x+4y<16$ is $x+2y<8$, and every feasible point has $x+2y\\ge8$: no common point. So the minimum is 16.\n\n<mark>It is reached at both $(2,3)$ and $(8,0)$, hence at every point of the segment joining them</mark>\n\n:::tip Your answer must contain\n- the graph\n- two equal least values\n- the half-plane check\n- \"every point of the segment\"\n:::\n\n**Marks are lost for:** saying there are two answers."
+ },
+ {
+  "id": "maths-ch-12-q32",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find graphically the minimum and the maximum of $Z=3x-2y$ subject to $x+y\\le8$, $x-y\\ge-2$, $x+3y\\ge6$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Corner-point method",
+  "hint": "$x-y=-2$ and $x+3y=6$ meet on the $y$-axis.",
+  "scheme": [
+   {
+    "step": "Graph with region shaded",
+    "marks": 1.5
+   },
+   {
+    "step": "Four corners",
+    "marks": 0.5
+   },
+   {
+    "step": "Values $-4,-1,18,24$",
+    "marks": 0.5
+   },
+   {
+    "step": "Minimum and maximum with points",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 6 minutes.*\n\n$L_1$: $x+y=8$ through $(8,0)$ and $(0,8)$\n\n$L_2$: $x-y=-2$ through $(0,2)$ and $(3,5)$\n\n$L_3$: $x+3y=6$ through $(6,0)$ and $(0,2)$\n\nThe origin satisfies the first two and fails the third.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M210,204L268.7,204L122,101.8L34,163.1Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,204H306M34,210V12\" stroke-width=\"1.2\"/><path d=\"M313,204l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"220\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M210,204v4\" stroke-width=\"1\"/><text x=\"210\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M268.7,204v4\" stroke-width=\"1\"/><text x=\"268.7\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,163.1h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"167.1\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M34,40.4h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"44.4\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,40.4L268.7,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,163.1L239.3,20\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,163.1L210,204\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"163.1\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"182.1\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"122\" cy=\"101.8\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"122\" y=\"90.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"210\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"219\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"268.7\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"284.7\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"56.6\" y=\"41.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"183.3\" y=\"81.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text><text x=\"109.4\" y=\"171.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₃</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing** of $L_1$ and $L_2$: $2x=6$, so $x=3$, $y=5$. $L_2$ and $L_3$ meet at $(0,2)$.\n\n| Corner | $Z=3x-2y$ |\n|---|---|\n| $A(0,2)$ | <mark>$-4$</mark> |\n| $B(3,5)$ | $-1$ |\n| $C(6,0)$ | $18$ |\n| $D(8,0)$ | <mark>$24$</mark> |\n\n<u>Bounded</u> region, so\n\n$$\\boxed{\\begin{gathered}Z_{\\min}=-4\\text{ at }(0,2)\\\\[4pt]Z_{\\max}=24\\text{ at }(8,0)\\end{gathered}}$$\n\n:::tip Your answer must contain\n- three lines and the right sides\n- four corners\n- both values, each with its point\n:::\n\n**Marks are lost for:** taking $-1$ as the least value; shading the origin's side of $L_3$."
+ },
+ {
+  "id": "maths-ch-12-q33",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**The ward store.** A store keeps $x$ boxes of gloves and $y$ boxes of masks. The shaded region shows the numbers it may keep, with $x,y\\ge0$. The cost of storing them is $Z=4x+5y$ rupees a day.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M130,204L274,204L130,103.6L58,103.6Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,204H306M34,210V12\" stroke-width=\"1.2\"/><path d=\"M313,204l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"220\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M130,204v4\" stroke-width=\"1\"/><text x=\"130\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M274,204v4\" stroke-width=\"1\"/><text x=\"274\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,103.6h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"107.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,70.2h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"74.2\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,36.7h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"40.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,36.7L274,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,70.2L130,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,103.6L298,103.6\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"58\" cy=\"103.6\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"74\" y=\"92.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"130\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"146\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"130\" cy=\"103.6\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"146\" y=\"92.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"274\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"290\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"193.8\" y=\"133.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"80.1\" y=\"165.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text><text x=\"239.9\" y=\"94.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₃</text></svg>\n<figcaption>L₁ through (10, 0) and (0, 10), L₂ through (4, 0) and (0, 8), L₃ at height 6.</figcaption>\n</figure>",
+  "topic": "Reading a graph",
+  "hint": "Intercepts give each line. A point inside gives each sign.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the equations of $L_1$ and $L_2$.",
+    "marks": 1,
+    "model_answer": "$x+y=10$ and $2x+y=8$",
+    "scheme": [
+     {
+      "step": "$x+y=10$, $2x+y=8$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the three constraints other than $x,y\\ge0$.",
+    "marks": 1,
+    "model_answer": "$x+y\\le10$, $2x+y\\ge8$, $y\\le6$",
+    "scheme": [
+     {
+      "step": "All three signs correct",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the least and the greatest storing cost.<br>**OR** Find the condition on $p,q>0$ for $Z=px+qy$ to be greatest at both $(10,0)$ and $(4,6)$.",
+    "marks": 2,
+    "model_answer": "$Z$ at $(4,0)$: 16; $(10,0)$: 40; $(4,6)$: 46; $(1,6)$: 34. Least ₹16, greatest ₹46.<br>**OR:** $10p=4p+6q$, so $p=q$.",
+    "scheme": [
+     {
+      "step": "Four corner values (OR: $10p=4p+6q$)",
+      "marks": 1
+     },
+     {
+      "step": "₹16 and ₹46 (OR: $p=q$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n**(i)** Intercepts $10,10$ and $4,8$:\n\n$$\\begin{gathered}\\frac x{10}+\\frac y{10}=1\\Rightarrow x+y=10\\\\[4pt]\\frac x4+\\frac y8=1\\Rightarrow 2x+y=8\\end{gathered}$$\n\n**(ii)** $(4,2)$ is inside: $6\\le10$, $10\\ge8$, $2\\le6$\n\n<mark>$x+y\\le10,\\quad 2x+y\\ge8,\\quad y\\le6$</mark>\n\n**(iii)** $y=6$ meets $L_1$ at $(4,6)$ and $L_2$ at $(1,6)$\n\n| Corner | $Z=4x+5y$ |\n|---|---|\n| $(4,0)$ | 16 |\n| $(10,0)$ | 40 |\n| $(4,6)$ | 46 |\n| $(1,6)$ | 34 |\n\nThe region is <u>bounded</u>.\n\n$$\\boxed{\\text{Least Rs 16, greatest Rs 46}}$$\n\n**OR:** $10p=4p+6q$, so $\\boxed{p=q}$\n\n:::tip Your answer must contain\n- both lines from intercepts\n- signs from a test point\n- all four corners\n:::\n\n**Marks are lost for:** writing $x+2y=8$ for $L_2$; missing the corner $(1,6)$."
+ },
+ {
+  "id": "maths-ch-12-q34",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**The feeding formula.** A dietician mixes $x$ scoops of powder P and $y$ scoops of powder Q. One scoop of P gives 1 g of fibre and 3 g of protein; one of Q gives 2 g of fibre and 1 g of protein. A feed needs at least 10 g of fibre and 15 g of protein, so $x+2y\\ge10$, $3x+y\\ge15$, $x,y\\ge0$. The feed costs $Z=3x+2y$ rupees.",
+  "topic": "Unbounded feasible region",
+  "hint": "Every limit says *at least*. What kind of region is that?",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the point where the two boundary lines meet.",
+    "marks": 1,
+    "model_answer": "$x=10-2y$: $30-6y+y=15$, so $y=3$, $x=4$",
+    "scheme": [
+     {
+      "step": "$(4,3)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Is the feasible region bounded? Give a reason.",
+    "marks": 1,
+    "model_answer": "No. More of either powder is always allowed, for example $(100,100)$, so no circle can enclose the region.",
+    "scheme": [
+     {
+      "step": "Unbounded, with a reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the least cost of a feed.<br>**OR** Show that $Z=3x+2y$ has no maximum on this region.",
+    "marks": 2,
+    "model_answer": "$Z$: 30 at $(0,15)$, 18 at $(4,3)$, 30 at $(10,0)$. The half-plane $3x+2y<18$ misses the region, so the least cost is ₹18.<br>**OR:** the largest corner value is 30, but $(20,0)$ is feasible and gives 60; $Z$ can be made as large as we like.",
+    "scheme": [
+     {
+      "step": "Corner values 30, 18, 30 (OR: $M=30$)",
+      "marks": 1
+     },
+     {
+      "step": "₹18 with the half-plane check (OR: a feasible point with $Z>30$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 12 lines · 7 minutes.*\n\n**(i)** $x=10-2y$ in $3x+y=15$: $30-5y=15$\n\n$$\\boxed{(4,3)}$$\n\n**(ii)** <u>Unbounded</u>: $(100,100)$ and everything beyond it is feasible, so no circle can hold the region\n\n**(iii)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 230\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M254,204L298,204L298,20L34,20L34,41.6L122,171.5Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,204H306M34,210V12\" stroke-width=\"1.2\"/><path d=\"M313,204l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"220\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M144,204v4\" stroke-width=\"1\"/><text x=\"144\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M254,204v4\" stroke-width=\"1\"/><text x=\"254\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,149.9h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"153.9\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,95.8h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"99.8\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,41.6h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"45.6\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">15</text><path d=\"M34,149.9L254,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,41.6L144,204\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,106.6L166,204\" stroke=\"#E0B400\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><circle cx=\"34\" cy=\"41.6\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"36.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"122\" cy=\"171.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"138\" y=\"160.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"254\" cy=\"204\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"270\" y=\"193\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"56.6\" y=\"146.5\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"83\" y=\"90.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>Unbounded region. The dashed line is 3x + 2y = 18.</figcaption>\n</figure>\n\n| Corner | $Z=3x+2y$ |\n|---|---|\n| $A(0,15)$ | $30$ |\n| $B(4,3)$ | <mark>$18$</mark> |\n| $C(10,0)$ | $30$ |\n\n<mark>The open half-plane $3x+2y<18$ has no point in common with the region</mark>\n\n$$\\boxed{\\text{Least cost Rs 18: 4 scoops P, 3 of Q}}$$\n\n**OR:** the largest corner value is 30, but $(20,0)$ is feasible ($20\\ge10$, $60\\ge15$) and gives $Z=60$. So there is no maximum.\n\n:::tip Your answer must contain\n- the crossing by solving\n- a reason for \"unbounded\"\n- the half-plane check\n:::\n\n**Marks are lost for:** using Theorem 2, which is only for bounded regions."
+ },
+ {
+  "id": "maths-ch-12-q35",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find graphically the minimum and the maximum values of $Z=2x+y$ subject to $x+2y\\le16$, $x+y\\ge5$, $x-y\\le4$, $x\\ge0$, $y\\ge0$.",
+  "topic": "Three constraints",
+  "hint": "Four corners; one of them has fractions.",
+  "scheme": [
+   {
+    "step": "Three lines, region shaded",
+    "marks": 2
+   },
+   {
+    "step": "Crossings $(8,4)$ and $(\\frac92,\\frac12)$",
+    "marks": 1
+   },
+   {
+    "step": "Corner values 5, 8, $\\frac{19}2$, 20",
+    "marks": 1
+   },
+   {
+    "step": "Minimum 5, maximum 20, with points",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 16 lines · 9 minutes.*\n\n$L_1$: $x+2y=16$ through $(16,0)$ and $(0,8)$\n\n$L_2$: $x+y=5$ through $(5,0)$ and $(0,5)$\n\n$L_3$: $x-y=4$ through $(4,0)$ and $(8,4)$\n\nThe origin satisfies the first and third, and fails the second.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M158.2,114.9L34,45.9L34,97.7L103.9,175.4Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M96.1,184v4\" stroke-width=\"1\"/><text x=\"96.1\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M111.6,184v4\" stroke-width=\"1\"/><text x=\"111.6\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M282.5,184v4\" stroke-width=\"1\"/><text x=\"282.5\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">16</text><path d=\"M34,97.7h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"101.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,45.9h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"49.9\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">8</text><path d=\"M34,45.9L282.5,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,97.7L111.6,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M96.1,184L243.6,20\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"97.7\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"92.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"34\" cy=\"45.9\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"40.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"103.9\" cy=\"175.4\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"103.9\" y=\"164.4\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"158.2\" cy=\"114.9\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"158.2\" y=\"133.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"109.4\" y=\"75.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"56.3\" y=\"149.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text><text x=\"209.7\" y=\"85.1\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₃</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossings:** $L_1,L_3$: subtract: $3y=12$, so $(8,4)$\n\n$L_2,L_3$: add: $2x=9$, so $\\left(\\frac92,\\frac12\\right)$\n\n| Corner | $Z=2x+y$ |\n|---|---|\n| $A(0,5)$ | <mark>$5$</mark> |\n| $B(0,8)$ | $8$ |\n| $C\\left(\\dfrac{9}{2},\\dfrac{1}{2}\\right)$ | $\\dfrac{19}{2}$ |\n| $D(8,4)$ | <mark>$20$</mark> |\n\nThe region is <u>bounded</u>, so the smallest and largest corner values are the answers.\n\n$$\\boxed{\\begin{gathered}Z_{\\min}=5\\text{ at }(0,5)\\\\[4pt]Z_{\\max}=20\\text{ at }(8,4)\\end{gathered}}$$\n\n:::tip Your answer must contain\n- three labelled lines, correct sides\n- both crossings by solving\n- four corners in the table\n- two conclusions, each with its point\n:::\n\n**Marks are lost for:** adding the origin or $(4,0)$ to the table; shading the wrong side of $L_2$."
+ },
+ {
+  "id": "maths-ch-12-q36",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Solve graphically: minimise $Z=5x+4y$ subject to $4x+y\\ge12$, $x+y\\ge6$, $x+3y\\ge10$, $x\\ge0$, $y\\ge0$. Why does $Z$ have no maximum?",
+  "topic": "Unbounded feasible region",
+  "hint": "Two of the four corners are crossings with $x+y=6$.",
+  "scheme": [
+   {
+    "step": "Three lines, unbounded region shaded",
+    "marks": 1.5
+   },
+   {
+    "step": "Corners $(0,12),(2,4),(4,2),(10,0)$",
+    "marks": 1
+   },
+   {
+    "step": "Table, smallest 26",
+    "marks": 1
+   },
+   {
+    "step": "Half-plane check and minimum",
+    "marks": 1
+   },
+   {
+    "step": "A feasible point with $Z>50$: no maximum",
+    "marks": 0.5
+   }
+  ],
+  "model_answer": "*How much to write: about 17 lines · 9 minutes.*\n\n$L_1$: $4x+y=12$ through $(3,0)$ and $(0,12)$\n\n$L_2$: $x+y=6$ through $(6,0)$ and $(0,6)$\n\n$L_3$: $x+3y=10$ through $(10,0)$ and $\\left(0,\\dfrac{10}{3}\\right)$\n\nThe origin fails all three, so shade the far side of each.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M254,214L298,214L298,20L34,20L34,34.9L78,154.3L122,184.2Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,214H306M34,220V12\" stroke-width=\"1.2\"/><path d=\"M313,214l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M100,214v4\" stroke-width=\"1\"/><text x=\"100\" y=\"230\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M166,214v4\" stroke-width=\"1\"/><text x=\"166\" y=\"230\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M254,214v4\" stroke-width=\"1\"/><text x=\"254\" y=\"230\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,124.5h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"128.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M34,34.9h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"38.9\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">12</text><path d=\"M34,34.9L100,214\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,124.5L166,214\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,164.3L254,214\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,117L148.4,214\" stroke=\"#E0B400\" stroke-width=\"2.6\" stroke-dasharray=\"6 4\"/><circle cx=\"34\" cy=\"34.9\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"38.9\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"78\" cy=\"154.3\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"94\" y=\"149.3\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"122\" cy=\"184.2\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"138\" y=\"173.2\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"254\" cy=\"214\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"270\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"69.1\" y=\"96.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"45.8\" y=\"154.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text><text x=\"196.5\" y=\"192.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₃</text></svg>\n<figcaption>Unbounded region. The dashed line is 5x + 4y = 26.</figcaption>\n</figure>\n\n**Crossings:** $L_1,L_2$: $3x=6$, so $(2,4)$\n\n$L_2,L_3$: $2y=4$, so $(4,2)$\n\n| Corner | $Z=5x+4y$ |\n|---|---|\n| $A(0,12)$ | $48$ |\n| $B(2,4)$ | <mark>$26$</mark> |\n| $C(4,2)$ | $28$ |\n| $D(10,0)$ | $50$ |\n\nThe region is <u>unbounded</u>. Draw $5x+4y=26$: the open half-plane $5x+4y<26$ has no point in common with the region.\n\n$$\\boxed{Z_{\\min}=26\\text{ at }(2,4)}$$\n\n**No maximum:** the largest corner value is 50, but <mark>$(20,0)$ is feasible and gives 100</mark>. Any larger $x$ gives more.\n\n:::tip Your answer must contain\n- three lines, far sides\n- both crossings\n- the half-plane check\n- one feasible point beyond 50\n:::\n\n**Marks are lost for:** using the crossing of $L_1$ and $L_3$, which breaks $x+y\\ge6$; no check."
+ },
+ {
+  "id": "maths-ch-12-q37",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The constraints are $x+y\\le7$, $x+2y\\le10$, $x\\ge0$, $y\\ge0$.<br>(a) Draw the region and maximise $Z=3x+4y.$<br>(b) Now let $Z=px+qy$ with $p,q>0$. For which values of $\\dfrac pq$ is $(4,3)$ an optimal point? What happens at the two ends of this range?",
+  "topic": "When the price changes",
+  "hint": "$(4,3)$ must do at least as well as each neighbour.",
+  "scheme": [
+   {
+    "step": "Graph and corners $(0,0),(7,0),(4,3),(0,5)$",
+    "marks": 1.5
+   },
+   {
+    "step": "Maximum 24 at $(4,3)$",
+    "marks": 1
+   },
+   {
+    "step": "$p\\le q$ and $q\\le2p$",
+    "marks": 1.5
+   },
+   {
+    "step": "Range $\\frac12\\le\\frac pq\\le1$ and the two ties",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 16 lines · 9 minutes.*\n\n**(a)** $L_1$: $x+y=7$ through $(7,0)$ and $(0,7)$\n\n$L_2$: $x+2y=10$ through $(10,0)$ and $(0,5)$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,184L202,184L130,122.5L34,81.5Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M202,184v4\" stroke-width=\"1\"/><text x=\"202\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">7</text><path d=\"M274,184v4\" stroke-width=\"1\"/><text x=\"274\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M34,81.5h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"85.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,40.5h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"44.5\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">7</text><path d=\"M34,40.5L202,184\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,81.5L274,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"34\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"22\" y=\"199\" text-anchor=\"start\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"34\" cy=\"81.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"76.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"130\" cy=\"122.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"146\" y=\"117.5\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"202\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"202\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"101.4\" y=\"81.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"262.5\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The feasible region is shaded.</figcaption>\n</figure>\n\n**Crossing:** subtract: $y=3$, $x=4$\n\n| Corner | $Z=3x+4y$ |\n|---|---|\n| $O(0,0)$ | $0$ |\n| $A(0,5)$ | $20$ |\n| $B(4,3)$ | <mark>$24$</mark> |\n| $C(7,0)$ | $21$ |\n\n<u>Bounded</u> region, so\n\n$$\\boxed{Z_{\\max}=24\\text{ at }(4,3)}$$\n\n**(b)** $(4,3)$ must do at least as well as its neighbours.\n\nAgainst $(7,0)$: $4p+3q\\ge7p$ gives $q\\ge p$\n\nAgainst $(0,5)$: $4p+3q\\ge5q$ gives $2p\\ge q$\n\n$$\\boxed{\\frac12\\le\\frac pq\\le1}$$\n\nAt $\\frac pq=\\frac12$ the maximum fills the edge from $(0,5)$ to $(4,3)$; at $\\frac pq=1$ it fills the edge from $(4,3)$ to $(7,0)$.\n\n:::tip Your answer must contain\n- graph, table and maximum for (a)\n- two comparisons for (b)\n- the range of $\\frac pq$\n- the ties at both ends\n:::\n\n**Marks are lost for:** comparing with only one neighbour; losing the equality signs."
+ },
+ {
+  "id": "maths-ch-12-q38",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Draw the region $x-y\\ge-1$, $x+2y\\ge5$, $x\\ge0$, $y\\ge0$. On it, find the minimum, if there is one, of (a) $Z_1=2x+y$, (b) $Z_2=x-y$, (c) $Z_3=x-2y$.",
+  "topic": "One region, three objectives",
+  "hint": "Use the same two corners three times, then the half-plane check three times.",
+  "scheme": [
+   {
+    "step": "Graph and corners",
+    "marks": 1.5
+   },
+   {
+    "step": "Table of values",
+    "marks": 0.5
+   },
+   {
+    "step": "(a) 4 with the check",
+    "marks": 1
+   },
+   {
+    "step": "(b) $-1$ along $y=x+1$",
+    "marks": 1
+   },
+   {
+    "step": "(c) no minimum, with a feasible point",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 17 lines · 10 minutes.*\n\n$L_1$: $x-y=-1$ through $(0,1)$ and $(1,2)$\n\n$L_2$: $x+2y=5$ through $(5,0)$ and $\\left(0,\\dfrac{5}{2}\\right)$\n\nThe origin satisfies the first and fails the second. $L_1$ and $L_2$ meet where $3y=6$: $(1,2)$.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Feasible region with its corners lettered\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M222.6,184L298,184L298,20L222.6,20L71.7,129.3Z\" class=\"uf\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M28,184H306M34,190V12\" stroke-width=\"1.2\"/><path d=\"M313,184l-9,4v-8z M34,5l-4,9h8z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"21\" y=\"14\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M71.7,184v4\" stroke-width=\"1\"/><text x=\"71.7\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M222.6,184v4\" stroke-width=\"1\"/><text x=\"222.6\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M34,156.7h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"160.7\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M34,129.3h-4\" stroke-width=\"1\"/><text x=\"27\" y=\"133.3\" text-anchor=\"end\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">2</text><path d=\"M34,156.7L222.6,20\" class=\"u\" stroke-width=\"2.2\"/><path d=\"M34,115.7L222.6,184\" class=\"u\" stroke-width=\"2.2\"/><circle cx=\"71.7\" cy=\"129.3\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"71.7\" y=\"148.3\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"222.6\" cy=\"184\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"238.6\" y=\"173\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"127.8\" y=\"111.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₁</text><text x=\"137\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">L₂</text></svg>\n<figcaption>The region runs on without end, up and to the right.</figcaption>\n</figure>\n\nThe region is <u>unbounded</u>, with corners $(1,2)$ and $(5,0)$.\n\n| Objective | $(1,2)$ | $(5,0)$ |\n|---|---|---|\n| $Z_1=2x+y$ | 4 | 10 |\n| $Z_2=x-y$ | $-1$ | 5 |\n| $Z_3=x-2y$ | $-3$ | 5 |\n\n**(a)** $2x+y<4$ has no point in the region.\n\n$$\\boxed{\\min Z_1=4\\text{ at }(1,2)}$$\n\n**(b)** Every feasible point has $x-y\\ge-1$, so nothing is below $-1$. It is reached all along $y=x+1$, $x\\ge1$.\n\n$$\\boxed{\\min Z_2=-1\\text{ on a whole ray}}$$\n\n**(c)** <mark>$(3,4)$ is feasible and $Z_3=3-8=-5<-3$</mark>; further along the same line it is lower still.\n\n$$\\boxed{Z_3\\text{ has no minimum}}$$\n\n:::tip Your answer must contain\n- the graph, open to the right\n- both corners\n- a separate check for each objective\n:::\n\n**Marks are lost for:** giving $-3$ for (c) from the table."
  }
 ]
