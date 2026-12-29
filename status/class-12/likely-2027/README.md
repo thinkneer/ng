@@ -79,8 +79,8 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] maths ch-03 Matrices
 - [x] maths ch-04 Determinants
 - [x] maths ch-05 Continuity and Differentiability
-- [ ] maths ch-06 Application of Derivatives
-- [ ] maths ch-07 Integrals
+- [x] maths ch-06 Application of Derivatives
+- [x] maths ch-07 Integrals
 - [ ] maths ch-08 Application of Integrals
 - [ ] maths ch-09 Differential Equations
 - [ ] maths ch-10 Vector Algebra
