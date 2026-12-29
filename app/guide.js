@@ -74,7 +74,8 @@ export async function load() {
   const dated = (k) => said.filter((r) => isDaily(r) && r.about.startsWith(`${k}:`)).map((r) => ({ ...r, date: r.about.slice(k.length + 1) })).sort((a, b) => b.date.localeCompare(a.date));
   return {
     helper,
-    pages: all.filter((r) => !FORMS.includes(r.slug)),
+    pages: all.filter((r) => !FORMS.includes(r.slug) && !/^logo-/.test(r.slug)),
+    logos: Object.fromEntries(all.filter((r) => /^logo-/.test(r.slug) && r.art).map((r) => [r.slug, r.art])), // a picture for a day, by its name
     starter: words('today'), // the plan before the first nightly run
     taps: dayRows(words('day')), check: rowsOf(words('week')),
     startTitle: all.find((r) => r.slug === 'start')?.title || 'Your notes',
@@ -127,7 +128,9 @@ export async function freshDoor() {
 
 // How to do an activity: a page 'how-<its name>' with a drawing (art) and a video (body, Markdown). Asked for only when a plan is opened.
 const isHow = (slug) => /^how-/.test(slug || '');
-export const howSlug = (name) => `how-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`.slice(0, 60);
+const slugOf = (kind, name) => `${kind}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`.slice(0, 60);
+const howSlug = (name) => slugOf('how', name);
+export const logoFor = (st, name) => st.logos[slugOf('logo', name)] || '';
 /** { activity name: { art, body } } for those that have one; none when it cannot be asked (the words are enough to play). */
 export async function howTo(names) {
   const slugs = names.map(howSlug);
