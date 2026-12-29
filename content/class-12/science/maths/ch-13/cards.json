@@ -1,75 +1,34 @@
 [
   {
+    "id": "conditional-probability",
+    "kind": "figure",
+    "title": "Conditional probability",
+    "svg": "ref: notes#ch13-reduced-space",
+    "back": "$P(E|F)=\\dfrac{n(E\\cap F)}{n(F)}$: only the ringed outcomes count. Here 5 of 10. Given goes down.",
+    "stars": 3
+  },
+  {
+    "id": "total-probability",
+    "kind": "figure",
+    "title": "Total probability is an area",
+    "svg": "ref: notes#total-probability-square",
+    "back": "Width = chance of the cause, height = chance of the result. Add the gold: $0.12+0.07=0.19$.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "ch13-bayes-tree",
     "kind": "figure",
-    "title": "Probability tree for Bayes' theorem",
+    "title": "Bayes' theorem on a tree",
     "svg": "ref: notes#ch13-bayes-tree",
-    "back": "Multiply along a path. $P(D)$ is the sum of the paths ending in $D$, here $0.0345$. $P(B\\mid D)$ = path through $B$ ÷ $P(D)$.",
+    "back": "My path ÷ all paths. From C, given a leak: $\\dfrac{0.010}{0.034}=\\dfrac{5}{17}$.",
     "stars": 3,
     "tags": [
       "diagram",
       "5-mark"
     ]
-  },
-  {
-    "id": "conditional-probability",
-    "kind": "formula",
-    "title": "Conditional probability",
-    "tex": "P(E|F)=\\dfrac{P(E\\cap F)}{P(F)}",
-    "legend": [
-      "F = the event known to have occurred, P(F) ≠ 0"
-    ],
-    "back": "Given goes down. With equally likely outcomes: $\\dfrac{n(E\\cap F)}{n(F)}$.",
-    "stars": 3
-  },
-  {
-    "id": "multiplication-theorem",
-    "kind": "formula",
-    "title": "Multiplication theorem",
-    "tex": "P(E\\cap F)=P(E)\\,P(F|E)",
-    "back": "\"And\" means multiply, with the second probability taken after the first has happened (without replacement: the numbers change).",
-    "stars": 3
-  },
-  {
-    "id": "independent-events",
-    "kind": "formula",
-    "title": "Independent events",
-    "tex": "P(E\\cap F)=P(E)\\,P(F)",
-    "back": "Then $E'$ and $F'$ are independent too. To test independence, compute both sides separately and compare.",
-    "stars": 3
-  },
-  {
-    "id": "at-least-one",
-    "kind": "formula",
-    "title": "At least one (independent events)",
-    "tex": "P(A\\cup B)=1-P(A')\\,P(B')",
-    "back": "\"The problem is solved\" = at least one solves it. Exactly one: $P(A)P(B')+P(A')P(B)$.",
-    "stars": 3,
-    "tags": [
-      "3-mark"
-    ]
-  },
-  {
-    "id": "exclusive-vs-independent",
-    "kind": "compare",
-    "title": "Mutually exclusive is not independent",
-    "tex": "\\begin{gathered}P(A\\cap B)=0\\\\ \\text{(exclusive)}\\\\ P(A\\cap B)=P(A)P(B)\\\\ \\text{(independent)}\\end{gathered}",
-    "back": "Two events with non-zero probabilities cannot be both. A favourite assertion–reason pair.",
-    "stars": 2,
-    "tags": [
-      "1-mark"
-    ]
-  },
-  {
-    "id": "total-probability",
-    "kind": "formula",
-    "title": "Theorem of total probability",
-    "tex": "P(A)=\\sum_{j=1}^{n}P(E_j)\\,P(A|E_j)",
-    "legend": [
-      "E_j = each cause: a partition of the sample space"
-    ],
-    "back": "For each route: (chance of the route) × (chance of the event on that route). Then add.",
-    "stars": 3
   },
   {
     "id": "bayes-theorem",
@@ -87,6 +46,90 @@
     ]
   },
   {
+    "id": "multiplication-theorem",
+    "kind": "formula",
+    "title": "Multiplication theorem",
+    "tex": "P(E\\cap F)=P(E)\\,P(F|E)",
+    "back": "\"Both\" means multiply, with the second probability taken after the first has happened.",
+    "stars": 3
+  },
+  {
+    "id": "independent-events",
+    "kind": "figure",
+    "title": "Independent: one straight line",
+    "svg": "ref: notes#ch13-independent-cut",
+    "back": "Right: $E$ has the same height with or without $F$, so $P(E\\cap F)=P(E)P(F)$.",
+    "stars": 3
+  },
+  {
+    "id": "complements-independent",
+    "kind": "figure",
+    "title": "Opposites stay independent",
+    "svg": "ref: notes#ch13-four-parts",
+    "back": "Two straight cuts: all four corners are products. $P(E\\cap F')=P(E)P(F')$.",
+    "stars": 2,
+    "tags": [
+      "3-mark"
+    ]
+  },
+  {
+    "id": "exclusive-vs-independent",
+    "kind": "compare",
+    "title": "Mutually exclusive is not independent",
+    "tex": "\\begin{gathered}P(A\\cap B)=0\\\\ \\text{(exclusive)}\\\\ P(A\\cap B)=P(A)P(B)\\\\ \\text{(independent)}\\end{gathered}",
+    "back": "Two events with non-zero probabilities cannot be both. A favourite assertion–reason pair.",
+    "stars": 2,
+    "tags": [
+      "1-mark"
+    ]
+  },
+  {
+    "id": "at-least-one",
+    "kind": "formula",
+    "title": "At least one (independent events)",
+    "tex": "P(A\\cup B)=1-P(A')\\,P(B')",
+    "back": "\"Solved\" = at least one solves it. Exactly one: $P(A)P(B')+P(A')P(B)$.",
+    "stars": 3,
+    "tags": [
+      "3-mark"
+    ]
+  },
+  {
+    "id": "ch13-read-the-clue",
+    "kind": "figure",
+    "title": "Read the clue",
+    "svg": "ref: notes#ch13-three-children",
+    "back": "\"At least one girl\" leaves 7 families, \"the eldest is a girl\" leaves 4.",
+    "stars": 2
+  },
+  {
+    "id": "ch13-rare-cause",
+    "kind": "figure",
+    "title": "A positive test for a rare illness",
+    "svg": "ref: notes#ch13-screening-dots",
+    "back": "19 true, 99 false alarms: $\\dfrac{19}{118}\\approx16\\%$. The healthy are so many.",
+    "stars": 3,
+    "tags": [
+      "4-mark"
+    ]
+  },
+  {
+    "id": "ch13-two-clues",
+    "kind": "figure",
+    "title": "Every clue moves the bar",
+    "svg": "ref: notes#ch13-belief",
+    "back": "Two late buses: use $0.4^2$ and $0.1^2$. The prior is written once.",
+    "stars": 2
+  },
+  {
+    "id": "ch13-random-variable-card",
+    "kind": "figure",
+    "title": "Random variable",
+    "svg": "ref: notes#ch13-random-variable",
+    "back": "A function: outcome in, number out. Three outcomes land on 1, so $P(X=1)=\\dfrac38$.",
+    "stars": 2
+  },
+  {
     "id": "probability-distribution",
     "kind": "formula",
     "title": "Probability distribution",
@@ -94,15 +137,15 @@
     "legend": [
       "p_i = P(X = x_i)"
     ],
-    "back": "Use \"total = 1\" to find an unknown $k$; reject a value that makes any probability negative.",
+    "back": "Use \"total = 1\" to find an unknown $k$. Reject a value that makes any probability negative.",
     "stars": 3
   },
   {
     "id": "mean-of-x",
-    "kind": "formula",
-    "title": "Mean of a random variable",
-    "tex": "E(X)=\\sum x_ip_i",
-    "back": "Multiply each value by its probability and add. Two cards, number of aces: mean $=\\dfrac{2}{13}$.",
+    "kind": "figure",
+    "title": "The mean is the balance point",
+    "svg": "ref: notes#ch13-balance",
+    "back": "$E(X)=\\sum x_ip_i$. Never divide by the number of values.",
     "stars": 3,
     "tags": [
       "3-mark"

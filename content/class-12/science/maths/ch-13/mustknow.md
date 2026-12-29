@@ -19,9 +19,12 @@ Type tags: `S` solve / find · `MCQ` 1-mark objective / A–R · `C` case study
 - **Independent events:** the occurrence of one does not change the probability of the other.
 - **Mutually exclusive events:** cannot occur together, so $P(A\cap B)=0$.
 - **Partition of a sample space:** events that are mutually exclusive, exhaustive and each non-zero.
+- **Undefined conditional probability:** $P(E|F)$ when $P(F)=0$.
+- **Prior probability:** the chance of a cause before the result is seen.
+- **Posterior probability:** the chance of a cause after the result is seen.
 - **Theorem of total probability:** finds the probability of a result from all its causes.
 - **Bayes' theorem:** finds the probability of a cause, given the result.
-- **Random variable:** a real-valued function on the sample space.
+- **Random variable:** a real-valued function whose domain is the sample space.
 - **Probability distribution:** the values of $X$ with their probabilities, which total 1.
 - **Mean or expectation of $X$:** the weighted average $\sum x_ip_i$.
 - **Not in boards 2026–27:** variance, Bernoulli trials, binomial distribution.
@@ -96,9 +99,12 @@ List $F$ and $E\cap F$ [1] → $P(E|F)=\dfrac{n(E\cap F)}{n(F)}$ [1].
 - If $A$ and $B$ are mutually exclusive: $P(A|B)=0$.
 - $P(A|A)$, for $P(A)\ne0$: equals 1.
 - Mutually exclusive events with non-zero probabilities: are never independent.
-- $P(A)=0.8$, $P(B|A)=0.4$ gives: $P(A\cap B)=0.32$.
+- $P(A)=0.9$, $P(B|A)=0.3$ gives: $P(A\cap B)=0.27$.
 - Independent $A$, $B$ with $P(A)=0.3$, $P(B)=0.4$: $P(A\cup B)=0.58$.
-- Two children, at least one boy: $P(\text{both boys})=\dfrac13$.
+- Two children, at least one girl: $P(\text{both girls})=\dfrac13$.
+- Two children, the elder a girl: $P(\text{both girls})=\dfrac12$.
+- Second draw without replacement, first one not seen: same chance as the first draw.
+- If $P(A|B)>P(A)$: then $P(B|A)>P(B)$.
 - Mean number of heads in three tosses of a coin: $\dfrac32$.
 - Sum of all probabilities in a distribution: exactly 1.
 
@@ -109,7 +115,7 @@ Define $E_1$, $E_2$, … and $A$ in words first; that line carries a mark.
 :::
 
 :::tip Reversed condition
-"4% of B's output is defective" is $P(D|E_2)$, not $P(E_2|D)$.
+"2% of C's packets leak" is $P(L|E_3)$, not $P(E_3|L)$.
 :::
 
 :::tip Independent versus mutually exclusive
@@ -117,7 +123,7 @@ Independent: $P(A\cap B)=P(A)P(B)$. Mutually exclusive: $P(A\cap B)=0$.
 :::
 
 :::tip With or without replacement
-Without replacement the second probability changes: $\dfrac{10}{15}\times\dfrac{9}{14}$, not $\left(\dfrac{10}{15}\right)^2$.
+Without replacement the second probability changes: $\dfrac{9}{12}\times\dfrac{8}{11}$, not $\left(\dfrac{9}{12}\right)^2$.
 :::
 
 :::tip Total not 1
@@ -125,5 +131,13 @@ Add the probabilities in the table; a missing "either order" factor of 2 shows u
 :::
 
 :::tip Unsimplified answer
-Leave the final probability as a fraction in lowest terms, such as $\dfrac{28}{69}$.
+Leave the final probability as a fraction in lowest terms, such as $\dfrac{5}{17}$.
+:::
+
+:::tip Counting unequal outcomes
+A tree with a die on one branch and a coin on the other has unequal endings. Add probabilities, never count.
+:::
+
+:::tip Dividing the mean
+$E(X)=\sum x_ip_i$ is finished. Do not divide by the number of values.
 :::

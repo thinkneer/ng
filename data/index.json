@@ -15495,36 +15495,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "8 marks (Unit VI)",
-                      "summary": "Conditional probability · multiplication theorem · independent events · total probability · Bayes' theorem · random variable and its mean",
-                      "questions": 24,
+                      "summary": "A clue shrinks the whole · conditional probability · a share of a share · independence and its test · at least one, taking turns · total probability as an area · Bayes' theorem · rare causes · two clues · distribution and mean as a balance point",
+                      "questions": 51,
                       "question_types": {
-                        "mcq": 6,
-                        "ar": 3,
-                        "vsa2": 2,
-                        "sa3": 7,
-                        "la5": 2,
-                        "case": 4
+                        "mcq": 12,
+                        "ar": 5,
+                        "vsa2": 6,
+                        "sa3": 16,
+                        "la5": 6,
+                        "case": 6
                       },
                       "diagrams": [],
                       "blocks": {
+                        "figure": 3,
+                        "fill": 9,
                         "mnemonic": 2,
-                        "fill": 3,
-                        "video": 3,
+                        "numerical": 9,
+                        "video": 6,
+                        "explain": 3,
                         "compare": 1,
-                        "numerical": 3,
-                        "figure": 1,
-                        "graph": 1,
-                        "steps": 1,
-                        "derive": 1,
-                        "draw": 1
+                        "derive": 2,
+                        "graph": 2,
+                        "draw": 2,
+                        "steps": 1
                       },
-                      "words": 2692,
-                      "read_minutes": 9,
+                      "words": 4344,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 2
+                      },
                       "likely": 4,
                       "book": {
                         "file": "lemh207",
@@ -15538,27 +15544,75 @@
                         "sections": [
                           {
                             "at": "13.2 Conditional Probability",
-                            "notes": "Conditional probability"
+                            "notes": "A hundred mornings"
+                          },
+                          {
+                            "at": "Definition 1 If E and F",
+                            "notes": "The clue becomes the new whole"
+                          },
+                          {
+                            "at": "13.2.1 Properties of conditional probability",
+                            "notes": "Inside the clue, the old rules hold"
+                          },
+                          {
+                            "at": "Example 2 A family has two",
+                            "notes": "Read the clue word by word"
+                          },
+                          {
+                            "at": "Example 7 Consider the experiment of",
+                            "notes": "When outcomes are not equally likely"
                           },
                           {
                             "at": "13.3 Multiplication Theorem on Probability",
-                            "notes": "Multiplication theorem and independent events"
+                            "notes": "A share of a share"
                           },
                           {
-                            "at": "13.5.2 Theorem of total probability",
-                            "notes": "Theorem of total probability"
+                            "at": "13.4 Independent Events",
+                            "notes": "When the clue is useless"
+                          },
+                          {
+                            "at": "Example 10 A die is thrown.",
+                            "notes": "Test it, never feel it"
+                          },
+                          {
+                            "at": "Example 13 Prove that if E",
+                            "notes": "The opposites are independent too"
+                          },
+                          {
+                            "at": "Example 14 If A and B",
+                            "notes": "At least one, exactly one"
+                          },
+                          {
+                            "at": "13.5.1 Partition of a sample",
+                            "notes": "Cut the whole into causes"
                           },
                           {
                             "at": "Bayes’ Theorem If E1,",
-                            "notes": "Bayes' theorem"
+                            "notes": "Turn the question round"
                           },
                           {
-                            "at": "Miscellaneous Exercise on Chapter 13",
-                            "notes": "Random variable and its mean"
+                            "at": "Example 18 Suppose that the reliability",
+                            "notes": "When the cause is rare"
+                          },
+                          {
+                            "at": "Example 21 A man is known",
+                            "notes": "Causes you cannot see"
+                          },
+                          {
+                            "at": "Remark A random variable is a",
+                            "notes": "A number for each outcome"
+                          },
+                          {
+                            "at": "Example 23 A and B throw",
+                            "notes": "Taking turns"
+                          },
+                          {
+                            "at": "Example 24 If a machine is",
+                            "notes": "Two clues"
                           }
                         ]
                       },
-                      "cards": 10,
+                      "cards": 15,
                       "mnemonics": 8
                     }
                   ]

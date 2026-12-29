@@ -42,6 +42,10 @@ $P(A)=\sum\limits_{j=1}^{n}P(E_j)\,P(A|E_j)$
 $P(E_i|A)=\dfrac{P(E_i)\,P(A|E_i)}{\sum\limits_{j=1}^{n}P(E_j)\,P(A|E_j)}$
 :::
 
+- $P(E_i)$: prior, before the result. $P(E_i|A)$: posterior, after it.
+- Two results seen, independent once the cause is fixed: use $P(A|E_i)^2$, with the prior written once.
+- Turns, A first, chance $p$ each time, $q=1-p$: $P(A\text{ wins})=\dfrac{p}{1-q^2}$.
+
 ## Random variable
 
 :::formula Probability distribution and mean
