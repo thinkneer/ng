@@ -122,15 +122,19 @@
     "type": "vsa2",
     "marks": 2,
     "stars": 2,
-    "label": "PYQ-style",
-    "topic": "Pyramids",
-    "stem": "Give any two limitations of ecological pyramids.",
-    "hint": "Saprophytes; food webs.",
-    "model_answer": "*How much to write: 2 points · 2 minutes*\n\nLimitations of ecological pyramids (any two):\n1. They <mark>do not take into account the same species belonging to two or more trophic levels</mark>.\n2. They <mark>assume a simple food chain</mark>, which almost never exists in nature; they do not accommodate a <u>food web</u>.\n3. <u>Saprophytes are not given any place</u> in ecological pyramids, even though they play a vital role in the ecosystem.\n\n:::tip Your answer must contain\n- two of the three NCERT limitations, each <u>in full</u>\n:::\n\n**Marks are lost for:** saying \"pyramids cannot be inverted\" (that is not a limitation).",
+    "label": "NCERT-based",
+    "topic": "Trophic levels",
+    "stem": "\"A trophic level represents a functional level, not a species as such.\" Explain this with the example of a sparrow.",
+    "hint": "What does it eat in the morning, and what at noon?",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\nAn organism's trophic level depends on <mark>the source of its food</mark>, not on what species it is. A sparrow is a <u>primary consumer</u> (second level) when it eats seeds, fruits and peas, and a <u>secondary consumer</u> (third level) when it eats insects and worms.\n\nSo <mark>one species may occupy more than one trophic level</mark> in the same ecosystem at the same time.\n\n:::tip Your answer must contain\n- level decided by the food\n- both levels of the sparrow, with the food at each\n:::\n\n**Marks are lost for:** writing only one level for the sparrow; naming levels without the food.",
     "scheme": [
       {
-        "step": "Two limitations (1 each)",
-        "marks": 2
+        "step": "Level depends on the source of food",
+        "marks": 1
+      },
+      {
+        "step": "Sparrow at two levels, with foods",
+        "marks": 1
       }
     ]
   },
@@ -433,6 +437,786 @@
       },
       {
         "step": "Example with counts (tree → insects → birds)",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q14",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Trophic levels",
+    "stem": "The second trophic level in a lake is occupied by:",
+    "options": [
+      "phytoplankton",
+      "fungi of the mud",
+      "zooplankton",
+      "large fishes"
+    ],
+    "answer": "C",
+    "hint": "Who eats the drifting producers?",
+    "model_answer": "**(c) zooplankton.** Phytoplankton are the producers (first level). Zooplankton feed on them."
+  },
+  {
+    "id": "bio-12-q15",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Energy flow",
+    "stem": "About what share of the incident solar radiation is photosynthetically active radiation?",
+    "options": [
+      "1–5%",
+      "just under 50%",
+      "2–10%",
+      "almost 100%"
+    ],
+    "answer": "B",
+    "hint": "Two similar per cents are printed close together. Which one is about sunlight, not about plants?",
+    "model_answer": "**(b) just under 50%.** Plants then capture only 2–10% of this PAR."
+  },
+  {
+    "id": "bio-12-q16",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Productivity",
+    "stem": "Organisms that form new organic matter at the second trophic level are called secondary producers. They are:",
+    "options": [
+      "herbivores",
+      "green plants",
+      "top carnivores",
+      "decomposers only"
+    ],
+    "answer": "A",
+    "hint": "They rebuild what they ate from plants.",
+    "model_answer": "**(a) herbivores.** Secondary productivity is the rate of formation of new organic matter by consumers."
+  },
+  {
+    "id": "bio-12-q17",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Decomposition",
+    "stem": "A leaf is crushed into tiny pieces by an earthworm, but its chemistry has not yet changed. Which step has taken place?",
+    "options": [
+      "Catabolism",
+      "Humification",
+      "Mineralisation",
+      "Fragmentation"
+    ],
+    "answer": "D",
+    "hint": "Size has changed, substance has not.",
+    "model_answer": "**(d) Fragmentation.** Detritivores break detritus into smaller particles; enzymes act afterwards."
+  },
+  {
+    "id": "bio-12-q18",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Decomposition",
+    "stem": "Which pair of conditions would best preserve fallen leaves for hundreds of years?",
+    "options": [
+      "Warm and moist soil",
+      "Cold and waterlogged ground",
+      "Warm and airy compost",
+      "Moist soil rich in nitrogen"
+    ],
+    "answer": "B",
+    "hint": "Microbes need warmth and oxygen.",
+    "model_answer": "**(b) Cold and waterlogged ground.** Low temperature and anaerobiosis inhibit decomposition, so organic matter builds up."
+  },
+  {
+    "id": "bio-12-q19",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Pyramid of numbers",
+    "stem": "In a mango orchard one tree carries thousands of caterpillars, which feed a few dozen birds. The base of its pyramid of numbers is:",
+    "options": [
+      "the narrowest bar",
+      "the widest bar",
+      "equal to the bar above",
+      "absent, as trees are not counted"
+    ],
+    "answer": "A",
+    "hint": "How many producers are there?",
+    "model_answer": "**(a) the narrowest bar.** There is only one producer, so the pyramid of numbers is inverted at its base."
+  },
+  {
+    "id": "bio-12-q20",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Productivity",
+    "stem": "Three plots gave these figures. P: 600 g m⁻² in 6 months. Q: 900 g m⁻² in 12 months. R: 250 g m⁻² in 3 months. Which order of productivity is correct?",
+    "options": [
+      "Q > P > R",
+      "P > R > Q",
+      "P > Q > R",
+      "R > Q > P"
+    ],
+    "answer": "B",
+    "hint": "Turn each into grams per square metre per year first.",
+    "model_answer": "**(b) P > R > Q.** P = 1,200, R = 1,000 and Q = 900 g m⁻² yr⁻¹. Production is an amount; productivity is a rate."
+  },
+  {
+    "id": "bio-12-q21",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 1,
+    "label": "NCERT-based",
+    "topic": "Energy flow",
+    "stem": "Which ecosystem does not depend on the Sun as its source of energy?",
+    "options": [
+      "A cave stream fed by fallen leaves",
+      "A desert",
+      "A deep-sea hydrothermal ecosystem",
+      "The bottom mud of a pond"
+    ],
+    "answer": "C",
+    "hint": "A cave and pond mud still live on plant matter made elsewhere.",
+    "model_answer": "**(c) A deep-sea hydrothermal ecosystem.** There bacteria use the chemical energy of substances coming out of hot vents."
+  },
+  {
+    "id": "bio-12-q22",
+    "chapter": "ch-12",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Food web",
+    "stem": "A person eats rice, an egg from a grain-fed hen and a fish that fed on zooplankton in the same meal. At which trophic levels is the person feeding?",
+    "options": [
+      "Second only",
+      "Second and third only",
+      "Third and fourth only",
+      "Second, third and fourth"
+    ],
+    "answer": "D",
+    "hint": "Take each food separately and count from its producer.",
+    "model_answer": "**(d) Second, third and fourth.** Rice: second. Egg (grain → hen → person): third. Fish (phytoplankton → zooplankton → fish → person): fourth."
+  },
+  {
+    "id": "bio-12-q23",
+    "chapter": "ch-12",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Standing crop",
+    "stem": "**Assertion (A):** Biomass is measured more accurately as dry weight than as fresh weight.<br>**Reason (R):** The water content of an organism changes with the conditions.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "hint": "What changed between two weighings of the same patch of grass?",
+    "model_answer": "**(a).** Both are true. Water content varies and carries no energy, so removing it makes weights comparable."
+  },
+  {
+    "id": "bio-12-q24",
+    "chapter": "ch-12",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Energy flow",
+    "stem": "**Assertion (A):** Energy flow in an ecosystem is unidirectional.<br>**Reason (R):** Decomposers return the energy of dead matter to the producers.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "hint": "What do decomposers return: energy, or minerals?",
+    "model_answer": "**(c).** A is true. R is false: decomposers return carbon dioxide, water and minerals. The energy leaves as heat."
+  },
+  {
+    "id": "bio-12-q25",
+    "chapter": "ch-12",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ocean productivity",
+    "stem": "**Assertion (A):** The oceans contribute more than half of the net primary productivity of the biosphere.<br>**Reason (R):** The oceans cover about 70 per cent of the Earth's surface.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "hint": "55 out of 170.",
+    "model_answer": "**(d).** A is false: oceans give 55 of about 170 billion tons, roughly a third. R is true."
+  },
+  {
+    "id": "bio-12-q26",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Decomposition",
+    "stem": "Distinguish between (a) litter and detritus and (b) production and decomposition.",
+    "hint": "One pair is part and whole. The other is build and break.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** **Detritus** is <mark>all dead organic matter</mark>: dead plant remains, dead remains of animals and <u>faecal matter</u>. **Litter** is only its freshly fallen, <u>still recognisable</u> top layer: leaves, twigs, flowers.\n\n**(b)** **Production:** <u>producers</u> build organic matter from inorganic matter, <mark>storing light energy</mark>. **Decomposition:** <u>decomposers</u> break organic matter into CO₂, water and nutrients, <mark>releasing energy</mark>.\n\n:::tip Your answer must contain\n- litter as a part of detritus\n- faecal matter in detritus\n- opposite directions of the two processes\n:::\n\n**Marks are lost for:** using litter and detritus as if they were the same thing.",
+    "scheme": [
+      {
+        "step": "Litter vs detritus",
+        "marks": 1
+      },
+      {
+        "step": "Production vs decomposition",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q27",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Stratification",
+    "stem": "What is stratification? Illustrate it with a forest and name the other key structural feature of an ecosystem.",
+    "hint": "Think of floors in a building.",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**Stratification** is the <mark>vertical distribution of different species occupying different levels</mark>.\n\nIn a forest, <u>trees</u> occupy the top layer, <u>shrubs</u> the second, and <u>herbs and grasses</u> the bottom layers.\n\nThe other structural feature is <mark>species composition</mark>, found by identifying and counting the species.\n\n:::tip Your answer must contain\n- \"vertical distribution\"\n- three layers in order\n- species composition\n:::\n\n**Marks are lost for:** writing about age or population layers; leaving out the word vertical.",
+    "scheme": [
+      {
+        "step": "Definition",
+        "marks": 1
+      },
+      {
+        "step": "Forest layers",
+        "marks": 0.5
+      },
+      {
+        "step": "Species composition",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q28",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Productivity",
+    "stem": "In a lake, producers make 5,200 kcal m⁻² yr⁻¹ and respire 2,900 kcal m⁻² yr⁻¹. Calculate the NPP. What maximum could reach the primary consumers by the 10 per cent law?",
+    "hint": "Subtract first, then divide by ten.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** GPP = 5,200; R = 2,900 (kcal m⁻² yr⁻¹)<br>\n**To find:** NPP; energy passed on\n\n**Formula:** $\\text{NPP}=\\text{GPP}-R$\n\n**Solution:**\n\n$$\\text{NPP}=5200-2900$$\n\n$$\\boxed{2300\\text{ kcal m}^{-2}\\text{ yr}^{-1}}$$\n\nPrimary consumers receive about 10% of this: <mark>230 kcal m⁻² yr⁻¹</mark>.\n\n:::tip Your answer must contain\n- <u>NPP = GPP − R</u>\n- units with area and time\n- 10% taken of the NPP, not of the GPP\n:::\n\n**Marks are lost for:** taking 10% of 5,200; leaving out the units.",
+    "scheme": [
+      {
+        "step": "NPP = 2,300 with unit",
+        "marks": 1
+      },
+      {
+        "step": "230 passed on",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q29",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Food chains",
+    "stem": "Is the number of trophic levels limited in a detritus food chain as it is in a grazing food chain? Give your reason.",
+    "hint": "What does the DFC feed on, and how many levels supply it?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nIn a **grazing food chain** the levels are <mark>restricted by the 10 per cent law</mark>: each level gets only about a tenth of the energy below it, so four or five levels are the usual limit.\n\nIn a **detritus food chain** heat is also lost at each step, but <u>dead matter comes from every trophic level</u>, and what one decomposer leaves is used by the next. So the levels are <mark>not few and fixed</mark> as in the GFC.\n\n:::tip Your answer must contain\n- 10 per cent law for the GFC\n- detritus supplied from all levels\n:::\n\n**Marks are lost for:** saying no energy is lost in the detritus food chain.",
+    "scheme": [
+      {
+        "step": "GFC limited by the 10 per cent law",
+        "marks": 1
+      },
+      {
+        "step": "DFC fed from all levels; no such fixed limit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q30",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Pyramid of biomass",
+    "stem": "A sample of sea water holds 4 g m⁻² of phytoplankton and 12 g m⁻² of zooplankton. (a) What shape is the pyramid of biomass? (b) How can the smaller crop feed the larger one?",
+    "hint": "Stock on the shelf is not the same as sales in a year.",
+    "model_answer": "*How much to write: 3–4 lines · 3 minutes*\n\n**(a)** <mark>Inverted</mark>: the producers' bar (4 g) is narrower than the consumers' bar (12 g).\n\n**(b)** Biomass shows only the <u>standing crop</u> at one moment. Phytoplankton live for a few days and <mark>multiply very fast</mark>, so the small crop is renewed many times a year. Its <u>production</u> over the year is far larger than that of the zooplankton.\n\n:::tip Your answer must contain\n- inverted\n- standing crop vs production\n- rapid multiplication\n:::\n\n**Marks are lost for:** saying the pyramid of energy is inverted as well.",
+    "scheme": [
+      {
+        "step": "Inverted",
+        "marks": 0.5
+      },
+      {
+        "step": "Small standing crop, very fast renewal, large production",
+        "marks": 1.5
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q31",
+    "chapter": "ch-12",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Decomposition",
+    "stem": "A farmer keeps a layer of dead leaves on the soil and never lets the field stay flooded. Give one reason for each practice from the study of decomposition.",
+    "hint": "What do the leaves become? What do decomposers need?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n1. **Dead leaves** are detritus. They form <mark>humus</mark>, a colloidal <u>reservoir of nutrients</u>, and on mineralisation they release inorganic nutrients for the crop.\n2. **No flooding:** decomposition is largely an <mark>oxygen-requiring</mark> process. In flooded soil there is no air (<u>anaerobiosis</u>), so decomposition is inhibited and nutrients stay locked up.\n\n:::tip Your answer must contain\n- humus as a reservoir of nutrients\n- oxygen needed for decomposition\n:::\n\n**Marks are lost for:** writing only \"it is good for the soil\".",
+    "scheme": [
+      {
+        "step": "Leaves → humus, nutrients",
+        "marks": 1
+      },
+      {
+        "step": "Flooding → anaerobiosis inhibits decomposition",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q32",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Productivity",
+    "stem": "What is primary productivity? Describe briefly the factors that affect it.",
+    "hint": "A rate, and four things it depends on.",
+    "model_answer": "*How much to write: 6–7 lines · 5 minutes*\n\n**Primary productivity** is the <mark>rate of biomass production by plants per unit area</mark> during photosynthesis. Unit: <u>g m⁻² yr⁻¹</u> or kcal m⁻² yr⁻¹. It is divided into GPP and NPP (NPP = GPP − R).\n\nIt depends on:\n1. **Plant species** of the area: a tall crop and a moss carpet differ widely.\n2. **Environmental factors:** <u>light, temperature, water</u>. Light limits productivity in deep water, and water limits it in a desert.\n3. **Availability of nutrients**, such as nitrogen and phosphorus: low in the open ocean.\n4. **Photosynthetic capacity** of the plants.\n\nSo it <mark>varies from one ecosystem to another</mark>.\n\n:::tip Your answer must contain\n- defined as a <u>rate</u>, with unit\n- four factors, each with an example\n:::\n\n**Marks are lost for:** defining it as an amount (that is production); listing factors without an example.",
+    "scheme": [
+      {
+        "step": "Definition and unit",
+        "marks": 1
+      },
+      {
+        "step": "Four factors explained",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q33",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Food web",
+    "stem": "(a) Distinguish between a food chain and a food web.<br>(b) Why is a food web a truer picture of nature?<br>(c) Which other feeding group links the detritus chain with the grazing chain? Give one example.",
+    "hint": "One line or many? Who eats a worm?",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** A **food chain** is a <u>single straight sequence</u> of organisms, each eaten by the next. A **food web** is the <mark>natural interconnection of food chains</mark>.\n\n**(b)** Most animals eat several kinds of food and are eaten by several others, so <u>one species can sit at more than one trophic level</u>. Omnivores such as crows and cockroaches show this.\n\n**(c)** <u>Animals of the grazing chain that eat members of the detritus chain</u>: a <mark>bird that eats earthworms</mark>.\n\n:::tip Your answer must contain\n- straight line vs interconnection\n- more than one food, more than one level\n- a correct link between DFC and GFC\n:::\n\n**Marks are lost for:** drawing a chain and calling it a web.",
+    "scheme": [
+      {
+        "step": "Chain vs web",
+        "marks": 1
+      },
+      {
+        "step": "Why a web is truer",
+        "marks": 1
+      },
+      {
+        "step": "Link with example",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q34",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Energy flow",
+    "stem": "(a) State the 10 per cent law.<br>(b) A field stores 100 kJ in its leaves. Account for the energy that does not become part of the herbivore.<br>(c) Is this loss against the first law of thermodynamics?",
+    "hint": "Not eaten, not digested, burnt.",
+    "model_answer": "*How much to write: 6 lines with a bar sketch · 5 minutes*\n\n**(a)** Only about <mark>10 per cent of the energy</mark> is transferred to each trophic level from the lower trophic level.\n\n**(b)** Some leaves are <u>never eaten</u>, some of the food is <u>not digested</u> and leaves as droppings, and much of the rest is <u>respired and lost as heat</u>. Only what becomes body can be passed on.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 146\" role=\"img\" aria-label=\"Of 100 units of leaf, 45 are not eaten, 25 become droppings, 20 become heat and 10 become the caterpillar’s body\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"20\" y=\"20\" width=\"320\" height=\"24\" fill=\"#2E8B3A\" fill-opacity=\"0.3\"/><path d=\"M92,44V62\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"20\" y=\"64\" width=\"144\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M204,44V62\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"164\" y=\"64\" width=\"80\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"/><path d=\"M276,44V62\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"244\" y=\"64\" width=\"64\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke-dasharray=\"4 3\"/><path d=\"M324,44V62\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"308\" y=\"64\" width=\"32\" height=\"30\" fill=\"#E0B400\" fill-opacity=\"0.8\"/><path d=\"M22,116V122H242V116\" stroke-width=\"1.1\"/><path d=\"M310,116V122H338V116\" stroke-width=\"1.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"180\" y=\"36\" text-anchor=\"middle\">100 units of leaf</text><text x=\"92\" y=\"83\" text-anchor=\"middle\" font-weight=\"bold\">45</text><text x=\"92\" y=\"108\" text-anchor=\"middle\">not eaten</text><text x=\"204\" y=\"83\" text-anchor=\"middle\" font-weight=\"bold\">25</text><text x=\"204\" y=\"108\" text-anchor=\"middle\">droppings</text><text x=\"276\" y=\"83\" text-anchor=\"middle\" font-weight=\"bold\">20</text><text x=\"276\" y=\"108\" text-anchor=\"middle\">heat</text><text x=\"324\" y=\"83\" text-anchor=\"middle\" font-weight=\"bold\">10</text><text x=\"324\" y=\"108\" text-anchor=\"middle\">body</text><text x=\"132\" y=\"137\" text-anchor=\"middle\">70 to the detritus chain</text><text x=\"338\" y=\"137\" text-anchor=\"end\">10 to the bird</text></g>\n</svg>\n<figcaption>One possible account of 100 kJ. The first two go to the detritus food chain.</figcaption>\n</figure>\n\n**(c)** <mark>No.</mark> Energy is not destroyed. It is found as body matter, as detritus or as <u>heat</u>, and the sum is still 100 kJ.\n\n:::tip Your answer must contain\n- law stated for <u>energy</u>\n- three routes of loss\n- energy conserved, but changed to heat\n:::\n\n**Marks are lost for:** writing that 90% of the energy is destroyed.",
+    "scheme": [
+      {
+        "step": "Law stated",
+        "marks": 1
+      },
+      {
+        "step": "Uneaten, undigested, respired as heat",
+        "marks": 1
+      },
+      {
+        "step": "First law obeyed, with reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q35",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Energy flow",
+    "stem": "Sunlight carrying 20,00,000 kJ falls on a plot in a year. PAR is 45% of it and the plants capture 5% of the PAR. They respire 20,000 kJ. Find (a) the GPP, (b) the NPP and (c) the NPP as a per cent of the sunlight.",
+    "hint": "Work inwards: sunlight, PAR, captured, left.",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** sunlight = 20,00,000 kJ; PAR = 45%; captured = 5% of PAR; R = 20,000 kJ<br>\n**To find:** GPP, NPP, NPP as % of sunlight\n\n**Solution:**\n\nPAR = 0.45 × 20,00,000 = <u>9,00,000 kJ</u>\n\n**(a)** GPP = 0.05 × 9,00,000 = <mark>45,000 kJ</mark>\n\n**(b)** NPP = GPP − R = 45,000 − 20,000 = <mark>25,000 kJ</mark>\n\n**(c)** Share of sunlight:\n\n$$\\frac{25000}{2000000}\\times100=\\boxed{1.25\\%}$$\n\n:::tip Your answer must contain\n- PAR found before the captured part\n- <u>NPP = GPP − R</u>\n- all figures per plot per year\n:::\n\n**Marks are lost for:** taking 5% of the whole sunlight.",
+    "scheme": [
+      {
+        "step": "PAR and GPP",
+        "marks": 1.5
+      },
+      {
+        "step": "NPP",
+        "marks": 0.5
+      },
+      {
+        "step": "Percentage",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q36",
+    "chapter": "ch-12",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Pond ecosystem",
+    "stem": "A pond is called a self-sustaining unit. Justify this by naming its abiotic part, its three groups of organisms and the work of each.",
+    "hint": "Make, eat, return.",
+    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\n**Abiotic part:** <u>water with dissolved inorganic and organic substances</u>, and the rich soil deposit at the bottom. Solar input, temperature and day length regulate its rate of function.\n\n**Biotic part:**\n1. **Autotrophs** (phytoplankton, algae, floating, submerged and marginal plants): <mark>convert inorganic into organic matter</mark> with light.\n2. **Consumers** (zooplankton, free-swimming and bottom-dwelling animals): <u>consume the autotrophs</u>.\n3. **Decomposers** (fungi, bacteria, flagellates in the mud): <mark>mineralise dead matter</mark>, so autotrophs can use it again.\n\nThese events repeat over and over, so the pond needs little from outside except <u>sunlight</u>.\n\n:::tip Your answer must contain\n- abiotic part\n- three groups, each with an example and its work\n- matter reused; light needed all the time\n:::\n\n**Marks are lost for:** leaving out decomposers or the mud where they live.",
+    "scheme": [
+      {
+        "step": "Abiotic part",
+        "marks": 0.5
+      },
+      {
+        "step": "Three groups with work",
+        "marks": 1.5
+      },
+      {
+        "step": "Matter reused, energy supplied by the Sun",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q37",
+    "chapter": "ch-12",
+    "type": "case",
+    "marks": 4,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Decomposition",
+    "stem": "*A student buried equal bags of leaves in four places and weighed what was left after six months. Moist garden soil in summer: 15% left. The same soil in a cold room: 80% left. Waterlogged clay: 75% left. In a fourth bag, also in warm garden soil, she used pine needles rich in lignin: 60% left.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Which two bags show the effect of temperature? State it.",
+        "model_answer": "The first two (warm and cold soil): low temperature inhibits decomposition.",
+        "scheme": [
+          {
+            "step": "Bags 1 and 2; cold slows it",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Why did so much remain in the waterlogged clay?",
+        "model_answer": "Water fills the spaces, so there is little oxygen (anaerobiosis), and decomposition is largely an oxygen-requiring process.",
+        "scheme": [
+          {
+            "step": "Anaerobiosis inhibits decomposition",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Which bag shows the effect of the chemistry of detritus? Name two substances that slow decomposition and two things that speed it up.",
+        "model_answer": "The bag of pine needles, compared with the first bag. Lignin and chitin slow decomposition; nitrogen and water-soluble substances like sugars speed it up.",
+        "scheme": [
+          {
+            "step": "Pine needles; lignin and chitin",
+            "marks": 1
+          },
+          {
+            "step": "Nitrogen and sugars",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Compare two bags at a time. What is the one difference?",
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** The first two (warm and cold soil): <mark>low temperature inhibits decomposition</mark>.\n\n**(B)** Water fills the spaces, so there is little oxygen (<u>anaerobiosis</u>), and decomposition is largely an <mark>oxygen-requiring</mark> process.\n\n**(C)** The bag of <u>pine needles</u>, compared with the first bag. <mark>Lignin and chitin</mark> slow decomposition; <mark>nitrogen and water-soluble substances like sugars</mark> speed it up.\n\n:::tip Your answer must contain\n- temperature, oxygen and chemistry kept apart\n- lignin and chitin; nitrogen and sugars\n:::\n\n**Marks are lost for:** naming two bags that differ in more than one way."
+  },
+  {
+    "id": "bio-12-q38",
+    "chapter": "ch-12",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Productivity",
+    "stem": "*A lake was sampled with two bottles of its water. Each held 8.0 mg of oxygen per litre at the start. One clear bottle and one black bottle hung in the lake for a day. Afterwards the clear bottle had 10.4 mg/L and the black bottle 6.8 mg/L.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "What process alone took place in the black bottle, and how much oxygen did it use?",
+        "model_answer": "Respiration; 8.0 − 6.8 = 1.2 mg/L in a day.",
+        "scheme": [
+          {
+            "step": "Respiration, 1.2 mg/L",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "What does the rise in the clear bottle stand for?",
+        "model_answer": "10.4 − 8.0 = 2.4 mg/L is the gain after respiration: a measure of net primary productivity.",
+        "scheme": [
+          {
+            "step": "NPP, 2.4 mg/L",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "Find the gross value and state the relation used. What would the clear bottle show at a depth where no light reaches?",
+        "model_answer": "GPP = NPP + R = 2.4 + 1.2 = 3.6 mg/L in a day. With no light there is no photosynthesis, so it would fall just like the black bottle, to about 6.8 mg/L.",
+        "scheme": [
+          {
+            "step": "GPP = NPP + R = 3.6 mg/L",
+            "marks": 1
+          },
+          {
+            "step": "Falls to about 6.8 mg/L",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "What goes on in the dark? What goes on in the light?",
+    "model_answer": "*How much to write: 2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** <mark>Respiration</mark>; 8.0 − 6.8 = <u>1.2 mg/L</u> in a day.\n\n**(B)** 10.4 − 8.0 = 2.4 mg/L is the gain after respiration: a measure of <mark>net primary productivity</mark>.\n\n**(C)** GPP = NPP + R = 2.4 + 1.2 = <mark>3.6 mg/L</mark> in a day. With no light there is no photosynthesis, so it would fall just like the black bottle, to about <u>6.8 mg/L</u>.\n\n:::tip Your answer must contain\n- dark = respiration only\n- <u>GPP = NPP + R</u>\n:::\n\n**Marks are lost for:** adding 10.4 and 6.8; calling 2.4 the GPP."
+  },
+  {
+    "id": "bio-12-q39",
+    "chapter": "ch-12",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ecological pyramids",
+    "stem": "*In a village survey, students counted one banyan tree, about 20,000 insects on it, 150 small birds that eat the insects and 3 hawks that hunt the birds. They also dried and weighed samples to estimate biomass.*",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "What is the shape of the pyramid of numbers at its base? Why?",
+        "model_answer": "Inverted: a single producer supports about 20,000 primary consumers.",
+        "scheme": [
+          {
+            "step": "Inverted, with reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 1,
+        "stem": "Would the pyramid of biomass of this tree also be inverted?",
+        "model_answer": "No, upright: one tree weighs far more than all its insects together.",
+        "scheme": [
+          {
+            "step": "Upright, with reason",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 2,
+        "stem": "A myna among the small birds also eats the banyan's fruit. Fungi rot its fallen leaves. Which two limitations of pyramids do these facts show?",
+        "model_answer": "The myna is a primary and a secondary consumer: a pyramid does not take into account a species belonging to two or more trophic levels. The fungi show that saprophytes are given no place in it.",
+        "scheme": [
+          {
+            "step": "Same species at two levels",
+            "marks": 1
+          },
+          {
+            "step": "Saprophytes have no place",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "hint": "Count first, then weigh.",
+    "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 3 lines for (C) · 5 minutes*\n\n**(A)** <mark>Inverted</mark>: a single producer supports about 20,000 primary consumers.\n\n**(B)** No, <mark>upright</mark>: one tree weighs far more than all its insects together.\n\n**(C)** The myna is a primary and a secondary consumer: a pyramid <mark>does not take into account a species belonging to two or more trophic levels</mark>. The fungi show that <mark>saprophytes are given no place</mark> in it.\n\n:::tip Your answer must contain\n- inverted for numbers, upright for biomass\n- both limitations in full\n:::\n\n**Marks are lost for:** saying that all pyramids of a tree ecosystem are inverted."
+  },
+  {
+    "id": "bio-12-q40",
+    "chapter": "ch-12",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Decomposition",
+    "stem": "(a) Define decomposition and name its raw material. [1]<br>(b) Describe its processes and the products formed. [3]<br>(c) How do lignin, warmth and waterlogging each change its rate? [1]",
+    "hint": "Five steps: three on the leaf, two in the soil.",
+    "model_answer": "*How much to write: a page with a small sketch · 9 minutes*\n\n**(a)** **Decomposition** is the <mark>breakdown of complex organic matter into inorganic substances</mark> like carbon dioxide, water and nutrients. Its raw material is <u>detritus</u>.\n\n**(b)** Three processes act together on the detritus:\n1. **Fragmentation:** <u>detritivores</u> (earthworms) break it into smaller particles.\n2. **Leaching:** water-soluble inorganic nutrients go down into the soil and are <u>precipitated as unavailable salts</u>.\n3. **Catabolism:** <mark>bacterial and fungal enzymes</mark> degrade it into simpler inorganic substances.\n\nTwo follow in the soil:\n\n4. **Humification:** a dark, amorphous substance, <mark>humus</mark>, collects. It resists microbes and, being colloidal, is a <u>reservoir of nutrients</u>.\n5. **Mineralisation:** some microbes degrade humus and <u>release inorganic nutrients</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 250\" role=\"img\" font-family=\"sans-serif\" aria-label=\"Decomposition of leaf litter in soil in five steps\">\n<path fill=\"currentColor\" fill-opacity=\"0.05\" d=\"M8,92H216V238H8Z\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" d=\"M8,92H216\"/>\n<path fill=\"currentColor\" fill-opacity=\"0.32\" d=\"M8,150Q50,142 100,150T216,148V176Q160,184 100,176T8,178Z\"/>\n<path fill=\"none\" stroke=\"#2E8B3A\" stroke-width=\"2.4\" d=\"M34,92C33,70 36,48 34,24\"/><path fill=\"#2E8B3A\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"0.8\" d=\"M34,60C18,58 12,48 12,42C26,42 33,50 34,60ZM35,48C50,46 58,36 58,28C44,30 36,38 35,48ZM34,28C28,20 30,12 34,6C40,12 41,20 34,28Z\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" d=\"M34,92C33,110 30,124 22,136M34,96C38,116 40,150 36,206M35,110C46,122 50,130 52,140M36,170C28,184 24,192 20,202\"/>\n<path transform=\"translate(84,86) rotate(-8)\" fill=\"#2E8B3A\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"0.9\" d=\"M0,0C6,-9 20,-9 28,0C20,7 6,7 0,0ZM0,0H28\"/><path transform=\"translate(108,84) rotate(10)\" fill=\"#2E8B3A\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"0.9\" d=\"M0,0C6,-9 20,-9 28,0C20,7 6,7 0,0ZM0,0H28\"/><path transform=\"translate(96,77) rotate(-14)\" fill=\"#2E8B3A\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"0.9\" d=\"M0,0C6,-9 20,-9 28,0C20,7 6,7 0,0ZM0,0H28\"/><path transform=\"translate(72,88) rotate(6)\" fill=\"#2E8B3A\" fill-opacity=\"0.28\" stroke=\"currentColor\" stroke-width=\"0.9\" d=\"M0,0C6,-9 20,-9 28,0C20,7 6,7 0,0ZM0,0H28\"/>\n<g fill=\"#2E8B3A\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.7\"><path d=\"M80,102l5,-3 3,4 -5,3Z\"/><path d=\"M92,108l5,-3 3,4 -5,3Z\"/><path d=\"M104,101l5,-3 3,4 -5,3Z\"/><path d=\"M116,108l5,-3 3,4 -5,3Z\"/><path d=\"M98,118l5,-3 3,4 -5,3Z\"/><path d=\"M84,117l5,-3 3,4 -5,3Z\"/></g>\n<path fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"5\" stroke-linecap=\"round\" d=\"M126,112C136,102 146,122 158,111S176,108 182,113\"/>\n<g fill=\"none\" stroke=\"#2E8B3A\" stroke-width=\"1.6\"><path stroke-dasharray=\"4 3\" d=\"M190,96V218M202,96V218\"/><path d=\"M186,212l4,8 4,-8M198,212l4,8 4,-8\"/></g>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" d=\"M150,84C144,72 158,64 150,50M146,57l4,-9 5,8\"/><text x=\"150\" y=\"40\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\">CO₂ + water</text>\n<g fill=\"currentColor\"><circle cx=\"86\" cy=\"126\" r=\"1.6\"/><circle cx=\"95\" cy=\"131\" r=\"1.6\"/><circle cx=\"106\" cy=\"127\" r=\"1.6\"/><circle cx=\"114\" cy=\"133\" r=\"1.6\"/><circle cx=\"124\" cy=\"129\" r=\"1.6\"/><circle cx=\"100\" cy=\"138\" r=\"1.6\"/><circle cx=\"112\" cy=\"141\" r=\"1.6\"/><circle cx=\"88\" cy=\"137\" r=\"1.6\"/></g>\n<g fill=\"#2E8B3A\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"0.6\"><circle cx=\"80\" cy=\"196\" r=\"3\"/><circle cx=\"94\" cy=\"204\" r=\"3\"/><circle cx=\"108\" cy=\"197\" r=\"3\"/><circle cx=\"122\" cy=\"206\" r=\"3\"/><circle cx=\"70\" cy=\"208\" r=\"3\"/><circle cx=\"136\" cy=\"198\" r=\"3\"/></g>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" d=\"M66,222C56,228 46,222 42,210M39,216l3,-8 6,6\"/>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M136,82L228,77\"/><text x=\"231\" y=\"80\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">Detritus</text><text x=\"231\" y=\"91\" font-size=\"10.5\" fill=\"currentColor\">on the surface</text>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M182,113L228,109\"/><text x=\"231\" y=\"112\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">1 Fragmentation</text><text x=\"231\" y=\"123\" font-size=\"10.5\" fill=\"currentColor\">earthworm</text>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M202,136L228,139\"/><text x=\"231\" y=\"142\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">2 Leaching</text><text x=\"231\" y=\"153\" font-size=\"10.5\" fill=\"currentColor\">salts wash down</text>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M214,162L228,165\"/><text x=\"231\" y=\"168\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">4 Humification</text><text x=\"231\" y=\"179\" font-size=\"10.5\" fill=\"currentColor\">dark humus</text>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M140,198L228,195\"/><text x=\"231\" y=\"198\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">5 Mineralisation</text><text x=\"231\" y=\"209\" font-size=\"10.5\" fill=\"currentColor\">nutrients set free</text>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-dasharray=\"2 2\" d=\"M113,141L150,228\"/><text x=\"112\" y=\"246\" font-size=\"10.5\" font-weight=\"bold\" fill=\"currentColor\">3 Catabolism<tspan font-weight=\"normal\" font-size=\"10.5\"> by microbes’ enzymes</tspan></text>\n</svg>\n<figcaption>Steps 1 to 3 on the detritus, 4 and 5 in the soil.</figcaption>\n</figure>\n\n**Products:** CO₂, water, inorganic nutrients and, for a time, humus.\n\n**(c)** <u>Lignin</u> slows it. <u>Warmth</u>, with moisture, speeds it up. <u>Waterlogging</u> cuts off oxygen and inhibits it.\n\n:::tip Your answer must contain\n- definition and detritus\n- five processes in order, each explained\n- products\n- three effects on the rate\n:::\n\n**Marks are lost for:** leaving out leaching; saying humus is quickly broken down.",
+    "scheme": [
+      {
+        "step": "Definition; detritus",
+        "marks": 1
+      },
+      {
+        "step": "Fragmentation, leaching, catabolism",
+        "marks": 1.5
+      },
+      {
+        "step": "Humification, mineralisation",
+        "marks": 1
+      },
+      {
+        "step": "Products",
+        "marks": 0.5
+      },
+      {
+        "step": "Three effects on the rate",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q41",
+    "chapter": "ch-12",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Energy flow",
+    "stem": "Give an account of energy flow in an ecosystem under these heads: (a) source and capture [1], (b) direction and the laws of thermodynamics [1½], (c) the two food chains [1½], (d) loss at each level, with numbers [1].",
+    "hint": "Follow the light from the Sun to the heat.",
+    "model_answer": "*How much to write: about a page with one sketch · 10 minutes*\n\n**(a) Source and capture.** Except for the deep-sea hydrothermal ecosystem, the <u>Sun</u> is the only source of energy. Less than 50% of its radiation is <mark>PAR</mark>, and plants capture only <mark>2–10% of the PAR</mark>.\n\n**(b) Direction.** Flow is <mark>unidirectional</mark>: Sun → producers → consumers. By the <u>first law</u> energy is only changed in form. By the <u>second law</u> some spreads out as heat in every change, so ecosystems need a <u>constant supply</u> of energy.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 176\" role=\"img\" aria-label=\"Matter goes round from producers to consumers to decomposers to soil and air; energy enters as light and leaves as heat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M207.2,40.8A58,58 0 0 1 231.2,64.8M232.4,55.8L231.2,64.8L224.3,59\" stroke=\"#2E8B3A\" stroke-width=\"2.6\"/><path d=\"M231.2,119.2A58,58 0 0 1 207.2,143.2M216.2,144.4L207.2,143.2L213,136.3\" stroke=\"#2E8B3A\" stroke-width=\"2.6\"/><path d=\"M152.8,143.2A58,58 0 0 1 128.8,119.2M127.6,128.2L128.8,119.2L135.7,125\" stroke=\"#2E8B3A\" stroke-width=\"2.6\"/><path d=\"M128.8,64.8A58,58 0 0 1 152.8,40.8M143.8,39.6L152.8,40.8L147,47.7\" stroke=\"#2E8B3A\" stroke-width=\"2.6\"/><g transform=\"translate(26 58) scale(0.9 0.9)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#E0B400\" fill-opacity=\"0.75\" stroke-width=\"1.2\"/><path d=\"M15,0L20,0M10.6,10.6L14.1,14.1M0,15L0,20M-10.6,10.6L-14.1,14.1M-15,0L-20,0M-10.6,-10.6L-14.1,-14.1M0,-15L0,-20M10.6,-10.6L14.1,-14.1\" stroke=\"#E0B400\" stroke-width=\"2\"/></g><path d=\"M48,72L82,82M75.6,75.6L82,82L73.2,83.9\" stroke=\"#E0B400\" stroke-width=\"4\"/><g transform=\"translate(296 84) rotate(60) scale(1)\"><path d=\"M0,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/><path d=\"M8,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/><path d=\"M16,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-weight=\"bold\">producers</text><text x=\"254\" y=\"96\" text-anchor=\"middle\" font-weight=\"bold\">consumers</text><text x=\"180\" y=\"164\" text-anchor=\"middle\" font-weight=\"bold\">decomposers</text><text x=\"110\" y=\"96\" text-anchor=\"middle\" font-weight=\"bold\">soil, air</text><text x=\"180\" y=\"88\" text-anchor=\"middle\">matter</text><text x=\"180\" y=\"102\" text-anchor=\"middle\">goes round</text><text x=\"28\" y=\"96\" text-anchor=\"middle\">light in</text><text x=\"322\" y=\"114\" text-anchor=\"middle\">heat out</text></g>\n</svg>\n<figcaption>Matter goes round; energy goes through.</figcaption>\n</figure>\n\n**(c) Food chains.** The <u>grazing food chain</u> starts with producers and is the <u>major conduit in water</u>. The <u>detritus food chain</u> starts with dead matter, is run by decomposers and carries a <mark>much larger fraction on land</mark>. The two join to form food webs.\n\n**(d) Loss.** Only about <mark>10%</mark> passes to each next level: 10,000 J in producers → 1,000 J → 100 J → 10 J in tertiary consumers. So grazing chains have few levels.\n\n:::tip Your answer must contain\n- PAR and 2–10%\n- unidirectional; both laws\n- GFC and DFC with where each leads\n- 10 per cent law with numbers\n:::\n\n**Marks are lost for:** drawing energy as a cycle; saying decomposers recycle energy.",
+    "scheme": [
+      {
+        "step": "Sun; PAR; 2–10%",
+        "marks": 1
+      },
+      {
+        "step": "Unidirectional; two laws",
+        "marks": 1.5
+      },
+      {
+        "step": "GFC and DFC",
+        "marks": 1.5
+      },
+      {
+        "step": "10 per cent law with numbers",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q42",
+    "chapter": "ch-12",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ecological pyramids",
+    "stem": "A patch of sea has, per m², 4 g of phytoplankton renewed every 2 days or so (200 times a year) and 12 g of zooplankton that make 80 g of new matter a year.<br>(a) Draw and name the pyramid of biomass. [1½]<br>(b) Find the yearly production of the phytoplankton and draw the pyramid of yearly production. [2]<br>(c) What per cent passes on? Why can the second pyramid never be inverted? [1½]",
+    "hint": "Stock, then sales.",
+    "model_answer": "*How much to write: about two-thirds of a page with two sketches · 9 minutes*\n\n**(a)** Zooplankton (12 g) stand on a narrower bar of phytoplankton (4 g): the <mark>pyramid of biomass is inverted</mark>.\n\n**(b)** Production = standing crop × number of renewals\n\n$$4\\times200=\\boxed{800\\text{ g m}^{-2}\\text{ yr}^{-1}}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"Today there are 4 g of phytoplankton under 12 g of zooplankton; in a year 800 g and 80 g are made\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"72\" y=\"70\" width=\"40\" height=\"24\" fill=\"#2E8B3A\" fill-opacity=\"0.35\"/><rect x=\"32\" y=\"46\" width=\"120\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.12\"/><rect x=\"182\" y=\"70\" width=\"160\" height=\"24\" fill=\"#2E8B3A\" fill-opacity=\"0.35\"/><rect x=\"254\" y=\"46\" width=\"16\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.12\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"118\" y=\"87\">4 g</text><text x=\"92\" y=\"63\" text-anchor=\"middle\">12 g</text><text x=\"92\" y=\"116\" text-anchor=\"middle\" font-weight=\"bold\">there today, each m²</text><text x=\"262\" y=\"87\" text-anchor=\"middle\">800 g</text><text x=\"276\" y=\"63\">80 g</text><text x=\"262\" y=\"116\" text-anchor=\"middle\" font-weight=\"bold\">made in a year</text><text x=\"92\" y=\"34\" text-anchor=\"middle\">zooplankton</text><text x=\"92\" y=\"132\" text-anchor=\"middle\">upside down</text><text x=\"262\" y=\"132\" text-anchor=\"middle\">upright</text><text x=\"20\" y=\"87\">phyto-</text><text x=\"20\" y=\"99\">plankton</text></g>\n</svg>\n<figcaption>Left: standing crop. Right: production in a year.</figcaption>\n</figure>\n\n**(c)** Passed on:\n\n$$\\frac{80}{800}\\times100=\\boxed{10\\%}$$\n\nYearly production stands for the <u>energy</u> at each level. <mark>Some energy is always lost as heat at each step</mark>, so a higher level can never make more than the level below it.\n\n:::tip Your answer must contain\n- two labelled pyramids\n- <u>800 g m⁻² yr⁻¹</u>\n- 10%\n- heat loss as the reason\n:::\n\n**Marks are lost for:** putting phytoplankton on top of the zooplankton to make the pyramid look upright.",
+    "scheme": [
+      {
+        "step": "Inverted pyramid of biomass drawn and named",
+        "marks": 1.5
+      },
+      {
+        "step": "Production 800 g",
+        "marks": 1
+      },
+      {
+        "step": "Upright pyramid drawn",
+        "marks": 1
+      },
+      {
+        "step": "10%",
+        "marks": 0.5
+      },
+      {
+        "step": "Heat loss: never inverted",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-12-q43",
+    "chapter": "ch-12",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Ecosystem",
+    "stem": "A fern and some grass live for years in a jar that is sealed tightly and kept in light.<br>(a) Name the abiotic and biotic components in the jar. [1½]<br>(b) How do carbon dioxide and minerals keep coming back? [1½]<br>(c) Why does the jar still need light every day? [1]<br>(d) What happens after a month in the dark, and why? [1]",
+    "hint": "Matter is trapped. Energy is not.",
+    "model_answer": "*How much to write: about two-thirds of a page · 9 minutes*\n\n**(a)** **Abiotic:** <u>air, water, soil minerals</u>, light and temperature. **Biotic:** <u>producers</u> (fern, grass) and <u>decomposers</u> (soil bacteria and fungi), with perhaps a few tiny detritivores.\n\n**(b)** **Carbon dioxide** is given back by the <mark>respiration</mark> of the plants and of the decomposers. **Minerals** return when fallen leaves go through humification and <mark>mineralisation</mark>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 360 188\" role=\"img\" aria-label=\"The sealed jar: light in, heat out, and matter going round between leaves, air and soil\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<g transform=\"translate(30 38) scale(0.95 0.95)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#E0B400\" fill-opacity=\"0.75\" stroke-width=\"1.2\"/><path d=\"M15,0L20,0M10.6,10.6L14.1,14.1M0,15L0,20M-10.6,10.6L-14.1,14.1M-15,0L-20,0M-10.6,-10.6L-14.1,-14.1M0,-15L0,-20M10.6,-10.6L14.1,-14.1\" stroke=\"#E0B400\" stroke-width=\"2\"/></g><path d=\"M56,52L106,78M101,70.5L106,78L97,78.2\" stroke=\"#E0B400\" stroke-width=\"4\"/><g transform=\"translate(180 170) scale(1 1)\"><path d=\"M-30,-120V-112Q-52,-104 -52,-84V-10Q-52,0 -42,0H42Q52,0 52,-10V-84Q52,-104 30,-112V-120Z\" fill=\"currentColor\" fill-opacity=\"0.03\" stroke-width=\"1.8\"/><rect x=\"-34\" y=\"-132\" width=\"68\" height=\"12\" rx=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M-51,-26Q-20,-32 0,-27T51,-28V-10Q51,-1 42,-1H-42Q-51,-1 -51,-10Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke-width=\"1\"/><g transform=\"translate(-4 -27) scale(1.05 1.05)\"><path d=\"M0,0C-2,-14 -14,-26 -30,-28C-26,-16 -14,-6 0,0ZM0,0C2,-14 14,-26 30,-28C26,-16 14,-6 0,0ZM0,0C-8,-18 -8,-36 0,-50C8,-36 8,-18 0,0Z\" fill=\"#2E8B3A\" fill-opacity=\"0.3\"/><path d=\"M0,0C-4,-10 -14,-20 -26,-26M0,0C4,-10 14,-20 26,-26M0,0V-44M0,-14l-6,-5M0,-14l6,-5M0,-24l-6,-5M0,-24l6,-5M0,-34l-4,-5M0,-34l4,-5\" stroke-width=\"1\"/></g><g transform=\"translate(28 -27) scale(0.8 0.8)\"><path d=\"M-8,0Q-9,-8 -13,-13M-4,0Q-4,-10 -6,-17M0,0V-19M4,0Q4,-10 7,-16M8,0Q9,-7 13,-12\" stroke=\"#2E8B3A\" stroke-width=\"1.8\"/></g><g transform=\"translate(-32 -27) scale(0.7 0.7)\"><path d=\"M-8,0Q-9,-8 -13,-13M-4,0Q-4,-10 -6,-17M0,0V-19M4,0Q4,-10 7,-16M8,0Q9,-7 13,-12\" stroke=\"#2E8B3A\" stroke-width=\"1.8\"/></g><path d=\"M-40,-70q3,5 0,7q-3,-2 0,-7M40,-60q3,5 0,7q-3,-2 0,-7M36,-88q3,5 0,7q-3,-2 0,-7\" stroke-width=\"1\"/></g><g transform=\"translate(252 92) rotate(65) scale(1)\"><path d=\"M0,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/><path d=\"M8,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/><path d=\"M16,0q-5,-6 0,-12t0,-12\" stroke-width=\"1.5\" stroke-opacity=\"0.75\"/></g><path d=\"M150.6,95A34,34 0 0 1 209.4,95M210.3,86L209.4,95L202.4,89.4\" stroke=\"#2E8B3A\" stroke-width=\"2.4\"/><path d=\"M209.4,129A34,34 0 0 1 150.6,129M149.7,138L150.6,129L157.6,134.6\" stroke=\"#2E8B3A\" stroke-width=\"2.4\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"30\" y=\"80\" text-anchor=\"middle\">light in</text><text x=\"312\" y=\"104\" text-anchor=\"middle\">heat out</text><text x=\"180\" y=\"184\" text-anchor=\"middle\">carbon, water and minerals go round</text></g>\n</svg>\n<figcaption>Closed to matter, open to energy.</figcaption>\n</figure>\n\n**(c)** Energy flow is <mark>unidirectional</mark>. The energy fixed by the leaves leaves the jar as <u>heat</u> and cannot be used again, so light must keep coming in.\n\n**(d)** Photosynthesis stops but <u>respiration goes on</u>. Stored food and oxygen are used up, NPP falls below zero, and the plants <mark>die and become detritus</mark>.\n\n:::tip Your answer must contain\n- both kinds of components\n- respiration and mineralisation\n- energy not recycled\n- respiration without photosynthesis in the dark\n:::\n\n**Marks are lost for:** saying that energy is recycled by the decomposers.",
+    "scheme": [
+      {
+        "step": "Components",
+        "marks": 1.5
+      },
+      {
+        "step": "CO₂ and minerals returned",
+        "marks": 1.5
+      },
+      {
+        "step": "Energy leaves as heat",
+        "marks": 1
+      },
+      {
+        "step": "Dark: respiration only",
         "marks": 1
       }
     ]

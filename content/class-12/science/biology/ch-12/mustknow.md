@@ -16,12 +16,15 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 
 - **Ecosystem, meaning:** functional unit of nature; organisms interacting with each other and surroundings.
 - **Vertical stratification:** vertical distribution of species in different layers.
+- **Species composition:** plant and animal species identified and counted in an ecosystem.
 - **Ecosystem functions:** productivity, decomposition, energy flow, nutrient cycling.
-- **Primary production:** biomass made by plants per unit area over time.
+- **Primary production:** amount of biomass made by plants per unit area.
 - **Productivity, meaning and units:** rate of biomass production, g m⁻² yr⁻¹ or kcal m⁻² yr⁻¹.
 - **Gross primary productivity:** rate of organic matter production in photosynthesis.
 - **Net primary productivity:** GPP minus respiration losses; available to heterotrophs.
 - **Secondary productivity:** rate of new organic matter formation by consumers.
+- **Secondary producers, who:** herbivores.
+- **Factors of primary productivity:** plant species, environment, nutrients, photosynthetic capacity.
 - **Detritus components:** dead plant parts, dead animals and faecal matter.
 - **Fragmentation step:** detritivores (earthworm) break detritus into small pieces.
 - **Leaching step:** soluble nutrients move down into soil as unavailable salts.
@@ -35,9 +38,12 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Grazing food chain:** begins with producers (grass → goat → man).
 - **Detritus food chain:** begins with dead organic matter; decomposers.
 - **Role of saprotrophs:** decomposers (fungi, bacteria) that absorb digested detritus.
+- **Laws behind energy flow:** first: energy only changes form; second: some always becomes heat.
 - **Food web:** natural interconnection of food chains.
-- **Trophic level:** position of an organism in a food chain.
+- **Trophic level:** place in the food chain, set by the source of food.
+- **Primary carnivore, other name:** secondary consumer.
 - **Standing crop:** mass of living material at a trophic level at a given time.
+- **Dry weight, why used:** water content varies and carries no energy.
 - **10 per cent law:** about 10% of energy passes to the next trophic level.
 - **Ecological pyramids:** pyramids of number, biomass and energy.
 
@@ -78,6 +84,9 @@ Biomass in sea inverted: small fast-multiplying phytoplankton crop supports larg
 - Decomposition slowed by: low temperature and anaerobiosis.
 - Forest layers: trees top, shrubs second, herbs and grasses bottom.
 - Oceans cover: about 70% of Earth's surface.
+- Limiting factor in aquatic ecosystems: light.
+- Organisms with the largest population: decomposers.
+- Second trophic level of a lake: zooplankton.
 
 ## Mark-losing traps
 
@@ -95,6 +104,14 @@ On land, more energy flows through the detritus food chain than the grazing chai
 
 :::tip Humus decomposes slowly
 Humus is resistant to microbes and decomposes extremely slowly.
+:::
+
+:::tip Two per cents
+PAR is about 50% of sunlight. Plants capture 2–10% of PAR, not of sunlight.
+:::
+
+:::tip Energy never cycles
+Decomposers return minerals and carbon dioxide. They do not recycle energy.
 :::
 
 :::tip Deleted topics

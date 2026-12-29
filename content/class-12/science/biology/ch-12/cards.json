@@ -1,26 +1,19 @@
 [
   {
     "id": "ch12-npp",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Net primary productivity",
-    "tex": "\\text{NPP}=\\text{GPP}-R",
-    "legend": [
-      "GPP = gross primary productivity",
-      "R = respiration by plants"
-    ],
-    "back": "Only NPP is available to herbivores and decomposers. Units g m⁻² yr⁻¹ or kcal m⁻² yr⁻¹.",
-    "stars": 3
+    "back": "NPP = GPP − R. Here 180 − 80 = 100. Only NPP is food for herbivores and decomposers.",
+    "stars": 3,
+    "svg": "ref: notes#ch12-split"
   },
   {
     "id": "ch12-biosphere-npp",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Biosphere productivity",
-    "tex": "170\\ \\text{bn t/yr total};\\ \\text{oceans}\\approx55",
-    "legend": [
-      "oceans = about 70% of the surface"
-    ],
-    "back": "Oceans cover 70% of Earth but make only about a third of NPP.",
-    "stars": 2
+    "back": "170 billion tons a year in all. Oceans: 70% of the surface, 55 billion tons. Light fades and nutrients sink.",
+    "stars": 2,
+    "svg": "ref: notes#ch12-ocean"
   },
   {
     "id": "ch12-decomposition",
@@ -43,33 +36,27 @@
   },
   {
     "id": "ch12-par",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Capturing sunlight",
-    "tex": "\\begin{gathered}\\text{PAR}<50\\%;\\\\\\text{plants fix }2\\text{–}10\\%\\text{ of PAR}\\end{gathered}",
-    "legend": [
-      "PAR = photosynthetically active radiation"
-    ],
-    "back": "Energy flow is unidirectional: Sun → producers → consumers. Deep-sea hydrothermal vents are the exception.",
-    "stars": 2
+    "back": "Less than 50% of sunlight is PAR. Plants capture 2–10% of the PAR.",
+    "stars": 2,
+    "svg": "ref: notes#ch12-grid"
   },
   {
     "id": "ch12-gfc-vs-dfc",
-    "kind": "compare",
+    "kind": "figure",
     "title": "GFC vs DFC",
-    "tex": "\\begin{gathered}\\text{grass}\\to \\text{goat}\\to \\text{man}\\\\\\text{detritus}\\to \\text{decomposers}\\end{gathered}",
-    "back": "GFC is the main energy route in water; on land more energy flows through the DFC.",
-    "stars": 3
+    "back": "GFC starts with the living and leads in water. DFC starts with the dead and leads on land.",
+    "stars": 3,
+    "svg": "ref: notes#ch12-chains"
   },
   {
     "id": "ch12-ten-percent",
-    "kind": "formula",
+    "kind": "figure",
     "title": "10 per cent law",
-    "tex": "E_{n+1}\\approx0.1\\,E_n",
-    "legend": [
-      "E_n = energy at trophic level n"
-    ],
-    "back": "10,000 J → 1,000 → 100 → 10 J at the tertiary consumer.",
-    "stars": 3
+    "back": "About 10% passes to each next level: 10,000 → 1,000 → 100 → 10 J.",
+    "stars": 3,
+    "svg": "ref: notes#ch12-squares"
   },
   {
     "id": "ch12-pyramids",
@@ -84,11 +71,11 @@
   },
   {
     "id": "ch12-pyramid-limits",
-    "kind": "process",
+    "kind": "figure",
     "title": "Limits of ecological pyramids",
-    "tex": "\\begin{gathered}\\text{one species, two levels}\\\\\\text{no food webs}\\\\\\text{no saprophytes}\\end{gathered}",
-    "back": "Pyramids assume a simple food chain, which almost never exists in nature.",
-    "stars": 2
+    "back": "One species, two levels; no food web; no place for saprophytes.",
+    "stars": 2,
+    "svg": "ref: notes#ch12-sparrow"
   },
   {
     "id": "ch12-energy-always-up",
@@ -96,5 +83,60 @@
     "title": "Which pyramid never flips",
     "tex": "\\textbf{E}\\text{nergy is }\\textbf{E}\\text{ver upright}",
     "back": "Biomass flips in the Blue sea; Numbers flip on a (Neem) tree; Energy never, because heat is lost at every step."
+  },
+  {
+    "id": "ch12-jar",
+    "kind": "figure",
+    "title": "A sealed jar in the light",
+    "svg": "ref: notes#ch12-jar2",
+    "back": "Matter goes round inside; light comes in; heat goes out.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch12-pond",
+    "kind": "figure",
+    "title": "A pond is an ecosystem",
+    "svg": "ref: notes#ch12-pond",
+    "back": "Producers make, consumers eat, decomposers in the mud return. Sunlight sets the pace.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch12-budget",
+    "kind": "figure",
+    "title": "Where 90 out of 100 go",
+    "svg": "ref: notes#ch12-budget",
+    "back": "Not eaten, not digested, burnt as heat. Only what becomes body feeds the next level.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch12-tree",
+    "kind": "figure",
+    "title": "Pyramid of numbers on a tree",
+    "svg": "ref: notes#ch12-treepyr",
+    "back": "One tree, thousands of insects: inverted. Weigh them and it is upright.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
+    "id": "ch12-sea",
+    "kind": "figure",
+    "title": "Why the sea is inverted",
+    "svg": "ref: notes#ch12-sea",
+    "back": "Small standing crop, very fast renewal. Production in a year is upright.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
   }
 ]

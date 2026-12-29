@@ -315,6 +315,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**Class 12 Biology ch-12 Ecosystem (29 Dec 2026)**
+- A closed system is the best opening for a chapter on flows: seal it and ask what still crosses the wall. Two answers (matter no, energy yes) carry every section.
+- Choose one set of numbers that agrees with every per cent the book prints (10,000 of light, 4,500 PAR, 180 GPP, 100 NPP, 10, 1); then the sections check one another. PAR's 50% and the plants' 2–10% are one trap: say "of what?" each time.
+- One budget bar (not eaten, droppings, heat, body) explains the 10 per cent law, the detritus chain and the first law together.
+- An inverted pyramid clicks as stock against sales; the rule behind it (T₂ > 10 T₁) is one line of algebra for Sheets.
+- Pins on stacked bars go left and right by turns, outside the bars.
+
 **Class 12 Biology ch-11 Organisms and Populations (29 Dec 2026)**
 - A table of signs (+, −, 0) becomes one experiment: take the partner away and count the other. Paine, Connell and the cactus moth are all that same test, so the chapter's famous studies stop being separate facts.
 - Join the sums to the stories: r of Darwin's elephants (0.0216) is almost India's r in 1981 (0.0205). Look for two numbers in a chapter that turn out equal.
