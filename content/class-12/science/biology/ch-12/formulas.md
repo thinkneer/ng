@@ -12,6 +12,14 @@ Energy passed to next trophic level ≈ 10%: E(n+1) = 0.1 × E(n). After k trans
 Incident radiation → PAR (< 50%) → captured by plants (2–10% of PAR).
 :::
 
+:::formula Yearly production from a standing crop
+Production in a year = standing crop × number of renewals (4 g m⁻² × 200 = 800 g m⁻² yr⁻¹).
+:::
+
+:::formula Light and dark bottles
+R = start − dark; NPP = light − start; GPP = light − dark.
+:::
+
 - Global NPP ≈ 170 billion tons (dry weight) per year; oceans ≈ 55 billion tons.
 
 ## Decomposition
