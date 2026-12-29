@@ -1,11 +1,11 @@
 [
   {
     "id": "ch10-bt-toxin",
-    "kind": "process",
-    "title": "Bt toxin action",
-    "tex": "\\begin{gathered}\\text{protoxin}\\\\\\xrightarrow{\\text{alkaline gut}} \\text{toxin}\\\\\\to \\text{pores in midgut}\\to \\text{lysis}\\end{gathered}",
-    "back": "Inactive in the bacterium; activated only in the insect gut. Kills lepidopterans, coleopterans, dipterans.",
-    "stars": 3
+    "kind": "figure",
+    "title": "One crystal, three places",
+    "back": "Inactive protoxin in the bacterium, active in the alkaline insect gut, digested in our stomach.",
+    "stars": 3,
+    "svg": "ref: notes#ch10-places"
   },
   {
     "id": "ch10-cry-genes",
@@ -17,11 +17,11 @@
   },
   {
     "id": "ch10-rnai",
-    "kind": "process",
-    "title": "RNAi in tobacco",
-    "tex": "\\begin{gathered}\\text{sense}+\\text{anti-sense RNA}\\\\\\to \\text{dsRNA}\\to \\text{mRNA silenced}\\end{gathered}",
-    "back": "Against Meloidogyne incognita; genes delivered by Agrobacterium. RNAi is a natural eukaryotic defence.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Sense and anti-sense",
+    "back": "Sense + anti-sense RNA pair as dsRNA. The matching mRNA of the worm is silenced.",
+    "stars": 3,
+    "svg": "ref: notes#ch10-strands"
   },
   {
     "id": "ch10-insulin",
@@ -36,11 +36,11 @@
   },
   {
     "id": "ch10-humulin",
-    "kind": "process",
+    "kind": "figure",
     "title": "Recombinant insulin",
-    "tex": "\\begin{gathered}A\\text{ gene},\\ B\\text{ gene}\\\\\\xrightarrow{E.\\ coli} A,\\ B\\text{ chains}\\\\\\xrightarrow{S-S} \\text{insulin}\\end{gathered}",
-    "back": "Animal insulin (cattle, pig) caused allergy. The recombinant route skips the C peptide.",
-    "stars": 3
+    "back": "Eli Lilly, 1983: chains A and B made apart in E. coli, then joined by disulphide bonds.",
+    "stars": 3,
+    "svg": "ref: notes#ch10-two-bacteria"
   },
   {
     "id": "ch10-ada-gene-therapy",
@@ -52,11 +52,11 @@
   },
   {
     "id": "ch10-molecular-diagnosis",
-    "kind": "compare",
-    "title": "PCR vs probe vs ELISA",
-    "tex": "\\begin{gathered}\\text{amplify}\\\\\\text{hybridise}\\\\\\text{antigen–antibody}\\end{gathered}",
-    "back": "All detect disease before symptoms or high pathogen counts. PCR finds HIV early.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Which test, how early?",
+    "back": "PCR finds the nucleic acid first. ELISA needs antigens or antibodies, which come later.",
+    "stars": 2,
+    "svg": "ref: notes#ch10-window"
   },
   {
     "id": "ch10-transgenic-uses",
@@ -67,14 +67,11 @@
   },
   {
     "id": "ch10-biopiracy",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Biopiracy",
-    "tex": "\\begin{gathered}\\text{bio-resources used}\\\\-\\ \\text{permission}\\\\-\\ \\text{payment}\\end{gathered}",
-    "legend": [
-      "e.g. = Basmati rice patent (1997, USA)"
-    ],
-    "back": "Turmeric and neem were also targeted. India's Patents Bill (second amendment) addresses this; GEAC handles GMO safety.",
-    "stars": 2
+    "back": "Bio-resources used without permission or payment: the Basmati patent of 1997.",
+    "stars": 2,
+    "svg": "ref: notes#ch10-basmati"
   },
   {
     "id": "ch10-bt-diagram",
@@ -97,5 +94,37 @@
     "tags": [
       "diagram"
     ]
+  },
+  {
+    "id": "ch10-roots-card",
+    "kind": "figure",
+    "title": "Tobacco and the nematode",
+    "svg": "ref: notes#ch10-roots",
+    "back": "Meloidogyne incognita knots the roots. The transgenic plant silences the worm’s mRNA.",
+    "stars": 3
+  },
+  {
+    "id": "ch10-film-card",
+    "kind": "figure",
+    "title": "Reading the film",
+    "svg": "ref: notes#ch10-film",
+    "back": "The clone with the mutated gene leaves no spot: the probe cannot pair with it.",
+    "stars": 2
+  },
+  {
+    "id": "ch10-elisa-card",
+    "kind": "figure",
+    "title": "ELISA",
+    "svg": "ref: notes#ch10-elisa",
+    "back": "Antigen–antibody interaction, shown by an enzyme that makes a colour.",
+    "stars": 2
+  },
+  {
+    "id": "ch10-rosie-card",
+    "kind": "figure",
+    "title": "Rosie, 1997",
+    "svg": "ref: notes#ch10-rosie",
+    "back": "Human α-lactalbumin in cow’s milk, 2.4 g of human protein per litre.",
+    "stars": 2
   }
 ]

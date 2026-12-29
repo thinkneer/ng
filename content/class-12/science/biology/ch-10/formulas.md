@@ -36,3 +36,13 @@ Chain A + chain B (made separately in *E. coli*) + disulphide bonds → human in
 - Eli Lilly, 1983: recombinant human insulin.
 - Over 95% of transgenic animals are mice.
 - GEAC regulates GM research and release; Basmati patent 1997 (USA); 27 documented Basmati varieties in India.
+
+## Which gene, which cell, which job
+
+| Host | Added gene | Job |
+|---|---|---|
+| Cotton | *cry* gene of *B. thuringiensis* | Cry protein kills bollworms |
+| Tobacco | nematode genes | dsRNA silences the worm's mRNA |
+| *E. coli* | human DNA for chains A, B | human insulin |
+| Lymphocytes | human ADA cDNA | makes the missing enzyme |
+| Cow (Rosie) | human α-lactalbumin gene | human protein in milk |

@@ -15,6 +15,10 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 
 - **Genetically modified organism:** organism whose genes have been altered by manipulation.
 - **Golden rice:** GM rice rich in vitamin A.
+- **Totipotency of plant cells:** any cell can grow into a whole plant.
+- **Micropropagation, advantage:** thousands of identical plants in a short time.
+- **Virus-free plants come from:** the meristem, apical or axillary.
+- **Somatic hybrid, how made:** fusing protoplasts of two varieties; example, pomato.
 - **Bt, full name:** *Bacillus thuringiensis*; makes insecticidal crystal proteins.
 - **Insects killed by Bt toxins:** lepidopterans, coleopterans, dipterans.
 - **Bt protoxin:** inactive form stored in crystals inside the bacterium.
@@ -31,6 +35,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Earlier insulin source:** pancreas of slaughtered cattle and pigs; caused allergy.
 - **Insulin structure:** chains A and B linked by disulphide bridges.
 - **Pro-insulin structure:** insulin precursor with an extra C peptide.
+- **Insulin by mouth fails:** proteases of the gut digest it.
 - **Recombinant insulin (1983):** Eli Lilly; A and B chains made separately in *E. coli*.
 - **Gene therapy:** correcting a gene defect by inserting a normal gene.
 - **First gene therapy (1990):** 4-year-old girl with ADA deficiency.
@@ -39,7 +44,9 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Permanent cure for ADA deficiency:** gene introduced at early embryonic stages.
 - **Molecular probe:** labelled single-stranded DNA/RNA that hybridises to complementary DNA.
 - **ELISA principle:** antigen–antibody interaction.
+- **Mutated gene and probe:** no pairing, so no spot on the film.
 - **Transgenic animals:** animals carrying and expressing a foreign gene.
+- **Transgenic bacteria, example:** *E. coli* carrying genes for human insulin chains.
 - **Commonest transgenic animal:** mouse, over 95%.
 - **Use of α-1-antitrypsin:** human protein from transgenic animals; treats emphysema.
 - **Rosie the cow:** first transgenic cow (1997); milk with human α-lactalbumin.
@@ -82,6 +89,9 @@ ADA deficiency; enzyme for immunity [1] → lymphocytes cultured, ADA cDNA added
 - Human insulin made in: *E. coli* plasmids.
 - Other ADA treatments: bone marrow transplant, enzyme replacement therapy.
 - PCR in diagnosis detects: HIV, cancer mutations.
+- Source of dsRNA in nature: RNA viruses, transposons.
+- Carbon source in a tissue culture medium: sucrose.
+- Growth regulators in the medium: auxins, cytokinins.
 - Disease models in transgenic animals: cancer, cystic fibrosis, rheumatoid arthritis, Alzheimer's.
 - Growth factor studied in transgenics: insulin-like growth factor.
 - Rice varieties in India: about 2,00,000; Basmati varieties documented: 27.
@@ -108,4 +118,12 @@ Recombinant insulin skips the C peptide: A and B chains are made separately and 
 
 :::tip Gene therapy cells
 In the 1990 therapy, lymphocytes (not marrow stem cells) were engineered, so the cure was not permanent.
+:::
+
+:::tip Clone with the mutated gene
+It does **not** appear on the film. The probe fits only the normal gene.
+:::
+
+:::tip GEAC and patents
+GEAC judges the safety of GM organisms. It does not grant patents.
 :::
