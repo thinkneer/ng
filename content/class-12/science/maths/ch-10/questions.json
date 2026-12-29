@@ -91,7 +91,8 @@
   ],
   "answer": "A",
   "model_answer": "**(A)** If the two magnitudes are equal, R gives $4\\,\\vec a\\cdot\\vec b=0$, so $\\vec a\\perp\\vec b$. R explains A.",
-  "topic": "Dot product"
+  "topic": "Dot product",
+  "hint": "Expand both squares and subtract."
  },
  {
   "id": "maths-ch-10-q06",
@@ -120,7 +121,7 @@
   "stars": 2,
   "label": "PYQ-style",
   "stem": "Find $\\lambda$ if the projection of $\\vec a=\\lambda\\hat i+\\hat j+4\\hat k$ on $\\vec b=2\\hat i+6\\hat j+3\\hat k$ is 4 units.",
-  "model_answer": "$\\vec a\\cdot\\vec b=2\\lambda+6+12=2\\lambda+18$ and $|\\vec b|=\\sqrt{4+36+9}=7$ [1]<br>\n$\\dfrac{2\\lambda+18}{7}=4\\Rightarrow\\lambda=5$ [1]",
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\vec a\\cdot\\vec b=2\\lambda+6+12=2\\lambda+18$, and $|\\vec b|=\\sqrt{4+36+9}=7$\n\n<mark>Projection of $\\vec a$ on $\\vec b$ $=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$</mark>, so\n\n$$\\frac{2\\lambda+18}{7}=4\\ \\Rightarrow\\ 2\\lambda=10$$\n\n$$\\boxed{\\lambda=5}$$\n\n:::tip Your answer must contain\n- the dot product in terms of $\\lambda$\n- $|\\vec b|=7$, the length of the vector projected <u>onto</u>\n:::\n\n**Marks are lost for:** dividing by $|\\vec a|$, which also hides a $\\lambda$ under a root.",
   "scheme": [
    {
     "step": "$\\vec a\\cdot\\vec b=2\\lambda+6+12=2\\lambda+18$ and $|\\vec b|=\\sqrt{4+36+9}=7$",
@@ -142,7 +143,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the area of the parallelogram whose adjacent sides are $\\vec a=\\hat i-\\hat j+3\\hat k$ and $\\vec b=2\\hat i-7\\hat j+\\hat k$.",
-  "model_answer": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&3\\\\2&-7&1\\end{vmatrix}=20\\hat i+5\\hat j-5\\hat k$ [1]<br>\nArea $=\\sqrt{400+25+25}=\\sqrt{450}=15\\sqrt2$ sq. units [1]",
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n<mark>Area $=|\\vec a\\times\\vec b|$</mark> for <u>adjacent sides</u>.\n\n$$\\begin{aligned}\\vec a\\times\\vec b&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&3\\\\2&-7&1\\end{vmatrix}\\\\&=20\\hat i+5\\hat j-5\\hat k\\end{aligned}$$\n\n$|\\vec a\\times\\vec b|=\\sqrt{400+25+25}=\\sqrt{450}$\n\n$$\\boxed{15\\sqrt2\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- the determinant\n- the magnitude, not the vector, as the area\n- sq. units\n:::\n\n**Marks are lost for:** $+\\hat j(1-6)$: the middle term needs its minus sign.",
   "scheme": [
    {
     "step": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&3\\\\2&-7&1\\end{vmatrix}=20\\hat i+5\\hat j-5\\hat k$",
@@ -164,7 +165,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "If $\\vec a=\\hat i+\\hat j+\\hat k$ and $\\vec b=\\hat i+2\\hat j+3\\hat k$, find a unit vector perpendicular to both $\\vec a+\\vec b$ and $\\vec a-\\vec b$.",
-  "model_answer": "$\\vec a+\\vec b=2\\hat i+3\\hat j+4\\hat k$ and $\\vec a-\\vec b=-\\hat j-2\\hat k$ [½]<br>\n$\\vec c=(\\vec a+\\vec b)\\times(\\vec a-\\vec b)=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&3&4\\\\0&-1&-2\\end{vmatrix}=-2\\hat i+4\\hat j-2\\hat k$ [1½]<br>\n$|\\vec c|=\\sqrt{4+16+4}=2\\sqrt6$ [½]<br>\nUnit vector $=\\pm\\dfrac{\\vec c}{|\\vec c|}=\\pm\\dfrac{1}{\\sqrt6}(-\\hat i+2\\hat j-\\hat k)$ [½]",
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$\\vec a+\\vec b=2\\hat i+3\\hat j+4\\hat k$ and $\\vec a-\\vec b=-\\hat j-2\\hat k$\n\nA vector perpendicular to both is their <u>cross product</u>:\n\n$$\\begin{aligned}\\vec c&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&3&4\\\\0&-1&-2\\end{vmatrix}\\\\&=-2\\hat i+4\\hat j-2\\hat k\\end{aligned}$$\n\n$|\\vec c|=\\sqrt{4+16+4}=2\\sqrt6$\n\n<mark>Unit vector $=\\pm\\dfrac{\\vec c}{|\\vec c|}$</mark>\n\n$$\\boxed{\\pm\\frac{1}{\\sqrt6}(-\\hat i+2\\hat j-\\hat k)}$$\n\n*Check:* $\\vec c\\cdot(\\vec a+\\vec b)=-4+12-8=0$.\n\n:::tip Your answer must contain\n- both vectors, sum and difference\n- the determinant with 0 in the right place\n- division by $2\\sqrt6$\n:::\n\n**Marks are lost for:** writing $\\vec a-\\vec b$ with a non-zero $\\hat i$ part, or stopping at $\\vec c$.",
   "scheme": [
    {
     "step": "$\\vec a+\\vec b=2\\hat i+3\\hat j+4\\hat k$ and $\\vec a-\\vec b=-\\hat j-2\\hat k$",
@@ -194,7 +195,7 @@
   "stars": 3,
   "label": "PYQ-style",
   "stem": "If $\\vec a+\\vec b+\\vec c=\\vec0$ and $|\\vec a|=3$, $|\\vec b|=5$, $|\\vec c|=7$, find the angle between $\\vec a$ and $\\vec b$.",
-  "model_answer": "$\\vec a+\\vec b=-\\vec c$, so $|\\vec a+\\vec b|^2=|\\vec c|^2$ [½]<br>\n$|\\vec a|^2+2\\,\\vec a\\cdot\\vec b+|\\vec b|^2=|\\vec c|^2$ [1]<br>\n$9+2(3)(5)\\cos\\theta+25=49\\Rightarrow\\cos\\theta=\\dfrac12$ [1]<br>\n$\\theta=\\dfrac\\pi3$ [½]",
+  "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\n$\\vec a+\\vec b+\\vec c=\\vec0$, so $\\vec a+\\vec b=-\\vec c$\n\n<u>Square both sides</u>: <mark>$|\\vec a|^2+2\\,\\vec a\\cdot\\vec b+|\\vec b|^2=|\\vec c|^2$</mark>\n\n$$9+2(3)(5)\\cos\\theta+25=49$$\n\n$$\\cos\\theta=\\frac{15}{30}=\\frac12$$\n\n$$\\boxed{\\theta=\\frac\\pi3}$$\n\n:::tip Your answer must contain\n- $\\vec c$ moved to the other side\n- the square opened with the middle term\n- $\\cos\\theta=\\dfrac12$\n:::\n\n**Marks are lost for:** using the cosine rule for the triangle and giving its inside angle, $120°$.",
   "scheme": [
    {
     "step": "$\\vec a+\\vec b=-\\vec c$, so $|\\vec a+\\vec b|^2=|\\vec c|^2$",
@@ -224,7 +225,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "(a) Let $\\vec a=\\hat i+4\\hat j+2\\hat k$, $\\vec b=3\\hat i-2\\hat j+7\\hat k$ and $\\vec c=2\\hat i-\\hat j+4\\hat k$. Find a vector $\\vec d$ which is perpendicular to both $\\vec a$ and $\\vec b$ and for which $\\vec c\\cdot\\vec d=15$. [3]<br>(b) Show that the points $A(2\\hat i-\\hat j+\\hat k)$, $B(\\hat i-3\\hat j-5\\hat k)$ and $C(3\\hat i-4\\hat j-4\\hat k)$ are the vertices of a right-angled triangle. [2]",
-  "model_answer": "(a) $\\vec d$ is parallel to $\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&4&2\\\\3&-2&7\\end{vmatrix}=32\\hat i-\\hat j-14\\hat k$, so $\\vec d=\\lambda(32\\hat i-\\hat j-14\\hat k)$ [1½]<br>\n$\\vec c\\cdot\\vec d=\\lambda(64+1-56)=9\\lambda=15\\Rightarrow\\lambda=\\dfrac53$ [1]<br>\n$\\vec d=\\dfrac13(160\\hat i-5\\hat j-70\\hat k)$ [½]<br>\n(b) $\\overrightarrow{AB}=-\\hat i-2\\hat j-6\\hat k$, $\\overrightarrow{BC}=2\\hat i-\\hat j+\\hat k$, $\\overrightarrow{CA}=-\\hat i+3\\hat j+5\\hat k$ [1]<br>\n$\\overrightarrow{BC}\\cdot\\overrightarrow{CA}=-2-3+5=0$, so $BC\\perp CA$: the triangle is right-angled at $C$ [1]",
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**(a)** $\\vec d$ is perpendicular to both, so it is <u>parallel to $\\vec a\\times\\vec b$</u>.\n\n$$\\begin{aligned}\\vec a\\times\\vec b&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&4&2\\\\3&-2&7\\end{vmatrix}\\\\&=32\\hat i-\\hat j-14\\hat k\\end{aligned}$$\n\nLet <mark>$\\vec d=\\lambda(32\\hat i-\\hat j-14\\hat k)$</mark>. Then\n\n$\\vec c\\cdot\\vec d=\\lambda(64+1-56)=9\\lambda=15$, so $\\lambda=\\dfrac53$\n\n$$\\boxed{\\vec d=\\frac13(160\\hat i-5\\hat j-70\\hat k)}$$\n\n**(b)** $\\overrightarrow{AB}=-\\hat i-2\\hat j-6\\hat k$\n\n$\\overrightarrow{BC}=2\\hat i-\\hat j+\\hat k$\n\n$\\overrightarrow{CA}=-\\hat i+3\\hat j+5\\hat k$\n\n$\\overrightarrow{BC}\\cdot\\overrightarrow{CA}=-2-3+5=0$, so <u>$BC\\perp CA$</u>.\n\n$$\\boxed{\\text{right-angled at }C}$$\n\n:::tip Your answer must contain\n- the determinant and the multiplier $\\lambda$\n- $\\lambda$ found from $\\vec c\\cdot\\vec d=15$\n- all three side vectors\n- the vertex of the right angle named\n:::\n\n**Marks are lost for:** taking $\\vec d=\\vec a\\times\\vec b$ without $\\lambda$: then $\\vec c\\cdot\\vec d$ is 9, not 15.",
   "scheme": [
    {
     "step": "(a) $\\vec d$ is parallel to $\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&4&2\\\\3&-2&7\\end{vmatrix}=32\\hat i-\\hat j-14\\hat k$, so $\\vec d=\\lambda(32\\hat i-\\hat j-14\\hat k)$",
@@ -263,7 +264,7 @@
     "id": "i",
     "stem": "Write her first displacement as a vector.",
     "marks": 1,
-    "model_answer": "4 km towards the west: $-4\\hat i$ [1]",
+    "model_answer": "4 km towards the west: $-4\\hat i$",
     "scheme": [
      {
       "step": "4 km towards the west: $-4\\hat i$",
@@ -275,7 +276,7 @@
     "id": "ii",
     "stem": "Write her second displacement as a vector.",
     "marks": 1,
-    "model_answer": "$3\\sin30^\\circ\\,\\hat i+3\\cos30^\\circ\\,\\hat j=\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$ [1]",
+    "model_answer": "$3\\sin30^\\circ\\,\\hat i+3\\cos30^\\circ\\,\\hat j=\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$",
     "scheme": [
      {
       "step": "$3\\sin30^\\circ\\,\\hat i+3\\cos30^\\circ\\,\\hat j=\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$",
@@ -287,7 +288,7 @@
     "id": "iii",
     "stem": "Find her displacement from the starting point and its magnitude.<br>**OR** Find the unit vector in the direction of her final displacement.",
     "marks": 2,
-    "model_answer": "Displacement $=-4\\hat i+\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j=-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$ [1]<br>\nMagnitude $=\\sqrt{\\dfrac{25}{4}+\\dfrac{27}{4}}=\\sqrt{13}$ km [1]<br>\n**OR:** displacement $=-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$ with magnitude $\\sqrt{13}$ [1]; unit vector $=\\dfrac{1}{\\sqrt{13}}\\left(-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j\\right)$ [1].",
+    "model_answer": "Displacement $=-4\\hat i+\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j=-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$<br>\nMagnitude $=\\sqrt{\\dfrac{25}{4}+\\dfrac{27}{4}}=\\sqrt{13}$ km<br>\n**OR:** displacement $=-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$ with magnitude $\\sqrt{13}$; unit vector $=\\dfrac{1}{\\sqrt{13}}\\left(-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j\\right)$.",
     "scheme": [
      {
       "step": "Displacement $=-4\\hat i+\\dfrac32\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j=-\\dfrac52\\hat i+\\dfrac{3\\sqrt3}{2}\\hat j$",
@@ -301,7 +302,8 @@
    }
   ],
   "topic": "Vectors as displacements",
-  "hint": "A direction $30^\\circ$ east of north has east component $3\\sin30^\\circ$ and north component $3\\cos30^\\circ$."
+  "hint": "A direction $30^\\circ$ east of north has east component $3\\sin30^\\circ$ and north component $3\\cos30^\\circ$.",
+  "model_answer": "*How much to write: about 10 lines · 7 minutes.*\n\n**(i)** East is $\\hat i$, so west is $-\\hat i$: the first displacement is $\\boxed{-4\\hat i}$ km.\n\n**(ii)** $30°$ is measured <u>from north</u>, so north gets the cosine:\n\n$$3\\sin30°\\,\\hat i+3\\cos30°\\,\\hat j=\\frac32\\hat i+\\frac{3\\sqrt3}{2}\\hat j$$\n\n**(iii)** <mark>Add the two displacements</mark>:\n\n$$\\boxed{-\\frac52\\hat i+\\frac{3\\sqrt3}{2}\\hat j}$$\n\nMagnitude $=\\sqrt{\\dfrac{25}{4}+\\dfrac{27}{4}}=\\sqrt{13}$ km.\n\n**OR:** divide the displacement by $\\sqrt{13}$: the unit vector is $\\dfrac{1}{2\\sqrt{13}}(-5\\hat i+3\\sqrt3\\,\\hat j)$.\n\n:::tip Your answer must contain\n- the minus sign for west\n- sine with east, cosine with north\n- the sum before the magnitude\n:::\n\n**Marks are lost for:** adding the distances: she walked 7 km but is only $\\sqrt{13}\\approx3.6$ km from the start."
  },
  {
   "id": "maths-w20261115-ch-10-01",
@@ -563,5 +565,624 @@
   "topic": "Addition of vectors",
   "hint": "The diagonals are the sum and the difference of the adjacent sides.",
   "source_note": "CBSE Class 12 Mathematics board paper 2026 (set 65/1/1), reworded in our own words with our own answers. Official paper: cbse.gov.in → Question papers."
+ },
+ {
+  "id": "maths-ch-10-q13",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "$\\overrightarrow{PQ}+\\overrightarrow{QR}-\\overrightarrow{PR}$ equals",
+  "topic": "Triangle law",
+  "hint": "The inner letter disappears.",
+  "options": [
+   "$\\vec0$",
+   "$2\\overrightarrow{PR}$",
+   "$\\overrightarrow{RP}$",
+   "$2\\overrightarrow{RP}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** By the triangle law $\\overrightarrow{PQ}+\\overrightarrow{QR}=\\overrightarrow{PR}$. Taking away $\\overrightarrow{PR}$ leaves $\\vec0$."
+ },
+ {
+  "id": "maths-ch-10-q14",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A vector makes angles of $60°$ with the $x$-axis and $60°$ with the $y$-axis. The acute angle it makes with the $z$-axis is",
+  "topic": "Direction cosines",
+  "hint": "The squares of the three cosines add up to 1.",
+  "options": [
+   "$30°$",
+   "$45°$",
+   "$60°$",
+   "$90°$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $l^2+m^2+n^2=1$ gives $\\dfrac14+\\dfrac14+n^2=1$, so $n=\\dfrac{1}{\\sqrt2}$ and the angle is $45°$."
+ },
+ {
+  "id": "maths-ch-10-q15",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "$\\vec a$ and $\\vec b$ are unit vectors and $\\vec a+\\vec b$ is also a unit vector. The angle between $\\vec a$ and $\\vec b$ is",
+  "topic": "Square of a sum",
+  "hint": "Square the length of the sum.",
+  "options": [
+   "$\\dfrac\\pi3$",
+   "$\\dfrac\\pi2$",
+   "$\\dfrac{2\\pi}{3}$",
+   "$\\dfrac{3\\pi}{4}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $|\\vec a+\\vec b|^2=1+1+2\\cos\\theta=1$, so $\\cos\\theta=-\\dfrac12$ and $\\theta=\\dfrac{2\\pi}{3}$."
+ },
+ {
+  "id": "maths-ch-10-q16",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "For non-zero vectors $\\vec a$ and $\\vec b$, $|\\vec a\\times\\vec b|=\\sqrt3\\,(\\vec a\\cdot\\vec b)$. The angle between them is",
+  "topic": "Dot and cross products",
+  "hint": "Divide one product by the other.",
+  "options": [
+   "$\\dfrac\\pi6$",
+   "$\\dfrac\\pi4$",
+   "$\\dfrac\\pi3$",
+   "$\\dfrac{2\\pi}{3}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $\\sin\\theta=\\sqrt3\\cos\\theta$, so $\\tan\\theta=\\sqrt3$ and $\\theta=\\dfrac\\pi3$. ($\\dfrac{2\\pi}{3}$ fails: there the dot product is negative.)"
+ },
+ {
+  "id": "maths-ch-10-q17",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The value of $(\\hat i\\times\\hat j)\\cdot\\hat k+(\\hat j\\times\\hat i)\\cdot\\hat k+(\\hat k\\times\\hat k)\\cdot\\hat i$ is",
+  "topic": "Cross product of unit vectors",
+  "hint": "Go round the circle i, j, k; against the arrows the sign changes.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$-1$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** The three terms are $\\hat k\\cdot\\hat k=1$, $-\\hat k\\cdot\\hat k=-1$ and $\\vec0\\cdot\\hat i=0$. The sum is 0."
+ },
+ {
+  "id": "maths-ch-10-q18",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** If $\\vec a\\cdot\\vec b=\\vec a\\cdot\\vec c$ and $\\vec a\\ne\\vec0$, then $\\vec b=\\vec c$.<br>**Reason (R):** $\\vec a\\cdot(\\vec b-\\vec c)=0$ is satisfied whenever $\\vec b-\\vec c$ is perpendicular to $\\vec a$.",
+  "topic": "Dot product",
+  "hint": "Try unit vectors along the axes.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true, and it shows why A is false. For example $\\hat i\\cdot\\hat j=\\hat i\\cdot\\hat k=0$, but $\\hat j\\ne\\hat k$."
+ },
+ {
+  "id": "maths-ch-10-q19",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** The area of the parallelogram with diagonals $4\\hat i$ and $6\\hat j$ is 12 sq. units.<br>**Reason (R):** The area of a parallelogram with adjacent sides $\\vec a$ and $\\vec b$ is $|\\vec a\\times\\vec b|$.",
+  "topic": "Area by cross product",
+  "hint": "Are 4î and 6ĵ sides or diagonals?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** A is true: $\\dfrac12|4\\hat i\\times6\\hat j|=\\dfrac12(24)=12$. R is true too, but it is the rule for <u>adjacent sides</u>. The half in A comes from the rule for diagonals, so R alone does not explain A."
+ },
+ {
+  "id": "maths-ch-10-q20",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find a vector of magnitude 15 in the direction of $2\\hat i-\\hat j+2\\hat k$.",
+  "topic": "Unit vector",
+  "hint": "Unit vector first, then multiply by 15.",
+  "scheme": [
+   {
+    "step": "Magnitude 3 and the unit vector $\\dfrac13(2\\hat i-\\hat j+2\\hat k)$",
+    "marks": 1
+   },
+   {
+    "step": "$10\\hat i-5\\hat j+10\\hat k$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 4 lines · 2 minutes.*\n\nLet $\\vec v=2\\hat i-\\hat j+2\\hat k$. Then $|\\vec v|=\\sqrt{4+1+4}=3$.\n\n<u>Unit vector</u> along $\\vec v$: <mark>$\\hat v=\\dfrac13(2\\hat i-\\hat j+2\\hat k)$</mark>\n\nRequired vector $=15\\,\\hat v=5(2\\hat i-\\hat j+2\\hat k)$\n\n$$\\boxed{10\\hat i-5\\hat j+10\\hat k}$$\n\n:::tip Your answer must contain\n- $|\\vec v|=3$\n- the unit vector before multiplying\n:::\n\n**Marks are lost for:** multiplying $\\vec v$ itself by 15: that vector has length 45."
+ },
+ {
+  "id": "maths-ch-10-q21",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the direction cosines of the vector from $A(1,-2,4)$ to $B(3,1,-2)$.",
+  "topic": "Direction cosines",
+  "hint": "End minus start, then divide by the length.",
+  "scheme": [
+   {
+    "step": "$\\overrightarrow{AB}=2\\hat i+3\\hat j-6\\hat k$, length 7",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac27,\\dfrac37,-\\dfrac67$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\overrightarrow{AB}=(3-1)\\hat i+(1+2)\\hat j+(-2-4)\\hat k=2\\hat i+3\\hat j-6\\hat k$\n\n$|\\overrightarrow{AB}|=\\sqrt{4+9+36}=7$\n\n<mark>Direction cosines = components ÷ magnitude</mark>:\n\n$$\\boxed{\\frac27,\\ \\frac37,\\ -\\frac67}$$\n\n*Check:* $\\dfrac{4+9+36}{49}=1$.\n\n:::tip Your answer must contain\n- $\\overrightarrow{AB}$ as <u>end minus start</u>\n- the magnitude 7\n- three cosines with their signs\n:::\n\n**Marks are lost for:** dropping the minus sign, or taking $\\overrightarrow{BA}$, which reverses all three."
+ },
+ {
+  "id": "maths-ch-10-q22",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $|\\vec a|=4$, $|\\vec b|=3$ and the angle between them is $60°$, find $|\\vec a-\\vec b|$.",
+  "topic": "Square of a difference",
+  "hint": "Square the length and open the bracket.",
+  "scheme": [
+   {
+    "step": "$|\\vec a-\\vec b|^2=16-2(6)+9$",
+    "marks": 1
+   },
+   {
+    "step": "$\\sqrt{13}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n$\\vec a\\cdot\\vec b=4\\times3\\times\\cos60°=6$\n\n<mark>$|\\vec a-\\vec b|^2=|\\vec a|^2-2\\,\\vec a\\cdot\\vec b+|\\vec b|^2$</mark>\n\n$$=16-12+9=13$$\n\n$$\\boxed{|\\vec a-\\vec b|=\\sqrt{13}}$$\n\n:::tip Your answer must contain\n- the <u>middle term</u> $-2\\,\\vec a\\cdot\\vec b$\n- only the positive root: a length is never negative\n:::\n\n**Marks are lost for:** writing $|\\vec a-\\vec b|=4-3=1$. That is true only when both point the same way."
+ },
+ {
+  "id": "maths-ch-10-q23",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $\\vec u$ is a unit vector and $(\\vec x-\\vec u)\\cdot(\\vec x+\\vec u)=24$, find $|\\vec x|$.",
+  "topic": "Square of a sum",
+  "hint": "Sum times difference: the middle terms cancel.",
+  "scheme": [
+   {
+    "step": "$|\\vec x|^2-|\\vec u|^2=24$",
+    "marks": 1
+   },
+   {
+    "step": "$|\\vec x|=5$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 4 lines · 2 minutes.*\n\nOpen the bracket. Since $\\vec x\\cdot\\vec u=\\vec u\\cdot\\vec x$, the <u>middle terms cancel</u>:\n\n<mark>$|\\vec x|^2-|\\vec u|^2=24$</mark>\n\n$\\vec u$ is a unit vector, so $|\\vec u|^2=1$ and $|\\vec x|^2=25$.\n\n$$\\boxed{|\\vec x|=5}$$\n\n:::tip Your answer must contain\n- $\\vec x\\cdot\\vec x=|\\vec x|^2$\n- $|\\vec u|=1$ used\n:::\n\n**Marks are lost for:** writing $|\\vec x|=\\pm5$: a magnitude is not negative."
+ },
+ {
+  "id": "maths-ch-10-q24",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find a unit vector perpendicular to both $\\vec a=\\hat i+2\\hat j+2\\hat k$ and $\\vec b=2\\hat i+\\hat j-2\\hat k$.",
+  "topic": "Unit vector perpendicular to two vectors",
+  "hint": "Cross product, then divide by its length.",
+  "scheme": [
+   {
+    "step": "$\\vec a\\times\\vec b=-6\\hat i+6\\hat j-3\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "$\\pm\\dfrac13(-2\\hat i+2\\hat j-\\hat k)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\n$$\\begin{aligned}\\vec a\\times\\vec b&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&2\\\\2&1&-2\\end{vmatrix}\\\\&=\\hat i(-4-2)-\\hat j(-2-4)\\\\&\\quad+\\hat k(1-4)\\\\&=-6\\hat i+6\\hat j-3\\hat k\\end{aligned}$$\n\nIts length is $\\sqrt{36+36+9}=9$.\n\n<mark>Unit vector $=\\pm\\dfrac{\\vec a\\times\\vec b}{|\\vec a\\times\\vec b|}$</mark>\n\n$$\\boxed{\\pm\\frac13(-2\\hat i+2\\hat j-\\hat k)}$$\n\n:::tip Your answer must contain\n- the <u>determinant</u>\n- the length 9\n- $\\pm$, or a line saying that the opposite vector also works\n:::\n\n**Marks are lost for:** the sign of the $\\hat j$ term."
+ },
+ {
+  "id": "maths-ch-10-q25",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Show that the vectors $\\hat i+2\\hat j+2\\hat k$, $2\\hat i+\\hat j-2\\hat k$ and $2\\hat i-2\\hat j+\\hat k$ are mutually perpendicular and have equal lengths.",
+  "topic": "Dot product",
+  "hint": "Three vectors make three pairs.",
+  "scheme": [
+   {
+    "step": "All three dot products are 0",
+    "marks": 1
+   },
+   {
+    "step": "Each length is 3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nCall them $\\vec p,\\vec q,\\vec r$.\n\n$\\vec p\\cdot\\vec q=2+2-4=0$\n\n$\\vec q\\cdot\\vec r=4-2-2=0$\n\n$\\vec r\\cdot\\vec p=2-4+2=0$\n\n<mark>All three dot products are zero</mark>, so the vectors are <u>mutually perpendicular</u>.\n\n$|\\vec p|=|\\vec q|=|\\vec r|=\\sqrt{1+4+4}=\\boxed{3}$\n\n:::tip Your answer must contain\n- all three pairs, not two\n- the three lengths\n:::\n\n**Marks are lost for:** checking only two pairs: the third does not follow."
+ },
+ {
+  "id": "maths-ch-10-q26",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The diagonals of a parallelogram are $\\vec d_1=3\\hat i+\\hat j-2\\hat k$ and $\\vec d_2=\\hat i-3\\hat j+4\\hat k$. Find its area, and decide whether it is a rhombus.",
+  "topic": "Area by cross product",
+  "hint": "Half the cross product of the diagonals. A rhombus has perpendicular diagonals.",
+  "scheme": [
+   {
+    "step": "$\\vec d_1\\times\\vec d_2=-2\\hat i-14\\hat j-10\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "Area $=\\dfrac12\\sqrt{300}=5\\sqrt3$",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec d_1\\cdot\\vec d_2=-8\\ne0$: not a rhombus",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$$\\begin{aligned}\\vec d_1\\times\\vec d_2&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\3&1&-2\\\\1&-3&4\\end{vmatrix}\\\\&=\\hat i(4-6)-\\hat j(12+2)\\\\&\\quad+\\hat k(-9-1)\\\\&=-2\\hat i-14\\hat j-10\\hat k\\end{aligned}$$\n\n<mark>Area $=\\dfrac12|\\vec d_1\\times\\vec d_2|$</mark> $=\\dfrac12\\sqrt{4+196+100}=\\dfrac12\\sqrt{300}$\n\n$$\\boxed{5\\sqrt3\\text{ sq. units}}$$\n\nA <u>rhombus</u> has perpendicular diagonals. Here $\\vec d_1\\cdot\\vec d_2=3-3-8=-8\\ne0$, so it is not a rhombus.\n\n:::tip Your answer must contain\n- the determinant opened in one line\n- the half, because these are diagonals\n- the dot product test for the rhombus\n:::\n\n**Marks are lost for:** leaving out the half and giving $10\\sqrt3$."
+ },
+ {
+  "id": "maths-ch-10-q27",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Show that $A(2,0,1)$, $B(5,-3,7)$ and $C(4,-2,5)$ are collinear, and find the ratio in which $C$ divides $AB$.",
+  "topic": "Collinear points",
+  "hint": "Compare AC with CB.",
+  "scheme": [
+   {
+    "step": "$\\overrightarrow{AC}$ and $\\overrightarrow{CB}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\overrightarrow{AC}=2\\overrightarrow{CB}$ with $C$ common",
+    "marks": 1
+   },
+   {
+    "step": "Ratio $2:1$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 7 lines · 4 minutes.*\n\n$\\overrightarrow{AC}=2\\hat i-2\\hat j+4\\hat k$\n\n$\\overrightarrow{CB}=\\hat i-\\hat j+2\\hat k$\n\nSo <mark>$\\overrightarrow{AC}=2\\,\\overrightarrow{CB}$</mark>: the vectors are parallel. <u>$C$ is common to both</u>, so $A,B,C$ lie on one line.\n\n$AC:CB=2:1$\n\n$$\\boxed{2:1\\text{ internally}}$$\n\n*Check:* $\\dfrac{2(5,-3,7)+(2,0,1)}{3}=(4,-2,5)$.\n\n:::tip Your answer must contain\n- two joining vectors\n- the multiple\n- the common point\n- the ratio in the right order\n:::\n\n**Marks are lost for:** stopping at \"parallel\": without the common point the lines could be different."
+ },
+ {
+  "id": "maths-ch-10-q28",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "If $\\vec a+\\vec b+\\vec c=\\vec0$, $|\\vec a|=2$, $|\\vec b|=3$ and $|\\vec c|=4$, find $\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a$.",
+  "topic": "Three vectors that add up to zero",
+  "hint": "Square the whole sum.",
+  "scheme": [
+   {
+    "step": "$|\\vec a+\\vec b+\\vec c|^2=0$ written",
+    "marks": 1
+   },
+   {
+    "step": "Opened with twice the three dot products",
+    "marks": 1
+   },
+   {
+    "step": "$-\\dfrac{29}{2}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 7 lines · 4 minutes.*\n\n$\\vec a+\\vec b+\\vec c=\\vec0$, so <u>$|\\vec a+\\vec b+\\vec c|^2=0$</u>.\n\nOpen it:\n\n$$\\begin{aligned}|\\vec a|^2+|\\vec b|^2+|\\vec c|^2\\\\ +2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)&=0\\end{aligned}$$\n\n<mark>$4+9+16+2S=0$</mark>, where $S$ is the sum we want.\n\n$$\\boxed{S=-\\frac{29}{2}}$$\n\n:::tip Your answer must contain\n- the dot product of the sum with itself\n- the factor 2\n- the three squares\n:::\n\n**Marks are lost for:** forgetting the 2 and answering $-29$."
+ },
+ {
+  "id": "maths-ch-10-q29",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Write $\\vec\\beta=3\\hat i+5\\hat j-2\\hat k$ as the sum of a vector parallel to $\\vec\\alpha=\\hat i+\\hat j-\\hat k$ and a vector perpendicular to $\\vec\\alpha$.",
+  "topic": "Along and across",
+  "hint": "Let the parallel part be λα; the rest has zero dot product with α.",
+  "scheme": [
+   {
+    "step": "$\\vec\\beta_1=\\lambda\\vec\\alpha$ and $(\\vec\\beta-\\lambda\\vec\\alpha)\\cdot\\vec\\alpha=0$",
+    "marks": 1
+   },
+   {
+    "step": "$\\lambda=\\dfrac{10}{3}$",
+    "marks": 1
+   },
+   {
+    "step": "Both parts",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet $\\vec\\beta_1=\\lambda\\vec\\alpha$ and $\\vec\\beta_2=\\vec\\beta-\\lambda\\vec\\alpha$.\n\n$\\vec\\beta_2$ must be <u>perpendicular to $\\vec\\alpha$</u>: <mark>$(\\vec\\beta-\\lambda\\vec\\alpha)\\cdot\\vec\\alpha=0$</mark>\n\n$$\\lambda=\\frac{\\vec\\beta\\cdot\\vec\\alpha}{|\\vec\\alpha|^2}=\\frac{3+5+2}{3}=\\frac{10}{3}$$\n\n$$\\boxed{\\vec\\beta_1=\\frac{10}{3}(\\hat i+\\hat j-\\hat k)}$$\n\n$$\\boxed{\\vec\\beta_2=\\frac13(-\\hat i+5\\hat j+4\\hat k)}$$\n\n*Check:* $\\vec\\beta_2\\cdot\\vec\\alpha=\\dfrac13(-1+5-4)=0$.\n\n:::tip Your answer must contain\n- the condition on $\\vec\\beta_2$\n- $\\lambda$ with $|\\vec\\alpha|^2$ below, not $|\\vec\\alpha|$\n- both parts, and the check\n:::\n\n**Marks are lost for:** dividing by $|\\vec\\alpha|=\\sqrt3$: that gives the length of the shadow, not the multiplier."
+ },
+ {
+  "id": "maths-ch-10-q30",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the area of the triangle with vertices $A(1,2,1)$, $B(3,3,0)$ and $C(2,5,2)$.",
+  "topic": "Area by cross product",
+  "hint": "Two sides from the same corner.",
+  "scheme": [
+   {
+    "step": "$\\overrightarrow{AB}$ and $\\overrightarrow{AC}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\overrightarrow{AB}\\times\\overrightarrow{AC}=4\\hat i-3\\hat j+5\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{5\\sqrt2}{2}$ sq. units",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines · 4 minutes.*\n\n$\\overrightarrow{AB}=2\\hat i+\\hat j-\\hat k$ and $\\overrightarrow{AC}=\\hat i+3\\hat j+\\hat k$\n\n$$\\begin{aligned}\\overrightarrow{AB}\\times\\overrightarrow{AC}&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&-1\\\\1&3&1\\end{vmatrix}\\\\&=4\\hat i-3\\hat j+5\\hat k\\end{aligned}$$\n\n<mark>Area $=\\dfrac12|\\overrightarrow{AB}\\times\\overrightarrow{AC}|$</mark> $=\\dfrac12\\sqrt{16+9+25}$\n\n$$\\boxed{\\frac{5\\sqrt2}{2}\\text{ sq. units}}$$\n\n:::tip Your answer must contain\n- two sides from <u>one corner</u>\n- the determinant\n- the half and the unit\n:::\n\n**Marks are lost for:** crossing the position vectors of the corners instead of the sides."
+ },
+ {
+  "id": "maths-ch-10-q31",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "$\\vec a,\\vec b,\\vec c$ are mutually perpendicular vectors of equal magnitude. Show that $\\vec a+\\vec b+\\vec c$ makes equal angles with all three, and find the angle.",
+  "topic": "Angle between vectors",
+  "hint": "Take the dot product of the sum with each vector.",
+  "scheme": [
+   {
+    "step": "$|\\vec s|=\\sqrt3\\,p$",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec s\\cdot\\vec a=p^2$ and $\\cos\\alpha=\\dfrac{1}{\\sqrt3}$",
+    "marks": 1
+   },
+   {
+    "step": "Same for $\\vec b$, $\\vec c$; $\\cos^{-1}\\dfrac{1}{\\sqrt3}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\nLet each magnitude be $p$ and $\\vec s=\\vec a+\\vec b+\\vec c$.\n\nAll mixed dot products are zero, so $|\\vec s|^2=3p^2$ and <u>$|\\vec s|=\\sqrt3\\,p$</u>.\n\n$\\vec s\\cdot\\vec a=\\vec a\\cdot\\vec a+0+0=p^2$. If $\\alpha$ is the angle with $\\vec a$:\n\n<mark>$\\cos\\alpha=\\dfrac{p^2}{\\sqrt3\\,p\\cdot p}=\\dfrac{1}{\\sqrt3}$</mark>\n\nThe same steps with $\\vec b$ and with $\\vec c$ give the same value. So the three angles are equal:\n\n$$\\boxed{\\cos^{-1}\\frac{1}{\\sqrt3}\\approx54.7°}$$\n\n:::tip Your answer must contain\n- mixed products are zero because the vectors are perpendicular\n- $|\\vec s|$ worked out\n- one angle, and a line for the other two\n:::\n\n**Marks are lost for:** assuming the vectors are $\\hat i,\\hat j,\\hat k$: they need not lie along the axes or have length 1."
+ },
+ {
+  "id": "maths-ch-10-q32",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "(a) $\\vec a$, $\\vec b$, $\\vec c$ have magnitudes 3, 4 and 12, and each is perpendicular to the sum of the other two. Find $|\\vec a+\\vec b+\\vec c|$. (b) For any two vectors, prove that $|\\vec a\\times\\vec b|^2=|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2$. Use it to find $\\vec a\\cdot\\vec b$ when $|\\vec a|=2$, $|\\vec b|=5$ and $|\\vec a\\times\\vec b|=8$.",
+  "topic": "Dot and cross products",
+  "hint": "(a) Add the three conditions. (b) sin² = 1 − cos².",
+  "scheme": [
+   {
+    "step": "The three conditions added: sum of the dot products is 0",
+    "marks": 1
+   },
+   {
+    "step": "$|\\vec a+\\vec b+\\vec c|=13$",
+    "marks": 1
+   },
+   {
+    "step": "Identity from $\\sin^2\\theta=1-\\cos^2\\theta$",
+    "marks": 2
+   },
+   {
+    "step": "$\\vec a\\cdot\\vec b=\\pm6$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**(a)** The conditions are\n\n$\\vec a\\cdot(\\vec b+\\vec c)=0$, $\\ \\vec b\\cdot(\\vec c+\\vec a)=0$, $\\ \\vec c\\cdot(\\vec a+\\vec b)=0$\n\n<u>Add them</u>: $2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=0$.\n\nSo $|\\vec a+\\vec b+\\vec c|^2=9+16+144+0=169$\n\n$$\\boxed{|\\vec a+\\vec b+\\vec c|=13}$$\n\n**(b)** Let $\\theta$ be the angle between them.\n\n$$\\begin{aligned}|\\vec a\\times\\vec b|^2&=|\\vec a|^2|\\vec b|^2\\sin^2\\theta\\\\&=|\\vec a|^2|\\vec b|^2(1-\\cos^2\\theta)\\\\&=|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2\\end{aligned}$$\n\nIf either vector is $\\vec0$, both sides are 0. Now put in the numbers:\n\n<mark>$64=4\\times25-(\\vec a\\cdot\\vec b)^2$</mark>, so $(\\vec a\\cdot\\vec b)^2=36$\n\n$$\\boxed{\\vec a\\cdot\\vec b=\\pm6}$$\n\n:::tip Your answer must contain\n- the three conditions added\n- $\\sin^2\\theta=1-\\cos^2\\theta$\n- both signs: the angle may be acute or obtuse\n:::\n\n**Marks are lost for:** writing only $+6$: nothing in the question says the angle is acute."
+ },
+ {
+  "id": "maths-ch-10-q33",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "$OABC$ is a parallelogram with $\\overrightarrow{OA}=\\vec a=2\\hat i+\\hat j+2\\hat k$ and $\\overrightarrow{OC}=\\vec b=3\\hat i+4\\hat k$. (a) Find both diagonals as vectors, and their lengths. (b) Find the area from the sides. (c) Find the area again from the diagonals, and compare.",
+  "topic": "Area by cross product",
+  "hint": "The diagonals are a + b and a − b (or b − a).",
+  "scheme": [
+   {
+    "step": "$\\vec a+\\vec b=5\\hat i+\\hat j+6\\hat k$, $\\vec a-\\vec b=-\\hat i+\\hat j-2\\hat k$",
+    "marks": 1
+   },
+   {
+    "step": "Lengths $\\sqrt{62}$ and $\\sqrt6$",
+    "marks": 1
+   },
+   {
+    "step": "$\\vec a\\times\\vec b=4\\hat i-2\\hat j-3\\hat k$; area $\\sqrt{29}$",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\vec d_1\\times\\vec d_2=-8\\hat i+4\\hat j+6\\hat k$; half its length is $\\sqrt{29}$",
+    "marks": 1.5
+   }
+  ],
+  "model_answer": "*How much to write: about 15 lines · 10 minutes.*\n\n**(a)** <u>Diagonals</u>: the sum and the difference of the sides.\n\n$\\vec d_1=\\vec a+\\vec b=5\\hat i+\\hat j+6\\hat k$, length $\\sqrt{25+1+36}=\\sqrt{62}$\n\n$\\vec d_2=\\vec a-\\vec b=-\\hat i+\\hat j-2\\hat k$, length $\\sqrt{1+1+4}=\\sqrt6$\n\n**(b)**\n\n$$\\begin{aligned}\\vec a\\times\\vec b&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&2\\\\3&0&4\\end{vmatrix}\\\\&=4\\hat i-2\\hat j-3\\hat k\\end{aligned}$$\n\n$$\\boxed{\\text{Area}=\\sqrt{16+4+9}=\\sqrt{29}\\text{ sq. units}}$$\n\n**(c)**\n\n$$\\begin{aligned}\\vec d_1\\times\\vec d_2&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\5&1&6\\\\-1&1&-2\\end{vmatrix}\\\\&=-8\\hat i+4\\hat j+6\\hat k\\end{aligned}$$\n\n<mark>$\\dfrac12|\\vec d_1\\times\\vec d_2|$</mark> $=\\dfrac12\\sqrt{64+16+36}=\\dfrac12\\sqrt{116}=\\sqrt{29}$\n\nThe two areas agree. In fact $\\vec d_1\\times\\vec d_2=-2\\,(\\vec a\\times\\vec b)$: that 2 is why the rule for diagonals has a half.\n\n:::tip Your answer must contain\n- both diagonals as vectors\n- two determinants\n- the half in part (c)\n- the comparison in a sentence\n:::\n\n**Marks are lost for:** mixing the rules: sides need no half, diagonals do."
+ },
+ {
+  "id": "maths-ch-10-q34",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The points $A$, $B$, $C$ have position vectors $\\hat i+2\\hat j+3\\hat k$, $4\\hat i+2\\hat j-\\hat k$ and $\\hat i+4\\hat j+3\\hat k$. (a) Find $\\angle BAC$. (b) Find the area of triangle $ABC$. (c) Find the position vector of the point $D$ on $BC$ with $BD:DC=1:2$, and the length of $AD$.",
+  "topic": "Vectors in a triangle",
+  "hint": "Both vectors in (a) must leave A.",
+  "scheme": [
+   {
+    "step": "$\\overrightarrow{AB}=3\\hat i-4\\hat k$, $\\overrightarrow{AC}=2\\hat j$; dot product 0, so $90°$",
+    "marks": 1.5
+   },
+   {
+    "step": "Area $=\\dfrac12\\times5\\times2=5$ sq. units",
+    "marks": 1
+   },
+   {
+    "step": "$D=\\dfrac13(9\\hat i+8\\hat j+\\hat k)$",
+    "marks": 1.5
+   },
+   {
+    "step": "$AD=\\dfrac{2\\sqrt{26}}{3}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**(a)** <u>Both vectors leave $A$</u>:\n\n$\\overrightarrow{AB}=3\\hat i-4\\hat k$ and $\\overrightarrow{AC}=2\\hat j$\n\n$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0+0+0=0$\n\n$$\\boxed{\\angle BAC=90°}$$\n\n**(b)** $|\\overrightarrow{AB}|=5$ and $|\\overrightarrow{AC}|=2$, at a right angle:\n\n$$\\boxed{\\text{Area}=\\frac12\\times5\\times2=5\\text{ sq. units}}$$\n\n(The cross product $8\\hat i+6\\hat k$ has length 10, and half of it is 5.)\n\n**(c)** <mark>$\\overrightarrow{OD}=\\dfrac{1\\cdot\\vec c+2\\cdot\\vec b}{3}$</mark>: $D$ is nearer $B$, so $\\vec b$ gets the bigger weight.\n\n$$\\boxed{\\overrightarrow{OD}=\\frac13(9\\hat i+8\\hat j+\\hat k)}$$\n\n$$\\overrightarrow{AD}=\\frac13(6\\hat i+2\\hat j-8\\hat k)$$\n\n$AD=\\dfrac13\\sqrt{36+4+64}=\\dfrac{\\sqrt{104}}{3}$\n\n$$\\boxed{AD=\\frac{2\\sqrt{26}}{3}\\approx3.4}$$\n\n:::tip Your answer must contain\n- the two vectors from $A$\n- the dot product test\n- the weights in the section formula the right way round\n- $\\overrightarrow{AD}$ as end minus start\n:::\n\n**Marks are lost for:** giving $\\vec c$ the weight 2 because the ratio \"ends in 2\". Ask which end $D$ is nearer to."
+ },
+ {
+  "id": "maths-ch-10-q35",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A leg in traction.** One cord runs over pulleys and pulls on a patient's foot in two directions. Each part of the cord pulls with a force of 40 N, because both hold up the same weight. The angle between the two pulls is $\\theta$. Take the two pulls as vectors $\\vec P$ and $\\vec Q$.",
+  "topic": "Square of a sum",
+  "hint": "Square the length of the resultant.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find $\\vec P\\cdot\\vec Q$ when $\\theta=60°$.",
+    "marks": 1,
+    "model_answer": "$40\\times40\\times\\cos60°=800$ N².",
+    "scheme": [
+     {
+      "step": "$800$ N²",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Along which line does $\\vec P+\\vec Q$ act? Give a reason.",
+    "marks": 1,
+    "model_answer": "Along the line that halves the angle between them: the parallelogram on two equal sides is a rhombus, and its diagonal bisects the angle.",
+    "scheme": [
+     {
+      "step": "The bisector of the angle, with the rhombus as reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find $|\\vec P+\\vec Q|$ when $\\theta=60°$.<br>**OR** The leg needs a pull of 40 N in all. What must $\\theta$ be?",
+    "marks": 2,
+    "model_answer": "$|\\vec P+\\vec Q|^2=1600+1600+2(800)=4800$, so the pull is $40\\sqrt3\\approx69.3$ N.<br>**OR:** $1600=3200+3200\\cos\\theta$, so $\\cos\\theta=-\\dfrac12$ and $\\theta=120°$.",
+    "scheme": [
+     {
+      "step": "Square opened with the numbers",
+      "marks": 1
+     },
+     {
+      "step": "$40\\sqrt3$ N (OR: $120°$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** $\\vec P\\cdot\\vec Q=40\\times40\\times\\cos60°=\\boxed{800\\text{ N}^2}$\n\n**(ii)** The two pulls are equal, so the parallelogram on them is a <u>rhombus</u>. Its diagonal bisects the angle. The resultant acts along the bisector of the angle between the cords.\n\n**(iii)** <mark>$|\\vec P+\\vec Q|^2=|\\vec P|^2+|\\vec Q|^2+2\\,\\vec P\\cdot\\vec Q$</mark>\n\n$$=1600+1600+1600=4800$$\n\n$$\\boxed{|\\vec P+\\vec Q|=40\\sqrt3\\approx69.3\\text{ N}}$$\n\n**OR:** $40^2=40^2+40^2+2(40)(40)\\cos\\theta$\n\n$$\\cos\\theta=-\\frac12,\\qquad\\boxed{\\theta=120°}$$\n\n:::tip Your answer must contain\n- the dot product with $\\cos60°$\n- the rhombus as the reason\n- the square opened before taking the root\n:::\n\n**Marks are lost for:** adding $40+40=80$ N. The pulls would have to point the same way for that."
+ },
+ {
+  "id": "maths-ch-10-q36",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A solar panel on a roof.** A panel is a parallelogram with one corner at the origin and edges $\\vec u=2\\hat i$ and $\\vec v=\\hat j+\\hat k$ (in metres; $\\hat i$ east, $\\hat j$ north, $\\hat k$ up). Sunlight arrives along the direction $\\vec s=\\hat j-\\hat k$.",
+  "topic": "Cross product as area and normal",
+  "hint": "The cross product gives both the area and the direction the panel faces.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Show that the two edges are perpendicular.",
+    "marks": 1,
+    "model_answer": "$\\vec u\\cdot\\vec v=0+0+0=0$, so the edges are perpendicular.",
+    "scheme": [
+     {
+      "step": "$\\vec u\\cdot\\vec v=0$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find $\\vec u\\times\\vec v$.",
+    "marks": 1,
+    "model_answer": "$-2\\hat j+2\\hat k$",
+    "scheme": [
+     {
+      "step": "$-2\\hat j+2\\hat k$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the area of the panel, and show that the sunlight strikes it at a right angle to its surface.<br>**OR** Find the unit vector the upper face points along, and the angle it makes with the upward direction $\\hat k$.",
+    "marks": 2,
+    "model_answer": "Area $=\\sqrt{4+4}=2\\sqrt2$ m². $\\vec s\\cdot\\vec u=0$ and $\\vec s\\cdot\\vec v=1-1=0$, so $\\vec s$ is perpendicular to the panel.<br>**OR:** $\\dfrac{1}{\\sqrt2}(-\\hat j+\\hat k)$; its dot product with $\\hat k$ is $\\dfrac{1}{\\sqrt2}$, so the angle is $45°$.",
+    "scheme": [
+     {
+      "step": "Area $2\\sqrt2$ m² (OR: the unit vector)",
+      "marks": 1
+     },
+     {
+      "step": "$\\vec s$ perpendicular to both edges (OR: $45°$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines · 7 minutes.*\n\n**(i)** $\\vec u\\cdot\\vec v=(2)(0)+(0)(1)+(0)(1)=0$, so the edges are <u>perpendicular</u>.\n\n**(ii)**\n\n$$\\begin{aligned}\\vec u\\times\\vec v&=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&0&0\\\\0&1&1\\end{vmatrix}\\\\&=\\boxed{-2\\hat j+2\\hat k}\\end{aligned}$$\n\n**(iii)** <mark>Area $=|\\vec u\\times\\vec v|=\\sqrt{4+4}=2\\sqrt2$ m²</mark>\n\n$\\vec s\\cdot\\vec u=0$ and $\\vec s\\cdot\\vec v=1-1=0$. Light perpendicular to both edges is perpendicular to the panel. (Also $\\vec s=-\\dfrac12(\\vec u\\times\\vec v)$.)\n\n**OR:** the unit normal pointing up is $\\boxed{\\dfrac{1}{\\sqrt2}(-\\hat j+\\hat k)}$. Its dot product with $\\hat k$ is $\\dfrac{1}{\\sqrt2}$, so the angle is $45°$.\n\n:::tip Your answer must contain\n- $\\vec u\\cdot\\vec v=0$ shown\n- the determinant with its minus sign on $\\hat j$\n- the area with m²\n:::\n\n**Marks are lost for:** testing the light against one edge only: a line at a right angle to a surface must meet both edges at a right angle."
  }
 ]

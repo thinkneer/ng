@@ -1,10 +1,10 @@
 [
   {
-    "id": "ch10-parallelogram",
+    "id": "two-diagonals",
     "kind": "figure",
-    "title": "Why |a × b| is an area",
-    "svg": "ref: notes#ch10-parallelogram",
-    "back": "Base $\\lvert\\vec a\\rvert$, height $\\lvert\\vec b\\rvert\\sin\\theta$: area of the parallelogram $=\\lvert\\vec a\\rvert\\lvert\\vec b\\rvert\\sin\\theta=\\lvert\\vec a\\times\\vec b\\rvert$. A triangle on the same sides is half of it.",
+    "title": "The two diagonals",
+    "svg": "ref: notes#ch10-diagonals",
+    "back": "From the common corner: $\\vec a+\\vec b$. From the tip of $\\vec b$ to the tip of $\\vec a$: $\\vec a-\\vec b$.",
     "stars": 3,
     "tags": [
       "diagram"
@@ -12,13 +12,10 @@
   },
   {
     "id": "magnitude",
-    "kind": "formula",
-    "title": "Magnitude of a vector",
-    "tex": "|\\vec a|=\\sqrt{a_1^2+a_2^2+a_3^2}",
-    "legend": [
-      "a_i = component along axis i"
-    ],
-    "back": "Vector joining $P$ to $Q$: $\\vec{PQ}$ = position vector of $Q$ − position vector of $P$."
+    "kind": "figure",
+    "title": "Three steps to P, one straight way",
+    "back": "$|\\vec r|=\\sqrt{x^2+y^2+z^2}$: Pythagoras on the floor, then up the wall.",
+    "svg": "ref: notes#ch10-box"
   },
   {
     "id": "unit-vector",
@@ -30,14 +27,19 @@
   },
   {
     "id": "section-formula",
-    "kind": "formula",
-    "title": "Section formula (internal, m : n)",
-    "tex": "\\vec r=\\dfrac{m\\vec b+n\\vec a}{m+n}",
-    "legend": [
-      "a, b = position vectors of the end points A and B"
-    ],
-    "back": "$m$ multiplies the far end $\\vec b$. Mid-point: $\\dfrac{\\vec a+\\vec b}{2}$. External division: replace $n$ by $-n$.",
-    "stars": 2
+    "kind": "figure",
+    "title": "Section formula, m : n",
+    "back": "$\\vec r=\\dfrac{m\\vec b+n\\vec a}{m+n}$. The nearer end gets the bigger weight. External: change $n$ to $-n$.",
+    "stars": 2,
+    "svg": "ref: notes#ch10-section"
+  },
+  {
+    "id": "angle-between-vectors",
+    "kind": "figure",
+    "title": "The sign of a·b",
+    "back": "$\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$. Zero dot product means a right angle.",
+    "stars": 3,
+    "svg": "ref: notes#ch10-signs"
   },
   {
     "id": "dot-product",
@@ -48,22 +50,25 @@
     "stars": 3
   },
   {
-    "id": "angle-between-vectors",
-    "kind": "formula",
-    "title": "Angle between two vectors",
-    "tex": "\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}",
-    "back": "Perpendicular vectors: $\\vec a\\cdot\\vec b=0$. This is how you find an unknown $\\lambda$.",
-    "stars": 3
-  },
-  {
     "id": "projection",
-    "kind": "formula",
+    "kind": "figure",
     "title": "Projection of a on b",
-    "tex": "\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}",
-    "back": "Divide by the magnitude of the vector you are projecting **on**. It is a scalar.",
+    "back": "$\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|}$: divide by the length you project **onto**. Negative if the angle is obtuse.",
     "stars": 3,
     "tags": [
       "1-mark"
+    ],
+    "svg": "ref: notes#ch10-projection"
+  },
+  {
+    "id": "along-and-across",
+    "kind": "figure",
+    "title": "Along b and across b",
+    "svg": "ref: notes#ch10-split",
+    "back": "Along: $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|^2}\\vec b$. Across: $\\vec a$ minus that. Lengths $|\\vec a|\\cos\\theta$, $|\\vec a|\\sin\\theta$.",
+    "stars": 2,
+    "tags": [
+      "3-mark"
     ]
   },
   {
@@ -76,22 +81,44 @@
   },
   {
     "id": "cross-product",
-    "kind": "formula",
-    "title": "Cross product",
-    "tex": "\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\a_1&a_2&a_3\\\\b_1&b_2&b_3\\end{vmatrix}",
-    "back": "A vector perpendicular to both. $\\vec a\\times\\vec b=-\\vec b\\times\\vec a$; $\\hat i\\times\\hat j=\\hat k$; $\\vec a\\times\\vec a=\\vec0$.",
-    "stars": 3
+    "kind": "figure",
+    "title": "Which way does a × b point?",
+    "back": "Fingers curl from $\\vec a$ to $\\vec b$, thumb gives $\\vec a\\times\\vec b$. Swap them and it points the other way.",
+    "stars": 3,
+    "svg": "ref: notes#ch10-hand"
+  },
+  {
+    "id": "unit-cycle",
+    "kind": "figure",
+    "title": "Round the circle: i, j, k",
+    "svg": "ref: notes#ch10-cycle",
+    "back": "$\\hat i\\times\\hat j=\\hat k$ with the arrows. Against them the sign changes: $\\hat i\\times\\hat k=-\\hat j$.",
+    "stars": 3,
+    "tags": [
+      "1-mark"
+    ]
+  },
+  {
+    "id": "ch10-parallelogram",
+    "kind": "figure",
+    "title": "Why |a × b| is an area",
+    "svg": "ref: notes#ch10-parallelogram",
+    "back": "Base $\\lvert\\vec a\\rvert$, height $\\lvert\\vec b\\rvert\\sin\\theta$: area of the parallelogram $=\\lvert\\vec a\\rvert\\lvert\\vec b\\rvert\\sin\\theta=\\lvert\\vec a\\times\\vec b\\rvert$. A triangle on the same sides is half of it.",
+    "stars": 3,
+    "tags": [
+      "diagram"
+    ]
   },
   {
     "id": "area-parallelogram",
-    "kind": "formula",
-    "title": "Areas from the cross product",
-    "tex": "\\begin{gathered}\\text{parallelogram}=|\\vec a\\times\\vec b|\\\\ \\text{triangle}=\\dfrac12|\\vec a\\times\\vec b|\\end{gathered}",
-    "back": "With diagonals $\\vec d_1$, $\\vec d_2$ of a parallelogram: area $=\\dfrac12\\lvert\\vec d_1\\times\\vec d_2\\rvert$.",
+    "kind": "figure",
+    "title": "Area from the two diagonals",
+    "back": "The figure fills half its dashed box: area $=\\dfrac12|\\vec d_1\\times\\vec d_2|$. From sides there is no half.",
     "stars": 3,
     "tags": [
       "3-mark"
-    ]
+    ],
+    "svg": "ref: notes#ch10-half"
   },
   {
     "id": "unit-perpendicular",

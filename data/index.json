@@ -15123,33 +15123,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "about 5 marks in the 2026–27 sample paper (Unit IV: 14)",
-                      "summary": "Magnitude and direction · section formula · dot product, projection · cross product, areas",
-                      "questions": 24,
+                      "summary": "Arrows and their names · triangle and parallelogram laws · components, direction cosines · section formula · dot product, projection, splitting a vector · cross product, areas",
+                      "questions": 48,
                       "question_types": {
-                        "mcq": 10,
-                        "ar": 2,
-                        "vsa2": 7,
-                        "sa3": 3,
-                        "la5": 1,
-                        "case": 1
+                        "mcq": 15,
+                        "ar": 4,
+                        "vsa2": 13,
+                        "sa3": 9,
+                        "la5": 4,
+                        "case": 3
                       },
                       "diagrams": [],
                       "blocks": {
-                        "video": 4,
-                        "numerical": 4,
+                        "numerical": 11,
+                        "figure": 5,
+                        "fill": 7,
+                        "video": 6,
+                        "draw": 4,
                         "mnemonic": 2,
-                        "derive": 1,
-                        "draw": 2,
-                        "compare": 1,
-                        "steps": 1
+                        "explain": 2,
+                        "derive": 2,
+                        "steps": 1,
+                        "graph": 1,
+                        "compare": 1
                       },
-                      "words": 2557,
-                      "read_minutes": 7,
+                      "words": 4696,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 5,
                       "book": {
                         "file": "lemh204",
@@ -15162,24 +15171,84 @@
                         "maths": true,
                         "sections": [
                           {
-                            "at": "10.2 Some Basic Concepts",
-                            "notes": "Vectors, magnitude and direction"
+                            "at": "10.1 Introduction",
+                            "notes": "A size and a direction"
+                          },
+                          {
+                            "at": "10.3 Types of Vectors",
+                            "notes": "The names of arrows"
+                          },
+                          {
+                            "at": "10.4 Addition of Vectors",
+                            "notes": "One arrow after another"
+                          },
+                          {
+                            "at": "Now, consider a boat in",
+                            "notes": "Two diagonals: the sum and the difference"
+                          },
+                          {
+                            "at": "10.5 Multiplication of a Vector",
+                            "notes": "Stretch, shrink, turn back"
+                          },
+                          {
+                            "at": "10.5.1 Components of a vector",
+                            "notes": "Three steps to any point"
+                          },
+                          {
+                            "at": "Example 6 Find unit vector",
+                            "notes": "Divide by your own size"
+                          },
+                          {
+                            "at": "Example 9 Write the direction",
+                            "notes": "The angles with the axes"
+                          },
+                          {
+                            "at": "10.5.2 Vector joining two points",
+                            "notes": "End minus start"
                           },
                           {
                             "at": "10.5.3 Section formula",
-                            "notes": "Section formula"
+                            "notes": "Dividing a line"
                           },
                           {
-                            "at": "10.6.1 Scalar (or dot) product",
-                            "notes": "The dot product"
+                            "at": "10.6 Product of Two Vectors",
+                            "notes": "How much goes along: the dot product"
+                          },
+                          {
+                            "at": "10.6.2 Projection of a vector",
+                            "notes": "The shadow"
+                          },
+                          {
+                            "at": "Example 14 Find angle",
+                            "notes": "Multiply matching parts"
+                          },
+                          {
+                            "at": "Example 17 Find",
+                            "notes": "Square it"
+                          },
+                          {
+                            "at": "Example 21 Show that the",
+                            "notes": "Three points on one line"
                           },
                           {
                             "at": "10.6.3 Vector (or cross) product",
-                            "notes": "The cross product"
+                            "notes": "How much goes across: the cross product"
+                          },
+                          {
+                            "at": "8. If represent the adjacent",
+                            "notes": "The length is an area"
+                          },
+                          {
+                            "at": "Example 22 Find",
+                            "notes": "Work it out with a determinant"
+                          },
+                          {
+                            "at": "Example 30 If with reference",
+                            "notes": "Split a vector: along and across"
                           }
                         ]
                       },
-                      "cards": 12,
+                      "cards": 15,
                       "mnemonics": 8
                     },
                     {

@@ -287,6 +287,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- 29 Dec, Class 12 Maths ch-10: one pair of vectors with friendly lengths (3 and 5) carried through every section lets each new idea be checked against the last (14² + 29 = 15²).
+- Two products feel like one idea when they answer one question: how much along, how much across. Say it in the opening line and again at the split figure.
+- On a phone, a comma or full stop straight after inline maths drops to the next line. Put the formula on a display line, or the stop inside the `$…$`; never write a step mark after a `$$\boxed{…}$$`.
+- Pins: look at every figure once with its pins at 390 px; short arrows need the pin at the tail, never at the middle where the label sits.
 
 - **29 Dec, Class 12 Maths ch-09:** start a chapter of methods with a picture that needs none: the slope field shows what an equation *says* before anyone solves it, and later tells the three types apart (columns match, rows match, rays match).
   - One small puzzle left open on the first page and solved ten sections later holds a long chapter together.

@@ -4,10 +4,12 @@
 
 - Position vector of $P(x,y,z)$: $\overrightarrow{OP}=x\hat i+y\hat j+z\hat k$, $|\overrightarrow{OP}|=\sqrt{x^2+y^2+z^2}$. $\overrightarrow{AB}=\vec b-\vec a$.
 - Unit vector: $\hat a=\dfrac{\vec a}{|\vec a|}$. Vector of magnitude $k$ along $\vec a$: $k\hat a$.
+- Triangle law: $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. Diagonals of the parallelogram on $\vec a$, $\vec b$: $\vec a+\vec b$, $\vec a-\vec b$.
+- Triangle inequality: $|\vec a+\vec b|\le|\vec a|+|\vec b|$. Also $|\vec a\cdot\vec b|\le|\vec a||\vec b|$.
 - Direction ratios $a,b,c$; direction cosines $\dfrac{a}{|\vec r|},\dfrac{b}{|\vec r|},\dfrac{c}{|\vec r|}$ with $l^2+m^2+n^2=1$.
 - Parallel (collinear): $\vec b=\lambda\vec a$. Points $A$, $B$, $C$ collinear: $\overrightarrow{AB}=\lambda\overrightarrow{BC}$.
 
-:::formula Section formula ($P$ divides $AB$ in $m:n$)
+:::formula Section formula (point dividing AB in m : n)
 Internal: $\dfrac{m\vec b+n\vec a}{m+n}$   External: $\dfrac{m\vec b-n\vec a}{m-n}$   Mid-point: $\dfrac{\vec a+\vec b}{2}$
 :::
 
