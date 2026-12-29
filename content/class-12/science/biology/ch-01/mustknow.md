@@ -22,6 +22,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Intine of pollen:** inner pollen wall of cellulose and pectin.
 - **Mature pollen grain:** large vegetative cell plus small spindle-shaped generative cell.
 - **Pollen shed 2-celled:** in over 60% of angiosperms.
+- **Tetrad of microspores:** all four work; of four megaspores, usually only one works.
 - **Megasporogenesis in ovule:** formation of megaspores from the megaspore mother cell by meiosis.
 - **MMC position:** micropylar region of the nucellus.
 - **Monosporic development:** embryo sac formed from a single functional megaspore.
@@ -31,12 +32,16 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Geitonogamy (pollination type):** pollen to another flower of the same plant; genetically autogamy.
 - **Xenogamy (pollination type):** pollen to a flower of a different plant; brings genetic variation.
 - **Cleistogamous flowers:** never open; assured seed set without pollinators.
+- **Inbreeding depression:** loss of vigour and fertility from continued self-pollination.
+- **Pollen–pistil interaction:** events from pollen landing until the tube enters the ovule.
 - **Self-incompatibility in flowers:** genetic block to self-pollen germination or tube growth in the pistil.
 - **Syngamy in angiosperms:** male gamete + egg → zygote (2n).
 - **Triple fusion:** male gamete + two polar nuclei → primary endosperm nucleus (3n).
 - **Double fertilisation:** syngamy + triple fusion in one embryo sac.
 - **Coconut water:** free-nuclear endosperm.
 - **Coconut kernel:** cellular endosperm.
+- **Flesh of a mango:** pericarp, from the mother's ovary wall (2n).
+- **Testa of seed:** outer seed coat, formed from the integuments.
 - **Perisperm in seeds:** persistent nucellus in the seed (black pepper, beet).
 - **Scutellum of grass embryo:** the single lateral cotyledon of a grass embryo.
 - **Coleoptile of monocot embryo:** sheath over the shoot apex and leaf primordia.
@@ -54,6 +59,10 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 
 :::formula Ploidy in the ovule
 Nucellus, integuments, seed coat, pericarp, zygote, embryo = 2n · egg, synergids, antipodals, polar nucleus = n · PEN, endosperm = 3n.
+:::
+
+:::formula Meioses for N seeds
+N (female side, one per embryo sac) + N ÷ 4 (male side, four grains each). For 100 seeds: 100 + 25 = **125**.
 :::
 
 ## Answer skeletons

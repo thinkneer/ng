@@ -14,6 +14,14 @@
 1 pollen grain → 1 vegetative cell + 1 generative cell → generative cell divides once → 2 male gametes.
 :::
 
+:::formula Meioses for N seeds
+Female side N + male side N ÷ 4. For 100 seeds: 100 + 25 = 125.
+:::
+
+:::formula Selfing and heterozygosity
+Each generation of selfing halves the heterozygous share: 100 → 50 → 25 → 12.5 %.
+:::
+
 ## Ploidy table
 
 | Structure | Ploidy |

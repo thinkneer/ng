@@ -301,6 +301,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Biology ch-01:** in reproduction chapters ask *whose cells are these?* of every tissue. One mango (2n = 40) then teaches ploidy, false fruits, endosperm and nucellar embryos, and an opening puzzle (sour pollen on a sweet tree) is solved on the last page.
+  - Give one colour one meaning through the whole chapter (gold = the new plant or its gametes); the pictures then teach ploidy without words.
+  - Biology has living graphs too: selfing halves the heterozygous share, and a slider for "share selfed" shows why a little crossing is enough.
+  - A "pass done" chapter from November can still have eight long sections: split it by idea and give each its own quick check. Keep old blocks by id with a small template script (`{{B:id}}`), so no id is lost.
+  - Test the textbook's records: the 10,000-year lupine seed was re-dated as modern in 2009. Exam answer first, the correction in a side note.
+  - Two questions with the same stem had sat in one bank: compare stems before adding.
 - **29 Dec, Class 12 Maths ch-13:** 100 squares that can be *counted* come before any formula, and the same picture then becomes the unit square: conditional = height, total = area, Bayes = my block over all the gold, independent = one straight line across.
   - A clue at the start ("the bus is late: did it rain?") gives the chapter a story with one number that moves: 30 %, 63 %, 87 %. Close with it.
   - For a rare cause draw people, not decimals: 19 gold dots among 118 need no algebra.
