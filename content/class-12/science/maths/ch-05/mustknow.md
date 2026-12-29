@@ -23,6 +23,13 @@ Type tags: `S` solve / find · `P` prove / show · `MCQ` 1-mark objective / A–
 - **Standard counter-example:** $|x|$ is continuous at 0 but not differentiable there.
 - **Continuous everywhere:** polynomials, $\sin x$, $\cos x$, $e^x$, $|x|$.
 - **Greatest integer function $[x]$:** discontinuous at every integer.
+- **Four ways to break:** a hole, a jump, running away, never settling.
+- **A continuous function:** continuous at every point of its *domain*.
+- **Continuity of $\dfrac1x$:** continuous, since 0 is not in its domain.
+- **Composite of continuous functions:** continuous, for example $|\cos x|$.
+- **A smooth joint at $x=a$ needs:** equal heights and equal slopes.
+- **The number $e$:** the base whose curve has slope 1 at $x=0$.
+- **$e^{\log x}=x$ holds for:** $x>0$ only.
 - **$\log x$ in this course:** natural log, base $e$.
 - **Logarithmic differentiation is used when:** the variable is in both base and power.
 - **Not in boards 2026–27:** Rolle's theorem and the mean value theorem.
@@ -59,6 +66,18 @@ $\dfrac{d}{dx}\log_ax=\dfrac{1}{x\log a}$
 
 :::formula Chain rule
 $\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}$
+:::
+
+:::formula Derivative of $\log x$
+$\dfrac{d}{dx}\log x=\dfrac1x,\ x>0$
+:::
+
+:::formula One function with respect to another
+$\dfrac{du}{dv}=\dfrac{du/dx}{dv/dx}$
+:::
+
+:::formula Change of base
+$\log_ap=\dfrac{\log p}{\log a}$
 :::
 
 :::formula Quotient rule
@@ -113,11 +132,17 @@ $y_1$ [1] → clear the fraction or root (cross-multiply, square if $\sqrt{1-x^2
 LHD with $h\to0^-$ [1] → RHD with $h\to0^+$ [½] → compare and conclude [½].
 :::
 
+:::skeleton P · Differentiable implies continuous (3 marks)
+$f(x)-f(c)=\dfrac{f(x)-f(c)}{x-c}\cdot(x-c)$ [1] → limit $f'(c)\times0=0$ [1] → $\lim f(x)=f(c)$, conclusion [1].
+:::
+
 ## Quick 1-mark facts (MCQ, A–R)
 
 - $\dfrac{\sin3x}{x}$ continuous at 0 needs: $f(0)=3$.
 - $\dfrac{x^2-9}{x-3}$ continuous at 3 needs: $f(3)=6$.
 - $|x-1|+|x-2|$ is not differentiable at: $x=1$ and $x=2$.
+- Derivative of $\log(7x)$: $\dfrac1x$, the constant drops out.
+- $x|x|$ at $x=0$: differentiable, slope 0.
 - Derivative of $\log(\log x)$: $\dfrac{1}{x\log x}$.
 - Derivative of $e^{\log x}$: $1$, because $e^{\log x}=x$.
 - Derivative of $\left(\sin^{-1}x+\cos^{-1}x\right)$: $0$, because the sum is the constant $\dfrac\pi2$.
@@ -142,6 +167,14 @@ $\log(u+v)\ne\log u+\log v$. Split a sum into separate terms before taking logs.
 
 :::tip Power rule on $x^x$
 $\dfrac{d}{dx}x^x\ne x\cdot x^{x-1}$. The power rule needs a constant power.
+:::
+
+:::tip Is the angle at home?
+$\sin^{-1}\dfrac{2x}{1+x^2}=2\tan^{-1}x$ only for $|x|\le1$. Copy the given interval.
+:::
+
+:::tip Smooth joint
+Equal slopes alone can leave a jump. Write the continuity equation first.
 :::
 
 :::tip Continuity needs $f(a)$
