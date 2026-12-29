@@ -22,6 +22,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Distance between base pairs:** 0.34 nm.
 - **Central dogma:** DNA → RNA → protein (Crick).
 - **Reverse transcription:** RNA → DNA in some viruses.
+- **RNA compared with DNA:** 2′ –OH on ribose; uracil for thymine.
 - **Histone proteins:** basic proteins rich in lysine and arginine.
 - **Nucleosome structure:** histone octamer wrapped by about 200 bp of DNA.
 - **Euchromatin features:** loosely packed, light-staining, transcriptionally active.
@@ -29,9 +30,13 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Transformation (Griffith):** heat-killed S + live R strain killed mice.
 - **Avery, MacLeod, McCarty:** DNase alone stopped transformation → DNA.
 - **Hershey–Chase experiment:** ³²P-DNA entered bacteria, ³⁵S-protein did not.
+- **Tests of a genetic material:** replicates, stable, mutates slowly, expresses itself.
+- **RNA as genetic material:** tobacco mosaic virus, QB bacteriophage.
 - **Semiconservative replication:** each daughter DNA has one old and one new strand.
 - **Meselson–Stahl experiment:** ¹⁵N → ¹⁴N *E. coli*, CsCl gradient; hybrid DNA after one generation.
 - **DNA polymerase direction:** only 5′ → 3′.
+- **Triphosphates in replication:** both substrate and source of energy.
+- **Replication without cell division:** gives polyploidy.
 - **Leading strand:** made continuously; **lagging strand:** made discontinuously.
 - **DNA ligase:** joins discontinuous fragments.
 - **Ori sequence:** origin of replication.
@@ -50,12 +55,18 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Stop codons:** UAA, UAG, UGA.
 - **Codon AUG:** codes methionine and acts as start codon.
 - **Degenerate code:** some amino acids have more than one codon.
+- **Frameshift mutation:** one or two bases inserted or deleted.
+- **Three bases inserted:** amino acids added; reading frame unchanged.
 - **Charging of tRNA:** amino acid activated by ATP and linked to tRNA.
 - **Ribozyme in bacteria:** 23S rRNA forms peptide bonds.
+- **Untranslated regions (UTRs):** before start codon and after stop codon.
+- **Two jobs of the ribosome:** holds two tRNAs; catalyses the peptide bond.
 - **Operon in bacteria:** genes with related functions regulated together.
 - **Lac repressor:** made by i gene; binds operator.
-- **Inducer of lac operon:** lactose.
+- **Inducer of lac operon:** lactose or allolactose, never glucose.
 - **z, y, a:** β-galactosidase, permease, transacetylase.
+- **Lac operon shuts down:** when β-galactosidase has used up the lactose.
+- **DNA polymorphism:** inheritable variation at a frequency above 0.01.
 - **SNPs in humans:** single nucleotide polymorphisms, about 1.4 million in humans.
 - **VNTR in fingerprinting:** variable number tandem repeat; probe in DNA fingerprinting.
 - **Satellite DNA:** repetitive DNA forming minor peaks in density gradient.
@@ -133,6 +144,14 @@ Synthesis is always 5′→3′ on the new strand; no polymerase works 3′→5�
 
 :::tip Bacterial vs eukaryotic RNA polymerases
 Bacteria have one RNA polymerase; eukaryotes have three, each for different RNAs.
+:::
+
+:::tip Heavy is not radioactive
+¹⁵N is only heavier than ¹⁴N. ³²P and ³⁵S are the radioactive ones.
+:::
+
+:::tip Writing a complementary strand
+Asked for 5′→3′? Pair the bases first, then write the result backwards.
 :::
 
 :::tip Stop codons code nothing

@@ -1,158 +1,146 @@
 [
-  {
-    "id": "ch05-double-helix",
-    "kind": "formula",
-    "title": "Double helix numbers",
-    "tex": "\\begin{gathered}\\text{pitch}=3.4\\text{ nm}\\\\10\\text{ bp per turn}\\\\0.34\\text{ nm per bp}\\end{gathered}",
-    "legend": [
-      "A=T = two H-bonds",
-      "G≡C = three H-bonds"
-    ],
-    "back": "Antiparallel, right-handed; purine always faces pyrimidine, so the width stays constant.",
-    "stars": 3
-  },
-  {
-    "id": "ch05-dna-length",
-    "kind": "formula",
-    "title": "Length of DNA",
-    "tex": "L=\\text{bp}\\times0.34\\text{ nm}",
-    "legend": [
-      "bp = number of base pairs"
-    ],
-    "back": "Human diploid: 6.6 × 10⁹ bp → about 2.2 m. E. coli: 4.6 × 10⁶ bp → about 1.36 mm.",
-    "stars": 3
-  },
-  {
-    "id": "ch05-hershey-chase",
-    "kind": "process",
-    "title": "Hershey–Chase",
-    "tex": "\\begin{gathered}{}^{32}\\text{P (DNA)}\\to \\text{inside}\\\\{}^{35}\\text{S (protein)}\\to \\text{outside}\\end{gathered}",
-    "back": "Infect → blend → centrifuge. Radioactive phosphorus in the bacteria proves DNA is the genetic material.",
-    "stars": 3
-  },
-  {
-    "id": "ch05-meselson-stahl",
-    "kind": "figure",
-    "title": "Meselson–Stahl bands",
-    "svg": "ref: notes#ch05-meselson-tubes",
-    "back": "¹⁵N cells moved to ¹⁴N: all hybrid at 20 min, half hybrid + half light at 40 min. Replication is semiconservative.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch05-replication-fork",
-    "kind": "figure",
-    "title": "Replication fork",
-    "svg": "ref: notes#ch05-replication-fork",
-    "back": "Polymerase works only 5′→3′: leading strand continuous, lagging strand in Okazaki fragments joined by ligase.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch05-transcription-unit",
-    "kind": "figure",
-    "title": "Transcription unit",
-    "svg": "ref: notes#ch05-transcription-unit",
-    "back": "Promoter → structural gene → terminator. Template 3′→5′; coding strand 5′→3′ has the RNA's sequence.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch05-hnrna-processing",
-    "kind": "process",
-    "title": "hnRNA processing",
-    "tex": "\\begin{gathered}\\text{hnRNA}\\xrightarrow{\\text{splicing}} \\xrightarrow{5'\\text{ cap}}\\\\\\xrightarrow{3'\\text{ poly-A}} \\text{mRNA}\\end{gathered}",
-    "back": "Splicing removes introns; capping adds methyl guanosine triphosphate; tailing adds 200–300 A residues.",
-    "stars": 2
-  },
-  {
-    "id": "ch05-genetic-code",
-    "kind": "formula",
-    "title": "Genetic code",
-    "tex": "4^3=64=61\\text{ sense}+3\\text{ stop}",
-    "legend": [
-      "stop = UAA, UAG, UGA",
-      "AUG = methionine and start"
-    ],
-    "back": "Triplet, unambiguous, degenerate, continuous (commaless), nearly universal.",
-    "stars": 3
-  },
-  {
-    "id": "ch05-lac-operon",
-    "kind": "figure",
-    "title": "Lac operon",
-    "svg": "ref: notes#ch05-lac-operon",
-    "back": "i → repressor binds operator (off). Lactose (inducer) inactivates the repressor → z, y, a transcribed. Negative regulation.",
-    "stars": 3,
-    "tags": [
-      "diagram",
-      "5-mark"
-    ]
-  },
-  {
-    "id": "ch05-hgp",
-    "kind": "formula",
-    "title": "HGP numbers",
-    "tex": "\\begin{gathered}3164.7\\text{ Mbp}\\\\\\sim30{,}000\\text{ genes}\\\\99.9\\%\\text{ same}\\end{gathered}",
-    "legend": [
-      "< 2% = coding part of genome",
-      "1.4 M = SNPs"
-    ],
-    "back": "Chromosome 1 has most genes (2968), Y fewest (231); dystrophin is the largest gene.",
-    "stars": 2
-  },
-  {
-    "id": "ch05-fingerprinting",
-    "kind": "process",
-    "title": "DNA fingerprinting",
-    "tex": "\\begin{gathered}\\text{digest}\\\\\\to \\text{electrophoresis}\\\\\\to \\text{Southern blot}\\\\\\to \\text{VNTR probe}\\\\\\to \\text{autoradiograph}\\end{gathered}",
-    "back": "Uses polymorphic satellite DNA (VNTRs). Forensics, paternity disputes, population studies.",
-    "stars": 3
-  },
-  {
-    "id": "ch05-stop-codons",
-    "kind": "mnemonic",
-    "title": "Stop codons",
-    "tex": "\\text{UAA}\\cdot\\text{UAG}\\cdot\\text{UGA}",
-    "back": "U Are Away, U Are Gone, U Go Away. No tRNA exists for them; a release factor binds instead."
-  },
-  {
-    "id": "ch05-helix-diagram",
-    "kind": "figure",
-    "title": "DNA double helix",
-    "svg": "ref: notes#ch05-helix-diagram",
-    "back": "Antiparallel, right-handed; backbone outside, base pairs inside. Pitch 3.4 nm, 10 bp per turn, 0.34 nm between pairs, about 2 nm wide.",
-    "stars": 3,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch05-nucleosome-diagram",
-    "kind": "figure",
-    "title": "Nucleosomes",
-    "svg": "ref: notes#ch05-nucleosome-diagram",
-    "back": "Histone octamer + about 200 bp DNA = nucleosome; linker DNA and H1 join them into beads-on-string chromatin.",
-    "stars": 2,
-    "tags": [
-      "diagram"
-    ]
-  },
-  {
-    "id": "ch05-trna",
-    "kind": "figure",
-    "title": "tRNA clover leaf",
-    "svg": "ref: notes#ch05-trna",
-    "back": "Amino acid acceptor (3′) end at the top; anticodon loop at the bottom. Clover leaf in 2-D, inverted L in 3-D.",
-    "stars": 2,
-    "tags": [
-      "diagram"
-    ]
-  }
+ {
+  "id": "ch05-double-helix",
+  "kind": "figure",
+  "title": "Two strands, opposite ways",
+  "back": "Antiparallel. A=T by two hydrogen bonds, G≡C by three. A purine always faces a pyrimidine.",
+  "stars": 3,
+  "svg": "ref: notes#ch05-two-strands"
+ },
+ {
+  "id": "ch05-dna-length",
+  "kind": "formula",
+  "title": "Length of DNA",
+  "tex": "L=\\text{bp}\\times0.34\\text{ nm}",
+  "legend": [
+   "bp = number of base pairs"
+  ],
+  "back": "Human diploid: 6.6 × 10⁹ bp → about 2.2 m. E. coli: 4.6 × 10⁶ bp → about 1.36 mm.",
+  "stars": 3
+ },
+ {
+  "id": "ch05-hershey-chase",
+  "kind": "figure",
+  "title": "Hershey–Chase",
+  "back": "Infect → blend → centrifuge. Radioactive phosphorus in the bacteria proves DNA is the genetic material.",
+  "stars": 3,
+  "svg": "ref: notes#ch05-hershey-figure"
+ },
+ {
+  "id": "ch05-meselson-stahl",
+  "kind": "figure",
+  "title": "Meselson–Stahl bands",
+  "svg": "ref: notes#ch05-meselson-tubes",
+  "back": "¹⁵N cells moved to ¹⁴N: all hybrid at 20 min, half hybrid + half light at 40 min. Replication is semiconservative.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch05-replication-fork",
+  "kind": "figure",
+  "title": "Replication fork",
+  "svg": "ref: notes#ch05-replication-fork",
+  "back": "Polymerase works only 5′→3′: leading strand continuous, lagging strand in Okazaki fragments joined by ligase.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch05-transcription-unit",
+  "kind": "figure",
+  "title": "Transcription unit",
+  "svg": "ref: notes#ch05-transcription-unit",
+  "back": "Promoter → structural gene → terminator. Template 3′→5′; coding strand 5′→3′ has the RNA's sequence.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch05-hnrna-processing",
+  "kind": "figure",
+  "title": "hnRNA processing",
+  "back": "Splicing removes introns; capping adds methyl guanosine triphosphate; tailing adds 200–300 A residues.",
+  "stars": 2,
+  "svg": "ref: notes#ch05-splicing"
+ },
+ {
+  "id": "ch05-genetic-code",
+  "kind": "figure",
+  "title": "The genetic code",
+  "back": "64 codons: 61 for amino acids, 3 stops. Triplet, specific, degenerate, contiguous, nearly universal.",
+  "stars": 3,
+  "svg": "ref: notes#ch05-codon-table"
+ },
+ {
+  "id": "ch05-lac-operon",
+  "kind": "figure",
+  "title": "Lac operon",
+  "svg": "ref: notes#ch05-lac-operon",
+  "back": "i → repressor binds operator (off). Lactose (inducer) inactivates the repressor → z, y, a transcribed. Negative regulation.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "ch05-hgp",
+  "kind": "figure",
+  "title": "Inside the human genome",
+  "back": "3164.7 million bp; about 30,000 genes; under 2 % codes for proteins; 99.9 % the same in all of us.",
+  "stars": 2,
+  "svg": "ref: notes#ch05-hundred-squares"
+ },
+ {
+  "id": "ch05-fingerprinting",
+  "kind": "figure",
+  "title": "Who is the father?",
+  "back": "Every band of the child must be in the mother or the father. Digest, run, blot, VNTR probe, film.",
+  "stars": 3,
+  "svg": "ref: notes#ch05-paternity-gel"
+ },
+ {
+  "id": "ch05-stop-codons",
+  "kind": "mnemonic",
+  "title": "Stop codons",
+  "tex": "\\text{UAA}\\cdot\\text{UAG}\\cdot\\text{UGA}",
+  "back": "U Are Away, U Are Gone, U Go Away. No tRNA exists for them; a release factor binds instead."
+ },
+ {
+  "id": "ch05-helix-diagram",
+  "kind": "figure",
+  "title": "DNA double helix",
+  "svg": "ref: notes#ch05-helix-diagram",
+  "back": "Antiparallel, right-handed; backbone outside, base pairs inside. Pitch 3.4 nm, 10 bp per turn, 0.34 nm between pairs, about 2 nm wide.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch05-nucleosome-diagram",
+  "kind": "figure",
+  "title": "Nucleosomes",
+  "svg": "ref: notes#ch05-nucleosome-diagram",
+  "back": "Histone octamer + about 200 bp DNA = nucleosome; linker DNA and H1 join them into beads-on-string chromatin.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ch05-trna",
+  "kind": "figure",
+  "title": "tRNA clover leaf",
+  "svg": "ref: notes#ch05-trna",
+  "back": "Amino acid acceptor (3′) end at the top; anticodon loop at the bottom. Clover leaf in 2-D, inverted L in 3-D.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ }
 ]
