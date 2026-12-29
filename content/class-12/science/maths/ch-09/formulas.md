@@ -12,13 +12,23 @@ $f(y)\,dy=g(x)\,dx\ \Rightarrow\ \displaystyle\int f(y)\,dy=\int g(x)\,dx+C$
 :::
 
 :::formula Homogeneous
-$\dfrac{dy}{dx}=F(x,y)$ with $F(\lambda x,\lambda y)=F(x,y)$<br>
-Put $y=vx$, $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$   (or $x=vy$, $\dfrac{dx}{dy}=v+y\dfrac{dv}{dy}$ when $\dfrac xy$ appears)
+$\dfrac{dy}{dx}=F(x,y)$ with $F(\lambda x,\lambda y)=F(x,y)$
+
+Put $y=vx$, $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$
+
+If $\dfrac xy$ appears: $x=vy$, $\dfrac{dx}{dy}=v+y\dfrac{dv}{dy}$
 :::
 
-:::formula Linear
-In $y$: $\dfrac{dy}{dx}+Py=Q$,  I.F. $=e^{\int P\,dx}$,  $y\cdot\text{I.F.}=\displaystyle\int Q\cdot\text{I.F.}\,dx+C$<br>
-In $x$: $\dfrac{dx}{dy}+Px=Q$,  I.F. $=e^{\int P\,dy}$,  $x\cdot\text{I.F.}=\displaystyle\int Q\cdot\text{I.F.}\,dy+C$
+:::formula Linear in y
+$\dfrac{dy}{dx}+Py=Q$, I.F. $=e^{\int P\,dx}$
+
+$y\cdot\text{I.F.}=\displaystyle\int Q\cdot\text{I.F.}\,dx+C$
+:::
+
+:::formula Linear in x
+$\dfrac{dx}{dy}+Px=Q$, I.F. $=e^{\int P\,dy}$
+
+$x\cdot\text{I.F.}=\displaystyle\int Q\cdot\text{I.F.}\,dy+C$
 :::
 
 Test in this order: separable → homogeneous → linear in $y$ → linear in $x$.
@@ -39,6 +49,22 @@ Reason: $e^{\log f(x)}=f(x)$.
 
 :::formula Rate proportional to amount
 $\dfrac{dP}{dt}=kP\ \Rightarrow\ P=P_0e^{kt}$   (doubling time $=\dfrac{\log2}{k}$)
+:::
+
+:::formula Newton's law of cooling
+$\dfrac{dT}{dt}=-k(T-T_0)\ \Rightarrow\ T=T_0+Ce^{-kt}$
+:::
+
+:::formula Steady rate in, proportional rate out
+$\dfrac{dA}{dt}=r-kA$, $A(0)=0$
+
+$A=\dfrac rk\left(1-e^{-kt}\right)$
+:::
+
+:::formula Two integrals that come after y = vx
+$\displaystyle\int\dfrac{dv}{1+v^2}=\tan^{-1}v$
+
+$\displaystyle\int\dfrac{2v\,dv}{1+v^2}=\log(1+v^2)$
 :::
 
 ## Solutions worth recognising

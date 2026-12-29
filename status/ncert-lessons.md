@@ -288,6 +288,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **29 Dec, Class 12 Maths ch-09:** start a chapter of methods with a picture that needs none: the slope field shows what an equation *says* before anyone solves it, and later tells the three types apart (columns match, rows match, rays match).
+  - One small puzzle left open on the first page and solved ten sections later holds a long chapter together.
+  - Verify each solution by putting it back into its equation with sympy; it takes seconds and also catches a lost constant.
+  - `pin` points belong on the curve or bar, not at the number: the pin covers a 26 px circle. Look at the figure with its pins, not only the bare drawing.
+  - Put the full stop inside the maths (`$…C.$`) whenever a tall fraction ends a sentence.
 - **29 Dec, Class 12 Maths ch-08:** a thin book chapter (8 pages) carries far more when the *object* is followed, not the exercises: one strip stands, lies down, turns over, changes its top, becomes a ring.
   - Give every area a second way to be known (a box, a sector, two thirds, a triangle). It teaches checking, and it finds our own mistakes.
   - Pair *integral* and *area* on one real graph (air flow in a breath): net change against total. The sign rule then needs no memorising.

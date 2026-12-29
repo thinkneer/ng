@@ -1,5 +1,16 @@
 [
   {
+    "id": "slope-field",
+    "kind": "figure",
+    "title": "What does dy/dx = x − y tell you?",
+    "svg": "ref: notes#ch09-field",
+    "back": "A slope at every point. A solution is a curve that follows the dashes; its lowest point lies on $y=x$.",
+    "stars": 2,
+    "tags": [
+      "diagram"
+    ]
+  },
+  {
     "id": "order-and-degree",
     "kind": "formula",
     "title": "Order and degree",
@@ -16,11 +27,11 @@
   },
   {
     "id": "general-and-particular",
-    "kind": "formula",
+    "kind": "figure",
     "title": "General and particular solutions",
-    "tex": "\\text{order } n\\ \\Rightarrow\\ n\\ \\text{arbitrary constants}",
-    "back": "General solution: constants present. Particular solution: constants found from given conditions, so none are left.",
-    "stars": 2
+    "back": "General solution: the whole family, one constant for each order. The point (0, 2) picks the gold curve: a particular solution.",
+    "stars": 2,
+    "svg": "ref: notes#ch09-family"
   },
   {
     "id": "variable-separable",
@@ -31,15 +42,36 @@
     "stars": 3
   },
   {
-    "id": "homogeneous-test",
-    "kind": "formula",
-    "title": "Is it homogeneous?",
-    "tex": "F(\\lambda x,\\lambda y)=F(x,y)",
-    "legend": [
-      "F = the right-hand side of dy/dx = F(x, y)"
-    ],
-    "back": "A function of degree zero. Write this check in the answer: it carries a mark.",
+    "id": "tangent-halves",
+    "kind": "figure",
+    "title": "Which curve cuts its tangents in half?",
+    "svg": "ref: notes#ch09-tangent-halves",
+    "back": "$\\dfrac{dy}{dx}=-\\dfrac yx$, so $xy=C$. Turn the words into a slope first.",
     "stars": 2
+  },
+  {
+    "id": "growth-and-decay",
+    "kind": "figure",
+    "title": "Growth and decay",
+    "back": "$\\dfrac{dN}{dt}=kN$ gives $N=N_0e^{kt}$. Equal times multiply the amount by equal ratios.",
+    "stars": 2,
+    "svg": "ref: notes#ch09-halving"
+  },
+  {
+    "id": "cooling-gap",
+    "kind": "figure",
+    "title": "What decays when tea cools?",
+    "svg": "ref: notes#ch09-cooling",
+    "back": "The gap $T-T_0$, not $T$. Here each gap is two thirds of the last. Add the room back at the end.",
+    "stars": 2
+  },
+  {
+    "id": "homogeneous-test",
+    "kind": "figure",
+    "title": "Is it homogeneous?",
+    "back": "Yes, if $F(\\lambda x,\\lambda y)=F(x,y)$: the slope is the same all along a ray. Write this check; it carries a mark.",
+    "stars": 2,
+    "svg": "ref: notes#ch09-rays"
   },
   {
     "id": "homogeneous-substitution",
@@ -94,15 +126,19 @@
     "stars": 2
   },
   {
-    "id": "growth-and-decay",
-    "kind": "formula",
-    "title": "Growth and decay",
-    "tex": "\\dfrac{dP}{dt}=kP\\ \\Rightarrow\\ P=P_0e^{kt}",
-    "legend": [
-      "P_0 = value at t = 0",
-      "k = constant, found from a second condition"
-    ],
-    "back": "\"Rate proportional to the amount present\" always leads here. Doubling in time $T$ gives $k=\\dfrac{\\log2}{T}$.",
+    "id": "drip-level",
+    "kind": "figure",
+    "title": "Steady in, proportional out",
+    "svg": "ref: notes#ch09-drip",
+    "back": "$\\dfrac{dA}{dt}=r-kA$ levels off at $\\dfrac rk$, where in equals out.",
+    "stars": 1
+  },
+  {
+    "id": "three-patterns",
+    "kind": "figure",
+    "title": "Which type? Look at the slopes",
+    "svg": "ref: notes#ch09-patterns",
+    "back": "Columns or rows match: separable. Rays match: homogeneous, put $y=vx$.",
     "stars": 2
   }
 ]

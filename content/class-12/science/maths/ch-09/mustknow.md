@@ -19,9 +19,14 @@ Type tags: `S` solve · `W` word problem · `MCQ` 1-mark objective / A–R · `C
 - **Degree not defined:** when a derivative is inside $\sin$, $\cos$, $\log$ or an exponent.
 - **General solution:** contains as many arbitrary constants as the order.
 - **Particular solution:** contains no arbitrary constants.
+- **Slope field:** short dashes showing the slope at many points.
+- **To verify a solution:** differentiate, substitute, show LHS = RHS for every $x$.
 - **Homogeneous equation:** $\dfrac{dy}{dx}=F(x,y)$ with $F(\lambda x,\lambda y)=F(x,y)$.
 - **Linear equation in $y$:** $\dfrac{dy}{dx}+Py=Q$, with $P$, $Q$ functions of $x$ only.
 - **Linear equation in $x$:** $\dfrac{dx}{dy}+Px=Q$, with $P$, $Q$ functions of $y$ only.
+- **Homogeneous, in a picture:** the slope is the same all along a ray from the origin.
+- **Rate proportional to the amount:** equal times multiply it by equal ratios.
+- **Law of cooling:** the gap $T-T_0$ decays, not the temperature.
 - **Order to test the type:** separable, then homogeneous, then linear.
 - **Not in boards 2026–27:** formation of a differential equation.
 
@@ -87,6 +92,18 @@ $e^{\tan x}$
 $P=P_0e^{kt}$
 :::
 
+:::formula Newton's law of cooling
+$\dfrac{dT}{dt}=-k(T-T_0)$
+
+$T=T_0+Ce^{-kt}$
+:::
+
+:::formula Steady rate in, proportional rate out
+$\dfrac{dA}{dt}=r-kA$, $A(0)=0$
+
+$A=\dfrac rk\left(1-e^{-kt}\right)$
+:::
+
 ## Answer skeletons
 
 Step marks in square brackets are the usual CBSE split (estimates).
@@ -115,6 +132,8 @@ $\dfrac{dN}{dt}=kN$ from the sentence → $N=N_0e^{kt}$ → use the first readin
 - Arbitrary constants in the general solution of a 4th-order equation: four.
 - Arbitrary constants in a particular solution: none (zero).
 - I.F. of $x\dfrac{dy}{dx}-y=x^4-3x$: $\dfrac1x$.
+- I.F. of $x\dfrac{dy}{dx}+2y=x^2$: $x^2$.
+- Order and degree of $y'+\sin y=0$: order 1, degree 1.
 - I.F. of $\dfrac{dy}{dx}+y\tan x=\sec x$: $\sec x$.
 - Solution of $\dfrac{dy}{dx}=\dfrac yx$: $y=Cx$.
 - Solution of $x\,dy+y\,dx=0$: $xy=C$.
@@ -141,4 +160,16 @@ After $y=vx$, replace $v$ by $\dfrac yx$ in the final answer.
 
 :::tip Linear in $x$
 If $y$ appears as $y^2$ or inside a function, rewrite the equation as $\dfrac{dx}{dy}+Px=Q$.
+:::
+
+:::tip The lost solution
+After dividing by $y$ or $y^2$, check whether $y=0$ is a solution too.
+:::
+
+:::tip Constant and the I.F.
+Divide $C$ by the I.F. as well: from $xy=x^3+C$ comes $y=x^2+\dfrac Cx$.
+:::
+
+:::tip Constant rate or proportional rate
+"At a constant rate" is $\dfrac{dV}{dt}=k$. "Proportional to the amount" is $\dfrac{dV}{dt}=kV$.
 :::

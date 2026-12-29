@@ -110,7 +110,8 @@
   ],
   "answer": "B",
   "model_answer": "**(B)** Both statements are true, but R is about degree and does not explain why the order is 2.",
-  "topic": "Order and degree"
+  "topic": "Order and degree",
+  "hint": "Read R again: is it about order at all?"
  },
  {
   "id": "maths-ch-09-q07",
@@ -120,7 +121,7 @@
   "stars": 2,
   "label": "NCERT-based",
   "stem": "Find the general solution of $\\dfrac{dy}{dx}=\\sqrt{4-y^2}$, $-2<y<2$.",
-  "model_answer": "$\\dfrac{dy}{\\sqrt{4-y^2}}=dx$ [½]<br>\nIntegrating: $\\sin^{-1}\\dfrac y2=x+C$ [1]<br>\n$y=2\\sin(x+C)$ [½]",
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nSeparate the variables:\n\n<mark>$\\dfrac{dy}{\\sqrt{4-y^2}}=dx$</mark>\n\nIntegrate, using <u>$\\displaystyle\\int\\dfrac{dy}{\\sqrt{a^2-y^2}}=\\sin^{-1}\\dfrac ya$</u> with $a=2$:\n\n$$\\sin^{-1}\\frac y2=x+C$$\n\n$$\\boxed{y=2\\sin(x+C)}$$\n\n:::tip Your answer must contain\n- the separated form\n- the inverse sine with $a=2$\n- $C$ added before solving for $y$\n:::\n\n**Marks are lost for:** $y=2\\sin x+C$. The constant belongs with $x$, inside the sine.",
   "scheme": [
    {
     "step": "$\\dfrac{dy}{\\sqrt{4-y^2}}=dx$",
@@ -146,7 +147,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Find the particular solution of $\\dfrac{dy}{dx}=y\\tan x$, given $y=1$ when $x=0$.",
-  "model_answer": "$\\dfrac{dy}{y}=\\tan x\\,dx$ [½]<br>\n$\\log|y|=\\log|\\sec x|+C$ [½]<br>\n$x=0$, $y=1$: $0=0+C$, so $C=0$ [½]<br>\n$y=\\sec x$ [½]",
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\nSeparate: $\\dfrac{dy}{y}=\\tan x\\,dx$\n\nIntegrate: <u>$\\log|y|=\\log|\\sec x|+C$</u>\n\nAt $x=0$, $y=1$: $\\log1=\\log1+C$, so <mark>$C=0$</mark>.\n\n$$\\boxed{y=\\sec x}$$\n\nCheck: $\\dfrac{dy}{dx}=\\sec x\\tan x=y\\tan x$.\n\n:::tip Your answer must contain\n- the separated form\n- the integral of $\\tan x$\n- the value of $C$\n- $y=\\sec x$\n:::\n\n**Marks are lost for:** writing $\\displaystyle\\int\\tan x\\,dx=\\sec^2x$. That is the derivative, not the integral.",
   "scheme": [
    {
     "step": "$\\dfrac{dy}{y}=\\tan x\\,dx$",
@@ -176,7 +177,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve the differential equation $(x^2-y^2)\\,dx+2xy\\,dy=0$.",
-  "model_answer": "$\\dfrac{dy}{dx}=\\dfrac{y^2-x^2}{2xy}$; every term has degree 2, so the equation is homogeneous [½]<br>\nPut $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$: $v+x\\dfrac{dv}{dx}=\\dfrac{v^2-1}{2v}$ [½]<br>\n$x\\dfrac{dv}{dx}=-\\dfrac{1+v^2}{2v}\\Rightarrow\\dfrac{2v\\,dv}{1+v^2}=-\\dfrac{dx}{x}$ [1]<br>\n$\\log(1+v^2)=-\\log|x|+\\log C\\Rightarrow x(1+v^2)=C$ [½]<br>\nWith $v=\\dfrac yx$: $x^2+y^2=Cx$ [½]",
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n$$\\frac{dy}{dx}=\\frac{y^2-x^2}{2xy}$$\n\nTop and bottom both have degree 2, so $F(\\lambda x,\\lambda y)=F(x,y)$: the equation is <u>homogeneous</u>.\n\nPut $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$:\n\n$$\\begin{aligned}x\\frac{dv}{dx}&=\\frac{v^2-1}{2v}-v\\\\&=-\\frac{1+v^2}{2v}\\end{aligned}$$\n\n<mark>$\\dfrac{2v\\,dv}{1+v^2}=-\\dfrac{dx}{x}$</mark>\n\n$\\log(1+v^2)=-\\log|x|+\\log C$, so $x(1+v^2)=C$.\n\nPut back $v=\\dfrac yx$:\n\n$$\\boxed{x^2+y^2=Cx}$$\n\nThese are circles through the origin that touch the $y$-axis.\n\n:::tip Your answer must contain\n- the test for homogeneous\n- $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$\n- the separated form\n- $v$ replaced by $\\dfrac yx$\n:::\n\n**Marks are lost for:** a sign lost when $v$ is taken across; an answer left in $v$.",
   "scheme": [
    {
     "step": "$\\dfrac{dy}{dx}=\\dfrac{y^2-x^2}{2xy}$; every term has degree 2, so the equation is homogeneous",
@@ -210,7 +211,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "Solve $x\\dfrac{dy}{dx}+y-x+xy\\cot x=0$, $x\\ne0$.",
-  "model_answer": "$\\dfrac{dy}{dx}+\\left(\\dfrac1x+\\cot x\\right)y=1$: linear, with $P=\\dfrac1x+\\cot x$, $Q=1$ [1]<br>\nI.F. $=e^{\\log x+\\log\\sin x}=x\\sin x$ [½]<br>\n$y\\cdot x\\sin x=\\displaystyle\\int x\\sin x\\,dx+C=-x\\cos x+\\sin x+C$ [1]<br>\n$y=\\dfrac1x-\\cot x+\\dfrac{C}{x\\sin x}$ [½]",
+  "model_answer": "*How much to write: about 10 lines · 6 minutes.*\n\nDivide by $x$ and collect the $y$ terms:\n\n<mark>$\\dfrac{dy}{dx}+\\left(\\dfrac1x+\\cot x\\right)y=1$</mark>\n\nThis is <u>linear</u>: $P=\\dfrac1x+\\cot x$, $Q=1$.\n\nI.F. $=e^{\\log x+\\log\\sin x}=x\\sin x$\n\n$$\\begin{aligned}y\\,x\\sin x&=\\int x\\sin x\\,dx+C\\\\&=-x\\cos x+\\sin x+C\\end{aligned}$$\n\nDivide every term by $x\\sin x$:\n\n$$\\boxed{y=\\frac1x-\\cot x+\\frac{C}{x\\sin x}}$$\n\n:::tip Your answer must contain\n- the standard form with $P$ and $Q$\n- I.F. $=x\\sin x$\n- by parts for $x\\sin x$\n- $C$ divided by the I.F. too\n:::\n\n**Marks are lost for:** reading $P$ before dividing by $x$.",
   "scheme": [
    {
     "step": "$\\dfrac{dy}{dx}+\\left(\\dfrac1x+\\cot x\\right)y=1$: linear, with $P=\\dfrac1x+\\cot x$, $Q=1$",
@@ -240,7 +241,7 @@
   "stars": 3,
   "label": "NCERT-based",
   "stem": "(a) Show that $x\\cos\\left(\\dfrac yx\\right)\\dfrac{dy}{dx}=y\\cos\\left(\\dfrac yx\\right)+x$ is a homogeneous differential equation and solve it. [3]<br>(b) Find the particular solution of $(1+x^2)\\dfrac{dy}{dx}+2xy=\\dfrac{1}{1+x^2}$, given $y=0$ when $x=1$. [2]",
-  "model_answer": "(a) $\\dfrac{dy}{dx}=\\dfrac{y\\cos\\frac yx+x}{x\\cos\\frac yx}=F(x,y)$, and $F(\\lambda x,\\lambda y)=F(x,y)$, so the equation is homogeneous [½]<br>\nPut $y=vx$: $v+x\\dfrac{dv}{dx}=\\dfrac{v\\cos v+1}{\\cos v}=v+\\dfrac{1}{\\cos v}$ [1]<br>\n$\\cos v\\,dv=\\dfrac{dx}{x}$ [½]<br>\n$\\sin v=\\log|x|+C$ [½]<br>\n$\\sin\\dfrac yx=\\log|x|+C$ [½]<br>\n(b) $\\dfrac{dy}{dx}+\\dfrac{2x}{1+x^2}y=\\dfrac{1}{(1+x^2)^2}$; I.F. $=e^{\\log(1+x^2)}=1+x^2$ [½]<br>\n$y(1+x^2)=\\displaystyle\\int\\dfrac{dx}{1+x^2}+C=\\tan^{-1}x+C$ [1]<br>\n$x=1$, $y=0$: $C=-\\dfrac\\pi4$, so $y(1+x^2)=\\tan^{-1}x-\\dfrac\\pi4$ [½]",
+  "model_answer": "*How much to write: about 16 lines · 9 minutes.*\n\n**(a)** Divide by $x\\cos\\dfrac yx$:\n\n$$\\frac{dy}{dx}=\\frac yx+\\sec\\frac yx$$\n\nOnly $\\dfrac yx$ appears, so $F(\\lambda x,\\lambda y)=F(x,y)$: <u>homogeneous</u>.\n\nPut $y=vx$: $v+x\\dfrac{dv}{dx}=v+\\sec v$\n\n<mark>$\\cos v\\,dv=\\dfrac{dx}{x}$</mark>, so $\\sin v=\\log|x|+C$\n\n$$\\boxed{\\sin\\frac yx=\\log|x|+C}$$\n\n**(b)** Divide by $1+x^2$:\n\n$$\\frac{dy}{dx}+\\frac{2x}{1+x^2}y=\\frac{1}{(1+x^2)^2}$$\n\nI.F. $=e^{\\log(1+x^2)}=1+x^2$\n\n$$y(1+x^2)=\\int\\frac{dx}{1+x^2}=\\tan^{-1}x+C$$\n\nAt $x=1$, $y=0$: <u>$C=-\\dfrac\\pi4$</u>\n\n$$\\boxed{y(1+x^2)=\\tan^{-1}x-\\frac\\pi4}$$\n\n:::tip Your answer must contain\n- the test for homogeneous in (a)\n- $v$ replaced by $\\dfrac yx$\n- standard form and I.F. in (b)\n- $C=-\\dfrac\\pi4$\n:::\n\n**Marks are lost for:** no homogeneous check in (a); $Q$ not divided by $1+x^2$ in (b).",
   "scheme": [
    {
     "step": "(a) $\\dfrac{dy}{dx}=\\dfrac{y\\cos\\frac yx+x}{x\\cos\\frac yx}=F(x,y)$, and $F(\\lambda x,\\lambda y)=F(x,y)$, so the equation is homogeneous",
@@ -291,7 +292,7 @@
     "id": "i",
     "stem": "Write the general solution of the differential equation.",
     "marks": 1,
-    "model_answer": "$\\dfrac{dN}{N}=k\\,dt\\Rightarrow\\log N=kt+c$, i.e. $N=Ce^{kt}$ [1]",
+    "model_answer": "$\\dfrac{dN}{N}=k\\,dt\\Rightarrow\\log N=kt+c$, i.e. $N=Ce^{kt}$",
     "scheme": [
      {
       "step": "$\\dfrac{dN}{N}=k\\,dt\\Rightarrow\\log N=kt+c$, i.e. $N=Ce^{kt}$",
@@ -303,7 +304,7 @@
     "id": "ii",
     "stem": "Use the initial condition to find the constant of integration.",
     "marks": 1,
-    "model_answer": "At $t=0$, $N=N_0$, so $C=N_0$ and $N=N_0e^{kt}$ [1]",
+    "model_answer": "At $t=0$, $N=N_0$, so $C=N_0$ and $N=N_0e^{kt}$",
     "scheme": [
      {
       "step": "At $t=0$, $N=N_0$, so $C=N_0$ and $N=N_0e^{kt}$",
@@ -315,21 +316,22 @@
     "id": "iii",
     "stem": "If the number doubles in 3 hours, find $k$ and the number of bacteria after 9 hours.<br>**OR** If the number doubles in 3 hours, after how many hours will it be 4 times the initial number? Justify.",
     "marks": 2,
-    "model_answer": "$2N_0=N_0e^{3k}\\Rightarrow k=\\dfrac13\\log2$ [1]<br>\n$N(9)=N_0e^{9k}=N_0\\left(e^{3k}\\right)^3=8N_0$ [1]<br>\n**OR:** $e^{3k}=2$ [1]; $4N_0=N_0e^{kt}\\Rightarrow e^{kt}=4=\\left(e^{3k}\\right)^2$, so $t=6$ hours (it doubles every 3 hours) [1].",
+    "model_answer": "$2N_0=N_0e^{3k}\\Rightarrow k=\\dfrac13\\log2$<br>\n$N(9)=N_0e^{9k}=N_0\\left(e^{3k}\\right)^3=8N_0$<br>\n**OR:** $e^{3k}=2$; $4N_0=N_0e^{kt}\\Rightarrow e^{kt}=4=\\left(e^{3k}\\right)^2$, so $t=6$ hours (it doubles every 3 hours).",
     "scheme": [
      {
-      "step": "$2N_0=N_0e^{3k}\\Rightarrow k=\\dfrac13\\log2$",
+      "step": "$e^{3k}=2$, so $k=\\dfrac13\\log2$",
       "marks": 1
      },
      {
-      "step": "$N(9)=N_0e^{9k}=N_0\\left(e^{3k}\\right)^3=8N_0$",
+      "step": "$N(9)=8N_0$ (OR: $t=6$ hours, with a reason)",
       "marks": 1
      }
     ]
    }
   ],
   "topic": "Growth and decay",
-  "hint": "Separate the variables; the solution is an exponential."
+  "hint": "Separate the variables; the solution is an exponential.",
+  "model_answer": "*How much to write: about 9 lines · 6 minutes in all.*\n\n**(i)** Separate: $\\dfrac{dN}{N}=k\\,dt$, so $\\log N=kt+c$ and\n\n$$N=Ce^{kt}$$\n\n**(ii)** At $t=0$, $N=N_0$, so <u>$C=N_0$</u> and $N=N_0e^{kt}$.\n\n**(iii)** At $t=3$, $N=2N_0$, so <mark>$e^{3k}=2$</mark> and $k=\\dfrac13\\log2$.\n\n$$N(9)=N_0\\left(e^{3k}\\right)^3=\\boxed{8N_0}$$\n\n**OR:** $e^{kt}=4=2^2=\\left(e^{3k}\\right)^2$, so $t=6$ hours. It doubles every 3 hours, and 4 is two doublings.\n\n:::tip Your answer must contain\n- the separated form\n- $C=N_0$\n- $e^{3k}=2$\n- a reason in words for the last part\n:::\n\n**Marks are lost for:** writing $N(9)=3\\times2N_0=6N_0$. Equal times multiply; they do not add."
  },
  {
   "id": "maths-pyq25-04",
@@ -524,5 +526,724 @@
   ],
   "topic": "Homogeneous differential equations",
   "hint": "Divide by $x$ and test the right side as a function of $\\dfrac yx$; then put $y=vx$ and separate."
+ },
+ {
+  "id": "maths-ch-09-q13",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The sum of the order and the degree of $\\dfrac{d^2y}{dx^2}=\\left(1+\\dfrac{dy}{dx}\\right)^{1/3}$ is",
+  "topic": "Order and degree",
+  "hint": "Remove the fractional power first.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "not defined"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Cube both sides: $\\left(\\dfrac{d^2y}{dx^2}\\right)^3=1+\\dfrac{dy}{dx}$. Order 2, degree 3, sum 5."
+ },
+ {
+  "id": "maths-ch-09-q14",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Which function is a solution of $\\dfrac{d^2y}{dx^2}+4y=0$?",
+  "topic": "Verifying a solution",
+  "hint": "Differentiate each one twice and put it back.",
+  "options": [
+   "$e^{2x}$",
+   "$3\\sin2x$",
+   "$\\sin4x$",
+   "$x^2$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $y=3\\sin2x$ gives $y''=-12\\sin2x=-4y$. For $e^{2x}$, $y''=+4y$; for $\\sin4x$, $y''=-16y$."
+ },
+ {
+  "id": "maths-ch-09-q15",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "The integrating factor of $x\\dfrac{dy}{dx}+2y=x^2$, $x>0$, is",
+  "topic": "Integrating factor",
+  "hint": "Make the coefficient of $\\dfrac{dy}{dx}$ equal to 1.",
+  "options": [
+   "$x$",
+   "$x^2$",
+   "$e^{2x}$",
+   "$\\dfrac{1}{x^2}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Divide by $x$: $P=\\dfrac2x$. I.F. $=e^{2\\log x}=x^2$. ($e^{2x}$ is what you get if you forget to divide.)"
+ },
+ {
+  "id": "maths-ch-09-q16",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "A homogeneous equation has the form $\\dfrac{dx}{dy}=h\\left(\\dfrac xy\\right)$. Which substitution separates it directly?",
+  "topic": "Homogeneous equation",
+  "hint": "What single quantity does the right side depend on?",
+  "options": [
+   "$y=vx$",
+   "$x=vy$",
+   "$v=xy$",
+   "$x+y=v$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The equation is written in $\\dfrac xy$, so name that: $v=\\dfrac xy$, $x=vy$, $\\dfrac{dx}{dy}=v+y\\dfrac{dv}{dy}$."
+ },
+ {
+  "id": "maths-ch-09-q17",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Which equation is homogeneous?",
+  "topic": "Homogeneous equation",
+  "hint": "Give each term its degree.",
+  "options": [
+   "$\\dfrac{dy}{dx}=\\dfrac{x+y+1}{x-y}$",
+   "$\\dfrac{dy}{dx}=\\dfrac{x^2+y}{xy}$",
+   "$\\dfrac{dy}{dx}=\\dfrac{xy+y^2}{x^2}$",
+   "$\\dfrac{dy}{dx}=\\dfrac{x^3+y^2}{x^2y}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** In (C) every term has degree 2. Each of the others has a term of a different degree: $1$, $y$ and $y^2$."
+ },
+ {
+  "id": "maths-ch-09-q18",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The integrating factor of $\\dfrac{dy}{dx}-y\\tan x=\\sec x$ is",
+  "topic": "Integrating factor",
+  "hint": "Keep the sign of $P$.",
+  "options": [
+   "$\\sec x$",
+   "$\\cos x$",
+   "$\\tan x$",
+   "$e^{\\tan x}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $P=-\\tan x$, so I.F. $=e^{-\\log\\sec x}=\\cos x$. The minus sign turns $\\sec x$ into $\\cos x$."
+ },
+ {
+  "id": "maths-ch-09-q19",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "label": "PYQ-style",
+  "stem": "A body cools by $\\dfrac{dT}{dt}=-k(T-25)$ with $k>0$. After a very long time $T$ approaches",
+  "topic": "Growth and decay",
+  "hint": "Which value of $T$ makes the rate zero?",
+  "options": [
+   "$0$",
+   "$k$",
+   "$25$",
+   "$-25$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $T-25=Ce^{-kt}$, and $e^{-kt}\\to0$. So $T\\to25$, the temperature of the surroundings."
+ },
+ {
+  "id": "maths-ch-09-q20",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** $y=0$ is a solution of $\\dfrac{dy}{dx}=y^2$.<br>**Reason (R):** Every solution of $\\dfrac{dy}{dx}=y^2$ is got from $y=\\dfrac{-1}{x+C}$ by choosing $C$.",
+  "topic": "Variable separable",
+  "hint": "Put $y=0$ in the equation, then in the formula.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $y=0$ gives slope 0 and $y^2=0$: A is true. But no value of $C$ makes $\\dfrac{-1}{x+C}$ zero, so R is false. The solution $y=0$ was lost when we divided by $y^2$."
+ },
+ {
+  "id": "maths-ch-09-q21",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**Assertion (A):** $x^2\\dfrac{dy}{dx}=y^2+xy$ is a homogeneous differential equation.<br>**Reason (R):** $\\dfrac{dy}{dx}$ can be written as a function of $\\dfrac yx$ alone.",
+  "topic": "Homogeneous equation",
+  "hint": "Divide by $x^2$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $\\dfrac{dy}{dx}=\\left(\\dfrac yx\\right)^2+\\dfrac yx$. R is true, and it is exactly why the equation is homogeneous."
+ },
+ {
+  "id": "maths-ch-09-q22",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Verify that $y=xe^{2x}$ is a solution of $\\dfrac{d^2y}{dx^2}-4\\dfrac{dy}{dx}+4y=0$.",
+  "topic": "Verifying a solution",
+  "hint": "Take $e^{2x}$ out as a factor each time.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dy}{dx}$ and $\\dfrac{d^2y}{dx^2}$ correct",
+    "marks": 1
+   },
+   {
+    "step": "Substitution, LHS = 0 = RHS",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\nProduct rule: $\\dfrac{dy}{dx}=(1+2x)e^{2x}$\n\nAgain: <u>$\\dfrac{d^2y}{dx^2}=2e^{2x}+2(1+2x)e^{2x}=(4+4x)e^{2x}$</u>\n\nLHS:\n\n$$\\begin{aligned}&\\left[(4+4x)-4(1+2x)+4x\\right]e^{2x}\\\\&=\\left[4+4x-4-8x+4x\\right]e^{2x}\\\\&=0=\\text{RHS}\\end{aligned}$$\n\n<mark>So $y=xe^{2x}$ is a solution.</mark>\n\n:::tip Your answer must contain\n- both derivatives\n- the substitution written out\n- LHS = RHS and a closing line\n:::\n\n**Marks are lost for:** starting from “LHS = 0”, which is what you must show."
+ },
+ {
+  "id": "maths-ch-09-q23",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Find the general solution of $\\log\\left(\\dfrac{dy}{dx}\\right)=2x-3y$.",
+  "topic": "Variable separable",
+  "hint": "Undo the log first.",
+  "scheme": [
+   {
+    "step": "$e^{3y}dy=e^{2x}dx$",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{e^{3y}}{3}=\\dfrac{e^{2x}}{2}+C$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n<u>Undo the log</u>: $\\dfrac{dy}{dx}=e^{2x-3y}=e^{2x}\\cdot e^{-3y}$\n\nSeparate: <mark>$e^{3y}\\,dy=e^{2x}\\,dx$</mark>\n\nIntegrate: $\\dfrac{e^{3y}}{3}=\\dfrac{e^{2x}}{2}+c$\n\n$$\\boxed{2e^{3y}-3e^{2x}=C}$$\n\n:::tip Your answer must contain\n- the exponential form\n- the separated form\n- one constant\n:::\n\n**Marks are lost for:** $e^{2x-3y}=e^{2x}-e^{3y}$. Subtracting powers means dividing."
+ },
+ {
+  "id": "maths-ch-09-q24",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Find the integrating factor of $(1+x^2)\\dfrac{dy}{dx}+y=e^{\\tan^{-1}x}$, and use it to solve the equation.",
+  "topic": "Linear equation",
+  "hint": "The right side becomes a square of the I.F.",
+  "scheme": [
+   {
+    "step": "I.F. $=e^{\\tan^{-1}x}$",
+    "marks": 1
+   },
+   {
+    "step": "$y\\,e^{\\tan^{-1}x}=\\dfrac12e^{2\\tan^{-1}x}+C$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 6 lines · 4 minutes.*\n\nDivide by $1+x^2$: <u>$P=\\dfrac{1}{1+x^2}$</u>, $Q=\\dfrac{e^{\\tan^{-1}x}}{1+x^2}$\n\n<mark>I.F. $=e^{\\tan^{-1}x}$</mark>\n\n$$y\\,e^{\\tan^{-1}x}=\\int\\frac{e^{2\\tan^{-1}x}}{1+x^2}\\,dx$$\n\nPut $t=\\tan^{-1}x$:\n\n$$\\boxed{y\\,e^{\\tan^{-1}x}=\\frac12e^{2\\tan^{-1}x}+C}$$\n\n:::tip Your answer must contain\n- $P$ after dividing\n- I.F. $=e^{\\tan^{-1}x}$\n- the substitution $t=\\tan^{-1}x$\n:::\n\n**Marks are lost for:** forgetting to divide $Q$ by $1+x^2$."
+ },
+ {
+  "id": "maths-ch-09-q25",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "At every point $(x,y)$ of a curve the slope of the tangent is twice the slope of the line joining the point to the origin. The curve passes through $(1,3)$. Find its equation.",
+  "topic": "Curve from its slope",
+  "hint": "The line from the origin has slope $\\dfrac yx$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dy}{dx}=\\dfrac{2y}{x}$ and $y=Cx^2$",
+    "marks": 1
+   },
+   {
+    "step": "$C=3$, $y=3x^2$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 5 lines · 3 minutes.*\n\n<u>$\\dfrac{dy}{dx}=\\dfrac{2y}{x}$</u>\n\nSeparate: $\\dfrac{dy}{y}=\\dfrac{2\\,dx}{x}$, so $\\log|y|=2\\log|x|+\\log C$ and <mark>$y=Cx^2$</mark>.\n\nThrough $(1,3)$: $C=3$.\n\n$$\\boxed{y=3x^2}$$\n\n:::tip Your answer must contain\n- the equation from the words\n- the general solution\n- the value of $C$\n:::\n\n**Marks are lost for:** writing $2\\log x$ as $\\log2x$. It is $\\log x^2$."
+ },
+ {
+  "id": "maths-ch-09-q26",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Solve $2xy\\,dy=(x^2+y^2)\\,dx$, given that $y=0$ when $x=1$.",
+  "topic": "Homogeneous equation",
+  "hint": "Both sides have degree 2: put $y=vx$.",
+  "scheme": [
+   {
+    "step": "Homogeneous shown; $y=vx$ substituted",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{2v\\,dv}{1-v^2}=\\dfrac{dx}{x}$ and integrated",
+    "marks": 1
+   },
+   {
+    "step": "$x^2-y^2=Cx$; $C=1$, $x^2-y^2=x$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 10 lines · 6 minutes.*\n\n$$\\frac{dy}{dx}=\\frac{x^2+y^2}{2xy}$$\n\nEvery term has degree 2, so $F(\\lambda x,\\lambda y)=F(x,y)$: <u>homogeneous</u>.\n\nPut $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$:\n\n$$x\\frac{dv}{dx}=\\frac{1+v^2}{2v}-v=\\frac{1-v^2}{2v}$$\n\n<mark>$\\dfrac{2v\\,dv}{1-v^2}=\\dfrac{dx}{x}$</mark>\n\n$-\\log|1-v^2|=\\log|x|+c$, so $x(1-v^2)=C$.\n\nPut back $v=\\dfrac yx$: $x^2-y^2=Cx$.\n\nAt $x=1$, $y=0$: $C=1$.\n\n$$\\boxed{x^2-y^2=x}$$\n\n:::tip Your answer must contain\n- the test for homogeneous\n- the separated form\n- the minus sign in the log\n- $C=1$\n:::\n\n**Marks are lost for:** $\\displaystyle\\int\\dfrac{2v\\,dv}{1-v^2}=\\log|1-v^2|$, with the minus sign missing."
+ },
+ {
+  "id": "maths-ch-09-q27",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Find the particular solution of $\\dfrac{dy}{dx}+2y\\tan x=\\sin x$, given that $y=0$ when $x=\\dfrac\\pi3$.",
+  "topic": "Linear equation",
+  "hint": "I.F. $=e^{2\\log\\sec x}$.",
+  "scheme": [
+   {
+    "step": "I.F. $=\\sec^2x$",
+    "marks": 1
+   },
+   {
+    "step": "$y\\sec^2x=\\sec x+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C=-2$; $y=\\cos x-2\\cos^2x$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 5 minutes.*\n\n<u>Linear</u>, with $P=2\\tan x$ and $Q=\\sin x$.\n\nI.F. $=e^{\\int2\\tan x\\,dx}=e^{2\\log\\sec x}$ = <mark>$\\sec^2x$</mark>\n\n$$\\begin{aligned}y\\sec^2x&=\\int\\sin x\\sec^2x\\,dx\\\\&=\\int\\sec x\\tan x\\,dx\\\\&=\\sec x+C\\end{aligned}$$\n\nAt $x=\\dfrac\\pi3$, $y=0$: $0=2+C$, so $C=-2$.\n\nMultiply by $\\cos^2x$:\n\n$$\\boxed{y=\\cos x-2\\cos^2x}$$\n\n:::tip Your answer must contain\n- $P$ and $Q$\n- I.F. $=\\sec^2x$\n- $C=-2$\n- every term multiplied by $\\cos^2x$\n:::\n\n**Marks are lost for:** I.F. written as $2\\sec x$. A 2 in front of the log goes up as a power."
+ },
+ {
+  "id": "maths-ch-09-q28",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Solve $\\left(1+e^{x/y}\\right)dx+e^{x/y}\\left(1-\\dfrac xy\\right)dy=0$.",
+  "topic": "Homogeneous equation",
+  "hint": "$\\dfrac xy$ is inside: put $x=vy$.",
+  "scheme": [
+   {
+    "step": "Homogeneous; $x=vy$ substituted",
+    "marks": 1
+   },
+   {
+    "step": "$\\dfrac{1+e^v}{v+e^v}dv=-\\dfrac{dy}{y}$",
+    "marks": 1
+   },
+   {
+    "step": "$x+ye^{x/y}=C$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 10 lines · 7 minutes.*\n\n$$\\frac{dx}{dy}=\\frac{e^{x/y}\\left(\\frac xy-1\\right)}{1+e^{x/y}}$$\n\nOnly $\\dfrac xy$ appears, so it is <u>homogeneous</u>. Put $x=vy$, $\\dfrac{dx}{dy}=v+y\\dfrac{dv}{dy}$:\n\n$$\\begin{aligned}y\\frac{dv}{dy}&=\\frac{ve^v-e^v}{1+e^v}-v\\\\&=-\\frac{v+e^v}{1+e^v}\\end{aligned}$$\n\n<mark>$\\dfrac{1+e^v}{v+e^v}\\,dv=-\\dfrac{dy}{y}$</mark>\n\nThe top is the derivative of the bottom: $\\log|v+e^v|=-\\log|y|+\\log C$, so $y(v+e^v)=C$.\n\nPut back $v=\\dfrac xy$:\n\n$$\\boxed{x+y\\,e^{x/y}=C}$$\n\n:::tip Your answer must contain\n- $x=vy$ with $\\dfrac{dx}{dy}$\n- the separated form\n- $v$ replaced by $\\dfrac xy$\n:::\n\n**Marks are lost for:** using $y=vx$: the powers become $e^{1/v}$ and the integral does not come out."
+ },
+ {
+  "id": "maths-ch-09-q29",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "Solve $dx=(2\\cos y-x\\cot y)\\,dy$, $0<y<\\pi$, given that $x=0$ when $y=\\dfrac\\pi6$.",
+  "topic": "Linear equation in x",
+  "hint": "$x$ appears to the first power only: take $\\dfrac{dx}{dy}$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dx}{dy}+x\\cot y=2\\cos y$; I.F. $=\\sin y$",
+    "marks": 1
+   },
+   {
+    "step": "$x\\sin y=\\sin^2y+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C=-\\dfrac14$ and the solution",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n$$\\frac{dx}{dy}+x\\cot y=2\\cos y$$\n\n<u>Linear in $x$</u>, with $P=\\cot y$, $Q=2\\cos y$.\n\nI.F. $=e^{\\int\\cot y\\,dy}$ = <mark>$\\sin y$</mark>\n\n$$\\begin{aligned}x\\sin y&=\\int2\\sin y\\cos y\\,dy\\\\&=\\sin^2y+C\\end{aligned}$$\n\nAt $y=\\dfrac\\pi6$, $x=0$: $0=\\dfrac14+C$, so $C=-\\dfrac14$.\n\n$$\\boxed{x=\\sin y-\\frac{1}{4\\sin y}}$$\n\n:::tip Your answer must contain\n- the form $\\dfrac{dx}{dy}+Px=Q$\n- I.F. in $y$\n- $C=-\\dfrac14$\n:::\n\n**Marks are lost for:** writing the I.F. as $\\sin x$; dividing $\\sin^2y$ by $\\sin y$ but not $C$."
+ },
+ {
+  "id": "maths-ch-09-q30",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Money in an account grows continuously at 8 % per year. In how many years will ₹5,000 become ₹15,000? (Take $\\log3=1.0986$.)",
+  "topic": "Growth and decay",
+  "hint": "The first amount cancels.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{dP}{dt}=\\dfrac{2P}{25}$",
+    "marks": 1
+   },
+   {
+    "step": "$P=5000e^{2t/25}$",
+    "marks": 1
+   },
+   {
+    "step": "$t=\\dfrac{25\\log3}{2}\\approx13.7$ years",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\n**Given:** rate 8 % a year; $P_0=5000$, $P=15000$<br>\n**To find:** the time $t$\n\n$$\\frac{dP}{dt}=\\frac{8}{100}P=\\frac{2P}{25}$$\n\nSeparate: $\\dfrac{dP}{P}=\\dfrac{2}{25}\\,dt$, so <u>$P=Ce^{2t/25}$</u>.\n\nAt $t=0$, $P=5000$, so $C=5000$.\n\nNow $15000=5000\\,e^{2t/25}$ gives <mark>$\\dfrac{2t}{25}=\\log3$</mark>\n\n$$t=\\frac{25\\times1.0986}{2}$$\n\n$$\\boxed{t\\approx13.7\\text{ years}}$$\n\n:::tip Your answer must contain\n- $\\dfrac{dP}{dt}=\\dfrac{8P}{100}$\n- $C=5000$\n- $\\log3$, not $\\log15000$\n- the unit\n:::\n\n**Marks are lost for:** using the yearly formula $P(1.08)^t$. “Continuously” means a differential equation."
+ },
+ {
+  "id": "maths-ch-09-q31",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Find the particular solution of $x(1+y^2)\\,dx-y(1+x^2)\\,dy=0$, given that $y=1$ when $x=0$.",
+  "topic": "Variable separable",
+  "hint": "Divide by $(1+x^2)(1+y^2)$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac{y\\,dy}{1+y^2}=\\dfrac{x\\,dx}{1+x^2}$",
+    "marks": 1
+   },
+   {
+    "step": "$1+y^2=C(1+x^2)$",
+    "marks": 1
+   },
+   {
+    "step": "$C=2$; $y^2=2x^2+1$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 8 lines · 5 minutes.*\n\nDivide by $(1+x^2)(1+y^2)$ and multiply by 2:\n\n<mark>$\\dfrac{2y\\,dy}{1+y^2}=\\dfrac{2x\\,dx}{1+x^2}$</mark>\n\nEach top is the derivative of its bottom:\n\n$$\\log(1+y^2)=\\log(1+x^2)+\\log C$$\n\n<u>$1+y^2=C(1+x^2)$</u>\n\nAt $x=0$, $y=1$: $C=2$.\n\n$$\\boxed{y^2=2x^2+1}$$\n\n:::tip Your answer must contain\n- the separated form\n- both logs\n- $C=2$\n:::\n\n**Marks are lost for:** adding $C$ outside after removing the logs. $\\log C$ turns into a factor."
+ },
+ {
+  "id": "maths-ch-09-q32",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The volume of a spherical balloon grows at a constant rate. Its radius is 2 cm at first and 4 cm after 4 seconds. Find its radius after $t$ seconds, and the time when the radius is 6 cm.",
+  "topic": "From words to an equation",
+  "hint": "$\\dfrac{dV}{dt}=k$, not $kV$.",
+  "scheme": [
+   {
+    "step": "$\\dfrac43\\pi r^3=kt+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C$ and $k$ from the two conditions",
+    "marks": 1
+   },
+   {
+    "step": "$r=(14t+8)^{1/3}$; $t\\approx14.9$ s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 9 lines · 6 minutes.*\n\n$V=\\dfrac43\\pi r^3$ and <u>$\\dfrac{dV}{dt}=k$, a constant</u>:\n\n$$4\\pi r^2\\frac{dr}{dt}=k$$\n\nSeparate and integrate: <mark>$\\dfrac43\\pi r^3=kt+C$</mark>\n\nAt $t=0$, $r=2$: $C=\\dfrac{32\\pi}{3}$\n\nAt $t=4$, $r=4$: $\\dfrac{256\\pi}{3}=4k+\\dfrac{32\\pi}{3}$, so $k=\\dfrac{56\\pi}{3}$\n\nDivide by $\\dfrac{4\\pi}{3}$: $r^3=14t+8$\n\n$$\\boxed{r=(14t+8)^{1/3}\\text{ cm}}$$\n\nFor $r=6$: $216=14t+8$, so $t=\\dfrac{104}{7}\\approx14.9$ s.\n\n:::tip Your answer must contain\n- $\\dfrac{dV}{dt}=k$\n- both conditions used\n- $r^3=14t+8$\n- the time with its unit\n:::\n\n**Marks are lost for:** assuming the radius grows evenly (2 cm in 4 s, so 6 cm at 8 s). The balloon swells more and more slowly."
+ },
+ {
+  "id": "maths-ch-09-q33",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Show that $x\\dfrac{dy}{dx}=y-x\\cos^2\\dfrac yx$ is homogeneous. Find its particular solution, given that $y=\\dfrac\\pi4$ when $x=1$, and the value of $y$ when $x=e$.",
+  "topic": "Homogeneous equation",
+  "hint": "After $y=vx$ you meet $\\sec^2v$.",
+  "scheme": [
+   {
+    "step": "Test for homogeneous shown",
+    "marks": 1
+   },
+   {
+    "step": "$y=vx$; $\\sec^2v\\,dv=-\\dfrac{dx}{x}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\tan v=-\\log|x|+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C=1$; $\\tan\\dfrac yx=1-\\log|x|$",
+    "marks": 1
+   },
+   {
+    "step": "$y=0$ at $x=e$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**Test.** $F(x,y)=\\dfrac yx-\\cos^2\\dfrac yx$\n\n$$F(\\lambda x,\\lambda y)=\\frac{\\lambda y}{\\lambda x}-\\cos^2\\frac{\\lambda y}{\\lambda x}=F(x,y)$$\n\n<u>So the equation is homogeneous.</u>\n\n**Substitute** $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$:\n\n$$\\begin{aligned}v+x\\frac{dv}{dx}&=v-\\cos^2v\\\\\\sec^2v\\,dv&=-\\frac{dx}{x}\\end{aligned}$$\n\n**Integrate:** <mark>$\\tan v=-\\log|x|+C$</mark>, that is\n\n$$\\tan\\frac yx=C-\\log|x|$$\n\n**Condition:** $x=1$, $y=\\dfrac\\pi4$: $1=C-0$, so $C=1$.\n\n$$\\boxed{\\tan\\frac yx=1-\\log|x|}$$\n\n**At $x=e$:** $\\tan\\dfrac ye=1-1=0$, so $y=0$ (following the curve from $x=1$).\n\n:::tip Your answer must contain\n- the $\\lambda$ test\n- $\\sec^2v\\,dv=-\\dfrac{dx}{x}$\n- $C=1$\n- $y=0$ at $x=e$\n:::\n\n**Marks are lost for:** saying “homogeneous” without the test; putting $v=\\dfrac\\pi4$ at $x=1$ without saying that $v=\\dfrac yx$."
+ },
+ {
+  "id": "maths-ch-09-q34",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "Solve $x\\log x\\,\\dfrac{dy}{dx}+y=2\\log x$, $x>1$, given that $y=3$ when $x=e$. Find $y$ when $x=e^2$.",
+  "topic": "Linear equation",
+  "hint": "$\\displaystyle\\int\\dfrac{dx}{x\\log x}$: put $t=\\log x$.",
+  "scheme": [
+   {
+    "step": "Standard form with $P$ and $Q$",
+    "marks": 1
+   },
+   {
+    "step": "I.F. $=\\log x$",
+    "marks": 1
+   },
+   {
+    "step": "$y\\log x=(\\log x)^2+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C=2$ and the solution",
+    "marks": 1
+   },
+   {
+    "step": "$y=3$ at $x=e^2$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 13 lines · 9 minutes.*\n\n**Standard form** (divide by $x\\log x$):\n\n$$\\frac{dy}{dx}+\\frac{1}{x\\log x}\\,y=\\frac2x$$\n\n<u>$P=\\dfrac{1}{x\\log x}$, $Q=\\dfrac2x$</u>\n\n**Integrating factor.** With $t=\\log x$, $\\displaystyle\\int P\\,dx=\\int\\frac{dt}{t}=\\log t$, so\n\n<mark>I.F. $=e^{\\log(\\log x)}=\\log x$</mark>\n\n**Solution:**\n\n$$\\begin{aligned}y\\log x&=\\int\\frac{2\\log x}{x}\\,dx\\\\&=(\\log x)^2+C\\end{aligned}$$\n\n**Condition:** at $x=e$, $\\log x=1$ and $y=3$: $3=1+C$, so $C=2$.\n\n$$\\boxed{y=\\log x+\\frac{2}{\\log x}}$$\n\n**At $x=e^2$:** $\\log x=2$, so $y=2+1=3$ again.\n\n:::tip Your answer must contain\n- the standard form\n- I.F. $=\\log x$\n- the integral of $\\dfrac{2\\log x}{x}$\n- $C=2$\n- $y=3$\n:::\n\n**Marks are lost for:** I.F. left as $e^{\\log(\\log x)}$, or simplified to $x$."
+ },
+ {
+  "id": "maths-ch-09-q35",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "A drip supplies a medicine at 8 mg per hour. The body removes it at a rate proportional to the amount $A$ present, so that $\\dfrac{dA}{dt}=8-0.2A$, with $A=0$ at $t=0$. (a) Find $A$ as a function of $t$. (b) After how many hours does $A$ reach 30 mg? (c) Show that $A$ never reaches 40 mg. (Take $\\log2=0.693$.)",
+  "topic": "Linear equation",
+  "hint": "I.F. $=e^{0.2t}$.",
+  "scheme": [
+   {
+    "step": "I.F. $=e^{0.2t}$",
+    "marks": 1
+   },
+   {
+    "step": "$Ae^{0.2t}=40e^{0.2t}+C$",
+    "marks": 1
+   },
+   {
+    "step": "$A=40(1-e^{-0.2t})$",
+    "marks": 1
+   },
+   {
+    "step": "$t=5\\log4\\approx6.9$ h",
+    "marks": 1
+   },
+   {
+    "step": "$40-A=40e^{-0.2t}>0$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 9 minutes.*\n\n**(a)** <u>Linear</u>: $\\dfrac{dA}{dt}+0.2A=8$, I.F. $=e^{0.2t}$\n\n$$\\begin{aligned}A\\,e^{0.2t}&=\\int8e^{0.2t}\\,dt\\\\&=40e^{0.2t}+C\\end{aligned}$$\n\nAt $t=0$, $A=0$: $C=-40$.\n\n<mark>$A=40\\left(1-e^{-0.2t}\\right)$</mark>\n\n**(b)** $30=40\\left(1-e^{-0.2t}\\right)$, so $e^{-0.2t}=\\dfrac14$\n\n$$0.2t=\\log4=2(0.693)$$\n\n$$\\boxed{t\\approx6.9\\text{ hours}}$$\n\n**(c)** $40-A=40e^{-0.2t}$. An exponential is always positive, so $A<40$ at every time. The amount comes as close as we like to 40 mg and never reaches it.\n\n:::tip Your answer must contain\n- the I.F. or the separated form\n- $C=-40$\n- $\\log4=2\\log2$\n- the reason: $e^{-0.2t}>0$\n:::\n\n**Marks are lost for:** $\\displaystyle\\int8e^{0.2t}dt=8e^{0.2t}$, without dividing by 0.2."
+ },
+ {
+  "id": "maths-ch-09-q36",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Solve $\\dfrac{dy}{dx}=\\dfrac{2x+y}{x-2y}$, given that $y=0$ when $x=1$.",
+  "topic": "Homogeneous equation",
+  "hint": "Split $\\dfrac{1-2v}{1+v^2}$ into two integrals.",
+  "scheme": [
+   {
+    "step": "Homogeneous; $y=vx$",
+    "marks": 1
+   },
+   {
+    "step": "$x\\dfrac{dv}{dx}=\\dfrac{2(1+v^2)}{1-2v}$",
+    "marks": 1
+   },
+   {
+    "step": "Separated and split",
+    "marks": 1
+   },
+   {
+    "step": "$\\tan^{-1}v-\\log(1+v^2)=2\\log|x|+C$",
+    "marks": 1
+   },
+   {
+    "step": "$C=0$; answer in $x$ and $y$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 15 lines · 10 minutes.*\n\nEvery term has degree 1, so $F(\\lambda x,\\lambda y)=F(x,y)$: <u>homogeneous</u>.\n\nPut $y=vx$, $\\dfrac{dy}{dx}=v+x\\dfrac{dv}{dx}$:\n\n$$\\begin{aligned}x\\frac{dv}{dx}&=\\frac{2+v}{1-2v}-v\\\\&=\\frac{2(1+v^2)}{1-2v}\\end{aligned}$$\n\nSeparate and split:\n\n<mark>$\\dfrac{dv}{1+v^2}-\\dfrac{2v\\,dv}{1+v^2}=\\dfrac{2\\,dx}{x}$</mark>\n\nIntegrate:\n\n$$\\tan^{-1}v-\\log(1+v^2)=2\\log|x|+C$$\n\nSince $\\log(1+v^2)+\\log x^2=\\log(x^2+y^2)$:\n\n$$\\tan^{-1}\\frac yx=\\log(x^2+y^2)+C$$\n\nAt $x=1$, $y=0$: $0=0+C$, so $C=0$.\n\n$$\\boxed{\\tan^{-1}\\frac yx=\\log(x^2+y^2)}$$\n\n:::tip Your answer must contain\n- the test\n- $x\\dfrac{dv}{dx}$ simplified\n- two separate integrals\n- logs combined, $C=0$\n:::\n\n**Marks are lost for:** trying to integrate $\\dfrac{1-2v}{1+v^2}$ in one piece."
+ },
+ {
+  "id": "maths-ch-09-q37",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "The tangent at any point $(x,y)$ of a curve, $x>0$, cuts the $y$-axis at a height equal to $x^2$. (a) Show that $\\dfrac{dy}{dx}-\\dfrac yx=-x$. (b) Solve it. (c) Find the member that passes through $(1,2)$, and its highest point.",
+  "topic": "Curve from its slope",
+  "hint": "The tangent at $(x,y)$ meets the $y$-axis at $y-x\\dfrac{dy}{dx}$.",
+  "scheme": [
+   {
+    "step": "Intercept $y-x\\dfrac{dy}{dx}=x^2$; equation shown",
+    "marks": 1
+   },
+   {
+    "step": "I.F. $=\\dfrac1x$",
+    "marks": 1
+   },
+   {
+    "step": "$y=Cx-x^2$",
+    "marks": 1
+   },
+   {
+    "step": "$y=3x-x^2$",
+    "marks": 1
+   },
+   {
+    "step": "Highest point $\\left(\\dfrac32,\\dfrac94\\right)$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: about 14 lines · 10 minutes.*\n\n**(a)** The tangent at $(x,y)$ is $Y-y=\\dfrac{dy}{dx}(X-x)$. At $X=0$, <u>$Y=y-x\\dfrac{dy}{dx}$</u>.\n\nThis equals $x^2$: $y-x\\dfrac{dy}{dx}=x^2$. Divide by $-x$:\n\n$$\\frac{dy}{dx}-\\frac yx=-x$$\n\n**(b)** Linear, $P=-\\dfrac1x$: <mark>I.F. $=e^{-\\log x}=\\dfrac1x$</mark>\n\n$$\\frac yx=\\int(-x)\\cdot\\frac1x\\,dx=-x+C$$\n\n$$\\boxed{y=Cx-x^2}$$\n\n**(c)** Through $(1,2)$: $2=C-1$, so $C=3$ and $y=3x-x^2$.\n\n$\\dfrac{dy}{dx}=3-2x=0$ at $x=\\dfrac32$, and $\\dfrac{d^2y}{dx^2}=-2<0$. The highest point is $\\left(\\dfrac32,\\dfrac94\\right)$.\n\n:::tip Your answer must contain\n- the intercept $y-x\\dfrac{dy}{dx}$\n- I.F. $=\\dfrac1x$, not $x$\n- $C=3$\n- the maximum tested\n:::\n\n**Marks are lost for:** the sign of $P$: with $P=-\\dfrac1x$ the I.F. is $\\dfrac1x$."
+ },
+ {
+  "id": "maths-ch-09-q38",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "PYQ-style",
+  "stem": "**The soup on the table.** A bowl of soup is at 85 °C when it is put on a table. The room stays at 25 °C. The temperature $T$ of the soup falls at a rate proportional to its difference from the room temperature. After 10 minutes the soup is at 65 °C. (Take $\\log2=0.693$, $\\log3=1.099$.)",
+  "topic": "Newton's law of cooling",
+  "hint": "Follow the gap $T-25$, not $T$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the differential equation for $T$.",
+    "marks": 1,
+    "model_answer": "$\\dfrac{dT}{dt}=-k(T-25)$, $k>0$.",
+    "scheme": [
+     {
+      "step": "$\\dfrac{dT}{dt}=-k(T-25)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Solve it, using the temperature at the start.",
+    "marks": 1,
+    "model_answer": "$T-25=Ce^{-kt}$ and $C=60$, so $T=25+60e^{-kt}$.",
+    "scheme": [
+     {
+      "step": "$T=25+60e^{-kt}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the temperature after 20 minutes.<br>**OR** After how many minutes is the soup at 45 °C?",
+    "marks": 2,
+    "model_answer": "$e^{-10k}=\\dfrac23$, so $T=25+60\\times\\dfrac49\\approx51.7$ °C.<br>**OR:** $e^{-kt}=\\dfrac13$, so $t=\\dfrac{10\\log3}{\\log3-\\log2}\\approx27$ minutes.",
+    "scheme": [
+     {
+      "step": "$e^{-10k}=\\dfrac23$",
+      "marks": 1
+     },
+     {
+      "step": "$T\\approx51.7$ °C (OR: about 27 minutes)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 10 lines · 7 minutes in all.*\n\n**(i)** With $k>0$:\n\n$$\\frac{dT}{dt}=-k(T-25)$$\n\n**(ii)** Separate and integrate: $\\log(T-25)=-kt+c$, so $T-25=Ce^{-kt}$. At $t=0$ the gap is $85-25$, so <u>$C=60$</u>:\n\n$$T=25+60e^{-kt}$$\n\n**(iii)** At $t=10$: $40=60e^{-10k}$, so <mark>$e^{-10k}=\\dfrac23$</mark>.\n\nAt $t=20$: $T=25+60\\left(\\dfrac23\\right)^2$\n\n$$\\boxed{T\\approx51.7\\ ^\\circ\\text{C}}$$\n\n**OR:** At 45 °C the gap is 20, so $e^{-kt}=\\dfrac13$ and $kt=\\log3$. From above $10k=\\log3-\\log2=0.406$.\n\n$$t=\\frac{10\\times1.099}{0.406}\\approx27\\text{ minutes}$$\n\n:::tip Your answer must contain\n- the gap $T-25$ in the equation\n- $C=60$, not 85\n- $e^{-10k}=\\dfrac23$\n- the room temperature added back\n:::\n\n**Marks are lost for:** saying it falls 20 °C every 10 minutes, which gives 45 °C at 20 minutes."
+ },
+ {
+  "id": "maths-ch-09-q39",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "PYQ-style",
+  "stem": "**A cold in the hostel.** A hostel has 500 students. The number $x$ who have caught a cold grows at a rate proportional both to those who have it and to those who do not: $\\dfrac{dx}{dt}=kx(500-x)$, with $t$ in days. At first 5 students have it. After 4 days, 50 have caught it.",
+  "topic": "Variable separable with partial fractions",
+  "hint": "Solve for the ratio $\\dfrac{x}{500-x}$ and keep it as a ratio.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write $\\dfrac{1}{x(500-x)}$ in partial fractions.",
+    "marks": 1,
+    "model_answer": "$\\dfrac{1}{500}\\left[\\dfrac1x+\\dfrac{1}{500-x}\\right]$",
+    "scheme": [
+     {
+      "step": "$\\dfrac{1}{500}\\left[\\dfrac1x+\\dfrac{1}{500-x}\\right]$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the general solution of the differential equation.",
+    "marks": 1,
+    "model_answer": "$\\log\\dfrac{x}{500-x}=500kt+c$, or $\\dfrac{x}{500-x}=Ce^{500kt}$.",
+    "scheme": [
+     {
+      "step": "$\\dfrac{x}{500-x}=Ce^{500kt}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How many students have caught the cold after 8 days?<br>**OR** After how many days has half the hostel caught it? (Take $\\log11=2.398$, $\\log99=4.595$.)",
+    "marks": 2,
+    "model_answer": "$C=\\dfrac{1}{99}$ and $e^{2000k}=11$. After 8 days $\\dfrac{x}{500-x}=\\dfrac{121}{99}=\\dfrac{11}{9}$, so $x=275$.<br>**OR:** the ratio is 1, so $e^{500kt}=99$ and $t=\\dfrac{4\\times4.595}{2.398}\\approx7.7$ days.",
+    "scheme": [
+     {
+      "step": "$C=\\dfrac{1}{99}$ and $e^{2000k}=11$",
+      "marks": 1
+     },
+     {
+      "step": "275 students (OR: about 7.7 days)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: about 11 lines · 8 minutes in all.*\n\n**(i)**\n\n$$\\frac{1}{x(500-x)}=\\frac{1}{500}\\left[\\frac1x+\\frac{1}{500-x}\\right]$$\n\n**(ii)** Separate: $\\dfrac{dx}{x(500-x)}=k\\,dt$. Integrate:\n\n$$\\log\\frac{x}{500-x}=500kt+c$$\n\nso <u>$\\dfrac{x}{500-x}=Ce^{500kt}$</u>.\n\n**(iii)** At $t=0$: $C=\\dfrac{5}{495}=\\dfrac{1}{99}$.\n\nAt $t=4$: $\\dfrac{50}{450}=\\dfrac19=\\dfrac{1}{99}e^{2000k}$, so <mark>$e^{2000k}=11$</mark>.\n\nAt $t=8$: $\\dfrac{x}{500-x}=\\dfrac{11^2}{99}=\\dfrac{11}{9}$, so $9x=5500-11x$\n\n$$\\boxed{x=275}$$\n\n**OR:** Half the hostel means $\\dfrac{x}{500-x}=1$, so $e^{500kt}=99$. Since $e^{500k}=11^{1/4}$, $t=\\dfrac{4\\log99}{\\log11}\\approx7.7$ days.\n\n:::tip Your answer must contain\n- the partial fractions\n- the minus sign handled in $\\displaystyle\\int\\dfrac{dx}{500-x}$\n- $C=\\dfrac{1}{99}$\n- $11^2$, not $2\\times11$\n:::\n\n**Marks are lost for:** $\\displaystyle\\int\\dfrac{dx}{500-x}=\\log|500-x|$, with the minus sign missing."
  }
 ]

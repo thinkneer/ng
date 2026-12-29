@@ -2739,6 +2739,32 @@
    "origin": "Old English slifan, 'to cleave, split'."
   },
   {
+   "id": "slope-field",
+   "word": "slope field",
+   "kind": "term",
+   "pos": "noun",
+   "say": "slohp feeld",
+   "short": "many short dashes, each with the slope the equation gives there",
+   "senses": [
+    {
+     "meaning": "A picture of an equation dy/dx = F(x, y): at many points a short line is drawn with slope F(x, y). Solution curves follow these lines.",
+     "example": "In the slope field of dy/dx = x − y every dash on the line y = x is flat.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "synonyms": [
+    "direction field"
+   ],
+   "tip": "It shows slopes, not solutions: a solution is a curve you thread through the dashes.",
+   "related": [
+    "differential-equation",
+    "slope"
+   ]
+  },
+  {
    "id": "sludge",
    "word": "sludge",
    "kind": "term",
@@ -4205,6 +4231,29 @@
    "origin": "Latin status, 'standing, condition'.",
    "related": [
     "progressive"
+   ]
+  },
+  {
+   "id": "steady-state",
+   "word": "steady state",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STED-ee stayt",
+   "short": "the level at which nothing changes, because what enters equals what leaves",
+   "senses": [
+    {
+     "meaning": "The value at which a changing quantity stays constant because it gains and loses at the same rate. It is found by putting the rate of change equal to zero.",
+     "example": "At 12 mg an hour in and 0.3A out, the steady state is 40 mg.",
+     "subject": "maths",
+     "classes": [
+      "12"
+     ]
+    }
+   ],
+   "tip": "Steady does not mean still: things keep coming in and going out.",
+   "related": [
+    "differential-equation",
+    "initial-condition"
    ]
   },
   {
