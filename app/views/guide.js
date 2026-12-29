@@ -5,7 +5,7 @@
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
-import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo } from '../guide.js';
+import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo, logoFor } from '../guide.js';
 
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
 const dated = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
@@ -156,6 +156,8 @@ const since = (iso) => (Date.now() - new Date(iso)) / 864e5;
 const weeklyDue = (st) => !!(st.check.length && st.start && since(st.start.created_at) >= 7 && !(st.weeks[0] && since(st.weeks[0].date) < 7));
 
 const FACE = '<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#FFD36B"/><g fill="none" stroke="#3A2A10" stroke-width="3" stroke-linecap="round"><path d="M21 27v.1M39 27v.1" stroke-width="6"/><path d="M22 36q8 8 16 0"/></g></svg>';
+/** The day's own picture (kept with the guide), or the friend's face until it has one. */
+const picture = (st, name) => { const art = logoFor(st, name); return art ? `<i class="gd__logo"><img alt="" src="data:image/svg+xml,${encodeURIComponent(art)}"></i>` : `<i>${FACE}</i>`; };
 export const HUES = [265, 205, 160, 340, 190, 25, 290]; // one colour a day, Sunday first
 const hueOf = (d) => HUES[new Date(`${d}T12:00`).getDay()];
 const shift = (d, n) => { const x = new Date(`${d}T12:00`); x.setDate(x.getDate() + n); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
@@ -175,11 +177,11 @@ function homeHtml(st, mine) {
   const monday = shift(today, -((new Date(`${today}T12:00`).getDay() + 6) % 7));
   const week = [0, 1, 2, 3, 4, 5, 6].map((i) => shift(monday, i)).filter((d) => d === today || st.plans.some((p) => p.date === d)).map((d) => {
     const x = dayOf(st, d), when = new Date(`${d}T12:00`);
-    return `<a class="gd__wk" href="#/guide/day-${d}" ${d === today ? 'aria-current="date"' : ''} style="--h:${hueOf(d)}"><span class="gd__date"><small>${when.toLocaleDateString('en-IN', { weekday: 'short' })}</small>${when.getDate()}</span><i>${FACE}</i><span class="gd__wkt"><b>${esc(x.name)}</b><small>${x.done ? `${x.done} of ${x.plan.acts.length} done` : size(x)}</small></span>${d === today ? '<em>Today</em>' : ''}${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
+    return `<a class="gd__wk" href="#/guide/day-${d}" ${d === today ? 'aria-current="date"' : ''} style="--h:${hueOf(d)}"><span class="gd__date"><small>${when.toLocaleDateString('en-IN', { weekday: 'short' })}</small>${when.getDate()}</span>${picture(st, x.name)}<span class="gd__wkt"><b>${esc(x.name)}</b><small>${x.done ? `${x.done} of ${x.plan.acts.length} done` : size(x)}</small></span>${d === today ? '<em>Today</em>' : ''}${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
   }).join('');
   const link = (to, title, sub) => `<a class="list__item" href="#/guide/${to}"><span class="list__body"><span class="list__title">${esc(title)}</span><span class="list__sub">${esc(sub)}</span></span>${icon('chevronRight', { class: 'chev', size: 20 })}</a>`;
   return `<p class="gd__label">Today · ${dated(today)}</p>
-    <section class="gd__hero" style="--h:${hueOf(today)}"><div class="gd__herotop"><i>${FACE}</i><div><h2>${esc(t.name)}</h2><p>${all ? 'All done for today' : t.done ? `${t.done} of ${n} done` : size(t)}</p></div></div>
+    <section class="gd__hero" style="--h:${hueOf(today)}"><div class="gd__herotop">${picture(st, t.name)}<div><h2>${esc(t.name)}</h2><p>${all ? 'All done for today' : t.done ? `${t.done} of ${n} done` : size(t)}</p></div></div>
       ${n ? `<a class="gd__startbtn" href="#/guide/play">${all ? 'See your stars' : t.done ? 'Carry on' : 'Start'}</a>` : ''}
       ${logs ? `<div class="gd__logs">${logs}</div>` : ''}</section>
     ${weeklyDue(st) ? `<div class="list mt-3">${link('log', 'A short check, once a week', 'How is it now, next to the start?')}</div>` : ''}

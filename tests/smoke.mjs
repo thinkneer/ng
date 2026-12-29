@@ -97,6 +97,7 @@ async function privateGuide(page) {
     { id: 'p1', kind: 'page', slug: 'one', section: 'Part A', sort: 1, title: 'Page one', line: 'A line', body: ':::tip Try\nThis.\n:::\n\n```ng-video\nid: v\ntitle: A clip\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
     { id: 'p5', kind: 'page', slug: 'tile', section: '', sort: 2, title: 'Tile', line: 'My line', art: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 5"><circle r="4"/></svg>', body: '-' },
     { id: 'p6', kind: 'page', slug: 'how-walk', section: '', sort: 2, title: 'Walk', art: '<svg viewBox="0 0 10 10"><circle r="4"/></svg>', body: '```ng-video\nid: w\ntitle: A walk\nyoutube: https://www.youtube.com/watch?v=AAAAAAAAAAA\nchannel: C\n```' },
+    { id: 'p7', kind: 'page', slug: 'logo-rain-day', section: '', sort: 2, title: 'Rain day', art: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle r="4"/></svg>', body: '-' },
     { id: 'p2', kind: 'page', slug: 'day', section: '', sort: 2, title: 'Day', body: 'Weather: Sun | Rain | Wind\nMood: Good | Bad\n## Trip\nLeft: time\nBack: time\no Road: Smooth | Bumpy | Closed\n* Seen: words' },
     { id: 'd1', kind: 'ask', ask: 'Weather: Rain\nOld words', about: 'day:2026-01-02', body: '', status: 'done', created_at: '2026-01-02T00:00:00Z' },
     { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
@@ -109,6 +110,7 @@ async function privateGuide(page) {
   await page.goto(BASE + '#/guide/day-' + await page.evaluate(async () => (await import('./app/views/guide.js')).ymd())); await page.waitForSelector('[data-act="0"] .gd__draw svg', { state: 'attached' }); await page.click('[data-act="0"] summary'); await page.waitForSelector('[data-act="0"] .ngv__play');
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__hero');
   say(await page.locator('.gd h1').innerText() === 'My title' && await page.locator('.gd__hero h2').innerText() === 'Rain day' && /2 tasks · 9 min/.test(await page.locator('.gd__hero').innerText()) && await page.locator('.gd__startbtn').innerText() === 'Start', "the front page does not open on today's tasks");
+  say(await page.locator('.gd__hero .gd__logo img').count() === 1, "the day's own picture is missing");
   say(await page.locator('.gd__wk[aria-current]').count() === 1 && !await page.locator('.gd textarea, .gd input').count(), 'the week is missing, or the front page asks for notes');
   const kept = () => page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
   const saves = (n, text) => page.waitForFunction(async ([i, t]) => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about))[i]?.ask === t, [n, text]);
