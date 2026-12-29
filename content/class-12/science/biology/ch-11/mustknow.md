@@ -22,6 +22,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Expanding pyramid:** broad base, triangular.
 - **Stable pyramid:** bell-shaped.
 - **Declining pyramid:** narrow base, urn-shaped.
+- **Community in ecology:** populations of different species interacting in one area.
 - **Population density measures:** numbers, per cent cover, biomass, relative density.
 - **Tiger census:** pugmarks and faecal pellets.
 - **Natality and immigration:** add to population.
@@ -38,6 +39,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Commensalism signs:** one gains, other unaffected (+, 0).
 - **Amensalism signs:** one harmed, other unaffected (−, 0).
 - **Gause's competitive exclusion principle:** two closely related competing species cannot coexist indefinitely.
+- **Competition, defined by r:** one species' fitness (r) falls when another is present.
 - **Competitive release:** a species expands its range when its competitor is removed.
 - **Resource partitioning:** coexistence by different use of resources (MacArthur's warblers).
 - **Interference competition:** one species lowers the feeding efficiency of another.
@@ -59,7 +61,11 @@ $dN/dt = rN$; $N_t = N_0 e^{rt}$; $r = b - d$.
 :::
 
 :::formula Logistic growth
-$dN/dt = rN\,(K - N)/K$; growth stops when $N = K$.
+$dN/dt = rN\,(K - N)/K$; fastest at $N = K/2$, stops at $N = K$.
+:::
+
+:::formula Doubling time
+$t = 0.693/r$, so $r = 0.693/t$ (doubles in 3 years: $r = 0.231$ per year).
 :::
 
 :::formula Per capita birth rate
@@ -79,6 +85,7 @@ Name the interaction + sign (+/−/0) for each partner [1] → one NCERT example
 ## Quick 1-mark facts (MCQ, A–R)
 
 - r of Norway rat: 0.015; flour beetle: 0.12; India (1981): 0.0205.
+- Insects that feed on plants: nearly 25% of all insects.
 - Prickly pear cactus in Australia controlled by: a cactus-feeding moth.
 - Paine removed *Pisaster* (starfish): over 10 invertebrate species went extinct in a year.
 - Monarch butterfly is distasteful because of: chemicals from a poisonous weed eaten as caterpillar.
@@ -105,6 +112,14 @@ J-shaped = exponential (unlimited resources); S-shaped = logistic (limited, leve
 
 :::tip Parasite adaptations
 Parasites lose unnecessary sense organs and digestive system; they gain suckers and high reproduction.
+:::
+
+:::tip Per capita sums
+Divide by the number at the start (20 lotus), not the final number (28). Write the unit of time.
+:::
+
+:::tip Clown fish and anemone
+NCERT lists it as commensalism (+/0). Write that in the exam.
 :::
 
 :::tip Deleted part
