@@ -243,22 +243,31 @@ function dailyView(route, st, mine, renderMarkdown, cards) {
   return null;
 }
 
+/** The doors to the picture cards, '' when there are none: they are kept on the phone, so they open without the internet too. */
+async function doors() {
+  store.set('guide.back', undefined);
+  try { const [{ loadDeck, loadOwn, staleDeck }, { cardDoors }] = await Promise.all([import('../deck.js'), import('./guide-cards.js'), ensureCss('styles/deck.css')]); staleDeck(); await loadOwn(); return cardDoors(await loadDeck()); } catch { return ''; }
+}
+/** The front page when the day cannot be fetched. */
+const noNet = (cards) => ({ title: guideName(), largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
+  html: html`<div class="gd">${largeTitle(guideName(), { eyebrow: '' })}<div class="notice">${raw(icon('wifiOff'))}<div><strong>No connection just now.</strong> Today's tasks and notes need it. The cards work without it.</div></div>${raw(cards)}<p class="mt-3"><button class="btn btn--sm" type="button" data-retry>Try again</button></p></div>`,
+  mount: (el) => { el.querySelector('[data-retry]').onclick = () => window.dispatchEvent(new HashChangeEvent('hashchange')); } });
+
 export async function guide(route) {
   if (route.sub === 'play') return (await import('./guide-play.js')).guidePlay();
   if (/^cards-/.test(route.sub || '')) return (await import('./guide-cards.js')).guideCards(route.sub.slice(6));
   const mine = canSee();
+  if (!navigator.onLine && store.get('session', null)?.db) { const c = route.sub ? '' : await doors(); if (c) return noNet(c); throw new Error('offline'); }
   if (!mine && !(await mayRead())) return { ...gone(''), back: '#/home' };
-  const st = await load();
+  let st;
+  try { st = await load(); } catch (err) { const c = route.sub ? '' : await doors(); if (c) return noNet(c); throw new Error(errText(err)); }
   if (st.missing) return { title: guideName(), largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
     html: html`${largeTitle(guideName(), { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
   const daily = mine || st.helper;
   if (daily && /^(sheet-\d+|summary)$/.test(route.sub || '')) { const v = (await import('./guide-sheets.js')).guideSheets(route.sub, st); return v || gone(''); }
   const { renderMarkdown, cleanSvg } = await import('../markdown.js');
   let cards = '';
-  if (daily && !route.sub) { // the doors to the picture cards; the page does not fail for them
-    store.set('guide.back', undefined);
-    try { const [{ loadDeck, loadOwn, staleDeck }, { cardDoors }] = await Promise.all([import('../deck.js'), import('./guide-cards.js'), ensureCss('styles/deck.css')]); staleDeck(); await loadOwn(); cards = cardDoors(await loadDeck()); } catch { /* none today */ }
-  }
+  if (daily && !route.sub) cards = await doors(); // the page does not fail for them
   if (daily) { const v = dailyView(route, st, mine, renderMarkdown, cards); if (v) return v; }
   if (route.sub === 'pages' && !daily) return gone('');
   const slug = !route.sub || route.sub === 'pages' ? 'home' : route.sub, p = st.pages.find((x) => x.slug === slug);

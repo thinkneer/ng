@@ -2,10 +2,10 @@
 // the private pages 'deck-…' of app/guide.js, never in the repo. They are kept on the phone too, so the cards open at once and
 // without the internet. A member's own photo and voice for a card stay on that phone (IndexedDB 'ng-cards') and go nowhere.
 import { store } from './store.js';
-import { deckRows } from './guide.js';
+import { deckRows, mayHelp } from './guide.js';
 import { speak } from './speak.js';
 
-const me = () => store.get('session', null)?.id || 'local';
+const me = () => store.get('session', null)?.uid || 'local';
 const cells = (l) => l.split('|').map((x) => x.trim());
 /** "## a | b" heads and the lines under each: [{ head: [...], rows: [[...]] }] */
 const parts = (t = '') => t.split(/^## /m).slice(1).map((p) => { const [h, ...r] = p.trim().split('\n'); return { head: cells(h), rows: r.filter((l) => l.includes('|')).map(cells) }; });
@@ -43,6 +43,10 @@ const keyOf = (id) => `${me()}:${id}`;
 let own = new Map(), urls = new Map();
 const urlOf = (blob) => { if (!urls.has(blob)) urls.set(blob, URL.createObjectURL(blob)); return urls.get(blob); };
 export async function loadOwn() {
+  try { // until 30 Dec 2026 they were kept under 'local:' whoever was signed in: they go to the first who may keep the days
+    const old = me() === 'local' ? [] : (await run('readonly', (s) => s.getAllKeys())).filter((k) => k.startsWith('local:'));
+    if (old.length && await mayHelp()) for (const k of old) { const v = await run('readonly', (s) => s.get(k)); await run('readwrite', (s) => { s.put(v, k.replace('local:', `${me()}:`)); return s.delete(k); }); }
+  } catch { /* next time */ }
   try { const [k, v] = [await run('readonly', (s) => s.getAllKeys()), await run('readonly', (s) => s.getAll())]; own = new Map(k.map((x, i) => [x, v[i]]).filter(([x]) => x.startsWith(`${me()}:`)).map(([x, y]) => [x.slice(me().length + 1), y])); } catch { own = new Map(); }
   return own;
 }

@@ -12,7 +12,7 @@ let asked = null;
 export async function mayRead() {
   if (canSee()) return true;
   if (!(await enabled())) return !!store.get('guide.reader', false);
-  const id = store.get('session', null)?.id || '';
+  const id = store.get('session', null)?.uid || '';
   if (asked?.id !== id) asked = { id, ok: (async () => {
     const { data, error } = await (await db()).rpc('reads_private');
     if (error) throw error;
@@ -26,7 +26,7 @@ let helping = null;
 export async function mayHelp() {
   if (canSee()) return true;
   if (!(await enabled())) return !!store.get('guide.helper', false);
-  const id = store.get('session', null)?.id || '';
+  const id = store.get('session', null)?.uid || '';
   if (helping?.id !== id) helping = { id, ok: (async () => {
     const { data, error } = await (await db()).rpc('helps_private');
     if (error) { if (isMissing(error)) return false; throw error; } // before 020 is run nobody helps
@@ -55,6 +55,13 @@ export async function setReader(id, may) {
 }
 
 const LOCAL = 'guide.local';
+/** Ask or save, but never wait for ever: a request that gets no answer is given up, so the next one can go. */
+const LOST = 'Failed to fetch'; // errText() says it in plain words
+async function within(ms, query) {
+  if (!navigator.onLine) throw new Error(LOST);
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), ms);
+  try { const r = await query.abortSignal(stop.signal); if (stop.signal.aborted && r.error) throw new Error(LOST); return r; } finally { clearTimeout(t); }
+}
 const isMissing = (e) => /PGRST20[245]|42P01|42703|could not find the table/i.test(`${e?.code || ''} ${e?.message || ''}`);
 
 /** The pages in reading order and the admin's questions, newest first: { pages, asks, missing } (missing = 018 has not been run yet). */
@@ -62,7 +69,7 @@ export async function load() {
   let rows;
   if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => !isHow(r.slug) && !isDeck(r.slug));
   else {
-    const { data, error } = await (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,and(slug.not.like.how-*,slug.not.like.deck-*)');
+    const { data, error } = await within(15000, (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,and(slug.not.like.how-*,slug.not.like.deck-*)'));
     if (error) { if (isMissing(error)) return { pages: [], asks: [], missing: true }; throw error; }
     rows = data || [];
   }
@@ -148,7 +155,7 @@ const isDeck = (slug) => /^deck-/.test(slug || '');
 export async function deckRows() {
   if (!(await mayHelp())) return [];
   if (!(await enabled())) return store.get(LOCAL, []).filter((r) => isDeck(r.slug));
-  const { data, error } = await (await db()).from('private_notes').select('slug, body').like('slug', 'deck-%');
+  const { data, error } = await within(15000, (await db()).from('private_notes').select('slug, body').like('slug', 'deck-%'));
   if (error) throw error;
   return data || [];
 }
@@ -179,7 +186,7 @@ export const saveNote = (about, text) => (last = last.catch(() => {}).then(async
     else store.set(LOCAL, [...rows, { id: crypto.randomUUID(), kind: 'ask', about, ask: text, body: '', status: 'open', created_at: new Date().toISOString() }]);
     return;
   }
-  const { error } = await (await db()).rpc('private_note_save', { p_about: about, p_text: text });
+  const { error } = await within(15000, (await db()).rpc('private_note_save', { p_about: about, p_text: text }));
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
 }));
 
