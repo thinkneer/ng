@@ -7,7 +7,7 @@ Every run does **one item**: read that chapter's NCERT PDF from Niyaz's Google D
 **Class by class (Niyaz, 10 Dec 2026, evening):** finish all of Class 9, then Class 10, then Class 11, then Class 12. No more alternating. The point is to learn on the way: every run reads `status/ncert-lessons.md` first and leaves notes for the next run, so the notes get better as the queue climbs from Class 9 to Class 12.
 
 ## Order now (Niyaz, 23 Dec 2026: this block wins over any older order below)
-_Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) Task: "ng: NCERT notes, Class 12 then 11 then 10 (every 2 hours)". To change the order, edit this block; the task's prompt reads it._
+_Niyaz, 23 Dec 2026: "Class 11th and 12th is the USP of the app. With top most priority first lets to 12 then 11th and then 10th". (Earlier the same day: "Pause 4 hour run for now, and put ncert run every 2 hour", so this queue is the one exception to CLAUDE.md §6a.) **Hourly since 29 Dec 2026** (Niyaz: "Push ncert every hour finish at earliest"). Task: "ng: NCERT notes, Class 12 then 11 then 10 (every hour)", `trig_01W2vcorNoeHbSA75pyGswPd` (the one a run switches off when the queue is empty; still one item a run). To change the order, edit this block; the task's prompt reads it._
 1. **Priority 2** leftovers: done 24 Dec 2026.
 2. **Priority 3: Class 12 practicals and internal marks**: done 24 Dec 2026.
 3. **Class 12 (lane A)** section, top to bottom: the detailed pass, in board-date order (Physics 16 Feb, Chemistry 27 Feb, English Core 5 Mar, Maths 9 Mar, Biology 25 Mar).

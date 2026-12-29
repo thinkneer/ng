@@ -4,6 +4,8 @@ _Admin decision, 18 Dec 2026 (Niyaz): "ensure no two runs overlap … delay next
 
 _23 Dec 2026 (Niyaz): the NCERT run is on, **every 2 hours**, and beside it, until its list is finished, "ng: Likely board questions, Class 12" at 0:07, 6:07, 12:07 and 18:07 Dubai time (longest wait 45 min; `status/class-12/likely-2027/`); the requests run (app requests, notes on pasted links) is on again since that evening, at 4:04, 8:04, 10:04, 14:04, 16:04, 20:04 and 22:04 Dubai time; the daily and weekly runs below stay off. The slots table is from 18 Dec, for when they return._
 
+_29 Dec 2026 (Niyaz: "Push ncert every hour finish at earliest"): the NCERT run is **hourly**, at :21. The rule below is unchanged. NCERT runs take 13–21 minutes, so the 20-minute gap is over by about :02 and the likely-questions run (:07) and the requests run (:04) start without waiting; the NCERT run after them starts a few to 20 minutes late and catches up within the next hour or two. When a requests run builds something long, one NCERT hour may be skipped._
+
 ## The rule (step 0 of every scheduled task's prompt)
 Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writes and pushes to shared branches), so they take turns through the project's thread list:
 1. Read your own thread id (`read_thread` with no id), then `list_threads`. A **scheduled run** is a thread whose title starts with `ng:`, `ng `, `Feynman`, `ASHRAE notes`, `HVAC Mastery`, `Chiller book`, `FCU book`, `Library` or `AI mentor`. Ignore your own thread and any thread idle for more than 120 minutes (a run that died).
@@ -28,7 +30,7 @@ Scheduled runs cannot share a lock on GitHub (the session proxy refuses API writ
 NCERT fires at :21 every hour and usually ends by :30, so the free time starts about :50. The daily runs fire at :52 in hours spread across the day, so each one normally waits for nothing and the NCERT run after it waits about 20–40 minutes:
 | Task | Fires | Longest wait |
 |---|---|---|
-| NCERT notes | every 2 hours at :21 (9:21, 11:21 …; hourly until 18 Dec) | 45 min |
+| NCERT notes | every hour at :21 (since 29 Dec 2026) | 45 min |
 | Requests run | 4:04, 8:04, 10:04, 14:04, 16:04, 20:04 and 22:04 | 2 h |
 | Likely board questions, Class 12 | 0:07, 6:07, 12:07, 18:07 | 45 min |
 | HVAC product books (chiller → FCU) | 0:52 | 4 h |
