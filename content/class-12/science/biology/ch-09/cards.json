@@ -21,8 +21,16 @@
       "R = strain RY13",
       "I = first isolated"
     ],
-    "back": "First restriction endonuclease studied: Hind II (1963).",
+    "back": "Genus, species, strain, order. Hind II was the first restriction endonuclease studied closely.",
     "stars": 2
+  },
+  {
+    "id": "ch09-join",
+    "kind": "figure",
+    "title": "Sticky ends and ligase",
+    "svg": "ref: notes#ch09-join",
+    "back": "Same enzyme, matching ends. Hydrogen bonds hold them; ligase seals the backbones.",
+    "stars": 3
   },
   {
     "id": "ch09-gel",
@@ -31,6 +39,21 @@
     "back": "DNA (−) runs to the anode; small pieces go farthest. Ethidium bromide + UV: orange bands, cut out and eluted.",
     "stars": 3,
     "svg": "ref: notes#ch09-gel-figure"
+  },
+  {
+    "id": "ch09-ori-lost",
+    "kind": "figure",
+    "title": "Why a gene needs an ori",
+    "svg": "ref: notes#ch09-ori-lost",
+    "back": "No ori: the piece stays in one cell. With an ori: every daughter cell gets a copy.",
+    "stars": 2
+  },
+  {
+    "id": "ch09-vector-features",
+    "kind": "mnemonic",
+    "title": "Cloning vector features",
+    "tex": "\\begin{gathered}\\text{ori}\\cdot \\text{selectable marker}\\\\\\text{cloning sites}\\\\\\text{small size}\\end{gathered}",
+    "back": "Our School Club is Small. The ori sets the copy number; a single site keeps the ring in one piece."
   },
   {
     "id": "ch09-pbr322",
@@ -44,26 +67,27 @@
     ]
   },
   {
-    "id": "ch09-vector-features",
-    "kind": "mnemonic",
-    "title": "Cloning vector features",
-    "tex": "\\begin{gathered}\\text{ori}\\cdot \\text{selectable marker}\\\\\\text{cloning sites}\\\\\\text{small size}\\end{gathered}",
-    "back": "Our School Club is Small. Ori controls copy number; single cloning sites avoid cutting the vector into pieces."
+    "id": "ch09-antibiotic-vs-blue-white",
+    "kind": "figure",
+    "title": "Selecting recombinants",
+    "svg": "ref: notes#ch09-three-cells",
+    "back": "Insert at BamHI breaks tetᴿ: grows on ampicillin, dies on tetracycline.",
+    "stars": 3
   },
   {
-    "id": "ch09-antibiotic-vs-blue-white",
-    "kind": "compare",
-    "title": "Selecting recombinants",
-    "tex": "\\begin{gathered}\\text{replica plating (no growth on tet)}\\\\\\text{white colonies}\\end{gathered}",
-    "back": "Insertional inactivation: foreign DNA in a gene destroys its function. Blue–white needs only one plate.",
+    "id": "ch09-blue-white",
+    "kind": "figure",
+    "title": "Blue or white",
+    "svg": "ref: notes#ch09-blue-white",
+    "back": "Insert in the β-galactosidase gene: no enzyme, no colour. White = recombinant.",
     "stars": 3
   },
   {
     "id": "ch09-competence",
-    "kind": "process",
+    "kind": "figure",
     "title": "Making cells competent",
-    "tex": "\\begin{gathered}\\text{Ca}^{2+}\\to\\text{ice}\\\\\\to42^{\\circ}\\text{C}\\to\\text{ice}\\end{gathered}",
-    "back": "Other routes: micro-injection (animal nucleus), gene gun with gold or tungsten (plants), disarmed pathogens.",
+    "svg": "ref: notes#ch09-heat",
+    "back": "Ca²⁺, ice, 42 °C for a short time, ice. DNA is hydrophilic and cannot cross the membrane alone.",
     "stars": 2
   },
   {
@@ -79,14 +103,10 @@
   },
   {
     "id": "ch09-pcr-copies",
-    "kind": "formula",
+    "kind": "figure",
     "title": "PCR amplification",
-    "tex": "N=N_0\\times2^{n}",
-    "legend": [
-      "N₀ = starting copies",
-      "n = number of cycles"
-    ],
-    "back": "Perfect doubling each cycle; 30 cycles of one copy gives about 10⁹.",
+    "svg": "ref: notes#ch09-double",
+    "back": "Copies = start × 2ⁿ. Thirty cycles of one molecule give about a billion.",
     "stars": 2
   },
   {
