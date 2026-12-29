@@ -502,6 +502,8 @@
 .rd[data-spacing="compact"] { --rd-lh: 1.5; }
 .rd[data-spacing="airy"] { --rd-lh: 1.85; }
 .rd[data-align="justify"] .prose p { text-align: justify; text-align-last: start; hyphens: auto; -webkit-hyphens: auto; }
+/* KaTeX centres arrows, hats and fractions with text-align; an inherited text-align-last would push them left */
+.rd[data-align="justify"] .prose p .katex { text-align-last: auto; }
 .rd[data-align="justify"] .prose :is(.verse, .ch-open, figure, .box, .ft-breath, blockquote, td, th) p,
 .rd[data-align="justify"] .prose p:is(.ch-open__line, .ch-open__title) { text-align: inherit; }
 .rd .prose { text-rendering: optimizeLegibility; font-kerning: normal; font-variant-ligatures: common-ligatures; }
