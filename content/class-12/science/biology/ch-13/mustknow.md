@@ -19,6 +19,7 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Ecological diversity example:** India has more ecosystem diversity than Norway.
 - **Described species (IUCN 2004):** a little over 1.5 million.
 - **Estimated global species (Robert May):** about 7 million.
+- **How the total is estimated:** extend an insect group's temperate–tropical ratio to other groups.
 - **Animals among recorded species:** over 70%.
 - **Insects among animals:** over 70%; 7 of every 10 animals.
 - **India's biodiversity share:** 2.4% of world land, 8.1% of species; one of 12 mega-diversity countries.
@@ -28,9 +29,12 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Z (normal range):** 0.1 to 0.2.
 - **Z for whole continents:** 0.6 to 1.2.
 - **Z for frugivorous birds and mammals in tropical forests:** 1.15.
+- **Steep slope, meaning:** each new area adds many species of its own.
+- **Stable community:** steady productivity; resists disturbance and invasion.
 - **Tilman's finding:** more species → less yearly variation in biomass, higher productivity.
 - **Rivet popper hypothesis:** Paul Ehrlich; species as rivets holding an airplane.
 - **Extinctions in last 500 years (IUCN 2004):** 784 species.
+- **IUCN Red List:** register of species and their risk of extinction.
 - **Sixth extinction:** current human-driven extinction, 100–1,000 times pre-human rate.
 - **Evil Quartet:** habitat loss and fragmentation, over-exploitation, alien invasions, co-extinctions.
 - **Most important cause of loss:** habitat loss and fragmentation.
@@ -43,7 +47,9 @@ Stars are estimates from recent board and sample papers, not exact counts: ★�
 - **Number of hotspots:** 34; three cover India.
 - **Hotspots in India:** Western Ghats and Sri Lanka, Indo-Burma, Himalaya.
 - **Sacred groves:** forest patches protected for religious reasons.
+- **Endangered species:** very high risk of extinction in the wild soon.
 - **In situ conservation:** protecting species in their natural habitat.
+- **Biosphere reserve zones:** core (no human activity), buffer, transition.
 - **Ex situ conservation:** protecting species outside their habitat (zoos, gardens, seed banks).
 - **Cryopreservation of gametes:** preserving gametes in viable condition at very low temperatures.
 - **Earth Summit:** Rio de Janeiro, 1992; Convention on Biological Diversity.
@@ -89,6 +95,10 @@ Long undisturbed evolutionary time (no glaciations) [1] → less seasonal, const
 - African catfish threatening Indian catfish: *Clarias gariepinus*.
 
 ## Mark-losing traps
+
+:::tip Hotspot is not just “many species”
+Write all three: high richness, high endemism, accelerated habitat loss.
+:::
 
 :::tip Z for continents
 Z is 0.1–0.2 for most regions but 0.6–1.2 for whole continents; don't swap them.
