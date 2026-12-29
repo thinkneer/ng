@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../../schemas/subject.schema.json",
+  "id": "biology",
+  "name": "Biology",
+  "code": "044",
+  "class": "11",
+  "stream": "science",
+  "syllabus_year": "2026-27",
+  "theory_marks": 70,
+  "internal_marks": 30,
+  "internal_note": "Practicals 30: one major experiment 5, one minor experiment 4, slide preparation 5, spotting 7, practical record + viva 4, project record + viva 5 (CBSE Class XI scheme). The school sets the day and the tasks.",
+  "duration_minutes": 180,
+  "colour": "2E8B3A",
+  "units": [
+    {
+      "id": "I",
+      "name": "Diversity of Living Organisms",
+      "colour": "2E8B3A",
+      "marks": 15,
+      "chapters": [
+        {
+          "id": "ch-01",
+          "number": 1,
+          "title": "The Living World"
+        },
+        {
+          "id": "ch-02",
+          "number": 2,
+          "title": "Biological Classification"
+        },
+        {
+          "id": "ch-03",
+          "number": 3,
+          "title": "Plant Kingdom"
+        },
+        {
+          "id": "ch-04",
+          "number": 4,
+          "title": "Animal Kingdom"
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "name": "Structural Organisation in Plants and Animals",
+      "colour": "B0204F",
+      "marks": 10,
+      "chapters": [
+        {
+          "id": "ch-05",
+          "number": 5,
+          "title": "Morphology of Flowering Plants"
+        },
+        {
+          "id": "ch-06",
+          "number": 6,
+          "title": "Anatomy of Flowering Plants"
+        },
+        {
+          "id": "ch-07",
+          "number": 7,
+          "title": "Structural Organisation in Animals"
+        }
+      ]
+    },
+    {
+      "id": "III",
+      "name": "Cell: Structure and Functions",
+      "colour": "6A3FA0",
+      "marks": 15,
+      "chapters": [
+        {
+          "id": "ch-08",
+          "number": 8,
+          "title": "Cell: The Unit of Life"
+        },
+        {
+          "id": "ch-09",
+          "number": 9,
+          "title": "Biomolecules"
+        },
+        {
+          "id": "ch-10",
+          "number": 10,
+          "title": "Cell Cycle and Cell Division"
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "name": "Plant Physiology",
+      "colour": "0E8A7E",
+      "marks": 12,
+      "chapters": [
+        {
+          "id": "ch-11",
+          "number": 11,
+          "title": "Photosynthesis in Higher Plants"
+        },
+        {
+          "id": "ch-12",
+          "number": 12,
+          "title": "Respiration in Plants"
+        },
+        {
+          "id": "ch-13",
+          "number": 13,
+          "title": "Plant Growth and Development"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "Human Physiology",
+      "colour": "1F5FAD",
+      "marks": 18,
+      "chapters": [
+        {
+          "id": "ch-14",
+          "number": 14,
+          "title": "Breathing and Exchange of Gases"
+        },
+        {
+          "id": "ch-15",
+          "number": 15,
+          "title": "Body Fluids and Circulation"
+        },
+        {
+          "id": "ch-16",
+          "number": 16,
+          "title": "Excretory Products and their Elimination"
+        },
+        {
+          "id": "ch-17",
+          "number": 17,
+          "title": "Locomotion and Movement"
+        },
+        {
+          "id": "ch-18",
+          "number": 18,
+          "title": "Neural Control and Coordination"
+        },
+        {
+          "id": "ch-19",
+          "number": 19,
+          "title": "Chemical Coordination and Integration"
+        }
+      ]
+    }
+  ],
+  "not_in_syllabus": [
+    "What is ‘living’? (characteristics of living organisms)",
+    "Taxonomical aids (herbarium, botanical gardens, museums, zoological parks, keys)",
+    "Transport in Plants",
+    "Mineral Nutrition",
+    "Digestion and Absorption (formative only, not in the annual paper)"
+  ],
+  "links": {
+    "ncert": "https://ncert.nic.in/textbook.php",
+    "syllabus": "https://cbseacademic.nic.in/"
+  }
+}

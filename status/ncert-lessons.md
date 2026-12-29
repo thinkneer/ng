@@ -330,3 +330,9 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec 2026 · Class 11 Biology setup + ch-01 The Living World**
+  - A chapter of definitions held together once each rank answered the same question: *do these two meet here yet?* Every example (lion and cat, human and tiger, two kinds of *mirch*) then teaches the ladder again.
+  - Read CBSE's syllabus line beside the reprint: *three domains of life* is in the syllabus and nowhere in the chapter.
+  - The book's sidebar repeats its first heading, so an anchor on "1.1 …" catches the sidebar: anchor on the first body words. Class 11 Biology chapters have two or three title pages before the text; leave out `start_at` when the first body line shares a line with the sidebar.
+  - `ng-explain` takes no `title`; soft hyphens go in as the character U+00AD, never `&shy;` (an `ng-compare` tab prints it raw and content-check passes it).
+  - Check a "largest jump" question on rounded numbers: 21.7 against 21.4 is not a fair question.
