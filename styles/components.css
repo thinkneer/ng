@@ -811,6 +811,8 @@ a.card.career-row { display: flex; align-items: center; gap: var(--s-3); color: 
 .gd__dots { display: inline-flex; gap: 4px; } .gd__said { grid-column: 2 / -1; color: var(--text-2); overflow-wrap: anywhere; }
 .gd__dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; border: 1.5px dotted var(--text-3); vertical-align: -1px; } .gd__dot[data-is] { border: 1.5px solid var(--accent); } .gd__dot[data-is="full"] { background: var(--accent); } .gd__dot[data-is="half"] { background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); }
 .gd__days summary { cursor: pointer; } .gd__past { margin-top: var(--s-4); } .gd__past p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+/* the whole closed card opens on a tap, not only its line of words */
+.gd details.card > summary { margin: calc(-1 * var(--s-4)); padding: var(--s-4); } .gd details.card[open] > summary { margin-bottom: 0; padding-bottom: 0; }
 .gd__readers { margin-top: var(--s-6); } .gd__readers summary { cursor: pointer; }
 .gd__reader { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 52px; } .gd__reader select { min-height: 44px; }
 .gd__q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; }
