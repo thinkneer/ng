@@ -82,7 +82,7 @@ export async function guideCards(sub) {
           page_(`<div class="pk__line" data-line></div><div class="pk__board" style="--rows:${Math.ceil(board.length / 3)}">${board.map((c) => (c ? tile(c) : '<span class="pk__none"></span>')).join('')}</div>
             <nav class="pk__tabs">${tabs.map((s) => `<button type="button" data-set="${s.id}" aria-pressed="${s === set}" style="--c:${esc(s.colour)}"><img alt="" src="${picture(s.cards[0])}"><span lang="${lang()}">${esc(s[lang()])}</span></button>`).join('')}</nav>`, 'is-board');
           line();
-          box.querySelector('.pk__tabs [aria-pressed="true"]').scrollIntoView({ block: 'nearest', inline: 'center' });
+          box.querySelector('.pk__tabs [aria-pressed="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
         };
         box.onclick = async ({ target }) => {
           const b = target.closest('[data-id]'), t = target.closest('[data-set]');
