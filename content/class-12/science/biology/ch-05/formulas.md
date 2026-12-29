@@ -22,6 +22,18 @@ Total H-bonds = 2 × (number of A–T pairs) + 3 × (number of G–C pairs).
 4³ = 64 codons: 61 code for amino acids, 3 stop (UAA, UAG, UGA); AUG = start + methionine.
 :::
 
+:::formula Hybrid DNA left
+After $n$ generations in ¹⁴N, hybrid share = $\dfrac{2}{2^n}$; the rest is light.
+:::
+
+:::formula Speed of a replication fork
+Speed = base pairs ÷ (2 × origins × seconds). One origin gives two forks.
+:::
+
+:::formula Amino acids from a coding region
+Amino acids = (bases from start to stop codon) ÷ 3 − 1.
+:::
+
 ## Meselson–Stahl result
 
 | Generation in ¹⁴N | DNA bands in CsCl |

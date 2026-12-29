@@ -299,42 +299,18 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - In JSON from Python, look for a backslash before a prime: KaTeX prints it wrongly without an error. A formula card may keep its id and become a picture (`ref: notes#…`).
 - Over 3,600 words: cut the prose round the display lines, never the working.
 
+### Class 12 Maths ch-11 to ch-13 and Biology ch-01 to ch-05, detailed pass (condensed 29 Dec 2026)
+- **Biology: one question the student can ask of every tissue or method:** *whose cells are these?* (flowers), *who is waiting, and for what signal?* (hormones), *where on the road does it act?* (contraceptives, ART), *two carried, one given: which one?* (crosses), *which strand is read, and what is written from it?* (molecular genetics). A chapter of lists becomes one map or one repeated sentence.
+- **Open with a puzzle or a real object and solve it on the last page:** sour pollen on a sweet tree, an O child of A and B, 24 real letters of the β-globin gene copied, read and broken. Every section must add one line to the answer.
+- **One colour, one meaning** through a chapter (gold = the new plant, the new strand); reuse one base drawing for the opening and the closing.
+- **Count before formulas:** 100 squares become the unit square (conditional = height, total = area, Bayes = my block over all the gold); dots for people beat percentages; multiply chances right after the 16 boxes.
+- **Teach what proves and what only suggests:** one recessive offspring proves, many dominant ones suggest; an affected child of healthy parents proves recessive.
+- **Maths:** a room for 3-D (skew = one line on the floor, one on the ceiling), one workshop with whole-number corners for LPP, figures computed from the same constraints as the table. Give each Bayes answer a second short argument.
+- **Check older figures as facts, not only as drawings:** the replication fork had its leading strand on the wrong template for six weeks. Mark 5′ and 3′ on every end and follow them with a finger. Compare the book's own numbers too (2,000 bp a second and 18 minutes agree only with two forks).
+- **Check the current reprint and later research:** amniocentesis wording changed; the 10,000-year lupine seed is modern. Exam answer first, correction in a side note.
+- **Pins:** photograph every `ng-figure` with its pins, old ones too: many sat on their own labels. A dense table or a row of letters has no room for pins; use a plain `<figure>` there. Pins sit in gaps between rows, before an arrow's tail, or beside a loop.
+- **Phone:** `ng-fill` cells must be wholly `[[…]]`; no-break spaces inside ratios; no `$…$` in box titles; step marks on a Conclusion line; variables of fresh numbers start at 2 where a 1 would print. Never name the unit colour.
+- **Method:** save the old files to `/tmp` first and rebuild with a template (`{{B:id}}` keeps old blocks); compare worked examples and question stems with the book and the bank; write short from the start, since trimming 700 words takes longer than any figure.
+
 ## Run notes (newest first)
-_Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **29 Dec, Class 12 Biology ch-04:** a chapter of crosses is one sentence repeated, "two carried, one given: which one?". Open with a family that looks impossible (O child of A and B, a colour-blind son of parents who see well) and solve it on the last page with that sentence.
-  - Teach multiplying chances right after the 16 boxes. Students then do any cross without a grid, and the sheet proves 9 : 3 : 3 : 1 in eight lines.
-  - "One recessive offspring proves it, many dominant ones only suggest it" is the most missed step of the test cross; a curve of the chance of being fooled makes it stick.
-  - In pedigrees teach which clue *proves* (unaffected parents with an affected child) and which only *suggests* (mostly males).
-  - Ratios and percentages break at line ends on a phone ("9 :" / "3 : 3 : 1"): put no-break spaces inside them. Text before `$2n=32$` in brackets breaks too; write it as plain text.
-  - Blocks near the ceiling of 3 600 words: write short from the start. Trimming 700 words took longer than any figure.
-- **29 Dec, Class 12 Biology ch-03:** a chapter of lists (methods, techniques) becomes one map: draw the road once, then every contraceptive is a gate on it and every ART a way round a block. The student places a method instead of memorising it.
-  - Reuse one base drawing for the opening, the closing and the ART figure: only the gold changes, so the difference is the lesson.
-  - 100 dots a method beat a table of percentages; add the slider for ten years, because a small yearly risk is what people misjudge.
-  - Births and deaths drawn together show the growth as a gap. It corrects "people had more children" without a word.
-  - Reprints change definitions: amniocentesis is now a test for genetic disorders, no longer "a sex-determination test". Compare old answers and Must-know lines with this year's PDF.
-  - Never name the unit colour in a caption ("green"): it differs by unit. Two assertion questions here were the same; compare stems.
-- **29 Dec, Class 12 Biology ch-02:** a chapter of hormones is a chapter of *waits*: name the cell that waits, the signal, and who sends it. A last table of five waits then revises the whole chapter.
-  - Open with a true fact about the reader (the egg you came from was made inside your grandmother). It teaches the arrest in prophase I before the term appears.
-  - Draw time and size to scale: 25 years of waiting beside nine months, an ovum beside a sperm, 3 gold dots in 1000. No sentence does it as fast.
-  - `ng-fill` cells must be wholly `[[…]]`: a cell with text outside the brackets prints the brackets raw, and content-check does not see it. Two old tables had this; grep the other Biology chapters.
-  - Older `ng-figure`s crowd their pins on thin parts (sperm head, nipple). Redraw the part bigger, or put the pin on the same tissue at a free side.
-- **29 Dec, Class 12 Biology ch-01:** in reproduction chapters ask *whose cells are these?* of every tissue. One mango (2n = 40) then teaches ploidy, false fruits, endosperm and nucellar embryos, and an opening puzzle (sour pollen on a sweet tree) is solved on the last page.
-  - Give one colour one meaning through the whole chapter (gold = the new plant or its gametes); the pictures then teach ploidy without words.
-  - Biology has living graphs too: selfing halves the heterozygous share, and a slider for "share selfed" shows why a little crossing is enough.
-  - A "pass done" chapter from November can still have eight long sections: split it by idea and give each its own quick check. Keep old blocks by id with a small template script (`{{B:id}}`), so no id is lost.
-  - Test the textbook's records: the 10,000-year lupine seed was re-dated as modern in 2009. Exam answer first, the correction in a side note.
-  - Two questions with the same stem had sat in one bank: compare stems before adding.
-- **29 Dec, Class 12 Maths ch-13:** 100 squares that can be *counted* come before any formula, and the same picture then becomes the unit square: conditional = height, total = area, Bayes = my block over all the gold, independent = one straight line across.
-  - A clue at the start ("the bus is late: did it rain?") gives the chapter a story with one number that moves: 30 %, 63 %, 87 %. Close with it.
-  - For a rare cause draw people, not decimals: 19 gold dots among 118 need no algebra.
-  - A second short argument for each Bayes answer (the lost card is one of the 51 not seen) is the best check, and students remember it.
-  - Older worked examples were nearly all the book's own (six here): compare the numbers first. An old file saved to `/tmp` before a generator script runs makes every rerun safe.
-- **29 Dec, Class 12 Maths ch-12:** one workshop with whole-number corners serves the region, the sliding line, the tie, the price range, the redundant limit and the impossible order. Change one thing at a time (prices, then limits) and say what moved.
-  - One unbounded region with four objectives (corner, edge, ray, none) teaches the half-plane check better than four separate examples.
-  - Draw every graph from the same list of constraints that computes the corners (clip the box by each half-plane): picture, table and answer cannot disagree, and 20 figures take minutes. Let the script place the letters away from the lines.
-  - Put step marks on a **Conclusion** line above the boxed answer; after `$$…$$` they strand on a line of their own.
-  - Box titles (`:::formula`) with `$…$` break into columns in Must know: write them in plain words.
-- **29 Dec, Class 12 Maths ch-11:** a real room beats empty axes: walls are the coordinate planes, and the same wire serves angle, distance, foot and image. Skew lines are obvious once one is on the floor and one on the ceiling.
-  - Draw parallel lines and the nearest point *true to scale in their own plane*: the picture then checks the formula (3 m straight up, but a gap of √5).
-  - "Do they meet?" is best taught by two views, from above and from the side; the third coordinate becomes the proof, not a formality.
-  - A fresh-number question should never draw 1 as a coefficient of î or ĵ (it prints "1î"): start the variable at 2.
+_Runs up to Class 12 Biology ch-05 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
