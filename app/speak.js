@@ -21,7 +21,7 @@ export function speak(text, lang = 'en') {
   u.rate = 0.85;
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);
-  return true;
+  return u;
 }
 
 let current = null;

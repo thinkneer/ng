@@ -18,6 +18,7 @@ export async function guidePlay() {
   const [st, { renderMarkdown }] = await Promise.all([load(), import('../markdown.js'), ensureCss('styles/play.css')]);
   const date = ymd(), plan = planFor(st, date);
   if (!plan.acts.length) return none;
+  store.set('guide.back', undefined);
   const hows = howTo(plan.acts.map((a) => a.name)); // comes when it comes; the steps do not wait for it
   const hue = HUES[new Date(`${date}T12:00`).getDay()];
   return {
@@ -45,10 +46,11 @@ export async function guidePlay() {
       };
       const real = async (i) => {
         const a = plan.acts[i];
-        page(i, `<h1 class="gp__h">${esc(a.name)}</h1>${a.aim ? `<p class="gp__hint">${esc(a.aim)}</p>` : ''}<div class="gp__how" data-how></div>${sayRow(a)}
+        page(i, `<h1 class="gp__h">${esc(a.name)}</h1>${a.aim ? `<p class="gp__hint">${esc(a.aim)}</p>` : ''}<div class="gp__how" data-how></div>${sayRow(a)}${a.open ? `<a class="gp__open" href="#/guide/cards-${esc(a.open)}" data-open>${icon('sparkle', { size: 20 })} Open the cards for it</a>` : ''}
           ${a.mins ? `<div class="gp__sun" data-sun><button type="button">${icon('sun', { size: 20 })} Start ${a.mins} min</button></div>` : ''}
           ${a.more.length ? `<div class="gp__more">${a.more.map((m, n) => `<button type="button" data-more="${n}" aria-expanded="false">${esc(m.name)}</button>`).join('')}</div><div class="gp__how" data-extra hidden></div>` : ''}<div class="gp__see" data-see></div><p class="gp__ask">How did it go?</p><div class="gp__went">${WENT.map((o) => `<button type="button" data-went="${esc(o)}">${esc(o)}</button>`).join('')}</div>`);
         hear(a);
+        box.querySelector('[data-open]')?.addEventListener('click', () => store.set('guide.back', '#/guide/play')); // and back to this activity
         const sun = box.querySelector('[data-sun]');
         if (sun) sun.firstElementChild.onclick = () => {
           sun.innerHTML = `<canvas role="img" aria-label="A quiet clock of ${a.mins} minutes"></canvas><p class="gp__hint">When it goes down, you finish. Stop sooner if it is no longer fun.</p>`;

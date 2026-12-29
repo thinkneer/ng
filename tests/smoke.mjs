@@ -103,6 +103,10 @@ async function privateGuide(page) {
     { id: 'p3', kind: 'page', slug: 'week', section: '', sort: 2, title: 'Week', body: 'Rain: Better | Same | Harder' },
     { id: 'p4', kind: 'page', slug: 'start', section: '', sort: 2, title: 'Start', body: 'Coat: do you have one?\nBoots: which colour?' },
     { id: 'n1', kind: 'ask', ask: 'Plan', about: 'plan:2026-01-03', body: '# Rain day\nTake an **umbrella**.\n\n### Walk\nplay: go\ntime: 5\nfor: Balance\n1. Ten steps.\n\n**Harder:** dance instead.\n\n**Say:** एक... दो... तीन! · Ready... steady... go!\n\n### Paint\ntime: 4\nOne page.\n\n## Trip\nTake **water**.', status: 'done', created_at: '2026-01-03T00:00:00Z' },
+    { id: 'k1', kind: 'page', slug: 'deck-cards', section: '', sort: 3, title: 'Cards', body: '## main | एक | One | #F2B21B\nsun | सूरज | Sun\nsky | आसमान | Sky | >more\nsea | समुद्र | Sea\n## more | और | More | #3E8EDE\nstar | तारा | Star\nmoon | चाँद | Moon\n## do | करो | Do | #3FAE6A\nhop | कूदो | Hop\nspin | घूमो | Spin\nclap | ताली | Clap' },
+    { id: 'k2', kind: 'page', slug: 'deck-art-1', section: '', sort: 3, title: 'Art', body: ['sun', 'sky', 'sea', 'star', 'moon', 'hop', 'spin', 'clap'].map((x) => `${x} <circle cx="50" cy="50" r="40"/>`).join('\n') },
+    { id: 'k3', kind: 'page', slug: 'deck-songs', section: '', sort: 3, title: 'Songs', body: '## la | गीत | A song | sun | 400 | Sing it.\nC4 C4 *G4 | सूरज *आया | The sun is *up | sun' },
+    { id: 'k4', kind: 'page', slug: 'deck-stories', section: '', sort: 3, title: 'Stories', body: '## day | दिन | A day | sun | Read it.\nsun+sky | सुबह हुई। | It is morning.\nmoon | रात हुई। | It is night.' },
     { id: 'a1', kind: 'ask', ask: 'First question', about: '', body: 'An **answer**.', status: 'done', created_at: '2026-12-01T00:00:00Z' }]); });
   // it opens on things to do: today's tasks with one button and the week, and no box to fill in
   await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__hero');
@@ -115,6 +119,19 @@ async function privateGuide(page) {
   const kept = () => page.evaluate(async () => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about)).map((r) => [r.ask, r.status]));
   const saves = (n, text) => page.waitForFunction(async ([i, t]) => (await import('./app/store.js')).store.get('guide.local').filter((r) => /^day:/.test(r.about))[i]?.ask === t, [n, text]);
   // the tasks: a picture to touch, the real thing with its clock and extras, how it went, and an end
+  // the picture cards: a board that says the word and opens its page, a finger held to leave, a game, a song that waits, a story, an own card
+  await page.click('.pk-door--wide'); await page.waitForSelector('.pk__board .pk__card');
+  await page.click('[data-id="sun"]'); await page.waitForSelector('.pk__said img'); await page.click('[data-id="sky"]'); await page.waitForSelector('[data-id="star"]');
+  say(await page.locator('.pk__said img').count() === 2 && /तारा/.test(await page.locator('.pk__board').innerText()), 'the board does not keep what was said, or does not open the page behind a card');
+  await page.click('.pk__x >> nth=0'); say(/cards-talk/.test(page.url()), 'one short tap leaves the cards'); await page.click('.pk__x >> nth=0', { delay: 900 }); await page.waitForSelector('.gd__hero');
+  await page.goto(BASE + '#/guide/cards-do-two'); await page.waitForSelector('.pk__pair .pk__card >> nth=1'); for (let i = 0; i < 6; i++) await page.click('[data-done]'); await page.waitForSelector('.pk__end');
+  await page.goto(BASE + '#/guide/cards-songs-la'); await page.click('[data-start]'); await page.waitForSelector('.pk__gap.is-turn'); await page.click('.pk__gap'); await page.waitForSelector('.pk__gap.is-full'); await page.waitForSelector('.pk__end');
+  await page.goto(BASE + '#/guide/cards-stories-day'); await page.waitForSelector('.pk__pics[data-n="2"]'); await page.click('.pk__lang'); await page.waitForSelector('.pk__page b:text("It is morning.")'); await page.click('[data-next]'); await page.click('[data-next]'); await page.waitForSelector('.pk__end');
+  await page.goto(BASE + '#/guide/cards-mine'); await page.fill('.pk-new [name="en"]', 'Boat'); await page.click('.pk-new button'); await page.waitForSelector('.pk-row:has-text("Boat")');
+  await page.goto(BASE + '#/guide/cards-talk-own'); await page.waitForSelector('.pk__board:has-text("Boat")');
+  await page.goto(BASE + '#/guide/cards-say'); await page.click('[data-way="find"]'); await page.click('.pk__set >> nth=0'); await page.waitForSelector('.pk__find .pk__card >> nth=1');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.lang', 'hi'); store.set('guide.way', undefined); });
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__startbtn');
   await page.click('.gd__startbtn'); await page.waitForSelector('.gp canvas');
   say((await page.locator('.gp__say button').allInnerTexts()).join('|') === 'एक... दो... तीन!|Ready... steady... go!' && !/play:/.test(await page.locator('.gp').innerText()), 'the game does not show its words');
   await page.click('.gp canvas'); await page.click('[data-real]'); await page.waitForSelector('.gp__how .prose');
