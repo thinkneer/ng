@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 12 biology ch-02 · 2026-12-29 11:24 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -339,7 +338,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [x] maths ch-12 · 29 Dec 2026
 - [x] maths ch-13 · 29 Dec 2026
 - [x] biology ch-01 · 29 Dec 2026
-- [ ] biology ch-02 (NCERT pass done: recipe + innovation only)
+- [x] biology ch-02 · 29 Dec 2026
 - [ ] biology ch-03
 - [ ] biology ch-04
 - [ ] biology ch-05
@@ -563,3 +562,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 08:41 UTC · Class 12 · maths ch-12 Linear Programming (detailed pass) · 5 → 16 sections on one picture (slide a line across a region: where does it touch last?), one potter carried to the end, 12 own drawings, first Sheets page of the chapter (why a corner is enough, what one more kilogram of clay is worth, the cheapest healthy diet), 18 → 44 questions, deck 10 → 15, 2 new videos (Khan Academy) + 1 admin-only, 2 new dictionary entries (+1 sense), 1 timeline event, recipe 10 sections linked; X: not searched · next: maths ch-13
 - 2026-12-29 10:00 UTC · Class 12 · maths ch-13 Probability (detailed pass; Maths is finished) · 5 → 21 sections on one question (of what is still possible, what share is mine?), one diary of 100 mornings carried to the end, 13 own drawings, first Sheets page of the chapter (Bayes' theorem, three doors, one in twelve million), 24 → 51 questions, deck 10 → 15, 3 new videos (Khan Academy ×2, 3Blue1Brown), 2 new dictionary entries, 2 timeline events, recipe 17 sections linked; X: not searched · next: biology ch-01 (recipe)
 - 2026-12-29 10:37 UTC · Class 12 · biology ch-01 Sexual Reproduction in Flowering Plants (detailed pass) · 8 → 25 sections on one question (whose cells are these, the mother tree's or the child's?), one mango carried to the end, 12 new drawings, first Sheets page of the chapter (meioses for N seeds, what selfing does, one cob two colours, the vanilla flower), 29 → 44 questions, deck stays 15 (5 formula cards became pictures), 2 new videos (Khan Academy India, Smithsonian Channel), 9 new dictionary entries, 3 timeline events, recipe 24 sections linked; X: not searched · next: biology ch-02
+- 2026-12-29 11:45 UTC · Class 12 · biology ch-02 Human Reproduction (detailed pass) · 9 → 26 sections on one question (who is waiting, and what signal ends the wait?), one egg followed from the grandmother to birth, 15 new or redrawn figures, a living graph of cycle length, first Sheets page of the chapter (2⁴⁶ children, how big is an egg, the mealworm's 20 and 19, the mouse that knew), 24 → 44 questions, deck stays 15 (7 formula cards became pictures), 2 new videos (Nucleus Medical Media, Khan Academy India), 9 new dictionary entries, 2 timeline events, recipe 23 sections linked; X: not searched · next: biology ch-03

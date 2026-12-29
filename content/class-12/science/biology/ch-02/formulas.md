@@ -14,6 +14,14 @@
 Spermatogonium, primary spermatocyte, oogonium, primary oocyte, zygote = 46 · secondary spermatocyte, spermatid, sperm, secondary oocyte, polar body, ovum = 23.
 :::
 
+:::formula Cells after cleavage
+n rounds of cleavage → 2ⁿ cells, each with 46 chromosomes. The ball does not grow.
+:::
+
+:::formula Day of ovulation
+Day ≈ length of the cycle − 14. A 24-day cycle: day 10. A 35-day cycle: day 21.
+:::
+
 ## Menstrual cycle at a glance
 
 - **Menstrual (days 1–5):** endometrium breaks down; progesterone has fallen.
@@ -41,4 +49,5 @@ Spermatogonium, primary spermatocyte, oogonium, primary oocyte, zygote = 46 · s
 - 200–300 million sperms per ejaculate; ≥ 60% normal form, ≥ 40% vigorous motility.
 - 60,000–80,000 primary follicles per ovary at puberty; no oogonia after birth.
 - Morula = 8–16 blastomeres; blastocyst = trophoblast + inner cell mass.
+- Who ends each wait: puberty, androgens · oocyte in prophase I, a cycle's FSH and LH · oocyte before the end of meiosis II, a sperm · corpus luteum, hCG · uterus, oxytocin.
 - Milestones: heart 1 month · limbs 2 months · organ systems 12 weeks · movements 5th month · eyelashes 24 weeks · birth ≈ 9 months.

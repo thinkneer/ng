@@ -301,6 +301,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-11 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **29 Dec, Class 12 Biology ch-02:** a chapter of hormones is a chapter of *waits*: name the cell that waits, the signal, and who sends it. A last table of five waits then revises the whole chapter.
+  - Open with a true fact about the reader (the egg you came from was made inside your grandmother). It teaches the arrest in prophase I before the term appears.
+  - Draw time and size to scale: 25 years of waiting beside nine months, an ovum beside a sperm, 3 gold dots in 1000. No sentence does it as fast.
+  - `ng-fill` cells must be wholly `[[…]]`: a cell with text outside the brackets prints the brackets raw, and content-check does not see it. Two old tables had this; grep the other Biology chapters.
+  - Older `ng-figure`s crowd their pins on thin parts (sperm head, nipple). Redraw the part bigger, or put the pin on the same tissue at a free side.
 - **29 Dec, Class 12 Biology ch-01:** in reproduction chapters ask *whose cells are these?* of every tissue. One mango (2n = 40) then teaches ploidy, false fruits, endosperm and nucellar embryos, and an opening puzzle (sour pollen on a sweet tree) is solved on the last page.
   - Give one colour one meaning through the whole chapter (gold = the new plant or its gametes); the pictures then teach ploidy without words.
   - Biology has living graphs too: selfing halves the heterozygous share, and a slider for "share selfed" shows why a little crossing is enough.
