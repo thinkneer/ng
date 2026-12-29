@@ -449,6 +449,16 @@
     "Where there is a corner (a modulus), split the integral at the corner."
    ],
    "prompt": "The integral for part of a region comes out as −2. What do you add to the area?"
+  },
+  {
+   "id": "two-thirds-box",
+   "title": "The parabola and its box",
+   "trick": "**Inside the bowl, two thirds. Outside, one third.**",
+   "meaning": [
+    "The region between a parabola and a line across its axis fills $\\dfrac23$ of the box around it.",
+    "What is left between the curve and the box is $\\dfrac13$: the area under $y=x^2$."
+   ],
+   "prompt": "What share of its box does a parabola cut by its latus rectum fill?"
   }
  ],
  "maths/ch-13": [

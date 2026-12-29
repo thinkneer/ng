@@ -288,6 +288,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 12 Maths ch-03 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+- **29 Dec, Class 12 Maths ch-08:** a thin book chapter (8 pages) carries far more when the *object* is followed, not the exercises: one strip stands, lies down, turns over, changes its top, becomes a ring.
+  - Give every area a second way to be known (a box, a sector, two thirds, a triangle). It teaches checking, and it finds our own mistakes.
+  - Pair *integral* and *area* on one real graph (air flow in a breath): net change against total. The sign rule then needs no memorising.
+  - Draw all figures from one plot helper with exact functions and assert each answer by numerical integration in the same script: 24 answers and 17 sketches agreed the first time.
+  - `aligned` display lines inside a `:::skeleton` keep a two-integral line whole on a phone; put the mark in words on the next line.
 - **29 Dec, Class 12 Maths ch-07:** a chapter of ten methods holds together when each method is named by the rule it *undoes*. Name sections by the act (*Undo the product rule*), not by the topic.
   - Look at the Read page at 390 px and scroll all of it. A long inline formula is put on its own line, and its full stop is left alone on the next one: put the stop inside the `$…$`, or use a display line. content-check does not see this.
   - The reader scrolls inside its own box, so a full-page screenshot shows one screen. Open the app once with `?autologin` at `/ng/`, then scroll the tallest scrolling element and take a picture each step.

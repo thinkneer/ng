@@ -594,7 +594,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 9
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-13",
@@ -8542,7 +8542,7 @@
                         ]
                       },
                       "cards": 11,
-                      "mnemonics": 9
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-09",
@@ -14889,33 +14889,42 @@
                         "notes": true,
                         "mustknow": true,
                         "formulas": true,
+                        "sheets": true,
                         "likely": true,
                         "cards": true,
                         "questions": true
                       },
                       "marks_hint": "about 5 marks in the 2026–27 sample paper (Unit III Calculus: 35)",
-                      "summary": "Area under lines, circles, parabolas and ellipses in standard form · strips · symmetry · sign changes",
-                      "questions": 16,
+                      "summary": "Exact areas with curved edges · standing and sleeping strips · circle, ellipse, parabola · crossings and corners · a line that cuts a curve · checking an answer",
+                      "questions": 40,
                       "question_types": {
-                        "mcq": 6,
-                        "ar": 2,
-                        "vsa2": 2,
-                        "sa3": 3,
-                        "la5": 1,
-                        "case": 2
+                        "mcq": 11,
+                        "ar": 4,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 7,
+                        "case": 4
                       },
                       "diagrams": [],
                       "blocks": {
+                        "fill": 4,
                         "steps": 1,
-                        "video": 3,
-                        "numerical": 5,
-                        "mnemonic": 2,
-                        "draw": 3,
-                        "graph": 1,
-                        "derive": 1
+                        "video": 6,
+                        "mnemonic": 3,
+                        "draw": 4,
+                        "numerical": 12,
+                        "figure": 2,
+                        "graph": 2,
+                        "compare": 1,
+                        "explain": 2,
+                        "derive": 2
                       },
-                      "words": 2192,
-                      "read_minutes": 6,
+                      "words": 3752,
+                      "read_minutes": 13,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 2
+                      },
                       "likely": 3,
                       "book": {
                         "file": "lemh202",
@@ -14928,29 +14937,49 @@
                         "maths": true,
                         "sections": [
                           {
+                            "at": "8.1 Introduction",
+                            "notes": "A shape with a curved edge"
+                          },
+                          {
+                            "at": "Here, in this chapter, we shall",
+                            "notes": "Know these six graphs"
+                          },
+                          {
                             "at": "8.2 Area under Simple Curves",
-                            "notes": "Area as an integral"
+                            "notes": "One standing strip"
                           },
                           {
                             "at": "Here, we consider horizontal strips",
-                            "notes": "Horizontal strips"
+                            "notes": "The sleeping strip"
                           },
                           {
                             "at": "Remark If the position of",
-                            "notes": "When the curve goes below the axis, or has a corner"
+                            "notes": "Below the axis, and across it"
                           },
                           {
                             "at": "Example 1 Find the area enclosed",
-                            "notes": "Using symmetry: the circle and the ellipse"
+                            "notes": "A quarter of the circle, four times"
                           },
                           {
-                            "at": "Example 3 Find the area of",
-                            "notes": "Regions bounded by a line and a curve"
+                            "at": "Alternatively, considering horizontal strips",
+                            "notes": "Same region, two ways to cut"
+                          },
+                          {
+                            "at": "Example 2 Find the area enclosed",
+                            "notes": "The ellipse is a squashed circle"
+                          },
+                          {
+                            "at": "Miscellaneous Exercise on Chapter 8",
+                            "notes": "Under a line, under a power"
+                          },
+                          {
+                            "at": "Sketch the graph of",
+                            "notes": "A corner: two formulas in one graph"
                           }
                         ]
                       },
-                      "cards": 10,
-                      "mnemonics": 9
+                      "cards": 15,
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-09",

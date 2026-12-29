@@ -16,14 +16,17 @@ Type tags: `S` solve / find · `MCQ` 1-mark objective / A–R · `C` case study
 
 - **Area with vertical strips:** $\int_a^by\,dx$, between $x=a$ and $x=b$.
 - **Area with horizontal strips:** $\int_c^dx\,dy$, between $y=c$ and $y=d$.
+- **Question for every region:** what does one strip look like, and where does it change?
 - **Area below the $x$-axis:** the integral is negative; take its modulus.
 - **Curve crossing the axis:** split the integral at the crossing and add the sizes.
 - **Circle or ellipse centred at the origin:** area $=4\times$ first-quadrant area.
 - **Parabola $y^2=4ax$:** symmetric about the $x$-axis; area $=2\times$ upper half.
 - **Latus rectum of $y^2=4ax$:** the line $x=a$.
+- **Ellipse against circle:** every strip is $\frac ba$ as tall, so the area is $\pi ab$.
+- **Parabola in its box:** the bowl fills two thirds, the outside one third.
+- **Integral of a rate:** the net change; the area is the total amount moved.
 - **Every area answer needs:** a sketch with shading and one strip, and "sq. units".
 - **Syllabus 2026–27:** lines, circles, parabolas, ellipses in standard form only.
-- **Not a listed topic:** area between two curves.
 
 ## Key formulas
 
@@ -67,6 +70,10 @@ $2$ sq. units
 $4$ sq. units
 :::
 
+:::formula Check for a parabola cut by a line
+Area $=\dfrac23\times$ the box around it
+:::
+
 ## Answer skeletons
 
 Step marks in square brackets are the usual CBSE split (estimates).
@@ -94,6 +101,7 @@ Sketch [½] → equations of the three sides [1½] → area = sum of areas under
 - Area bounded by $y=x|x|$, the $x$-axis, $x=-1$, $x=1$: $\dfrac23$.
 - Area bounded by $y=x^3$, the $x$-axis, $x=-2$, $x=1$: $\dfrac{17}{4}$.
 - Area bounded by $y^2=4x$ and $x=3$: $8\sqrt3$.
+- Area between $y=x^2-4$ and the $x$-axis: $\dfrac{32}{3}$, a positive number.
 - Area of the ellipse $\dfrac{x^2}{4}+\dfrac{y^2}{9}=1$: $6\pi$.
 - First-quadrant area of $x^2+y^2=4$: $\pi$.
 - Area bounded by $y^2=4x$, the $y$-axis and $y=3$: $\dfrac94$.
@@ -115,6 +123,14 @@ Forgetting the factor 2 or 4, or using it without writing "by symmetry".
 
 :::tip Values of $\sin^{-1}$
 $\sin^{-1}1=\dfrac\pi2$, $\sin^{-1}\dfrac{\sqrt3}{2}=\dfrac\pi3$, $\sin^{-1}\dfrac{1}{\sqrt2}=\dfrac\pi4$, $\sin^{-1}\dfrac12=\dfrac\pi6$.
+:::
+
+:::tip Lower limit not zero
+For a slice of a circle, both terms of the $\sqrt{a^2-x^2}$ formula count at the lower limit.
+:::
+
+:::tip Which is a?
+$a^2$ stands under $x^2$, even when it is the smaller number.
 :::
 
 :::tip Units
