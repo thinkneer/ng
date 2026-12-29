@@ -3,18 +3,19 @@
   "questions": [
     {
       "id": "lk-01",
-      "ask": "a + b + c = 0 with |a| = 3, |b| = 5, |c| = 7. Find the angle between a and b.",
+      "ask": "a + b + c = 0 with |a| = 5, |b| = 8, |c| = 7. Find the angle between a and b.",
       "marks": "1 or 2",
       "seen": [
         "2018",
         "2025"
       ],
       "stars": 1,
-      "answer": "60°"
+      "answer": "120° (cos θ = −1/2)",
+      "practice": "maths-ch-10-q37"
     },
     {
       "id": "lk-02",
-      "ask": "The diagonals of a parallelogram are 3î + ĵ − 2k̂ and î − 3ĵ + 4k̂. Find its area.",
+      "ask": "The diagonals of a parallelogram are 3î + ĵ − 2k̂ and î − 3ĵ + 4k̂. Find its area. Is it a rhombus?",
       "marks": "2 or 3",
       "seen": [
         "2017",
@@ -23,11 +24,12 @@
         "2025"
       ],
       "stars": 2,
-      "answer": "5√3"
+      "answer": "5√3 sq. units; not a rhombus (dot product −8)",
+      "practice": "maths-ch-10-q26"
     },
     {
       "id": "lk-03",
-      "ask": "Find a vector of length 15 along 2î − ĵ + 2k̂, or along the line joining two points.",
+      "ask": "Find a vector of magnitude 15 in the direction of 2î − ĵ + 2k̂.",
       "marks": "2",
       "seen": [
         "2020",
@@ -36,22 +38,25 @@
         "2026"
       ],
       "stars": 2,
-      "answer": "10î − 5ĵ + 10k̂"
+      "answer": "10î − 5ĵ + 10k̂",
+      "practice": "maths-ch-10-q20"
     },
     {
       "id": "lk-04",
-      "ask": "Find a unit vector perpendicular to both of two given vectors, or p so that two vectors are perpendicular.",
-      "marks": "1 or 2",
+      "ask": "Find a unit vector perpendicular to both î + 2ĵ + 2k̂ and 2î + ĵ − 2k̂.",
+      "marks": "2",
       "seen": [
         "2025",
         "2026",
         "SQP"
       ],
-      "stars": 2
+      "stars": 2,
+      "answer": "±(−2î + 2ĵ − k̂)/3",
+      "practice": "maths-ch-10-q24"
     },
     {
       "id": "lk-05",
-      "ask": "|a| = 8, |b| = 3, |a × b| = 12. Find a · b.",
+      "ask": "|a| = 6, |b| = 5, |a × b| = 15 and the angle between a and b is obtuse. Find a · b.",
       "marks": "1",
       "seen": [
         "2023",
@@ -59,7 +64,35 @@
         "SQP"
       ],
       "stars": 2,
-      "answer": "±12√3"
+      "answer": "−15√3",
+      "practice": "maths-ch-10-q38"
+    },
+    {
+      "id": "lk-06",
+      "ask": "A is (2, 1, 3) and B is (8, −1, 0). Find a vector of magnitude 21 in the direction opposite to AB.",
+      "marks": "2",
+      "seen": [
+        "2020",
+        "2023",
+        "2025",
+        "2026"
+      ],
+      "stars": 2,
+      "answer": "−18î + 6ĵ + 9k̂",
+      "practice": "maths-pyq25-25b"
+    },
+    {
+      "id": "lk-07",
+      "ask": "For what value of λ are 2î + λĵ + k̂ and î + 2ĵ + 3k̂ perpendicular?",
+      "marks": "1",
+      "seen": [
+        "2025",
+        "2026",
+        "SQP"
+      ],
+      "stars": 2,
+      "answer": "−5/2",
+      "practice": "maths-ch-10-q02"
     }
   ]
 }
