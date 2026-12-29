@@ -2,12 +2,13 @@
 // like the gym app): today's activities with one Start button, then the week. Notes have pages of their own:
 //   play (guide-play.js) · day-<date> one day's plan · log[-<group>] the day's notes · notes the first questions
 //   cards-<page> the picture cards (guide-cards.js)
+//   sheet-<n> a sheet of taps · summary all of it on a page to print (guide-sheets.js)
 //   pages = the pages by section and the admin's own questions; for a plain reader this is the front page.
 // #/guide/<slug> = one page. Every word comes from Supabase (app/guide.js); this file only lays it out.
 import { html, raw, icon, esc, largeTitle, emptyState, toast, haptic, ensureCss } from '../ui.js';
 import { store } from '../store.js';
 import { errText } from '../db.js';
-import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo, logoFor } from '../guide.js';
+import { canSee, mayRead, load, ask, remove, readers, setReader, saveNote, planFor, guideName, howTo, logoFor, isMoment } from '../guide.js';
 
 const gone = (text) => ({ title: 'Not found', tab: 'home', back: '#/guide', html: emptyState({ icon: 'alert', title: 'Page not found', text }) });
 const dated = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
@@ -32,15 +33,15 @@ export function read(taps, text = '') {
 }
 
 // Two times in one group are a start and an end, across midnight: how long, and the bar of the last seven days (6 PM to noon).
-const mins = (t) => { const m = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(t || ''); return m ? +m[1] * 60 + +m[2] : null; };
-function span(rows, val) {
+export const mins = (t) => { const m = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(t || ''); return m ? +m[1] * 60 + +m[2] : null; };
+export function span(rows, val) {
   const [a, b] = rows.filter((t) => t.kind === 'time').map((t) => mins(val.get(t.label)));
   if (a == null || b == null) return null;
   const long = (b - a + 1440) % 1440, from = (a - 1080 + 1440) % 1440;
   if (!long || long > 960) return null; // a slip of the clock, not a night
-  return { text: `${Math.floor(long / 60)} h${long % 60 ? ` ${long % 60} min` : ''}`, left: Math.min(100, from / 10.8), width: Math.max(0, Math.min(1080, from + long) - from) / 10.8 };
+  return { long, text: `${Math.floor(long / 60)} h${long % 60 ? ` ${long % 60} min` : ''}`, left: Math.min(100, from / 10.8), width: Math.max(0, Math.min(1080, from + long) - from) / 10.8 };
 }
-const groupsOf = (taps) => [...new Set(taps.map((t) => t.group).filter(Boolean))];
+export const groupsOf = (taps) => [...new Set(taps.map((t) => t.group).filter(Boolean))];
 
 /** The last seven days, one line a day: the bar, a dot for each row marked "o", the words of each row marked "*". No totals, no score. */
 function weekHtml(st) {
@@ -57,15 +58,17 @@ function weekHtml(st) {
 }
 
 // The first answers are plain text too: a pasted note, then "## Label" and the answer for each question answered.
-const writeStart = (qs, note, answers) => [note.trim(), ...qs.map((q, i) => (answers[i].trim() ? `## ${q.label}\n${answers[i].trim()}` : ''))].filter(Boolean).join('\n\n');
-function readStart(qs, text = '') {
+export const writeStart = (qs, note, answers) => [note.trim(), ...qs.map((q, i) => (answers[i].trim() ? `## ${q.label}\n${answers[i].trim()}` : ''))].filter(Boolean).join('\n\n');
+export function readStart(qs, text = '') {
   const got = new Map(), note = [];
   let into = note;
   for (const line of text.split('\n')) { const q = qs.find((x) => line === `## ${x.label}`); if (q) got.set(q.label, into = []); else into.push(line); }
   return { note: note.join('\n').trim(), answers: qs.map((q) => (got.get(q.label) || []).join('\n').trim()) };
 }
+/** The questions, then the rows of the sheets: all of them are answered in the one row 'start'. */
+export const everyRow = (st) => [...st.questions, ...st.sheets.flatMap((s) => s.rows)];
 const startCard = (st) => {
-  const { note, answers } = readStart(st.questions, st.start?.ask);
+  const { note, answers } = readStart(everyRow(st), st.start?.ask);
   return `<div class="card gd__start"><form id="gd-start">
     <p>${st.start ? 'Change or add anything. The next plan is made from it.' : 'Tell what you know so far, and the plan starts from there. Paste a note you already have, or answer any of these in a few words. Skip what you like.'}</p>
     <label class="req__label" for="gd-note">Paste a note you already have</label><textarea id="gd-note" class="req__note" rows="4" maxlength="14000">${esc(note)}</textarea>
@@ -86,7 +89,7 @@ function mountDay(box, st, renderMarkdown, again, openGroup) {
     const groups = groupsOf(st.taps), rowsIn = (g) => st.taps.filter((t) => t.group === g);
     const row = (t) => (t.kind === 'taps' ? `<div class="gd__taps"><p>${esc(t.label)}</p>${chips(t)}</div>`
       : `<label class="gd__taps ${t.kind === 'time' ? 'gd__time' : ''}"><p>${esc(t.label)}</p><input class="req__note" data-val="${esc(t.label)}" ${t.kind === 'time' ? 'type="time"' : 'type="text" maxlength="200" autocomplete="off"'} value="${esc(val.get(t.label) || '')}"></label>`);
-    const noted = (g) => { const n = rowsIn(g).filter((t) => (t.kind === 'taps' ? t.options.some((o) => on.has(`${t.label}|${o}`)) : val.get(t.label))).length; return [span(rowsIn(g), val)?.text, n ? `${n} of ${rowsIn(g).length} noted` : ''].filter(Boolean).join(' · '); };
+    const noted = (g) => { if (isMoment(rowsIn(g))) return rowsIn(g).some((t) => (t.kind === 'taps' ? t.options.some((o) => on.has(`${t.label}|${o}`)) : val.get(t.label))) ? 'Noted' : 'Only if there was one'; const n = rowsIn(g).filter((t) => (t.kind === 'taps' ? t.options.some((o) => on.has(`${t.label}|${o}`)) : val.get(t.label))).length; return [span(rowsIn(g), val)?.text, n ? `${n} of ${rowsIn(g).length} noted` : ''].filter(Boolean).join(' · '); };
     box.innerHTML = `<div class="gd__dayhead"><h2 class="gd__h">${dated(date)}</h2><div class="chips" role="group" aria-label="Which day">${['Today', 'Yesterday'].map((n, i) => `<button class="chip" type="button" data-date="${ymd(i)}" aria-pressed="${date === ymd(i)}">${n}</button>`).join('')}</div></div>
       ${isToday && weekly ? `<form class="card gd__week" id="gd-week"><h3 class="gd__h">A short check, once a week</h3><p>Next to how it was at the start, how is it now? <b>Same is fine.</b> Change comes slowly and unevenly.</p>
         ${st.check.map((t) => `<div class="gd__taps"><p>${esc(t.label)}</p>${chips(t)}</div>`).join('')}
@@ -171,11 +174,13 @@ function dayOf(st, date) {
 }
 const size = ({ plan, mins }) => `${plan.acts.length} tasks${mins ? ` · ${mins} min` : ''}`;
 
+const sheetLine = (st, s) => { const all = everyRow(st), { answers } = readStart(all, st.start?.ask), n = s.rows.filter((x) => answers[all.indexOf(x)]).length; return n ? `${n} of ${s.rows.length} noted` : 'A few taps, once'; };
+
 /** The front page: today's activities and one button, what else to note, then Monday to Sunday. */
 function homeHtml(st, mine, cards) {
   const today = ymd(), t = dayOf(st, today), n = t.plan.acts.length, all = n > 0 && t.done === n;
   const { on, val } = read(st.taps, st.days.find((d) => d.date === today)?.ask), used = (x) => (x.kind === 'taps' ? x.options.some((o) => on.has(`${x.label}|${o}`)) : val.get(x.label));
-  const logs = groupsOf(st.taps).map((g, i) => { const rows = st.taps.filter((x) => x.group === g); return `<a class="gd__log" href="#/guide/log-${i}"><b>${esc(g)}</b><span>${rows.filter(used).length}/${rows.length}</span></a>`; }).join('');
+  const logs = groupsOf(st.taps).map((g, i) => { const rows = st.taps.filter((x) => x.group === g); return `<a class="gd__log" href="#/guide/log-${i}"><b>${esc(g)}</b><span>${isMoment(rows) ? (rows.some(used) ? 'Noted' : 'If any') : `${rows.filter(used).length}/${rows.length}`}</span></a>`; }).join('');
   const monday = shift(today, -((new Date(`${today}T12:00`).getDay() + 6) % 7));
   const week = [0, 1, 2, 3, 4, 5, 6].map((i) => shift(monday, i)).filter((d) => d === today || st.plans.some((p) => p.date === d)).map((d) => {
     const x = dayOf(st, d), when = new Date(`${d}T12:00`);
@@ -189,7 +194,7 @@ function homeHtml(st, mine, cards) {
     ${cards ? `<p class="gd__label">Cards, songs, stories</p>${cards}` : ''}
     ${weeklyDue(st) ? `<div class="list mt-3">${link('log', 'A short check, once a week', 'How is it now, next to the start?')}</div>` : ''}
     <p class="gd__label">This week</p>${week}
-    <p class="gd__label">More</p><div class="list">${link('log', "The day's notes", 'One line about today, and the days before')}${st.questions.length ? link('notes', st.startTitle, st.start ? 'The plan is made from these' : 'Tell us a little, and the plan starts from there') : ''}${link('pages', 'Learn', mine ? 'Short pages, and ask anything' : 'Short pages')}</div>`;
+    <p class="gd__label">More</p><div class="list">${link('log', "The day's notes", 'One line about today, and the days before')}${st.questions.length ? link('notes', st.startTitle, st.start ? 'The plan is made from these' : 'Tell us a little, and the plan starts from there') : ''}${st.sheets.map((s, i) => link(`sheet-${i}`, s.name, sheetLine(st, s))).join('')}${st.sum ? link('summary', st.sum.title, st.sum.line) : ''}${link('pages', 'Learn', mine ? 'Short pages, and ask anything' : 'Short pages')}</div>`;
 }
 
 /** The bottom of an activity: a line drawing of how it is done, then a video. '' when there is none yet. */
@@ -229,7 +234,7 @@ function dailyView(route, st, mine, renderMarkdown, cards) {
   if (sub === 'notes') return shown(st.startTitle, '', startCard(st), (box) => {
     box.querySelector('#gd-start').onsubmit = async (e) => {
       e.preventDefault();
-      const f = e.target, b = f.querySelector('[type=submit]'), t = writeStart(st.questions, f.querySelector('#gd-note').value, [...f.querySelectorAll('[data-q]')].map((x) => x.value));
+      const f = e.target, b = f.querySelector('[type=submit]'), all = everyRow(st), kept = readStart(all, st.start?.ask).answers, t = writeStart(all, f.querySelector('#gd-note').value, [...[...f.querySelectorAll('[data-q]')].map((x) => x.value), ...kept.slice(st.questions.length)]);
       if (!t) { toast('Write or paste something first'); return; }
       b.disabled = true;
       try { await saveNote('start', t); haptic('success'); toast('Saved'); location.hash = '#/guide'; } catch (err) { toast(errText(err)); b.disabled = false; }
@@ -247,6 +252,7 @@ export async function guide(route) {
   if (st.missing) return { title: guideName(), largeTitle: true, tab: 'home', back: '#/home', backLabel: 'Home',
     html: html`${largeTitle(guideName(), { eyebrow: 'Only you see this' })}<div class="notice notice--warn">${raw(icon('alert'))}<div><strong>One database step first.</strong> Run the private guide setup file in the Supabase SQL editor; then the guide opens here.</div></div>` };
   const daily = mine || st.helper;
+  if (daily && /^(sheet-\d+|summary)$/.test(route.sub || '')) { const v = (await import('./guide-sheets.js')).guideSheets(route.sub, st); return v || gone(''); }
   const { renderMarkdown, cleanSvg } = await import('../markdown.js');
   let cards = '';
   if (daily && !route.sub) { // the doors to the picture cards; the page does not fail for them
