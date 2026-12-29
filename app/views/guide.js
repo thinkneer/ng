@@ -100,7 +100,7 @@ function mountDay(box, st, renderMarkdown, again, openGroup) {
         ${rowsIn('').map(row).join('')}
         <label class="req__label t-footnote" for="gd-words">One line about the day</label>
         <textarea id="gd-words" class="req__note" rows="2" maxlength="1500"></textarea>
-        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save</button><span class="t-footnote t-2" data-saved role="status">${old ? 'Saved. You can add to it.' : ''}</span></div>
+        <div class="row mt-3"><button class="btn btn--unit btn--sm" type="submit">Save</button><span class="t-footnote t-2" data-saved role="status">${old?.unsaved ? 'Not saved yet. Tap Save.' : old ? 'Saved. You can add to it.' : ''}</span></div>
         <p class="t-footnote t-2 mt-2">Taps save by themselves. Each night at 2 the coming days are planned from this. A missed or hard day is fine.</p></form>
       <h3 class="gd__h gd__sub">How the tasks went</h3>
       ${plan.acts.map((a, i) => `<details class="card gd__act" data-act="${i}"><summary><span class="gd__num">${went(a.name) ? icon('check', { size: 18 }) : i + 1}</span><span><b>${esc(a.name)}</b><span class="gd__went">${esc(went(a.name))}</span></span></summary><div data-how></div><p class="gd__ask-went">How did it go?</p>${chips(taps[i])}</details>`).join('')}
@@ -112,10 +112,12 @@ function mountDay(box, st, renderMarkdown, again, openGroup) {
       const text = write(taps, on, words.value, val) || NOTHING;
       groups.forEach((g, i) => { box.querySelector(`[data-group="${i}"] .gd__went`).textContent = noted(g); });
       saved.textContent = 'Saving…';
+      let row = st.days.find((d) => d.date === when); // at once: the other day and back again, while it is still being saved, must show it
+      if (!row) { row = { date: when, body: '' }; st.days = [row, ...st.days].sort((a, b) => b.date.localeCompare(a.date)); }
+      row.ask = text; row.unsaved = true;
       try {
         await saveNote(`day:${when}`, text);
-        const row = st.days.find((d) => d.date === when);
-        if (row) row.ask = text; else st.days = [{ date: when, ask: text, body: '' }, ...st.days].sort((a, b) => b.date.localeCompare(a.date));
+        if (row.ask === text) row.unsaved = false;
         saved.textContent = 'Saved';
         const seven = box.querySelector('[data-seven]'); if (seven) seven.innerHTML = weekHtml(st);
         return true;

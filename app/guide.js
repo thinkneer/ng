@@ -67,6 +67,7 @@ const isMissing = (e) => /PGRST20[245]|42P01|42703|could not find the table/i.te
 /** The pages in reading order and the admin's questions, newest first: { pages, asks, missing } (missing = 018 has not been run yet). */
 export async function load() {
   let rows;
+  await Promise.race([last.catch(() => {}), new Promise((ok) => setTimeout(ok, 8000))]); // taps still being saved belong in what is read, or the next tap would undo them
   if (!(await enabled())) rows = store.get(LOCAL, []).filter((r) => !isHow(r.slug) && !isDeck(r.slug));
   else {
     const { data, error } = await within(15000, (await db()).from('private_notes').select('id, kind, slug, section, sort, title, line, art, ask, about, body, status, created_at').or('slug.is.null,and(slug.not.like.how-*,slug.not.like.deck-*)'));
