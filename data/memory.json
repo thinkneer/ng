@@ -4160,6 +4160,111 @@
    "prompt": "Arrange habilis, Neanderthal and erectus by brain capacity."
   }
  ],
+ "biology/ch-07": [
+  {
+   "id": "two-sleeps",
+   "title": "Which sleep is in summer?",
+   "trick": "**A**estivation is for **A**pril heat; **H**ibernation is for **H**imalayan cold",
+   "meaning": [
+    "**A**estivation: summer sleep.",
+    "**H**ibernation: winter sleep."
+   ],
+   "prompt": "What is the summer sleep of a frog called?"
+  },
+  {
+   "id": "digits",
+   "title": "How many digits in front and behind?",
+   "trick": "A frog counts **4, 5** from front to back",
+   "meaning": [
+    "Fore limb: **four** digits.",
+    "Hind limb: **five** digits, webbed."
+   ],
+   "prompt": "How many digits does each limb of a frog have?"
+  },
+  {
+   "id": "brain-order",
+   "title": "Parts of the brain, front to back",
+   "trick": "**O**h, **C**hildren **D**o **O**pen **C**upboards **M**adly",
+   "meaning": [
+    "**O**lfactory lobes, **C**erebral hemispheres, **D**iencephalon: fore-brain.",
+    "**O**ptic lobes: mid-brain.",
+    "**C**erebellum, **M**edulla: hind-brain."
+   ],
+   "prompt": "Name the six parts of a frog's brain from front to back."
+  },
+  {
+   "id": "sperm-order",
+   "title": "The road of a sperm",
+   "trick": "**T**he **V**ery **B**ig **U**ncle **C**omes",
+   "meaning": [
+    "**T**estis, **V**asa efferentia, **B**idder’s canal, **U**rinogenital duct, **C**loaca."
+   ],
+   "prompt": "Name the path of a frog’s sperm from the testis to the outside."
+  },
+  {
+   "id": "ch07-salmonella",
+   "title": "Typhoid's pathogen and test",
+   "trick": "**T**yphoid **M**ary ate **S**almon at a **W**edding",
+   "meaning": [
+    "Typhoid → ***S**almonella typhi*, confirmed by the **W**idal test; Mary Mallon was a famous carrier."
+   ],
+   "prompt": "Which test confirms typhoid?"
+  },
+  {
+   "id": "ch07-ringworm-fungi",
+   "title": "Fungi that cause ringworm",
+   "trick": "**M**y **T**oes **E**tch (itch)",
+   "meaning": [
+    "***M**icrosporum*, ***T**richophyton*, ***E**pidermophyton*: heat and moisture help them, so groin and between the toes."
+   ],
+   "prompt": "Name the three genera of fungi that cause ringworm."
+  },
+  {
+   "id": "ch07-plasmodium-hosts",
+   "title": "Where does each kind of reproduction happen?",
+   "trick": "**H**uman = **H**ostel (copies), **M**osquito = **M**arriage hall (fusion)",
+   "meaning": [
+    "Asexual multiplication in the **human** (liver, RBCs); sexual fusion (fertilisation) in the **mosquito's gut**."
+   ],
+   "prompt": "In which host does Plasmodium reproduce sexually?"
+  },
+  {
+   "id": "ch07-allergy",
+   "title": "Allergy in one line",
+   "trick": "**E** for **E**ek, achoo! · **M**ast cells **H**url **H**istamine",
+   "meaning": [
+    "Allergy involves **IgE**; **mast cells** release **histamine** and serotonin. Anti-histamines, adrenalin and steroids help."
+   ],
+   "prompt": "Which antibody and which cells are involved in allergy?"
+  },
+  {
+   "id": "ch07-hiv-elisa",
+   "title": "AIDS in numbers and names",
+   "trick": "**1981 · RT · ELISA**: \"**R**eal **T**est is **ELISA**\"",
+   "meaning": [
+    "First reported **1981**; HIV copies itself with **reverse transcriptase**; diagnosed by **ELISA**."
+   ],
+   "prompt": "Which test is used to diagnose HIV infection?"
+  },
+  {
+   "id": "ch07-drug-sources",
+   "title": "Drug and plant pairs",
+   "trick": "**P**apa's **H**eroin · **C**annabis **C**ardio · **C**oca **D**opamine",
+   "meaning": [
+    "Heroin from ***P**apaver*; cannabinoids hit the **c**ardiovascular system; cocaine from *Erythroxylum **coca*** interferes with **d**opamine."
+   ],
+   "prompt": "Which plant gives cocaine, and which neurotransmitter does it affect?"
+  },
+  {
+   "id": "ch07-prevention-five",
+   "title": "Five ways to prevent abuse",
+   "trick": "**P**eople **E**ach **H**old **S**omeone's **P**alm",
+   "meaning": [
+    "Avoid **P**eer pressure · **E**ducation and counselling · **H**elp from parents and peers · danger **S**igns · **P**rofessional help."
+   ],
+   "prompt": "List the five measures to prevent drug and alcohol abuse."
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5845,71 +5950,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-07": [
-  {
-   "id": "ch07-salmonella",
-   "title": "Typhoid's pathogen and test",
-   "trick": "**T**yphoid **M**ary ate **S**almon at a **W**edding",
-   "meaning": [
-    "Typhoid → ***S**almonella typhi*, confirmed by the **W**idal test; Mary Mallon was a famous carrier."
-   ],
-   "prompt": "Which test confirms typhoid?"
-  },
-  {
-   "id": "ch07-ringworm-fungi",
-   "title": "Fungi that cause ringworm",
-   "trick": "**M**y **T**oes **E**tch (itch)",
-   "meaning": [
-    "***M**icrosporum*, ***T**richophyton*, ***E**pidermophyton*: heat and moisture help them, so groin and between the toes."
-   ],
-   "prompt": "Name the three genera of fungi that cause ringworm."
-  },
-  {
-   "id": "ch07-plasmodium-hosts",
-   "title": "Where does each kind of reproduction happen?",
-   "trick": "**H**uman = **H**ostel (copies), **M**osquito = **M**arriage hall (fusion)",
-   "meaning": [
-    "Asexual multiplication in the **human** (liver, RBCs); sexual fusion (fertilisation) in the **mosquito's gut**."
-   ],
-   "prompt": "In which host does Plasmodium reproduce sexually?"
-  },
-  {
-   "id": "ch07-allergy",
-   "title": "Allergy in one line",
-   "trick": "**E** for **E**ek, achoo! · **M**ast cells **H**url **H**istamine",
-   "meaning": [
-    "Allergy involves **IgE**; **mast cells** release **histamine** and serotonin. Anti-histamines, adrenalin and steroids help."
-   ],
-   "prompt": "Which antibody and which cells are involved in allergy?"
-  },
-  {
-   "id": "ch07-hiv-elisa",
-   "title": "AIDS in numbers and names",
-   "trick": "**1981 · RT · ELISA**: \"**R**eal **T**est is **ELISA**\"",
-   "meaning": [
-    "First reported **1981**; HIV copies itself with **reverse transcriptase**; diagnosed by **ELISA**."
-   ],
-   "prompt": "Which test is used to diagnose HIV infection?"
-  },
-  {
-   "id": "ch07-drug-sources",
-   "title": "Drug and plant pairs",
-   "trick": "**P**apa's **H**eroin · **C**annabis **C**ardio · **C**oca **D**opamine",
-   "meaning": [
-    "Heroin from ***P**apaver*; cannabinoids hit the **c**ardiovascular system; cocaine from *Erythroxylum **coca*** interferes with **d**opamine."
-   ],
-   "prompt": "Which plant gives cocaine, and which neurotransmitter does it affect?"
-  },
-  {
-   "id": "ch07-prevention-five",
-   "title": "Five ways to prevent abuse",
-   "trick": "**P**eople **E**ach **H**old **S**omeone's **P**alm",
-   "meaning": [
-    "Avoid **P**eer pressure · **E**ducation and counselling · **H**elp from parents and peers · danger **S**igns · **P**rofessional help."
-   ],
-   "prompt": "List the five measures to prevent drug and alcohol abuse."
   }
  ],
  "biology/ch-08": [
