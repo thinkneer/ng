@@ -343,6 +343,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+### 30 Dec 2026 · Class 11 Biology ch-11 Photosynthesis in Higher Plants
+- A chapter of long pathways holds together when one thing is followed through all of them: *where is the light's energy now?* (electron, proton crowd, ATP and NADPH, sugar). Gold only for that; carbons are plain dots to count.
+- History goes faster as *what did this test rule out?* than as a list of names and years.
+- Build the ATP and NADPH bill from one turn before giving 18 and 12, and only then ask why cyclic flow is needed.
+- Letters inside small circles (H⁺, CO₂, ATP) need font 9.7 or more on a 340-wide drawing: draw the circle at radius 8.4 or 12 from the start.
+- Two- and three-column tables in model answers fit only with short words: `C₃ | C₄` heads, an empty first head, soft hyphens in long words.
+- A pinned figure gets leaders and a taller viewBox; its card gets the same drawing without leaders.
+
 ### 30 Dec 2026 · Class 11 Biology ch-10 Cell Cycle and Cell Division
 - A process chapter needs one thing to follow with the eye: *where is the gold hold now?* carries mitosis, both meioses, crossing over and non-disjunction, and gives the shortest test for anaphase I (still an X on the way to the pole).
 - Use one small cell (2n = 4, two sizes, two shades) in every picture; draw poles left and right, so that sisters face them and the plate stands up.
