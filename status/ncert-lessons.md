@@ -330,6 +330,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026 · Class 11 Biology ch-05 Morphology of Flowering Plants**
+  - A chapter of a hundred terms became one question, *where is it joined?*: roots by origin, leaves by the bud, flowers by the thalamus, ovules by the placenta. Gold on the join teaches the term without a definition.
+  - Kitchen vegetables make a fair puzzle: everyone knows them and most names mislead.
+  - Pins carry no words: in a model answer redraw the same figure with text labels at the ends of its leader lines.
+  - A boxed answer on Sheets holds about 25 characters on a phone; put the sentence before the box.
+  - `⚥` stays outside `$…$`; adhesion is `\overline{C_{(5)}\,A_5}` and a superior ovary `\underline{G}`. Card legends take TeX, not combining characters.
+  - A WebSearch in *extended* mode for `"youtube.com/watch" "<topic>" "Khan Academy"` returned the YouTube ids that Khan's own pages hide.
 - **30 Dec 2026 · Class 11 Biology ch-04 Animal Kingdom**
   - Eighteen groups stayed one story because each had one *giveaway* in gold. Everyday names (starfish, cuttlefish, dogfish) make a fair opening puzzle: the name lies, the body plan does not.
   - Draw each animal once as a function and reuse it in the puzzle, its own section, the cards and the answer; divide the line width by the scale or small copies turn black.

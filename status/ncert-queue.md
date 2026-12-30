@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 biology ch-05 · 2026-12-30 03:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -269,7 +268,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-02 Biological Classification (kebo102) · 30 Dec 2026
 - [x] biology ch-03 Plant Kingdom (kebo103) · 30 Dec 2026
 - [x] biology ch-04 Animal Kingdom (kebo104) · 30 Dec 2026
-- [ ] biology ch-05 Morphology of Flowering Plants
+- [x] biology ch-05 Morphology of Flowering Plants · 30 Dec 2026
 - [ ] biology ch-06 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -584,3 +583,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 00:39 UTC · Class 11 · biology ch-02 Biological Classification · new chapter: 36 sections on two questions (what is it wrapped in, how does it get its food?), six illnesses and penicillin as puzzle and answer, about 30 own figures in which gold is always the wrapping, 28 questions, 15 cards, Sheets page (3 famous problems), 3 videos + 1 admin, 14 new dictionary entries, 4 timeline events, recipe 31 sections linked; X: not searched · next: Class 11 biology ch-03 Plant Kingdom
 - 2026-12-30 01:55 UTC · Class 11 · biology ch-03 Plant Kingdom · new chapter: 34 sections on one question (how does the male gamete reach the egg?), five plants in a dry garden as puzzle and answer, 26 own figures in which gold is always the male gamete's road, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 21 new dictionary entries, 4 timeline events, recipe 26 sections linked; X: not searched · next: Class 11 biology ch-04 Animal Kingdom
 - 2026-12-30 02:56 UTC · Class 11 · biology ch-04 Animal Kingdom · new chapter: 35 sections on one question (what gives it away?), eight misnamed sea animals as puzzle and answer, about 30 own figures in which gold is always the giveaway, a living graph of oxygen reach, 28 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 21 new dictionary entries (+1 sense), 4 timeline events, recipe 25 sections linked; X: not searched · next: Class 11 biology ch-05 Morphology of Flowering Plants
+- 2026-12-30 03:37 UTC · Class 11 · biology ch-05 Morphology of Flowering Plants · new chapter: 28 sections on one question (where is it joined?), eight things from the kitchen as puzzle and answer, 25 own figures in which gold is always the place of attachment, a living graph of the order in which flowers open, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 24 new dictionary entries (+3 senses), 4 timeline events, recipe 23 sections linked; X: not searched · next: Class 11 biology ch-06 Anatomy of Flowering Plants
