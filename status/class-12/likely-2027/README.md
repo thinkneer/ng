@@ -91,8 +91,8 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 ### Biology (25 Mar)
 - [x] biology ch-01 Sexual Reproduction in Flowering Plants
 - [x] biology ch-02 Human Reproduction
-- [ ] biology ch-03 Reproductive Health
-- [ ] biology ch-04 Principles of Inheritance and Variation
+- [x] biology ch-03 Reproductive Health
+- [x] biology ch-04 Principles of Inheritance and Variation
 - [ ] biology ch-05 Molecular Basis of Inheritance
 - [ ] biology ch-06 Evolution
 - [ ] biology ch-07 Human Health and Disease
