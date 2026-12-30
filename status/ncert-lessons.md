@@ -347,7 +347,7 @@ _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next
 - A list chapter (five regulators with many effects) needs one puzzle for each item, set on the first page, before the lists begin; each list then answers something.
 - One gold rule (the place that is growing now) joins the growth half and the hormone half: apical dominance, bolting and callus are read from where the gold is.
 - Exercises can outlive a deleted topic (day length here): answer them in one side note and say the topic is not in the syllabus.
-- First draft ran to 4,000 words with 30 sections: plan about 85 prose words a section and turn use-lists into an `ng-fill`.
+- First draft ran to 4,000 words with 31 sections: plan about 85 prose words a section and turn use-lists into an `ng-fill`.
 - YouTube's oEmbed is rate-limited: fetch one id at a time and retry later in the run.
 
 ### 30 Dec 2026 · Class 11 Biology ch-12 Respiration in Plants
