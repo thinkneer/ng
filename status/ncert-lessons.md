@@ -367,6 +367,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Chemistry ch-06 Equilibrium:** *Q against K* carries the whole chapter: gases, acids, buffers and precipitates are one comparison, so Le Chatelier becomes a short cut and not a second theory.
+- The blood buffer looks poor on paper (pKₐ 6.1) until one store is opened to the air: closed 6.20, open 7.17, faster breathing 7.34. Three sums teach more than the word "homeostasis".
+- Start–change–end tables as Markdown are too wide at 360 px: write them as a KaTeX `array` in display maths. `**bold**` stays raw inside `<figcaption>`.
+- Test the book's data against thermodynamics before copying (CO₂ over lime, K of ammonia): two of its values belong to another temperature.
 - **31 Dec 2026, Class 11 Chemistry ch-05 Thermodynamics:** two questions split the chapter cleanly: *how much crosses the wall?* (q, w, ΔU, ΔH) and *which way by itself?* (S, G). Decide the sign from the system's side before any formula.
 - One gas, one journey (1 mol, 300 K, 5 L to 20 L) done in one step, three steps and reversibly makes the areas and the three numbers (1.87, 2.70, 3.46 kJ) explain "maximum work" without words.
 - Spontaneous endothermic examples must really have ΔG < 0 (melting ice, ammonium nitrate, sweat): check ΔG° before copying the book's list.

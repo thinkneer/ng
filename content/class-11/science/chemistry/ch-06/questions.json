@@ -1,0 +1,747 @@
+[
+  {
+    "id": "chem11-06-q01",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Dynamic equilibrium",
+    "stem": "A soda bottle has stood closed for weeks. Which statement about its CO₂ is true?",
+    "hint": "Think of traffic, not of standing still.",
+    "options": [
+      "No CO₂ leaves the liquid any more.",
+      "CO₂ leaves and enters the liquid at equal rates.",
+      "Equal amounts of CO₂ are in the gas and in the liquid.",
+      "CO₂ only enters the liquid."
+    ],
+    "answer": "B",
+    "model_answer": "**B.** In a closed vessel the two rates are equal, so nothing measurable changes. The amounts need not be equal."
+  },
+  {
+    "id": "chem11-06-q02",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Rules for K",
+    "stem": "A₂ (g) + B₂ (g) ⇌ 2 AB (g) has K<sub>c</sub> = 16. What is K<sub>c</sub> for AB (g) ⇌ ½ A₂ (g) + ½ B₂ (g)?",
+    "hint": "Two changes: turned round and halved.",
+    "options": [
+      "0.0625",
+      "0.25",
+      "4",
+      "8"
+    ],
+    "answer": "B",
+    "model_answer": "**B.** Reversed: 1/16. Halved: √(1/16) = **0.25**."
+  },
+  {
+    "id": "chem11-06-q03",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Kp and Kc",
+    "stem": "For which reaction is K<sub>p</sub> = K<sub>c</sub>?",
+    "hint": "Find Δn = 0, counting only gases.",
+    "options": [
+      "N₂ (g) + 3 H₂ (g) ⇌ 2 NH₃ (g)",
+      "N₂O₄ (g) ⇌ 2 NO₂ (g)",
+      "H₂ (g) + I₂ (g) ⇌ 2 HI (g)",
+      "CaCO₃ (s) ⇌ CaO (s) + CO₂ (g)"
+    ],
+    "answer": "C",
+    "model_answer": "**C.** Two moles of gas on each side: Δn = 0, so (RT)⁰ = 1."
+  },
+  {
+    "id": "chem11-06-q04",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Heterogeneous equilibrium",
+    "stem": "CaCO₃ (s) ⇌ CaO (s) + CO₂ (g) is at equilibrium in a closed vessel. More CaCO₃ (s) is added at the same temperature. The pressure of CO₂",
+    "hint": "Write K<sub>p</sub> for this reaction.",
+    "options": [
+      "rises",
+      "falls",
+      "stays the same",
+      "becomes zero"
+    ],
+    "answer": "C",
+    "model_answer": "**C.** K<sub>p</sub> = p(CO₂). The solid does not appear in it."
+  },
+  {
+    "id": "chem11-06-q05",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Le Chatelier",
+    "stem": "Argon is pumped into a vessel of **fixed volume** that holds N₂, H₂ and NH₃ at equilibrium. The amount of NH₃",
+    "hint": "Do the partial pressures of the three gases change?",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "first falls, then rises"
+    ],
+    "answer": "C",
+    "model_answer": "**C.** The total pressure rises, but the partial pressures of N₂, H₂ and NH₃ do not change, so Q = K still."
+  },
+  {
+    "id": "chem11-06-q06",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Conjugate pairs",
+    "stem": "The conjugate base of HSO₄⁻ is",
+    "hint": "Take one proton away.",
+    "options": [
+      "H₂SO₄",
+      "SO₄²⁻",
+      "OH⁻",
+      "SO₃"
+    ],
+    "answer": "B",
+    "model_answer": "**B.** HSO₄⁻ − H⁺ = **SO₄²⁻**. H₂SO₄ is its conjugate acid."
+  },
+  {
+    "id": "chem11-06-q07",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "pH",
+    "stem": "The pH of 0.005 mol L⁻¹ Ba(OH)₂ at 298 K is",
+    "hint": "Each unit gives two OH⁻.",
+    "options": [
+      "2.0",
+      "2.3",
+      "11.7",
+      "12.0"
+    ],
+    "answer": "D",
+    "model_answer": "**D.** [OH⁻] = 0.010, pOH = 2, pH = **12**."
+  },
+  {
+    "id": "chem11-06-q08",
+    "chapter": "ch-06",
+    "type": "mcq",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Hydrolysis",
+    "stem": "Which salt gives a **basic** solution in water?",
+    "hint": "Whose parent acid is weak?",
+    "options": [
+      "NH₄Cl",
+      "NaCl",
+      "Na₂CO₃",
+      "KNO₃"
+    ],
+    "answer": "C",
+    "model_answer": "**C.** CO₃²⁻ comes from the weak acid H₂CO₃. It takes H⁺ from water and leaves OH⁻."
+  },
+  {
+    "id": "chem11-06-q09",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Catalyst",
+    "stem": "**Assertion (A):** A catalyst does not change the equilibrium constant of a reaction.\n\n**Reason (R):** A catalyst lowers the activation energy of the forward and the reverse reaction by the same amount.",
+    "hint": "Which rates does it change?",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "A",
+    "model_answer": "**A.** Both rates grow by the same factor, so the balance, and K, stay where they were."
+  },
+  {
+    "id": "chem11-06-q10",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Kw and temperature",
+    "stem": "**Assertion (A):** The pH of pure water at 37 °C is less than 7.\n\n**Reason (R):** Pure water at 37 °C is acidic.",
+    "hint": "Compare [H⁺] with [OH⁻].",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "C",
+    "model_answer": "**C.** K<sub>w</sub> grows on heating, so the pH is about 6.8. But [H⁺] = [OH⁻], so the water is neutral."
+  },
+  {
+    "id": "chem11-06-q11",
+    "chapter": "ch-06",
+    "type": "ar",
+    "marks": 1,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Hydrolysis",
+    "stem": "**Assertion (A):** A solution of NH₄Cl is neutral.\n\n**Reason (R):** NH₄Cl is a salt of a strong acid and a weak base.",
+    "hint": "What does NH₄⁺ do to water?",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "answer": "D",
+    "model_answer": "**D.** NH₄⁺ gives H⁺ to water, so the solution is acidic (pH about 5.1 at 0.1 mol L⁻¹). R is true."
+  },
+  {
+    "id": "chem11-06-q12",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Writing K",
+    "stem": "Write K<sub>c</sub> for (a) 2 NOCl (g) ⇌ 2 NO (g) + Cl₂ (g) and (b) Fe³⁺ (aq) + 3 OH⁻ (aq) ⇌ Fe(OH)₃ (s). Give the units.",
+    "hint": "What is left out in (b)?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** $$K_c=\\frac{[NO]^2[Cl_2]}{[NOCl]^2}$$\n\nunit: **mol L⁻¹**\n\n**(b)** $$K_c=\\frac{1}{[Fe^{3+}][OH^-]^3}$$\n\nunit: **L⁴ mol⁻⁴**. <mark>The solid Fe(OH)₃ is left out: a pure solid has a <u>fixed concentration</u>.</mark>\n\n:::tip Your answer must contain\n- both expressions with powers\n- no solid in (b)\n- both units\n:::\n\n**Marks are lost for:** writing [Fe(OH)₃] in the expression; forgetting the power 3.",
+    "scheme": [
+      {
+        "step": "(a) expression and unit",
+        "marks": 1
+      },
+      {
+        "step": "(b) expression without the solid, and unit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q13",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Reaction quotient",
+    "stem": "For N₂O₄ (g) ⇌ 2 NO₂ (g), K<sub>c</sub> = 4.6 × 10⁻³ mol L⁻¹ at 298 K. A flask holds 0.040 mol L⁻¹ N₂O₄ and 0.020 mol L⁻¹ NO₂. In which direction does the reaction go?",
+    "hint": "Put the given values into the K expression.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Formula:** $$Q_c=\\frac{[NO_2]^2}{[N_2O_4]}$$\n\n**Solution:** Q<sub>c</sub> = (0.020)² ÷ 0.040 = 0.010 mol L⁻¹\n\nQ<sub>c</sub> > K<sub>c</sub>, so <mark>the reaction goes in the <u>reverse</u> direction</mark>: NO₂ forms N₂O₄ until Q = K.\n\n:::tip Your answer must contain\n- value of Q\n- the comparison\n- the direction in words\n:::\n\n**Marks are lost for:** no comparison written; forgetting the square.",
+    "scheme": [
+      {
+        "step": "Q = 0.010",
+        "marks": 1
+      },
+      {
+        "step": "Q > K, reverse direction",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q14",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Kp and Kc",
+    "stem": "K<sub>c</sub> for 2 SO₃ (g) ⇌ 2 SO₂ (g) + O₂ (g) is 4.0 × 10⁻³ mol L⁻¹ at 1000 K. Find K<sub>p</sub>. (R = 0.0831 L bar K⁻¹ mol⁻¹)",
+    "hint": "Find Δn first.",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** K<sub>c</sub> = 4.0 × 10⁻³ mol L⁻¹, T = 1000 K<br>**To find:** K<sub>p</sub>\n\n**Formula:** <u>K<sub>p</sub> = K<sub>c</sub>(RT)<sup>Δn</sup></u>, Δn = 3 − 2 = 1\n\n**Solution:** K<sub>p</sub> = 4.0 × 10⁻³ × 0.0831 × 1000 = <mark>**0.33 bar**</mark>\n\n:::tip Your answer must contain\n- formula\n- Δn = +1\n- unit bar\n:::\n\n**Marks are lost for:** Δn with the wrong sign; R = 8.314 with bar and litres.",
+    "scheme": [
+      {
+        "step": "Formula and Δn = 1",
+        "marks": 1
+      },
+      {
+        "step": "0.33 bar",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q15",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "pH of a mixture",
+    "stem": "50 mL of 0.10 mol L⁻¹ HCl is mixed with 50 mL of 0.08 mol L⁻¹ NaOH. Find the pH.",
+    "hint": "Count millimoles; what is left over, and in what volume?",
+    "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** H⁺ = 50 × 0.10 = 5.0 mmol; OH⁻ = 50 × 0.08 = 4.0 mmol<br>**To find:** pH\n\n**Solution:** H⁺ left = <u>1.0 mmol in 100 mL</u>\n\n[H⁺] = 0.010 mol L⁻¹\n\npH = −log 10⁻² = <mark>**2.0**</mark>\n\n:::tip Your answer must contain\n- both amounts\n- total volume 100 mL\n- pH\n:::\n\n**Marks are lost for:** dividing by 50 mL instead of 100 mL.",
+    "scheme": [
+      {
+        "step": "Left-over H⁺ 1.0 mmol",
+        "marks": 1
+      },
+      {
+        "step": "[H⁺] = 0.010, pH 2.0",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q16",
+    "chapter": "ch-06",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Lewis acids and bases",
+    "stem": "Classify as Lewis acid or Lewis base, with a reason: NH₃, BF₃, Cu²⁺, F⁻.",
+    "hint": "Who has a pair, who has room for one?",
+    "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**<u>Lewis bases</u>** (donate a lone pair): **NH₃**, lone pair on N; **F⁻**, four lone pairs.\n\n**<u>Lewis acids</u>** (accept a pair): **BF₃**, <mark>boron has only six electrons round it</mark>; **Cu²⁺**, a cation with empty orbitals.\n\n:::tip Your answer must contain\n- all four sorted\n- a reason with electron pairs\n:::\n\n**Marks are lost for:** reasons that speak of H⁺ or OH⁻ only.",
+    "scheme": [
+      {
+        "step": "NH₃ and F⁻ as bases, with reason",
+        "marks": 1
+      },
+      {
+        "step": "BF₃ and Cu²⁺ as acids, with reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q17",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Weak acid",
+    "stem": "Calculate the degree of ionisation and the pH of 0.20 mol L⁻¹ ethanoic acid. (K<sub>a</sub> = 1.74 × 10⁻⁵, log 1.87 = 0.27)",
+    "hint": "α is small: use the root formula.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** c = 0.20 mol L⁻¹, K<sub>a</sub> = 1.74 × 10⁻⁵<br>**To find:** α, pH\n\n**Formula:** CH₃COOH ⇌ CH₃COO⁻ + H⁺\n\n<u>K<sub>a</sub> = cα²/(1 − α) ≈ cα²</u>\n\n**Solution:** α = √(1.74 × 10⁻⁵ ÷ 0.20)\n\nα = **9.3 × 10⁻³ (0.93 %)**, small, so the short form is allowed\n\n[H⁺] = cα = 1.87 × 10⁻³ mol L⁻¹\n\npH = 3 − 0.27 = <mark>**2.73**</mark>\n\n:::tip Your answer must contain\n- the equilibrium\n- α with the check that it is small\n- [H⁺] and pH\n:::\n\n**Marks are lost for:** using [H⁺] = 0.20 as if the acid were strong.",
+    "scheme": [
+      {
+        "step": "Formula Kₐ = cα²",
+        "marks": 1
+      },
+      {
+        "step": "α = 0.0093",
+        "marks": 1
+      },
+      {
+        "step": "[H⁺] and pH = 2.73",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q18",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Equilibrium mixture",
+    "stem": "0.50 mol of H₂ and 0.50 mol of I₂ are kept in a 1 L vessel at a temperature at which K<sub>c</sub> = 49 for H₂ + I₂ ⇌ 2 HI. Find the equilibrium concentrations.",
+    "hint": "The right side is a perfect square.",
+    "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Given:** 0.50 mol L⁻¹ of each, K<sub>c</sub> = 49<br>**To find:** [H₂], [I₂], [HI]\n\n**Solution:** let x mol L⁻¹ of H₂ react.\n\n$$\\begin{array}{lccc} & \\ce{H2} & \\ce{I2} & \\ce{HI} \\\\ \\hline \\text{start} & 0.50 & 0.50 & 0 \\\\ \\text{end} & 0.50 - x & 0.50 - x & 2x\\end{array}$$\n\n$$49=\\frac{(2x)^2}{(0.50-x)^2}$$\n\n<u>Root:</u> 7 = 2x ÷ (0.50 − x)\n\n3.5 = 9x, x = 0.389\n\n<mark>[H₂] = [I₂] = **0.111**, [HI] = **0.778 mol L⁻¹**</mark>\n\nCheck: (0.778 ÷ 0.111)² = 49\n\n:::tip Your answer must contain\n- the table\n- 2x for HI\n- three values with unit\n:::\n\n**Marks are lost for:** writing x instead of 2x for HI; not squaring.",
+    "scheme": [
+      {
+        "step": "Table and K expression",
+        "marks": 1
+      },
+      {
+        "step": "x = 0.389",
+        "marks": 1
+      },
+      {
+        "step": "Three concentrations with unit",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q19",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Le Chatelier",
+    "stem": "CO (g) + 2 H₂ (g) ⇌ CH₃OH (g), ΔH = −91 kJ mol⁻¹. How is the amount of methanol affected by (a) raising the pressure, (b) raising the temperature, (c) adding a catalyst? What happens to K in each case?",
+    "hint": "Count gas moles; treat heat as a product.",
+    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\n**(a) Pressure up:** 3 moles of gas become 1. The system shifts to <u>fewer moles of gas</u>: **more methanol**. K unchanged.\n\n**(b) Temperature up:** the reaction is <u>exothermic</u>, so it shifts back, taking in heat: **less methanol**. <mark>K decreases.</mark>\n\n**(c) Catalyst:** both reactions are speeded up equally: **same amount**, reached sooner. K unchanged.\n\n:::tip Your answer must contain\n- direction and reason in each part\n- K changes only in (b)\n:::\n\n**Marks are lost for:** direction without a reason; saying pressure or a catalyst changes K.",
+    "scheme": [
+      {
+        "step": "(a) more, 3 → 1 mole; K same",
+        "marks": 1
+      },
+      {
+        "step": "(b) less, exothermic; K falls",
+        "marks": 1
+      },
+      {
+        "step": "(c) no change in yield or K",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q20",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Solubility product",
+    "stem": "K<sub>sp</sub> of Mg(OH)₂ is 1.8 × 10⁻¹¹ at 298 K. Find its solubility and the pH of its saturated solution. (Cube root of 4.5 = 1.65, log 3.3 = 0.52)",
+    "hint": "[OH⁻] is twice the solubility.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** K<sub>sp</sub> = 1.8 × 10⁻¹¹<br>**To find:** S, pH\n\n**Formula:** Mg(OH)₂ ⇌ Mg²⁺ + 2 OH⁻\n\n<u>K<sub>sp</sub> = S(2S)² = 4S³</u>\n\n**Solution:** S³ = 4.5 × 10⁻¹²\n\nS = **1.65 × 10⁻⁴ mol L⁻¹**\n\n[OH⁻] = 2S = 3.3 × 10⁻⁴ mol L⁻¹\n\npOH = 4 − 0.52 = 3.48\n\npH = 14 − 3.48 = <mark>**10.52**</mark>\n\n:::tip Your answer must contain\n- 4S³\n- S with unit\n- 2S for OH⁻, then pOH and pH\n:::\n\n**Marks are lost for:** K<sub>sp</sub> = 2S³; giving pOH as the pH.",
+    "scheme": [
+      {
+        "step": "Ksp = 4S³",
+        "marks": 1
+      },
+      {
+        "step": "S = 1.65 × 10⁻⁴ mol L⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "pH = 10.52",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q21",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Precipitation",
+    "stem": "Equal volumes of 0.002 mol L⁻¹ solutions of CaCl₂ and Na₂C₂O₄ are mixed. Will calcium oxalate precipitate? (K<sub>sp</sub> = 4.0 × 10⁻⁹). What is the lowest equal concentration of the two solutions, before mixing, that gives a precipitate? (√40 = 6.32)",
+    "hint": "Halve the concentrations first.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** equal volumes, so each ion is <u>halved to 0.001 mol L⁻¹</u><br>**To find:** precipitate or not; the limit\n\n**Formula:** Q = [Ca²⁺][C₂O₄²⁻]\n\n**Solution:** Q = 10⁻³ × 10⁻³ = 1 × 10⁻⁶\n\n<mark>Q > K<sub>sp</sub>: CaC₂O₄ **precipitates**.</mark>\n\nAt the limit [Ca²⁺] = [C₂O₄²⁻] = √(4.0 × 10⁻⁹) = 6.3 × 10⁻⁵ mol L⁻¹ after mixing\n\nBefore mixing: twice this, **1.3 × 10⁻⁴ mol L⁻¹**. Anything above it gives a precipitate.\n\n:::tip Your answer must contain\n- halved concentrations\n- Q compared with Ksp\n- the factor 2 at the end\n:::\n\n**Marks are lost for:** using 0.002 in Q; stopping at 6.3 × 10⁻⁵.",
+    "scheme": [
+      {
+        "step": "Concentrations after mixing",
+        "marks": 1
+      },
+      {
+        "step": "Q > Ksp, precipitates",
+        "marks": 1
+      },
+      {
+        "step": "Limit 1.3 × 10⁻⁴ mol L⁻¹",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q22",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Kp from pressures",
+    "stem": "PCl₅ (g) at 2.0 bar is heated in a closed vessel to a temperature at which PCl₅ ⇌ PCl₃ + Cl₂ reaches equilibrium. The total pressure is then 3.2 bar at that temperature. (2.0 bar is also measured at that temperature.) Find the partial pressures and K<sub>p</sub>.",
+    "hint": "Total = 2.0 + x.",
+    "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** start 2.0 bar, total 3.2 bar<br>**To find:** partial pressures, K<sub>p</sub>\n\n**Solution:** at equilibrium: PCl₅ (2.0 − x), PCl₃ x, Cl₂ x\n\n<u>Total = 2.0 + x = 3.2</u>, so x = 1.2 bar\n\np(PCl₅) = **0.8 bar**, p(PCl₃) = p(Cl₂) = **1.2 bar**\n\n$$K_p=\\frac{1.2\\times1.2}{0.8}$$\n\nK<sub>p</sub> = <mark>**1.8 bar**</mark>\n\n:::tip Your answer must contain\n- x from the total\n- three pressures\n- Kp with unit\n:::\n\n**Marks are lost for:** using 3.2 bar as the pressure of one gas.",
+    "scheme": [
+      {
+        "step": "Total = 2.0 + x, x = 1.2",
+        "marks": 1
+      },
+      {
+        "step": "Three partial pressures",
+        "marks": 1
+      },
+      {
+        "step": "Kp = 1.8 bar",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q23",
+    "chapter": "ch-06",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Buffer",
+    "stem": "One litre of a buffer holds 0.10 mol of ethanoic acid and 0.15 mol of sodium ethanoate (pK<sub>a</sub> = 4.76). Find its pH, and the pH after 0.010 mol of HCl is added. (log 1.5 = 0.18, log 1.27 = 0.10)",
+    "hint": "The added H⁺ turns ethanoate into acid.",
+    "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** acid 0.10, salt 0.15 mol L⁻¹, pK<sub>a</sub> = 4.76<br>**To find:** pH before and after\n\n**Formula:** <u>pH = pK<sub>a</sub> + log [salt]/[acid]</u>\n\n**Before:** 4.76 + log 1.5 = **4.94**\n\n**HCl added:** CH₃COO⁻ + H⁺ → CH₃COOH\n\nsalt 0.15 − 0.010 = 0.14; acid 0.10 + 0.010 = 0.11\n\n**After:** 4.76 + log 1.27 = <mark>**4.86**</mark>\n\nThe pH falls by only 0.08. In water the same HCl gives pH 2.\n\n:::tip Your answer must contain\n- Henderson equation\n- salt down, acid up\n- both pH values\n:::\n\n**Marks are lost for:** changing only the salt; turning the ratio upside down.",
+    "scheme": [
+      {
+        "step": "Formula and pH 4.94",
+        "marks": 1
+      },
+      {
+        "step": "New amounts 0.14 and 0.11",
+        "marks": 1
+      },
+      {
+        "step": "pH 4.86",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q24",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Ammonia plant",
+    "stem": "In an ammonia plant N₂ and H₂ pass over hot iron at about 500 °C and 200 bar: N₂ (g) + 3 H₂ (g) ⇌ 2 NH₃ (g), ΔH = −92 kJ mol⁻¹. At 500 °C take K<sub>c</sub> = 0.060 L² mol⁻². At one place in the reactor the concentrations are N₂ 1.0, H₂ 2.0 and NH₃ 0.80 mol L⁻¹.",
+    "hint": "Q for part B; heat and gas moles for the rest.",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Why is high pressure used?",
+        "model_answer": "Four moles of gas become two. <u>High pressure favours fewer moles of gas</u>, so the yield rises.",
+        "scheme": [
+          {
+            "step": "4 moles to 2, shift to fewer moles",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 2,
+        "stem": "Is the mixture at that place at equilibrium? If not, which way does it go?",
+        "model_answer": "$$Q_c=\\frac{(0.80)^2}{1.0\\times(2.0)^3}=0.080$$\n\n<mark>Q > K (0.060), so it is not at equilibrium; it goes in the **reverse** direction</mark> and ammonia breaks up.",
+        "scheme": [
+          {
+            "step": "Q = 0.080",
+            "marks": 1
+          },
+          {
+            "step": "Q > K, reverse",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 1,
+        "stem": "Cooling favours ammonia. Why does the plant not run at 100 °C?",
+        "model_answer": "The reaction would be <u>far too slow</u>. About 450–500 °C with a catalyst is a compromise of rate and yield.",
+        "scheme": [
+          {
+            "step": "Too slow; compromise",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 8–10 lines · 7 minutes*\n\n**(A)** Four moles of gas become two. <u>High pressure favours fewer moles of gas</u>, so the yield rises.\n\n**(B)** $$Q_c=\\frac{(0.80)^2}{1.0\\times(2.0)^3}=0.080$$\n\n<mark>Q > K (0.060), so it is not at equilibrium; it goes in the **reverse** direction</mark> and ammonia breaks up.\n\n**(C)** The reaction would be <u>far too slow</u>. About 450–500 °C with a catalyst is a compromise of rate and yield.\n\n:::tip Your answer must contain\n- moles of gas counted\n- Q compared with K\n- the word compromise, with rate and yield\n:::\n\n**Marks are lost for:** comparing Q with K without a number; forgetting the cube."
+  },
+  {
+    "id": "chem11-06-q25",
+    "chapter": "ch-06",
+    "type": "case",
+    "marks": 4,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Barium meal",
+    "stem": "Before an X-ray of the gut a patient drinks a paste of barium sulphate. Ba²⁺ ions are poisonous, but BaSO₄ is almost insoluble: K<sub>sp</sub> = 1.1 × 10⁻¹⁰ at 298 K. (√1.1 = 1.05)",
+    "hint": "Write K<sub>sp</sub> in S; then hold sulphate fixed.",
+    "parts": [
+      {
+        "id": "A",
+        "marks": 1,
+        "stem": "Find the solubility of BaSO₄ in water in mol L⁻¹.",
+        "model_answer": "K<sub>sp</sub> = S², so S = √(1.1 × 10⁻¹⁰) = **1.05 × 10⁻⁵ mol L⁻¹**",
+        "scheme": [
+          {
+            "step": "S = 1.05 × 10⁻⁵",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "marks": 2,
+        "stem": "The paste is often made up with some sodium sulphate. Find [Ba²⁺] when [SO₄²⁻] = 0.010 mol L⁻¹, and name the effect.",
+        "model_answer": "[Ba²⁺] = 1.1 × 10⁻¹⁰ ÷ 0.010 = <mark>**1.1 × 10⁻⁸ mol L⁻¹**</mark>, about a thousand times less. This is the <u>common ion effect</u>.",
+        "scheme": [
+          {
+            "step": "1.1 × 10⁻⁸ mol L⁻¹",
+            "marks": 1
+          },
+          {
+            "step": "Common ion effect",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "marks": 1,
+        "stem": "Barium carbonate is nearly as insoluble in water, but it is deadly. Why? (Think of the stomach.)",
+        "model_answer": "Stomach acid turns CO₃²⁻ into CO₂ and water. The balance shifts and <u>Ba²⁺ is set free</u>. SO₄²⁻, from a strong acid, hardly takes H⁺.",
+        "scheme": [
+          {
+            "step": "H⁺ removes CO₃²⁻, so the solid dissolves",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "model_answer": "*How much to write: 8–10 lines · 7 minutes*\n\n**(A)** K<sub>sp</sub> = S², so S = √(1.1 × 10⁻¹⁰) = **1.05 × 10⁻⁵ mol L⁻¹**\n\n**(B)** [Ba²⁺] = 1.1 × 10⁻¹⁰ ÷ 0.010 = <mark>**1.1 × 10⁻⁸ mol L⁻¹**</mark>, about a thousand times less. This is the <u>common ion effect</u>.\n\n**(C)** Stomach acid turns CO₃²⁻ into CO₂ and water. The balance shifts and <u>Ba²⁺ is set free</u>. SO₄²⁻, from a strong acid, hardly takes H⁺.\n\n:::tip Your answer must contain\n- S = √K<sub>sp</sub>\n- division by 0.010\n- the name of the effect\n:::\n\n**Marks are lost for:** taking a square root in part B; saying only “it is poisonous” in part C."
+  },
+  {
+    "id": "chem11-06-q26",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Kp and Kc",
+    "stem": "(a) Derive K<sub>p</sub> = K<sub>c</sub>(RT)<sup>Δn</sup> for aA + bB ⇌ cC + dD, all ideal gases. (3)\n\n(b) N₂O₄ (g) ⇌ 2 NO₂ (g) has K<sub>c</sub> = 4.64 × 10⁻³ mol L⁻¹ at 298 K. Find K<sub>p</sub> and say whether products or reactants are in excess at 1 bar. (R = 0.0831 L bar K⁻¹ mol⁻¹) (2)",
+    "hint": "Replace every p by [gas]RT.",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** For ideal gases pV = nRT, so <u>p = (n/V)RT = [gas]RT</u>.\n\n$$K_p=\\frac{p_C^c\\,p_D^d}{p_A^a\\,p_B^b}$$\n\n$$=\\frac{[C]^c[D]^d\\,(RT)^{c+d}}{[A]^a[B]^b\\,(RT)^{a+b}}$$\n\n$$=K_c(RT)^{(c+d)-(a+b)}$$\n\n<mark>$$\\boxed{K_p=K_c(RT)^{\\Delta n}}$$</mark>\n\nΔn = moles of gaseous products − moles of gaseous reactants.\n\n**(b)** Δn = 2 − 1 = 1\n\nRT = 0.0831 × 298 = 24.8\n\nK<sub>p</sub> = 4.64 × 10⁻³ × 24.8 = **0.115 bar**\n\nK<sub>p</sub> is below 1, so at 1 bar the <u>reactant N₂O₄ is in excess</u>.\n\n:::tip Your answer must contain\n- p = [gas]RT\n- powers of RT collected\n- Δn defined\n- value with unit\n:::\n\n**Marks are lost for:** Δn not defined; using °C; no word on what K<sub>p</sub> means.",
+    "scheme": [
+      {
+        "step": "p = [gas]RT",
+        "marks": 1
+      },
+      {
+        "step": "Kp in partial pressures, replaced by concentrations",
+        "marks": 1
+      },
+      {
+        "step": "RT collected, Δn defined",
+        "marks": 1
+      },
+      {
+        "step": "Kp = 0.115 bar",
+        "marks": 1
+      },
+      {
+        "step": "N₂O₄ in excess, with reason",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q27",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 2,
+    "label": "NCERT-based",
+    "topic": "Weak base",
+    "stem": "(a) Derive K<sub>b</sub> = cα²/(1 − α) for a weak base such as ammonia. (2)\n\n(b) Find α, [OH⁻] and the pH of 0.20 mol L⁻¹ ammonia at 298 K. (K<sub>b</sub> = 1.77 × 10⁻⁵, √88.5 = 9.41, log 1.88 = 0.27) (2)\n\n(c) What happens to α and to the pH when the solution is diluted? (1)",
+    "hint": "α from the root; pOH before pH.",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** NH₃ + H₂O ⇌ NH₄⁺ + OH⁻\n\n$$\\begin{array}{lccc} & \\ce{NH3} & \\ce{NH4+} & \\ce{OH-} \\\\ \\hline \\text{start} & c & 0 & 0 \\\\ \\text{end} & c(1 - \\alpha) & c\\alpha & c\\alpha\\end{array}$$\n\nWater is the solvent and is left out.\n\n$$K_b=\\frac{c\\alpha\\cdot c\\alpha}{c(1-\\alpha)}=\\frac{c\\alpha^2}{1-\\alpha}$$\n\n**(b)** α is small, so <u>α = √(K<sub>b</sub>/c)</u>\n\nα = √(8.85 × 10⁻⁵) = **9.4 × 10⁻³**\n\n[OH⁻] = cα = **1.88 × 10⁻³ mol L⁻¹**\n\npOH = 3 − 0.27 = 2.73\n\npH = 14 − 2.73 = <mark>**11.27**</mark>\n\n**(c)** On dilution c falls, so **α increases**. But [OH⁻] = √(K<sub>b</sub>c) decreases, so the **pH falls** towards 7.\n\n:::tip Your answer must contain\n- the table with cα\n- α, [OH⁻], pOH, pH in order\n- α up, pH down\n:::\n\n**Marks are lost for:** giving 2.73 as the pH; saying that α and [OH⁻] both rise.",
+    "scheme": [
+      {
+        "step": "Table: c(1 − α), cα, cα",
+        "marks": 1
+      },
+      {
+        "step": "Kb = cα²/(1 − α)",
+        "marks": 1
+      },
+      {
+        "step": "α = 9.4 × 10⁻³ and [OH⁻]",
+        "marks": 1
+      },
+      {
+        "step": "pH = 11.27",
+        "marks": 1
+      },
+      {
+        "step": "Dilution: α rises, pH falls",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q28",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Contact process",
+    "stem": "2 SO₂ (g) + O₂ (g) ⇌ 2 SO₃ (g), ΔH = −198 kJ mol⁻¹. 2.0 mol of SO₂ and 1.0 mol of O₂ are heated in a 1 L vessel; at equilibrium 1.6 mol of SO₃ is present.\n\n(a) Find K<sub>c</sub>. (3)\n\n(b) Name two changes that would raise the yield of SO₃, and one that would change K. Give reasons. (2)",
+    "hint": "1.6 mol of SO₃ needs how much O₂?",
+    "model_answer": "*How much to write: about 12 lines · 9 minutes*\n\n**(a)** **Given:** V = 1 L, SO₃ at equilibrium = 1.6 mol<br>**To find:** K<sub>c</sub>\n\n$$\\begin{array}{lccc} & \\ce{2 SO2} & \\ce{O2} & \\ce{2 SO3} \\\\ \\hline \\text{start} & 2.0 & 1.0 & 0 \\\\ \\text{change} & -1.6 & -0.8 & +1.6 \\\\ \\text{end} & 0.4 & 0.2 & 1.6\\end{array}$$\n\n$$K_c=\\frac{[SO_3]^2}{[SO_2]^2[O_2]}$$\n\n$$=\\frac{(1.6)^2}{(0.4)^2\\times0.2}$$\n\nK<sub>c</sub> = <mark>**80 L mol⁻¹**</mark>\n\n**(b)** To raise the yield (any two):\n- **higher pressure:** 3 moles of gas become 2\n- **more O₂** (excess air): Q falls below K\n- **lower temperature:** the reaction is exothermic\n\nOnly a change of <u>temperature changes K</u>: lower temperature, larger K.\n\n:::tip Your answer must contain\n- O₂ falls by 0.8, not 1.6\n- K with unit\n- two changes with reasons\n- temperature for K\n:::\n\n**Marks are lost for:** the same change for O₂ and SO₂; naming a catalyst.",
+    "scheme": [
+      {
+        "step": "Table with 0.4, 0.2, 1.6",
+        "marks": 1
+      },
+      {
+        "step": "K expression",
+        "marks": 1
+      },
+      {
+        "step": "80 L mol⁻¹",
+        "marks": 1
+      },
+      {
+        "step": "Two changes with reasons",
+        "marks": 1
+      },
+      {
+        "step": "Temperature changes K",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "chem11-06-q29",
+    "chapter": "ch-06",
+    "type": "la5",
+    "marks": 5,
+    "stars": 3,
+    "label": "NCERT-based",
+    "topic": "Buffers",
+    "stem": "(a) What is a buffer solution? Derive the Henderson–Hasselbalch equation for an acidic buffer. (3)\n\n(b) Blood holds 24 mmol L⁻¹ HCO₃⁻ and 1.2 mmol L⁻¹ dissolved CO₂ (pK<sub>a</sub> 6.1). Find its pH. After a race 4 mmol L⁻¹ of lactic acid has turned HCO₃⁻ into CO₂, and the extra CO₂ has been breathed out. Find the new pH. (log 20 = 1.30, log 16.7 = 1.22) (2)",
+    "hint": "After the race CO₂ is still 1.2.",
+    "model_answer": "*How much to write: about 14 lines · 9 minutes*\n\n**(a)** A <u>buffer solution</u> resists a change of pH when a small amount of acid or base is added, or when it is diluted.\n\nHA ⇌ H⁺ + A⁻\n\n$$K_a=\\frac{[H^+][A^-]}{[HA]}$$\n\n$$[H^+]=K_a\\frac{[HA]}{[A^-]}$$\n\nTake the negative logarithm:\n\n$$pH=pK_a+\\log\\frac{[A^-]}{[HA]}$$\n\nThe acid is weak and the common ion holds it back, so [A⁻] = [salt] and [HA] = [acid]:\n\n<mark>$$\\boxed{pH=pK_a+\\log\\frac{[salt]}{[acid]}}$$</mark>\n\n**(b)** Before: pH = 6.1 + log (24 ÷ 1.2) = 6.1 + 1.30 = **7.40**\n\nAfter: HCO₃⁻ = 24 − 4 = 20, CO₂ = 1.2\n\npH = 6.1 + log 16.7 = **7.32**\n\n:::tip Your answer must contain\n- definition\n- Kₐ, then the logarithm\n- why [A⁻] = salt\n- both pH values\n:::\n\n**Marks are lost for:** the ratio upside down; adding 4 to the CO₂ although it was breathed out.",
+    "scheme": [
+      {
+        "step": "Definition of a buffer",
+        "marks": 1
+      },
+      {
+        "step": "Kₐ solved for [H⁺] and logarithm taken",
+        "marks": 1
+      },
+      {
+        "step": "[salt]/[acid] with the reason",
+        "marks": 1
+      },
+      {
+        "step": "pH 7.40",
+        "marks": 1
+      },
+      {
+        "step": "pH 7.32",
+        "marks": 1
+      }
+    ]
+  }
+]

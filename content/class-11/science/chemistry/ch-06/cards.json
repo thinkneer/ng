@@ -1,0 +1,175 @@
+[
+  {
+    "id": "rates",
+    "kind": "figure",
+    "title": "Equal rates",
+    "svg": "ref: notes#rates",
+    "back": "Evaporation stays steady, condensation catches up. Then the level is constant, not still.",
+    "stars": 3,
+    "tags": [
+      "idea"
+    ]
+  },
+  {
+    "id": "either",
+    "kind": "figure",
+    "title": "From either side",
+    "svg": "ref: notes#either",
+    "back": "Start with H₂ + I₂ or with HI: the same mixture in the end.",
+    "stars": 2,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "law",
+    "kind": "formula",
+    "title": "Law of equilibrium",
+    "tex": "K_c=\\dfrac{[C]^c[D]^d}{[A]^a[B]^b}",
+    "legend": [
+      "[ ] = mol L⁻¹ at equilibrium",
+      "a, b, c, d = coefficients"
+    ],
+    "back": "Products over reactants, each to the power of its coefficient.",
+    "stars": 3,
+    "tags": [
+      "formula"
+    ]
+  },
+  {
+    "id": "kp-kc",
+    "kind": "formula",
+    "title": "Kp and Kc",
+    "tex": "K_p=K_c(RT)^{\\Delta n}",
+    "legend": [
+      "Δn = gas moles right − left",
+      "R = 0.0831 L bar K⁻¹ mol⁻¹"
+    ],
+    "back": "Each extra mole of gas brings one RT.",
+    "stars": 3,
+    "tags": [
+      "formula"
+    ]
+  },
+  {
+    "id": "kscale",
+    "kind": "figure",
+    "title": "How far does it go?",
+    "svg": "ref: notes#kscale",
+    "back": "Above 10³ nearly all products; below 10⁻³ nearly all reactants.",
+    "stars": 2,
+    "tags": [
+      "idea"
+    ]
+  },
+  {
+    "id": "qline",
+    "kind": "figure",
+    "title": "Q walks to K",
+    "svg": "ref: notes#qline",
+    "back": "Q < K: forward. Q > K: back. Q = K: at rest.",
+    "stars": 3,
+    "tags": [
+      "idea"
+    ]
+  },
+  {
+    "id": "jump",
+    "kind": "figure",
+    "title": "H₂ is added",
+    "svg": "ref: notes#jump",
+    "back": "Some of the extra H₂ is used up, never all. K stays the same.",
+    "stars": 3,
+    "tags": [
+      "graph"
+    ]
+  },
+  {
+    "id": "piston",
+    "kind": "figure",
+    "title": "Squeeze it",
+    "svg": "ref: notes#piston",
+    "back": "More pressure: towards fewer moles of gas.",
+    "stars": 3,
+    "tags": [
+      "le-chatelier"
+    ]
+  },
+  {
+    "id": "tubes",
+    "kind": "figure",
+    "title": "Heat it",
+    "svg": "ref: notes#tubes",
+    "back": "N₂O₄ → 2 NO₂ takes in heat, so hot is brown. Only temperature changes K.",
+    "stars": 3,
+    "tags": [
+      "le-chatelier"
+    ]
+  },
+  {
+    "id": "strong",
+    "kind": "figure",
+    "title": "Strong and weak",
+    "svg": "ref: notes#strong",
+    "back": "Strong: all split. Weak: a balance with whole molecules.",
+    "stars": 2,
+    "tags": [
+      "acids"
+    ]
+  },
+  {
+    "id": "pairs",
+    "kind": "figure",
+    "title": "Conjugate pairs",
+    "svg": "ref: notes#pairs",
+    "back": "One proton apart. Strong acid, weak conjugate base.",
+    "stars": 3,
+    "tags": [
+      "acids"
+    ]
+  },
+  {
+    "id": "ph-scale",
+    "kind": "figure",
+    "title": "The pH scale",
+    "svg": "ref: notes#ph",
+    "back": "One unit is ten times. Blood sits at 7.4.",
+    "stars": 2,
+    "tags": [
+      "acids"
+    ]
+  },
+  {
+    "id": "buffer",
+    "kind": "figure",
+    "title": "How a buffer works",
+    "svg": "ref: notes#buffer",
+    "back": "A⁻ catches H⁺, HA gives H⁺. The ratio hardly moves.",
+    "stars": 3,
+    "tags": [
+      "buffer"
+    ]
+  },
+  {
+    "id": "ksp",
+    "kind": "figure",
+    "title": "Will a solid fall out?",
+    "svg": "ref: notes#ksp",
+    "back": "Q above Ksp: precipitate. Below: it dissolves.",
+    "stars": 3,
+    "tags": [
+      "ksp"
+    ]
+  },
+  {
+    "id": "enamel",
+    "kind": "figure",
+    "title": "Cola and enamel",
+    "svg": "ref: notes#enamel",
+    "back": "Acid removes PO₄³⁻ and OH⁻; below about pH 5.5 enamel dissolves.",
+    "stars": 1,
+    "tags": [
+      "health"
+    ]
+  }
+]

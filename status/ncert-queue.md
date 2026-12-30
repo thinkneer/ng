@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 chemistry ch-06 · 2026-12-30 23:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -289,7 +288,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] chemistry ch-03 Classification of Elements and Periodicity in Properties (kech103)
 - [x] chemistry ch-04 Chemical Bonding and Molecular Structure (kech104; no recipe, see *Ideas for the Site chat*)
 - [x] chemistry ch-05 Thermodynamics (kech105) · 31 Dec 2026
-- [ ] chemistry ch-06 Equilibrium (kech106)
+- [x] chemistry ch-06 Equilibrium (kech106) · 31 Dec 2026
 - [ ] chemistry ch-07 to ch-09, one per run (kech201–203)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
@@ -624,3 +623,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 21:05 UTC · Class 11 · chemistry ch-03 Classification of Elements and Periodicity in Properties · new chapter: 33 sections on one question (how far out is the outermost electron, and how tightly is it held?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 4 videos, 18 new dictionary terms (+1 sense), 4 timeline events, recipe kech103 (28 sections linked); X: not searched · next: Class 11 Chemistry ch-04 Chemical Bonding (kech104)
 - 2026-12-30 21:38 UTC · Class 11 · chemistry ch-04 Chemical Bonding and Molecular Structure · new chapter: 37 sections on one question (where is the pair of electrons?), six puzzles, 29 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 17 new dictionary terms (+1 sense), 4 timeline events; no recipe (the PDF text is garbled); X: not searched · next: Class 11 Chemistry ch-05 Thermodynamics (kech105)
 - 2026-12-30 22:40 UTC · Class 11 · chemistry ch-05 Thermodynamics · new chapter: 38 sections on two questions (how much energy crosses the wall, and which way will it go by itself?), six puzzles, about 22 own drawings, 1 living graph, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 21 new dictionary terms, 4 timeline events, recipe kech105 (34 sections linked); X: not searched · next: Class 11 Chemistry ch-06 Equilibrium (kech106)
+- 2026-12-30 23:45 UTC · Class 11 · chemistry ch-06 Equilibrium · new chapter: 35 sections on one question (which way from here, and where does it balance?), always answered by Q against K, six puzzles, 17 own drawings, 4 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 13 new dictionary terms, 4 timeline events, recipe kech106 (34 sections linked); X: not searched · next: Class 11 Chemistry ch-07 Redox Reactions (kech201)

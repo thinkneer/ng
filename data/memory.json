@@ -3960,6 +3960,54 @@
    "prompt": "Recite the spectrochemical series from the weakest ligand."
   }
  ],
+ "chemistry/ch-06": [
+  {
+   "id": "q-trick",
+   "title": "Q and K as an arrow",
+   "trick": "**Q** always chases **K**.",
+   "meaning": [
+    "Q **smaller** than K: more **products** must form. Q **greater**: too many products, go **back**."
+   ],
+   "prompt": "Q is smaller than K. Which way does the reaction go?"
+  },
+  {
+   "id": "parent-trick",
+   "title": "Which way does the salt lean?",
+   "trick": "**The strong parent names the child.**",
+   "meaning": [
+    "Strong base + weak acid: **basic**. Strong acid + weak base: **acidic**. Both strong: **neutral**."
+   ],
+   "prompt": "Is a solution of sodium carbonate acidic or basic, and why?"
+  },
+  {
+   "id": "k-karbon",
+   "title": "KCN or AgCN?",
+   "trick": "**K** attacks with **K**arbon; **Ag**ent silver goes through **N**itrogen",
+   "meaning": [
+    "KCN is ionic, so $\\ce{CN-}$ attacks through C and gives a nitrile, R–CN. AgCN is covalent, leaving only N free, so it gives an isocyanide, R–NC."
+   ],
+   "prompt": "Which gives the nitrile: KCN or AgCN?"
+  },
+  {
+   "id": "sn2-saath",
+   "title": "Remembering SN1 and SN2",
+   "trick": "**S$_\\text{N}$2 = saath-saath** (together); **S$_\\text{N}$1 = one at a time**",
+   "meaning": [
+    "S$_\\text{N}$2: the new bond forms and the old bond breaks **together**, in one step, with two species in the slow step.",
+    "S$_\\text{N}$1: the halide leaves **first**, alone, then the nucleophile arrives."
+   ],
+   "prompt": "In which mechanism do bond-making and bond-breaking happen together?"
+  },
+  {
+   "id": "aq-alc-koh",
+   "title": "Aqueous or alcoholic KOH?",
+   "trick": "**Aq**ueous gives **Al**cohol; **Alc**oholic gives **Alk**ene",
+   "meaning": [
+    "Aqueous KOH substitutes (–OH replaces –X); alcoholic KOH eliminates HX to form the more substituted alkene (Zaitsev)."
+   ],
+   "prompt": "What does alcoholic KOH do to a haloalkane?"
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6327,36 +6375,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-06": [
-  {
-   "id": "k-karbon",
-   "title": "KCN or AgCN?",
-   "trick": "**K** attacks with **K**arbon; **Ag**ent silver goes through **N**itrogen",
-   "meaning": [
-    "KCN is ionic, so $\\ce{CN-}$ attacks through C and gives a nitrile, R–CN. AgCN is covalent, leaving only N free, so it gives an isocyanide, R–NC."
-   ],
-   "prompt": "Which gives the nitrile: KCN or AgCN?"
-  },
-  {
-   "id": "sn2-saath",
-   "title": "Remembering SN1 and SN2",
-   "trick": "**S$_\\text{N}$2 = saath-saath** (together); **S$_\\text{N}$1 = one at a time**",
-   "meaning": [
-    "S$_\\text{N}$2: the new bond forms and the old bond breaks **together**, in one step, with two species in the slow step.",
-    "S$_\\text{N}$1: the halide leaves **first**, alone, then the nucleophile arrives."
-   ],
-   "prompt": "In which mechanism do bond-making and bond-breaking happen together?"
-  },
-  {
-   "id": "aq-alc-koh",
-   "title": "Aqueous or alcoholic KOH?",
-   "trick": "**Aq**ueous gives **Al**cohol; **Alc**oholic gives **Alk**ene",
-   "meaning": [
-    "Aqueous KOH substitutes (–OH replaces –X); alcoholic KOH eliminates HX to form the more substituted alkene (Zaitsev)."
-   ],
-   "prompt": "What does alcoholic KOH do to a haloalkane?"
   }
  ],
  "chemistry/ch-07": [
