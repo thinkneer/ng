@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 biology ch-08 · 2026-12-30 06:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -272,7 +271,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-05 Morphology of Flowering Plants · 30 Dec 2026
 - [x] biology ch-06 Anatomy of Flowering Plants · 30 Dec 2026
 - [x] biology ch-07 Structural Organisation in Animals (kebo107) · 30 Dec 2026
-- [ ] biology ch-08 Cell: The Unit of Life (kebo108)
+- [x] biology ch-08 Cell: The Unit of Life (kebo108) · 30 Dec 2026
 - [ ] biology ch-09 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -590,3 +589,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 03:37 UTC · Class 11 · biology ch-05 Morphology of Flowering Plants · new chapter: 28 sections on one question (where is it joined?), eight things from the kitchen as puzzle and answer, 25 own figures in which gold is always the place of attachment, a living graph of the order in which flowers open, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 24 new dictionary entries (+3 senses), 4 timeline events, recipe 23 sections linked; X: not searched · next: Class 11 biology ch-06 Anatomy of Flowering Plants
 - 2026-12-30 04:55 UTC · Class 11 · biology ch-06 Anatomy of Flowering Plants · new chapter: 24 sections on one question (where is the xylem, and why there?), six unnamed slices as puzzle and answer, 24 own figures in which gold is always xylem, a living graph of ring against core, 28 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 29 new dictionary entries, 4 timeline events, recipe 12 sections linked; X: not searched · next: Class 11 biology ch-07 Structural Organisation in Animals
 - 2026-12-30 05:36 UTC · Class 11 · biology ch-07 Structural Organisation in Animals · new chapter: 25 sections on one question (what travels here, and by which road?), six travellers in one frog as puzzle and one map of roads as answer, own figures in which gold is always the road, a living graph of oxygen need against temperature, 28 questions, 14 cards, Sheets page, 3 videos, 32 new dictionary words, 4 timeline events, recipe kebo107 · next: Class 11 biology ch-08 Cell: The Unit of Life (kebo108)
+- 2026-12-30 06:35 UTC · Class 11 · biology ch-08 Cell: The Unit of Life · new chapter: 32 sections on one question (what stops if this part breaks?), six cells in trouble as puzzle and answer, about 30 own figures in which gold is the part we break, a living graph of surface against size, 30 questions, 14 cards, Sheets page (3 famous problems), 5 videos, 31 new dictionary entries, 4 timeline events, recipe kebo108 (28 sections linked); X: not searched · next: Class 11 biology ch-09 Biomolecules (kebo109)

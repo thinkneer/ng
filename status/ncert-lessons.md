@@ -324,53 +324,21 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Length:** 28 to 36 sections fit when a section is about 90 words, tables are `ng-fill` and one-fact stories are side notes.
 - **Method that fits one hour:** figures script → notes template with `{{B:old-id}}` → questions through helpers that assert the marks → build, content-check, pins.
 
+### Class 11 Biology ch-01 to ch-08, new chapters (condensed 30 Dec 2026)
+- **One question for the whole chapter, asked of every item:** *do these two meet here yet?* (ranks), *wrapped in what, fed how?* (kingdoms), *what carries the male gamete?* (plants), *what gives it away?* (animals), *where is it joined?* (morphology), *where is the xylem, and why there?* (anatomy), *what travels, by which road?* (frog), *what stops if this part breaks?* (cell). A list of a hundred terms becomes one story.
+- **Open with a fair puzzle** made of things the student knows (kitchen vegetables, misnamed sea animals, six cells in trouble) and solve it on the last page. A real fault or a medicine that works on one group only tests understanding better than a definition.
+- **Give the why from load, need or place:** a root is pulled, a stem is bent; then layers are reasons, not a list. Two life cycles in the **same layout** show the one change.
+- **Exam answer in the book's words, correction in a side note** (Casparian walls, mesosomes, frog circulation). Check the book against itself, and read the CBSE line beside the reprint: *three domains* is in the syllabus and not in the chapter.
+- **Figures by script:** draw each actor once as a function and reuse it in puzzle, section, card and answer; divide the line width by the scale. One list of leader lines gives two pictures: numbered pins for Read (crop to the middle 244 units), text at the line ends for model answers (font-size 10.7, viewBox 13 units wider on each side). Pins at least 15 units from the edge. Captions under small stages need font-size 11.
+- **Phone:** `***A***, ***B***`, never `***A*, *B***`; boxed answers on Sheets about 25 characters; `⚥` outside `$…$`; soft hyphen as U+00AD; `[[…]]` never inside `ng-` blocks. Open the `<details>` on Sheets yourself: content-check does not. A tall reader page must be scrolled in its inner box to photograph it.
+- **Length:** examples and characters in bullets and quick checks, prose only for the why.
+- **Dictionary:** a word may be there with another meaning (*aestivation*): new entry or added sense. build-index names every `[[word]]` without an entry.
+- **Recipes:** chapters start after title pages, on the first body words (the sidebar repeats the first heading). Skip loose figure labels up to the figure's own caption; skip a table from its title segment; four-number subheadings (8.5.3.3) may vanish, so anchor on the body words.
+- **Videos:** Khan Academy India - English has short clips for each chapter; a WebSearch limited to youtube.com with "Cell: The Unit of Life | Biology | Khan Academy" finds them. oEmbed and upload.wikimedia.org slow down after many calls: go on and come back.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **30 Dec 2026 · Class 11 Biology ch-07 Structural Organisation in Animals**
-  - One animal, system after system, is a list. Following six travellers (food, oxygen, blood, urea, sperm, egg) by *which road?* tied the systems together, and one road map at the end is the whole chapter.
-  - Check the book against itself: its summary on the frog's circulation disagrees with its own ch 15. Say so in a side note and give the exam answer.
-  - A word can already be in the Dictionary with another meaning: *aestivation* was there for petals in a bud, so the summer sleep got its own entry and *hibernation* got a biology sense.
-  - Look at pinned figures inside the reader, not only as bare drawings: a pin is about 26 px wide, so a pin nearer than 15 units to the edge is cut off, and content-check passes it.
-  - Small captions under stages need font-size 11 in a 340-wide drawing to pass on a card.
-  - YouTube's oEmbed answers slow down after many checks: go on with other work and ask again later.
-- **30 Dec 2026 · Class 11 Biology ch-06 Anatomy of Flowering Plants**
-  - A chapter of layers became one question, *where is the xylem, and why there?* The why came from load: a root is pulled, a stem is bent, a leaf must hold light. Then the layers are reasons, not a list.
-  - Generate sections with a packing function (rings of circles, skipping the bundles): one function per organ gave the puzzle, the pinned figure, the paired diagram and the labelled answer. Leave the dots out of small copies to keep the file light.
-  - Make a pin version and a text-label version of a figure from the same list of leader lines; the text version goes into model answers.
-  - When the book's wording differs from other books (walls that carry the Casparian strip), answer with the book's words and put the usual description in a side note.
-  - upload.wikimedia.org kept answering 429 this run: leave the timeline picture for later instead of waiting.
-- **30 Dec 2026 · Class 11 Biology ch-05 Morphology of Flowering Plants**
-  - A chapter of a hundred terms became one question, *where is it joined?*: roots by origin, leaves by the bud, flowers by the thalamus, ovules by the placenta. Gold on the join teaches the term without a definition.
-  - Kitchen vegetables make a fair puzzle: everyone knows them and most names mislead.
-  - Pins carry no words: in a model answer redraw the same figure with text labels at the ends of its leader lines.
-  - A boxed answer on Sheets holds about 25 characters on a phone; put the sentence before the box.
-  - `⚥` stays outside `$…$`; adhesion is `\overline{C_{(5)}\,A_5}` and a superior ovary `\underline{G}`. Card legends take TeX, not combining characters.
-  - A WebSearch in *extended* mode for `"youtube.com/watch" "<topic>" "Khan Academy"` returned the YouTube ids that Khan's own pages hide.
-- **30 Dec 2026 · Class 11 Biology ch-04 Animal Kingdom**
-  - Eighteen groups stayed one story because each had one *giveaway* in gold. Everyday names (starfish, cuttlefish, dogfish) make a fair opening puzzle: the name lies, the body plan does not.
-  - Draw each animal once as a function and reuse it in the puzzle, its own section, the cards and the answer; divide the line width by the scale or small copies turn black.
-  - A long list chapter goes over 3 600 words fast: put examples and characters in bullets and quick checks, and keep prose for the *why*.
-  - `[[word]]` needs an entry even for common terms (osmoregulation, excretion had none): build-index says which.
-  - A summary table at the end of a chapter comes out as loose rows: end the recipe at its title ("TABLE 4.2").
-- **30 Dec 2026 · Class 11 Biology ch-03 Plant Kingdom**
-  - Five groups with fifty names became one journey: *what carries the male gamete?* A choice on page one (which of five plants can breed in a dry June?) is answered by that alone.
-  - Draw two life cycles in the **same layout** and darken only the plant you see: the student spots the one change (n to 2n) without a rule. For ploidy ask *whose cell is it?*, not a list.
-  - `***A*, *B***` prints raw asterisks and no check notices: write `***A***, ***B***`.
-  - A tall reader page stops at the window height: photograph it once from the top and once scrolled to the end.
-  - Khan Academy India - English has short clips for this chapter ("… | Plant Kingdom | Grade 11 | Biology | Khan Academy").
-- **30 Dec 2026 · Class 11 Biology ch-02 Biological Classification**
-  - A chapter of many groups stayed one story because every group answered the same two questions (wrapping, food). One colour for the wrapping made the last page readable from the picture alone.
-  - A medicine that works on one kingdom only (penicillin and the wall) is a fair test of classification: the student uses the table instead of reciting it.
-  - `[[word]]` links do not work inside `ng-` blocks, and in `ng-fill` they hide the cell: put the link in the prose above.
-  - A table that extracts as loose rows can be skipped from its title segment ("TABLE2.1", no space) to the first words of the next paragraph; the read-back check then passed as well.
-  - content-check does not open the worked solutions on Sheets: open each `<details>` yourself and look for boxes wider than the phone.
-- **29 Dec 2026 · Class 11 Biology setup + ch-01 The Living World**
-  - A chapter of definitions held together once each rank answered the same question: *do these two meet here yet?* Every example (lion and cat, human and tiger, two kinds of *mirch*) then teaches the ladder again.
-  - Read CBSE's syllabus line beside the reprint: *three domains of life* is in the syllabus and nowhere in the chapter.
-  - The book's sidebar repeats its first heading, so an anchor on "1.1 …" catches the sidebar: anchor on the first body words. Class 11 Biology chapters have two or three title pages before the text; leave out `start_at` when the first body line shares a line with the sidebar.
-  - `ng-explain` takes no `title`; soft hyphens go in as the character U+00AD, never `&shy;` (an `ng-compare` tab prints it raw and content-check passes it).
-  - Check a "largest jump" question on rounded numbers: 21.7 against 21.4 is not a fair question.
+_Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
