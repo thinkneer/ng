@@ -22,10 +22,11 @@ _School annual exam (no board exam in Class 11): theory 70, 3 hours, set by the 
 ## Done
 - **Setup (29 Dec 2026):** Class 11, its Science stream and Biology live in `data/classes.json`; `subject.json` with all 19 chapters; provisional pattern; `timeline.json` started.
 - **ch-01 The Living World (29 Dec 2026):** 25 sections on one question (how far up must two living things climb before they meet in one box?), seven market tags as the opening puzzle and their nested boxes as the answer; 7 `ng-figure` with pins, 4 `ng-draw`, `ng-steps` for the four processes, living graph (growth of a group at every rank), 2 `ng-numerical`, 3 mnemonics, three domains of life; 26 questions (8 MCQ, 3 A–R, 5 × 2, 5 × 3, 2 cases, 3 × 5), 14 cards, Sheets page (malaria mosquitoes told apart by their eggs, 21 yes-or-no questions, the average step up the ladder), 2 videos (Khan Academy) + 1 admin (CrashCourse), 9 new Dictionary entries + 3 senses, 4 timeline events, recipe kebo101 (20 sections linked).
+- **ch-02 Biological Classification (30 Dec 2026):** 36 sections on two questions (what is it wrapped in, and how does it get its food?); six illnesses and penicillin as the opening puzzle and the last answer; gold = the wrapping (wall, shell, coat). Five kingdoms as columns, TMV and a bacteriophage to draw, `ng-steps` for binary fission, slime mould, the fungal cycle and a phage; 28 questions (9 MCQ, 3 A–R, 5 × 2, 6 × 3, 2 cases, 3 × 5), 15 cards, Sheets page (Beijerinck's dilution, the coat of TMV counted, the age of a giant fungus), 3 videos + 1 admin, 14 new Dictionary entries, 4 timeline events, recipe kebo102 (31 sections linked).
 
 ## Corrections
 - none yet
 
 ## What's next
-1. ch-02 Biological Classification (kebo102), then book order to ch-19.
+1. ch-03 Plant Kingdom (kebo103), then book order to ch-19.
 2. Practicals chapters after ch-19 (copy the shape of Class 12 Biology ch-14 to ch-19).
