@@ -4351,6 +4351,100 @@
    "card": true
   }
  ],
+ "biology/ch-09": [
+  {
+   "id": "aromatic-three",
+   "title": "The three aromatic amino acids",
+   "trick": "**T**ry **T**his **Ph**ool (फूल): it has a scent",
+   "meaning": [
+    "**T**yrosine, **T**ryptophan, **Ph**enylalanine are aromatic."
+   ],
+   "prompt": "Name three aromatic amino acids."
+  },
+  {
+   "id": "pure-ag",
+   "title": "Which bases are purines?",
+   "trick": "**Pure Ag** (silver)",
+   "meaning": [
+    "**Pur**ines are **A**denine and **G**uanine: two rings.",
+    "The rest, **C**, **U** and **T**, are pyrimidines: one ring. Shapes that **CUT**."
+   ],
+   "prompt": "Which nitrogen bases are purines and which are pyrimidines?"
+  },
+  {
+   "id": "weigh-order",
+   "title": "Order by mass",
+   "trick": "**W**e **P**ut **N**ew **C**ells **L**ast **I**n",
+   "meaning": [
+    "**W**ater, **P**roteins, **N**ucleic acids, **C**arbohydrates, **L**ipids, **I**ons."
+   ],
+   "prompt": "Arrange the components of a cell from most to least by mass."
+  },
+  {
+   "id": "level-words",
+   "title": "Four levels in four words",
+   "trick": "**Order, coil, ball, team**",
+   "meaning": [
+    "Primary = order. Secondary = coil or sheet. Tertiary = ball. Quaternary = team of chains."
+   ],
+   "prompt": "Give one word for each level of protein structure."
+  },
+  {
+   "id": "six-classes",
+   "title": "Six classes in order",
+   "trick": "**O**n **T**he **H**ill **L**ions **I**nvite **L**ambs",
+   "meaning": [
+    "**O**xidoreductase, **T**ransferase, **H**ydrolase, **L**yase, **I**somerase, **L**igase.",
+    "Lyase before ligase: first it lies apart, then it is tied (ligature)."
+   ],
+   "prompt": "Name the six classes of enzymes in order."
+  },
+  {
+   "id": "ch09-vector-features",
+   "title": "Four features of a cloning vector",
+   "trick": "**O**ur **S**chool **C**lub is **S**mall",
+   "meaning": [
+    "**O**ri (copy number), **S**electable marker, **C**loning sites (single), **S**mall size."
+   ],
+   "prompt": "List the features a good cloning vector needs."
+  },
+  {
+   "id": "ch09-pbr-sites",
+   "title": "Which site is in which gene?",
+   "trick": "**P**ut **P**ens in the **Amp**; **B**ring **S**alt to the **T**able",
+   "meaning": [
+    "**P**stI and **P**vuI cut **amp**ᴿ; **B**amHI and **S**alI cut **t**etᴿ."
+   ],
+   "prompt": "Which two sites of pBR322 lie in ampᴿ, and which two in tetᴿ?"
+  },
+  {
+   "id": "ch09-lysis-enzymes",
+   "title": "Which enzyme opens which cell?",
+   "trick": "**B**ad **L**uck · **P**oor **C**hap · **F**unny **C**hap",
+   "meaning": [
+    "**B**acteria–**L**ysozyme; **P**lants–**C**ellulase; **F**ungi–**C**hitinase."
+   ],
+   "prompt": "Which enzyme is used to break fungal cells?"
+  },
+  {
+   "id": "ch09-pcr-steps",
+   "title": "The three steps of a PCR cycle",
+   "trick": "**D**on't **A**sk, **E**xtend: **D**-**A**-**E**",
+   "meaning": [
+    "**D**enaturation (heat) → **A**nnealing (primers bind) → **E**xtension (Taq polymerase, from *Thermus aquaticus*)."
+   ],
+   "prompt": "Name the three steps of a PCR cycle in order."
+  },
+  {
+   "id": "six-card",
+   "title": "Six classes of enzymes",
+   "trick": "Six classes of enzymes",
+   "meaning": [
+    "On The Hill Lions Invite Lambs: oxidoreductase, transferase, hydrolase, lyase, isomerase, ligase."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -6036,44 +6130,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-09": [
-  {
-   "id": "ch09-vector-features",
-   "title": "Four features of a cloning vector",
-   "trick": "**O**ur **S**chool **C**lub is **S**mall",
-   "meaning": [
-    "**O**ri (copy number), **S**electable marker, **C**loning sites (single), **S**mall size."
-   ],
-   "prompt": "List the features a good cloning vector needs."
-  },
-  {
-   "id": "ch09-pbr-sites",
-   "title": "Which site is in which gene?",
-   "trick": "**P**ut **P**ens in the **Amp**; **B**ring **S**alt to the **T**able",
-   "meaning": [
-    "**P**stI and **P**vuI cut **amp**ᴿ; **B**amHI and **S**alI cut **t**etᴿ."
-   ],
-   "prompt": "Which two sites of pBR322 lie in ampᴿ, and which two in tetᴿ?"
-  },
-  {
-   "id": "ch09-lysis-enzymes",
-   "title": "Which enzyme opens which cell?",
-   "trick": "**B**ad **L**uck · **P**oor **C**hap · **F**unny **C**hap",
-   "meaning": [
-    "**B**acteria–**L**ysozyme; **P**lants–**C**ellulase; **F**ungi–**C**hitinase."
-   ],
-   "prompt": "Which enzyme is used to break fungal cells?"
-  },
-  {
-   "id": "ch09-pcr-steps",
-   "title": "The three steps of a PCR cycle",
-   "trick": "**D**on't **A**sk, **E**xtend: **D**-**A**-**E**",
-   "meaning": [
-    "**D**enaturation (heat) → **A**nnealing (primers bind) → **E**xtension (Taq polymerase, from *Thermus aquaticus*)."
-   ],
-   "prompt": "Name the three steps of a PCR cycle in order."
   }
  ],
  "biology/ch-10": [
