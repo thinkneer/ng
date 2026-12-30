@@ -303,6 +303,52 @@
    "origin": "Greek a-, not, + bios, life."
   },
   {
+   "id": "abscisic-acid",
+   "word": "abscisic acid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ab-SIS-ik ASS-id",
+   "short": "the plant’s stress hormone; it closes stomata",
+   "senses": [
+    {
+     "meaning": "A plant growth regulator that inhibits growth, keeps seeds dormant and closes stomata under stress. Short form: ABA.",
+     "example": "In dry soil roots send abscisic acid to the leaves.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named for *abscission*, the fall of leaves and fruits, in which it was first noticed.",
+   "related": [
+    "abscission",
+    "dormancy"
+   ]
+  },
+  {
+   "id": "abscission",
+   "word": "abscission",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ab-SIZH-un",
+   "short": "the shedding of a leaf, flower or fruit",
+   "senses": [
+    {
+     "meaning": "The natural separation and fall of a leaf, flower or fruit from the plant.",
+     "example": "Ethylene promotes the abscission of old leaves.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin *abscindere*, to cut off.",
+   "related": [
+    "senescence",
+    "ethylene"
+   ]
+  },
+  {
    "id": "absolute",
    "word": "absolute (noun)",
    "kind": "word",
@@ -334,6 +380,27 @@
    "origin": "Latin absolutus, 'set free, complete', from absolvere 'to loosen from': something not tied to or limited by anything else.",
    "related": [
     "absolute-value"
+   ]
+  },
+  {
+   "id": "absolute-growth-rate",
+   "word": "absolute growth rate",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AB-suh-loot GROHTH RAYT",
+   "short": "the total growth in a unit of time",
+   "senses": [
+    {
+     "meaning": "The total increase in size of an organism or part per unit time.",
+     "example": "Both leaves had an absolute growth rate of 5 cm² a week.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "relative-growth-rate"
    ]
   },
   {
@@ -3308,6 +3375,28 @@
    ]
   },
   {
+   "id": "antagonistic",
+   "word": "antagonistic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "an-tag-uh-NISS-tik",
+   "short": "working against each other",
+   "senses": [
+    {
+     "meaning": "Of two substances, muscles or organisms: having opposite effects.",
+     "example": "ABA and gibberellin are antagonistic in seed germination.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Greek *antagonistes*, an opponent in a contest.",
+   "related": [
+    "synergistic"
+   ]
+  },
+  {
    "id": "antenna",
    "word": "antenna",
    "kind": "term",
@@ -3720,6 +3809,52 @@
    ],
    "origin": "From Greek a-, without, and pathos, feeling.",
    "tip": "In Lost Spring apathy is a result of poverty and toil, not of laziness."
+  },
+  {
+   "id": "apical-dominance",
+   "word": "apical dominance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AY-pi-kul DOM-i-nuns",
+   "short": "the growing tip keeps the side buds from growing",
+   "senses": [
+    {
+     "meaning": "The inhibition of the lateral buds of a plant by the growing apical bud, through auxin.",
+     "example": "Plucking tea ends apical dominance, and the bush becomes dense.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "*Apical* is from Latin *apex*, tip.",
+   "related": [
+    "auxin",
+    "apical-meristem"
+   ]
+  },
+  {
+   "id": "apical-meristem",
+   "word": "apical meristem",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AY-pi-kul MER-i-stem",
+   "short": "the dividing tissue at the tip of a root or shoot",
+   "senses": [
+    {
+     "meaning": "A meristem at the tip of a root or a shoot that makes it longer.",
+     "example": "The root apical meristem lies just behind the root cap.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin *apex*, tip, and Greek *merizein*, to divide.",
+   "related": [
+    "meristem",
+    "cambium"
+   ]
   },
   {
    "id": "apoenzyme",
@@ -5092,6 +5227,29 @@
    "related": [
     "main-verb",
     "modal-auxiliary"
+   ]
+  },
+  {
+   "id": "auxin",
+   "word": "auxin",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AWK-sin",
+   "short": "the plant growth regulator made in growing tips",
+   "senses": [
+    {
+     "meaning": "A plant growth regulator, such as indole-3-acetic acid, made in growing tips. It promotes rooting and cell growth and keeps side buds asleep.",
+     "example": "Auxin collects on the shaded side of a shoot and bends it to the light.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Greek *auxein*, to grow or increase.",
+   "related": [
+    "apical-dominance",
+    "phototropism"
    ]
   },
   {
