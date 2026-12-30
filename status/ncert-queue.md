@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 chemistry ch-03 · 2026-12-30 20:43 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -286,7 +285,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-19 Chemical Coordination and Integration (kebo119) · 30 Dec 2026
 - [x] chemistry setup + ch-01 Some Basic Concepts of Chemistry (kech101) · 30 Dec 2026
 - [x] chemistry ch-02 Structure of Atom (kech102) · 30 Dec 2026
-- [ ] chemistry ch-03 Classification of Elements and Periodicity in Properties (kech103)
+- [x] chemistry ch-03 Classification of Elements and Periodicity in Properties (kech103)
 - [ ] chemistry ch-04 to ch-09, one per run (kech104–106, kech201–203)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
@@ -617,3 +616,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 17:34 UTC · Class 11 · biology ch-19 Chemical Coordination and Integration · new chapter: 30 sections on one question (who sends it, and who can read it?), six puzzles, 19 own drawings, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 50 new dictionary terms (+3 senses), 4 timeline events, recipe kebo119 (26 sections linked); X: not searched. Class 11 Biology textbook complete · next: Class 11 Chemistry setup + ch-01 (kech101)
 - 2026-12-30 18:43 UTC · Class 11 · chemistry setup + ch-01 Some Basic Concepts of Chemistry · subject set up (9 chapters, marks, provisional pattern, timeline) and new chapter: 37 sections on one question (how many are there?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 5 videos, 17 new dictionary terms (+1 sense), 7 timeline events, recipe kech101 (32 sections linked); X: not searched · next: Class 11 Chemistry ch-02 Structure of Atom (kech102)
 - 2026-12-30 19:37 UTC · Class 11 · chemistry ch-02 Structure of Atom · new chapter: 36 sections on one question (where can the electron be, and which energies may it have?), six puzzles, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 13 new dictionary terms (+2 senses), 4 timeline events, recipe kech102 (31 sections linked); X: not searched · next: Class 11 Chemistry ch-03 (kech103)
+- 2026-12-30 21:05 UTC · Class 11 · chemistry ch-03 Classification of Elements and Periodicity in Properties · new chapter: 33 sections on one question (how far out is the outermost electron, and how tightly is it held?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 4 videos, 18 new dictionary terms (+1 sense), 4 timeline events, recipe kech103 (28 sections linked); X: not searched · next: Class 11 Chemistry ch-04 Chemical Bonding (kech104)

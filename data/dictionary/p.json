@@ -3,6 +3,28 @@
  "letter": "p",
  "entries": [
   {
+   "id": "periodic-group",
+   "word": "group (periodic table)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "GROOP",
+   "short": "a vertical column of the periodic table",
+   "senses": [
+    {
+     "meaning": "One of the 18 vertical columns of the periodic table; its members have similar outer configurations and similar chemistry.",
+     "example": "Calcium and strontium belong to the same group.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "periodic-table",
+    "period"
+   ]
+  },
+  {
    "id": "pacemaker",
    "word": "pacemaker",
    "kind": "term",
@@ -1719,6 +1741,29 @@
    "origin": "Greek periodos, 'a going round': the sentence goes round before landing on its point.",
    "related": [
     "loose-sentence"
+   ]
+  },
+  {
+   "id": "periodic-table",
+   "word": "periodic table",
+   "kind": "term",
+   "pos": "noun",
+   "say": "peer-ee-OD-ik TAY-bul",
+   "short": "the chart of all elements in order of atomic number",
+   "senses": [
+    {
+     "meaning": "A chart of the elements in order of atomic number, arranged so that elements with similar outer electrons stand in one column.",
+     "example": "In the periodic table potassium stands right below sodium.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Periodic comes from Greek periodos, a going round: properties come round again.",
+   "related": [
+    "period",
+    "periodic-group"
    ]
   },
   {
@@ -7689,6 +7734,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "A horizontal row of the periodic table; its number is the highest principal quantum number in use.",
+     "example": "Period 4 has 18 elements, from potassium to krypton.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
      ]
     }
    ],
