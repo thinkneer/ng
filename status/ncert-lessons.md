@@ -330,6 +330,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026 · Class 11 Biology ch-07 Structural Organisation in Animals**
+  - One animal, system after system, is a list. Following six travellers (food, oxygen, blood, urea, sperm, egg) by *which road?* tied the systems together, and one road map at the end is the whole chapter.
+  - Check the book against itself: its summary on the frog's circulation disagrees with its own ch 15. Say so in a side note and give the exam answer.
+  - A word can already be in the Dictionary with another meaning: *aestivation* was there for petals in a bud, so the summer sleep got its own entry and *hibernation* got a biology sense.
+  - Look at pinned figures inside the reader, not only as bare drawings: a pin is about 26 px wide, so a pin nearer than 15 units to the edge is cut off, and content-check passes it.
+  - Small captions under stages need font-size 11 in a 340-wide drawing to pass on a card.
+  - YouTube's oEmbed answers slow down after many checks: go on with other work and ask again later.
 - **30 Dec 2026 · Class 11 Biology ch-06 Anatomy of Flowering Plants**
   - A chapter of layers became one question, *where is the xylem, and why there?* The why came from load: a root is pulled, a stem is bent, a leaf must hold light. Then the layers are reasons, not a list.
   - Generate sections with a packing function (rings of circles, skipping the bundles): one function per organ gave the puzzle, the pinned figure, the paired diagram and the labelled answer. Leave the dots out of small copies to keep the file light.
