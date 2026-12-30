@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 11 biology ch-03 · 2026-12-30 01:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -267,7 +266,8 @@ Check which book is current for 2026–27 before the first chapter of each subje
 School year: provisional pattern. Science written for a future doctor, silently (status/ncert-lessons.md).
 - [x] biology setup + ch-01 The Living World (kebo101) · 29 Dec 2026
 - [x] biology ch-02 Biological Classification (kebo102) · 30 Dec 2026
-- [ ] biology ch-03 to ch-19, one chapter per run in book order (kebo1)
+- [x] biology ch-03 Plant Kingdom (kebo103) · 30 Dec 2026
+- [ ] biology ch-04 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
@@ -579,3 +579,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 22:32 UTC · Class 12 · biology ch-13 Biodiversity and Conservation (detailed pass) · 10 → 33 sections on one question (how many kinds live here, and could we find them anywhere else?), three valleys and money for one set as a puzzle on the first page and decided on the last, 20 new or redrawn figures in which gold is always a kind found nowhere else, first Sheets page of the chapter (curve to line, Erwin's three crore species, which two parks, the normal extinction rate), 21 → 52 questions, deck 12 → 15, no new video (5 already), 7 new dictionary entries, 4 timeline events, recipe 28 sections linked; X: not searched · **Class 12 is finished** · next: Class 11 biology setup + ch-01
 - 2026-12-29 23:32 UTC · Class 11 · biology setup + ch-01 The Living World · Class 11 is live (first subject, provisional 70-mark pattern, 19 chapters listed); new chapter: 25 sections on one question (how far up must two living things climb before they meet?), seven market tags as puzzle and answer, 7 figures with pins, living graph, three domains of life (in the syllabus, not in the reprint), 26 questions, 14 cards, Sheets page (3 famous problems), 2 videos + 1 admin, 9 new dictionary entries, 4 timeline events, recipe 20 sections linked; X: not searched · next: Class 11 biology ch-02
 - 2026-12-30 00:39 UTC · Class 11 · biology ch-02 Biological Classification · new chapter: 36 sections on two questions (what is it wrapped in, how does it get its food?), six illnesses and penicillin as puzzle and answer, about 30 own figures in which gold is always the wrapping, 28 questions, 15 cards, Sheets page (3 famous problems), 3 videos + 1 admin, 14 new dictionary entries, 4 timeline events, recipe 31 sections linked; X: not searched · next: Class 11 biology ch-03 Plant Kingdom
+- 2026-12-30 01:55 UTC · Class 11 · biology ch-03 Plant Kingdom · new chapter: 34 sections on one question (how does the male gamete reach the egg?), five plants in a dry garden as puzzle and answer, 26 own figures in which gold is always the male gamete's road, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 21 new dictionary entries, 4 timeline events, recipe 26 sections linked; X: not searched · next: Class 11 biology ch-04 Animal Kingdom

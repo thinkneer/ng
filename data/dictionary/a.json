@@ -1162,6 +1162,28 @@
    ]
   },
   {
+   "id": "agar",
+   "word": "agar",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AY-gar",
+   "short": "a firm jelly from red algae, used to grow microbes",
+   "senses": [
+    {
+     "meaning": "A jelly-like substance from red algae such as Gelidium, used to set culture plates and foods.",
+     "example": "Colonies of bacteria grew on the agar overnight.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Malay agar-agar, the name of a jelly made from seaweed.",
+   "related": [
+    "alga"
+   ]
+  },
+  {
    "id": "agarose",
    "word": "agarose",
    "kind": "term",
@@ -1362,6 +1384,28 @@
    "related": [
     "enolate",
     "cannizzaro-reaction"
+   ]
+  },
+  {
+   "id": "alga",
+   "word": "alga",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-guh",
+   "short": "a simple green plant body, mostly living in water",
+   "senses": [
+    {
+     "meaning": "A simple, chlorophyll-bearing organism with a thallus for a body, mostly living in water.",
+     "example": "The green coat on a stone in a stream is an alga.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin alga, seaweed. Plural: algae.",
+   "related": [
+    "thallus"
    ]
   },
   {
@@ -2637,6 +2681,29 @@
    ]
   },
   {
+   "id": "anisogamous",
+   "word": "anisogamous",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "an-eye-SOG-uh-mus",
+   "short": "with two gametes of unequal size",
+   "senses": [
+    {
+     "meaning": "Of sexual reproduction: with fusing gametes that differ in size.",
+     "example": "Some species of Eudorina are anisogamous.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek an-, not, with isos, equal, and gamos, marriage.",
+   "related": [
+    "isogamous",
+    "oogamous"
+   ]
+  },
+  {
    "id": "anisole",
    "word": "anisole",
    "kind": "term",
@@ -2926,6 +2993,28 @@
    "related": [
     "stamen",
     "tapetum"
+   ]
+  },
+  {
+   "id": "antheridium",
+   "word": "antheridium",
+   "kind": "term",
+   "pos": "noun",
+   "say": "an-thuh-RID-ee-um",
+   "short": "the male sex organ of mosses and ferns",
+   "senses": [
+    {
+     "meaning": "The male sex organ of bryophytes and pteridophytes, which makes antherozoids.",
+     "example": "Each antheridium of the moss released many antherozoids.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Greek antheros, flowery. Plural: antheridia.",
+   "related": [
+    "archegonium"
    ]
   },
   {
@@ -3652,6 +3741,28 @@
    "origin": "Greek arkhaios, 'ancient' (archaeology). Thee, thou and hath are archaisms.",
    "forms": [
     "archaic"
+   ]
+  },
+  {
+   "id": "archegonium",
+   "word": "archegonium",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ar-kih-GOH-nee-um",
+   "short": "the flask-shaped female sex organ holding one egg",
+   "senses": [
+    {
+     "meaning": "The flask-shaped female sex organ of bryophytes, pteridophytes and most gymnosperms, holding a single egg.",
+     "example": "The antherozoid swam down the neck of the archegonium.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek arche, beginning, and gonos, offspring. Plural: archegonia.",
+   "related": [
+    "antheridium"
    ]
   },
   {
@@ -6068,7 +6179,8 @@
      "example": "Grass is an angiosperm, though its flowers are tiny.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
