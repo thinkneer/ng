@@ -247,6 +247,29 @@
    ]
   },
   {
+   "id": "saltatory-conduction",
+   "word": "saltatory conduction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAL-tuh-tuh-ree kun-DUK-shun",
+   "short": "the jumping of an impulse from node to node",
+   "senses": [
+    {
+     "meaning": "The conduction of an impulse along a myelinated fibre, in which it appears only at the nodes of Ranvier.",
+     "example": "Saltatory conduction is fast and saves energy.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin saltare, to leap.",
+   "related": [
+    "node-of-ranvier",
+    "myelin-sheath"
+   ]
+  },
+  {
    "id": "sanctity",
    "word": "sanctity",
    "kind": "word",
@@ -736,6 +759,29 @@
    "origin": "Hebrew shva, the name of a vowel mark; the German linguist Schmeller borrowed it in the 1800s.",
    "related": [
     "vowel"
+   ]
+  },
+  {
+   "id": "schwann-cell",
+   "word": "Schwann cell",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHVAHN sel",
+   "short": "the cell that wraps nerve fibres",
+   "senses": [
+    {
+     "meaning": "A cell that encloses the nerve fibres of the peripheral neural system. Wound round many times it forms the myelin sheath.",
+     "example": "One Schwann cell wraps about a millimetre of an axon.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Theodor Schwann.",
+   "related": [
+    "myelin-sheath",
+    "node-of-ranvier"
    ]
   },
   {
@@ -3316,6 +3362,27 @@
    ]
   },
   {
+   "id": "sodium-potassium-pump",
+   "word": "sodium-potassium pump",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOH-dee-um puh-TAS-ee-um pump",
+   "short": "the pump that keeps sodium out and potassium in",
+   "senses": [
+    {
+     "meaning": "A membrane protein that uses ATP to carry 3 Na⁺ out of the cell for every 2 K⁺ it carries in.",
+     "example": "Without ATP the sodium-potassium pump stops.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "resting-potential"
+   ]
+  },
+  {
    "id": "soft-iron",
    "word": "soft iron",
    "kind": "term",
@@ -3591,6 +3658,29 @@
    "related": [
     "protoplast",
     "hybridisation"
+   ]
+  },
+  {
+   "id": "somatic-neural-system",
+   "word": "somatic neural system",
+   "kind": "term",
+   "pos": "noun",
+   "say": "soh-MAT-ik",
+   "short": "the nerves that command the skeletal muscles",
+   "senses": [
+    {
+     "meaning": "The part of the peripheral neural system that carries impulses from the CNS to the skeletal muscles.",
+     "example": "You lift a pen with the help of your somatic neural system.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek soma, body.",
+   "related": [
+    "autonomic-neural-system",
+    "motor-neuron"
    ]
   },
   {
@@ -5294,6 +5384,31 @@
    "tip": "Stillness is not the same as inactivity: a person sitting still may be thinking hard."
   },
   {
+   "id": "stimulus",
+   "word": "stimulus",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STIM-yoo-lus",
+   "short": "a change that a living thing can detect",
+   "senses": [
+    {
+     "meaning": "A change outside or inside the body that a cell or a sense organ can detect.",
+     "example": "A pinprick is a stimulus for the skin.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin stimulus, a pointed stick to drive cattle.",
+   "forms": [
+    "stimuli (plural)"
+   ],
+   "related": [
+    "nerve-impulse"
+   ]
+  },
+  {
    "id": "stock-index",
    "word": "stock index",
    "kind": "term",
@@ -6625,6 +6740,54 @@
    ]
   },
   {
+   "id": "sympathetic",
+   "word": "sympathetic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "sim-puh-THET-ik",
+   "short": "of the autonomic nerves that ready the body for effort",
+   "senses": [
+    {
+     "meaning": "Belonging to the division of the autonomic neural system that makes the body ready for effort or danger.",
+     "example": "Sympathetic nerves make the heart beat faster.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "parasympathetic",
+    "autonomic-neural-system"
+   ]
+  },
+  {
+   "id": "synapse",
+   "word": "synapse",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SY-naps",
+   "short": "the junction where one neuron passes a signal to the next",
+   "senses": [
+    {
+     "meaning": "The junction between a pre-synaptic and a post-synaptic neuron, through which an impulse is passed on.",
+     "example": "At a chemical synapse the message crosses as a chemical.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek synapsis, joining.",
+   "forms": [
+    "synaptic (adjective)"
+   ],
+   "related": [
+    "synaptic-cleft",
+    "neurotransmitter"
+   ]
+  },
+  {
    "id": "synapsis",
    "word": "synapsis",
    "kind": "term",
@@ -6646,6 +6809,72 @@
     "bivalent",
     "zygotene",
     "homologous-chromosomes"
+   ]
+  },
+  {
+   "id": "synaptic-cleft",
+   "word": "synaptic cleft",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sin-AP-tik kleft",
+   "short": "the narrow gap at a chemical synapse",
+   "senses": [
+    {
+     "meaning": "The fluid-filled gap between the pre-synaptic and the post-synaptic membrane.",
+     "example": "Neurotransmitter crosses the synaptic cleft in a moment.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "synapse"
+   ]
+  },
+  {
+   "id": "synaptic-knob",
+   "word": "synaptic knob",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sin-AP-tik nob",
+   "short": "the swollen end of an axon branch",
+   "senses": [
+    {
+     "meaning": "The bulb-like end of a branch of an axon. It holds synaptic vesicles with neurotransmitter.",
+     "example": "Each branch of an axon ends in a synaptic knob.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "synapse",
+    "synaptic-vesicle"
+   ]
+  },
+  {
+   "id": "synaptic-vesicle",
+   "word": "synaptic vesicle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sin-AP-tik VES-i-kul",
+   "short": "a tiny bag of neurotransmitter",
+   "senses": [
+    {
+     "meaning": "A small sac in the synaptic knob, filled with neurotransmitter.",
+     "example": "Synaptic vesicles fuse with the membrane and empty into the cleft.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin vesicula, little bladder.",
+   "related": [
+    "synaptic-knob",
+    "neurotransmitter"
    ]
   },
   {
