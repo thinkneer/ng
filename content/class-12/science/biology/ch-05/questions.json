@@ -1171,5 +1171,223 @@
   ],
   "hint": "RNA polymerase moves away from the promoter and builds 5′→3′.",
   "model_answer": "*How much to write: 12 lines · 9 minutes*\n\n**(a)** <mark>Strand I is the template</mark>. RNA polymerase starts at the promoter on the left and builds RNA only <u>5′→3′</u>, so it needs a strand running <u>3′→5′</u> from that end.\n\nmRNA: <mark>5′-AUGCCAGAGUAA-3′</mark>\n\nIt is the same as strand II (the coding strand), with U for T.\n\n**(b)**\n1. The two RNAs would have <u>different sequences</u>, so one segment of DNA would code for <mark>two different proteins</mark>. This would confuse the transfer of information.\n2. The two RNAs would be <u>complementary</u> and would pair into <mark>double-stranded RNA</mark>, which cannot be translated. Transcription would be useless.\n\n**(c)** The enzyme would start from the right. Strand II runs 3′→5′ from that side, so <mark>strand II would become the template</mark> and strand I the coding strand.\n\n:::tip Your answer must contain\n- strand I with its polarity\n- mRNA with ends marked\n- two reasons\n- the strands swap roles\n:::\n\n**Marks are lost for:** writing the mRNA without 5′ and 3′."
+ },
+ {
+  "id": "bio-05-q34",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Hershey–Chase and Griffith",
+  "stem": "(a) Describe the experiment of Hershey and Chase with a labelled diagram. Which two radioactive elements did they use, and why these two? [4]<br>(b) What had Griffith’s experiment of 1928 shown, and what question did it leave open? [1]",
+  "scheme": [
+   {
+    "step": "³²P labels DNA, ³⁵S labels protein",
+    "marks": 1
+   },
+   {
+    "step": "Reason: DNA has P but no S; protein has S but no P",
+    "marks": 1
+   },
+   {
+    "step": "Infection, blending, centrifugation, with labelled diagram",
+    "marks": 1
+   },
+   {
+    "step": "³²P in the cells, ³⁵S outside: DNA is the genetic material",
+    "marks": 1
+   },
+   {
+    "step": "Griffith: transformation; its chemical nature not known",
+    "marks": 1
+   }
+  ],
+  "hint": "One element is found in DNA and not in protein. The other is the reverse. Then ask which one went in.",
+  "model_answer": "*How much to write: two-thirds of a page with a diagram · 9 minutes*\n\n**(a)** Hershey and Chase (1952) asked which part of a <u>bacteriophage</u> enters a bacterium: its DNA or its protein coat.\n\n**The two elements**\n- <mark>Radioactive phosphorus (³²P) labels DNA</mark>, because <u>DNA contains phosphorus but protein does not</u>.\n- <mark>Radioactive sulphur (³⁵S) labels protein</mark>, because <u>protein contains sulphur but DNA does not</u>.\n\n**Steps**\n1. **Labelling:** some phages were grown on a medium with ³²P, others on a medium with ³⁵S.\n2. **Infection:** each batch was allowed to infect *E. coli*.\n3. **Blending:** shaking in a blender removed the viral coats from the bacteria.\n4. **Centrifugation:** the heavy bacteria settled as a pellet; the light coats stayed in the liquid above.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 4 344 234\" role=\"img\" aria-label=\"Phages with radioactive DNA make the bacterial pellet radioactive; phages with radioactive protein make the liquid radioactive\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M81,36L92,26L103,36V52L92,60L81,52Z\" stroke=\"currentColor\"/><path d=\"M86,40q6,-8 12,0t-12,6q6,6 12,0\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M92,60V78M92,78L82,74L78,86M92,78L102,74L106,86\" stroke=\"currentColor\"/><ellipse cx=\"92\" cy=\"102\" rx=\"46\" ry=\"15\" class=\"uf\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><path d=\"M84,100q6,-8 12,0t-12,6\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M92,122L92,144M94.9,138.7L92,144L89.1,138.7\"/><path d=\"M70,152V196Q92,228 114,196V152\"/><path d=\"M72.5,200Q92,224 111.5,200Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"82\" cy=\"168\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><circle cx=\"96\" cy=\"176\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><circle cx=\"102\" cy=\"162\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><circle cx=\"88\" cy=\"186\" r=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"92\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">³²P: DNA</text></g><path d=\"M249,36L260,26L271,36V52L260,60L249,52Z\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M254,40q6,-8 12,0t-12,6q6,6 12,0\" stroke-width=\"1.4\"/><path d=\"M260,60V78M260,78L250,74L246,86M260,78L270,74L274,86\" stroke=\"#E0B400\" stroke-width=\"3\"/><ellipse cx=\"260\" cy=\"102\" rx=\"46\" ry=\"15\" class=\"uf\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><path d=\"M252,100q6,-8 12,0t-12,6\" stroke-width=\"1.4\"/><path d=\"M260,122L260,144M262.9,138.7L260,144L257.1,138.7\"/><path d=\"M238,152V196Q260,228 282,196V152\"/><path d=\"M240.5,200Q260,224 279.5,200Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><circle cx=\"250\" cy=\"168\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"264\" cy=\"176\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"270\" cy=\"162\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"256\" cy=\"186\" r=\"3\" fill=\"#E0B400\" stroke=\"none\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"260\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">³⁵S: protein</text></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"176\" y=\"52\" text-anchor=\"middle\">phage</text><text x=\"176\" y=\"106\" text-anchor=\"middle\" font-size=\"11\">E. coli</text><text x=\"176\" y=\"138\" text-anchor=\"middle\" font-size=\"11\">blend, then spin</text><text x=\"176\" y=\"174\" text-anchor=\"middle\" font-size=\"11\">coats on top</text><text x=\"176\" y=\"206\" text-anchor=\"middle\" font-size=\"11\">cells in pellet</text><text x=\"92\" y=\"232\" text-anchor=\"middle\" font-size=\"11\">pellet glows</text><text x=\"260\" y=\"232\" text-anchor=\"middle\" font-size=\"11\">liquid glows</text></g>\n</svg>\n<figcaption>Gold is radioactive. ³²P is found in the cells, ³⁵S in the liquid.</figcaption>\n</figure>\n\n**Result:** bacteria infected with ³²P phages were <u>radioactive</u>. Bacteria infected with ³⁵S phages were <u>not</u>.\n\n**Conclusion:** <mark>DNA enters the bacterium, not protein, so DNA is the genetic material.</mark>\n\n**(b)** Griffith found that live R strain bacteria mixed with <u>heat-killed S strain</u> became virulent S bacteria. Something, the <mark>transforming principle</mark>, had passed from dead cells to live ones. He <u>could not say what it was made of</u>.\n\n:::tip Your answer must contain\n- ³²P for DNA, ³⁵S for protein, <u>with the reason</u>\n- infection, blending, centrifugation\n- labelled diagram\n- <mark>DNA enters, protein stays out</mark>\n- transformation, chemical nature unknown\n:::\n\n**Marks are lost for:** naming the two isotopes without the reason; leaving out blending; saying Griffith proved that DNA is the genetic material."
+ },
+ {
+  "id": "bio-05-q35",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Meselson and Stahl; replication fork",
+  "stem": "*E. coli* with only ¹⁵N DNA is moved to a ¹⁴N medium, where it divides once every 30 minutes.<br>(a) Describe how Meselson and Stahl used such cells to find out how DNA replicates. [2]<br>(b) Which kinds of DNA, and in what share, are present after 60 minutes? [1]<br>(c) Draw a labelled replication fork. [2]",
+  "scheme": [
+   {
+    "step": "¹⁵N medium, then ¹⁴N medium",
+    "marks": 0.5
+   },
+   {
+    "step": "CsCl density gradient centrifugation",
+    "marks": 0.5
+   },
+   {
+    "step": "All hybrid after one generation",
+    "marks": 0.5
+   },
+   {
+    "step": "Semiconservative: one old, one new strand",
+    "marks": 0.5
+   },
+   {
+    "step": "Half hybrid, half light",
+    "marks": 1
+   },
+   {
+    "step": "Fork with the polarity of both templates",
+    "marks": 1
+   },
+   {
+    "step": "Continuous strand; discontinuous fragments, joined by ligase",
+    "marks": 1
+   }
+  ],
+  "hint": "60 minutes is how many divisions here? Count strands, not minutes: the two old heavy strands never disappear.",
+  "model_answer": "*How much to write: 6 lines, one line of working and two sketches · 10 minutes*\n\n**(a)**\n1. *E. coli* was grown for many generations with <u>¹⁵NH₄Cl</u> as the only nitrogen source, so all its DNA became <mark>heavy</mark>.\n2. The cells were moved to a medium with <u>¹⁴NH₄Cl</u>, and samples were taken as they divided.\n3. The DNA was separated by centrifugation in a <u>caesium chloride (CsCl) density gradient</u>.\n4. After **one** generation there was a single band of <u>hybrid</u> DNA (¹⁵N–¹⁴N).\n\nSo each new molecule has <mark>one old strand and one new strand</mark>: replication is <u>semiconservative</u>.\n\n**(b)** Number of generations\n\n$$\\frac{60}{30}=2$$\n\nOne heavy molecule gives $2^2=4$ molecules. Its two old strands are in two of them.\n\n<mark>½ hybrid (¹⁵N–¹⁴N) and ½ light (¹⁴N–¹⁴N)</mark>; no heavy DNA.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 6 330 164\" role=\"img\" aria-label=\"Density gradient tubes at 0, 30 and 60 minutes: one heavy band, one hybrid band, then equal hybrid and light bands\" fill=\"none\" stroke=\"currentColor\" font-family=\"sans-serif\">\n<path stroke-opacity=\"0.35\" stroke-dasharray=\"2 4\" d=\"M56,64H306M56,90H306M56,116H306\"/><path stroke-width=\"1.6\" d=\"M94,34V130A16,14,0,0,0,126,130V34M174,34V130A16,14,0,0,0,206,130V34M254,34V130A16,14,0,0,0,286,130V34\"/><g stroke=\"none\"><rect x=\"95\" y=\"108\" width=\"30\" height=\"16\" fill=\"currentColor\"/><rect x=\"175\" y=\"82\" width=\"30\" height=\"16\" class=\"uf\"/><rect x=\"255\" y=\"86\" width=\"30\" height=\"8\" class=\"uf\"/><rect x=\"255\" y=\"60\" width=\"30\" height=\"8\" fill=\"#E0B400\"/></g><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"6\" y=\"68\">Light</text><text x=\"6\" y=\"94\">Hybrid</text><text x=\"6\" y=\"120\">Heavy</text><g text-anchor=\"middle\"><text x=\"110\" y=\"24\">0 min</text><text x=\"110\" y=\"164\">all heavy</text><text x=\"190\" y=\"24\">30 min</text><text x=\"190\" y=\"164\">all hybrid</text><text x=\"270\" y=\"24\">60 min</text><text x=\"270\" y=\"164\">½ + ½</text></g></g>\n</svg>\n<figcaption>Bands in the CsCl gradient for cells that divide every 30 minutes.</figcaption>\n</figure>\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 6 344 166\" role=\"img\" aria-label=\"Replication fork opening to the left: the leading strand is one long arrow towards the fork, the lagging strand is short arrows away from it\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M14,82H112L306,26M14,98H112L306,154\" stroke-width=\"2.2\"/><path d=\"M24,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M35,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M46,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M57,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M68,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M79,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M90,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M101,85V95\" stroke-width=\"1\" stroke-opacity=\"0.5\"/><path d=\"M306,42L136,91M141.9,92.3L136,91L140.3,86.8\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><path d=\"M138,92.5052L184,105.784M179.7,101.6L184,105.784L178.1,107.1\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><path d=\"M196,109.247L242,122.526M237.7,118.3L242,122.526L236.1,123.8\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><path d=\"M254,125.99L300,139.268M295.7,135.0L300,139.268L294.1,140.6\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><circle cx=\"190\" cy=\"107.5\" r=\"4.5\" class=\"uf\" stroke=\"currentColor\"/><circle cx=\"248\" cy=\"124.3\" r=\"4.5\" class=\"uf\" stroke=\"currentColor\"/><path d=\"M84,62L30,62M35.3,64.9L30,62L35.3,59.1\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"6\" y=\"86\" text-anchor=\"middle\" font-size=\"11\">5′</text><text x=\"6\" y=\"102\" text-anchor=\"middle\" font-size=\"11\">3′</text><text x=\"316\" y=\"28\" text-anchor=\"middle\" font-size=\"11\">3′</text><text x=\"316\" y=\"160\" text-anchor=\"middle\" font-size=\"11\">5′</text><text x=\"57\" y=\"52\" text-anchor=\"middle\" font-size=\"11\">fork opens</text><text x=\"172\" y=\"34\" text-anchor=\"middle\">leading strand</text><text x=\"176\" y=\"152\" text-anchor=\"middle\">lagging strand</text><text x=\"300\" y=\"100\" text-anchor=\"middle\" font-size=\"11\">ligase</text><text x=\"57\" y=\"118\" text-anchor=\"middle\" font-size=\"11\">parent DNA</text><text x=\"318\" y=\"46\" text-anchor=\"middle\" font-size=\"11\">5′</text></g>\n</svg>\n<figcaption>Replication fork. Gold is new DNA; every arrowhead is a growing 3′ end.</figcaption>\n</figure>\n\n- On the template <u>3′→5′</u>, synthesis is <mark>continuous</mark> (leading strand).\n- On the template <u>5′→3′</u>, it is <mark>discontinuous</mark>; the fragments are joined by <u>DNA ligase</u>.\n\n:::tip Your answer must contain\n- ¹⁵N, then ¹⁴N, then the CsCl gradient\n- one old and one new strand\n- <mark>½ hybrid, ½ light</mark>\n- fork with 5′ and 3′ marked, both new strands, ligase\n:::\n\n**Marks are lost for:** taking 60 minutes as three generations without reading the division time; calling ¹⁵N radioactive; arrows on the new strands pointing 3′→5′."
+ },
+ {
+  "id": "bio-05-q36",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Transcription unit and hnRNA processing",
+  "stem": "(a) Draw a labelled transcription unit. Mark the polarity of both strands. [1]<br>(b) How is hnRNA processed into functional mRNA in eukaryotes? [2]",
+  "scheme": [
+   {
+    "step": "Promoter, structural gene, terminator in order",
+    "marks": 0.5
+   },
+   {
+    "step": "Polarity of template and coding strands",
+    "marks": 0.5
+   },
+   {
+    "step": "Splicing: introns removed, exons joined",
+    "marks": 1
+   },
+   {
+    "step": "Capping at the 5′ end",
+    "marks": 0.5
+   },
+   {
+    "step": "Tailing at the 3′ end",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Three boxes on two strands. Then one step inside the RNA and one at each end.",
+  "model_answer": "*How much to write: a labelled sketch and 4 lines · 5 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 118\" role=\"img\" aria-label=\"Transcription unit with promoter, structural gene and terminator\" fill=\"none\" stroke=\"currentColor\">\n<path stroke-width=\"1.6\" d=\"M20,42H310M20,62H310\"/>\n<rect class=\"uf\" x=\"40\" y=\"36\" width=\"50\" height=\"32\" fill-opacity=\"0.3\" stroke=\"none\"/>\n<rect class=\"u\" x=\"100\" y=\"36\" width=\"140\" height=\"32\" stroke-width=\"1.4\"/>\n<rect x=\"250\" y=\"36\" width=\"40\" height=\"32\" fill=\"#E0B400\" fill-opacity=\"0.4\" stroke=\"none\"/>\n<path class=\"u\" stroke-width=\"2\" d=\"M110,88H228\"/><path class=\"uf\" stroke=\"none\" d=\"M236,88l-9,-5v10z\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"6\" y=\"46\">5′</text><text x=\"312\" y=\"46\">3′</text><text x=\"6\" y=\"66\">3′</text><text x=\"312\" y=\"66\">5′</text><text x=\"40\" y=\"28\">Promoter</text><text x=\"132\" y=\"28\">Structural gene</text><text x=\"248\" y=\"28\">Terminator</text><text x=\"102\" y=\"108\">RNA grows 5′→3′ on the template</text></g>\n</svg>\n<figcaption>Upper strand: coding (5′→3′). Lower strand: template (3′→5′).</figcaption>\n</figure>\n\n**(b)** The primary transcript, <u>hnRNA</u>, has both exons and introns and is non-functional. In the nucleus it goes through:\n\n1. **Splicing:** <mark>introns are removed and exons are joined</mark> in a definite order.\n2. **Capping:** <u>methyl guanosine triphosphate</u> is added to the <mark>5′ end</mark>.\n3. **Tailing:** <u>200–300 adenylate residues</u> are added to the <mark>3′ end</mark>, without a template.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 8 344 158\" role=\"img\" aria-label=\"A primary transcript with three exons and two introns becomes an mRNA with a cap and a poly-A tail\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M30,44H314\"/><rect x=\"94\" y=\"34\" width=\"54\" height=\"20\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><rect x=\"204\" y=\"34\" width=\"50\" height=\"20\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-dasharray=\"3 3\"/><rect x=\"38\" y=\"32\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"66\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 1</text></g><rect x=\"148\" y=\"32\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"176\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 2</text></g><rect x=\"254\" y=\"32\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"282\" y=\"48\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 3</text></g><path d=\"M94,60Q121,92 148,60M204,60Q229,92 254,60\" stroke-opacity=\"0.6\" stroke-dasharray=\"4 4\"/><path d=\"M172,88L172,108M174.9,102.7L172,108L169.1,102.7\"/><rect x=\"70\" y=\"120\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"98\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 1</text></g><rect x=\"126\" y=\"120\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"154\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 2</text></g><rect x=\"182\" y=\"120\" width=\"56\" height=\"24\" rx=\"3\" class=\"uf\" fill-opacity=\"0.4\" stroke=\"currentColor\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"210\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\">exon 3</text></g><circle cx=\"58\" cy=\"132\" r=\"10\" fill=\"#E0B400\" fill-opacity=\"0.8\"/><path d=\"M238,132H320\" stroke=\"#E0B400\" stroke-width=\"4\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"18\" y=\"48\" text-anchor=\"middle\" font-size=\"11\">5′</text><text x=\"326\" y=\"48\" text-anchor=\"middle\" font-size=\"11\">3′</text><text x=\"121\" y=\"28\" text-anchor=\"middle\" font-size=\"11\">intron</text><text x=\"229\" y=\"28\" text-anchor=\"middle\" font-size=\"11\">intron</text><text x=\"172\" y=\"22\" text-anchor=\"middle\">hnRNA</text><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-size=\"11\">cap</text><text x=\"279\" y=\"124\" text-anchor=\"middle\" font-weight=\"700\">AAAA…</text><text x=\"279\" y=\"158\" text-anchor=\"middle\" font-size=\"11\">poly-A tail</text><text x=\"154\" y=\"162\" text-anchor=\"middle\">mRNA</text></g>\n</svg>\n<figcaption>hnRNA to mRNA: spliced, capped and tailed.</figcaption>\n</figure>\n\nThe processed <u>mRNA</u> then leaves the nucleus for translation.\n\n:::tip Your answer must contain\n- <u>promoter, structural gene, terminator</u> in this order\n- template 3′→5′, coding 5′→3′\n- splicing, capping (5′), tailing (3′)\n:::\n\n**Marks are lost for:** a sketch without 5′ and 3′; writing that exons are removed; cap and tail at the wrong ends."
+ },
+ {
+  "id": "bio-05-q37",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "PYQ-style",
+  "topic": "Genetic code",
+  "stem": "(a) State any four salient features of the genetic code. [2]<br>(b) The coding strand of a short gene is 5′-ATGCATGCATAA-3′. Write the base sequence of its mRNA and find how many amino acids the peptide will have. [1]",
+  "scheme": [
+   {
+    "step": "Four features (½ each)",
+    "marks": 2
+   },
+   {
+    "step": "mRNA 5′-AUGCAUGCAUAA-3′",
+    "marks": 0.5
+   },
+   {
+    "step": "Three amino acids: UAA is a stop codon",
+    "marks": 0.5
+   }
+  ],
+  "hint": "The coding strand and the mRNA read alike, except for one base. Then divide into threes and look hard at the last one.",
+  "model_answer": "*How much to write: 4 points and 3 lines of working · 5 minutes*\n\n**(a)** Any four:\n1. The codon is a <u>triplet</u>. Of 64 codons, <mark>61 code for amino acids and 3 are stop codons</mark>.\n2. The code is <u>unambiguous</u>: one codon codes for only one amino acid.\n3. It is <u>degenerate</u>: some amino acids are coded by more than one codon.\n4. It is read <u>without punctuation</u>, in a contiguous fashion.\n5. It is <u>nearly universal</u>: UUU codes for phenylalanine in bacteria and in humans.\n6. <u>AUG has two functions</u>: it codes for methionine and is the initiator codon.\n\n**(b)**\n\n**Given:** coding strand 5′-ATG CAT GCA TAA-3′<br>**To find:** mRNA and number of amino acids\n\n**Solution:** the mRNA has the <u>same sequence as the coding strand</u>, with U in place of T.\n\n<mark>mRNA: 5′-AUG CAU GCA UAA-3′</mark>\n\n| Codon | Reads as |\n|---|---|\n| AUG | Met (start) |\n| CAU | His |\n| GCA | Ala |\n| UAA | <u>stop</u> |\n\nNumber of amino acids:\n\n$$\\boxed{4-1=3}$$\n\n:::tip Your answer must contain\n- four features, each with a word of meaning\n- mRNA with 5′ and 3′ ends\n- UAA as stop; <mark>3 amino acids</mark>\n:::\n\n**Marks are lost for:** copying the coding strand as if it were the template (UACGUACGUAUU); counting UAA as an amino acid; the word “degenerate” with no meaning given."
+ },
+ {
+  "id": "bio-05-q38",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "DNA fingerprinting",
+  "stem": "(a) Write, in order, the steps of DNA fingerprinting. [2]<br>(b) State any two uses of this technique. [1]",
+  "scheme": [
+   {
+    "step": "Isolation and digestion by restriction endonucleases",
+    "marks": 0.5
+   },
+   {
+    "step": "Electrophoresis",
+    "marks": 0.5
+   },
+   {
+    "step": "Southern blotting",
+    "marks": 0.5
+   },
+   {
+    "step": "Hybridisation with a labelled VNTR probe; autoradiography",
+    "marks": 0.5
+   },
+   {
+    "step": "Two uses (½ each)",
+    "marks": 1
+   }
+  ],
+  "hint": "Cut, sort by size, move to a sheet, find with a probe, photograph.",
+  "model_answer": "*How much to write: a 6-step list and 2 lines · 5 minutes*\n\n**(a)**\n1. **Isolation** of DNA from the sample, such as blood, hair or skin.\n2. **Digestion** of the DNA by <u>restriction endonucleases</u>.\n3. **Separation** of the fragments by <u>gel electrophoresis</u>.\n4. **Blotting:** transfer of the fragments to a nitrocellulose or nylon membrane (<u>Southern blotting</u>).\n5. **Hybridisation** with a <mark>labelled VNTR probe</mark>.\n6. **Detection** of the hybridised fragments by <u>autoradiography</u>.\n\nThe bands form a pattern that <mark>differs from person to person</mark>, except in identical twins, because the number of repeats (VNTR) differs.\n\n**(b)** Any two:\n- <u>forensic science</u>: matching a sample from a crime scene with a suspect\n- <u>paternity testing</u>: every band of a child must be in one of the parents\n- finding <u>genetic diversity</u> in and between populations\n\n:::tip Your answer must contain\n- six steps <u>in the correct order</u>\n- restriction endonuclease, Southern blotting, <mark>VNTR probe</mark>, autoradiography\n- two uses\n:::\n\n**Marks are lost for:** blotting before electrophoresis; a probe with no label or no name; “to identify people” written twice as two uses."
+ },
+ {
+  "id": "bio-05-q39",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Human Genome Project: goals and findings",
+  "stem": "(a) State any two goals of the Human Genome Project. [1]<br>(b) Write any four salient features of the human genome that it revealed. [2]",
+  "scheme": [
+   {
+    "step": "Two goals (½ each)",
+    "marks": 1
+   },
+   {
+    "step": "Four features, with numbers (½ each)",
+    "marks": 2
+   }
+  ],
+  "hint": "For (b), think of size, number of genes, how much codes for protein, and how alike two people are.",
+  "model_answer": "*How much to write: 2 lines and 4 points · 5 minutes*\n\n**(a)** Any two:\n- <u>identify all the genes</u> in human DNA (estimated then at 20,000–25,000)\n- <u>determine the sequence</u> of the 3 billion base pairs\n- <u>store</u> this information in databases and improve the tools to analyse it\n- address the <u>ethical, legal and social issues</u> (ELSI)\n\n**(b)** Any four:\n1. The genome has <mark>3164.7 million base pairs</mark>.\n2. The total number of genes is estimated at <mark>30,000</mark>, much lower than expected.\n3. The average gene has 3,000 bases; the largest known, <u>dystrophin</u>, has 2.4 million.\n4. <mark>Less than 2%</mark> of the genome codes for proteins.\n5. Almost all (<u>99.9%</u>) nucleotide bases are the same in all people.\n6. Chromosome <u>1</u> has the most genes (2,968) and the <u>Y</u> has the fewest (231).\n7. About <u>1.4 million</u> places have single-base differences (<u>SNPs</u>).\n\n:::tip Your answer must contain\n- two goals written as aims, not results\n- four findings, <mark>each with its number</mark>\n:::\n\n**Marks are lost for:** findings without figures; giving a finding as a goal; “2% of the genes” in place of 2% of the genome."
+ },
+ {
+  "id": "bio-05-q40",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "PYQ-style",
+  "topic": "Double helix and nucleosome",
+  "stem": "(a) State any two salient features of the double-helix structure of DNA. [1]<br>(b) Draw a labelled diagram of a nucleosome. Why does DNA wind round histones? [1]",
+  "scheme": [
+   {
+    "step": "Two features (½ each)",
+    "marks": 1
+   },
+   {
+    "step": "Diagram: histone octamer, DNA, H1",
+    "marks": 0.5
+   },
+   {
+    "step": "Negative DNA, positive histones",
+    "marks": 0.5
+   }
+  ],
+  "hint": "For the last part, think of charge: phosphate on one side, lysine and arginine on the other.",
+  "model_answer": "*How much to write: 2 lines, a small sketch and 1 line · 4 minutes*\n\n**(a)** Any two:\n- two polynucleotide chains with the <u>sugar–phosphate backbone outside</u> and the bases inside\n- the chains are <mark>antiparallel</mark>: one is 5′→3′, the other 3′→5′\n- <u>A pairs with T</u> by two hydrogen bonds, <u>G with C</u> by three\n- right-handed coil; pitch <u>3.4 nm</u>, about 10 bp in each turn\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 132\" role=\"img\" aria-label=\"Nucleosomes: DNA wrapped around histone octamers, joined by linker DNA\" fill=\"none\" stroke=\"currentColor\">\n<path stroke-width=\"1.6\" d=\"M6,74H43M97,74H133M187,74H223M277,74H314\"/>\n<g class=\"uf\" fill-opacity=\"0.25\" stroke=\"none\"><circle cx=\"70\" cy=\"62\" r=\"22\"/><circle cx=\"160\" cy=\"62\" r=\"22\"/><circle cx=\"250\" cy=\"62\" r=\"22\"/></g>\n<g class=\"u\" stroke-width=\"2.2\"><ellipse cx=\"70\" cy=\"62\" rx=\"27\" ry=\"25\"/><ellipse cx=\"160\" cy=\"62\" rx=\"27\" ry=\"25\"/><ellipse cx=\"250\" cy=\"62\" rx=\"27\" ry=\"25\"/></g>\n<g fill=\"#E0B400\" stroke=\"none\"><circle cx=\"70\" cy=\"91\" r=\"5\"/><circle cx=\"160\" cy=\"91\" r=\"5\"/><circle cx=\"250\" cy=\"91\" r=\"5\"/></g>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"30\" y=\"24\">Histone octamer</text><text x=\"210\" y=\"24\">DNA (≈ 200 bp)</text><text x=\"101\" y=\"60\">Linker</text><text x=\"106\" y=\"70\">DNA</text><text x=\"168\" y=\"110\">H1 histone</text><text x=\"80\" y=\"128\">Beads-on-string chromatin</text></g>\n</svg>\n<figcaption>One bead is a nucleosome: about 200 bp of DNA round eight histones.</figcaption>\n</figure>\n\nDNA is <u>negatively charged</u> (phosphate). Histones are <mark>positively charged</mark>, since they are rich in <u>lysine and arginine</u>. So the DNA wraps round the histone octamer.\n\n:::tip Your answer must contain\n- two features, each complete\n- octamer, DNA and H1 labelled\n- negative DNA, positive histones\n:::\n\n**Marks are lost for:** “two strands” with no word on direction or pairing; a bead drawn with no DNA round it."
  }
 ]
