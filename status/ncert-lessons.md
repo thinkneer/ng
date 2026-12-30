@@ -367,6 +367,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Chemistry ch-05 Thermodynamics:** two questions split the chapter cleanly: *how much crosses the wall?* (q, w, ΔU, ΔH) and *which way by itself?* (S, G). Decide the sign from the system's side before any formula.
+- One gas, one journey (1 mol, 300 K, 5 L to 20 L) done in one step, three steps and reversibly makes the areas and the three numbers (1.87, 2.70, 3.46 kJ) explain "maximum work" without words.
+- Spontaneous endothermic examples must really have ΔG < 0 (melting ice, ammonium nitrate, sweat): check ΔG° before copying the book's list.
+- kech105 reads cleanly, unlike kech104: test the font first, then decide on a recipe. Its bookmap check fails (two columns), so reflow only.
+- With 38 sections, 90 words each is the ceiling; write to 85 from the start instead of cutting 550 words at the end.
 - **30 Dec 2026, Class 11 Chemistry ch-04 Chemical Bonding:** *where is the pair of electrons?* joins ionic, covalent, VSEPR, hybridisation, molecular orbitals and hydrogen bonds: handed over, shared, off centre, spread out, lone, or lent. Every theory starts from what the one before cannot explain (methane's angles, the magnet and oxygen).
 - Do the energy sum before the octet: 496 − 349 is a loss, so the lattice has to pay. It removes the commonest wrong idea of the chapter.
 - One data table (O₂⁺, O₂, O₂⁻, O₂²⁻ with lengths) carries bond order, magnetism, a derivation and a Sheets problem.

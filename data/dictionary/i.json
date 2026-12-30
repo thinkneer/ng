@@ -3154,6 +3154,7 @@
      "example": "Cell potential is an intensive property, so doubling the equation does not change it.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -3344,6 +3345,28 @@
    "related": [
     "parasite",
     "vector"
+   ]
+  },
+  {
+   "id": "internal-energy",
+   "word": "internal energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-TUR-nul EN-er-jee",
+   "short": "all the energy inside a system; symbol U",
+   "senses": [
+    {
+     "meaning": "The sum of all kinds of energy of the particles of a system. Only its change, ΔU = q + w, can be measured.",
+     "example": "Squeezing the air in a pump raises its internal energy.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "first-law-of-thermodynamics",
+    "enthalpy"
    ]
   },
   {
@@ -6234,6 +6257,29 @@
     }
    ],
    "origin": "Greek isos 'equal' + skelos 'leg': equal-legged."
+  },
+  {
+   "id": "isothermal",
+   "word": "isothermal",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-THUR-mul",
+   "short": "at constant temperature",
+   "senses": [
+    {
+     "meaning": "Describing a process in which the temperature of the system stays the same. For an ideal gas ΔU is then zero.",
+     "example": "In an isothermal expansion heat flows in to pay for the work.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Greek isos, equal, and therme, heat.",
+   "related": [
+    "adiabatic",
+    "reversible-process"
+   ]
   },
   {
    "id": "isotone",

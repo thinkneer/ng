@@ -1,0 +1,739 @@
+[
+ {
+  "id": "chem11-05-q01",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "State functions",
+  "stem": "Which of these is **not** a state function?",
+  "hint": "Which one belongs to the path?",
+  "options": [
+   "enthalpy",
+   "entropy",
+   "heat",
+   "internal energy"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) heat** Heat depends on how the change is carried out."
+ },
+ {
+  "id": "chem11-05-q02",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Adiabatic expansion",
+  "stem": "An ideal gas expands against an outside pressure in a cylinder whose walls let no heat through. Then",
+  "hint": "q = 0. What is the sign of w?",
+  "options": [
+   "ΔU = 0 and the temperature stays",
+   "ΔU is negative and the temperature falls",
+   "ΔU is positive and the temperature rises",
+   "w = 0 and the temperature falls"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) ΔU is negative and the temperature falls** q = 0 and w is negative, so ΔU = w is negative."
+ },
+ {
+  "id": "chem11-05-q03",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "ΔH and ΔU",
+  "stem": "For 2 SO₂ (g) + O₂ (g) → 2 SO₃ (g) at 300 K, ΔH − ΔU is about",
+  "hint": "Count the moles of gas.",
+  "options": [
+   "−2.5 kJ",
+   "+2.5 kJ",
+   "−5.0 kJ",
+   "zero"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) −2.5 kJ** Δn = 2 − 3 = −1, so ΔnRT = −8.314 × 300 J = −2.49 kJ."
+ },
+ {
+  "id": "chem11-05-q04",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Reference state",
+  "stem": "The standard enthalpy of formation is zero for",
+  "hint": "Which form is most stable at 298 K and 1 bar?",
+  "options": [
+   "O₃ (g)",
+   "C (diamond)",
+   "Br₂ (g)",
+   "S (rhombic)"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) S (rhombic)** Only the most stable form of an element counts: O₂, graphite, Br₂ (l), rhombic S."
+ },
+ {
+  "id": "chem11-05-q05",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Carbon monoxide",
+  "stem": "For C (graphite) + ½ O₂ (g) → CO (g) at temperature T",
+  "hint": "Δn can be a fraction.",
+  "options": [
+   "ΔH = ΔU",
+   "ΔH = ΔU + ½ RT",
+   "ΔH = ΔU − ½ RT",
+   "ΔH = ΔU + RT"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) ΔH = ΔU + ½ RT** Δn of gas = 1 − ½ = +½; graphite is a solid."
+ },
+ {
+  "id": "chem11-05-q06",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Molar entropy",
+  "stem": "One mole of which substance has the greatest entropy at 298 K?",
+  "hint": "State first.",
+  "options": [
+   "NaCl (s)",
+   "H₂O (l)",
+   "CO₂ (g)",
+   "Hg (l)"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) CO₂ (g)** A gas has far more ways to arrange itself than a liquid or a solid."
+ },
+ {
+  "id": "chem11-05-q07",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Turning temperature",
+  "stem": "A reaction has ΔH = −110 kJ mol⁻¹ and ΔS = −200 J K⁻¹ mol⁻¹. It is spontaneous",
+  "hint": "T = ΔH/ΔS, then test one side.",
+  "options": [
+   "at every temperature",
+   "at no temperature",
+   "above 550 K",
+   "below 550 K"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) below 550 K** 110 000 ÷ 200 = 550 K. Both signs are minus, so it goes when cold."
+ },
+ {
+  "id": "chem11-05-q08",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "ΔG° and K",
+  "stem": "At 298 K, ΔG° = −11.4 kJ mol⁻¹. K is about (2.303 RT = 5.7 kJ mol⁻¹)",
+  "hint": "Divide.",
+  "options": [
+   "2",
+   "100",
+   "0.01",
+   "11"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 100** log K = 11.4 ÷ 5.7 = 2, so K = 10²."
+ },
+ {
+  "id": "chem11-05-q09",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Bomb calorimeter",
+  "stem": "**Assertion (A):** The heat measured in a bomb calorimeter is ΔU of the reaction.<br>**Reason (R):** The volume of the bomb is fixed, so no pressure–volume work is done.",
+  "hint": "What is w?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** w = 0, so q<sub>V</sub> = ΔU. R is the reason."
+ },
+ {
+  "id": "chem11-05-q10",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Diamond",
+  "stem": "**Assertion (A):** Diamond does not turn into graphite in a ring, although ΔG for the change is negative.<br>**Reason (R):** The value of ΔG tells how fast a change goes.",
+  "hint": "Thermodynamics or kinetics?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true. R is false: ΔG says whether a change can go, not how fast."
+ },
+ {
+  "id": "chem11-05-q11",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Freezing",
+  "stem": "**Assertion (A):** Water cannot freeze by itself at −10 °C, because the entropy of the water falls.<br>**Reason (R):** In a spontaneous change the total entropy of system and surroundings increases.",
+  "hint": "Count the surroundings.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Water does freeze at −10 °C: the surroundings gain more (+22.8) than the water loses (−22.0 J K⁻¹ mol⁻¹)."
+ },
+ {
+  "id": "chem11-05-q12",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Work and heat",
+  "stem": "1.5 mol of an ideal gas expands at constant temperature from 2 L to 12 L against a constant pressure of 1.5 bar. Find w, ΔU and q. (1 L bar = 100 J)",
+  "hint": "Constant temperature: what is ΔU?",
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** ΔV = 12 − 2 = 10 L, p<sub>ex</sub> = 1.5 bar<br>**To find:** w, ΔU, q\n\n**Formula:** <u>w = − p<sub>ex</sub> ΔV</u>\n\n**Solution:** w = −1.5 × 10 = −15 L bar = <mark>−1500 J</mark>\n\nIdeal gas at constant temperature: <u>ΔU = 0</u>, so q = −w = <mark>+1500 J</mark>.\n\n:::tip Your answer must contain\n- minus sign for expansion\n- ΔU = 0 with the reason\n- joules\n:::\n\n**Marks are lost for:** using the number of moles, which is not needed here; leaving the answer in L bar.",
+  "scheme": [
+   {
+    "step": "w = −1500 J",
+    "marks": 1
+   },
+   {
+    "step": "ΔU = 0 and q = +1500 J",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q13",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Sign of the entropy change",
+  "stem": "Does the entropy of the system rise or fall? Give the reason. (a) Dry ice turns into gas. (b) Ag⁺ (aq) + Cl⁻ (aq) → AgCl (s). (c) 2 O₃ (g) → 3 O₂ (g). (d) Oxygen gas is cooled from 300 K to 200 K.",
+  "hint": "States first, then moles of gas.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n(a) <u>Rises</u>: a solid becomes a gas.\n\n(b) <u>Falls</u>: free ions become an ordered solid.\n\n(c) <u>Rises</u>: <mark>2 mol of gas give 3 mol of gas</mark>.\n\n(d) <u>Falls</u>: the particles move less violently.\n\n:::tip Your answer must contain\n- rise or fall for each\n- one reason for each\n:::\n\n**Marks are lost for:** the direction without a reason.",
+  "scheme": [
+   {
+    "step": "(a) and (b) with reasons",
+    "marks": 1
+   },
+   {
+    "step": "(c) and (d) with reasons",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q14",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Entropy of the surroundings",
+  "stem": "0.50 mol of methane burns at 298 K and 1 bar (ΔH = −890 kJ mol⁻¹). Find the entropy change of the surroundings.",
+  "hint": "What the system gives, the surroundings get.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nHeat given out = 0.50 × 890 = <u>445 kJ</u>, taken in by the surroundings.\n\n**Formula:** ΔS<sub>surr</sub> = −ΔH / T\n\n**Solution:** ΔS<sub>surr</sub> = 445 000 J ÷ 298 K = <mark>+1.49 × 10³ J K⁻¹</mark>\n\n:::tip Your answer must contain\n- half a mole used\n- plus sign\n- kelvin\n:::\n\n**Marks are lost for:** a minus sign: the surroundings gain heat.",
+  "scheme": [
+   {
+    "step": "445 kJ to the surroundings",
+    "marks": 1
+   },
+   {
+    "step": "+1.49 × 10³ J K⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q15",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "A hot tawa",
+  "stem": "An iron tawa of 800 g is heated from 25 °C to 225 °C. How much heat does it take up? (C<sub>m</sub> of iron 25.1 J K⁻¹ mol⁻¹, Fe = 55.8 g mol⁻¹)",
+  "hint": "Moles first.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** m = 800 g, ΔT = 200 K<br>**To find:** q\n\n**Formula:** q = n C<sub>m</sub> ΔT\n\n**Solution:** n = 800 ÷ 55.8 = 14.3 mol\n\nq = 14.3 × 25.1 × 200 = <mark>7.2 × 10⁴ J = 72 kJ</mark>\n\n:::tip Your answer must contain\n- moles of iron\n- ΔT = 200 K\n- unit\n:::\n\n**Marks are lost for:** multiplying the molar heat capacity by grams.",
+  "scheme": [
+   {
+    "step": "n = 14.3 mol",
+    "marks": 1
+   },
+   {
+    "step": "q = 72 kJ",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q16",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Mixing two gases",
+  "stem": "Two ideal gases at the same temperature and pressure mix in an isolated vessel. What are q, w and ΔU? What is the sign of ΔS? Why does the change never reverse by itself?",
+  "hint": "An isolated system exchanges nothing.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nIsolated: <u>q = 0, w = 0, so ΔU = 0</u>.\n\n<mark>ΔS is positive</mark>: each gas spreads over the whole vessel, so the particles have many more arrangements. To unmix, the entropy of an isolated system would have to fall. The second law forbids it.\n\n:::tip Your answer must contain\n- ΔU = 0\n- ΔS > 0\n- the second law\n:::\n\n**Marks are lost for:** saying that energy drives the mixing.",
+  "scheme": [
+   {
+    "step": "q, w and ΔU all zero",
+    "marks": 1
+   },
+   {
+    "step": "ΔS > 0 with the reason it does not reverse",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q17",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Propane from its flame",
+  "stem": "Calculate the standard enthalpy of formation of propane, C₃H₈. Given Δ<sub>c</sub>H° (C₃H₈) = −2220 kJ mol⁻¹, Δ<sub>f</sub>H° (CO₂) = −393.5 and Δ<sub>f</sub>H° (H₂O, l) = −285.8 kJ mol⁻¹.",
+  "hint": "Write the wanted equation first.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Wanted:** 3 C (graphite) + 4 H₂ (g) → C₃H₈ (g)\n\n**Given:**<br>(1) C + O₂ → CO₂, −393.5<br>(2) H₂ + ½ O₂ → H₂O (l), −285.8<br>(3) C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O (l), −2220\n\n**Solution:** <u>3 × (1) + 4 × (2) − (3)</u>\n\nΔ<sub>f</sub>H° = 3(−393.5) + 4(−285.8) + 2220\n\n= −1180.5 − 1143.2 + 2220\n\n= <mark>−103.7 kJ mol⁻¹</mark>\n\n:::tip Your answer must contain\n- wanted equation with 1 mol of propane\n- sign of (3) changed\n- unit\n:::\n\n**Marks are lost for:** forgetting to multiply by 3 and 4, or keeping −2220.",
+  "scheme": [
+   {
+    "step": "Wanted equation",
+    "marks": 1
+   },
+   {
+    "step": "Correct combination",
+    "marks": 1
+   },
+   {
+    "step": "−103.7 kJ mol⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q18",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "When does silver oxide give way?",
+  "stem": "2 Ag₂O (s) → 4 Ag (s) + O₂ (g) has ΔH° = +62.2 kJ and ΔS° = +133 J K⁻¹. (a) Find ΔG° at 298 K. (b) Above which temperature is it spontaneous? (c) Why is ΔS° positive?",
+  "hint": "ΔS in kilojoules.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** ΔG° = ΔH° − TΔS°\n\n= 62.2 − 298 × 0.133 = 62.2 − 39.6 = <mark>+22.6 kJ</mark>: not spontaneous.\n\n**(b)** At the turning point ΔG° = 0:\n\nT = 62 200 ÷ 133 = <mark>468 K</mark>. Above it the reaction goes.\n\n**(c)** A solid gives a <u>gas</u>, O₂.\n\n:::tip Your answer must contain\n- 0.133 kJ K⁻¹\n- ΔG° with sign and meaning\n- 468 K, “above”\n:::\n\n**Marks are lost for:** 62.2 − 298 × 133: joules mixed with kilojoules.",
+  "scheme": [
+   {
+    "step": "ΔG° = +22.6 kJ, not spontaneous",
+    "marks": 1
+   },
+   {
+    "step": "468 K, above",
+    "marks": 1
+   },
+   {
+    "step": "Gas is formed",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q19",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ethene takes up hydrogen",
+  "stem": "Use mean bond enthalpies to estimate ΔH for C₂H₄ (g) + H₂ (g) → C₂H₆ (g). (kJ mol⁻¹: C=C 611, C–C 347, C–H 414, H–H 436.) The measured value is −137. Why are the two not equal?",
+  "hint": "Only count the bonds that change.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Formula:** Δ<sub>r</sub>H = Σ broken − Σ made\n\n**Broken:** C=C and H–H: 611 + 436 = <u>1047</u>\n\n**Made:** C–C and 2 C–H: 347 + 828 = <u>1175</u>\n\nΔ<sub>r</sub>H = 1047 − 1175 = <mark>−128 kJ mol⁻¹</mark>\n\nBond enthalpies are <u>mean values</u> from many molecules; those in ethene and ethane differ a little.\n\n:::tip Your answer must contain\n- the double bond broken as a whole, a single bond made\n- two new C–H bonds\n- “mean values”\n:::\n\n**Marks are lost for:** taking products − reactants, which turns the sign round.",
+  "scheme": [
+   {
+    "step": "Broken 1047",
+    "marks": 1
+   },
+   {
+    "step": "Made 1175 and −128",
+    "marks": 1
+   },
+   {
+    "step": "Mean values",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q20",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "One step or endless steps",
+  "stem": "2 mol of an ideal gas expand at 300 K from 10 L to 40 L, (a) in one step against the final pressure, (b) reversibly. Find the work done by the gas in each case and compare. (R = 8.314 J K⁻¹ mol⁻¹ = 0.08314 L bar K⁻¹ mol⁻¹, log 4 = 0.602)",
+  "hint": "The final pressure comes from pV = nRT.",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(a)** p = nRT/V = 2 × 0.08314 × 300 ÷ 40 = 1.247 bar\n\nWork by the gas = 1.247 × 30 = 37.4 L bar = <mark>3.74 kJ</mark>\n\n**(b)** Work by the gas = 2.303 nRT log (V<sub>f</sub>/V<sub>i</sub>)\n\n= 2.303 × 2 × 8.314 × 300 × 0.602 = 6917 J = <mark>6.92 kJ</mark>\n\nThe <u>reversible</u> work is greater: the outside pressure is at every moment as high as the gas can still push back. (On the gas: w = −3.74 and −6.92 kJ.)\n\n:::tip Your answer must contain\n- final pressure\n- both values in kJ\n- reversible = maximum work\n:::\n\n**Marks are lost for:** using the initial pressure in (a).",
+  "scheme": [
+   {
+    "step": "3.74 kJ",
+    "marks": 1
+   },
+   {
+    "step": "6.92 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Comparison with reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q21",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "From cool water to cold ice",
+  "stem": "2.0 mol of water at 20 °C is turned into ice at −5 °C at 1 bar. Find ΔH. (C<sub>p</sub>: water 75.3, ice 36.8 J K⁻¹ mol⁻¹; Δ<sub>fus</sub>H = 6.03 kJ mol⁻¹ at 0 °C)",
+  "hint": "Three steps; heat leaves in each.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Step 1**, water 20 → 0 °C: 2.0 × 75.3 × (−20) = −3012 J\n\n**Step 2**, freezing at 0 °C: 2.0 × (−6030) = −12 060 J\n\n**Step 3**, ice 0 → −5 °C: 2.0 × 36.8 × (−5) = −368 J\n\nBy <u>Hess’s law</u> the steps add up:\n\nΔH = −15 440 J = <mark>−15.4 kJ</mark>\n\n:::tip Your answer must contain\n- three steps\n- minus sign for freezing\n- sum in kJ\n:::\n\n**Marks are lost for:** using +6.03 for freezing.",
+  "scheme": [
+   {
+    "step": "Cooling the water",
+    "marks": 1
+   },
+   {
+    "step": "Freezing",
+    "marks": 1
+   },
+   {
+    "step": "Cooling the ice and total",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q22",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "The N–H bond",
+  "stem": "Find the mean bond enthalpy of N–H in ammonia. Given: Δ<sub>f</sub>H° (NH₃) = −46.1 kJ mol⁻¹; bond enthalpies N≡N 946, H–H 436 kJ mol⁻¹.",
+  "hint": "Take ammonia to its elements, then to atoms.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Wanted:** NH₃ (g) → N (g) + 3 H (g)\n\n1. NH₃ → ½ N₂ + 3/2 H₂: <u>+46.1</u>\n2. ½ N₂ → N: ½ × 946 = 473\n3. 3/2 H₂ → 3 H: 3/2 × 436 = 654\n\nΔ<sub>a</sub>H° = 46.1 + 473 + 654 = <mark>1173 kJ mol⁻¹</mark>\n\nThree equal bonds: 1173 ÷ 3 = <mark>391 kJ mol⁻¹</mark>\n\n:::tip Your answer must contain\n- sign of formation turned round\n- ½ and 3/2\n- division by 3\n:::\n\n**Marks are lost for:** using whole N₂ and H₂ values.",
+  "scheme": [
+   {
+    "step": "Path through the elements",
+    "marks": 1
+   },
+   {
+    "step": "1173 kJ mol⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "391 kJ mol⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q23",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Brown when warm",
+  "stem": "For N₂O₄ (g, colourless) → 2 NO₂ (g, brown), ΔG° = +4.7 kJ mol⁻¹ at 298 K, ΔH° = +57.2 kJ mol⁻¹. (a) Find K at 298 K. (b) What does the value say? (c) Explain with ΔG = ΔH − TΔS why the mixture turns darker on warming.",
+  "hint": "What is the sign of ΔS?",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** log K = −ΔG° / (2.303 RT)\n\n= −4700 ÷ (2.303 × 8.314 × 298) = −4700 ÷ 5706 = −0.824\n\nK = <mark>0.15</mark>\n\n**(b)** K is <u>smaller than 1</u>: at equilibrium in the standard sense N₂O₄ is favoured, but some NO₂ is always there.\n\n**(c)** One mole of gas gives two, so <u>ΔS is positive</u>. As T rises, TΔS grows, <mark>ΔG° falls and K rises</mark>: more brown NO₂.\n\n:::tip Your answer must contain\n- log K = −0.82\n- K < 1 explained\n- ΔS > 0, so ΔG° falls with T\n:::\n\n**Marks are lost for:** a positive logarithm.",
+  "scheme": [
+   {
+    "step": "K = 0.15",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   },
+   {
+    "step": "Explanation for warming",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q24",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The cold pack",
+  "stem": "A cold pack for sprains holds 40 g of ammonium nitrate and, in a thin inner bag, 160 g of water, all at 25 °C. When the inner bag is broken the salt dissolves completely. For NH₄NO₃: M = 80 g mol⁻¹, Δ<sub>sol</sub>H = +25.7 kJ mol⁻¹. Take 4.18 J g⁻¹ K⁻¹ for the solution.",
+  "hint": "System: the solution in the bag.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Is the process exothermic or endothermic? Which way does heat flow when the pack lies on the skin?",
+    "model_answer": "<u>Endothermic</u> (ΔH is positive). <mark>Heat flows from the skin into the pack.</mark>",
+    "scheme": [
+     {
+      "step": "Endothermic, skin to pack",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "The salt dissolves by itself although ΔH is positive. Explain.",
+    "model_answer": "The ordered crystal breaks up into ions moving freely in water, so <u>ΔS is positive</u>. At 298 K <mark>TΔS is greater than ΔH, and ΔG is negative</mark>.",
+    "scheme": [
+     {
+      "step": "ΔS > 0, TΔS > ΔH, ΔG < 0",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Estimate the lowest temperature the pack reaches if no heat comes in from outside.",
+    "model_answer": "n = 40 ÷ 80 = 0.50 mol, so q = 0.50 × 25.7 = <u>12.85 kJ</u>.\n\nMass of solution = 200 g.\n\nΔT = 12 850 ÷ (200 × 4.18) = <u>15.4 K</u>\n\nLowest temperature: 25 − 15.4 = <mark>about 10 °C</mark>",
+    "scheme": [
+     {
+      "step": "q = 12.85 kJ",
+      "marks": 1
+     },
+     {
+      "step": "ΔT = 15.4 K, about 10 °C",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1–2 lines for (A), 3 for (B), 5 for (C) · 7 minutes*\n\n**(A)** <u>Endothermic</u> (ΔH is positive). <mark>Heat flows from the skin into the pack.</mark>\n\n**(B)** The ordered crystal breaks up into ions moving freely in water, so <u>ΔS is positive</u>. At 298 K <mark>TΔS is greater than ΔH, and ΔG is negative</mark>.\n\n**(C)** n = 40 ÷ 80 = 0.50 mol, so q = 0.50 × 25.7 = <u>12.85 kJ</u>.\n\nMass of solution = 200 g.\n\nΔT = 12 850 ÷ (200 × 4.18) = <u>15.4 K</u>\n\nLowest temperature: 25 − 15.4 = <mark>about 10 °C</mark>\n\n:::tip Your answer must contain\n- direction of the heat\n- TΔS against ΔH\n- 200 g, not 160 g\n:::\n\n**Marks are lost for:** saying that “cold flows into the skin”, or leaving out the mass of the salt."
+ },
+ {
+  "id": "chem11-05-q25",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "How much energy is in a peanut?",
+  "stem": "Two groups measure the energy of peanuts.\n\n| | Group 1 | Group 2 |\n|---|---|---|\n| Vessel | bomb calorimeter, 10.0 kJ K⁻¹ | open tin with 100 g water |\n| Peanut burnt | 0.80 g | 0.80 g |\n| Rise | 2.1 K | 28 K |\n\nSpecific heat of water: 4.18 J g⁻¹ K⁻¹.",
+  "hint": "Heat = heat capacity × rise.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Which quantity, ΔU or ΔH, does Group 1 measure? Why?",
+    "model_answer": "<mark>ΔU</mark>: the volume of the bomb is <u>constant</u>, so no work is done.",
+    "scheme": [
+     {
+      "step": "ΔU, constant volume",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Find the energy per gram from Group 1.",
+    "model_answer": "q = 10.0 × 2.1 = 21 kJ\n\n21 ÷ 0.80 = <mark>26 kJ g⁻¹</mark>",
+    "scheme": [
+     {
+      "step": "26 kJ g⁻¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Find the value of Group 2, and give two reasons why it is so much lower.",
+    "model_answer": "q = 100 × 4.18 × 28 = 11 704 J = 11.7 kJ\n\n11.7 ÷ 0.80 = <mark>14.6 kJ g⁻¹</mark>\n\n1. Much heat goes into <u>the air and the tin</u>.\n2. In air the peanut does not <u>burn completely</u>: soot stays.",
+    "scheme": [
+     {
+      "step": "14.6 kJ g⁻¹",
+      "marks": 1
+     },
+     {
+      "step": "Two reasons",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 2 for (B), 5 for (C) · 7 minutes*\n\n**(A)** <mark>ΔU</mark>: the volume of the bomb is <u>constant</u>, so no work is done.\n\n**(B)** q = 10.0 × 2.1 = 21 kJ\n\n21 ÷ 0.80 = <mark>26 kJ g⁻¹</mark>\n\n**(C)** q = 100 × 4.18 × 28 = 11 704 J = 11.7 kJ\n\n11.7 ÷ 0.80 = <mark>14.6 kJ g⁻¹</mark>\n\n1. Much heat goes into <u>the air and the tin</u>.\n2. In air the peanut does not <u>burn completely</u>: soot stays.\n\n:::tip Your answer must contain\n- ΔU\n- division by 0.80 g\n- two losses\n:::\n\n**Marks are lost for:** taking the 28 K rise as a sign of more energy."
+ },
+ {
+  "id": "chem11-05-q26",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two roads for ethanol",
+  "stem": "(a) State Hess’s law and show it with a diagram for carbon burning to CO₂. (b) Find Δ<sub>f</sub>H° of ethanol from Δ<sub>c</sub>H° = −1367 kJ mol⁻¹, Δ<sub>f</sub>H° (CO₂) = −393.5 and Δ<sub>f</sub>H° (H₂O, l) = −285.8 kJ mol⁻¹. (c) Yeast turns glucose (Δ<sub>c</sub>H° = −2802 kJ mol⁻¹) into ethanol: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. Find ΔH°.",
+  "hint": "For (c) burn both sides.",
+  "model_answer": "*How much to write: a page with one diagram · 10 minutes*\n\n**(a)** <u>The enthalpy change of a reaction is the same whether it takes place in one step or in several steps</u>, at the same temperature.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 162\" role=\"img\" aria-label=\"Carbon to carbon dioxide directly or by way of carbon monoxide\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M16,20L150,20\" stroke-width=\"2\"/><text x=\"83\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C + O₂</text><path d=\"M150,53.15L300,53.15\" stroke-width=\"2\"/><text x=\"240\" y=\"47.15\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">CO + ½ O₂</text><path d=\"M16,138.05L300,138.05\" stroke-width=\"2\"/><text x=\"158\" y=\"154.05\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">CO₂</text><g stroke=\"#E0B400\"><path d=\"M50,21L50,135.05\" stroke-width=\"2.6\"/><path d=\"M53.84,129.03L50,136.05L46.16,129.03\" stroke-width=\"2.6\"/></g><text x=\"58\" y=\"83.03\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−393.5</text><g stroke=\"currentColor\"><path d=\"M140,21L165.35,50.39\" stroke-width=\"2.2\"/><path d=\"M164.74,45.28L166,51.15L160.38,49.04\" stroke-width=\"2.2\"/></g><text x=\"158\" y=\"32\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−110.5: ?</text><g stroke=\"#E0B400\"><path d=\"M220,54.15L220,135.05\" stroke-width=\"2.6\"/><path d=\"M223.84,129.03L220,136.05L216.16,129.03\" stroke-width=\"2.6\"/></g><text x=\"228\" y=\"99.6\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−283.0</text>\n</svg>\n<figcaption>−110.5 + (−283.0) = −393.5 kJ mol⁻¹</figcaption>\n</figure>\n\n**(b) Wanted:** 2 C + 3 H₂ + ½ O₂ → C₂H₅OH (l)\n\nFrom C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O (l), turned round:\n\nΔ<sub>f</sub>H° = 2(−393.5) + 3(−285.8) + 1367\n\n= −787.0 − 857.4 + 1367 = <mark>−277.4 kJ mol⁻¹</mark>\n\n**(c)** Road 1: burn glucose, −2802. Road 2: ferment it, then burn 2 mol of ethanol, ΔH° + 2(−1367).\n\nΔH° = −2802 + 2734 = <mark>−68 kJ mol⁻¹</mark>\n\nYeast gets only this little; most of the energy stays in the ethanol.\n\n:::tip Your answer must contain\n- the law in words\n- diagram with two routes\n- −277.4 and −68 kJ mol⁻¹\n:::\n\n**Marks are lost for:** forgetting that two moles of ethanol are formed.",
+  "scheme": [
+   {
+    "step": "Statement of the law",
+    "marks": 1
+   },
+   {
+    "step": "Diagram",
+    "marks": 1
+   },
+   {
+    "step": "Combination for ethanol",
+    "marks": 1
+   },
+   {
+    "step": "−277.4 kJ mol⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "−68 kJ mol⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q27",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The Gibbs test",
+  "stem": "(a) From the second law derive the condition ΔG < 0 for a spontaneous change at constant T and p. (b) Make a table for the four combinations of signs of ΔH and ΔS. (c) For CaCO₃ → CaO + CO₂, ΔH° = +178.3 kJ mol⁻¹ and ΔS° = +160.6 J K⁻¹ mol⁻¹. Find the temperature above which it is spontaneous.",
+  "hint": "Begin with the total entropy.",
+  "model_answer": "*How much to write: a page · 10 minutes*\n\n**(a)** For a spontaneous change\n\n<u>ΔS<sub>total</sub> = ΔS<sub>sys</sub> + ΔS<sub>surr</sub> > 0</u>\n\nThe surroundings take up the heat the system gives:\n\nΔS<sub>surr</sub> = −ΔH<sub>sys</sub> / T\n\nMultiply by T:\n\nTΔS<sub>sys</sub> − ΔH<sub>sys</sub> > 0\n\nor ΔH − TΔS < 0. With G = H − TS at constant T, ΔG = ΔH − TΔS, so <mark>ΔG < 0</mark>.\n\n**(b)**\n\n| ΔH | ΔS | Spontaneous |\n|---|---|---|\n| − | + | always |\n| + | + | when hot |\n| − | − | when cold |\n| + | − | never |\n\n**(c)** At the turning point ΔG = 0:\n\nT = ΔH / ΔS = 178 300 J mol⁻¹ ÷ 160.6 J K⁻¹ mol⁻¹\n\n= <mark>1110 K</mark> (about 840 °C). Above it the decomposition is spontaneous.\n\n:::tip Your answer must contain\n- ΔS of the surroundings = −ΔH/T\n- all four cases\n- 1110 K, “above”\n:::\n\n**Marks are lost for:** starting from ΔG = ΔH − TΔS instead of deriving it.",
+  "scheme": [
+   {
+    "step": "Total entropy with surroundings",
+    "marks": 1
+   },
+   {
+    "step": "Steps to ΔG < 0",
+    "marks": 1
+   },
+   {
+    "step": "Table of four cases",
+    "marks": 2
+   },
+   {
+    "step": "1110 K",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q28",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Enthalpy and the gas count",
+  "stem": "(a) State the first law of thermodynamics and write it as an equation. (b) Define enthalpy and derive ΔH = ΔU + Δn<sub>g</sub>RT. (c) For N₂ (g) + 3 H₂ (g) → 2 NH₃ (g), ΔH = −92.2 kJ at 298 K. Find ΔU.",
+  "hint": "In (c) four moles of gas become two.",
+  "model_answer": "*How much to write: a page · 10 minutes*\n\n**(a)** <u>The energy of an isolated system is constant.</u> ΔU = q + w.\n\n**(b)** Enthalpy is defined as H = U + pV. At constant pressure\n\nΔH = ΔU + pΔV\n\nFor ideal gases at constant p and T, with n<sub>A</sub> moles of gas before and n<sub>B</sub> after:\n\npV<sub>A</sub> = n<sub>A</sub>RT and pV<sub>B</sub> = n<sub>B</sub>RT\n\nSubtract: pΔV = (n<sub>B</sub> − n<sub>A</sub>)RT = Δn<sub>g</sub>RT\n\n<mark>ΔH = ΔU + Δn<sub>g</sub>RT</mark>\n\n**(c)** Δn<sub>g</sub> = 2 − 4 = <u>−2</u>\n\nΔU = ΔH − Δn<sub>g</sub>RT\n\n= −92.2 + 2 × 8.314 × 298 ÷ 1000\n\n= −92.2 + 4.96 = <mark>−87.2 kJ</mark>\n\n:::tip Your answer must contain\n- definition of H\n- subtraction of the two gas equations\n- Δn = −2, RT in kJ\n:::\n\n**Marks are lost for:** −92.2 − 4.96: the sign of Δn is lost.",
+  "scheme": [
+   {
+    "step": "First law, words and equation",
+    "marks": 1
+   },
+   {
+    "step": "H = U + pV, constant pressure",
+    "marks": 1
+   },
+   {
+    "step": "pΔV = ΔnRT and result",
+    "marks": 1
+   },
+   {
+    "step": "Δn = −2",
+    "marks": 1
+   },
+   {
+    "step": "−87.2 kJ",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-05-q29",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "The crystal of KBr",
+  "stem": "(a) Draw the Born–Haber cycle of KBr. (b) Find its lattice enthalpy. Given (kJ mol⁻¹): formation −394; sublimation of K +89; ionisation of K +419; ½ Br₂ (l) → Br (g) +112; electron gain of Br −325. (c) The hydration enthalpy of the ions is −669 kJ mol⁻¹. Does water cool or warm when KBr dissolves?",
+  "hint": "The sum round the cycle is zero.",
+  "model_answer": "*How much to write: a page with the cycle · 11 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 244\" role=\"img\" aria-label=\"Born–Haber cycle of potassium bromide\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M12,150L130,150\" stroke-width=\"2\"/><text x=\"14\" y=\"164\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">K (s) + ½ Br₂ (l)</text><path d=\"M12,133.09L130,133.09\" stroke-width=\"2\"/><g stroke=\"currentColor\"><path d=\"M24,150L24,135.09\" stroke-width=\"2\"/><path d=\"M21.12,139.36L24,134.09L26.88,139.36\" stroke-width=\"2\"/></g><text x=\"32\" y=\"146.09\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">+89</text><path d=\"M12,111.81L130,111.81\" stroke-width=\"2\"/><g stroke=\"currentColor\"><path d=\"M104,133.09L104,113.81\" stroke-width=\"2\"/><path d=\"M101.12,118.08L104,112.81L106.88,118.08\" stroke-width=\"2\"/></g><text x=\"96\" y=\"126.81\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">+112</text><path d=\"M12,32.2L150,32.2\" stroke-width=\"2\"/><g stroke=\"currentColor\"><path d=\"M60,111.81L60,34.2\" stroke-width=\"2\"/><path d=\"M57.12,38.47L60,33.2L62.88,38.47\" stroke-width=\"2\"/></g><text x=\"67\" y=\"76.1\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">+419</text><text x=\"14\" y=\"26.2\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">K⁺ (g) + Br (g) + e⁻</text><path d=\"M150,93.95L328,93.95\" stroke-width=\"2\"/><g stroke=\"currentColor\"><path d=\"M140,32.2L167.58,92.04\" stroke-width=\"2\"/><path d=\"M168.41,86.96L168,92.95L163.18,89.37\" stroke-width=\"2\"/></g><text x=\"166\" y=\"60.7\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−325</text><text x=\"326\" y=\"87.95\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">K⁺ (g) + Br⁻ (g)</text><path d=\"M196,224.86L328,224.86\" stroke-width=\"2.6\"/><g stroke=\"currentColor\"><path d=\"M100,168L193.14,222.36\" stroke-width=\"1.6\"/><path d=\"M190.9,217.72L194,222.86L188,222.69\" stroke-width=\"1.6\"/></g><text x=\"136\" y=\"205.5\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">−394</text><text x=\"262\" y=\"239.86\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">KBr (s)</text><g stroke=\"#E0B400\"><path d=\"M262,93.95L262,221.86\" stroke-width=\"3\"/><path d=\"M266.31,214.96L262,222.86L257.69,214.96\" stroke-width=\"3\"/></g><text x=\"272\" y=\"150\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">−689</text>\n</svg>\n<figcaption>kJ mol⁻¹. The gold arrow is the unknown step.</figcaption>\n</figure>\n\n**(b)** By <u>Hess’s law</u> both roads from the elements to the crystal give the same value:\n\n−394 = 89 + 112 + 419 − 325 − Δ<sub>lattice</sub>H°\n\nΔ<sub>lattice</sub>H° = 394 + 89 + 112 + 419 − 325\n\n= <mark>+689 kJ mol⁻¹</mark>\n\n**(c)** Δ<sub>sol</sub>H° = 689 + (−669) = <mark>+20 kJ mol⁻¹</mark>. Endothermic: the water <u>cools</u>.\n\n:::tip Your answer must contain\n- five labelled steps\n- sign of the electron gain\n- +689 and +20 kJ mol⁻¹\n:::\n\n**Marks are lost for:** dividing the +112 by two again: it is already for one mole of Br atoms.",
+  "scheme": [
+   {
+    "step": "Cycle with states and arrows",
+    "marks": 2
+   },
+   {
+    "step": "Hess’s law equation",
+    "marks": 1
+   },
+   {
+    "step": "+689 kJ mol⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "+20 kJ mol⁻¹, cools",
+    "marks": 1
+   }
+  ]
+ }
+]

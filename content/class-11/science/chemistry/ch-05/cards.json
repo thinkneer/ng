@@ -1,0 +1,174 @@
+[
+ {
+  "id": "walls-card",
+  "kind": "compare",
+  "title": "What may cross the wall?",
+  "svg": "ref: notes#walls",
+  "back": "Open: matter and energy. Closed: energy only. Isolated: nothing.",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ]
+ },
+ {
+  "id": "hill-card",
+  "kind": "figure",
+  "title": "Path or place?",
+  "svg": "ref: notes#hill",
+  "back": "Height is a state function (U, H, S, G). The walk is not (q, w).",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ]
+ },
+ {
+  "id": "signs-card",
+  "kind": "figure",
+  "title": "Plus or minus?",
+  "svg": "ref: notes#signs",
+  "back": "Stand inside the system: in is plus, out is minus.",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ]
+ },
+ {
+  "id": "firstlaw-card",
+  "kind": "formula",
+  "title": "First law",
+  "tex": "\\Delta U=q+w",
+  "legend": [
+   "q = heat in",
+   "w = work on it"
+  ],
+  "back": "Isolated system: q = 0 and w = 0, so ΔU = 0.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "steps-card",
+  "kind": "figure",
+  "title": "Which way gives most work?",
+  "svg": "ref: notes#steps",
+  "back": "The gold area is the work. Reversible: greatest, −2.303 nRT log (Vf/Vi).",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "gas-card",
+  "kind": "formula",
+  "title": "ΔH from ΔU",
+  "tex": "\\Delta H=\\Delta U+\\Delta n_g RT",
+  "legend": [
+   "Δn = gas out − gas in"
+  ],
+  "back": "Count gases only. Liquid water does not count. RT in kJ.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "bomb-card",
+  "kind": "figure",
+  "title": "What does the bomb measure?",
+  "svg": "ref: notes#bomb",
+  "back": "ΔU: the volume is fixed, so no work. An open cup gives ΔH.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "stairs-card",
+  "kind": "process",
+  "title": "Why does steam burn more?",
+  "svg": "ref: notes#stairs",
+  "back": "Condensing one mole gives back 40.8 kJ, before it even cools.",
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "hess-card",
+  "kind": "figure",
+  "title": "Find the arrow nobody can measure",
+  "svg": "ref: notes#hess",
+  "back": "−393.5 − (−283.0) = −110.5 kJ mol⁻¹. Start and finish decide.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "bonds-card",
+  "kind": "process",
+  "title": "Paid and got back",
+  "svg": "ref: notes#bonds",
+  "back": "ΔH = bonds broken − bonds made. Here 657 − 761 = −104.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "born-card",
+  "kind": "process",
+  "title": "Round the salt crystal",
+  "svg": "ref: notes#born",
+  "back": "411.2 + 108.4 + 121 + 496 − 348.6 = 788 kJ mol⁻¹.",
+  "stars": 2,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "ways-card",
+  "kind": "figure",
+  "title": "Why does a gas spread?",
+  "svg": "ref: notes#ways",
+  "back": "There are more ways of being spread. More ways = more entropy.",
+  "stars": 3,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "four-card",
+  "kind": "compare",
+  "title": "Hot, cold, always, never",
+  "svg": "ref: notes#four",
+  "back": "Same signs: temperature decides, T = ΔH/ΔS. Different signs: always or never.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "valley-card",
+  "kind": "figure",
+  "title": "Where does it stop?",
+  "svg": "ref: notes#valley",
+  "back": "At the lowest G: ΔG = 0. ΔG° = −2.303 RT log K.",
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "diamond-card",
+  "kind": "figure",
+  "title": "Spontaneous, but when?",
+  "svg": "ref: notes#diamond",
+  "back": "ΔG tells whether, never how fast.",
+  "stars": 2,
+  "tags": [
+   "a-r"
+  ]
+ }
+]

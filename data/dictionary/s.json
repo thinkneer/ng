@@ -1062,6 +1062,28 @@
    ]
   },
   {
+   "id": "second-law-of-thermodynamics",
+   "word": "second law of thermodynamics",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-und law uv thur-moh-dy-NAM-iks",
+   "short": "total entropy increases in every spontaneous change",
+   "senses": [
+    {
+     "meaning": "In any spontaneous process the entropy of system and surroundings together increases.",
+     "example": "The second law of thermodynamics explains why heat flows from hot to cold.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "entropy",
+    "first-law-of-thermodynamics"
+   ]
+  },
+  {
    "id": "second-messenger",
    "word": "second messenger",
    "kind": "term",
@@ -4467,6 +4489,7 @@
      "example": "Rusting is spontaneous; charging a battery is not.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -4932,6 +4955,27 @@
    ]
   },
   {
+   "id": "standard-state",
+   "word": "standard state",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAN-durd stayt",
+   "short": "the pure substance at 1 bar and a stated temperature",
+   "senses": [
+    {
+     "meaning": "The pure form of a substance at a pressure of 1 bar and at the temperature stated, usually 298 K.",
+     "example": "The standard state of ethanol at 298 K is the pure liquid.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "enthalpy-of-formation"
+   ]
+  },
+  {
    "id": "standing-crop",
    "word": "standing crop",
    "kind": "term",
@@ -5049,6 +5093,28 @@
    ],
    "related": [
     "oxidising-agent"
+   ]
+  },
+  {
+   "id": "state-function",
+   "word": "state function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STAYT FUNK-shun",
+   "short": "a property that depends on the state only, not on the path",
+   "senses": [
+    {
+     "meaning": "A quantity whose value is fixed by the present state of the system, however that state was reached; p, V, T, U, H, S and G are examples.",
+     "example": "Height on a hill behaves like a state function; the length of the walk does not.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "internal-energy",
+    "hess-law"
    ]
   },
   {
@@ -6717,6 +6783,27 @@
    ]
   },
   {
+   "id": "surroundings",
+   "word": "surroundings",
+   "kind": "term",
+   "pos": "noun",
+   "say": "suh-ROWN-dingz",
+   "short": "everything outside the system that can exchange energy with it",
+   "senses": [
+    {
+     "meaning": "In thermodynamics, all of the universe except the system; in practice, the part near enough to exchange matter or energy with it.",
+     "example": "An exothermic reaction warms the surroundings.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "system"
+   ]
+  },
+  {
    "id": "sustenance",
    "word": "sustenance",
    "kind": "word",
@@ -7327,6 +7414,28 @@
     "morphology",
     "semantics",
     "grammar"
+   ]
+  },
+  {
+   "id": "system",
+   "word": "system",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIS-tum",
+   "short": "the part of the world we choose to study, inside a real or imagined wall",
+   "senses": [
+    {
+     "meaning": "In thermodynamics, the part of the universe under observation; it may be open, closed or isolated.",
+     "example": "The mixture in the beaker is the system.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Greek systema, a whole made of parts.",
+   "related": [
+    "surroundings"
    ]
   },
   {
