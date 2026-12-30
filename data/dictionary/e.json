@@ -2173,6 +2173,7 @@
      "example": "Dissolving potassium nitrate is endothermic: the beaker feels cold.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2341,6 +2342,7 @@
      "example": "The enthalpy change of a reaction that gives out heat is negative.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2364,6 +2366,7 @@
      "example": "Zinc has the lowest enthalpy of atomisation in the 3d row.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2371,6 +2374,50 @@
    "origin": "Enthalpy, Greek en 'in' + thalpein 'to heat': heat inside. Coined by Heike Kamerlingh Onnes around 1909.",
    "related": [
     "metallic-bonding"
+   ]
+  },
+  {
+   "id": "enthalpy-of-combustion",
+   "word": "enthalpy of combustion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee uv kum-BUS-chun",
+   "short": "ΔH when one mole of a substance burns completely",
+   "senses": [
+    {
+     "meaning": "The enthalpy change when one mole of a substance is burnt completely in oxygen, all substances being in their standard states.",
+     "example": "The enthalpy of combustion of glucose is −2802 kJ mol⁻¹.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "combustion",
+    "bomb-calorimeter"
+   ]
+  },
+  {
+   "id": "enthalpy-of-formation",
+   "word": "enthalpy of formation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-thal-pee uv for-MAY-shun",
+   "short": "ΔH when one mole of a compound forms from its elements",
+   "senses": [
+    {
+     "meaning": "The enthalpy change when one mole of a compound is formed from its elements in their most stable forms; it is zero for such an element itself.",
+     "example": "The enthalpy of formation of liquid water is −285.8 kJ mol⁻¹.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "standard-state",
+    "hess-law"
    ]
   },
   {
@@ -2392,6 +2439,29 @@
    "related": [
     "enthalpy",
     "exothermic"
+   ]
+  },
+  {
+   "id": "entropy",
+   "word": "entropy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EN-truh-pee",
+   "short": "a measure of disorder, or of how widely energy and particles spread",
+   "senses": [
+    {
+     "meaning": "A state function S that measures the randomness of a system; its change is the heat exchanged reversibly divided by the temperature.",
+     "example": "The entropy of a gas is much greater than that of its solid.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Made by Rudolf Clausius in 1865 from Greek trope, a turning.",
+   "related": [
+    "second-law-of-thermodynamics",
+    "gibbs-energy"
    ]
   },
   {
@@ -2727,6 +2797,27 @@
    "related": [
     "mitosis",
     "reductional-division"
+   ]
+  },
+  {
+   "id": "equilibrium-constant",
+   "word": "equilibrium constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ee-kwi-LIB-ree-um KON-stunt",
+   "short": "a number K that tells how far a reaction goes",
+   "senses": [
+    {
+     "meaning": "A number, fixed at a given temperature, that compares products with reactants at equilibrium; large K means that products win.",
+     "example": "A negative ΔG° means an equilibrium constant greater than one.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "gibbs-energy"
    ]
   },
   {
@@ -3656,6 +3747,7 @@
      "example": "Burning gas is exothermic.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -3822,6 +3914,27 @@
     "exponential-growth",
     "logarithm",
     "inverse-function"
+   ]
+  },
+  {
+   "id": "extensive-property",
+   "word": "extensive property",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ik-STEN-siv PROP-er-tee",
+   "short": "a property that depends on how much there is",
+   "senses": [
+    {
+     "meaning": "A property whose value grows with the amount of matter in the system, such as mass, volume, internal energy or enthalpy.",
+     "example": "Halve the sample and every extensive property is halved.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "intensive-property"
    ]
   },
   {

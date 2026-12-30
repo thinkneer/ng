@@ -541,6 +541,27 @@
    ]
   },
   {
+   "id": "heat-capacity",
+   "word": "heat capacity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET kuh-PAS-i-tee",
+   "short": "the heat needed to warm a body by one kelvin",
+   "senses": [
+    {
+     "meaning": "The heat that raises the temperature of a body by one kelvin; for one gram it is the specific heat, for one mole the molar heat capacity.",
+     "example": "Water has a large heat capacity, so it warms slowly.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "calorimeter"
+   ]
+  },
+  {
    "id": "heathen",
    "word": "heathen",
    "kind": "word",
@@ -813,6 +834,29 @@
     "hermetically sealed"
    ],
    "origin": "From Hermes Trismegistus, a legendary teacher of alchemy, said to have invented an airtight seal for glass vessels."
+  },
+  {
+   "id": "hess-law",
+   "word": "Hess’s law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HES-iz law",
+   "short": "ΔH is the same in one step or in many",
+   "senses": [
+    {
+     "meaning": "The enthalpy change of a reaction is the same whether it takes place in one step or in a series of steps.",
+     "example": "With Hess’s law we find the enthalpy of formation of carbon monoxide without measuring it.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Germain Henri Hess, who published it in 1840.",
+   "related": [
+    "state-function",
+    "born-haber-cycle"
+   ]
   },
   {
    "id": "heterochromatin",
@@ -3183,6 +3227,7 @@
      "example": "The hydration enthalpy of Cu²⁺ is far more negative than that of Cu⁺.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }

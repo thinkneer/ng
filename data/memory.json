@@ -3895,6 +3895,71 @@
    "prompt": "What causes lanthanoid contraction?"
   }
  ],
+ "chemistry/ch-05": [
+  {
+   "id": "wallet",
+   "title": "Sign of q and w",
+   "trick": "The system is **your wallet**",
+   "meaning": [
+    "Money in is plus, money out is minus, whoever hands it over."
+   ],
+   "prompt": "How do you decide the sign of heat and work?"
+  },
+  {
+   "id": "hess-trick",
+   "title": "Adding equations the safe way",
+   "trick": "**W**rite, **M**atch, **F**lip, **A**dd: **W**hy **M**ake **F**alse **A**nswers?",
+   "meaning": [
+    "**Write** what is wanted, **match** the coefficients, **flip** (and change the sign) what stands on the wrong side, **add** and cancel."
+   ],
+   "prompt": "Which four steps combine equations by Hess’s law?"
+  },
+  {
+   "id": "signs-same",
+   "title": "When does temperature decide?",
+   "trick": "**Same signs, ask the thermometer**",
+   "meaning": [
+    "Both plus: goes when hot. Both minus: goes when cold. Different signs: always or never."
+   ],
+   "prompt": "For which signs of ΔH and ΔS does temperature decide?"
+  },
+  {
+   "id": "naming-order",
+   "title": "Order of a complex name",
+   "trick": "**Lig**ands **A**lphabetically, then **M**etal, then **M**ood in brackets",
+   "meaning": [
+    "Ligands in alphabetical order, then the metal (-ate if anionic), then its oxidation state in Roman numerals."
+   ],
+   "prompt": "In what order are the parts of a complex name written?"
+  },
+  {
+   "id": "cis-sisters",
+   "title": "cis or trans?",
+   "trick": "**cis = sisters sit together; trans = strangers sit across**",
+   "meaning": [
+    "In the cis isomer the two like ligands are neighbours (90°); in trans they are opposite (180°)."
+   ],
+   "prompt": "In a cis isomer, are the like ligands neighbours or opposite?"
+  },
+  {
+   "id": "strong-pairs-inside",
+   "title": "Strong ligand, paired and inside",
+   "trick": "**Strong** ligands are strict parents: they make the electrons **pair up and stay inside**",
+   "meaning": [
+    "Strong-field ligand → d electrons pair → inner (n−1)d orbitals used: $d^2sp^3$, low spin. Weak ligand → no pairing → outer nd orbitals: $sp^3d^2$, high spin."
+   ],
+   "prompt": "Does a strong-field ligand give an inner- or outer-orbital complex?"
+  },
+  {
+   "id": "spectrochemical-series",
+   "title": "Spectrochemical series, weak to strong",
+   "trick": "**I B**ought **S**ome **C**ool **S**ummer **F**rocks; **O**nly **O**ne **W**as **N**ice, **E**ven **N**ow **E**veryone **C**omplains **C**ost",
+   "meaning": [
+    "$\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{SCN-}$ < $\\ce{Cl-}$ < $\\ce{S^2-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < oxalate < $\\ce{H2O}$ < $\\ce{NCS-}$ < edta < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO"
+   ],
+   "prompt": "Recite the spectrochemical series from the weakest ligand."
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6262,44 +6327,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-05": [
-  {
-   "id": "naming-order",
-   "title": "Order of a complex name",
-   "trick": "**Lig**ands **A**lphabetically, then **M**etal, then **M**ood in brackets",
-   "meaning": [
-    "Ligands in alphabetical order, then the metal (-ate if anionic), then its oxidation state in Roman numerals."
-   ],
-   "prompt": "In what order are the parts of a complex name written?"
-  },
-  {
-   "id": "cis-sisters",
-   "title": "cis or trans?",
-   "trick": "**cis = sisters sit together; trans = strangers sit across**",
-   "meaning": [
-    "In the cis isomer the two like ligands are neighbours (90°); in trans they are opposite (180°)."
-   ],
-   "prompt": "In a cis isomer, are the like ligands neighbours or opposite?"
-  },
-  {
-   "id": "strong-pairs-inside",
-   "title": "Strong ligand, paired and inside",
-   "trick": "**Strong** ligands are strict parents: they make the electrons **pair up and stay inside**",
-   "meaning": [
-    "Strong-field ligand → d electrons pair → inner (n−1)d orbitals used: $d^2sp^3$, low spin. Weak ligand → no pairing → outer nd orbitals: $sp^3d^2$, high spin."
-   ],
-   "prompt": "Does a strong-field ligand give an inner- or outer-orbital complex?"
-  },
-  {
-   "id": "spectrochemical-series",
-   "title": "Spectrochemical series, weak to strong",
-   "trick": "**I B**ought **S**ome **C**ool **S**ummer **F**rocks; **O**nly **O**ne **W**as **N**ice, **E**ven **N**ow **E**veryone **C**omplains **C**ost",
-   "meaning": [
-    "$\\ce{I-}$ < $\\ce{Br-}$ < $\\ce{SCN-}$ < $\\ce{Cl-}$ < $\\ce{S^2-}$ < $\\ce{F-}$ < $\\ce{OH-}$ < oxalate < $\\ce{H2O}$ < $\\ce{NCS-}$ < edta < $\\ce{NH3}$ < en < $\\ce{CN-}$ < CO"
-   ],
-   "prompt": "Recite the spectrochemical series from the weakest ligand."
   }
  ],
  "chemistry/ch-06": [
