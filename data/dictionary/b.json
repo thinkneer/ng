@@ -694,6 +694,74 @@
    ]
   },
   {
+   "id": "bond-angle",
+   "word": "bond angle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOND ANG-gul",
+   "short": "the angle between two bonds at the same atom",
+   "senses": [
+    {
+     "meaning": "The angle between the bonding pairs around a central atom, in degrees. With the bond lengths it fixes the shape of a molecule.",
+     "example": "The bond angle in water is 104.5°.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "vsepr",
+    "lone-pair"
+   ]
+  },
+  {
+   "id": "bond-enthalpy",
+   "word": "bond enthalpy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOND EN-thal-pee",
+   "short": "energy to break one mole of a bond in the gas",
+   "senses": [
+    {
+     "meaning": "The energy needed to break one mole of bonds of one kind between two atoms in the gaseous state.",
+     "example": "The bond enthalpy of H–H is 435.8 kJ per mole.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Enthalpy is from Greek enthalpein, to warm in.",
+   "related": [
+    "bond-order",
+    "chemical-bond"
+   ]
+  },
+  {
+   "id": "bond-order",
+   "word": "bond order",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOND OR-der",
+   "short": "the number of bonds between two atoms",
+   "senses": [
+    {
+     "meaning": "The number of shared pairs between two atoms. In molecular orbital theory: half of bonding minus antibonding electrons. The higher it is, the shorter and stronger the bond.",
+     "example": "Nitrogen has bond order 3, oxygen 2.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "bond-enthalpy",
+    "molecular-orbital",
+    "antibonding-orbital"
+   ]
+  },
+  {
    "id": "bone-resorption",
    "word": "bone resorption",
    "kind": "term",

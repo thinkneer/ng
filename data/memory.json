@@ -3838,6 +3838,63 @@
    "prompt": "Does a catalyst change ΔG or the equilibrium constant?"
   }
  ],
+ "chemistry/ch-04": [
+  {
+   "id": "lewis-order",
+   "title": "In which order do I draw a Lewis structure?",
+   "trick": "**C**ount, **C**entre, **C**onnect, **C**omplete, **C**heck",
+   "meaning": [
+    "**Count** electrons, choose the **centre**, **connect** with single pairs, **complete** the outer atoms, **check** the middle one for eight."
+   ],
+   "prompt": "Give the five steps for drawing a Lewis structure."
+  },
+  {
+   "id": "shape-order",
+   "title": "What are the shapes for 2, 3, 4, 5 and 6 pairs?",
+   "trick": "**L**azy **T**igers **T**ake **B**ig **O**ranges",
+   "meaning": [
+    "**L**inear, **T**rigonal planar, **T**etrahedral, trigonal **B**ipyramidal, **O**ctahedral: 2, 3, 4, 5, 6 pairs."
+   ],
+   "prompt": "Name the five arrangements for 2 to 6 electron pairs, in order."
+  },
+  {
+   "id": "first-row-3d",
+   "title": "The first transition series in order",
+   "trick": "**Sc**hool **Ti**me: **V**ery **Cr**azy **M**o**n**day, **Fe**w **Co**ld **Ni**ghts, **Cu**ddly **Z**ebras",
+   "meaning": [
+    "Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn (atomic numbers 21 to 30)."
+   ],
+   "prompt": "List the 3d series from Sc to Zn."
+  },
+  {
+   "id": "base-camp-acid-peak",
+   "title": "Higher oxidation state, more acidic oxide",
+   "trick": "Manganese climbs from **Base camp** ($\\ce{MnO}$) to the **Acid peak** ($\\ce{Mn2O7}$)",
+   "meaning": [
+    "Low oxidation state → ionic, basic oxide; high oxidation state → covalent, acidic oxide; in between → amphoteric."
+   ],
+   "prompt": "Is $\\ce{Mn2O7}$ basic, amphoteric or acidic?"
+  },
+  {
+   "id": "five-and-six",
+   "title": "Electrons taken in acid",
+   "trick": "**Permanganate takes a handful (5), dichromate takes an over (6)**",
+   "meaning": [
+    "$\\ce{MnO4-}$ gains **5** electrons in acid ($\\ce{Mn^7+ -> Mn^2+}$): five fingers of a hand.",
+    "$\\ce{Cr2O7^2-}$ gains **6** electrons ($\\ce{2Cr^6+ -> 2Cr^3+}$): six balls in a cricket over."
+   ],
+   "prompt": "How many electrons do permanganate and dichromate each gain in acid?"
+  },
+  {
+   "id": "four-f-feeble",
+   "title": "Cause of lanthanoid contraction",
+   "trick": "**4f is a feeble shield**",
+   "meaning": [
+    "Each added 4f electron shields the next one poorly from the growing nuclear charge, so radii shrink steadily from La to Lu."
+   ],
+   "prompt": "What causes lanthanoid contraction?"
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6205,45 +6262,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-04": [
-  {
-   "id": "first-row-3d",
-   "title": "The first transition series in order",
-   "trick": "**Sc**hool **Ti**me: **V**ery **Cr**azy **M**o**n**day, **Fe**w **Co**ld **Ni**ghts, **Cu**ddly **Z**ebras",
-   "meaning": [
-    "Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn (atomic numbers 21 to 30)."
-   ],
-   "prompt": "List the 3d series from Sc to Zn."
-  },
-  {
-   "id": "base-camp-acid-peak",
-   "title": "Higher oxidation state, more acidic oxide",
-   "trick": "Manganese climbs from **Base camp** ($\\ce{MnO}$) to the **Acid peak** ($\\ce{Mn2O7}$)",
-   "meaning": [
-    "Low oxidation state → ionic, basic oxide; high oxidation state → covalent, acidic oxide; in between → amphoteric."
-   ],
-   "prompt": "Is $\\ce{Mn2O7}$ basic, amphoteric or acidic?"
-  },
-  {
-   "id": "five-and-six",
-   "title": "Electrons taken in acid",
-   "trick": "**Permanganate takes a handful (5), dichromate takes an over (6)**",
-   "meaning": [
-    "$\\ce{MnO4-}$ gains **5** electrons in acid ($\\ce{Mn^7+ -> Mn^2+}$): five fingers of a hand.",
-    "$\\ce{Cr2O7^2-}$ gains **6** electrons ($\\ce{2Cr^6+ -> 2Cr^3+}$): six balls in a cricket over."
-   ],
-   "prompt": "How many electrons do permanganate and dichromate each gain in acid?"
-  },
-  {
-   "id": "four-f-feeble",
-   "title": "Cause of lanthanoid contraction",
-   "trick": "**4f is a feeble shield**",
-   "meaning": [
-    "Each added 4f electron shields the next one poorly from the growing nuclear charge, so radii shrink steadily from La to Lu."
-   ],
-   "prompt": "What causes lanthanoid contraction?"
   }
  ],
  "chemistry/ch-05": [

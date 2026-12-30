@@ -441,6 +441,29 @@
    ]
   },
   {
+   "id": "lattice-enthalpy",
+   "word": "lattice enthalpy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LAT-iss EN-thal-pee",
+   "short": "energy to pull one mole of an ionic solid apart into gaseous ions",
+   "senses": [
+    {
+     "meaning": "The energy needed to separate completely one mole of a solid ionic compound into its gaseous ions.",
+     "example": "Small ions with large charges give a high lattice enthalpy.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Lattice is from Old French latte, a thin strip of wood.",
+   "related": [
+    "crystal-lattice",
+    "ionic-bond"
+   ]
+  },
+  {
    "id": "latus-rectum",
    "word": "latus rectum",
    "kind": "term",
@@ -968,6 +991,53 @@
    "related": [
     "ligand",
     "electrophile"
+   ]
+  },
+  {
+   "id": "lewis-structure",
+   "word": "Lewis structure",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOO-iss STRUK-cher",
+   "short": "a drawing of a molecule with its shared and lone pairs",
+   "senses": [
+    {
+     "meaning": "A drawing that shows how the valence electrons of a molecule or ion are arranged as shared pairs and lone pairs. It does not show the shape in space.",
+     "example": "The Lewis structure of water has two shared and two lone pairs.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Gilbert N. Lewis, who drew shared pairs in 1916.",
+   "related": [
+    "lone-pair",
+    "formal-charge",
+    "octet-rule"
+   ]
+  },
+  {
+   "id": "lewis-symbol",
+   "word": "Lewis symbol",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOO-iss SIM-bul",
+   "short": "an element’s symbol with a dot for each valence electron",
+   "senses": [
+    {
+     "meaning": "The symbol of an element surrounded by dots, one for each electron of its outer shell.",
+     "example": "The Lewis symbol of nitrogen has five dots.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Gilbert N. Lewis, who used dots in 1916.",
+   "related": [
+    "valence-electron",
+    "lewis-structure"
    ]
   },
   {
@@ -1975,6 +2045,28 @@
     "carrying-capacity",
     "sigmoid",
     "exponential-growth"
+   ]
+  },
+  {
+   "id": "lone-pair",
+   "word": "lone pair",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LOHN PAIR",
+   "short": "a pair of valence electrons that is not shared",
+   "senses": [
+    {
+     "meaning": "Two valence electrons that belong to one atom only and take no part in a bond. They take more room than a shared pair.",
+     "example": "Ammonia has one lone pair, on nitrogen.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "lewis-structure",
+    "vsepr"
    ]
   },
   {
