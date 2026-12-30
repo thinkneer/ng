@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 11 biology ch-15 · 2026-12-30 13:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -279,7 +278,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-12 Respiration in Plants (kebo112) · 30 Dec 2026
 - [x] biology ch-13 Plant Growth and Development (kebo113) · 30 Dec 2026
 - [x] biology ch-14 Breathing and Exchange of Gases (kebo114) · 30 Dec 2026
-- [ ] biology ch-15 Body Fluids and Circulation (kebo115)
+- [x] biology ch-15 Body Fluids and Circulation (kebo115) · 30 Dec 2026
 - [ ] biology ch-16 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -604,3 +603,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 10:35 UTC · Class 11 · biology ch-12 Respiration in Plants · new chapter: 24 sections on one question (who is holding the hydrogen now?), six puzzles as puzzle and answer, 21 own figures in which gold is always the hydrogen of the food, a living graph (less air, more sugar), 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 20 new dictionary entries (+2 senses), 4 timeline events, recipe kebo112 (18 sections linked); X: not searched · next: Class 11 biology ch-13 Plant Growth and Development (kebo113)
 - 2026-12-30 11:35 UTC · Class 11 · biology ch-13 Plant Growth and Development · new chapter: 31 sections on one question (where is it growing now, and who told it to?), six puzzles as puzzle and answer, 21 own figures in which gold is always the growing place, 2 living graphs, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 31 new dictionary entries (+3 senses), 4 timeline events, recipe kebo113 (18 sections linked); X: not searched · next: Class 11 biology ch-14 Breathing and Exchange of Gases (kebo114)
 - 2026-12-30 12:36 UTC · Class 11 · biology ch-14 Breathing and Exchange of Gases · new chapter: 31 sections on one question (where is the pressure higher?), six puzzles as puzzle and answer, 20 own figures in which gold is always oxygen on its way in, 3 living graphs, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 27 new dictionary entries (+4 senses), 4 timeline events, recipe kebo114 (12 sections linked); X: not searched · next: Class 11 biology ch-15 Body Fluids and Circulation (kebo115)
+- 2026-12-30 13:37 UTC · Class 11 · biology ch-15 Body Fluids and Circulation · new chapter: 30 sections on one question (what keeps it moving here, and what would stop it?), six puzzles as puzzle and answer, 32 own figures in which gold is always blood rich in oxygen, 2 living graphs, 29 questions, 15 cards, Sheets page (3 famous problems), 6 videos, 31 new dictionary entries (+3 senses), 4 timeline events, recipe kebo115 (23 sections linked); X: not searched · next: Class 11 biology ch-16 Excretory Products and their Elimination (kebo116)

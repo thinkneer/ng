@@ -336,53 +336,21 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Recipes:** chapters start after title pages, on the first body words (the sidebar repeats the first heading). Skip loose figure labels up to the figure's own caption; skip a table from its title segment; four-number subheadings (8.5.3.3) may vanish, so anchor on the body words.
 - **Videos:** Khan Academy India - English has short clips for each chapter; a WebSearch limited to youtube.com with "Cell: The Unit of Life | Biology | Khan Academy" finds them. oEmbed and upload.wikimedia.org slow down after many calls: go on and come back.
 
+### Class 11 Biology ch-09 to ch-15, new chapters (condensed 30 Dec 2026)
+- **Follow one thing through the whole chapter, always in gold:** the working part (biomolecules), the hold (cell division), the light's energy (photosynthesis), the hydrogen (respiration), the growing place, incoming oxygen, oxygen-rich blood. One question goes with it (*where is the pressure higher?*, *what keeps it moving, and what would stop it?*) and is asked again at every stage.
+- **Six puzzles, one per block of the chapter**, on the first page and answered at the end; a real danger (fast breathing before a dive, a gas heater, the wrong blood bag) teaches regulation better than a definition. Give the safety line in the answer.
+- **History as *what did this test rule out?*** Sheets problems from real experiments carry an idea one step further (Pasteur, Anfinsen, Harvey's sum, Landsteiner, Loewi). Check the original figure in an old free edition.
+- **One map with every number of a table on it** answers most questions. Build a bill (ATP, NADPH, cardiac output) from one turn or one beat before the total.
+- **Sisters and partners, carriers coming back empty, room first and air second:** give the usual mix-up its own section before the hard part.
+- **Figures:** write each drawing once with three versions: pinned, labelled, word-free (cards and drawings over 340 wide need the last). Pins at x = 66 and 274, never on a small part, rows at least 40 units apart so that a pin does not cover the row below. Letters in small circles 9.7 or more. A shape that leaves the viewBox is a WARN: close it at the edge.
+- **Phone:** a Sheets table of 7 columns is cut although content-check passes: turn a plus-and-minus grid into *serum of → clumps*. Tables in answers 2–3 columns with short words; equations in question stems on two lines.
+- **Length:** 24–31 sections need about 85–105 prose words each; use-lists go into an `ng-fill`.
+- **Recipes:** numbered headings or the first body words link at the first try; a skip anchor is the first text piece of a line; margin boxes and figure labels cannot be skipped. Exercises on a deleted topic: one side note, "not in the syllabus". Read the CBSE line for *topics excluded*.
+- **YouTube's oEmbed is rate-limited:** one id at a time, retry later in the run.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
-
-### 30 Dec 2026 · Class 11 Biology ch-14 Breathing and Exchange of Gases
-- One physical rule can carry a whole organ system: *where is the pressure higher?* explains breathing, exchange, haemoglobin, altitude and even a hole in the chest. For ch-15 try the same (blood too goes from higher to lower pressure).
-- Draw one map with every number of the table on it (alveolus, two vessels, tissue); most questions on exchange are then read off it.
-- Puzzles that end in a real danger (fast breathing before a dive, a gas heater in a closed bathroom) teach the regulation and the binding better than a definition; give the safety line in the answer.
-- Two mechanism panels must show the pressure inside (759, 761): students then see that room comes first and air second.
-- Recipe: a doubled word in a heading ("Respiratory VRespiratory Volumes") links with the anchor cut before it. A labelled figure wider than 340 needs a word-free version for its card.
-
-### 30 Dec 2026 · Class 11 Biology ch-13 Plant Growth and Development
-- A list chapter (five regulators with many effects) needs one puzzle for each item, set on the first page, before the lists begin; each list then answers something.
-- One gold rule (the place that is growing now) joins the growth half and the hormone half: apical dominance, bolting and callus are read from where the gold is.
-- Exercises can outlive a deleted topic (day length here): answer them in one side note and say the topic is not in the syllabus.
-- First draft ran to 4,000 words with 31 sections: plan about 85 prose words a section and turn use-lists into an `ng-fill`.
-- YouTube's oEmbed is rate-limited: fetch one id at a time and retry later in the run.
-
-### 30 Dec 2026 · Class 11 Biology ch-12 Respiration in Plants
-- Follow the hydrogen, not the carbon: *who is holding it now?* makes sense of fermentation (NAD⁺ set free), the need for O₂, cyanide and even RQ. Draw carbon as dots and hydrogen as a gold pair on its carrier.
-- State early that carriers are few and must come back empty; then ask it again at every stage.
-- Sheets problems from real experiments (lost fat, Pasteur, Krebs) can carry one idea further than the text: Pasteur's yeast shows *amphibolic* with numbers.
-- An `ng-figure` of a chain has room for about five pins above; put the rest below the membrane.
-- Equations in question stems also need two display lines on a phone.
-
-### 30 Dec 2026 · Class 11 Biology ch-11 Photosynthesis in Higher Plants
-- A chapter of long pathways holds together when one thing is followed through all of them: *where is the light's energy now?* (electron, proton crowd, ATP and NADPH, sugar). Gold only for that; carbons are plain dots to count.
-- History goes faster as *what did this test rule out?* than as a list of names and years.
-- Build the ATP and NADPH bill from one turn before giving 18 and 12, and only then ask why cyclic flow is needed.
-- Letters inside small circles (H⁺, CO₂, ATP) need font 9.7 or more on a 340-wide drawing: draw the circle at radius 8.4 or 12 from the start.
-- Two- and three-column tables in model answers fit only with short words: `C₃ | C₄` heads, an empty first head, soft hyphens in long words.
-- A pinned figure gets leaders and a taller viewBox; its card gets the same drawing without leaders.
-
-### 30 Dec 2026 · Class 11 Biology ch-10 Cell Cycle and Cell Division
-- A process chapter needs one thing to follow with the eye: *where is the gold hold now?* carries mitosis, both meioses, crossing over and non-disjunction, and gives the shortest test for anaphase I (still an X on the way to the pole).
-- Use one small cell (2n = 4, two sizes, two shades) in every picture; draw poles left and right, so that sisters face them and the plate stands up.
-- Students mix up sisters and homologous partners, and number with C: give each its own section before prophase I, and count centromeres.
-- Draw dashed leaders into a cropped figure and put the pins at their ends, in the empty corners; pins on a 20-unit chromosome hide it.
-- A labelled drawing 388 units wide falls under 9 px on a card: cards take the version without words.
-- Recipe: margin question boxes on pages 2 and 3 mix with the body and cannot be skipped.
-
-### 30 Dec 2026 · Class 11 Biology ch-09 Biomolecules
-- A chemistry chapter becomes a biology one when every molecule answers *what does its shape let it do?* Pairs with one difference carry it: potato and cotton, ghee and til oil, enzyme and look-alike.
-- Four `ng-graph` in a row work for enzymes because each asks a new question; put the rival's curve beside the free one so the shared Vmax can be seen.
-- Leader pins at x = 66 and 274 with the drawing between them never cover a label; write a label above or below an arrow, not between two drawings.
-- Recipe: a skip anchor is the first text piece of a line (`CH OH2`), not the whole line that `items.txt` prints.
-- Read the CBSE line for *topics excluded*: the bonds between monomers are only named here.
+_Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
