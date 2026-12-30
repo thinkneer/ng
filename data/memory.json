@@ -4007,6 +4007,101 @@
    "card": true
   }
  ],
+ "biology/ch-05": [
+  {
+   "id": "feather-palm",
+   "title": "Pinnate or palmate?",
+   "trick": "**Pinna** is a feather, **palma** is a hand",
+   "meaning": [
+    "Pinnate: leaflets along a rachis, like barbs on a feather.",
+    "Palmate: leaflets from one point, like fingers on a palm."
+   ],
+   "prompt": "In which compound leaf are the leaflets joined at one point?"
+  },
+  {
+   "id": "race-goes-on",
+   "title": "Racemose or cymose?",
+   "trick": "The **race** goes on; the **cy**me says **cy**a",
+   "meaning": [
+    "**Race**mose: the tip keeps running upwards, unlimited growth.",
+    "**Cy**mose: the tip stops with a flower, limited growth."
+   ],
+   "prompt": "In which inflorescence does the main axis end in a flower?"
+  },
+  {
+   "id": "placenta-map",
+   "title": "The five places",
+   "trick": "**M**y **A**unt **P**acks **F**resh **B**read",
+   "meaning": [
+    "**M**arginal, **A**xile, **P**arietal, **F**ree central, **B**asal."
+   ],
+   "prompt": "Name the five kinds of placentation drawn in the book."
+  },
+  {
+   "id": "rhiza-root",
+   "title": "Which sheath covers which?",
+   "trick": "Coleo**rhiza** has **rhiza**, a root; coleop**tile** goes up to the **tile**s",
+   "meaning": [
+    "Coleorhiza covers the radicle.",
+    "Coleoptile covers the plumule, which grows up."
+   ],
+   "prompt": "Which sheath covers the radicle of a maize embryo?"
+  },
+  {
+   "id": "ch05-purines",
+   "title": "Purines or pyrimidines?",
+   "trick": "**Pure As Gold** · **CUT the Py**",
+   "meaning": [
+    "Purines (two rings): **A**denine, **G**uanine. Pyrimidines (one ring): **C**ytosine, **U**racil, **T**hymine."
+   ],
+   "prompt": "Which bases are purines?"
+  },
+  {
+   "id": "ch05-pol-123",
+   "title": "Which polymerase makes what?",
+   "trick": "**1-2-3 = R-H-T**: \"**R**eal **H**eroes **T**ransfer\"",
+   "meaning": [
+    "Pol **I** → **r**RNA (28S, 18S, 5.8S). Pol **II** → **h**nRNA. Pol **III** → **t**RNA, 5S rRNA, snRNA."
+   ],
+   "prompt": "Which RNA polymerase makes hnRNA?"
+  },
+  {
+   "id": "ch05-stop-codons",
+   "title": "The three stop codons",
+   "trick": "**U A**re **A**way · **U A**re **G**one · **U G**o **A**way",
+   "meaning": [
+    "**UAA**, **UAG**, **UGA** code for no amino acid. **AUG** = methionine + start."
+   ],
+   "prompt": "Name the three stop codons."
+  },
+  {
+   "id": "ch05-zya",
+   "title": "What z, y and a make",
+   "trick": "**Z**ebra, **Y**ak, **A**nt: **G**o **P**lay **T**ogether",
+   "meaning": [
+    "**z** → β-**g**alactosidase · **y** → **p**ermease · **a** → **t**ransacetylase."
+   ],
+   "prompt": "Which enzyme does the y gene of the lac operon code for?"
+  },
+  {
+   "id": "ch05-fingerprint-order",
+   "title": "Order of DNA fingerprinting steps",
+   "trick": "**I D**on't **E**at **S**weets **H**ere **A**gain",
+   "meaning": [
+    "**I**solate → **D**igest → **E**lectrophoresis → **S**outhern blot → **H**ybridise (VNTR probe) → **A**utoradiograph."
+   ],
+   "prompt": "List the steps of DNA fingerprinting in order."
+  },
+  {
+   "id": "five-places",
+   "title": "Five placentations",
+   "trick": "Five placentations",
+   "meaning": [
+    "**M**y **A**unt **P**acks **F**resh **B**read."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5692,53 +5787,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-05": [
-  {
-   "id": "ch05-purines",
-   "title": "Purines or pyrimidines?",
-   "trick": "**Pure As Gold** · **CUT the Py**",
-   "meaning": [
-    "Purines (two rings): **A**denine, **G**uanine. Pyrimidines (one ring): **C**ytosine, **U**racil, **T**hymine."
-   ],
-   "prompt": "Which bases are purines?"
-  },
-  {
-   "id": "ch05-pol-123",
-   "title": "Which polymerase makes what?",
-   "trick": "**1-2-3 = R-H-T**: \"**R**eal **H**eroes **T**ransfer\"",
-   "meaning": [
-    "Pol **I** → **r**RNA (28S, 18S, 5.8S). Pol **II** → **h**nRNA. Pol **III** → **t**RNA, 5S rRNA, snRNA."
-   ],
-   "prompt": "Which RNA polymerase makes hnRNA?"
-  },
-  {
-   "id": "ch05-stop-codons",
-   "title": "The three stop codons",
-   "trick": "**U A**re **A**way · **U A**re **G**one · **U G**o **A**way",
-   "meaning": [
-    "**UAA**, **UAG**, **UGA** code for no amino acid. **AUG** = methionine + start."
-   ],
-   "prompt": "Name the three stop codons."
-  },
-  {
-   "id": "ch05-zya",
-   "title": "What z, y and a make",
-   "trick": "**Z**ebra, **Y**ak, **A**nt: **G**o **P**lay **T**ogether",
-   "meaning": [
-    "**z** → β-**g**alactosidase · **y** → **p**ermease · **a** → **t**ransacetylase."
-   ],
-   "prompt": "Which enzyme does the y gene of the lac operon code for?"
-  },
-  {
-   "id": "ch05-fingerprint-order",
-   "title": "Order of DNA fingerprinting steps",
-   "trick": "**I D**on't **E**at **S**weets **H**ere **A**gain",
-   "meaning": [
-    "**I**solate → **D**igest → **E**lectrophoresis → **S**outhern blot → **H**ybridise (VNTR probe) → **A**utoradiograph."
-   ],
-   "prompt": "List the steps of DNA fingerprinting in order."
   }
  ],
  "biology/ch-06": [
