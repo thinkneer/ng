@@ -93,8 +93,8 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] biology ch-02 Human Reproduction
 - [x] biology ch-03 Reproductive Health
 - [x] biology ch-04 Principles of Inheritance and Variation
-- [ ] biology ch-05 Molecular Basis of Inheritance
-- [ ] biology ch-06 Evolution
+- [x] biology ch-05 Molecular Basis of Inheritance
+- [x] biology ch-06 Evolution
 - [ ] biology ch-07 Human Health and Disease
 - [ ] biology ch-08 Microbes in Human Welfare
 - [ ] biology ch-09 Biotechnology: Principles and Processes
