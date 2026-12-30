@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 chemistry ch-04 · 2026-12-30 21:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -287,7 +286,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] chemistry setup + ch-01 Some Basic Concepts of Chemistry (kech101) · 30 Dec 2026
 - [x] chemistry ch-02 Structure of Atom (kech102) · 30 Dec 2026
 - [x] chemistry ch-03 Classification of Elements and Periodicity in Properties (kech103)
-- [ ] chemistry ch-04 Chemical Bonding and Molecular Structure (kech104)
+- [x] chemistry ch-04 Chemical Bonding and Molecular Structure (kech104; no recipe, see *Ideas for the Site chat*)
 - [ ] chemistry ch-05 to ch-09, one per run (kech105–106, kech201–203)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
@@ -381,6 +380,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
+- 30 Dec 2026: **kech104 (Class 11 Chemistry ch-04) reads garbled in pdf.js**: the font map of the 2026–27 reprint swaps letters for digits ("7he") and drops numbers, so the reflowed book is unreadable and the chapter has no `book.json`. Until a reader fix (or a new reprint), the student reads the printed pages. Check kech105 onwards for the same font before writing a recipe.
 - 25 Dec 2026, fixed: the unit colour of drawings (`svg .u`, `svg .uf`) now sits in `styles/components.css`, which every page loads, so shapes on Sheets and in model answers no longer come out black or vanish. A `class="uf"` shape needs no `fill` attribute.
 - 25 Dec 2026: in Read at 390 px, an inline formula that meets the end of a line is sometimes put on a line of its own, with the comma or colon after it alone on the next line (Physics ch-02: *Taking U = 0 at θ = 90°:*, *V = Ed = Qd/Aε₀,*). `.math-wide` in `app/markdown.js` seems to be set for formulas that would fit on a fresh line.
 - 24 Dec 2026: the English Core subject page in *Book order* sorts by the number inside each unit, so units mix (Unseen passage, Notice, The Last Lesson, My Mother at Sixty-six…, all "1"). Sorting by unit first would keep each book together.
@@ -619,3 +619,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 18:43 UTC · Class 11 · chemistry setup + ch-01 Some Basic Concepts of Chemistry · subject set up (9 chapters, marks, provisional pattern, timeline) and new chapter: 37 sections on one question (how many are there?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 5 videos, 17 new dictionary terms (+1 sense), 7 timeline events, recipe kech101 (32 sections linked); X: not searched · next: Class 11 Chemistry ch-02 Structure of Atom (kech102)
 - 2026-12-30 19:37 UTC · Class 11 · chemistry ch-02 Structure of Atom · new chapter: 36 sections on one question (where can the electron be, and which energies may it have?), six puzzles, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 13 new dictionary terms (+2 senses), 4 timeline events, recipe kech102 (31 sections linked); X: not searched · next: Class 11 Chemistry ch-03 (kech103)
 - 2026-12-30 21:05 UTC · Class 11 · chemistry ch-03 Classification of Elements and Periodicity in Properties · new chapter: 33 sections on one question (how far out is the outermost electron, and how tightly is it held?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 4 videos, 18 new dictionary terms (+1 sense), 4 timeline events, recipe kech103 (28 sections linked); X: not searched · next: Class 11 Chemistry ch-04 Chemical Bonding (kech104)
+- 2026-12-30 21:38 UTC · Class 11 · chemistry ch-04 Chemical Bonding and Molecular Structure · new chapter: 37 sections on one question (where is the pair of electrons?), six puzzles, 29 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 17 new dictionary terms (+1 sense), 4 timeline events; no recipe (the PDF text is garbled); X: not searched · next: Class 11 Chemistry ch-05 Thermodynamics (kech105)

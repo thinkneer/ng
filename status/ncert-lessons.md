@@ -348,44 +348,27 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Recipes:** numbered headings or the first body words link at the first try; a skip anchor is the first text piece of a line; margin boxes and figure labels cannot be skipped. Exercises on a deleted topic: one side note, "not in the syllabus". Read the CBSE line for *topics excluded*.
 - **YouTube's oEmbed is rate-limited:** one id at a time, retry later in the run.
 
+### Class 11 Biology ch-16 to ch-19 and Chemistry ch-01 to ch-03, new chapters (condensed 30 Dec 2026)
+- **The question picks the order:** *what pulls here, and on what?*, *where is the message now?*, *who sends it, and who can read it?*, *how many are there?*, *how far out is the last electron?* Teach the tool before the first trend (receptor, effective nuclear charge) even when the book has it later.
+- **Hard mechanisms in small steps, never the finished figure first** (counter current: why a U, one step, then the gradient). Give the two halves that get swapped their own section (the limbs of the loop, calcium and ATP, Na⁺ in and K⁺ out).
+- **Teach the brake once** (thyroid with and without iodine, same layout) and the disorders follow. A list of parts sticks when each part explains one patient or puzzle.
+- **Draw to scale from one formula or one table** (sarcomere, energy levels, radii, ionisation enthalpies): dips and crowding then ask the questions. Let totals add up (206 bones, 125 mL in and 1 mL out).
+- **History as a search:** each model is dropped because one observation breaks it. A control experiment, or an Indian one, makes a good Sheets problem; use only numbers a source really prints.
+- **Numbers:** the book's constants in every answer, all computed by script first; exercise data can carry a wrong unit. One number trap per section. Unknown elements in a case never get letters that are symbols (P, S, U).
+- **Book against syllabus:** a term can be in the CBSE line and missing from the reprint, or in an exercise after its section was dropped. Teach it, side note.
+- **Figures:** look at a living graph at its default sliders; check the direction of curves in side views; lay one surface-coloured base under an `ng-steps` drawing. The whole periodic table fits a phone at 18 units a column, symbols at size 10.
+- **Phone:** at most 3 columns in an `ng-fill`; a short `$…$` with a power at a line's end strands its unit; headers and box titles are shown in capitals, so no Greek letters there.
+- **Recipes (Chemistry):** `columns` and `maths` true, `checked` set, sections in the order of `/tmp/bookmap/<code>/items.txt` (a right column can come first).
+- **Length and time:** 33–37 sections of about 90–100 words; `:::skeleton` examples count. content-check in four parallel `--only=` parts.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **30 Dec 2026, Class 11 Chemistry ch-03 Periodicity:** *how far out is the last electron, how tightly is it held?* turns seven trends into one; teach effective nuclear charge **before** the first trend (the book brings it inside ionisation enthalpy).
-- Plot real values (ionisation enthalpies to Z = 60, radii to scale, successive values): the dips and jumps then ask the questions themselves. The whole table fits a phone: 18 columns of 18 units, symbols at size 10.
-- A case with unknown elements must not use letters that are symbols (P, S, U). Table headers are shown in capitals, so a Greek letter there changes (λ becomes Λ): write a word.
-- Recipe: when headings are not linked, sort the sections by their place in `items.txt`; a page's right column can come before its left one.
-- **30 Dec 2026, Class 11 Chemistry ch-02 Structure of Atom:** *where can the electron be, and which energies may it have?* turns a history of models into one search: each model is dropped because one observation breaks it.
-- Draw energy levels, spectra and orbit radii to scale from the formulas: the crowding of the lines then explains itself.
-- A living graph can pass every check and still be flat: look at it at its default slider value (a wrong scale factor hid the hot-body curve).
-- Keep the constants the book uses ($R_H$ = 2.18 × 10⁻¹⁸ J) in every answer; compute all lines by script first. Exercise data can carry a wrong unit: check that the speed or size makes sense.
-- **30 Dec 2026, Class 11 Chemistry ch-01 Some Basic Concepts:** *how many are there?* turns a chapter of definitions into one road: weigh, divide by the mass of a mole, and you have counted. Every formula is a way in or out of moles, so one mole map carries half the chapter.
-- One number trap a section (1.33 is not 1, fewer grams is not limiting) teaches more than a list at the end. Answer the puzzles with a number each.
-- Chemistry PDFs have two columns and no loose sidebars: the recipe needs `"columns": true` and `"maths": true`. In a crowded page the flow puts the headings of the other column first: read `/tmp/bookmap/<code>/items.txt` and list the sections in **that** order. `book.json` also needs `checked`.
-- A table of 5 columns is wider than a phone: 3 columns in an `ng-fill` hold the same facts. Worked examples in `:::skeleton` count as reading words, so 37 sections leave about 100 words each.
-- A short `$…$` with a power at the end of a line leaves its unit alone on the next: use display maths.
-- **30 Dec 2026, Class 11 Biology ch-19 Chemical Coordination and Integration:** *who sends it, and who can read it?* A chapter that lists forty hormones holds together when the receptor comes first (the book has it last): each disorder is then missing, too much, or not read.
-- Teach the brake once (thyroid with and without iodine, same layout) and goitre, Graves' disease, cortisol tablets and blood tests all follow from it.
-- Controls make the Sheets problems: acid straight into the vein, a valley zone with plain salt. An Indian experiment (Kangra) fits as well as the European ones; use only the numbers a source really prints.
-- Recipe sections follow the book's order even when our notes do not: all 26 linked at the first try with first body words.
-- Class 11 Biology is finished: for Chemistry carry over the puzzle opening, one colour with one meaning, and the figures script with three versions (pinned, labelled, word-free).
-- **30 Dec 2026, Class 11 Biology ch-18 Neural Control and Coordination:** *where is the message now, and what carries it?* joins ions, synapse and brain parts; one catch of a ball at the end walks the whole road again.
-- Two ions, two verbs: Na⁺ in turns it over, K⁺ out turns it back. A tip box says that the pump does not end the impulse, the commonest wrong answer.
-- A list of brain parts sticks when each part explains one patient or one puzzle, not when it gets a longer definition.
-- An exercise can ask for what the reprint has dropped (cranial and spinal nerves): answer it and say so in a side note.
-- In `ng-steps` a white mask shows on the tinted panel: lay one surface-coloured base under the whole drawing first.
-- The YouTube oEmbed fetch is sometimes rate-limited: go on with other work and try one id at a time later.
-- **30 Dec 2026, Class 11 Biology ch-17 Locomotion and Movement:** *what pulls here, and on what?* ties filaments, muscles, bones and joints together; the skeleton half stops being a list once each bone is something that is pulled.
-- Draw the sarcomere to scale (thick 1.6 µm, thin 1.0 µm) with one function of its length: relaxed, contracted, card and answer all agree, and the bands can be measured.
-- Say apart what calcium does (uncovers) and what ATP does (loads, frees, pumps back): most wrong answers mix the two. The stiff fish shows that letting go costs ATP.
-- Let the bones add up (80 + 126, 30 a limb): a forgotten hyoid or ear bone shows at once.
-- Check the direction of curves in side views: the first backbone was bent the wrong way.
-- content-check in four parts at once (`--only=cards`, `read`, `mustknow,formulas`, `answers`) takes a quarter of the time.
-- **30 Dec 2026, Class 11 Biology ch-16 Excretory Products:** the counter current stops being frightening in three small steps: why a U at all, one step of the staircase, then the gradient. Never the finished figure first.
-- "Two limbs with opposite walls" (one lets out only water, one only salt) deserves its own section before the mechanism; most wrong answers swap them.
-- One bill again: 125 mL a minute filtered against 1 mL passed, in one drawing, makes reabsorption the main story and not a footnote.
-- Compare the CBSE line with the reprint word by word: a term can be in the syllabus and missing from the book (diabetes insipidus). Teach it, say so in a side note.
-- Ages and dates of first patients differ between good sources: write only what they agree on.
+_Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Chemistry ch-04 Chemical Bonding:** *where is the pair of electrons?* joins ionic, covalent, VSEPR, hybridisation, molecular orbitals and hydrogen bonds: handed over, shared, off centre, spread out, lone, or lent. Every theory starts from what the one before cannot explain (methane's angles, the magnet and oxygen).
+- Do the energy sum before the octet: 496 − 349 is a loss, so the lattice has to pay. It removes the commonest wrong idea of the chapter.
+- One data table (O₂⁺, O₂, O₂⁻, O₂²⁻ with lengths) carries bond order, magnetism, a derivation and a Sheets problem.
+- The PDF kech104 has a scrambled font: pdftotext drops numbers and turns letters into digits. Read tables from page pictures (`pdftoppm`), and test the reflow before writing a recipe: here none is better than a broken one.
+- Greek letters in the title of a `:::formula` box turn into capitals (σ and π became Σ and Π): write sigma and pi. Two rows of four small drawings beat one row of eight at 390 px.
