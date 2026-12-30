@@ -343,6 +343,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+### 30 Dec 2026 · Class 11 Biology ch-13 Plant Growth and Development
+- A list chapter (five regulators with many effects) needs one puzzle for each item, set on the first page, before the lists begin; each list then answers something.
+- One gold rule (the place that is growing now) joins the growth half and the hormone half: apical dominance, bolting and callus are read from where the gold is.
+- Exercises can outlive a deleted topic (day length here): answer them in one side note and say the topic is not in the syllabus.
+- First draft ran to 4,000 words with 30 sections: plan about 85 prose words a section and turn use-lists into an `ng-fill`.
+- YouTube's oEmbed is rate-limited: fetch one id at a time and retry later in the run.
+
 ### 30 Dec 2026 · Class 11 Biology ch-12 Respiration in Plants
 - Follow the hydrogen, not the carbon: *who is holding it now?* makes sense of fermentation (NAD⁺ set free), the need for O₂, cyanide and even RQ. Draw carbon as dots and hydrogen as a gold pair on its carrier.
 - State early that carriers are few and must come back empty; then ask it again at every stage.
