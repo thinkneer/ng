@@ -4102,6 +4102,64 @@
    "card": true
   }
  ],
+ "biology/ch-06": [
+  {
+   "id": "root-radial",
+   "title": "Which organ has radial bundles?",
+   "trick": "**R** for **R**, and **PO** for post office",
+   "meaning": [
+    "**R**oot bundles are **R**adial.",
+    "In a conjoint bundle, **P**hloem is **O**utside."
+   ],
+   "prompt": "Which organ has radial vascular bundles?"
+  },
+  {
+   "id": "endarch-exarch",
+   "title": "Endarch or exarch?",
+   "trick": "**Ex**it is at the outer door, the **end** is inside",
+   "meaning": [
+    "**Ex**arch: protoxylem at the outer edge, as in roots.",
+    "**End**arch: protoxylem at the inner end, near the pith, as in stems."
+   ],
+   "prompt": "Where does the protoxylem lie in an endarch bundle?"
+  },
+  {
+   "id": "stem-layers",
+   "title": "Dicot stem, from the skin to the pith",
+   "trick": "**E**very **H**ungry **C**hild **E**ats **P**uri, **P**akoda, **C**holey, **X**tra **P**ickle",
+   "meaning": [
+    "**E**pidermis, **H**ypodermis, **C**ortical parenchyma, **E**ndodermis, **P**ericycle, **P**hloem, **C**ambium, **X**ylem, **P**ith."
+   ],
+   "prompt": "What lies between the phloem and the xylem of a dicot stem?"
+  },
+  {
+   "id": "ch06-homo-ana",
+   "title": "Homologous or analogous?",
+   "trick": "**Homo** = same **Home** (origin) · **Ana** = same **Action** (function)",
+   "meaning": [
+    "Homologous: same basic structure and origin, different function (divergent). Analogous: same function, different structure (convergent)."
+   ],
+   "prompt": "Wings of a butterfly and a bird: homologous or analogous?"
+  },
+  {
+   "id": "ch06-hw-factors",
+   "title": "Five factors that upset Hardy–Weinberg",
+   "trick": "**G**ood **G**enes **M**ake **R**eal **N**ews",
+   "meaning": [
+    "**G**ene flow, **G**enetic drift (founder effect), **M**utation, **R**ecombination, **N**atural selection."
+   ],
+   "prompt": "Name the five factors that disturb Hardy–Weinberg equilibrium."
+  },
+  {
+   "id": "ch06-brain-sizes",
+   "title": "Brain capacity in order",
+   "trick": "**6-9-14**: **H**andy → **E**rect → **N**eat burial",
+   "meaning": [
+    "*Homo **h**abilis* 650–800 cc → *Homo **e**rectus* 900 cc → **N**eanderthal 1400 cc."
+   ],
+   "prompt": "Arrange habilis, Neanderthal and erectus by brain capacity."
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5787,35 +5845,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-06": [
-  {
-   "id": "ch06-homo-ana",
-   "title": "Homologous or analogous?",
-   "trick": "**Homo** = same **Home** (origin) · **Ana** = same **Action** (function)",
-   "meaning": [
-    "Homologous: same basic structure and origin, different function (divergent). Analogous: same function, different structure (convergent)."
-   ],
-   "prompt": "Wings of a butterfly and a bird: homologous or analogous?"
-  },
-  {
-   "id": "ch06-hw-factors",
-   "title": "Five factors that upset Hardy–Weinberg",
-   "trick": "**G**ood **G**enes **M**ake **R**eal **N**ews",
-   "meaning": [
-    "**G**ene flow, **G**enetic drift (founder effect), **M**utation, **R**ecombination, **N**atural selection."
-   ],
-   "prompt": "Name the five factors that disturb Hardy–Weinberg equilibrium."
-  },
-  {
-   "id": "ch06-brain-sizes",
-   "title": "Brain capacity in order",
-   "trick": "**6-9-14**: **H**andy → **E**rect → **N**eat burial",
-   "meaning": [
-    "*Homo **h**abilis* 650–800 cc → *Homo **e**rectus* 900 cc → **N**eanderthal 1400 cc."
-   ],
-   "prompt": "Arrange habilis, Neanderthal and erectus by brain capacity."
   }
  ],
  "biology/ch-07": [

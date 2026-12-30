@@ -330,6 +330,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026 · Class 11 Biology ch-06 Anatomy of Flowering Plants**
+  - A chapter of layers became one question, *where is the xylem, and why there?* The why came from load: a root is pulled, a stem is bent, a leaf must hold light. Then the layers are reasons, not a list.
+  - Generate sections with a packing function (rings of circles, skipping the bundles): one function per organ gave the puzzle, the pinned figure, the paired diagram and the labelled answer. Leave the dots out of small copies to keep the file light.
+  - Make a pin version and a text-label version of a figure from the same list of leader lines; the text version goes into model answers.
+  - When the book's wording differs from other books (walls that carry the Casparian strip), answer with the book's words and put the usual description in a side note.
+  - upload.wikimedia.org kept answering 429 this run: leave the timeline picture for later instead of waiting.
 - **30 Dec 2026 · Class 11 Biology ch-05 Morphology of Flowering Plants**
   - A chapter of a hundred terms became one question, *where is it joined?*: roots by origin, leaves by the bud, flowers by the thalamus, ovules by the placenta. Gold on the join teaches the term without a definition.
   - Kitchen vegetables make a fair puzzle: everyone knows them and most names mislead.
