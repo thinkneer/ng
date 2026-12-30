@@ -354,6 +354,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Biology ch-19 Chemical Coordination and Integration:** *who sends it, and who can read it?* A chapter that lists forty hormones holds together when the receptor comes first (the book has it last): each disorder is then missing, too much, or not read.
+- Teach the brake once (thyroid with and without iodine, same layout) and goitre, Graves' disease, cortisol tablets and blood tests all follow from it.
+- Controls make the Sheets problems: acid straight into the vein, a valley zone with plain salt. An Indian experiment (Kangra) fits as well as the European ones; use only the numbers a source really prints.
+- Recipe sections follow the book's order even when our notes do not: all 26 linked at the first try with first body words.
+- Class 11 Biology is finished: for Chemistry carry over the puzzle opening, one colour with one meaning, and the figures script with three versions (pinned, labelled, word-free).
 - **30 Dec 2026, Class 11 Biology ch-18 Neural Control and Coordination:** *where is the message now, and what carries it?* joins ions, synapse and brain parts; one catch of a ball at the end walks the whole road again.
 - Two ions, two verbs: Na⁺ in turns it over, K⁺ out turns it back. A tip box says that the pump does not end the impulse, the commonest wrong answer.
 - A list of brain parts sticks when each part explains one patient or one puzzle, not when it gets a longer definition.

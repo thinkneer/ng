@@ -699,6 +699,28 @@
    ]
   },
   {
+   "id": "testosterone",
+   "word": "testosterone",
+   "kind": "term",
+   "pos": "noun",
+   "say": "tes-TOS-tuh-rohn",
+   "short": "the main androgen, made in the testis",
+   "senses": [
+    {
+     "meaning": "The main androgen, a steroid hormone made by the Leydig cells of the testis.",
+     "example": "Testosterone lowers the pitch of a boy’s voice.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "androgen",
+    "leydig-cell"
+   ]
+  },
+  {
    "id": "tetany",
    "word": "tetany",
    "kind": "term",
@@ -1221,6 +1243,27 @@
    ]
   },
   {
+   "id": "thymosin",
+   "word": "thymosin",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THY-moh-sin",
+   "short": "a hormone of the thymus that helps T-cells mature",
+   "senses": [
+    {
+     "meaning": "A peptide hormone of the thymus. Thymosins play a major role in the differentiation of T-lymphocytes.",
+     "example": "Older people make less thymosin.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "thymus"
+   ]
+  },
+  {
    "id": "thymus",
    "word": "thymus",
    "kind": "term",
@@ -1235,11 +1278,84 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "A lobular gland behind the breastbone that secretes thymosins, which help T-lymphocytes to mature. It shrinks with age.",
+     "example": "The thymus is largest in childhood.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "related": [
     "lymphocyte",
     "spleen"
+   ]
+  },
+  {
+   "id": "thyrocalcitonin",
+   "word": "thyrocalcitonin",
+   "kind": "term",
+   "pos": "noun",
+   "say": "thy-roh-kal-si-TOH-nin",
+   "short": "the thyroid hormone that lowers blood calcium (TCT)",
+   "senses": [
+    {
+     "meaning": "A protein hormone of the thyroid gland that lowers the calcium level of the blood. It is also called calcitonin.",
+     "example": "Thyrocalcitonin works against parathyroid hormone.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "parathyroid-hormone"
+   ]
+  },
+  {
+   "id": "thyroid-gland",
+   "word": "thyroid gland",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THY-royd gland",
+   "short": "the two-lobed gland at the throat that needs iodine",
+   "senses": [
+    {
+     "meaning": "An endocrine gland with two lobes beside the trachea. It makes T₄ and T₃, which regulate the basal metabolic rate, and thyrocalcitonin.",
+     "example": "The thyroid gland moves up and down when you swallow.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek thyreos, a large shield, for the cartilage beside it.",
+   "related": [
+    "thyroxine",
+    "goitre"
+   ]
+  },
+  {
+   "id": "thyroxine",
+   "word": "thyroxine",
+   "kind": "term",
+   "pos": "noun",
+   "say": "thy-ROK-seen",
+   "short": "the main thyroid hormone, with four iodine atoms (T₄)",
+   "senses": [
+    {
+     "meaning": "Tetraiodothyronine or T₄, a hormone of the thyroid gland that holds four atoms of iodine and regulates metabolism.",
+     "example": "Without iodine no thyroxine can be made.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "thyroid-gland"
    ]
   },
   {
