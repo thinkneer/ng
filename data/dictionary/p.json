@@ -2353,6 +2353,27 @@
    ]
   },
   {
+   "id": "pep",
+   "word": "phosphoenol pyruvate (PEP)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fos-foh-EE-nol PY-roo-vayt",
+   "short": "the 3-carbon molecule that first takes up CO₂ in C₄ plants",
+   "senses": [
+    {
+     "meaning": "A molecule with three carbon atoms that is the primary acceptor of carbon dioxide in the mesophyll of C₄ plants.",
+     "example": "PEP and carbon dioxide give oxaloacetic acid.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "c4-plant"
+   ]
+  },
+  {
    "id": "phospholipid",
    "word": "phospholipid",
    "kind": "term",
@@ -2444,6 +2465,98 @@
    ]
   },
   {
+   "id": "photolysis",
+   "word": "photolysis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-TOL-ih-sis",
+   "short": "splitting of a molecule by light, as water in PS II",
+   "senses": [
+    {
+     "meaning": "The splitting of a molecule with the energy of light. In photosynthesis water is split into protons, electrons and oxygen.",
+     "example": "Photolysis of water is the source of the oxygen we breathe.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek phos, light + lysis, loosening.",
+   "related": [
+    "photosystem",
+    "light-reaction"
+   ]
+  },
+  {
+   "id": "photophosphorylation",
+   "word": "photophosphorylation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-toh-fos-for-ih-LAY-shun",
+   "short": "making ATP from ADP and phosphate with light",
+   "senses": [
+    {
+     "meaning": "The synthesis of ATP from ADP and inorganic phosphate in the presence of light. It is cyclic or non-cyclic.",
+     "example": "Cyclic photophosphorylation gives ATP but no NADPH.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "atp",
+    "z-scheme",
+    "chemiosmosis"
+   ]
+  },
+  {
+   "id": "photorespiration",
+   "word": "photorespiration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-toh-res-pih-RAY-shun",
+   "short": "a wasteful pathway that starts when RuBisCO takes O₂",
+   "senses": [
+    {
+     "meaning": "A pathway in C₃ plants that begins when RuBisCO binds oxygen in place of carbon dioxide. It releases carbon dioxide and uses ATP, and makes no sugar.",
+     "example": "Photorespiration is high on hot, dry days.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "rubisco",
+    "c4-plant"
+   ]
+  },
+  {
+   "id": "photosynthesis",
+   "word": "photosynthesis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "foh-toh-SIN-thuh-sis",
+   "short": "how green plants use light to build food from CO₂ and water",
+   "senses": [
+    {
+     "meaning": "The process by which green plants use light energy to make organic compounds from carbon dioxide and water, releasing oxygen.",
+     "example": "A leaf in the shade carries out less photosynthesis than one in the sun.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek phos, light + synthesis, putting together.",
+   "related": [
+    "chloroplast",
+    "light-reaction",
+    "dark-reaction"
+   ]
+  },
+  {
    "id": "photosynthetically-active-radiation",
    "word": "photosynthetically active radiation",
    "kind": "term",
@@ -2462,6 +2575,29 @@
    ],
    "related": [
     "net-primary-productivity"
+   ]
+  },
+  {
+   "id": "photosystem",
+   "word": "photosystem",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FOH-toh-sis-tem",
+   "short": "a unit of pigments and proteins that traps light",
+   "senses": [
+    {
+     "meaning": "A group of pigment molecules and proteins in the thylakoid membrane that traps light and gives an excited electron to an acceptor. There are two, PS I and PS II.",
+     "example": "Photosystem II works first, though it was discovered second.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "reaction-centre",
+    "accessory-pigment",
+    "z-scheme"
    ]
   },
   {
@@ -2659,6 +2795,14 @@
      "subject": "chemistry",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "Any substance of a living thing that absorbs light of some wavelengths and so has a colour, such as chlorophyll.",
+     "example": "Paper chromatography separates the pigments of a leaf.",
+     "subject": "biology",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -5697,6 +5841,28 @@
    "related": [
     "oncogene",
     "carcinogen"
+   ]
+  },
+  {
+   "id": "proton-gradient",
+   "word": "proton gradient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PROH-ton GRAY-dee-ent",
+   "short": "a difference in the number of H⁺ on two sides of a membrane",
+   "senses": [
+    {
+     "meaning": "A difference in the concentration of protons between the two sides of a membrane. It stores energy.",
+     "example": "Light builds a proton gradient across the thylakoid membrane.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "chemiosmosis",
+    "atp-synthase"
    ]
   },
   {

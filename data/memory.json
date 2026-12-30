@@ -4540,6 +4540,100 @@
    "card": true
   }
  ],
+ "biology/ch-11": [
+  {
+   "id": "four-colours",
+   "title": "Colours of the four pigments",
+   "trick": "**a** is **a**qua-ish, **b** is **b**anana-ish",
+   "meaning": [
+    "Chlorophyll **a**: blue green. Chlorophyll **b**: yellow green.",
+    "**X**anthophylls yellow, **c**arotenoids yellow-orange like **c**arrots."
+   ],
+   "prompt": "What colour is each leaf pigment on a chromatogram?"
+  },
+  {
+   "id": "two-first",
+   "title": "Which photosystem is first?",
+   "trick": "**Two** goes **first**, and its number is **smaller**",
+   "meaning": [
+    "PS **II** (P**680**) works first. PS **I** (P**700**) works second.",
+    "Named by discovery, not by order of work."
+   ],
+   "prompt": "Which photosystem works first, and what are the two reaction centres called?"
+  },
+  {
+   "id": "cf-parts",
+   "title": "CF₀ and CF₁",
+   "trick": "CF₀ is the h**0**le, CF₁ is the **1** that works",
+   "meaning": [
+    "CF₀: channel in the membrane. CF₁: head that makes ATP, facing the stroma."
+   ],
+   "prompt": "Which part of ATP synthase is the channel, and which part makes ATP?"
+  },
+  {
+   "id": "crr",
+   "title": "Three stages of the Calvin cycle",
+   "trick": "**C**atch, **R**aise, **R**eset",
+   "meaning": [
+    "**C**arboxylation: catch CO₂. **R**eduction: raise it to sugar. **R**egeneration: reset RuBP."
+   ],
+   "prompt": "Name the three stages of the Calvin cycle in order."
+  },
+  {
+   "id": "pep-first",
+   "title": "Which enzyme in which cell?",
+   "trick": "**M**eet **PEP** at the **m**ain gate, **Ru**n to the **b**ack room",
+   "meaning": [
+    "**M**esophyll: **PEP**case. **B**undle sheath: **Ru**BisCO."
+   ],
+   "prompt": "In a C₄ leaf, which cells have PEPcase and which have RuBisCO?"
+  },
+  {
+   "id": "ch11-pyramid-shapes-hook",
+   "title": "Pyramid shapes",
+   "trick": "**T**omorrow **B**etter or **U**h-oh: **T**riangle → **B**ell → **U**rn",
+   "meaning": [
+    "**T**riangle = expanding; **B**ell = stable; **U**rn = declining."
+   ],
+   "prompt": "Which age-pyramid shape shows a declining population?"
+  },
+  {
+   "id": "ch11-bide",
+   "title": "What changes population size",
+   "trick": "**BIDE**: **B**irths and **I**mmigrants come in, **D**eaths and **E**migrants go out",
+   "meaning": [
+    "$N_{t+1} = N_t + [(B + I) - (D + E)]$."
+   ],
+   "prompt": "Write the equation for population change."
+  },
+  {
+   "id": "ch11-signs",
+   "title": "Commensalism or amensalism?",
+   "trick": "**Com**mensalism = \"**Come** sit with me\" · **A**mensalism = \"**A**h, me hurt, you fine\"",
+   "meaning": [
+    "Commensalism **+/0**: the guest gains, the host is unaffected (orchid on mango). Amensalism **−/0**: one is harmed, the other unaffected."
+   ],
+   "prompt": "What are the signs for commensalism and amensalism?"
+  },
+  {
+   "id": "z680-card",
+   "title": "Which one first?",
+   "trick": "Which one first?",
+   "meaning": [
+    "PS II (P680) works before PS I (P700). The numbers follow their discovery."
+   ],
+   "card": true
+  },
+  {
+   "id": "ch11-bide-hook",
+   "title": "BIDE",
+   "trick": "BIDE",
+   "meaning": [
+    "Births and Immigrants come in; Deaths and Emigrants go out."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -6225,44 +6319,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-11": [
-  {
-   "id": "ch11-pyramid-shapes-hook",
-   "title": "Pyramid shapes",
-   "trick": "**T**omorrow **B**etter or **U**h-oh: **T**riangle → **B**ell → **U**rn",
-   "meaning": [
-    "**T**riangle = expanding; **B**ell = stable; **U**rn = declining."
-   ],
-   "prompt": "Which age-pyramid shape shows a declining population?"
-  },
-  {
-   "id": "ch11-bide",
-   "title": "What changes population size",
-   "trick": "**BIDE**: **B**irths and **I**mmigrants come in, **D**eaths and **E**migrants go out",
-   "meaning": [
-    "$N_{t+1} = N_t + [(B + I) - (D + E)]$."
-   ],
-   "prompt": "Write the equation for population change."
-  },
-  {
-   "id": "ch11-signs",
-   "title": "Commensalism or amensalism?",
-   "trick": "**Com**mensalism = \"**Come** sit with me\" · **A**mensalism = \"**A**h, me hurt, you fine\"",
-   "meaning": [
-    "Commensalism **+/0**: the guest gains, the host is unaffected (orchid on mango). Amensalism **−/0**: one is harmed, the other unaffected."
-   ],
-   "prompt": "What are the signs for commensalism and amensalism?"
-  },
-  {
-   "id": "ch11-bide-hook",
-   "title": "BIDE",
-   "trick": "BIDE",
-   "meaning": [
-    "Births and Immigrants come in; Deaths and Emigrants go out."
-   ],
-   "card": true
   }
  ],
  "biology/ch-12": [
