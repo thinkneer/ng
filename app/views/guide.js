@@ -16,7 +16,7 @@ const day = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', mon
 export const ymd = (back = 0) => { const d = new Date(Date.now() - 4 * 3600e3); d.setDate(d.getDate() - back); // a day ends at 4 AM: a note after midnight still belongs to it
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
-const NOTHING = 'Nothing noted.'; // a day whose taps were all taken back
+export const NOTHING = 'Nothing noted.'; // a day whose taps were all taken back
 export const WENT = ['Loved it', 'It was okay', 'Too hard', 'Not today'];
 
 // A day's note is plain text: one "Label: a, b" line for each row used (taps, a time, a few words), then the words.
@@ -255,7 +255,16 @@ const noNet = (cards) => ({ title: guideName(), largeTitle: true, tab: 'home', b
   html: html`<div class="gd">${largeTitle(guideName(), { eyebrow: '' })}<div class="notice">${raw(icon('wifiOff'))}<div><strong>No connection just now.</strong> Today's tasks and notes need it. The cards work without it.</div></div>${raw(cards)}<p class="mt-3"><button class="btn btn--sm" type="button" data-retry>Try again</button></p></div>`,
   mount: (el) => { el.querySelector('[data-retry]').onclick = () => window.dispatchEvent(new HashChangeEvent('hashchange')); } });
 
+// A phone keeps the app open overnight: when it is looked at again on another day, the page about today is made anew (not over a line still being typed).
+let shownOn = '';
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible' || !shownOn || shownOn === ymd() || !/^#\/guide(\/(play|log(-\d+)?|cards-day))?$/.test(location.hash)) return;
+  if (/^Not saved/.test(document.querySelector('.gd [data-saved]')?.textContent || '')) return;
+  window.dispatchEvent(new HashChangeEvent('hashchange'));
+});
+
 export async function guide(route) {
+  shownOn = ymd();
   if (route.sub === 'play') return (await import('./guide-play.js')).guidePlay();
   if (/^cards-/.test(route.sub || '')) return (await import('./guide-cards.js')).guideCards(route.sub.slice(6));
   const mine = canSee();

@@ -171,6 +171,15 @@ async function privateGuide(page) {
   say(/9 h 30 min[^]*Seen: Two owls/.test(await page.locator('[data-seven] li').last().textContent()) && await page.locator('[data-seven] li:last-child [data-is="half"]').count() === 1, 'the last seven days miss today');
   await page.click('[data-today] [data-date]:nth-child(2)'); await page.waitForFunction(() => document.querySelector('[data-date]:nth-child(2)').getAttribute('aria-pressed') === 'true');
   say(await page.inputValue('#gd-words') === '' && !await page.locator('[data-tap][aria-pressed="true"]').count() && !await page.inputValue('[data-val="Left"]'), "yesterday shows today's note");
+  // another phone noted something while this page stood open: a tap here keeps it, and changes only its own row
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__hero'); await page.goto(BASE + '#/guide/log'); await page.waitForSelector('[data-tap="Mood|Good"]');
+  await page.evaluate(async () => { const { store } = await import('./app/store.js'); store.set('guide.local', store.get('guide.local').map((r) => (/^day:/.test(r.about) && r.id !== 'd1' ? { ...r, ask: r.ask.replace('Paint: Too hard', 'Paint: Loved it').replace('So: windy', 'So: windy\nAnd cold') } : r))); });
+  await page.click('[data-tap="Mood|Good"]'); await page.waitForFunction(async () => /Mood: Good/.test((await import('./app/store.js')).store.get('guide.local').find((r) => /^day:/.test(r.about) && r.id !== 'd1').ask));
+  await page.click('[data-tap="Mood|Good"]'); await saves(1, 'Walk: It was okay\nPaint: Loved it\nWeather: Sun, Wind\nLeft: 21:30\nBack: 07:00\nRoad: Bumpy\nSeen: Two owls\nSo: windy\nAnd cold');
+  // left open overnight: the front page is about the new day when it is looked at again
+  await page.goto(BASE + '#/guide'); await page.waitForSelector('.gd__startbtn:text("See your stars")');
+  await page.evaluate(() => { const real = Date.now; Date.now = () => real() + 864e5; window.realNow = real; document.dispatchEvent(new Event('visibilitychange')); });
+  await page.waitForSelector('.gd__startbtn:text-is("Start")', { timeout: 5000 }).catch(() => say(false, 'a page left open overnight still shows yesterday')); await page.evaluate(() => { Date.now = window.realNow; });
   // the pages, and the admin's own questions
   await page.goto(BASE + '#/guide'); await page.click('.gd__today a[href="#/guide/pages"]'); await page.waitForSelector('.gd .prose');
   say(/Front words/.test(await page.locator('.gd').innerText()) && await page.locator('.gd__art circle').count() === 1 && await page.locator('.gd .list__item').count() === 1, 'the pages are not drawn, or the page of taps is listed');

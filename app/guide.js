@@ -74,6 +74,7 @@ export async function load() {
     if (error) { if (isMissing(error)) return { pages: [], asks: [], missing: true }; throw error; }
     rows = data || [];
   }
+  seen.clear(); for (const r of rows) if (r.kind === 'ask' && isDaily(r)) seen.set(r.about, r.ask);
   const helper = !canSee() && await mayHelp();
   if (!canSee()) rows = rows.filter((r) => r.kind === 'page' || (helper && isDaily(r))); // the database sends them nothing else
   const all = rows.filter((r) => r.kind === 'page').sort((a, b) => a.sort - b.sort), said = rows.filter((r) => r.kind === 'ask');
@@ -178,17 +179,38 @@ export async function howTo(names) {
 // What the days are made of (020): one row (kind 'ask') for each 'about', so plain readers never get it: 'start' (the first
 // answers), 'day:<date>', 'week:<date>', and 'plan:<date>', which only the nightly run writes. Saving again changes the row.
 const isDaily = (r) => /^(start|(day|week|plan):\d{4}-\d\d-\d\d)$/.test(r.about || '');
+// Two phones may keep the same day, or a page may have stayed open for hours: only what was changed here goes into what is kept now, so nobody's notes are undone.
+const seen = new Map(); // about → the words the open page started from, or saved last
+const pieces = (about, text) => {
+  const out = new Map(), start = about === 'start';
+  for (const p of (text || '').split(start ? /\n*^(?=## )/m : '\n')) {
+    if (!p.trim() || p === 'Nothing noted.') continue;
+    const k = start ? p.match(/^## .+/)?.[0] || '' : p.match(/^([^:]{1,60}): /)?.[1] || p;
+    out.set(out.has(k) ? p : k, p);
+  }
+  return out;
+};
+export function merge(about, base, mine, now) {
+  if (!now || now === base) return mine;
+  const [b, m, n] = [base, mine, now].map((t) => pieces(about, t));
+  for (const k of new Set([...b.keys(), ...m.keys()])) if (m.get(k) !== b.get(k)) { if (m.has(k)) n.set(k, m.get(k)); else n.delete(k); }
+  return [...n].sort(([x], [y]) => (x !== '') - (y !== '')).map(([, p]) => p).join(about === 'start' ? '\n\n' : '\n') || 'Nothing noted.';
+}
 let last = Promise.resolve(); // one save after another, so two quick taps never cross
 export const saveNote = (about, text) => (last = last.catch(() => {}).then(async () => {
   text = text.trim().slice(0, 20000);
   if (!(await enabled())) {
-    const rows = store.get(LOCAL, []), old = rows.find((r) => r.about === about);
+    const rows = store.get(LOCAL, []), old = rows.find((r) => r.about === about), mine = text;
+    text = merge(about, seen.get(about), mine, old?.ask); seen.set(about, mine);
     if (old) store.set(LOCAL, rows.map((r) => (r === old ? { ...r, ask: text, status: 'open' } : r)));
     else store.set(LOCAL, [...rows, { id: crypto.randomUUID(), kind: 'ask', about, ask: text, body: '', status: 'open', created_at: new Date().toISOString() }]);
     return;
   }
-  const { error } = await within(15000, (await db()).rpc('private_note_save', { p_about: about, p_text: text }));
+  const c = await db(), now = await within(15000, c.from('private_notes').select('ask').eq('kind', 'ask').eq('about', about).limit(1));
+  if (now.error) throw now.error;
+  const { error } = await within(15000, c.rpc('private_note_save', { p_about: about, p_text: merge(about, seen.get(about), text, now.data[0]?.ask).slice(0, 20000) }));
   if (error) throw isMissing(error) ? new Error('One database step first: run the newest private guide file in the Supabase SQL editor.') : error;
+  seen.set(about, text);
 }));
 
 // Lines of its own in an activity: "play: <toy>" (a picture to touch), "open: <cards page>" (cards-<that>, one tap away), "time: 4" (minutes), "for: …" (what it helps).
