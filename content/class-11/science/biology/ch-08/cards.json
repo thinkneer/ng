@@ -1,0 +1,163 @@
+[
+ {
+  "id": "bacterium-card",
+  "kind": "figure",
+  "title": "A bacterial cell",
+  "svg": "ref: notes#bacterium",
+  "back": "Naked circular DNA, plasmids, 70S ribosomes, mesosome. No membrane-bound organelles.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "membrane-card",
+  "kind": "figure",
+  "title": "Fluid mosaic model",
+  "svg": "ref: notes#membrane",
+  "back": "Singer and Nicolson, 1972. Lipid bilayer, heads out; proteins drift sideways.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "mito-card",
+  "kind": "figure",
+  "title": "Mitochondrion",
+  "svg": "ref: notes#mitochondrion",
+  "back": "Two membranes. Cristae add surface. Matrix: circular DNA, 70S ribosomes. Makes ATP.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "chloroplast-card",
+  "kind": "figure",
+  "title": "Chloroplast",
+  "svg": "ref: notes#chloroplast",
+  "back": "Thylakoids in grana trap light. Stroma enzymes build sugar.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "nucleus-card",
+  "kind": "figure",
+  "title": "Nucleus",
+  "svg": "ref: notes#nucleus",
+  "back": "Double envelope with pores, chromatin, and a nucleolus that makes rRNA.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "cilium-card",
+  "kind": "figure",
+  "title": "Cilium: 9 + 2",
+  "svg": "ref: notes#cilium",
+  "back": "Nine doublets round two single tubules, inside a sheath.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "centriole-card",
+  "kind": "figure",
+  "title": "Centriole: 9 + 0",
+  "svg": "ref: notes#centriole",
+  "back": "Nine triplets joined by spokes to a hub. Forms basal bodies and spindle fibres.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "golgi-card",
+  "kind": "process",
+  "title": "Golgi apparatus",
+  "svg": "ref: notes#golgi",
+  "back": "In at the convex cis face, out at the concave trans face.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "four-card",
+  "kind": "compare",
+  "title": "Four kinds of chromosome",
+  "svg": "ref: notes#four-chromosomes",
+  "back": "Centromere in the middle, near it, near the end, at the end.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "plant-card",
+  "kind": "figure",
+  "title": "Plant cell",
+  "svg": "ref: notes#plant-cell",
+  "back": "Wall, plastids and a great central vacuole. Centrioles absent in almost all.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "animal-card",
+  "kind": "figure",
+  "title": "Animal cell",
+  "svg": "ref: notes#animal-cell",
+  "back": "No wall and no plastids. A centrosome with two centrioles.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "chromosome-card",
+  "kind": "figure",
+  "title": "Parts of a chromosome",
+  "svg": "ref: notes#chromosome",
+  "back": "Centromere holds two chromatids; kinetochores are discs on its sides.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ribosome-card",
+  "kind": "formula",
+  "title": "Two ribosomes",
+  "tex": "\\begin{gathered}50S+30S\\to 70S\\\\60S+40S\\to 80S\\end{gathered}",
+  "legend": [
+   "70S = bacteria, mitochondria, chloroplasts",
+   "80S = cytoplasm of eukaryotes"
+  ],
+  "back": "S measures sinking in a centrifuge, not weight, so the numbers do not add up.",
+  "stars": 3,
+  "tags": [
+   "1-mark"
+  ]
+ },
+ {
+  "id": "endo-card",
+  "kind": "mnemonic",
+  "title": "Every Good Line Volunteers",
+  "tex": "\\begin{gathered}\\textbf{E}\\text{very }\\textbf{G}\\text{ood}\\\\\\textbf{L}\\text{ine }\\textbf{V}\\text{olunteers}\\end{gathered}",
+  "back": "ER, Golgi, Lysosome, Vacuole: the endomembrane system.",
+  "stars": 2,
+  "tags": [
+   "1-mark"
+  ]
+ }
+]

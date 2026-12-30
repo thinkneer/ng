@@ -10127,12 +10127,179 @@
                       "number": 8,
                       "title": "Cell: The Unit of Life",
                       "unit": "III",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III Cell: Structure and Functions = 15 marks (shared by Ch 8–10, CBSE 2026–27)",
+                      "summary": "Six cells in trouble, each with one broken part. Bacterium, plant cell and animal cell opened organelle by organelle with one question: what stops if this part breaks?",
+                      "questions": 30,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 7,
+                        "case": 2,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 26,
+                        "mnemonic": 4,
+                        "numerical": 2,
+                        "graph": 1,
+                        "compare": 2,
+                        "figure": 12,
+                        "draw": 8,
+                        "video": 5,
+                        "fill": 4,
+                        "steps": 2
+                      },
+                      "words": 4355,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kebo108",
+                        "pages": [
+                          3,
+                          18
+                        ],
+                        "start_at": "All organisms are composed",
+                        "end_before": "SUMMARY",
+                        "skip": [
+                          {
+                            "from": "White blood cells",
+                            "to": "Figure 8.1 Diagram"
+                          },
+                          {
+                            "from": "Rough endoplasmic",
+                            "to": "Figure 8.3 Diagram"
+                          }
+                        ],
+                        "sections": [
+                          {
+                            "at": "Unicellular organisms are capable",
+                            "notes": "What makes a cell alive"
+                          },
+                          {
+                            "at": "In 1838, Matthias",
+                            "notes": "The cell theory"
+                          },
+                          {
+                            "at": "You have earlier observed",
+                            "notes": "Two plans: prokaryotic and eukaryotic"
+                          },
+                          {
+                            "at": "Cells differ greatly in size",
+                            "notes": "How big is a cell?"
+                          },
+                          {
+                            "at": "The prokaryotic cells are represented",
+                            "notes": "Inside a bacterium"
+                          },
+                          {
+                            "at": "8.4.1",
+                            "notes": "The envelope: three layers"
+                          },
+                          {
+                            "at": "A special membranous structure",
+                            "notes": "Folds, whips and bristles"
+                          },
+                          {
+                            "at": "The eukaryotes include all",
+                            "notes": "Plant cell and animal cell"
+                          },
+                          {
+                            "at": "8.5.1",
+                            "notes": "The membrane: two sheets of fat"
+                          },
+                          {
+                            "at": "An improved model",
+                            "notes": "The membrane flows"
+                          },
+                          {
+                            "at": "One of the most important",
+                            "notes": "Three ways across"
+                          },
+                          {
+                            "at": "8.5.2",
+                            "notes": "The wall outside the membrane"
+                          },
+                          {
+                            "at": "8.5.3",
+                            "notes": "A team of membranes"
+                          },
+                          {
+                            "at": "8.5.3.1",
+                            "notes": "ER: the factory floor"
+                          },
+                          {
+                            "at": "8.5.3.2",
+                            "notes": "Golgi: pack, change, send"
+                          },
+                          {
+                            "at": "These are membrane bound vesicular",
+                            "notes": "Lysosomes: the breakers"
+                          },
+                          {
+                            "at": "The vacuole is the membrane-bound",
+                            "notes": "Vacuoles: the stores"
+                          },
+                          {
+                            "at": "8.5.4",
+                            "notes": "Mitochondria: folded for power"
+                          },
+                          {
+                            "at": "8.5.5",
+                            "notes": "Plastids: three kinds"
+                          },
+                          {
+                            "at": "Majority of the chloroplasts",
+                            "notes": "Inside a chloroplast"
+                          },
+                          {
+                            "at": "8.5.6",
+                            "notes": "Ribosomes: 70S and 80S"
+                          },
+                          {
+                            "at": "8.5.7",
+                            "notes": "Cytoskeleton: the frame"
+                          },
+                          {
+                            "at": "8.5.8",
+                            "notes": "Cilia and flagella: 9 + 2"
+                          },
+                          {
+                            "at": "8.5.9",
+                            "notes": "Centrioles: 9 + 0"
+                          },
+                          {
+                            "at": "8.5.10",
+                            "notes": "The nucleus"
+                          },
+                          {
+                            "at": "You may recall that the",
+                            "notes": "Chromatin and chromosome"
+                          },
+                          {
+                            "at": "Based on the position",
+                            "notes": "Four kinds of chromosome"
+                          },
+                          {
+                            "at": "8.5.11",
+                            "notes": "Count the membranes"
+                          }
+                        ]
+                      },
+                      "cards": 14,
+                      "mnemonics": 9
                     },
                     {
                       "id": "ch-09",
@@ -10307,10 +10474,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 7,
-                "mustknow": 7,
-                "formulas": 7,
-                "questions": 7,
+                "notes": 8,
+                "mustknow": 8,
+                "formulas": 8,
+                "questions": 8,
                 "chapters": 19
               },
               "exam_mode": "built"
@@ -18452,7 +18619,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 4
+                      "mnemonics": 9
                     }
                   ]
                 },

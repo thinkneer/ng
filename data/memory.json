@@ -4265,6 +4265,92 @@
    "prompt": "List the five measures to prevent drug and alcohol abuse."
   }
  ],
+ "biology/ch-08": [
+  {
+   "id": "theory-order",
+   "title": "Who said what in the cell theory?",
+   "trick": "**D**en of plants, **W**an of animals, **V**irchow for division",
+   "meaning": [
+    "Schlei**d**en: plants. Sch**w**ann: animals. **V**irchow: new cells from old."
+   ],
+   "prompt": "Match Schleiden, Schwann and Virchow with their part of the cell theory."
+  },
+  {
+   "id": "endo-team",
+   "title": "Who is in the endomembrane team?",
+   "trick": "**E**very **G**ood **L**ine **V**olunteers",
+   "meaning": [
+    "**E**R, **G**olgi, **L**ysosome, **V**acuole.",
+    "Mitochondria, chloroplasts and peroxisomes work alone."
+   ],
+   "prompt": "Name the four members of the endomembrane system."
+  },
+  {
+   "id": "leuco-three",
+   "title": "Which leucoplast stores what?",
+   "trick": "**Am**y ate **st**arch, **El**aine ate **oil**, **Al** ate **protein**",
+   "meaning": [
+    "**Am**yloplast: starch, as in potato.",
+    "**El**aioplast: oils and fats. **Al**europlast: proteins."
+   ],
+   "prompt": "What do amyloplasts, elaioplasts and aleuroplasts store?"
+  },
+  {
+   "id": "nine-count",
+   "title": "Doublets or triplets?",
+   "trick": "**C**ilium is a **c**ouple, **c**entr**i**ole has **i**ts **i**nfant too: 2, then 3",
+   "meaning": [
+    "Cilium and flagellum: nine **doublets** and two in the centre, 9 + 2.",
+    "Centriole: nine **triplets** and none in the centre, 9 + 0."
+   ],
+   "prompt": "How are the microtubules arranged in a cilium and in a centriole?"
+  },
+  {
+   "id": "ch08-swiss-cheese",
+   "title": "Who makes the holes in Swiss cheese?",
+   "trick": "**P**opping **S**wiss **h**oles",
+   "meaning": [
+    "***P**ropionibacterium **sh**armanii* releases lots of CO₂, which leaves the big holes. Roquefort is ripened by fungi."
+   ],
+   "prompt": "Which bacterium makes the large holes in Swiss cheese?"
+  },
+  {
+   "id": "ch08-acids-and-drugs",
+   "title": "Acids and drugs from microbes",
+   "trick": "**C**A · **A**A · **B**C · **S**M · **C**T: \"**C**itric **A**unty, **A**cetic **A**unty, **B**utyric **C**ousin, **S**tatin **M**ama, **C**yclosporin **T**ai\"",
+   "meaning": [
+    "Citric acid–***A**spergillus*; acetic–***A**cetobacter*; butyric–***C**lostridium*; statins–***M**onascus*; cyclosporin A–***T**richoderma*."
+   ],
+   "prompt": "Which microbe gives statins?"
+  },
+  {
+   "id": "ch08-methanogens",
+   "title": "Where methanogens live",
+   "trick": "**M**ethane **M**akers live in the **R**umen and the **S**ludge",
+   "meaning": [
+    "***M**ethanobacterium* (methanogens) work anaerobically on cellulose in cattle **rumen** and in the anaerobic **sludge** of STPs; dung is rich in them."
+   ],
+   "prompt": "Name a methanogen and two places it is found."
+  },
+  {
+   "id": "ch08-cyanobacteria",
+   "title": "Nitrogen-fixing cyanobacteria",
+   "trick": "**A N**ew **O**scar for rice",
+   "meaning": [
+    "***A**nabaena*, ***N**ostoc*, ***O**scillatoria*: biofertilisers in paddy (rice) fields."
+   ],
+   "prompt": "Name three nitrogen-fixing cyanobacteria."
+  },
+  {
+   "id": "endo-card",
+   "title": "Every Good Line Volunteers",
+   "trick": "Every Good Line Volunteers",
+   "meaning": [
+    "ER, Golgi, Lysosome, Vacuole: the endomembrane system."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5950,44 +6036,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-08": [
-  {
-   "id": "ch08-swiss-cheese",
-   "title": "Who makes the holes in Swiss cheese?",
-   "trick": "**P**opping **S**wiss **h**oles",
-   "meaning": [
-    "***P**ropionibacterium **sh**armanii* releases lots of CO₂, which leaves the big holes. Roquefort is ripened by fungi."
-   ],
-   "prompt": "Which bacterium makes the large holes in Swiss cheese?"
-  },
-  {
-   "id": "ch08-acids-and-drugs",
-   "title": "Acids and drugs from microbes",
-   "trick": "**C**A · **A**A · **B**C · **S**M · **C**T: \"**C**itric **A**unty, **A**cetic **A**unty, **B**utyric **C**ousin, **S**tatin **M**ama, **C**yclosporin **T**ai\"",
-   "meaning": [
-    "Citric acid–***A**spergillus*; acetic–***A**cetobacter*; butyric–***C**lostridium*; statins–***M**onascus*; cyclosporin A–***T**richoderma*."
-   ],
-   "prompt": "Which microbe gives statins?"
-  },
-  {
-   "id": "ch08-methanogens",
-   "title": "Where methanogens live",
-   "trick": "**M**ethane **M**akers live in the **R**umen and the **S**ludge",
-   "meaning": [
-    "***M**ethanobacterium* (methanogens) work anaerobically on cellulose in cattle **rumen** and in the anaerobic **sludge** of STPs; dung is rich in them."
-   ],
-   "prompt": "Name a methanogen and two places it is found."
-  },
-  {
-   "id": "ch08-cyanobacteria",
-   "title": "Nitrogen-fixing cyanobacteria",
-   "trick": "**A N**ew **O**scar for rice",
-   "meaning": [
-    "***A**nabaena*, ***N**ostoc*, ***O**scillatoria*: biofertilisers in paddy (rice) fields."
-   ],
-   "prompt": "Name three nitrogen-fixing cyanobacteria."
   }
  ],
  "biology/ch-09": [
