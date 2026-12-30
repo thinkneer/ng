@@ -172,6 +172,7 @@ chapter's own text (the story or the poem), split into **our** notes sections, w
 | Class 11 Chemistry · ch-02 Structure of Atom (two columns and equations; 31 sections linked; reflow only, no bookmap.json) | kech102 | 1–45 | 2026-12-30 |
 | Class 11 Chemistry · ch-03 Classification of Elements and Periodicity (two columns; 28 sections linked; reflow only, no bookmap.json) | kech103 | 1–22 | 2026-12-30 |
 | Class 11 Chemistry · ch-05 Thermodynamics (two columns and equations; 34 sections linked; reflow only, no bookmap.json) | kech105 | 1–28 | 2026-12-31 |
+| Class 11 Chemistry · ch-06 Equilibrium (two columns and equations; 34 sections linked; reflow only, no bookmap.json) | kech106 | 1–47 | 2026-12-31 |
 | Class 11 Biology · ch-17 Locomotion and Movement (start at the first body words, end before "SUMMARY"; 19 sections linked on numbered headings or first words of paragraphs; reflow only, no bookmap.json) | kebo117 | 1–11 | 2026-12-30 |
 | Class 11 Biology · ch-12 Respiration in Plants (start at the first body words, end before "SUMMARY"; the schemes of Figs 12.1 to 12.3 leave loose labels; 18 sections linked; reflow only, no bookmap.json) | kebo112 | 1–12 | 2026-12-30 |
 | Class 11 Biology · ch-11 Photosynthesis in Higher Plants (start at the first body words, end before "SUMMARY"; Table 11.1 skipped up to 11.10; the sidebar contents on page 3 mix with the body, not skippable; 24 sections linked on first words; reflow only, no bookmap.json) | kebo111 | 3–21 | 2026-12-30 |
