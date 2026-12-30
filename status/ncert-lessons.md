@@ -342,3 +342,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+### 30 Dec 2026 · Class 11 Biology ch-09 Biomolecules
+- A chemistry chapter becomes a biology one when every molecule answers *what does its shape let it do?* Pairs with one difference carry it: potato and cotton, ghee and til oil, enzyme and look-alike.
+- Four `ng-graph` in a row work for enzymes because each asks a new question; put the rival's curve beside the free one so the shared Vmax can be seen.
+- Leader pins at x = 66 and 274 with the drawing between them never cover a label; write a label above or below an arrow, not between two drawings.
+- Recipe: a skip anchor is the first text piece of a line (`CH OH2`), not the whole line that `items.txt` prints.
+- Read the CBSE line for *topics excluded*: the bonds between monomers are only named here.
