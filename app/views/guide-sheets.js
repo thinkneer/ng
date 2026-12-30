@@ -5,7 +5,7 @@
 import { raw, icon, esc, html, largeTitle, toast, haptic } from '../ui.js';
 import { errText } from '../db.js';
 import { saveNote, planFor, guideName, isMoment } from '../guide.js';
-import { ymd, read, span, mins, groupsOf, readStart, writeStart, everyRow, WENT } from './guide.js';
+import { ymd, read, span, mins, groupsOf, readStart, writeStart, everyRow, WENT, NOTHING } from './guide.js';
 
 const page = (title, inner, mount) => ({ title, largeTitle: true, tab: 'home', back: '#/guide', backLabel: guideName(), html: html`<div class="gd">${largeTitle(title, { eyebrow: '' })}<section class="gd__today" data-box>${raw(inner)}</section></div>`, mount: (el) => mount(el.querySelector('[data-box]')) });
 const short = (d) => new Date(`${d}T12:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
@@ -39,7 +39,7 @@ const range = (list, show) => { const a = Math.min(...list), b = Math.max(...lis
 /** What was noted from a date on: [{ title, rows: [[label, text]] , each: [text] }], empty parts left out. */
 export function summaryOf(st, from, ownWords) {
   const labels = new Set(st.taps.map((t) => t.label));
-  const days = st.days.filter((d) => d.date >= from).map((d) => ({ date: d.date, ...read(st.taps, d.ask) })).sort((a, b) => a.date.localeCompare(b.date));
+  const days = st.days.filter((d) => d.date >= from && d.ask !== NOTHING).map((d) => ({ date: d.date, ...read(st.taps, d.ask) })).sort((a, b) => a.date.localeCompare(b.date));
   const picked = (d, t) => (t.kind === 'taps' ? t.options.filter((o) => d.on.has(`${t.label}|${o}`)) : [d.val.get(t.label)].filter(Boolean));
   const count = (t) => { const n = t.options.map((o) => [o, days.filter((d) => d.on.has(`${t.label}|${o}`)).length]).filter(([, k]) => k), noted = days.filter((d) => picked(d, t).length).length; return n.length ? `${n.map(([o, k]) => `${o} ${k}`).join(' · ')} (${many(noted)} noted)` : ''; };
   const parts = [];
