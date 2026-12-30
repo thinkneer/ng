@@ -2836,6 +2836,29 @@
    ]
   },
   {
+   "id": "molar-mass",
+   "word": "molar mass",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOH-lar mass",
+   "short": "the mass of one mole of a substance, in g mol⁻¹",
+   "senses": [
+    {
+     "meaning": "The mass of one mole of a substance in grams. Its number equals the atomic, molecular or formula mass in u.",
+     "example": "The molar mass of water is 18 g mol⁻¹.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "The unit is g mol⁻¹, not u.",
+   "related": [
+    "mole",
+    "molecular-mass"
+   ]
+  },
+  {
    "id": "molarity",
    "word": "molarity",
    "kind": "term",
@@ -2860,6 +2883,30 @@
    ]
   },
   {
+   "id": "mole",
+   "word": "mole",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mohl",
+   "short": "the SI unit of amount: 6.022 × 10²³ particles",
+   "senses": [
+    {
+     "meaning": "The SI unit of amount of substance. One mole holds exactly 6.02214076 × 10²³ elementary entities: atoms, molecules, ions, electrons or others.",
+     "example": "A mole of water is only 18 mL.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From German Mol, short for Molekül; Latin moles means a mass.",
+   "tip": "Say which particle you count: a mole of O₂ has two moles of O atoms.",
+   "related": [
+    "molar-mass",
+    "molarity"
+   ]
+  },
+  {
    "id": "mole-fraction",
    "word": "mole fraction",
    "kind": "term",
@@ -2880,6 +2927,27 @@
    "related": [
     "molarity",
     "raoults-law"
+   ]
+  },
+  {
+   "id": "molecular-formula",
+   "word": "molecular formula",
+   "kind": "term",
+   "pos": "noun",
+   "short": "the actual number of each atom in a molecule",
+   "senses": [
+    {
+     "meaning": "A formula that shows the exact number of atoms of each element in one molecule of a compound.",
+     "example": "The molecular formula of glucose is C₆H₁₂O₆.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "It is a whole-number multiple of the empirical formula.",
+   "related": [
+    "empirical-formula"
    ]
   },
   {

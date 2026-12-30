@@ -785,6 +785,27 @@
    ]
   },
   {
+   "id": "scientific-notation",
+   "word": "scientific notation",
+   "kind": "term",
+   "pos": "noun",
+   "short": "writing a number as N × 10ⁿ, with N from 1 to below 10",
+   "senses": [
+    {
+     "meaning": "A way of writing very large or very small numbers as N × 10ⁿ, where N lies between 1 and 10 and n is a whole number.",
+     "example": "In scientific notation 0.00052 is 5.2 × 10⁻⁴.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "All digits of N are significant.",
+   "related": [
+    "significant-figures"
+   ]
+  },
+  {
    "id": "scintillation",
    "word": "scintillation",
    "kind": "term",
@@ -2517,6 +2538,28 @@
     "discourse marker"
    ],
    "origin": "Signal, Latin signum, 'sign, mark'."
+  },
+  {
+   "id": "significant-figures",
+   "word": "significant figures",
+   "kind": "term",
+   "pos": "noun",
+   "short": "the certain digits of a value plus one uncertain digit",
+   "senses": [
+    {
+     "meaning": "The meaningful digits of a measured value: all that are known with certainty and the last one, which is estimated.",
+     "example": "A mass of 2.50 g has three significant figures.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "Zeros in front of the first non-zero digit do not count.",
+   "related": [
+    "precision",
+    "scientific-notation"
+   ]
   },
   {
    "id": "signify",
@@ -5474,6 +5517,51 @@
    "origin": "Latin index, 'forefinger, one that points out'.",
    "related": [
     "share"
+   ]
+  },
+  {
+   "id": "stoichiometric-coefficient",
+   "word": "stoichiometric coefficient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STOY-kee-oh-MET-rik",
+   "short": "the number in front of a formula in a balanced equation",
+   "senses": [
+    {
+     "meaning": "The number written before a formula in a balanced equation. It gives the ratio of molecules, or moles, that react or form.",
+     "example": "In 2H₂ + O₂ → 2H₂O the stoichiometric coefficient of oxygen is 1.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "Never change the small numbers inside a formula to balance.",
+   "related": [
+    "stoichiometry"
+   ]
+  },
+  {
+   "id": "stoichiometry",
+   "word": "stoichiometry",
+   "kind": "term",
+   "pos": "noun",
+   "say": "stoy-kee-OM-i-tree",
+   "short": "working out amounts in a chemical reaction",
+   "senses": [
+    {
+     "meaning": "The calculation of the masses, and sometimes the volumes, of reactants and products in a reaction.",
+     "example": "Stoichiometry tells how much oxygen a rocket must carry for its fuel.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek stoicheion, element, and metron, measure.",
+   "related": [
+    "stoichiometric-coefficient",
+    "limiting-reagent"
    ]
   },
   {

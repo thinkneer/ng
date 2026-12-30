@@ -1,0 +1,140 @@
+{
+ "$schema": "../../../../schemas/subject.schema.json",
+ "id": "chemistry",
+ "name": "Chemistry",
+ "code": "043",
+ "class": "11",
+ "stream": "science",
+ "syllabus_year": "2026-27",
+ "theory_marks": 70,
+ "internal_marks": 30,
+ "internal_note": "Practicals 30: volumetric analysis 8, salt analysis 8, content-based experiment 6, project work 4, class record and viva 4 (CBSE Class XI scheme). The school sets the day and the tasks.",
+ "duration_minutes": 180,
+ "colour": "0E8A7E",
+ "units": [
+  {
+   "id": "1",
+   "name": "Some Basic Concepts of Chemistry",
+   "colour": "0E8A7E",
+   "marks": 7,
+   "chapters": [
+    {
+     "id": "ch-01",
+     "number": 1,
+     "title": "Some Basic Concepts of Chemistry"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "name": "Structure of Atom",
+   "colour": "1F5FAD",
+   "marks": 9,
+   "chapters": [
+    {
+     "id": "ch-02",
+     "number": 2,
+     "title": "Structure of Atom"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "name": "Classification of Elements and Periodicity in Properties",
+   "colour": "6A3FA0",
+   "marks": 6,
+   "chapters": [
+    {
+     "id": "ch-03",
+     "number": 3,
+     "title": "Classification of Elements and Periodicity in Properties"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "name": "Chemical Bonding and Molecular Structure",
+   "colour": "B0204F",
+   "marks": 7,
+   "chapters": [
+    {
+     "id": "ch-04",
+     "number": 4,
+     "title": "Chemical Bonding and Molecular Structure"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "name": "Chemical Thermodynamics",
+   "colour": "C2571A",
+   "marks": 9,
+   "chapters": [
+    {
+     "id": "ch-05",
+     "number": 5,
+     "title": "Thermodynamics"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "name": "Equilibrium",
+   "colour": "2B6F8F",
+   "marks": 7,
+   "chapters": [
+    {
+     "id": "ch-06",
+     "number": 6,
+     "title": "Equilibrium"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "name": "Redox Reactions",
+   "colour": "8A6D00",
+   "marks": 4,
+   "chapters": [
+    {
+     "id": "ch-07",
+     "number": 7,
+     "title": "Redox Reactions"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "name": "Organic Chemistry: Some Basic Principles and Techniques",
+   "colour": "2E8B3A",
+   "marks": 11,
+   "chapters": [
+    {
+     "id": "ch-08",
+     "number": 8,
+     "title": "Organic Chemistry: Some Basic Principles and Techniques"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "name": "Hydrocarbons",
+   "colour": "9A4A1E",
+   "marks": 10,
+   "chapters": [
+    {
+     "id": "ch-09",
+     "number": 9,
+     "title": "Hydrocarbons"
+    }
+   ]
+  }
+ ],
+ "not_in_syllabus": [
+  "States of Matter: Gases and Liquids (CBSE lists the gaseous state for formative work only)",
+  "Hydrogen",
+  "The s-Block Elements (formative work only)",
+  "The p-Block Elements (formative work only)",
+  "Environmental Chemistry"
+ ]
+}

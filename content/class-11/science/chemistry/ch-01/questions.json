@@ -1,0 +1,747 @@
+[
+ {
+  "id": "chem11-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Significant figures",
+  "stem": "The number of significant figures in 0.00450 g is",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": "B",
+  "hint": "Start at the first digit that is not zero.",
+  "model_answer": "**(b) 3** 4, 5 and the last zero, which stands after the decimal point."
+ },
+ {
+  "id": "chem11-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "SI prefixes",
+  "stem": "A blood cell is 7.0 µm wide. In metres this is",
+  "options": [
+   "$7.0\\times10^{-3}$",
+   "$7.0\\times10^{-6}$",
+   "$7.0\\times10^{-9}$",
+   "$7.0\\times10^{6}$"
+  ],
+  "answer": "B",
+  "hint": "Micro stands for a millionth.",
+  "model_answer": "**(b) $7.0\\times10^{-6}$** 1 µm is $10^{-6}$ m."
+ },
+ {
+  "id": "chem11-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Atoms in a mass",
+  "stem": "Which of these holds the largest number of atoms?",
+  "options": [
+   "1 g of Fe",
+   "1 g of Mg",
+   "1 g of Ag",
+   "1 g of He"
+  ],
+  "answer": "D",
+  "hint": "Same mass: whose atoms are lightest?",
+  "model_answer": "**(d) 1 g of He** 1 ÷ 4 = 0.25 mol of atoms; the others have far less."
+ },
+ {
+  "id": "chem11-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Laws of combination",
+  "stem": "Which pair shows the law of multiple proportions?",
+  "options": [
+   "H₂O and H₂S",
+   "CO and CO₂",
+   "NaCl and KCl",
+   "NH₃ and PH₃"
+  ],
+  "answer": "B",
+  "hint": "You need the same two elements twice.",
+  "model_answer": "**(b) CO and CO₂** For 12 g of C there are 16 g and 32 g of O, 1 : 2."
+ },
+ {
+  "id": "chem11-01-q05",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mole concept",
+  "stem": "The number of **atoms** in 9.0 g of water is",
+  "options": [
+   "$3.011\\times10^{23}$",
+   "$6.022\\times10^{23}$",
+   "$9.033\\times10^{23}$",
+   "$1.807\\times10^{24}$"
+  ],
+  "answer": "C",
+  "hint": "First molecules, then three atoms in each.",
+  "model_answer": "**(c) $9.033\\times10^{23}$** 0.50 mol of molecules, 1.5 mol of atoms."
+ },
+ {
+  "id": "chem11-01-q06",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Empirical formula",
+  "stem": "Which two compounds have the same empirical formula?",
+  "options": [
+   "C₂H₂ and C₂H₄",
+   "C₆H₁₂O₆ and CH₃COOH",
+   "CO and CO₂",
+   "H₂O and H₂O₂"
+  ],
+  "answer": "B",
+  "hint": "Divide each formula by its largest common factor.",
+  "model_answer": "**(b) C₆H₁₂O₆ and CH₃COOH** Both are CH₂O."
+ },
+ {
+  "id": "chem11-01-q07",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Concentration and temperature",
+  "stem": "Which concentration changes when a solution is warmed?",
+  "options": [
+   "molality",
+   "mole fraction",
+   "mass per cent",
+   "molarity"
+  ],
+  "answer": "D",
+  "hint": "Which one uses a volume?",
+  "model_answer": "**(d) molarity** The volume grows, so moles per litre fall."
+ },
+ {
+  "id": "chem11-01-q08",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Limiting reagent",
+  "stem": "4.0 g of H₂ and 4.0 g of O₂ react as far as they can. The mass of water formed is",
+  "options": [
+   "4.5 g",
+   "8.0 g",
+   "18 g",
+   "36 g"
+  ],
+  "answer": "A",
+  "hint": "2H₂ + O₂ → 2H₂O. Compare moles ÷ coefficient.",
+  "model_answer": "**(a) 4.5 g** O₂ is only 0.125 mol and limits; it gives 0.25 mol, 4.5 g, of water."
+ },
+ {
+  "id": "chem11-01-q09",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Formula mass",
+  "stem": "**Assertion (A):** We speak of the formula mass of sodium chloride, not of its molecular mass.<br>**Reason (R):** Solid sodium chloride consists of Na⁺ and Cl⁻ ions in a three-dimensional structure and has no separate molecules.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "hint": "What are the particles in a grain of salt?",
+  "model_answer": "**(a).** No molecule, so no molecular mass; one formula unit is added up."
+ },
+ {
+  "id": "chem11-01-q10",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Average atomic mass",
+  "stem": "**Assertion (A):** The atomic mass of chlorine is given as 35.5 u, although no chlorine atom has this mass.<br>**Reason (R):** Chlorine gas consists of molecules of two atoms.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "hint": "Is the second sentence the cause of the first?",
+  "model_answer": "**(b).** Both are true. The cause of 35.5 is the mixture of two isotopes."
+ },
+ {
+  "id": "chem11-01-q11",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Limiting reagent",
+  "stem": "**Assertion (A):** The reactant present in the smaller mass is always the limiting reagent.<br>**Reason (R):** To find the limiting reagent, moles of each reactant are compared after division by its coefficient.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "hint": "Think of the rail: which had fewer grams, which was left over?",
+  "model_answer": "**(d).** A is false: 3.0 kg of Al is in excess with 8.0 kg of Fe₂O₃."
+ },
+ {
+  "id": "chem11-01-q12",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Amount and concentration",
+  "stem": "How are 0.20 mol of KNO₃ and 0.20 M KNO₃ different?",
+  "hint": "One is an amount, one is an amount in a volume.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\n**0.20 mol KNO₃** is an <u>amount of substance</u>: 0.20 × 101 = 20.2 g of the solid.\n\n**0.20 M KNO₃** is a <u>concentration</u>: <mark>0.20 mol in every litre of solution</mark>. How much solute you have depends on the volume you take.\n\n:::tip Your answer must contain\n- amount against concentration\n- “litre of solution”\n:::\n\n**Marks are lost for:** writing “litre of water” for a molar solution.",
+  "scheme": [
+   {
+    "step": "0.20 mol as an amount, 20.2 g",
+    "marks": 1
+   },
+   {
+    "step": "0.20 M as moles per litre of solution",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q13",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of multiple proportions",
+  "stem": "Sulphur forms two oxides. In one, 32 g of sulphur is joined to 32 g of oxygen, in the other 32 g of sulphur to 48 g of oxygen. Which law do the data show? State it.",
+  "hint": "The sulphur is already fixed.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Law of multiple proportions:** if two elements form more than one compound, the <u>masses of one element that combine with a fixed mass of the other</u> are in the <u>ratio of small whole numbers</u>.\n\nHere for 32 g of S:\n\nO : O = 32 : 48 = <mark>2 : 3</mark>\n\n(The oxides are SO₂ and SO₃.)\n\n:::tip Your answer must contain\n- name of the law\n- “fixed mass”\n- ratio 2 : 3\n:::\n\n**Marks are lost for:** leaving out “fixed mass”.",
+  "scheme": [
+   {
+    "step": "Statement with the name",
+    "marks": 1
+   },
+   {
+    "step": "Ratio 2 : 3 shown",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q14",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Unit factors",
+  "stem": "The density of mercury is 13.6 g cm⁻³. Convert it to the SI unit kg m⁻³ with unit factors.",
+  "hint": "Cube the whole factor for the length.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** 13.6 g cm⁻³\n\n**Unit factors:** 1 kg = 1000 g and 1 m = 100 cm, so <u>1 m³ = 10⁶ cm³</u>\n\n**Solution:**\n\n$$13.6\\,\\frac{\\text{g}}{\\text{cm}^3}\\times\\frac{1\\,\\text{kg}}{10^3\\,\\text{g}}\\times\\frac{10^6\\,\\text{cm}^3}{1\\,\\text{m}^3}$$\n\n$$\\boxed{1.36\\times10^{4}\\ \\text{kg m}^{-3}}$$\n\n:::tip Your answer must contain\n- 1 m³ = 10⁶ cm³\n- units that cancel\n:::\n\n**Marks are lost for:** using 100 in place of 100³.",
+  "scheme": [
+   {
+    "step": "Both unit factors, the length cubed",
+    "marks": 1
+   },
+   {
+    "step": "1.36 × 10⁴ kg m⁻³",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q15",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Significant figures",
+  "stem": "Give each result with the right number of digits: (a) 0.02460 × 18.0 (b) 12.62 + 0.4 + 3.055",
+  "hint": "One rule looks at figures, the other at decimal places.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** 0.02460 × 18.0 = 0.4428\n\nThe fewest <u>significant figures</u> are three (18.0): <mark>0.443</mark>\n\n**(b)** 12.62 + 0.4 + 3.055 = 16.075\n\nThe fewest <u>decimal places</u> are one (0.4): <mark>16.1</mark>\n\n:::tip Your answer must contain\n- the reason for each\n- rounding at the end\n:::\n\n**Marks are lost for:** counting significant figures in an addition.",
+  "scheme": [
+   {
+    "step": "(a) 0.443 with reason",
+    "marks": 1
+   },
+   {
+    "step": "(b) 16.1 with reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q16",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Parts per million",
+  "stem": "Water from a well has 1.5 ppm of fluoride by mass. (a) Express this in per cent. (b) How many milligrams of fluoride are in 2.0 kg of this water?",
+  "hint": "ppm: grams in a million grams.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** 1.5 ppm = 1.5 g in 10⁶ g of water\n\n$$\\frac{1.5}{10^{6}}\\times100=\\boxed{1.5\\times10^{-4}\\ \\%}$$\n\n**(b)** In 2.0 kg = 2000 g:\n\n$$2000\\times\\frac{1.5}{10^{6}}=3.0\\times10^{-3}\\ \\text{g}$$\n\nthat is <mark>3.0 mg</mark>.\n\n:::tip Your answer must contain\n- ppm written as a fraction of 10⁶\n- unit mg\n:::\n\n**Marks are lost for:** taking 1.5 ppm as 1.5 %.",
+  "scheme": [
+   {
+    "step": "1.5 × 10⁻⁴ %",
+    "marks": 1
+   },
+   {
+    "step": "3.0 mg",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q17",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Empirical and molecular formula",
+  "stem": "A black oxide of iron has 72.4 % iron and 27.6 % oxygen. Its molar mass is 231.6 g mol⁻¹. Find its empirical and molecular formula. (Fe = 55.85, O = 16.00)",
+  "hint": "A ratio of 1.33 must not be rounded to 1.",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** Fe 72.4 %, O 27.6 %, M = 231.6 g mol⁻¹<br>**To find:** empirical and molecular formula\n\n**Solution:** <u>Take 100 g.</u>\n\nFe: 72.4 ÷ 55.85 = 1.296 mol\n\nO: 27.6 ÷ 16.00 = 1.725 mol\n\nDivide by the smallest: Fe : O = 1 : 1.33\n\nMultiply by 3: <u>Fe : O = 3 : 4</u>\n\nEmpirical formula: <mark>Fe₃O₄</mark>, mass 3 × 55.85 + 4 × 16.00 = 231.6\n\n$$n=\\frac{231.6}{231.6}=1$$\n\nMolecular formula: $\\boxed{\\text{Fe}_3\\text{O}_4}$\n\n:::tip Your answer must contain\n- moles of both\n- × 3 to get whole numbers\n- n = 1\n:::\n\n**Marks are lost for:** rounding 1.33 to 1 and writing FeO.",
+  "scheme": [
+   {
+    "step": "Moles of Fe and O",
+    "marks": 1
+   },
+   {
+    "step": "Ratio 3 : 4, empirical formula",
+    "marks": 1
+   },
+   {
+    "step": "n = 1, molecular formula",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q18",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Making a solution",
+  "stem": "(a) What mass of glucose (180 g mol⁻¹) is needed for 500 mL of a 0.28 M solution? (b) How much of it must be diluted to get 100 mL of 0.070 M?",
+  "hint": "n = M × V in litres; then M₁V₁ = M₂V₂.",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(a) Given:** V = 0.500 L, M = 0.28 mol L⁻¹\n\n**Formula:** n = M × V\n\nn = 0.28 × 0.500 = <u>0.14 mol</u>\n\nMass = 0.14 × 180\n\n$$\\boxed{25.2\\ \\text{g}}$$\n\n**(b) Formula:** $M_1V_1=M_2V_2$\n\n$$V_1=\\frac{0.070\\times100}{0.28}$$\n\n$$\\boxed{25\\ \\text{mL}}$$\n\nTake 25 mL and <mark>add water up to 100 mL</mark>.\n\n:::tip Your answer must contain\n- volume in litres in (a)\n- the dilution formula\n- “up to 100 mL”\n:::\n\n**Marks are lost for:** adding 100 mL of water to the 25 mL.",
+  "scheme": [
+   {
+    "step": "Moles 0.14",
+    "marks": 1
+   },
+   {
+    "step": "Mass 25.2 g",
+    "marks": 1
+   },
+   {
+    "step": "Volume 25 mL by dilution formula",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q19",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Molarity of a stock bottle",
+  "stem": "A bottle of nitric acid is labelled 68 % by mass, density 1.40 g mL⁻¹. Find the molarity. (HNO₃ = 63.0 g mol⁻¹)",
+  "hint": "Start with exactly one litre.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**Given:** 68 % by mass, d = 1.40 g mL⁻¹<br>**To find:** molarity\n\n**Solution:** <u>Take 1 litre of the acid.</u>\n\nMass of 1 L = 1000 × 1.40 = 1400 g\n\nHNO₃ in it = 0.68 × 1400 = <u>952 g</u>\n\nMoles = 952 ÷ 63.0 = 15.1\n\n$$\\boxed{15.1\\ \\text{mol L}^{-1}}$$\n\n:::tip Your answer must contain\n- mass of one litre\n- 68 % of it\n- unit mol L⁻¹\n:::\n\n**Marks are lost for:** taking 68 g in 100 mL, which forgets the density.",
+  "scheme": [
+   {
+    "step": "Mass of 1 L is 1400 g",
+    "marks": 1
+   },
+   {
+    "step": "952 g of HNO₃",
+    "marks": 1
+   },
+   {
+    "step": "15.1 mol L⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q20",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Average atomic mass",
+  "stem": "Copper has two isotopes: ⁶³Cu, 62.93 u, 69.15 % and ⁶⁵Cu, 64.93 u, 30.85 %. (a) Find the average atomic mass. (b) Why is it nearer to 63 than to 65?",
+  "hint": "Weight each mass by its share.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a) Formula:** average = sum of (<u>fraction × isotopic mass</u>)\n\n0.6915 × 62.93 = 43.52\n\n0.3085 × 64.93 = 20.03\n\n$$\\boxed{63.55\\ \\text{u}}$$\n\n**(b)** The lighter isotope is <mark>more abundant</mark>, about 69 atoms in 100, so it pulls the average towards 63.\n\n:::tip Your answer must contain\n- per cents as fractions\n- two products and their sum\n- abundance as the reason\n:::\n\n**Marks are lost for:** taking the plain mean, 63.93.",
+  "scheme": [
+   {
+    "step": "Both products",
+    "marks": 1
+   },
+   {
+    "step": "63.55 u",
+    "marks": 1
+   },
+   {
+    "step": "Reason with abundance",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q21",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mole concept",
+  "stem": "For 2.5 mol of propane, C₃H₈, find (a) moles of carbon atoms, (b) moles of hydrogen atoms, (c) the number of molecules.",
+  "hint": "How many atoms of each kind in one molecule?",
+  "model_answer": "*How much to write: 5 lines · 4 minutes*\n\n**(a)** One mole of C₃H₈ has <u>3 mol of C atoms</u>:\n\n2.5 × 3 = <mark>7.5 mol</mark>\n\n**(b)** It has <u>8 mol of H atoms</u>:\n\n2.5 × 8 = <mark>20 mol</mark>\n\n**(c)** Molecules = n × N<sub>A</sub>\n\n$$2.5\\times6.022\\times10^{23}$$\n\n$$\\boxed{1.5\\times10^{24}}$$\n\n:::tip Your answer must contain\n- 3 and 8 from the formula\n- Avogadro constant\n:::\n\n**Marks are lost for:** multiplying the molecules by 11, which counts atoms.",
+  "scheme": [
+   {
+    "step": "7.5 mol of C",
+    "marks": 1
+   },
+   {
+    "step": "20 mol of H",
+    "marks": 1
+   },
+   {
+    "step": "1.5 × 10²⁴ molecules",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q22",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Precision and accuracy",
+  "stem": "The true mass of a sample is 5.00 g. Student P reads 4.81 and 4.80 g, Q reads 4.85 and 5.21 g, R reads 5.01 and 4.99 g. Define precision and accuracy, and judge each student.",
+  "hint": "Compare readings with each other, then with 5.00.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Precision:** closeness of <u>various measurements of the same quantity to each other</u>.\n\n**Accuracy:** agreement of a value with the <u>true value</u>.\n\n| Student | Mean | Verdict |\n|---|---|---|\n| P | 4.805 | <mark>precise, not accurate</mark> |\n| Q | 5.03 | neither |\n| R | 5.00 | <mark>both</mark> |\n\nQ’s mean is close only by chance: the readings lie 0.36 g apart.\n\n:::tip Your answer must contain\n- both definitions\n- a verdict for each student\n:::\n\n**Marks are lost for:** calling Q accurate because of the mean.",
+  "scheme": [
+   {
+    "step": "Two definitions",
+    "marks": 1
+   },
+   {
+    "step": "P and R judged",
+    "marks": 1
+   },
+   {
+    "step": "Q judged with reason",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q23",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reactions in solution",
+  "stem": "Limestone reacts with acid: CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. What mass of CaCO₃ (100 g mol⁻¹) reacts completely with 40 mL of 0.50 M HCl? What volume of CO₂ forms at 273.15 K and 1 bar?",
+  "hint": "Molarity × litres gives moles of HCl. Then look at the 2.",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** V = 0.040 L, M = 0.50 mol L⁻¹<br>**To find:** mass of CaCO₃, volume of CO₂\n\nMoles of HCl = 0.50 × 0.040 = <u>0.020 mol</u>\n\n<u>2 mol HCl react with 1 mol CaCO₃</u>, so CaCO₃ = 0.010 mol\n\nMass = 0.010 × 100\n\n$$\\boxed{1.0\\ \\text{g}}$$\n\nCO₂ = 0.010 mol\n\nVolume = 0.010 × 22.7\n\n$$\\boxed{0.227\\ \\text{L}}$$\n\n:::tip Your answer must contain\n- mL changed to L\n- the ratio 2 : 1\n- 22.7 L mol⁻¹\n:::\n\n**Marks are lost for:** forgetting to halve the moles of HCl.",
+  "scheme": [
+   {
+    "step": "0.020 mol HCl, 0.010 mol CaCO₃",
+    "marks": 1
+   },
+   {
+    "step": "1.0 g",
+    "marks": 1
+   },
+   {
+    "step": "0.227 L",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q24",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Antacid tablet",
+  "stem": "An antacid tablet holds 500 mg of calcium carbonate, CaCO₃ (100 g mol⁻¹). In the stomach it meets hydrochloric acid:<br>CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O.<br>Take the acid as 0.10 M. A person chews one tablet when 60 mL of this acid is in the stomach.",
+  "hint": "Find the moles of both first.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "How many moles of CaCO₃ are in the tablet?",
+    "model_answer": "0.500 ÷ 100 = <u>0.0050 mol</u>.",
+    "scheme": [
+     {
+      "step": "0.0050 mol",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How many moles of HCl are in 60 mL?",
+    "model_answer": "0.10 × 0.060 = <u>0.0060 mol</u>.",
+    "scheme": [
+     {
+      "step": "0.0060 mol",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Which is the limiting reagent? How much CaCO₃ is left?",
+    "model_answer": "CaCO₃: 0.0050 ÷ 1 = 0.0050. HCl: 0.0060 ÷ 2 = 0.0030. The smaller limits: <mark>HCl</mark>. CaCO₃ used 0.0030 mol, left 0.0020 mol = 0.20 g.",
+    "scheme": [
+     {
+      "step": "HCl limits, with comparison",
+      "marks": 1
+     },
+     {
+      "step": "0.20 g left",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line each for (A) and (B), 4 lines for (C) · 7 minutes*\n\n**(A)** 0.500 ÷ 100 = <u>0.0050 mol</u>.\n\n**(B)** 0.10 × 0.060 = <u>0.0060 mol</u>.\n\n**(C)** CaCO₃: 0.0050 ÷ 1 = 0.0050. HCl: 0.0060 ÷ 2 = 0.0030. The smaller limits: <mark>HCl</mark>. CaCO₃ used 0.0030 mol, left 0.0020 mol = 0.20 g.\n\n:::tip Your answer must contain\n- mg changed to g and mL to L\n- division by the coefficients\n- 0.20 g\n:::\n\n**Marks are lost for:** calling CaCO₃ limiting because 0.0050 is less than 0.0060."
+ },
+ {
+  "id": "chem11-01-q25",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two drips",
+  "stem": "A hospital drip of “normal saline” holds 9.0 g of NaCl (58.5 g mol⁻¹) in 1.0 L of solution. Another drip holds 50 g of glucose (180 g mol⁻¹) in 1.0 L. In water NaCl separates completely into Na⁺ and Cl⁻; glucose stays as molecules. Water moves in or out of blood cells according to the number of dissolved particles.",
+  "hint": "Count particles, not grams.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the molarity of NaCl in the saline.",
+    "model_answer": "9.0 ÷ 58.5 = <u>0.154 mol L⁻¹</u>.",
+    "scheme": [
+     {
+      "step": "0.154 M",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Find the molarity of glucose.",
+    "model_answer": "50 ÷ 180 = <u>0.28 mol L⁻¹</u>.",
+    "scheme": [
+     {
+      "step": "0.28 M",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Compare the moles of dissolved particles in a litre of each. Why can both be given safely, although the masses are so different?",
+    "model_answer": "NaCl gives two ions: 2 × 0.154 = <mark>0.31 mol</mark>. Glucose gives <mark>0.28 mol</mark>. The numbers are nearly equal, so water has hardly any reason to move into or out of the cells.",
+    "scheme": [
+     {
+      "step": "0.31 and 0.28 mol of particles",
+      "marks": 1
+     },
+     {
+      "step": "Nearly equal number, so cells keep their water",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines each for (A) and (B), 3 lines for (C) · 7 minutes*\n\n**(A)** 9.0 ÷ 58.5 = <u>0.154 mol L⁻¹</u>.\n\n**(B)** 50 ÷ 180 = <u>0.28 mol L⁻¹</u>.\n\n**(C)** NaCl gives two ions: 2 × 0.154 = <mark>0.31 mol</mark>. Glucose gives <mark>0.28 mol</mark>. The numbers are nearly equal, so water has hardly any reason to move into or out of the cells.\n\n:::tip Your answer must contain\n- two ions from each NaCl\n- 0.31 against 0.28\n- number of particles as the reason\n:::\n\n**Marks are lost for:** comparing 9 g with 50 g, or forgetting that NaCl splits."
+ },
+ {
+  "id": "chem11-01-q26",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Combustion analysis",
+  "stem": "0.580 g of a liquid with carbon, hydrogen and oxygen burns completely to 1.32 g of CO₂ and 0.540 g of H₂O. Its molar mass is 58 g mol⁻¹. Find (a) the mass of each element in the sample, (b) the empirical formula, (c) the molecular formula.",
+  "hint": "C from CO₂, H from H₂O, O from what is missing.",
+  "model_answer": "*How much to write: 12 lines · 10 minutes*\n\n**Given:** sample 0.580 g, CO₂ 1.32 g, H₂O 0.540 g, M = 58 g mol⁻¹<br>**To find:** masses of C, H, O; both formulas\n\n**(a)** C: $\\dfrac{12}{44}\\times1.32$ = <u>0.360 g</u>\n\nH: $\\dfrac{2}{18}\\times0.540$ = <u>0.060 g</u>\n\nO <u>by difference</u>: 0.580 − 0.360 − 0.060 = <u>0.160 g</u>\n\n**(b)** Moles\n\nC: 0.360 ÷ 12 = 0.030\n\nH: 0.060 ÷ 1 = 0.060\n\nO: 0.160 ÷ 16 = 0.010\n\nRatio C : H : O = <mark>3 : 6 : 1</mark>\n\nEmpirical formula C₃H₆O\n\n**(c)** Empirical mass = 36 + 6 + 16 = 58\n\nn = 58 ÷ 58 = 1\n\n$$\\boxed{\\text{C}_3\\text{H}_6\\text{O}}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 174\" role=\"img\" aria-label=\"Combustion train: oxygen passes over the heated sample, then through a tube that takes up water and a tube that takes up carbon dioxide\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M4,62L26,62M20.9,65.1L26,62L20.9,58.9\" stroke-width=\"1.4\"/><text x=\"14\" y=\"52\" font-size=\"11.4\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">O₂</text><path d=\"M30,50H128V74H30Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M30,50H128V74H30Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M54,68q10,-8 24,0v4H54Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M54,68q10,-8 24,0v4H54Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M66,102C56,92 62,86 66,78C70,86 76,92 66,102Z\" fill=\"#E0B400\" stroke-width=\"0.9\"/><path d=\"M66,104v10\" stroke-width=\"1.2\"/><path d=\"M128,58H146M128,66H146\" stroke-width=\"1.2\"/><rect x=\"146\" y=\"42\" width=\"64\" height=\"40\" rx=\"6\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"146\" y=\"42\" width=\"64\" height=\"40\" rx=\"6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M210,58H228M210,66H228\" stroke-width=\"1.2\"/><rect x=\"228\" y=\"42\" width=\"64\" height=\"40\" rx=\"6\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"228\" y=\"42\" width=\"64\" height=\"40\" rx=\"6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.38\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M296,62L326,62M320.9,65.1L326,62L320.9,58.9\" stroke-width=\"1.4\"/><circle cx=\"164.4\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"164.4\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"155.6\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"155.6\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"160\" cy=\"60\" r=\"4.2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"160\" cy=\"60\" r=\"4.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"182.4\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"182.4\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"173.6\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"173.6\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"60\" r=\"4.2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"178\" cy=\"60\" r=\"4.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"200.4\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"200.4\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"191.6\" cy=\"63.5\" r=\"2.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"191.6\" cy=\"63.5\" r=\"2.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"196\" cy=\"60\" r=\"4.2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"196\" cy=\"60\" r=\"4.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"239.5\" cy=\"62\" r=\"4.3\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"239.5\" cy=\"62\" r=\"4.3\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"252.5\" cy=\"62\" r=\"4.3\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"252.5\" cy=\"62\" r=\"4.3\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"246\" cy=\"62\" r=\"3.9\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"246\" cy=\"62\" r=\"3.9\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.95\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"266.5\" cy=\"62\" r=\"4.3\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"266.5\" cy=\"62\" r=\"4.3\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"279.5\" cy=\"62\" r=\"4.3\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"279.5\" cy=\"62\" r=\"4.3\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"273\" cy=\"62\" r=\"3.9\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"273\" cy=\"62\" r=\"3.9\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.95\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"80\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">weighed sample</text><text x=\"178\" y=\"34\" font-size=\"11.2\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">keeps H₂O</text><text x=\"260\" y=\"34\" font-size=\"11.2\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">keeps CO₂</text><text x=\"178\" y=\"127\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">gain in mass</text><text x=\"178\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">= water → H</text><text x=\"262\" y=\"127\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">gain in mass</text><text x=\"262\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">= CO₂ → C</text><text x=\"170\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">what is missing from the sample is oxygen</text>\n</svg>\n<figcaption>How the two masses are found.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- 12/44 and 2/18\n- oxygen by difference\n- n = 1\n:::\n\n**Marks are lost for:** dividing 1.32 by 12 directly, or forgetting the two H atoms in water.",
+  "scheme": [
+   {
+    "step": "Mass of C",
+    "marks": 1
+   },
+   {
+    "step": "Mass of H",
+    "marks": 1
+   },
+   {
+    "step": "Mass of O by difference",
+    "marks": 1
+   },
+   {
+    "step": "Moles, ratio, empirical formula",
+    "marks": 1
+   },
+   {
+    "step": "n = 1, molecular formula",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Limiting reagent",
+  "stem": "Methanol is made from carbon monoxide: CO(g) + 2H₂(g) → CH₃OH(l). 84 g of CO is mixed with 10 g of H₂. (C = 12, H = 1, O = 16) (a) Which is the limiting reagent? (b) What mass of methanol can form? (c) Which reactant is left, and how much? (d) Check your answer with the law of conservation of mass.",
+  "hint": "Moles ÷ coefficient for each, then work from the smaller.",
+  "model_answer": "*How much to write: 12 lines · 10 minutes*\n\n**Given:** 84 g CO, 10 g H₂\n\n**Moles:** CO: 84 ÷ 28 = <u>3.0 mol</u>; H₂: 10 ÷ 2 = <u>5.0 mol</u>\n\n**(a)** CO: 3.0 ÷ 1 = 3.0; H₂: 5.0 ÷ 2 = 2.5\n\nThe smaller value belongs to H₂: <mark>H₂ is the limiting reagent</mark>.\n\n**(b)** 2 mol H₂ give 1 mol CH₃OH\n\nCH₃OH = 5.0 ÷ 2 = 2.5 mol\n\nMass = 2.5 × 32\n\n$$\\boxed{80\\ \\text{g}}$$\n\n**(c)** CO used = 2.5 mol, left = 3.0 − 2.5 = 0.5 mol\n\n0.5 × 28 = <u>14 g of CO</u>\n\n**(d)** Before: 84 + 10 = 94 g\n\nAfter: 80 + 14 = <u>94 g</u> ✓\n\n:::tip Your answer must contain\n- division by coefficients\n- 80 g of methanol\n- 14 g of CO left\n- 94 g on both sides\n:::\n\n**Marks are lost for:** choosing H₂ only because 10 g is less than 84 g. The result is right, the reason is not.",
+  "scheme": [
+   {
+    "step": "Moles of both",
+    "marks": 1
+   },
+   {
+    "step": "Limiting reagent with reason",
+    "marks": 1
+   },
+   {
+    "step": "80 g of methanol",
+    "marks": 1
+   },
+   {
+    "step": "14 g of CO left",
+    "marks": 1
+   },
+   {
+    "step": "Mass check",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Concentration of a solution",
+  "stem": "A solution of NaOH is 20 % by mass and has a density of 1.22 g mL⁻¹. (NaOH = 40, H₂O = 18 g mol⁻¹) Find (a) its molality, (b) its molarity, (c) the mole fraction of NaOH. (d) Which of the three values changes on warming, and why?",
+  "hint": "100 g of solution for (a) and (c), one litre for (b).",
+  "model_answer": "*How much to write: 12 lines · 10 minutes*\n\n**Take 100 g of solution:** <u>20 g NaOH and 80 g water</u>\n\nNaOH: 20 ÷ 40 = 0.50 mol\n\n**(a)** Solvent 80 g = 0.080 kg\n\n$$m=\\frac{0.50}{0.080}=\\boxed{6.25\\ \\text{mol kg}^{-1}}$$\n\n**(b)** Volume of 100 g = 100 ÷ 1.22 = 82.0 mL = 0.0820 L\n\n$$M=\\frac{0.50}{0.0820}=\\boxed{6.1\\ \\text{mol L}^{-1}}$$\n\n**(c)** Water: 80 ÷ 18 = 4.44 mol\n\n$$x=\\frac{0.50}{0.50+4.44}=\\boxed{0.101}$$\n\n**(d)** Only the <mark>molarity</mark> changes. The <u>volume of the solution grows</u> with temperature; masses and moles do not.\n\n:::tip Your answer must contain\n- 80 g of solvent, not 100 g\n- volume from the density\n- both units\n- volume as the reason\n:::\n\n**Marks are lost for:** dividing by 100 g in the molality.",
+  "scheme": [
+   {
+    "step": "0.50 mol in 100 g; solvent 80 g",
+    "marks": 1
+   },
+   {
+    "step": "Molality 6.25",
+    "marks": 1
+   },
+   {
+    "step": "Molarity 6.1",
+    "marks": 1
+   },
+   {
+    "step": "Mole fraction 0.101",
+    "marks": 1
+   },
+   {
+    "step": "Molarity changes, volume expands",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-01-q29",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Laws of chemical combination",
+  "stem": "(a) State the laws of conservation of mass, definite proportions and multiple proportions. (b) Explain each with Dalton’s atomic theory. (c) Which law could the theory not explain, and whose idea settled it?",
+  "hint": "Three laws of mass, one law of volumes.",
+  "model_answer": "*How much to write: 14 lines · 11 minutes*\n\n**(a)**\n\n1. **Conservation of mass** (Lavoisier): <u>matter can neither be created nor destroyed</u>.\n2. **Definite proportions** (Proust): a given compound always contains <u>exactly the same proportion of elements by weight</u>.\n3. **Multiple proportions** (Dalton): if two elements form more than one compound, the masses of one that combine with <u>a fixed mass</u> of the other are in the <u>ratio of small whole numbers</u>. Example: CO and CO₂, 16 g and 32 g of O for 12 g of C, 1 : 2.\n\n**(b)**\n\n1. A reaction only <u>reorganises atoms</u>, so their total mass stays.\n2. Atoms of an element have the same mass, and a compound joins them in a <u>fixed ratio</u>. So the mass ratio is fixed too.\n3. Atoms join as <u>wholes</u>. For one atom there can be 1, 2 or 3 of the other, never 1½.\n\n**(c)** The <mark>law of gaseous volumes</mark> (Gay-Lussac). **Avogadro** settled it: equal volumes hold equal numbers of molecules, and gases such as O₂ and H₂ have molecules of two atoms.\n\n:::tip Your answer must contain\n- three laws with names\n- “fixed mass” in the third\n- atoms reorganised, fixed ratio, wholes\n- gaseous volumes and Avogadro\n:::\n\n**Marks are lost for:** mixing up definite and multiple proportions.",
+  "scheme": [
+   {
+    "step": "Conservation of mass, stated and explained",
+    "marks": 1
+   },
+   {
+    "step": "Definite proportions, stated and explained",
+    "marks": 1
+   },
+   {
+    "step": "Multiple proportions stated, with example",
+    "marks": 1
+   },
+   {
+    "step": "Whole atoms as the reason",
+    "marks": 1
+   },
+   {
+    "step": "Gaseous volumes; Avogadro",
+    "marks": 1
+   }
+  ]
+ }
+]
