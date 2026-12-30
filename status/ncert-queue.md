@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- 11 biology ch-02 · 2026-12-30 00:26 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -266,7 +265,7 @@ Check which book is current for 2026–27 before the first chapter of each subje
 ## Class 11 (lane D): Science stream (Biology, Chemistry, Physics first; then Maths, English, Hindi: Core then Elective)
 School year: provisional pattern. Science written for a future doctor, silently (status/ncert-lessons.md).
 - [x] biology setup + ch-01 The Living World (kebo101) · 29 Dec 2026
-- [ ] biology ch-02 Biological Classification (kebo102)
+- [x] biology ch-02 Biological Classification (kebo102) · 30 Dec 2026
 - [ ] biology ch-03 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -578,3 +577,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-29 21:33 UTC · Class 12 · biology ch-12 Ecosystem (detailed pass) · 5 → 28 sections on one question (who has it now, and what was lost on the way?), a garden in a sealed jar set as a puzzle on the first page and read again on the last, one meadow's 10,000 units of sunlight followed to the top carnivore, 21 new or recoloured figures in which gold is always energy passed on, a new living graph, first Sheets page of the chapter (when a biomass pyramid turns over, light and dark bottles, land for one person, the missing oxygen of Biosphere 2), 18 → 48 questions, deck 10 → 15 (6 text cards became pictures), 1 new video (TED-Ed), 6 new dictionary entries, 4 timeline events, recipe 24 sections linked; X: not searched · next: biology ch-13
 - 2026-12-29 22:32 UTC · Class 12 · biology ch-13 Biodiversity and Conservation (detailed pass) · 10 → 33 sections on one question (how many kinds live here, and could we find them anywhere else?), three valleys and money for one set as a puzzle on the first page and decided on the last, 20 new or redrawn figures in which gold is always a kind found nowhere else, first Sheets page of the chapter (curve to line, Erwin's three crore species, which two parks, the normal extinction rate), 21 → 52 questions, deck 12 → 15, no new video (5 already), 7 new dictionary entries, 4 timeline events, recipe 28 sections linked; X: not searched · **Class 12 is finished** · next: Class 11 biology setup + ch-01
 - 2026-12-29 23:32 UTC · Class 11 · biology setup + ch-01 The Living World · Class 11 is live (first subject, provisional 70-mark pattern, 19 chapters listed); new chapter: 25 sections on one question (how far up must two living things climb before they meet?), seven market tags as puzzle and answer, 7 figures with pins, living graph, three domains of life (in the syllabus, not in the reprint), 26 questions, 14 cards, Sheets page (3 famous problems), 2 videos + 1 admin, 9 new dictionary entries, 4 timeline events, recipe 20 sections linked; X: not searched · next: Class 11 biology ch-02
+- 2026-12-30 00:39 UTC · Class 11 · biology ch-02 Biological Classification · new chapter: 36 sections on two questions (what is it wrapped in, how does it get its food?), six illnesses and penicillin as puzzle and answer, about 30 own figures in which gold is always the wrapping, 28 questions, 15 cards, Sheets page (3 famous problems), 3 videos + 1 admin, 14 new dictionary entries, 4 timeline events, recipe 31 sections linked; X: not searched · next: Class 11 biology ch-03 Plant Kingdom

@@ -330,6 +330,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026 · Class 11 Biology ch-02 Biological Classification**
+  - A chapter of many groups stayed one story because every group answered the same two questions (wrapping, food). One colour for the wrapping made the last page readable from the picture alone.
+  - A medicine that works on one kingdom only (penicillin and the wall) is a fair test of classification: the student uses the table instead of reciting it.
+  - `[[word]]` links do not work inside `ng-` blocks, and in `ng-fill` they hide the cell: put the link in the prose above.
+  - A table that extracts as loose rows can be skipped from its title segment ("TABLE2.1", no space) to the first words of the next paragraph; the read-back check then passed as well.
+  - content-check does not open the worked solutions on Sheets: open each `<details>` yourself and look for boxes wider than the phone.
 - **29 Dec 2026 · Class 11 Biology setup + ch-01 The Living World**
   - A chapter of definitions held together once each rank answered the same question: *do these two meet here yet?* Every example (lion and cat, human and tiger, two kinds of *mirch*) then teaches the ladder again.
   - Read CBSE's syllabus line beside the reprint: *three domains of life* is in the syllabus and nowhere in the chapter.

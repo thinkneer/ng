@@ -1529,6 +1529,7 @@
      "example": "Methanogens in a cow's stomach make the methane it burps out.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -3091,6 +3092,29 @@
    ]
   },
   {
+   "id": "mycoplasma",
+   "word": "mycoplasma",
+   "kind": "term",
+   "pos": "noun",
+   "say": "my-koh-PLAZ-muh",
+   "short": "a tiny bacterium with no cell wall",
+   "senses": [
+    {
+     "meaning": "An organism of Kingdom Monera that completely lacks a cell wall. Mycoplasmas are the smallest living cells known and can survive without oxygen.",
+     "example": "Penicillin cannot act on a mycoplasma.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek mykes, fungus, and plasma, something formed; it was first thought to resemble a fungus.",
+   "tip": "Not a fungus, in spite of myco- in the name.",
+   "related": [
+    "bacterium"
+   ]
+  },
+  {
    "id": "mycorrhiza",
    "word": "mycorrhiza",
    "kind": "term",
@@ -3103,6 +3127,7 @@
      "example": "Seedlings with mycorrhiza stand drought better.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -5266,7 +5291,8 @@
      "example": "The mushroom you see grows from a mycelium hidden in the soil.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

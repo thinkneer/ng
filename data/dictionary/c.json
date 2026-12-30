@@ -512,6 +512,30 @@
    "origin": "Latin caput 'head'; intensive, Latin intendere 'to stretch'."
   },
   {
+   "id": "capsid",
+   "word": "capsid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KAP-sid",
+   "short": "the protein coat of a virus",
+   "senses": [
+    {
+     "meaning": "The protein coat that protects the genetic material of a virus. It is built of many small units called capsomeres, in a helical or polyhedral form.",
+     "example": "The capsid of a bacteriophage stays outside the bacterium.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin capsa, box.",
+   "tip": "A capsid is a coat, not a cell wall: a virus is not a cell.",
+   "related": [
+    "virus",
+    "bacteriophage"
+   ]
+  },
+  {
    "id": "caravan",
    "word": "caravan",
    "kind": "word",
@@ -3066,6 +3090,29 @@
    ]
   },
   {
+   "id": "coenocytic",
+   "word": "coenocytic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "see-no-SIT-ik",
+   "short": "with many nuclei in one undivided cytoplasm",
+   "senses": [
+    {
+     "meaning": "Describes a hypha or body that is one continuous tube with many nuclei and no cross walls.",
+     "example": "Rhizopus has coenocytic hyphae.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek koinos, shared, and kytos, vessel (cell).",
+   "related": [
+    "hypha",
+    "mycelium"
+   ]
+  },
+  {
    "id": "cofactor",
    "word": "cofactor",
    "kind": "term",
@@ -4592,6 +4639,32 @@
    "related": [
     "foetus",
     "mutation"
+   ]
+  },
+  {
+   "id": "conidium",
+   "word": "conidium",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-NID-ee-um",
+   "short": "an asexual fungal spore formed on the outside of a thread",
+   "senses": [
+    {
+     "meaning": "An asexual spore of a fungus, formed externally, usually in chains, on a special hypha called a conidiophore.",
+     "example": "Penicillium spreads by conidia.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek konis, dust.",
+   "forms": [
+    "conidia (plural)"
+   ],
+   "related": [
+    "spore",
+    "hypha"
    ]
   },
   {
@@ -6867,6 +6940,7 @@
      "subject": "science",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
@@ -9890,7 +9964,8 @@
      "example": "Cyanobacteria filled the early air with oxygen.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

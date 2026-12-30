@@ -559,6 +559,7 @@
      "example": "A tapeworm is a parasite of the human gut.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2320,6 +2321,33 @@
    ]
   },
   {
+   "id": "phylogeny",
+   "word": "phylogeny",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fy-LOJ-uh-nee",
+   "short": "the family history of a group in evolution",
+   "senses": [
+    {
+     "meaning": "The history of how a group of organisms descended from its ancestors, and so how closely it is related to other groups.",
+     "example": "Modern classification tries to follow phylogeny.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek phylon, tribe, and -geneia, origin.",
+   "forms": [
+    "phylogenetic (adjective)"
+   ],
+   "related": [
+    "phylum",
+    "systematics",
+    "taxonomy"
+   ]
+  },
+  {
    "id": "phylum",
    "word": "phylum",
    "kind": "term",
@@ -2691,6 +2719,32 @@
    "related": [
     "virtual-image",
     "reflection"
+   ]
+  },
+  {
+   "id": "plankton",
+   "word": "plankton",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PLANK-tun",
+   "short": "small organisms that drift with the water",
+   "senses": [
+    {
+     "meaning": "Organisms, mostly microscopic, that float and are carried by currents in seas and lakes.",
+     "example": "Diatoms are part of the plankton.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek planktos, wandering.",
+   "forms": [
+    "planktonic (adjective)"
+   ],
+   "related": [
+    "phytoplankton",
+    "diatom"
    ]
   },
   {
@@ -4325,6 +4379,30 @@
    ]
   },
   {
+   "id": "prion",
+   "word": "prion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PREE-on",
+   "short": "an infectious particle made only of misfolded protein",
+   "senses": [
+    {
+     "meaning": "An abnormally folded protein that causes disease by making normal protein of the same kind fold wrongly too. It has no RNA or DNA.",
+     "example": "A prion causes mad cow disease.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Made in 1982 by Stanley Prusiner from proteinaceous and infectious.",
+   "tip": "A prion has no genetic material at all.",
+   "related": [
+    "viroid",
+    "virus"
+   ]
+  },
+  {
    "id": "prior-probability",
    "word": "prior probability",
    "kind": "term",
@@ -5340,6 +5418,7 @@
      "example": "Entamoeba is recognised by its pseudopodia.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -8451,7 +8530,8 @@
      "example": "A bacterium is a prokaryote; an amoeba is not.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
