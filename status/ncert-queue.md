@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 chemistry ch-06 · 2026-12-30 23:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -288,7 +289,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] chemistry ch-03 Classification of Elements and Periodicity in Properties (kech103)
 - [x] chemistry ch-04 Chemical Bonding and Molecular Structure (kech104; no recipe, see *Ideas for the Site chat*)
 - [x] chemistry ch-05 Thermodynamics (kech105) · 31 Dec 2026
-- [ ] chemistry ch-06 to ch-09, one per run (kech106, kech201–203)
+- [ ] chemistry ch-06 Equilibrium (kech106)
+- [ ] chemistry ch-07 to ch-09, one per run (kech201–203)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
