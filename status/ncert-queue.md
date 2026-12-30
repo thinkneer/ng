@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- 11 biology ch-06 · 30 Dec 2026 04:26 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -269,7 +270,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-03 Plant Kingdom (kebo103) · 30 Dec 2026
 - [x] biology ch-04 Animal Kingdom (kebo104) · 30 Dec 2026
 - [x] biology ch-05 Morphology of Flowering Plants · 30 Dec 2026
-- [ ] biology ch-06 to ch-19, one chapter per run in book order (kebo1)
+- [ ] biology ch-06 Anatomy of Flowering Plants
+- [ ] biology ch-07 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
