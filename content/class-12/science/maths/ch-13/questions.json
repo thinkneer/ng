@@ -845,7 +845,7 @@
     "label": "PYQ-style",
     "stem": "Two dice are thrown. Find the probability that at least one die shows a 4, given that the sum is a multiple of 5.",
     "topic": "Conditional probability",
-    "hint": "The sum can be 5 or 10. List both.",
+    "hint": "Which sums of two dice are multiples of 5? There is more than one. Count only inside that list.",
     "scheme": [
       {
         "step": "$n(F)=7$, listed",
@@ -959,7 +959,7 @@
     "label": "PYQ-style",
     "stem": "Three students solve a problem independently with probabilities $\\dfrac12$, $\\dfrac13$ and $\\dfrac14$. Find the probability that (a) the problem is solved, (b) exactly one of them solves it.",
     "topic": "Independent events",
-    "hint": "(b) has three cases, each with one success and two failures.",
+    "hint": "Which of the two events is quicker through its opposite? In the other, what must the remaining two students do?",
     "scheme": [
       {
         "step": "Complements $\\dfrac12,\\dfrac23,\\dfrac34$",
@@ -1397,5 +1397,31 @@
       }
     ],
     "model_answer": "*How much to write: about 10 lines · 6 minutes.*\n\n$M$: the mains fails, $G$: the generator fails; $P(M)=0.10$, $P(G)=0.06$, $P(M\\cap G)=0.03$\n\n**(i)** $P(M\\cap G')=0.10-0.03=\\boxed{0.07}$\n\n**(ii)** <u>Given $M$</u>: $P(G|M)=\\dfrac{0.03}{0.10}=\\boxed{0.3}$\n\n**(iii)** $P(M)P(G)=0.10\\times0.06=0.006$\n\n<mark>$0.006\\ne0.03$, so $M$ and $G$ are not independent</mark>\n\nThe generator normally fails 6 times in 100. When the mains has failed, it fails 30 times in 100. The same storm probably hits both, so the backup is weakest exactly when it is needed.\n\n**OR** only $M$: $0.07$; only $G$: $0.06-0.03=0.03$\n\n$$\\boxed{0.10}$$\n\n:::tip Your answer must contain\n- events named\n- both sides of the independence test\n- a sentence about what it means\n:::\n\n**Marks are lost for:** multiplying $0.10\\times0.06$ for \"both\" although $0.03$ is given."
+  },
+  {
+    "id": "maths-ch-13-q40",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 3,
+    "label": "PYQ-style",
+    "stem": "$A$ and $B$ are two events with $P(A)=\\dfrac{3}{10}$, $P(B)=\\dfrac25$ and $P(B|A)=\\dfrac12$. Find $P(A\\cup B)$ and $P(A|B)$.",
+    "topic": "Conditional probability",
+    "hint": "Both answers need one number that is not given. Which of the given facts has it hidden inside?",
+    "scheme": [
+      {
+        "step": "$P(A\\cap B)=P(A)\\,P(B|A)=\\dfrac{3}{20}$",
+        "marks": 0.5
+      },
+      {
+        "step": "$P(A\\cup B)=\\dfrac{11}{20}$",
+        "marks": 1
+      },
+      {
+        "step": "$P(A|B)=\\dfrac38$",
+        "marks": 0.5
+      }
+    ],
+    "model_answer": "*How much to write: about 6 lines · 3 minutes.*\n\nBy the <u>multiplication theorem</u>\n\n$$P(A\\cap B)=P(A)\\,P(B|A)$$\n\n<mark>$P(A\\cap B)=\\dfrac{3}{10}\\times\\dfrac12=\\dfrac{3}{20}$</mark>\n\n**Union:** $P(A)+P(B)-P(A\\cap B)$\n\n$$\\begin{aligned}P(A\\cup B)&=\\dfrac{6}{20}+\\dfrac{8}{20}-\\dfrac{3}{20}\\\\&=\\boxed{\\dfrac{11}{20}}\\end{aligned}$$\n\n**Conditional:**\n\n$$\\begin{aligned}P(A|B)&=\\dfrac{P(A\\cap B)}{P(B)}\\\\&=\\dfrac{3/20}{8/20}=\\boxed{\\dfrac38}\\end{aligned}$$\n\n:::tip Your answer must contain\n- $P(A\\cap B)$ found first\n- the addition formula with its minus sign\n- $P(B)$, not $P(A)$, under the line in $P(A|B)$\n:::\n\n**Marks are lost for:** taking $P(A\\cap B)=P(A)P(B)$. Nothing says that the events are independent, and here $\\dfrac{3}{10}\\times\\dfrac25=\\dfrac{3}{25}$ is a different number."
   }
 ]

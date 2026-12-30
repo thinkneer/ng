@@ -85,8 +85,8 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] maths ch-09 Differential Equations
 - [x] maths ch-10 Vector Algebra
 - [x] maths ch-11 Three Dimensional Geometry
-- [ ] maths ch-12 Linear Programming
-- [ ] maths ch-13 Probability
+- [x] maths ch-12 Linear Programming
+- [x] maths ch-13 Probability
 
 ### Biology (25 Mar)
 - [ ] biology ch-01 Sexual Reproduction in Flowering Plants
