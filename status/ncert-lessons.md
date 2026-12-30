@@ -354,6 +354,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Chemistry ch-02 Structure of Atom:** *where can the electron be, and which energies may it have?* turns a history of models into one search: each model is dropped because one observation breaks it.
+- Draw energy levels, spectra and orbit radii to scale from the formulas: the crowding of the lines then explains itself.
+- A living graph can pass every check and still be flat: look at it at its default slider value (a wrong scale factor hid the hot-body curve).
+- Keep the constants the book uses ($R_H$ = 2.18 × 10⁻¹⁸ J) in every answer; compute all lines by script first. Exercise data can carry a wrong unit: check that the speed or size makes sense.
 - **30 Dec 2026, Class 11 Chemistry ch-01 Some Basic Concepts:** *how many are there?* turns a chapter of definitions into one road: weigh, divide by the mass of a mole, and you have counted. Every formula is a way in or out of moles, so one mole map carries half the chapter.
 - One number trap a section (1.33 is not 1, fewer grams is not limiting) teaches more than a list at the end. Answer the puzzles with a number each.
 - Chemistry PDFs have two columns and no loose sidebars: the recipe needs `"columns": true` and `"maths": true`. In a crowded page the flow puts the headings of the other column first: read `/tmp/bookmap/<code>/items.txt` and list the sections in **that** order. `book.json` also needs `checked`.

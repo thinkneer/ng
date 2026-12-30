@@ -1,0 +1,735 @@
+[
+ {
+  "id": "chem11-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Isoelectronic species",
+  "stem": "Which ion has the same number of electrons as argon (Z = 18)?",
+  "hint": "Count protons, then correct for the charge.",
+  "options": [
+   "Na⁺",
+   "Mg²⁺",
+   "S²⁻",
+   "F⁻"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) S²⁻** S has 16 protons; with two extra electrons it has 18. The other three have 10."
+ },
+ {
+  "id": "chem11-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Gold foil experiment",
+  "stem": "In the gold foil experiment a very few α-particles came back. This shows that",
+  "hint": "What can turn back a fast, heavy, positive particle?",
+  "options": [
+   "electrons are very light",
+   "the positive charge and the mass sit in a tiny nucleus",
+   "the mass is spread evenly over the atom",
+   "α-particles are negative"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) the positive charge and the mass sit in a tiny nucleus** Only a heavy, concentrated positive charge can do it."
+ },
+ {
+  "id": "chem11-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hydrogen spectrum",
+  "stem": "Which jump in a hydrogen atom gives light of the longest wavelength?",
+  "hint": "Longest wavelength means smallest energy step.",
+  "options": [
+   "n = 2 → n = 1",
+   "n = 3 → n = 2",
+   "n = 4 → n = 2",
+   "n = 4 → n = 1"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) n = 3 → n = 2** ΔE is 3.03 × 10⁻¹⁹ J, the smallest of the four; λ = 656 nm."
+ },
+ {
+  "id": "chem11-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Quantum numbers",
+  "stem": "Which set of quantum numbers (n, l, m<sub>l</sub>, m<sub>s</sub>) is **not** possible?",
+  "hint": "How large may l be?",
+  "options": [
+   "3, 2, −1, +½",
+   "4, 3, +3, −½",
+   "3, 3, 0, +½",
+   "2, 0, 0, −½"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 3, 3, 0, +½** l goes only up to n − 1, so for n = 3 the largest value is 2."
+ },
+ {
+  "id": "chem11-02-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Nodes",
+  "stem": "The number of radial nodes in a 4p orbital is",
+  "hint": "n − l − 1.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2** 4 − 1 − 1 = 2. One more node is a plane."
+ },
+ {
+  "id": "chem11-02-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Counting electrons",
+  "stem": "How many electrons in an atom can have n = 4 and m<sub>s</sub> = −½?",
+  "hint": "How many orbitals has the shell?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 16** The shell has 4² = 16 orbitals, and each has one electron with spin −½."
+ },
+ {
+  "id": "chem11-02-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Hydrogen-like ions",
+  "stem": "The electron of He⁺ in n = 2 has the same energy as the electron of hydrogen in",
+  "hint": "Look at Z²/n².",
+  "options": [
+   "n = 1",
+   "n = 2",
+   "n = 3",
+   "n = 4"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) n = 1** For He⁺, Z²/n² = 4/4 = 1, as for H with n = 1."
+ },
+ {
+  "id": "chem11-02-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Unpaired electrons",
+  "stem": "The number of unpaired electrons in a chromium atom (Z = 24) is",
+  "hint": "Is it 3d⁴ 4s² or something else?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 6** [Ar] 3d⁵ 4s¹: five and one, all unpaired."
+ },
+ {
+  "id": "chem11-02-q09",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Order of filling",
+  "stem": "**Assertion (A):** In potassium the nineteenth electron enters 4s and not 3d.<br>**Reason (R):** The orbital with the lower value of n + l is filled first.",
+  "hint": "Work out n + l for both.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** 4s has 4, 3d has 5. R gives the rule that explains A."
+ },
+ {
+  "id": "chem11-02-q10",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Photoelectric effect",
+  "stem": "**Assertion (A):** Very bright red light does not free electrons from potassium.<br>**Reason (R):** The energy of a photon depends on its frequency, not on the brightness.",
+  "hint": "What does brightness change?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Brighter light has more photons, but each is still below the work function."
+ },
+ {
+  "id": "chem11-02-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Matter waves",
+  "stem": "**Assertion (A):** The wave nature of a moving cricket ball is never observed.<br>**Reason (R):** A moving cricket ball has no de Broglie wavelength.",
+  "hint": "Does λ = h/mv have an exception?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Every moving body has a wavelength. That of a ball, about 10⁻³⁴ m, is far too small to detect."
+ },
+ {
+  "id": "chem11-02-q12",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Rutherford’s conclusions",
+  "stem": "Give two observations of the α-particle scattering experiment and the conclusion drawn from each.",
+  "hint": "Straight, turned, back.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n1. <u>Most</u> α-particles passed straight through. So <mark>most of the atom is empty space</mark>.\n\n2. <u>A few</u> were turned, about 1 in 20 000 almost straight back. So the <u>positive charge and the mass</u> are concentrated in a <mark>very small nucleus</mark>.\n\n:::tip Your answer must contain\n- “most” and “very few”\n- a conclusion beside each observation\n:::\n\n**Marks are lost for:** listing only observations.",
+  "scheme": [
+   {
+    "step": "Most pass: empty space",
+    "marks": 1
+   },
+   {
+    "step": "Few come back: small, heavy, positive nucleus",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q13",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Symbols",
+  "stem": "The symbols ⁷⁹₃₅Br and ⁷⁹Br are both accepted, but ³⁵₇₉Br and ₃₅Br are not. Explain.",
+  "hint": "What does the name bromine already tell you?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe <u>mass number (79) is written above, the atomic number (35) below</u>. In ³⁵₇₉Br they are exchanged: 79 protons would be gold.\n\n⁷⁹Br is enough because <mark>the symbol Br already means Z = 35</mark>. ₃₅Br says nothing new: the mass number is missing, and bromine has more than one isotope.\n\n:::tip Your answer must contain\n- A above, Z below\n- Z is fixed by the element, A is not\n:::\n\n**Marks are lost for:** saying only “it is the rule”.",
+  "scheme": [
+   {
+    "step": "A above and Z below",
+    "marks": 1
+   },
+   {
+    "step": "Z follows from the symbol, A does not",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q14",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Configuration of an ion",
+  "stem": "Write the electronic configurations of Fe (Z = 26) and Fe³⁺. How many unpaired electrons has Fe³⁺?",
+  "hint": "Which electrons leave first?",
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\nFe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s², or [Ar] 3d⁶ 4s²\n\nThe <u>4s electrons leave first</u>, then one from 3d.\n\nFe³⁺: <mark>[Ar] 3d⁵</mark>, with **5 unpaired electrons**.\n\n:::tip Your answer must contain\n- 4s emptied before 3d\n- five unpaired\n:::\n\n**Marks are lost for:** writing [Ar] 3d³ 4s² for Fe³⁺.",
+  "scheme": [
+   {
+    "step": "Configuration of Fe",
+    "marks": 0.5
+   },
+   {
+    "step": "Configuration of Fe³⁺",
+    "marks": 1
+   },
+   {
+    "step": "5 unpaired electrons",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Black body and quanta",
+  "stem": "An iron rod in a furnace first glows dull red and later white. What does this show? Which new idea did Planck need to explain such radiation?",
+  "hint": "What happens to the share of short waves?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nWith rising temperature a <u>larger share of the radiation has short wavelengths</u>; when all visible colours are strong, the rod looks white.\n\nPlanck assumed that energy is given out and taken in only in <mark>packets, quanta, of energy E = hν</mark>, not continuously.\n\n:::tip Your answer must contain\n- shift to shorter wavelengths\n- E = hν\n:::\n\n**Marks are lost for:** saying only that the rod gets hotter.",
+  "scheme": [
+   {
+    "step": "More of the short wavelengths at higher temperature",
+    "marks": 1
+   },
+   {
+    "step": "Energy in quanta, E = hν",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Uncertainty principle",
+  "stem": "The position of an electron is known to within 0.020 nm. Find the least uncertainty in its velocity. (h = 6.626 × 10⁻³⁴ J s, m = 9.11 × 10⁻³¹ kg)",
+  "hint": "Change nm to m first.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes*\n\n**Given:** Δx = 2.0 × 10⁻¹¹ m<br>**To find:** Δv\n\n**Formula:** $\\Delta v=\\dfrac h{4\\pi m\\,\\Delta x}$\n\n**Solution:**\n\n$$\\frac{6.626\\times10^{-34}}{4\\pi\\times9.11\\times10^{-31}\\times2.0\\times10^{-11}}$$\n\n$$\\boxed{\\Delta v=2.9\\times10^{6}\\ \\text{m s}^{-1}}$$\n\nThis is as large as the <u>speed of the electron itself</u>: a path has no meaning.\n\n:::tip Your answer must contain\n- nm changed to m\n- 4π in the denominator\n:::\n\n**Marks are lost for:** using h/2π, or leaving 0.020 in nm.",
+  "scheme": [
+   {
+    "step": "Formula with values",
+    "marks": 1
+   },
+   {
+    "step": "2.9 × 10⁶ m s⁻¹",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q17",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hydrogen spectrum",
+  "stem": "An electron in hydrogen falls from n = 6 to n = 2. Find the energy and the wavelength of the light. Name the series and the region. (R<sub>H</sub> = 2.18 × 10⁻¹⁸ J)",
+  "hint": "First the difference of 1/n².",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** n₂ = 6, n₁ = 2<br>**To find:** ΔE, λ, series\n\n**Formula:** $\\Delta E=R_H\\left(\\dfrac1{n_1^2}-\\dfrac1{n_2^2}\\right)$\n\n**Solution:**\n\n$$\\Delta E=2.18\\times10^{-18}\\left(\\frac14-\\frac1{36}\\right)$$\n\n$$=4.84\\times10^{-19}\\ \\text{J}$$\n\n$$\\lambda=\\frac{hc}{\\Delta E}=\\frac{1.988\\times10^{-25}}{4.84\\times10^{-19}}$$\n\n$$\\boxed{\\lambda=4.10\\times10^{-7}\\ \\text{m}=410\\ \\text{nm}}$$\n\nThe jump ends at n = 2: <mark>Balmer series, visible</mark> (violet).\n\n:::tip Your answer must contain\n- 1/4 − 1/36 = 0.2222\n- λ in nm\n- series and region\n:::\n\n**Marks are lost for:** subtracting n values before squaring: 1/(6 − 2)² is wrong.",
+  "scheme": [
+   {
+    "step": "ΔE = 4.84 × 10⁻¹⁹ J",
+    "marks": 1
+   },
+   {
+    "step": "λ = 410 nm",
+    "marks": 1
+   },
+   {
+    "step": "Balmer, visible",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q18",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Photoelectric equation",
+  "stem": "Light of wavelength 250 nm falls on silver, which has a work function of 4.3 eV. Find (a) the energy of a photon, (b) the kinetic energy and (c) the speed of the electrons. (1 eV = 1.602 × 10⁻¹⁹ J, m = 9.11 × 10⁻³¹ kg)",
+  "hint": "Bring everything to joules.",
+  "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**Given:** λ = 2.50 × 10⁻⁷ m, W₀ = 4.3 eV<br>**To find:** E, ½mv², v\n\n**(a)** $E=\\dfrac{hc}\\lambda=\\dfrac{1.988\\times10^{-25}}{2.50\\times10^{-7}}$ = <u>7.95 × 10⁻¹⁹ J</u>\n\n**(b)** W₀ = 4.3 × 1.602 × 10⁻¹⁹ = 6.89 × 10⁻¹⁹ J\n\n½mv² = E − W₀ = <mark>1.06 × 10⁻¹⁹ J</mark>\n\n**(c)** $v=\\sqrt{\\dfrac{2\\times1.06\\times10^{-19}}{9.11\\times10^{-31}}}$\n\n$$\\boxed{v=4.8\\times10^{5}\\ \\text{m s}^{-1}}$$\n\n:::tip Your answer must contain\n- eV changed to J\n- E − W₀\n- the square root\n:::\n\n**Marks are lost for:** subtracting 4.3 from a value in joules.",
+  "scheme": [
+   {
+    "step": "Photon energy",
+    "marks": 1
+   },
+   {
+    "step": "Kinetic energy",
+    "marks": 1
+   },
+   {
+    "step": "Speed",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q19",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Finding an ion",
+  "stem": "An ion with mass number 52 has a charge of 3+. It has 33.3 % more neutrons than electrons. Find its symbol.",
+  "hint": "Call the electrons x.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** A = 52, charge 3+<br>**To find:** symbol\n\n**Solution:** Let the electrons be $x$.\n\nNeutrons = 1.333 $x$\n\nProtons = $x$ + 3 (<u>three electrons were lost</u>)\n\nProtons + neutrons = 52:\n\n$$x+3+1.333x=52$$\n\n$$x=\\frac{49}{2.333}=21$$\n\nProtons = 24, neutrons = 28. Z = 24 is chromium.\n\n$$\\boxed{^{52}_{24}\\text{Cr}^{3+}}$$\n\n**Check:** 28 ÷ 21 = 1.333.\n\n:::tip Your answer must contain\n- protons = x + 3\n- Z = 24\n- charge in the symbol\n:::\n\n**Marks are lost for:** taking protons = x, as in a neutral atom.",
+  "scheme": [
+   {
+    "step": "Equation in x",
+    "marks": 1
+   },
+   {
+    "step": "21 electrons, 24 protons, 28 neutrons",
+    "marks": 1
+   },
+   {
+    "step": "Symbol with charge",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Quantum numbers",
+  "stem": "(a) What do the quantum numbers n, l and m<sub>l</sub> tell about an orbital? (b) List all orbitals of the shell n = 3 and count its electrons.",
+  "hint": "One line for each number, then l = 0, 1, 2.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a)** <u>n</u>: shell, size and mainly the energy. <u>l</u>: subshell and <u>shape</u>. <u>m<sub>l</sub></u>: <u>direction</u> in space.\n\n**(b)** For n = 3, l can be 0, 1, 2.\n\n- l = 0: **3s**, m<sub>l</sub> = 0: 1 orbital\n- l = 1: **3p**, m<sub>l</sub> = −1, 0, +1: 3 orbitals\n- l = 2: **3d**, m<sub>l</sub> = −2 to +2: 5 orbitals\n\nTogether 1 + 3 + 5 = <mark>9 orbitals</mark>, and with two electrons each <mark>18 electrons</mark>.\n\n:::tip Your answer must contain\n- size, shape, direction\n- l only up to 2\n- 9 and 18\n:::\n\n**Marks are lost for:** adding l = 3 to the list.",
+  "scheme": [
+   {
+    "step": "Meaning of n, l, m",
+    "marks": 1.5
+   },
+   {
+    "step": "Three subshells with m values",
+    "marks": 1
+   },
+   {
+    "step": "9 orbitals, 18 electrons",
+    "marks": 0.5
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Chromium and copper",
+  "stem": "Write the configurations of Cr (Z = 24) and Cu (Z = 29). Explain why they differ from the expected ones.",
+  "hint": "Half full, completely full.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nCr: <mark>[Ar] 3d⁵ 4s¹</mark>, not 3d⁴ 4s²\n\nCu: <mark>[Ar] 3d¹⁰ 4s¹</mark>, not 3d⁹ 4s²\n\n4s and 3d have <u>nearly the same energy</u>. One electron moves to 3d because half-filled and completely filled subshells are extra stable:\n\n1. <u>Symmetry</u>: the charge is spread evenly and the electrons screen each other little.\n2. <u>Exchange energy</u>: electrons of parallel spin can exchange places, and each exchange lowers the energy. d⁴ has 6 such pairs, d⁵ has 10.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 126\" role=\"img\" aria-label=\"Exchange pairs of parallel electrons: four give six, five give ten\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M120,56L84,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M84,92L84,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M84,92L120,56\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M48,56L84,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M48,56L120,56\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M48,56L84,92\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><circle cx=\"84\" cy=\"20\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"84\" cy=\"20\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"84\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"120\" cy=\"56\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"120\" cy=\"56\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"120\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"84\" cy=\"92\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"84\" cy=\"92\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"84\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"48\" cy=\"56\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"48\" cy=\"56\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"48\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><path d=\"M286.2,44.88L252,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M273.2,85.12L252,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M273.2,85.12L286.2,44.88\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M230.8,85.12L252,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M230.8,85.12L286.2,44.88\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M230.8,85.12L273.2,85.12\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M217.8,44.88L252,20\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M217.8,44.88L286.2,44.88\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M217.8,44.88L273.2,85.12\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M217.8,44.88L230.8,85.12\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><circle cx=\"252\" cy=\"20\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"252\" cy=\"20\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"252\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"286.238\" cy=\"44.8754\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"286.238\" cy=\"44.8754\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"286.238\" y=\"48.8754\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"273.16\" cy=\"85.1246\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"273.16\" cy=\"85.1246\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"273.16\" y=\"89.1246\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"230.84\" cy=\"85.1246\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"230.84\" cy=\"85.1246\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"230.84\" y=\"89.1246\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><circle cx=\"217.762\" cy=\"44.8754\" r=\"9.7\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"217.762\" cy=\"44.8754\" r=\"9.7\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"217.762\" y=\"48.8754\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">↑</text><text x=\"84\" y=\"118\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3d⁴ 4s²: 6 pairs</text><text x=\"252\" y=\"118\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3d⁵ 4s¹: 10 pairs</text>\n</svg>\n<figcaption>Exchange pairs of d⁴ and d⁵.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- both configurations\n- symmetry\n- exchange energy\n:::\n\n**Marks are lost for:** writing only “half filled is stable” without a reason.",
+  "scheme": [
+   {
+    "step": "Two configurations",
+    "marks": 1
+   },
+   {
+    "step": "Symmetrical distribution",
+    "marks": 1
+   },
+   {
+    "step": "Larger exchange energy",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Counting photons",
+  "stem": "A lamp gives out 60 J of yellow light of 590 nm every second. How many photons leave it in one second? How many moles is that?",
+  "hint": "Energy of one photon first.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** energy 60 J, λ = 5.90 × 10⁻⁷ m<br>**To find:** number of photons\n\n**Formula:** $E=\\dfrac{hc}\\lambda$\n\n**Solution:** one photon:\n\n$$E=\\frac{1.988\\times10^{-25}}{5.90\\times10^{-7}}=3.37\\times10^{-19}\\ \\text{J}$$\n\nNumber:\n\n$$N=\\frac{60}{3.37\\times10^{-19}}$$\n\n$$\\boxed{N=1.8\\times10^{20}}$$\n\nIn moles: 1.8 × 10²⁰ ÷ 6.022 × 10²³ = <u>3.0 × 10⁻⁴ mol</u>\n\n:::tip Your answer must contain\n- nm changed to m\n- total energy ÷ energy of one\n:::\n\n**Marks are lost for:** multiplying instead of dividing.",
+  "scheme": [
+   {
+    "step": "Energy of one photon",
+    "marks": 1
+   },
+   {
+    "step": "Number of photons",
+    "marks": 1
+   },
+   {
+    "step": "Moles",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q23",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Helium ion",
+  "stem": "For He⁺ in its ground state find (a) the energy of the electron, (b) the radius of the orbit, (c) the energy needed for He⁺ → He²⁺ + e⁻ in kJ mol⁻¹. Compare (c) with hydrogen, 1312 kJ mol⁻¹.",
+  "hint": "Z = 2 enters as Z².",
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** Z = 2, n = 1\n\n**(a)** $E_1=-2.18\\times10^{-18}\\times\\dfrac{2^2}{1^2}$ = <u>−8.72 × 10⁻¹⁸ J</u>\n\n**(b)** $r_1=\\dfrac{52.9\\times1^2}{2}$ = <u>26.5 pm</u>\n\n**(c)** Lift it to zero: +8.72 × 10⁻¹⁸ J for one ion.\n\n× 6.022 × 10²³ ÷ 1000:\n\n$$\\boxed{5251\\ \\text{kJ mol}^{-1}}$$\n\nThis is <mark>four times the value for hydrogen</mark>, because the energy grows with <u>Z²</u>.\n\n:::tip Your answer must contain\n- Z² = 4\n- minus sign in (a), plus in (c)\n- factor four\n:::\n\n**Marks are lost for:** using Z instead of Z².",
+  "scheme": [
+   {
+    "step": "Energy",
+    "marks": 1
+   },
+   {
+    "step": "Radius",
+    "marks": 1
+   },
+   {
+    "step": "5251 kJ mol⁻¹, four times H",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q24",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A sodium lamp",
+  "stem": "Old street lamps glow yellow because electricity passes through sodium vapour. In the spectrum there is almost nothing but two lines very close together, at 589.0 nm and 589.6 nm. A white-hot filament lamp gives all colours.",
+  "hint": "λ in metres, then ν = c/λ and E = hν.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the frequency of the 589.0 nm line.",
+    "model_answer": "ν = 3.0 × 10⁸ ÷ 5.890 × 10⁻⁷ = <u>5.09 × 10¹⁴ Hz</u>.",
+    "scheme": [
+     {
+      "step": "5.09 × 10¹⁴ Hz",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Find the energy of one photon of this line.",
+    "model_answer": "E = 6.626 × 10⁻³⁴ × 5.09 × 10¹⁴ = <u>3.37 × 10⁻¹⁹ J</u>.",
+    "scheme": [
+     {
+      "step": "3.37 × 10⁻¹⁹ J",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Why does the vapour give lines, but the filament all colours? Which quantum number was introduced to explain close pairs of lines?",
+    "model_answer": "In the vapour each atom is on its own, and its electrons can jump only between <mark>fixed energy levels</mark>, so only certain wavelengths appear. In the hot solid the atoms are packed together, and the spectrum is continuous. Close pairs are explained by the <mark>spin quantum number</mark>, m<sub>s</sub> = ±½.",
+    "scheme": [
+     {
+      "step": "Fixed levels in free atoms, lines",
+      "marks": 1
+     },
+     {
+      "step": "Spin quantum number",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1–2 lines each for (A) and (B), 4 lines for (C) · 7 minutes*\n\n**(A)** ν = 3.0 × 10⁸ ÷ 5.890 × 10⁻⁷ = <u>5.09 × 10¹⁴ Hz</u>.\n\n**(B)** E = 6.626 × 10⁻³⁴ × 5.09 × 10¹⁴ = <u>3.37 × 10⁻¹⁹ J</u>.\n\n**(C)** In the vapour each atom is on its own, and its electrons can jump only between <mark>fixed energy levels</mark>, so only certain wavelengths appear. In the hot solid the atoms are packed together, and the spectrum is continuous. Close pairs are explained by the <mark>spin quantum number</mark>, m<sub>s</sub> = ±½.\n\n:::tip Your answer must contain\n- nm changed to m\n- “fixed energy levels”\n- spin\n:::\n\n**Marks are lost for:** answering “because sodium is yellow”."
+ },
+ {
+  "id": "chem11-02-q25",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Seeing a virus",
+  "stem": "A microscope cannot show details much smaller than the wavelength it uses. Green light has a wavelength of about 550 nm, a flu virus is about 100 nm across. In an electron microscope the electrons move at about 2.0 × 10⁷ m s⁻¹. (h = 6.626 × 10⁻³⁴ J s, m of the electron = 9.11 × 10⁻³¹ kg, proton 1836 times heavier)",
+  "hint": "λ = h/mv.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Why does green light not show the virus clearly?",
+    "model_answer": "The virus, 100 nm, is <u>smaller than the wavelength</u>, 550 nm.",
+    "scheme": [
+     {
+      "step": "Wavelength larger than the virus",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the wavelength of these electrons.",
+    "model_answer": "λ = h/mv = 6.626 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 2.0 × 10⁷) = <mark>3.6 × 10⁻¹¹ m = 36 pm</mark>, thousands of times smaller than the virus.",
+    "scheme": [
+     {
+      "step": "Formula with values",
+      "marks": 1
+     },
+     {
+      "step": "36 pm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "A proton moves at the same speed. Is its wavelength longer or shorter? By what factor?",
+    "model_answer": "<u>Shorter, 1836 times</u>, because λ is inversely proportional to the mass at equal speed.",
+    "scheme": [
+     {
+      "step": "Shorter by the mass ratio",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 3 lines for (B), 2 lines for (C) · 7 minutes*\n\n**(A)** The virus, 100 nm, is <u>smaller than the wavelength</u>, 550 nm.\n\n**(B)** λ = h/mv = 6.626 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 2.0 × 10⁷) = <mark>3.6 × 10⁻¹¹ m = 36 pm</mark>, thousands of times smaller than the virus.\n\n**(C)** <u>Shorter, 1836 times</u>, because λ is inversely proportional to the mass at equal speed.\n\n:::tip Your answer must contain\n- comparison of sizes\n- λ = h/mv with kg\n- inverse proportion to mass\n:::\n\n**Marks are lost for:** leaving out the unit of λ."
+ },
+ {
+  "id": "chem11-02-q26",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Bohr’s model",
+  "stem": "(a) State the postulates of Bohr’s model for hydrogen. (b) An atom goes from n = 1 to n = 3. How much energy does it take in? (c) What is the wavelength if it returns in one jump? (d) Which other wavelengths can appear? Name one limitation of the model.",
+  "hint": "The jumps back from 3 are 3→1, 3→2, 2→1.",
+  "model_answer": "*How much to write: 15 lines · 10 minutes*\n\n**(a)** 1. The electron moves only in certain circular orbits, the <u>stationary states</u>, of fixed radius and energy.\n\n2. In an orbit it <u>does not radiate</u>. It takes in or gives out energy only in a jump: <u>ΔE = hν</u>.\n\n3. Its <u>angular momentum is quantised</u>: $m_evr=\\dfrac{nh}{2\\pi}$.\n\n**(b)** $\\Delta E=2.18\\times10^{-18}\\left(1-\\dfrac19\\right)$ = <mark>1.94 × 10⁻¹⁸ J</mark>\n\n**(c)** $\\lambda=\\dfrac{hc}{\\Delta E}=\\dfrac{1.988\\times10^{-25}}{1.94\\times10^{-18}}$\n\n$$\\boxed{\\lambda=1.03\\times10^{-7}\\ \\text{m}=103\\ \\text{nm}}$$\n\n**(d)** In two steps: 3 → 2 gives 656 nm (Balmer), 2 → 1 gives 122 nm (Lyman).\n\nLimitation: it <u>fails for atoms with more than one electron</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 -8 310 258\" role=\"img\" aria-label=\"Energy levels of hydrogen drawn to scale with Lyman, Balmer and Paschen jumps\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M46,224H252\" stroke-width=\"1.6\"/><path d=\"M46,74H252\" stroke-width=\"1.6\"/><path d=\"M46,46.22H252\" stroke-width=\"1.6\"/><path d=\"M46,36.5H252\" stroke-width=\"1.1\"/><path d=\"M46,32H252\" stroke-width=\"1.1\"/><path d=\"M46,24H252\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"38\" y=\"228\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"38\" y=\"78\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"38\" y=\"50.5\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"38\" y=\"38\" font-size=\"10.8\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">4, 5</text><text x=\"38\" y=\"22\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">∞</text><text x=\"20\" y=\"10\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">n</text><text x=\"258\" y=\"228\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−21.8</text><text x=\"258\" y=\"78\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−5.45</text><text x=\"258\" y=\"52\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−2.42</text><text x=\"258\" y=\"38.5\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">−1.36</text><text x=\"258\" y=\"22\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"258\" y=\"9\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">10⁻¹⁹ J</text><path d=\"M66,74L66,219.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M66,224L68.61,218.6L63.39,218.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M81,46.22L81,219.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M81,224L83.61,218.6L78.39,218.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M96,36.5L96,219.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M96,224L98.61,218.6L93.39,218.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M111,32L111,219.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M111,224L113.6,218.6L108.4,218.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M148,46.22L148,69.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M148,74L150.6,68.6L145.4,68.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M163,36.5L163,69.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M163,74L165.6,68.6L160.4,68.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M178,32L178,69.8\" stroke-width=\"1.9\" stroke=\"#E0B400\"/><path d=\"M178,74L180.6,68.6L175.4,68.6Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M212,36.5L212,43.42\" stroke-width=\"1.5\" stroke=\"#E0B400\"/><path d=\"M212,46.22L213.7,42.62L210.3,42.62Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M227,32L227,43.42\" stroke-width=\"1.5\" stroke=\"#E0B400\"/><path d=\"M227,46.22L228.7,42.62L225.3,42.62Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"88\" y=\"243\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Lyman, UV</text><text x=\"163\" y=\"92\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Balmer,</text><text x=\"163\" y=\"105\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">visible</text><text x=\"222\" y=\"64\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Paschen, IR</text>\n</svg>\n<figcaption>Energy levels of hydrogen with three series.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- ΔE = hν\n- mvr = nh/2π\n- 1 − 1/9\n- a limitation\n:::\n\n**Marks are lost for:** mixing up “absorbed” going up and “given out” coming down.",
+  "scheme": [
+   {
+    "step": "Three postulates",
+    "marks": 2
+   },
+   {
+    "step": "Energy 1.94 × 10⁻¹⁸ J",
+    "marks": 1
+   },
+   {
+    "step": "Wavelength 103 nm",
+    "marks": 1
+   },
+   {
+    "step": "Other lines and a limitation",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q27",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Rydberg formula",
+  "stem": "(a) From $E_n=-R_H/n^2$ derive the formula for the wavenumber of a line of hydrogen. (b) Find the wavenumber and the wavelength of the first line of the Balmer series. (c) Find the shortest wavelength of the Lyman series. (R<sub>H</sub>/hc = 1.097 × 10⁷ m⁻¹)",
+  "hint": "Shortest wavelength: start from n = ∞.",
+  "model_answer": "*How much to write: 14 lines · 10 minutes*\n\n**(a)** Two levels, $n_2>n_1$:\n\n$$E_2=-\\frac{R_H}{n_2^2},\\quad E_1=-\\frac{R_H}{n_1^2}$$\n\n$$\\Delta E=E_2-E_1=R_H\\left(\\frac1{n_1^2}-\\frac1{n_2^2}\\right)$$\n\nThe photon carries this energy: <u>ΔE = hν = hc ν̄</u>.\n\n$$\\boxed{\\bar\\nu=\\frac{R_H}{hc}\\left(\\frac1{n_1^2}-\\frac1{n_2^2}\\right)}$$\n\n**(b)** First Balmer line: <u>3 → 2</u>.\n\n$$\\bar\\nu=1.097\\times10^{7}\\left(\\frac14-\\frac19\\right)$$\n\n= <mark>1.52 × 10⁶ m⁻¹</mark>, so λ = 1/ν̄ = **656 nm**.\n\n**(c)** <u>∞ → 1</u>: ν̄ = 1.097 × 10⁷ m⁻¹\n\n$$\\boxed{\\lambda=91.2\\ \\text{nm}}$$\n\n:::tip Your answer must contain\n- ΔE = hcν̄\n- levels 3 → 2\n- n = ∞ for the limit\n:::\n\n**Marks are lost for:** taking 1/n₂² as 1 for n₂ = ∞. It is zero.",
+  "scheme": [
+   {
+    "step": "Two energies and their difference",
+    "marks": 1
+   },
+   {
+    "step": "hν = hcν̄ and the formula",
+    "marks": 1
+   },
+   {
+    "step": "1.52 × 10⁶ m⁻¹ and 656 nm",
+    "marks": 2
+   },
+   {
+    "step": "91.2 nm",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q28",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Finding Planck’s constant",
+  "stem": "Electrons leave a metal with 1.77 × 10⁻¹⁹ J under light of 400 nm, and with 3.43 × 10⁻¹⁹ J under light of 300 nm. (a) State two results of the photoelectric effect that wave theory cannot explain. (b) Find Planck’s constant from these data. (c) Find the threshold frequency and the threshold wavelength.",
+  "hint": "Write the equation twice and subtract.",
+  "model_answer": "*How much to write: 15 lines · 11 minutes*\n\n**(a)** <u>No electrons below a threshold frequency</u>, however bright the light. <u>Kinetic energy grows with frequency</u>, not with brightness.\n\n**(b)** Frequencies: 3.0 × 10⁸ ÷ λ\n\nν₁ = 7.50 × 10¹⁴ Hz, ν₂ = 1.00 × 10¹⁵ Hz\n\nhν₁ = W₀ + K₁ and hν₂ = W₀ + K₂. <u>Subtract: W₀ goes out.</u>\n\n$$h=\\frac{K_2-K_1}{\\nu_2-\\nu_1}=\\frac{1.66\\times10^{-19}}{2.50\\times10^{14}}$$\n\n$$\\boxed{h=6.64\\times10^{-34}\\ \\text{J s}}$$\n\n**(c)** W₀ = hν₁ − K₁ = 4.98 × 10⁻¹⁹ − 1.77 × 10⁻¹⁹ = <mark>3.21 × 10⁻¹⁹ J</mark>\n\nν₀ = W₀/h = <u>4.83 × 10¹⁴ Hz</u>\n\nλ₀ = c/ν₀ = <u>6.2 × 10⁻⁷ m = 620 nm</u>\n\n:::tip Your answer must contain\n- both frequencies\n- subtraction of the two equations\n- ν₀ and λ₀\n:::\n\n**Marks are lost for:** subtracting the wavelengths instead of the frequencies.",
+  "scheme": [
+   {
+    "step": "Two results",
+    "marks": 1
+   },
+   {
+    "step": "Frequencies and difference of equations",
+    "marks": 1
+   },
+   {
+    "step": "h = 6.64 × 10⁻³⁴ J s",
+    "marks": 1
+   },
+   {
+    "step": "Work function",
+    "marks": 1
+   },
+   {
+    "step": "Threshold frequency and wavelength",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "chem11-02-q29",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Orbitals and filling",
+  "stem": "(a) Draw the three 2p orbitals with their axes. (b) State the aufbau principle, Pauli’s exclusion principle and Hund’s rule. (c) Draw the orbital boxes of nitrogen and oxygen and count the unpaired electrons.",
+  "hint": "Spins are parallel until each box has one.",
+  "model_answer": "*How much to write: half a page with two drawings · 11 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"The three 2p orbitals along the x, y and z axes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M12,58L93.2,58\" stroke-width=\"0.8\"/><path d=\"M96,58L92.4,56.26L92.4,59.74Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M54,100L54,18.8\" stroke-width=\"0.8\"/><path d=\"M54,16L52.26,19.6L55.74,19.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78.19,33.81L25.74,86.26\" stroke-width=\"0.8\"/><path d=\"M23.76,88.24L27.54,86.92L25.08,84.46Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"102\" y=\"62\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"61\" y=\"21\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">z</text><text x=\"20.76\" y=\"98.24\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M54,58C60.19,75.85 43.89,94.56 30.67,81.33C17.44,68.11 36.15,51.81 54,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M54,58C60.19,75.85 43.89,94.56 30.67,81.33C17.44,68.11 36.15,51.81 54,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M54,58C47.81,40.15 64.11,21.44 77.33,34.67C90.56,47.89 71.85,64.19 54,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M54,58C47.81,40.15 64.11,21.44 77.33,34.67C90.56,47.89 71.85,64.19 54,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"54\" cy=\"58\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"54\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2p<tspan font-size=\"9\" dy=\"3\">x</tspan></text><path d=\"M125,58L206.2,58\" stroke-width=\"0.8\"/><path d=\"M209,58L205.4,56.26L205.4,59.74Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M167,100L167,18.8\" stroke-width=\"0.8\"/><path d=\"M167,16L165.3,19.6L168.7,19.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M191.2,33.81L138.7,86.26\" stroke-width=\"0.8\"/><path d=\"M136.8,88.24L140.5,86.92L138.1,84.46Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"215\" y=\"62\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"174\" y=\"21\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">z</text><text x=\"133.76\" y=\"98.24\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M167,58C175.2,41 200,39.3 200,58C200,76.7 175.2,75 167,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M167,58C175.2,41 200,39.3 200,58C200,76.7 175.2,75 167,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M167,58C158.8,75 134,76.7 134,58C134,39.3 158.8,41 167,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M167,58C158.8,75 134,76.7 134,58C134,39.3 158.8,41 167,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"167\" cy=\"58\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"167\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2p<tspan font-size=\"9\" dy=\"3\">y</tspan></text><path d=\"M238,58L319.2,58\" stroke-width=\"0.8\"/><path d=\"M322,58L318.4,56.26L318.4,59.74Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M280,100L280,18.8\" stroke-width=\"0.8\"/><path d=\"M280,16L278.3,19.6L281.7,19.6Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M304.2,33.81L251.7,86.26\" stroke-width=\"0.8\"/><path d=\"M249.8,88.24L253.5,86.92L251.1,84.46Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"328\" y=\"62\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">y</text><text x=\"287\" y=\"21\" font-size=\"10.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">z</text><text x=\"246.76\" y=\"98.24\" font-size=\"10.8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M280,58C263,49.75 261.3,25 280,25C298.7,25 297,49.75 280,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M280,58C263,49.75 261.3,25 280,25C298.7,25 297,49.75 280,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M280,58C297,66.25 298.7,91 280,91C261.3,91 263,66.25 280,58Z\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><path d=\"M280,58C297,66.25 298.7,91 280,91C261.3,91 263,66.25 280,58Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"280\" cy=\"58\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"280\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2p<tspan font-size=\"9\" dy=\"3\">z</tspan></text>\n</svg>\n<figcaption>The nucleus sits between the lobes; there the probability is zero.</figcaption>\n</figure>\n\n**(b)** <u>Aufbau:</u> in the ground state electrons fill the orbitals in order of <mark>increasing energy</mark>.\n\n<u>Pauli:</u> no two electrons of an atom have the <mark>same four quantum numbers</mark>; an orbital holds two electrons of opposite spin at most.\n\n<u>Hund:</u> electrons <mark>do not pair</mark> in orbitals of equal energy until each has one electron.\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 146\" role=\"img\" aria-label=\"Orbital boxes of carbon, nitrogen, oxygen and neon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"70\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1s</text><text x=\"105\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2s</text><text x=\"162\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2p</text><text x=\"16\" y=\"37\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C</text><rect x=\"60\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"60\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M66.6,38.5L66.6,28.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M66.6,25L64.43,29.5L68.77,29.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M73.6,25.5L73.6,35.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M73.6,39L75.77,34.5L71.43,34.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"95\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"95\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M101.6,38.5L101.6,28.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M101.6,25L99.43,29.5L103.8,29.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M108.6,25.5L108.6,35.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M108.6,39L110.8,34.5L106.4,34.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"130\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"130\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M140,38.5L140,28.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M140,25L137.8,29.5L142.2,29.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"151\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"151\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M161,38.5L161,28.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M161,25L158.8,29.5L163.2,29.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"172\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"22\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"212\" y=\"37\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1s² 2s² 2p²</text><text x=\"16\" y=\"67\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N</text><rect x=\"60\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"60\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M66.6,68.5L66.6,58.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M66.6,55L64.43,59.5L68.77,59.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M73.6,55.5L73.6,65.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M73.6,69L75.77,64.5L71.43,64.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"95\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"95\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M101.6,68.5L101.6,58.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M101.6,55L99.43,59.5L103.8,59.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M108.6,55.5L108.6,65.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M108.6,69L110.8,64.5L106.4,64.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"130\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"130\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M140,68.5L140,58.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M140,55L137.8,59.5L142.2,59.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"151\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"151\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M161,68.5L161,58.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M161,55L158.8,59.5L163.2,59.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"172\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"52\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M182,68.5L182,58.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M182,55L179.8,59.5L184.2,59.5Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"212\" y=\"67\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1s² 2s² 2p³</text><text x=\"16\" y=\"97\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text><rect x=\"60\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"60\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M66.6,98.5L66.6,88.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M66.6,85L64.43,89.5L68.77,89.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M73.6,85.5L73.6,95.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M73.6,99L75.77,94.5L71.43,94.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"95\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"95\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M101.6,98.5L101.6,88.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M101.6,85L99.43,89.5L103.8,89.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M108.6,85.5L108.6,95.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M108.6,99L110.8,94.5L106.4,94.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"130\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"130\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M136.6,98.5L136.6,88.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M136.6,85L134.4,89.5L138.8,89.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M143.6,85.5L143.6,95.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M143.6,99L145.8,94.5L141.4,94.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"151\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"151\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M161,98.5L161,88.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M161,85L158.8,89.5L163.2,89.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"172\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"82\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M182,98.5L182,88.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M182,85L179.8,89.5L184.2,89.5Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"212\" y=\"97\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1s² 2s² 2p⁴</text><text x=\"16\" y=\"127\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Ne</text><rect x=\"60\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"60\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M66.6,128.5L66.6,118.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M66.6,115L64.43,119.5L68.77,119.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M73.6,115.5L73.6,125.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M73.6,129L75.77,124.5L71.43,124.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"95\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"95\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M101.6,128.5L101.6,118.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M101.6,115L99.43,119.5L103.8,119.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M108.6,115.5L108.6,125.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M108.6,129L110.8,124.5L106.4,124.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"130\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"130\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M136.6,128.5L136.6,118.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M136.6,115L134.4,119.5L138.8,119.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M143.6,115.5L143.6,125.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M143.6,129L145.8,124.5L141.4,124.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"151\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"151\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M157.6,128.5L157.6,118.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M157.6,115L155.4,119.5L159.8,119.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M164.6,115.5L164.6,125.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M164.6,129L166.8,124.5L162.4,124.5Z\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"172\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"112\" width=\"20\" height=\"20\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\"/><path d=\"M178.6,128.5L178.6,118.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M178.6,115L176.4,119.5L180.8,119.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M185.6,115.5L185.6,125.5\" stroke-width=\"1.7\" stroke=\"#E0B400\"/><path d=\"M185.6,129L187.8,124.5L183.4,124.5Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"212\" y=\"127\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">1s² 2s² 2p⁶</text>\n</svg>\n<figcaption>Nitrogen: three unpaired electrons. Oxygen: two.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- labelled axes\n- three statements\n- N 3 and O 2 unpaired\n:::\n\n**Marks are lost for:** arrows of the same direction in one box.",
+  "scheme": [
+   {
+    "step": "Three p orbitals with axes",
+    "marks": 1
+   },
+   {
+    "step": "Three rules",
+    "marks": 3
+   },
+   {
+    "step": "Boxes; 3 and 2 unpaired electrons",
+    "marks": 1
+   }
+  ]
+ }
+]
