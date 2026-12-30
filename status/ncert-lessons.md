@@ -330,6 +330,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 12 Biology ch-13 were folded into Lessons on 29 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026 · Class 11 Biology ch-04 Animal Kingdom**
+  - Eighteen groups stayed one story because each had one *giveaway* in gold. Everyday names (starfish, cuttlefish, dogfish) make a fair opening puzzle: the name lies, the body plan does not.
+  - Draw each animal once as a function and reuse it in the puzzle, its own section, the cards and the answer; divide the line width by the scale or small copies turn black.
+  - A long list chapter goes over 3 600 words fast: put examples and characters in bullets and quick checks, and keep prose for the *why*.
+  - `[[word]]` needs an entry even for common terms (osmoregulation, excretion had none): build-index says which.
+  - A summary table at the end of a chapter comes out as loose rows: end the recipe at its title ("TABLE 4.2").
 - **30 Dec 2026 · Class 11 Biology ch-03 Plant Kingdom**
   - Five groups with fifty names became one journey: *what carries the male gamete?* A choice on page one (which of five plants can breed in a dry June?) is answered by that alone.
   - Draw two life cycles in the **same layout** and darken only the plant you see: the student spots the one change (n to 2n) without a rule. For ploidy ask *whose cell is it?*, not a list.

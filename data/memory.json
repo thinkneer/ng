@@ -3942,6 +3942,71 @@
    "card": true
   }
  ],
+ "biology/ch-04": [
+  {
+   "id": "flat-round-ringed",
+   "title": "Which worm has which cavity?",
+   "trick": "**Flat** has none, **round** is false, **ringed** is true",
+   "meaning": [
+    "**Flat**worms are acoelomate, **round**worms pseudocoelomate, **ringed** worms (annelids) coelomate."
+   ],
+   "prompt": "Which body cavity do flatworms, roundworms and annelids have?"
+  },
+  {
+   "id": "eleven-phyla",
+   "title": "Eleven phyla in order",
+   "trick": "**P**oor **C**ats **C**an **P**lay **A**ll **A**fternoon **A**nd **M**ew **E**very **H**appy **C**hristmas",
+   "meaning": [
+    "**P**orifera, **C**oelenterata, **C**tenophora, **P**latyhelminthes, **A**schelminthes, **A**nnelida, **A**rthropoda, **M**ollusca, **E**chinodermata, **H**emichordata, **C**hordata."
+   ],
+   "prompt": "Name the eleven animal phyla in order."
+  },
+  {
+   "id": "seven-classes",
+   "title": "Seven classes of vertebrates",
+   "trick": "**C**lever **C**ooks **O**ften **A**dd **R**ipe **A**lphonso **M**angoes",
+   "meaning": [
+    "**C**yclostomata, **C**hondrichthyes, **O**steichthyes, **A**mphibia, **R**eptilia, **A**ves, **M**ammalia."
+   ],
+   "prompt": "Name the seven classes of vertebrates in order."
+  },
+  {
+   "id": "ch04-zw-birds",
+   "title": "Which sex is heterogametic in birds?",
+   "trick": "**W** for **W**oman bird",
+   "meaning": [
+    "Birds: female **ZW**, male ZZ, so the **egg** decides the sex. Humans: male XY, so the sperm decides."
+   ],
+   "prompt": "In birds, which parent decides the sex of the chick?"
+  },
+  {
+   "id": "ch04-x-linked",
+   "title": "X-linked recessive disorders",
+   "trick": "**H**ey **C**olour-blind **H**ero: **H**aemophilia and **C**olour blindness",
+   "meaning": [
+    "Both are X-linked recessive: commoner in males; the son gets the allele from his carrier mother."
+   ],
+   "prompt": "Name two X-linked recessive disorders."
+  },
+  {
+   "id": "ch04-chromosomal-hooks",
+   "title": "Down, Klinefelter, Turner",
+   "trick": "**Down to 21** · **Kline-fella has an eXtra X** · **Turner turns up with One X**",
+   "meaning": [
+    "Down's: trisomy 21. Klinefelter's: XXY, a sterile male. Turner's: XO, a sterile female."
+   ],
+   "prompt": "What is the karyotype in Klinefelter's and in Turner's syndrome?"
+  },
+  {
+   "id": "phyla-card",
+   "title": "Six coelomate phyla",
+   "trick": "Six coelomate phyla",
+   "meaning": [
+    "All Afternoon And Mew Every Happy Christmas: the last six words are the six coelomates."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -5627,35 +5692,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-04": [
-  {
-   "id": "ch04-zw-birds",
-   "title": "Which sex is heterogametic in birds?",
-   "trick": "**W** for **W**oman bird",
-   "meaning": [
-    "Birds: female **ZW**, male ZZ, so the **egg** decides the sex. Humans: male XY, so the sperm decides."
-   ],
-   "prompt": "In birds, which parent decides the sex of the chick?"
-  },
-  {
-   "id": "ch04-x-linked",
-   "title": "X-linked recessive disorders",
-   "trick": "**H**ey **C**olour-blind **H**ero: **H**aemophilia and **C**olour blindness",
-   "meaning": [
-    "Both are X-linked recessive: commoner in males; the son gets the allele from his carrier mother."
-   ],
-   "prompt": "Name two X-linked recessive disorders."
-  },
-  {
-   "id": "ch04-chromosomal-hooks",
-   "title": "Down, Klinefelter, Turner",
-   "trick": "**Down to 21** · **Kline-fella has an eXtra X** · **Turner turns up with One X**",
-   "meaning": [
-    "Down's: trisomy 21. Klinefelter's: XXY, a sterile male. Turner's: XO, a sterile female."
-   ],
-   "prompt": "What is the karyotype in Klinefelter's and in Turner's syndrome?"
   }
  ],
  "biology/ch-05": [
