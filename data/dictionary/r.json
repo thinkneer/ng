@@ -2430,6 +2430,7 @@
      "example": "A seed breathes too: its respiration goes on even in the dark.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2438,6 +2439,50 @@
    "related": [
     "gross-primary-productivity",
     "net-primary-productivity"
+   ]
+  },
+  {
+   "id": "respiratory-quotient",
+   "word": "respiratory quotient",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RES-pi-ruh-tuh-ree KWOH-shunt",
+   "short": "CO₂ given out divided by O₂ taken in",
+   "senses": [
+    {
+     "meaning": "The ratio of the volume of CO₂ evolved to the volume of O₂ consumed in respiration, written RQ. It depends on the substrate.",
+     "example": "The respiratory quotient of fat is about 0.7.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin *quotiens*, how many times.",
+   "related": [
+    "respiratory-substrate"
+   ]
+  },
+  {
+   "id": "respiratory-substrate",
+   "word": "respiratory substrate",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RES-pi-ruh-tuh-ree SUB-strayt",
+   "short": "a compound that is oxidised in respiration",
+   "senses": [
+    {
+     "meaning": "A compound that a cell oxidises to release energy: usually a carbohydrate, sometimes fat, protein or an organic acid.",
+     "example": "Glucose is the most common respiratory substrate.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "respiration",
+    "respiratory-quotient"
    ]
   },
   {

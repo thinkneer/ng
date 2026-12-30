@@ -4634,6 +4634,99 @@
    "card": true
   }
  ],
+ "biology/ch-12": [
+  {
+   "id": "emp",
+   "title": "Glycolysis in three words",
+   "trick": "**E**nter, **M**iddle cut, **P**rofit = **EMP**",
+   "meaning": [
+    "**E**nter with 2 ATP; cut in the **M**iddle, 6C to 3C + 3C; **P**rofit of 4 ATP and 2 NADH."
+   ],
+   "prompt": "What are the three moves of the EMP pathway?"
+  },
+  {
+   "id": "three-roads",
+   "title": "Three roads from pyruvic acid",
+   "trick": "**L**assi, **A**ppam, **A**ir",
+   "meaning": [
+    "**L**assi: **l**actic acid bacteria, no CO₂. **A**ppam batter with yeast: **a**lcohol and CO₂. **A**ir: **a**erobic, CO₂ and water."
+   ],
+   "prompt": "What are the three fates of pyruvic acid?"
+  },
+  {
+   "id": "krebs-order",
+   "title": "Order of the Krebs cycle",
+   "trick": "**O**ur **C**ity **K**eeps **S**ending **M**angoes",
+   "meaning": [
+    "**O**xaloacetic, **C**itric, α-**K**etoglutaric, **S**uccinic, **M**alic, and back to oxaloacetic acid.",
+    "Carbons: 4, 6, 5, 4, 4."
+   ],
+   "prompt": "Name the main acids of the Krebs cycle in order, with their carbons."
+  },
+  {
+   "id": "ets-order",
+   "title": "Order of the carriers",
+   "trick": "**1** and **2** pay the **U**ncle, **3** calls the **C**ab, **4** gets **O**ff",
+   "meaning": [
+    "Complexes **I** and **II** → **U**biquinone → **III** → **c**ytochrome c → **IV** → **O₂**."
+   ],
+   "prompt": "In what order do electrons pass through the ETS?"
+  },
+  {
+   "id": "rq-values",
+   "title": "RQ values",
+   "trick": "**C**ricket scores: **C** 1, **P** point 9, **F** point 7",
+   "meaning": [
+    "**C**arbohydrate 1.0; **P**rotein 0.9; **F**at 0.7. More hydrogen in the fuel, lower RQ."
+   ],
+   "prompt": "What are the RQ values of carbohydrate, protein and fat?"
+  },
+  {
+   "id": "ch12-four-functions",
+   "title": "Four functions of an ecosystem",
+   "trick": "**P**ond **D**oes **E**verything **N**aturally",
+   "meaning": [
+    "**P**roductivity, **D**ecomposition, **E**nergy flow, **N**utrient cycling."
+   ],
+   "prompt": "Name the four functional aspects of an ecosystem."
+  },
+  {
+   "id": "ch12-decomposition-order",
+   "title": "Order of decomposition steps",
+   "trick": "**F**riends **L**ike **C**hai on **H**ot **M**ornings",
+   "meaning": [
+    "**F**ragmentation → **L**eaching → **C**atabolism → **H**umification → **M**ineralisation."
+   ],
+   "prompt": "Put the five steps of decomposition in order."
+  },
+  {
+   "id": "ch12-ten-ten",
+   "title": "The 10 per cent law in numbers",
+   "trick": "**10,000 → 1,000 → 100 → 10**: drop a zero at every step",
+   "meaning": [
+    "About 10% of energy passes up each trophic level; the rest is lost, mostly as heat. So food chains rarely pass four or five levels."
+   ],
+   "prompt": "If producers fix 10,000 J, how much reaches a secondary consumer?"
+  },
+  {
+   "id": "ch12-energy-always-up",
+   "title": "The pyramid that never flips",
+   "trick": "**E**nergy is **E**ver upright · **B**iomass flips in the **B**lue sea · **N**umbers flip on a **N**eem tree",
+   "meaning": [
+    "Energy is lost as heat at every step, so its pyramid can never be inverted. Biomass inverts in the sea; numbers invert for a single tree."
+   ],
+   "prompt": "Which ecological pyramid can never be inverted, and why?"
+  },
+  {
+   "id": "two-38-card",
+   "title": "2 and 38",
+   "trick": "2 and 38",
+   "meaning": [
+    "Fermentation: 2 ATP for one glucose. Aerobic respiration: 38. So 19 times the sugar."
+   ],
+   "card": true
+  }
+ ],
  "physics/ch-01": [
   {
    "id": "field-line-rules",
@@ -6319,44 +6412,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "biology/ch-12": [
-  {
-   "id": "ch12-four-functions",
-   "title": "Four functions of an ecosystem",
-   "trick": "**P**ond **D**oes **E**verything **N**aturally",
-   "meaning": [
-    "**P**roductivity, **D**ecomposition, **E**nergy flow, **N**utrient cycling."
-   ],
-   "prompt": "Name the four functional aspects of an ecosystem."
-  },
-  {
-   "id": "ch12-decomposition-order",
-   "title": "Order of decomposition steps",
-   "trick": "**F**riends **L**ike **C**hai on **H**ot **M**ornings",
-   "meaning": [
-    "**F**ragmentation → **L**eaching → **C**atabolism → **H**umification → **M**ineralisation."
-   ],
-   "prompt": "Put the five steps of decomposition in order."
-  },
-  {
-   "id": "ch12-ten-ten",
-   "title": "The 10 per cent law in numbers",
-   "trick": "**10,000 → 1,000 → 100 → 10**: drop a zero at every step",
-   "meaning": [
-    "About 10% of energy passes up each trophic level; the rest is lost, mostly as heat. So food chains rarely pass four or five levels."
-   ],
-   "prompt": "If producers fix 10,000 J, how much reaches a secondary consumer?"
-  },
-  {
-   "id": "ch12-energy-always-up",
-   "title": "The pyramid that never flips",
-   "trick": "**E**nergy is **E**ver upright · **B**iomass flips in the **B**lue sea · **N**umbers flip on a **N**eem tree",
-   "meaning": [
-    "Energy is lost as heat at every step, so its pyramid can never be inverted. Biomass inverts in the sea; numbers invert for a single tree."
-   ],
-   "prompt": "Which ecological pyramid can never be inverted, and why?"
   }
  ],
  "biology/ch-13": [

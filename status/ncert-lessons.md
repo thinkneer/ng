@@ -343,6 +343,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+### 30 Dec 2026 · Class 11 Biology ch-12 Respiration in Plants
+- Follow the hydrogen, not the carbon: *who is holding it now?* makes sense of fermentation (NAD⁺ set free), the need for O₂, cyanide and even RQ. Draw carbon as dots and hydrogen as a gold pair on its carrier.
+- State early that carriers are few and must come back empty; then ask it again at every stage.
+- Sheets problems from real experiments (lost fat, Pasteur, Krebs) can carry one idea further than the text: Pasteur's yeast shows *amphibolic* with numbers.
+- An `ng-figure` of a chain has room for about five pins above; put the rest below the membrane.
+- Equations in question stems also need two display lines on a phone.
+
 ### 30 Dec 2026 · Class 11 Biology ch-11 Photosynthesis in Higher Plants
 - A chapter of long pathways holds together when one thing is followed through all of them: *where is the light's energy now?* (electron, proton crowd, ATP and NADPH, sugar). Gold only for that; carbons are plain dots to count.
 - History goes faster as *what did this test rule out?* than as a list of names and years.
