@@ -354,3 +354,8 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Biology ch-16 Excretory Products:** the counter current stops being frightening in three small steps: why a U at all, one step of the staircase, then the gradient. Never the finished figure first.
+- "Two limbs with opposite walls" (one lets out only water, one only salt) deserves its own section before the mechanism; most wrong answers swap them.
+- One bill again: 125 mL a minute filtered against 1 mL passed, in one drawing, makes reabsorption the main story and not a footnote.
+- Compare the CBSE line with the reprint word by word: a term can be in the syllabus and missing from the book (diabetes insipidus). Teach it, say so in a side note.
+- Ages and dates of first patients differ between good sources: write only what they agree on.
