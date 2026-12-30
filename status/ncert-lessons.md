@@ -354,6 +354,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Chemistry ch-01 Some Basic Concepts:** *how many are there?* turns a chapter of definitions into one road: weigh, divide by the mass of a mole, and you have counted. Every formula is a way in or out of moles, so one mole map carries half the chapter.
+- One number trap a section (1.33 is not 1, fewer grams is not limiting) teaches more than a list at the end. Answer the puzzles with a number each.
+- Chemistry PDFs have two columns and no loose sidebars: the recipe needs `"columns": true` and `"maths": true`. In a crowded page the flow puts the headings of the other column first: read `/tmp/bookmap/<code>/items.txt` and list the sections in **that** order. `book.json` also needs `checked`.
+- A table of 5 columns is wider than a phone: 3 columns in an `ng-fill` hold the same facts. Worked examples in `:::skeleton` count as reading words, so 37 sections leave about 100 words each.
+- A short `$…$` with a power at the end of a line leaves its unit alone on the next: use display maths.
 - **30 Dec 2026, Class 11 Biology ch-19 Chemical Coordination and Integration:** *who sends it, and who can read it?* A chapter that lists forty hormones holds together when the receptor comes first (the book has it last): each disorder is then missing, too much, or not read.
 - Teach the brake once (thyroid with and without iodine, same layout) and goitre, Graves' disease, cortisol tablets and blood tests all follow from it.
 - Controls make the Sheets problems: acid straight into the vein, a valley zone with plain salt. An Indian experiment (Kangra) fits as well as the European ones; use only the numbers a source really prints.

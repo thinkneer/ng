@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- 11 chemistry setup + ch-01 · 2026-12-30 18:26 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -284,7 +283,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-17 Locomotion and Movement (kebo117) · 30 Dec 2026
 - [x] biology ch-18 Neural Control and Coordination (kebo118) · 30 Dec 2026
 - [x] biology ch-19 Chemical Coordination and Integration (kebo119) · 30 Dec 2026
-- [ ] chemistry setup + ch-01 Some Basic Concepts of Chemistry (kech101)
+- [x] chemistry setup + ch-01 Some Basic Concepts of Chemistry (kech101) · 30 Dec 2026
 - [ ] chemistry ch-02 to ch-09, one per run (kech102–106, kech201–203)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
@@ -613,3 +612,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 15:37 UTC · Class 11 · biology ch-17 Locomotion and Movement · new chapter: 30 sections, 24 drawings, 29 questions, 15 cards, Sheets page, 4 videos + 1 admin, 35 new dictionary terms (+5 senses), 4 timeline events, recipe kebo117 (19 sections) · next: Class 11 biology ch-18
 - 2026-12-30 16:35 UTC · Class 11 · biology ch-18 Neural Control and Coordination · new chapter: 32 sections on one question (where is the message now, and what carries it?), six puzzles, 19 own drawings, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 35 new dictionary terms (+1 sense), 4 timeline events, recipe kebo118 (23 sections linked); X: not searched · next: Class 11 biology ch-19 Chemical Coordination and Integration (kebo119)
 - 2026-12-30 17:34 UTC · Class 11 · biology ch-19 Chemical Coordination and Integration · new chapter: 30 sections on one question (who sends it, and who can read it?), six puzzles, 19 own drawings, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 50 new dictionary terms (+3 senses), 4 timeline events, recipe kebo119 (26 sections linked); X: not searched. Class 11 Biology textbook complete · next: Class 11 Chemistry setup + ch-01 (kech101)
+- 2026-12-30 18:43 UTC · Class 11 · chemistry setup + ch-01 Some Basic Concepts of Chemistry · subject set up (9 chapters, marks, provisional pattern, timeline) and new chapter: 37 sections on one question (how many are there?), six puzzles, 21 own drawings, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 5 videos, 17 new dictionary terms (+1 sense), 7 timeline events, recipe kech101 (32 sections linked); X: not searched · next: Class 11 Chemistry ch-02 Structure of Atom (kech102)

@@ -3666,6 +3666,82 @@
    "prompt": "\"घर की याद\" के छह मुहावरे कौन-से हैं?"
   }
  ],
+ "chemistry/ch-01": [
+  {
+   "id": "seven-units",
+   "title": "The seven base quantities",
+   "trick": "**L**ittle **M**ina **T**akes **C**ool **T**ea **A**t **L**unch",
+   "meaning": [
+    "**L**ength, **M**ass, **T**ime, **C**urrent, **T**emperature, **A**mount of substance, **L**uminous intensity."
+   ],
+   "prompt": "Name the seven SI base quantities."
+  },
+  {
+   "id": "mole-bridge",
+   "title": "In or out of moles?",
+   "trick": "Into the mole, **divide**; out of the mole, **multiply**",
+   "meaning": [
+    "Mass, particles, gas volume: ÷ to reach moles, × to leave. Only a solution is the other way: n = M × V."
+   ],
+   "prompt": "How do you go from grams to moles?"
+  },
+  {
+   "id": "gmmg",
+   "title": "The road from grams to grams",
+   "trick": "**G**ood **M**aths **M**eans **G**rades",
+   "meaning": [
+    "**G**rams → **M**oles → **M**oles of the other substance → **G**rams."
+   ],
+   "prompt": "What are the four stations of a mass-to-mass sum?"
+  },
+  {
+   "id": "molar-molal",
+   "title": "Which one divides by what?",
+   "trick": "mola**R** has **R** for lite**R**; mola**L** has **L** for so**L**vent",
+   "meaning": [
+    "Molarity: per litre of solution, changes with temperature. Molality: per kilogram of solvent, does not."
+   ],
+   "prompt": "Which of molarity and molality does not change with temperature?"
+  },
+  {
+   "id": "momos-molality",
+   "title": "Which concentration terms ignore temperature?",
+   "trick": "**Momos** taste the same hot or cold",
+   "meaning": [
+    "**Mo**lality and **mo**le fraction (and mass %) use only masses or moles, so they do not change with temperature.",
+    "Mola**r**ity uses the **volume** of solution, which expands on heating, so it changes."
+   ],
+   "prompt": "Which concentration terms do not depend on temperature?"
+  },
+  {
+   "id": "high-kh-hardly",
+   "title": "What does a big Henry's constant mean?",
+   "trick": "**High $K_H$, Hardly dissolves**",
+   "meaning": [
+    "$p=K_Hx$, so for the same pressure a larger $K_H$ gives a smaller mole fraction: the gas is less soluble."
+   ],
+   "prompt": "Does a higher $K_H$ mean a gas is more or less soluble?"
+  },
+  {
+   "id": "plus-gives-minus",
+   "title": "Which azeotrope goes with which deviation?",
+   "trick": "**Plus gives Minus, Minus gives Max**",
+   "meaning": [
+    "**Positive** deviation → **minimum**-boiling azeotrope (ethanol + water).",
+    "**Negative** deviation → **maximum**-boiling azeotrope (nitric acid + water)."
+   ],
+   "prompt": "Which azeotrope does positive deviation form?"
+  },
+  {
+   "id": "mm-card",
+   "title": "Molarity or molality?",
+   "trick": "Molarity or molality?",
+   "meaning": [
+    "molaR: per litre. molaL: per kg of solvent, and heat does not change it."
+   ],
+   "card": true
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6033,37 +6109,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-01": [
-  {
-   "id": "momos-molality",
-   "title": "Which concentration terms ignore temperature?",
-   "trick": "**Momos** taste the same hot or cold",
-   "meaning": [
-    "**Mo**lality and **mo**le fraction (and mass %) use only masses or moles, so they do not change with temperature.",
-    "Mola**r**ity uses the **volume** of solution, which expands on heating, so it changes."
-   ],
-   "prompt": "Which concentration terms do not depend on temperature?"
-  },
-  {
-   "id": "high-kh-hardly",
-   "title": "What does a big Henry's constant mean?",
-   "trick": "**High $K_H$, Hardly dissolves**",
-   "meaning": [
-    "$p=K_Hx$, so for the same pressure a larger $K_H$ gives a smaller mole fraction: the gas is less soluble."
-   ],
-   "prompt": "Does a higher $K_H$ mean a gas is more or less soluble?"
-  },
-  {
-   "id": "plus-gives-minus",
-   "title": "Which azeotrope goes with which deviation?",
-   "trick": "**Plus gives Minus, Minus gives Max**",
-   "meaning": [
-    "**Positive** deviation → **minimum**-boiling azeotrope (ethanol + water).",
-    "**Negative** deviation → **maximum**-boiling azeotrope (nitric acid + water)."
-   ],
-   "prompt": "Which azeotrope does positive deviation form?"
   }
  ],
  "chemistry/ch-02": [
