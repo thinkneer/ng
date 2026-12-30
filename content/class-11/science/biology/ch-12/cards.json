@@ -1,0 +1,174 @@
+[
+ {
+  "id": "stairs-card",
+  "kind": "compare",
+  "title": "A fall and a staircase",
+  "svg": "ref: notes#stairs",
+  "back": "A fire gives all energy as heat. A cell takes small steps and traps part of it as ATP.",
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "carrier-card",
+  "kind": "process",
+  "title": "The hydrogen taxi",
+  "svg": "ref: notes#carrier",
+  "back": "NAD⁺ takes 2 H from food, becomes NADH, hands them on and is free again.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "road-card",
+  "kind": "figure",
+  "title": "Four stages, three places",
+  "svg": "ref: notes#road",
+  "back": "Glycolysis: cytoplasm. Link and Krebs: matrix. ETS: inner membrane.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "glyco-card",
+  "kind": "process",
+  "title": "Glycolysis",
+  "svg": "ref: notes#glyco",
+  "back": "Spend 2 ATP, split, make 4 ATP and 2 NADH. Net: 2 ATP, 2 pyruvic acid.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "fates-card",
+  "kind": "compare",
+  "title": "Three roads for pyruvic acid",
+  "svg": "ref: notes#fates",
+  "back": "Lactic acid; ethanol and CO₂; or the mitochondrion. The first two set NAD⁺ free.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "link-card",
+  "kind": "process",
+  "title": "The link reaction",
+  "svg": "ref: notes#link",
+  "back": "Pyruvic acid loses CO₂ and hydrogen: acetyl CoA and NADH. Twice for each glucose.",
+  "stars": 2,
+  "tags": [
+   "2-mark"
+  ]
+ },
+ {
+  "id": "krebs-card",
+  "kind": "process",
+  "title": "Krebs cycle",
+  "svg": "ref: notes#krebs",
+  "back": "One turn: 2 CO₂, 3 NADH, 1 FADH₂, 1 GTP. In the matrix.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "ets-card",
+  "kind": "process",
+  "title": "Electron transport system",
+  "svg": "ref: notes#ets",
+  "back": "I or II → ubiquinone → III → cytochrome c → IV → O₂. Protons go out.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "jam-card",
+  "kind": "event",
+  "title": "When complex IV is blocked",
+  "svg": "ref: notes#jam",
+  "back": "O₂ cannot be used. All carriers stay full, and the Krebs cycle and ATP stop.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "synth-card",
+  "kind": "figure",
+  "title": "ATP synthase (complex V)",
+  "svg": "ref: notes#synth",
+  "back": "F₀: channel for H⁺. F₁: headpiece in the matrix, makes ATP. 4 H⁺ for each ATP.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "bars-card",
+  "kind": "figure",
+  "title": "Where 38 ATP come from",
+  "svg": "ref: notes#bars",
+  "back": "8 from glycolysis, 6 from the link reaction, 24 from the Krebs cycle.",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "two-38-card",
+  "kind": "mnemonic",
+  "title": "2 and 38",
+  "svg": "<svg viewBox=\"0 0 300 114\" role=\"img\" aria-label=\"Four numbers: 2 ATP from fermentation, 38 ATP with oxygen\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"80\" y=\"20\" font-size=\"11.4\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">no O₂</text><text x=\"220\" y=\"20\" font-size=\"11.4\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">with O₂</text><rect x=\"71\" y=\"84\" width=\"18\" height=\"10\" rx=\"2\" stroke-width=\"1.2\" fill=\"var(--surface, #fff)\"/><rect x=\"71\" y=\"84\" width=\"18\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"80\" y=\"108\" font-size=\"11.4\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2 ATP</text><rect x=\"172\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"182\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"182\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"192\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"192\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"202\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"202\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"212\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"212\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"222\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"222\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"232\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"232\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"242\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"242\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"252\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"252\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"262\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"262\" y=\"84\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"172\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"182\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"182\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"192\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"192\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"202\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"202\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"212\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"212\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"222\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"222\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"232\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"232\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"242\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"242\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"252\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"252\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"262\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"262\" y=\"70\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"172\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"182\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"182\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"192\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"192\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"202\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"202\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"212\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"212\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"222\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"222\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"232\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"232\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"242\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"242\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"252\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"252\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"262\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"262\" y=\"56\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"172\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"172\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"182\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"182\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"192\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"192\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"202\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"202\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"212\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"212\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"222\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"222\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"232\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"232\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"242\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" stroke-width=\"0.8\" fill=\"var(--surface, #fff)\"/><rect x=\"242\" y=\"42\" width=\"8\" height=\"10\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"220\" y=\"108\" font-size=\"11.4\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">38 ATP</text>\n</svg>",
+  "back": "Fermentation: 2 ATP for one glucose. Aerobic respiration: 38. So 19 times the sugar.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "entry-card",
+  "kind": "figure",
+  "title": "Doors for other fuels",
+  "svg": "ref: notes#entry",
+  "back": "Glycerol: PGAL. Fatty acids: acetyl CoA. Amino acids: pyruvic acid, acetyl CoA, Krebs acids.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "rq-tex-card",
+  "kind": "formula",
+  "title": "Respiratory quotient",
+  "tex": "\\text{RQ}=\\dfrac{V_{\\ce{CO2}}}{V_{\\ce{O2}}}",
+  "legend": [
+   "top = CO₂ given out",
+   "below = O₂ taken in"
+  ],
+  "back": "No unit. Sugar 1.0, protein 0.9, fat 0.7.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "rq-card",
+  "kind": "compare",
+  "title": "RQ of three fuels",
+  "svg": "ref: notes#rq",
+  "back": "For ten parts of O₂: glucose gives ten of CO₂, protein nine, fat seven.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ }
+]

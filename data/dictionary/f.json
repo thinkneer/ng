@@ -104,6 +104,50 @@
    "origin": "Latin factor, 'maker'."
   },
   {
+   "id": "facultative-anaerobe",
+   "word": "facultative anaerobe",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FAK-ul-tuh-tiv AN-uh-rohb",
+   "short": "an organism that can live with or without oxygen",
+   "senses": [
+    {
+     "meaning": "An organism that respires aerobically when oxygen is there and ferments when it is not.",
+     "example": "Yeast is a facultative anaerobe.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "obligate-anaerobe",
+    "anaerobic"
+   ]
+  },
+  {
+   "id": "fad",
+   "word": "FAD",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EF-AY-DEE",
+   "short": "a coenzyme that takes up hydrogen and becomes FADH₂",
+   "senses": [
+    {
+     "meaning": "Flavin adenine dinucleotide, a hydrogen carrier made from vitamin B₂. It becomes FADH₂ in the Krebs cycle.",
+     "example": "FADH₂ gives its electrons to complex II.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "nad",
+    "coenzyme"
+   ]
+  },
+  {
    "id": "fair-test",
    "word": "fair test",
    "kind": "term",
@@ -644,6 +688,14 @@
      "subject": "chemistry",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "Breakdown of sugar without oxygen in which pyruvic acid takes back the hydrogen from NADH. It ends in lactic acid, or in ethanol and CO₂.",
+     "example": "Fermentation sets NAD⁺ free, so glycolysis can go on.",
+     "subject": "biology",
+     "classes": [
+      "11"
      ]
     }
    ],
