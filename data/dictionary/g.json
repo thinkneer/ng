@@ -371,6 +371,28 @@
    "origin": "From Old French garlande."
   },
   {
+   "id": "gastrin",
+   "word": "gastrin",
+   "kind": "term",
+   "pos": "noun",
+   "say": "GAS-trin",
+   "short": "the hormone that starts acid in the stomach",
+   "senses": [
+    {
+     "meaning": "A peptide hormone of the gastrointestinal tract that stimulates the gastric glands to secrete hydrochloric acid and pepsinogen.",
+     "example": "Food in the stomach releases gastrin.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek gaster, stomach.",
+   "related": [
+    "secretin"
+   ]
+  },
+  {
    "id": "gaudy",
    "word": "gaudy",
    "kind": "word",
@@ -1318,6 +1340,29 @@
    ]
   },
   {
+   "id": "gigantism",
+   "word": "gigantism",
+   "kind": "term",
+   "pos": "noun",
+   "say": "jy-GAN-tiz-um",
+   "short": "abnormal height from too much growth hormone in childhood",
+   "senses": [
+    {
+     "meaning": "Abnormal growth of the body because the pituitary secretes too much growth hormone while the bones can still lengthen.",
+     "example": "Gigantism begins before the long bones have stopped growing.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek gigas, giant.",
+   "related": [
+    "growth-hormone",
+    "acromegaly"
+   ]
+  },
+  {
    "id": "gill",
    "word": "gill",
    "kind": "term",
@@ -1484,6 +1529,73 @@
    ]
   },
   {
+   "id": "glucagon",
+   "word": "glucagon",
+   "kind": "term",
+   "pos": "noun",
+   "say": "GLOO-kuh-gon",
+   "short": "the pancreatic hormone that raises blood sugar",
+   "senses": [
+    {
+     "meaning": "A peptide hormone of the α-cells of the pancreas. It makes the liver break down glycogen and make new glucose.",
+     "example": "Between meals glucagon keeps blood glucose from falling.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "insulin",
+    "glycogenolysis"
+   ]
+  },
+  {
+   "id": "glucocorticoid",
+   "word": "glucocorticoid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "gloo-koh-KOR-ti-koyd",
+   "short": "a cortex hormone that acts on sugar metabolism",
+   "senses": [
+    {
+     "meaning": "A steroid of the adrenal cortex involved in carbohydrate metabolism. The main one in humans is cortisol.",
+     "example": "Glucocorticoids stimulate the making of new glucose.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "cortisol",
+    "corticoid"
+   ]
+  },
+  {
+   "id": "gluconeogenesis",
+   "word": "gluconeogenesis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "gloo-koh-nee-oh-JEN-uh-sis",
+   "short": "the making of new glucose from non-sugars",
+   "senses": [
+    {
+     "meaning": "The making of glucose from substances that are not carbohydrates, such as amino acids, mainly in the liver.",
+     "example": "During a long fast gluconeogenesis keeps the brain supplied.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek glykys, sweet, neos, new, and genesis, origin.",
+   "related": [
+    "glycogenolysis",
+    "glucagon"
+   ]
+  },
+  {
    "id": "gluttonous",
    "word": "gluttonous",
    "kind": "word",
@@ -1571,6 +1683,52 @@
     "amylopectin",
     "polysaccharide",
     "hormone"
+   ]
+  },
+  {
+   "id": "glycogenesis",
+   "word": "glycogenesis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "gly-koh-JEN-uh-sis",
+   "short": "the making of glycogen from glucose",
+   "senses": [
+    {
+     "meaning": "The building of glycogen from glucose in liver and muscle cells. Insulin stimulates it.",
+     "example": "After a meal glycogenesis fills the stores of the liver.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek glykys, sweet, and genesis, origin.",
+   "related": [
+    "glycogenolysis",
+    "insulin"
+   ]
+  },
+  {
+   "id": "glycogenolysis",
+   "word": "glycogenolysis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "gly-koh-juh-NOL-i-sis",
+   "short": "the breaking down of glycogen to glucose",
+   "senses": [
+    {
+     "meaning": "The breaking down of stored glycogen into glucose. Glucagon and adrenaline stimulate it.",
+     "example": "Glycogenolysis in the liver feeds the blood during the night.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Glycogen and Greek lysis, loosening.",
+   "related": [
+    "glycogenesis",
+    "glucagon"
    ]
   },
   {
@@ -1692,6 +1850,28 @@
     "a girl who is going places"
    ],
    "tip": "Use it for a person or a team, not for a real journey."
+  },
+  {
+   "id": "goitre",
+   "word": "goitre",
+   "kind": "term",
+   "pos": "noun",
+   "say": "GOY-tur",
+   "short": "a swelling of the neck from an enlarged thyroid",
+   "senses": [
+    {
+     "meaning": "An enlargement of the thyroid gland, most often because the food lacks iodine.",
+     "example": "Iodised salt has made goitre rare.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin guttur, throat.",
+   "related": [
+    "thyroid-gland"
+   ]
   },
   {
    "id": "golden-rice",
@@ -2204,6 +2384,28 @@
    "related": [
     "salt-analysis",
     "precipitate"
+   ]
+  },
+  {
+   "id": "growth-hormone",
+   "word": "growth hormone",
+   "kind": "term",
+   "pos": "noun",
+   "say": "GROHTH HOR-mohn",
+   "short": "the pituitary hormone that makes the body grow (GH)",
+   "senses": [
+    {
+     "meaning": "A hormone of the anterior pituitary that stimulates growth. Too little in childhood gives dwarfism, too much gigantism.",
+     "example": "Growth hormone is released mostly during deep sleep.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "gigantism",
+    "acromegaly"
    ]
   },
   {
