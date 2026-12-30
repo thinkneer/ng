@@ -354,6 +354,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Biology ch-17 Locomotion and Movement:** *what pulls here, and on what?* ties filaments, muscles, bones and joints together; the skeleton half stops being a list once each bone is something that is pulled.
+- Draw the sarcomere to scale (thick 1.6 µm, thin 1.0 µm) with one function of its length: relaxed, contracted, card and answer all agree, and the bands can be measured.
+- Say apart what calcium does (uncovers) and what ATP does (loads, frees, pumps back): most wrong answers mix the two. The stiff fish shows that letting go costs ATP.
+- Let the bones add up (80 + 126, 30 a limb): a forgotten hyoid or ear bone shows at once.
+- Check the direction of curves in side views: the first backbone was bent the wrong way.
+- content-check in four parts at once (`--only=cards`, `read`, `mustknow,formulas`, `answers`) takes a quarter of the time.
 - **30 Dec 2026, Class 11 Biology ch-16 Excretory Products:** the counter current stops being frightening in three small steps: why a U at all, one step of the staircase, then the gradient. Never the finished figure first.
 - "Two limbs with opposite walls" (one lets out only water, one only salt) deserves its own section before the mechanism; most wrong answers swap them.
 - One bill again: 125 mL a minute filtered against 1 mL passed, in one drawing, makes reabsorption the main story and not a footnote.
