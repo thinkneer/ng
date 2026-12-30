@@ -226,9 +226,9 @@
     "stars": 3,
     "label": "PYQ-style",
     "topic": "Dihybrid cross",
-    "stem": "(a) A pure round yellow pea plant (RRYY) is crossed with a wrinkled green plant (rryy). Show the F1 and F2 generations with a Punnett square and give the F2 phenotypic ratio. [3]<br>(b) State the law that this cross illustrates and how a test cross on the F1 would confirm it. [2]",
+    "stem": "(a) A pure round yellow pea plant (RRYY) is crossed with a wrinkled green plant (rryy). Show the F1 and F2 generations with a Punnett square and give the F2 phenotypic ratio. [3]<br>(b) State the law that this cross illustrates. What is a test cross, and how would one on the F1 confirm the law? [2]",
     "hint": "Four kinds of F1 gametes.",
-    "model_answer": "*How much to write: about one page: a 16-box Punnett square for (a), 4 lines for (b) · 10 minutes*\n\n**(a)** **P:** RRYY (round yellow) × rryy (wrinkled green); gametes RY and ry.\n**F1:** all <mark>RrYy, round yellow</mark>.\nF1 gametes (four kinds, equal numbers): <u>RY, Ry, rY, ry</u>.\n\n**F2 (RrYy × RrYy):**\n\n$$\\footnotesize\\rm\\begin{array}{c|cccc} & RY & Ry & rY & ry\\\\\\hline RY & RRYY & RRYy & RrYY & RrYy\\\\ Ry & RRYy & RRyy & RrYy & Rryy\\\\ rY & RrYY & RrYy & rrYY & rrYy\\\\ ry & RrYy & Rryy & rrYy & rryy\\end{array}$$\n\nF2 phenotypic ratio: <mark>9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green</mark>.\n\n**(b)** **Law of independent assortment:** when two pairs of traits are combined in a hybrid, <mark>segregation of one pair of characters is independent of the other pair</mark>.\n**Test cross:** F1 (RrYy) × double recessive (rryy) gives round yellow : round green : wrinkled yellow : wrinkled green in <mark>1 : 1 : 1 : 1</mark>, showing that the F1 made four kinds of gametes in equal numbers.\n\n:::tip Your answer must contain\n- F1 RrYy and the <u>four kinds of gametes</u>\n- a complete <u>16-box Punnett square</u>\n- <mark>9 : 3 : 3 : 1</mark> with phenotypes\n- the law stated; test cross <mark>1 : 1 : 1 : 1</mark>\n:::\n\n**Marks are lost for:** stating the law of segregation instead; a Punnett square with wrong gametes; test cross with RRYY.",
+    "model_answer": "*How much to write: about one page: a 16-box Punnett square for (a), 4 lines for (b) · 10 minutes*\n\n**(a)** **P:** RRYY (round yellow) × rryy (wrinkled green); gametes RY and ry.\n**F1:** all <mark>RrYy, round yellow</mark>.\nF1 gametes (four kinds, equal numbers): <u>RY, Ry, rY, ry</u>.\n\n**F2 (RrYy × RrYy):**\n\n$$\\footnotesize\\rm\\begin{array}{c|cccc} & RY & Ry & rY & ry\\\\\\hline RY & RRYY & RRYy & RrYY & RrYy\\\\ Ry & RRYy & RRyy & RrYy & Rryy\\\\ rY & RrYY & RrYy & rrYY & rrYy\\\\ ry & RrYy & Rryy & rrYy & rryy\\end{array}$$\n\nF2 phenotypic ratio: <mark>9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green</mark>.\n\n**(b)** **Law of independent assortment:** when two pairs of traits are combined in a hybrid, <mark>segregation of one pair of characters is independent of the other pair</mark>.\n\n**Test cross:** a plant with the dominant characters is crossed with the <u>double recessive parent</u>. It is used to <mark>find an unknown genotype</mark>, because the offspring show directly which gametes the plant makes.\nHere F1 (RrYy) × rryy gives round yellow : round green : wrinkled yellow : wrinkled green in <mark>1 : 1 : 1 : 1</mark>. So the F1 made four kinds of gametes in equal numbers: the two pairs assorted independently.\n\n:::tip Your answer must contain\n- F1 RrYy and the <u>four kinds of gametes</u>\n- a complete <u>16-box Punnett square</u>\n- <mark>9 : 3 : 3 : 1</mark> with phenotypes\n- the law stated; test cross with <u>rryy</u>, <mark>1 : 1 : 1 : 1</mark>\n:::\n\n**Marks are lost for:** stating the law of segregation instead; a Punnett square with wrong gametes; test cross with RRYY.",
     "scheme": [
       {
         "step": "F1 RrYy round yellow",
@@ -251,7 +251,7 @@
         "marks": 1
       },
       {
-        "step": "Test cross 1 : 1 : 1 : 1 explained",
+        "step": "Test cross: with the double recessive, finds the genotype; F1 gives 1 : 1 : 1 : 1",
         "marks": 1
       }
     ]
@@ -1154,5 +1154,167 @@
     ],
     "hint": "For (c), first find what her mother must be.",
     "model_answer": "*How much to write: 12 lines · 9 minutes*\n\n**(a)** Disorders caused by <mark>alteration or mutation in a single gene</mark>. They pass to the offspring by the same principles of inheritance, and pedigrees can trace them.\n\n**(b)** Both are <u>autosomal recessive</u>.\n\n**Sickle-cell anaemia**\n- Cause: a <u>point mutation</u>, GAG → GUG, puts valine in place of glutamic acid at position 6.\n- Gene: β-globin.\n- Defect: <mark>qualitative</mark>; an incorrectly functioning globin.\n\n**Thalassaemia**\n- Cause: mutation or deletion reduces the rate of synthesis of a globin chain.\n- Genes: α, <u>HBA1 and HBA2 on chromosome 16</u>; β, <u>HBB on chromosome 11</u>.\n- Defect: <mark>quantitative</mark>; too few globin molecules.\n\n**(c)** Her brother got $X^h$ from their mother, so the mother is a carrier, $XX^h$. Her unaffected father gave her a normal X. From her mother she got X or $X^h$ with equal chance, so her risk of being a carrier is <mark>½</mark>.\n\n:::tip Your answer must contain\n- single gene\n- GAG → GUG; HBA1, HBA2, HBB\n- qualitative and quantitative\n- ½, with the reason\n:::\n\n**Marks are lost for:** giving ¼ in (c) by counting the sons as well."
+  },
+  {
+    "id": "bio-04-q35",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Morgan's crosses",
+    "stem": "(a) Describe the two crosses in *Drosophila* by which Morgan showed linkage and recombination, with their results. [2]<br>(b) Why does the F₂ ratio in such crosses move away from 9 : 3 : 3 : 1? [1]",
+    "scheme": [
+      {
+        "step": "Cross A with 1.3 % recombinants",
+        "marks": 0.5
+      },
+      {
+        "step": "Cross B with 37.2 % recombinants",
+        "marks": 0.5
+      },
+      {
+        "step": "Linkage and recombination explained (½ each)",
+        "marks": 1
+      },
+      {
+        "step": "Genes on the same chromosome do not assort independently",
+        "marks": 0.5
+      },
+      {
+        "step": "Parental types more, recombinants fewer",
+        "marks": 0.5
+      }
+    ],
+    "hint": "One cross gave 1.3 % new types and the other 37.2 %. What was different about the genes?",
+    "model_answer": "*How much to write: a small sketch and 7–8 lines · 6 minutes*\n\n**(a)** The genes are all on the <u>X chromosome</u>. In each cross the F₁ flies were mated with one another.\n\n**Cross A:** <u>yellow body, white eyes</u> (♀) × <u>brown body, red eyes</u> (♂). In F₂ only <mark>1.3 %</mark> were recombinants.\n\n**Cross B:** <u>white eyes, miniature wings</u> (♀) × <u>red eyes, normal wings</u> (♂). In F₂ <mark>37.2 %</mark> were recombinants.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 204\" role=\"img\" aria-label=\"Genes y and w close together give 1.3 per cent recombinants; genes w and m far apart give 37.2 per cent\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path class=\"u\" stroke-width=\"5\" d=\"M10,48H136\"/><path stroke-width=\"5\" stroke-opacity=\"0.45\" d=\"M10,64H136\"/><path stroke-width=\"2\" d=\"M24,41V52M24,60V71\"/><path stroke-width=\"2\" d=\"M46,41V52M46,60V71\"/><rect class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\" x=\"160\" y=\"44\" width=\"173.7\" height=\"24\"/><rect fill=\"#E0B400\" stroke=\"none\" x=\"333.7\" y=\"44\" width=\"2.3\" height=\"24\"/><rect x=\"160\" y=\"44\" width=\"176\" height=\"24\"/><path class=\"u\" stroke-width=\"5\" d=\"M10,160H136\"/><path stroke-width=\"5\" stroke-opacity=\"0.45\" d=\"M10,176H136\"/><path stroke-width=\"2\" d=\"M46,153V164M46,172V183\"/><path stroke-width=\"2\" d=\"M122,153V164M122,172V183\"/><rect class=\"uf\" fill-opacity=\"0.35\" stroke=\"none\" x=\"160\" y=\"156\" width=\"110.5\" height=\"24\"/><rect fill=\"#E0B400\" stroke=\"none\" x=\"270.5\" y=\"156\" width=\"65.5\" height=\"24\"/><rect x=\"160\" y=\"156\" width=\"176\" height=\"24\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"24\" y=\"36\" text-anchor=\"middle\">y</text><text x=\"24\" y=\"84\" text-anchor=\"middle\">y⁺</text><text x=\"46\" y=\"36\" text-anchor=\"middle\">w</text><text x=\"46\" y=\"84\" text-anchor=\"middle\">w⁺</text><text x=\"8\" y=\"16\" font-weight=\"700\">Cross A: y and w lie close together</text><text x=\"160\" y=\"38\">parental 98.7 %</text><text x=\"336\" y=\"84\" text-anchor=\"end\">recombinant 1.3 %</text><text x=\"46\" y=\"148\" text-anchor=\"middle\">w</text><text x=\"46\" y=\"196\" text-anchor=\"middle\">w⁺</text><text x=\"122\" y=\"148\" text-anchor=\"middle\">m</text><text x=\"122\" y=\"196\" text-anchor=\"middle\">m⁺</text><text x=\"8\" y=\"128\" font-weight=\"700\">Cross B: w and m lie far apart</text><text x=\"160\" y=\"150\">parental 62.8 %</text><text x=\"336\" y=\"196\" text-anchor=\"end\">recombinant 37.2 %</text></g>\n</svg>\n<figcaption>Left: the two X chromosomes of the F₁ female; ⁺ marks the usual allele. Right: 100 flies of F₂, gold = recombinant.</figcaption>\n</figure>\n\n- **Linkage:** the <u>physical association of genes on a chromosome</u>. It keeps the parental combinations together.\n- **Recombination:** the formation of <u>non-parental</u> combinations. Tightly linked genes show little of it, loosely linked genes much more.\n\n**(b)** 9 : 3 : 3 : 1 needs two genes that assort independently. Here <mark>both genes are on the same chromosome</mark>, so they mostly pass together. <u>Parental types are far more, and recombinants far fewer</u>, than the ratio expects.\n\n:::tip Your answer must contain\n- both crosses, with <mark>1.3 %</mark> and <mark>37.2 %</mark>\n- linkage and recombination, one line each\n- <u>same chromosome</u> → parental types more\n:::\n\n**Marks are lost for:** exchanging the two percentages; saying linkage breaks the law of segregation (it limits independent assortment)."
+  },
+  {
+    "id": "bio-04-q36",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Co-dominance and blood groups",
+    "stem": "(a) Differentiate between incomplete dominance and co-dominance, with one example of each. [2]<br>(b) A father has blood group AB and the mother has group O. Show the cross and state the blood groups their children can have. [1]",
+    "scheme": [
+      {
+        "step": "Difference: intermediate / both expressed",
+        "marks": 1
+      },
+      {
+        "step": "One example each (½ each)",
+        "marks": 1
+      },
+      {
+        "step": "Genotypes and cross",
+        "marks": 0.5
+      },
+      {
+        "step": "Group A or B only",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Is the heterozygote in between, or does it show both? The mother in (b) can give only one kind of allele.",
+    "model_answer": "*How much to write: a table for (a), a small cross for (b) · 5 minutes*\n\n**(a)**\n\n| Incomplete dominance | Co-dominance |\n|---|---|\n| Heterozygote is <mark>intermediate</mark> between the two parents | Heterozygote shows <mark>both parental characters</mark> |\n| Neither allele is completely dominant | Both alleles are <u>fully expressed</u> |\n| Snapdragon: red (RR) × white (rr) → <u>pink (Rr)</u> | Blood group <u>AB</u>: $I^AI^B$ makes both A and B sugars |\n\n**(b)** Father $I^AI^B$ × mother $ii$\n\n$$\\begin{array}{c|cc}♀\\backslash♂ & I^A & I^B\\\\\\hline i & I^Ai & I^Bi\\end{array}$$\n\nChildren: <mark>group A ($I^Ai$) or group B ($I^Bi$)</mark>, with a chance of <u>½ each</u>. None can be AB or O.\n\n:::tip Your answer must contain\n- intermediate against both expressed\n- one example each, with genotypes\n- the cross $I^AI^B \\times ii$; <mark>A or B only</mark>\n:::\n\n**Marks are lost for:** giving AB as a possible group because the father has it; writing the mother as $I^OI^O$ in one line and $ii$ in the next."
+  },
+  {
+    "id": "bio-04-q37",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Reading a pedigree",
+    "stem": "The pedigree shows a rare inherited condition caused by one gene.\n\n<svg viewBox=\"0 22 344 206\" role=\"img\" aria-label=\"Pedigree of three generations: two affected parents have an affected daughter, an unaffected daughter and an affected son; the son and an unaffected woman have an affected son and an unaffected daughter\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M120,40H179.5M150,40V80M70,80H220V102M70,80V101.5M150,80V101.5M230,112H279.5M255,112V158M225,158H285M225,158V180M285,158V179.5\"/><rect x=\"100\" y=\"30\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"190\" cy=\"40\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"70\" cy=\"112\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"150\" cy=\"112\" r=\"10.5\" /><rect x=\"210\" y=\"102\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"290\" cy=\"112\" r=\"10.5\" /><rect x=\"215\" y=\"180\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"285\" cy=\"190\" r=\"10.5\" /><rect x=\"20\" y=\"174\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"56\" cy=\"184\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><rect x=\"20\" y=\"202\" width=\"20\" height=\"20\" /><circle cx=\"56\" cy=\"212\" r=\"10.5\" />\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"110\" y=\"66\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"66\" text-anchor=\"middle\">2</text><text x=\"70\" y=\"142\" text-anchor=\"middle\">1</text><text x=\"150\" y=\"142\" text-anchor=\"middle\">2</text><text x=\"220\" y=\"142\" text-anchor=\"middle\">3</text><text x=\"290\" y=\"142\" text-anchor=\"middle\">4</text><text x=\"225\" y=\"218\" text-anchor=\"middle\">1</text><text x=\"285\" y=\"218\" text-anchor=\"middle\">2</text><text x=\"8\" y=\"44\" font-weight=\"700\">I</text><text x=\"8\" y=\"116\" font-weight=\"700\">II</text><text x=\"190\" y=\"194\" font-weight=\"700\" text-anchor=\"middle\">III</text><text x=\"74\" y=\"188\">affected</text><text x=\"74\" y=\"216\">not affected</text></g>\n</svg>\n\n(a) Is the condition dominant or recessive? Give the evidence. [1]<br>(b) Is the gene on an autosome or on the X chromosome? Give the evidence. [1]<br>(c) Write the genotypes of the parents I-1 and I-2, and of II-3 and II-4. [1]",
+    "scheme": [
+      {
+        "step": "Dominant",
+        "marks": 0.5
+      },
+      {
+        "step": "Affected I-1 and I-2 have an unaffected child, II-2",
+        "marks": 0.5
+      },
+      {
+        "step": "Autosome",
+        "marks": 0.5
+      },
+      {
+        "step": "Affected father I-1 has an unaffected daughter, II-2",
+        "marks": 0.5
+      },
+      {
+        "step": "I-1 and I-2 both Aa",
+        "marks": 0.5
+      },
+      {
+        "step": "II-3 Aa and II-4 aa",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Look at II-2 first. What are her parents, and what is she?",
+    "model_answer": "*How much to write: 2 lines for each part · 5 minutes*\n\nLet A = the allele for the condition, a = the normal allele.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 22 344 206\" role=\"img\" aria-label=\"The same pedigree with genotypes: both first parents Aa, the unaffected daughter aa\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M120,40H179.5M150,40V80M70,80H220V102M70,80V101.5M150,80V101.5M230,112H279.5M255,112V158M225,158H285M225,158V180M285,158V179.5\"/><rect x=\"100\" y=\"30\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"190\" cy=\"40\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"70\" cy=\"112\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"150\" cy=\"112\" r=\"10.5\" /><rect x=\"210\" y=\"102\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"290\" cy=\"112\" r=\"10.5\" /><rect x=\"215\" y=\"180\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"285\" cy=\"190\" r=\"10.5\" /><circle cx=\"150\" cy=\"112\" r=\"16\" stroke=\"#E0B400\" stroke-width=\"3\"/><rect x=\"20\" y=\"174\" width=\"20\" height=\"20\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><circle cx=\"56\" cy=\"184\" r=\"10.5\" class=\"uf\" fill-opacity=\"0.7\" stroke=\"currentColor\"/><rect x=\"20\" y=\"202\" width=\"20\" height=\"20\" /><circle cx=\"56\" cy=\"212\" r=\"10.5\" />\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"110\" y=\"66\" text-anchor=\"middle\">Aa</text><text x=\"190\" y=\"66\" text-anchor=\"middle\">Aa</text><text x=\"70\" y=\"142\" text-anchor=\"middle\">AA or Aa</text><text x=\"150\" y=\"142\" text-anchor=\"middle\">aa</text><text x=\"220\" y=\"142\" text-anchor=\"middle\">Aa</text><text x=\"290\" y=\"142\" text-anchor=\"middle\">aa</text><text x=\"225\" y=\"218\" text-anchor=\"middle\">Aa</text><text x=\"285\" y=\"218\" text-anchor=\"middle\">aa</text><text x=\"8\" y=\"44\" font-weight=\"700\">I</text><text x=\"8\" y=\"116\" font-weight=\"700\">II</text><text x=\"190\" y=\"194\" font-weight=\"700\" text-anchor=\"middle\">III</text><text x=\"74\" y=\"188\">affected</text><text x=\"74\" y=\"216\">not affected</text><text x=\"150\" y=\"160\" text-anchor=\"middle\">the clue</text></g>\n</svg>\n<figcaption>Write the genotypes under the symbols. The ringed daughter settles (a) and (b).</figcaption>\n</figure>\n\n**(a)** <mark>Dominant.</mark> I-1 and I-2 are both affected, yet <u>II-2 is not</u>. If the trait were recessive, both parents would be aa and every child would be affected.\n\n**(b)** <mark>Autosomal.</mark> If the gene were on the X, the father I-1 would give his only X, with A on it, to every daughter. But his <u>daughter II-2 is unaffected</u>.\n\n**(c)**\n- I-1 and I-2: <mark>Aa and Aa</mark>. Both are affected, and each gave an a to II-2 (aa).\n- II-3: <mark>Aa</mark>. He is affected, and his daughter III-2 is aa.\n- II-4: <mark>aa</mark>. She is unaffected.\n\n:::tip Your answer must contain\n- dominant, using II-2\n- autosomal, using <u>father to daughter</u>\n- four genotypes: <mark>Aa, Aa, Aa, aa</mark>\n:::\n\n**Marks are lost for:** “dominant because many are affected” (not a proof); writing AA for I-1 or I-2."
+  },
+  {
+    "id": "bio-04-q38",
+    "chapter": "ch-04",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Blood disorders and chromosomal disorders",
+    "stem": "(a) Differentiate between thalassaemia and sickle-cell anaemia. Give three points. [1½]<br>(b) Name the chromosomal cause of (i) Down's syndrome, (ii) Klinefelter's syndrome and (iii) Turner's syndrome. [1½]",
+    "scheme": [
+      {
+        "step": "Three differences, both sides given (½ each)",
+        "marks": 1.5
+      },
+      {
+        "step": "Down's: trisomy 21",
+        "marks": 0.5
+      },
+      {
+        "step": "Klinefelter's: XXY",
+        "marks": 0.5
+      },
+      {
+        "step": "Turner's: XO",
+        "marks": 0.5
+      }
+    ],
+    "hint": "In (a) one is too little, the other is faulty. In (b) count: 47, 47, 45.",
+    "model_answer": "*How much to write: a three-row table and 3 lines · 5 minutes*\n\n**(a)**\n\n| Thalassaemia | Sickle-cell anaemia |\n|---|---|\n| <mark>Quantitative</mark>: too few globin chains are made | <mark>Qualitative</mark>: a globin chain that works incorrectly is made |\n| Mutation or deletion <u>lowers the rate of synthesis</u> of the α or β chain | <u>Point mutation</u> GAG → GUG puts valine for glutamic acid at position 6 of the β chain |\n| Genes: HBA1 and HBA2 (chromosome 16) or HBB (chromosome 11) | Gene: HBB, the β-globin gene, only |\n\nBoth are <u>autosomal recessive</u>.\n\n**(b)**\n\n- **(i) Down's:** <mark>trisomy of chromosome 21</mark>; 47 chromosomes.\n- **(ii) Klinefelter's:** an <u>additional X</u> in a male, <mark>44 + XXY</mark>; 47 chromosomes.\n- **(iii) Turner's:** <u>one X is absent</u> in a female, <mark>44 + XO</mark>; 45 chromosomes.\n\n:::tip Your answer must contain\n- quantitative against qualitative\n- GAG → GUG, or valine for glutamic acid\n- <mark>trisomy 21, XXY, XO</mark>\n:::\n\n**Marks are lost for:** giving only anaemia in (a), which both disorders cause; writing “extra chromosome” for Down's without the number 21; XXX for Klinefelter's."
+  },
+  {
+    "id": "bio-04-q39",
+    "chapter": "ch-04",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Sex determination compared",
+    "stem": "Compare how sex is determined in humans, birds and honey bees. State in each case what decides the sex of the offspring.",
+    "scheme": [
+      {
+        "step": "Humans: XX female, XY male; sperm decides",
+        "marks": 0.5
+      },
+      {
+        "step": "Birds: ZW female, ZZ male; egg decides",
+        "marks": 0.5
+      },
+      {
+        "step": "Honey bee: fertilised egg (2n) female, unfertilised (n) male",
+        "marks": 0.5
+      },
+      {
+        "step": "Male / female heterogamety and haplodiploidy named",
+        "marks": 0.5
+      }
+    ],
+    "hint": "Two of them depend on which gamete carries what. The third depends on whether the egg is fertilised at all.",
+    "model_answer": "*How much to write: a small table and 3 lines · 3 minutes*\n\n| | Female | Male |\n|---|---|---|\n| **Humans** | XX | XY |\n| **Birds** | ZW | ZZ |\n| **Honey bee** | 2n = 32 | n = 16 |\n\n- **Humans:** <mark>the sperm decides</mark>. Half the sperms carry X and half carry Y (<u>male heterogamety</u>).\n- **Birds:** <mark>the egg decides</mark>. Half the eggs carry Z and half carry W (<u>female heterogamety</u>).\n- **Honey bee:** <mark>fertilisation decides</mark>. A fertilised egg gives a queen or worker; an unfertilised egg gives a drone by <u>parthenogenesis</u> (<u>haplodiploid</u> system).\n\n:::tip Your answer must contain\n- XX / XY; ZW / ZZ; 32 / 16\n- sperm, egg, fertilised or not\n:::\n\n**Marks are lost for:** ZZ written for the female bird; “the drone has XO”: bees have no such sex chromosomes to count."
   }
 ]
