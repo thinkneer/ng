@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- class 11 biology ch-10 · 2026-12-30 08:42 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -274,7 +273,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-07 Structural Organisation in Animals (kebo107) · 30 Dec 2026
 - [x] biology ch-08 Cell: The Unit of Life (kebo108) · 30 Dec 2026
 - [x] biology ch-09 Biomolecules
-- [ ] biology ch-10 Cell Cycle and Cell Division (kebo110)
+- [x] biology ch-10 Cell Cycle and Cell Division (kebo110) · 30 Dec 2026
 - [ ] biology ch-11 to ch-19, one chapter per run in book order (kebo1)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -594,3 +593,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 05:36 UTC · Class 11 · biology ch-07 Structural Organisation in Animals · new chapter: 25 sections on one question (what travels here, and by which road?), six travellers in one frog as puzzle and one map of roads as answer, own figures in which gold is always the road, a living graph of oxygen need against temperature, 28 questions, 14 cards, Sheets page, 3 videos, 32 new dictionary words, 4 timeline events, recipe kebo107 · next: Class 11 biology ch-08 Cell: The Unit of Life (kebo108)
 - 2026-12-30 06:35 UTC · Class 11 · biology ch-08 Cell: The Unit of Life · new chapter: 32 sections on one question (what stops if this part breaks?), six cells in trouble as puzzle and answer, about 30 own figures in which gold is the part we break, a living graph of surface against size, 30 questions, 14 cards, Sheets page (3 famous problems), 5 videos, 31 new dictionary entries, 4 timeline events, recipe kebo108 (28 sections linked); X: not searched · next: Class 11 biology ch-09 Biomolecules (kebo109)
 - 2026-12-30 07:35 UTC · Class 11 · biology ch-09 Biomolecules · new chapter: 36 sections on one question (what does its shape let it do?), six puzzles from the kitchen and the body as puzzle and answer, about 30 own figures in which gold is always the working part, 4 living graphs (temperature, pH, substrate, a rival for the pocket), 28 questions, 15 cards, Sheets page (3 famous problems), 3 videos, 24 new dictionary entries (+4 senses), 4 timeline events, recipe kebo109 (25 sections linked); X: not searched · next: Class 11 biology ch-10 Cell Cycle and Cell Division (kebo110)
+- 2026-12-30 08:53 UTC · Class 11 · biology ch-10 Cell Cycle and Cell Division · new chapter: 28 sections on one question (what is held together, and when does it let go?), six cases as puzzle and answer, about 20 own figures in which gold is always a hold, a living graph of a tissue in balance, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 26 new dictionary entries, 4 timeline events, recipe kebo110 (18 sections linked); X: not searched · next: Class 11 biology ch-11 Photosynthesis in Higher Plants (kebo111)

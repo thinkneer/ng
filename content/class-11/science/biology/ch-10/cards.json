@@ -1,0 +1,177 @@
+[
+ {
+  "id": "clock-card",
+  "kind": "figure",
+  "title": "The cell cycle",
+  "svg": "<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"The cell cycle: G1, S, G2 and M, with the exit to G0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M170,38A66,66 0 0 1 187.1,167.8\" class=\"u\" stroke-opacity=\"0.16\" stroke-width=\"24\" stroke-linecap=\"butt\"/><path d=\"M187.1,167.8A66,66 0 0 1 106.2,86.9\" class=\"u\" stroke-opacity=\"0.5\" stroke-width=\"24\" stroke-linecap=\"butt\"/><path d=\"M106.2,86.9A66,66 0 0 1 152.9,40.2\" class=\"u\" stroke-opacity=\"0.16\" stroke-width=\"24\" stroke-linecap=\"butt\"/><path d=\"M152.9,40.2A66,66 0 0 1 170,38\" stroke=\"#E0B400\" stroke-width=\"24\" stroke-linecap=\"butt\"/><circle cx=\"170\" cy=\"104\" r=\"54\" fill=\"none\" stroke-width=\"1.2\"/><circle cx=\"170\" cy=\"104\" r=\"78\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M170,50L170,26\" stroke-width=\"1.2\"/><path d=\"M184,156.2L190.2,179.3\" stroke-width=\"1.2\"/><path d=\"M117.8,90L94.7,83.8\" stroke-width=\"1.2\"/><path d=\"M156,51.8L149.8,28.7\" stroke-width=\"1.2\"/><path d=\"M187.7,65.9A42,42 0 0 1 191,140.4\" stroke-width=\"1.2\"/><path d=\"M193.5,138.8L187.1,142.4M192.1,142.3L187.1,142.4L189.8,138.1\" stroke-width=\"1.2\"/><text x=\"170\" y=\"102\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">one turn</text><text x=\"170\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">about 24 h</text><path d=\"M235.5,149.9L255.5,163.9M253.3,159.4L255.5,163.9L250.6,163.3\" stroke-width=\"1.4\"/><ellipse cx=\"273.5\" cy=\"173.9\" rx=\"13\" ry=\"13\" fill=\"var(--surface, #fff)\" stroke=\"none\"/><ellipse cx=\"273.5\" cy=\"173.9\" rx=\"13\" ry=\"13\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"273.5\" cy=\"173.9\" r=\"5\" fill=\"currentColor\" stroke-width=\"0\" class=\"uf\"/><text x=\"266\" y=\"80\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">G₁ · 11 h</text><text x=\"72\" y=\"148\" font-size=\"11\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S · 8 h</text><text x=\"80\" y=\"70\" font-size=\"11\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">G₂ · 4 h</text><text x=\"136\" y=\"14\" font-size=\"11\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">M · 1 h</text><text x=\"291.5\" y=\"177.9\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">G₀</text>\n</svg>",
+  "back": "G₁ grow, S copy, G₂ get ready, M divide. M takes about 1 hour of 24.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "mitosis-card",
+  "kind": "process",
+  "title": "Mitosis in six pictures",
+  "svg": "ref: notes#mitosis",
+  "back": "Condense, line up on the equator, centromeres split, two nuclei, two cells.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "count-card",
+  "kind": "figure",
+  "title": "One chromosome or two?",
+  "svg": "ref: notes#count",
+  "back": "Count centromeres. After S phase: two DNA molecules, still one chromosome.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "metaphase-card",
+  "kind": "figure",
+  "title": "Metaphase",
+  "svg": "ref: notes#metaphase",
+  "back": "Fibres from both poles hold the kinetochores. Best stage to study chromosomes.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cytokinesis-card",
+  "kind": "compare",
+  "title": "Furrow or cell-plate?",
+  "svg": "ref: notes#cytokinesis",
+  "back": "Animal: from outside in. Plant: from the centre out, as a cell-plate.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "2-mark"
+  ]
+ },
+ {
+  "id": "dna-card",
+  "kind": "figure",
+  "title": "DNA through the cycle",
+  "svg": "ref: notes#dnagraph",
+  "back": "2C in G₁, 4C after S, 2C after division. Chromosomes stay 2n.",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "ipmat-card",
+  "kind": "mnemonic",
+  "title": "I Passed My Annual Test",
+  "svg": "<svg viewBox=\"0 0 300 92\" role=\"img\" aria-label=\"I P M A T, the stages in order\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<circle cx=\"30\" cy=\"28\" r=\"9\" fill=\"#E0B400\" stroke-width=\"1\"/><text x=\"30\" y=\"32\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#222\" stroke=\"none\">I</text><text x=\"30\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">inter</text><text x=\"30\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">phase</text><circle cx=\"90\" cy=\"28\" r=\"9\" fill=\"#E0B400\" stroke-width=\"1\"/><text x=\"90\" y=\"32\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#222\" stroke=\"none\">P</text><text x=\"90\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">pro</text><text x=\"90\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">phase</text><circle cx=\"150\" cy=\"28\" r=\"9\" fill=\"#E0B400\" stroke-width=\"1\"/><text x=\"150\" y=\"32\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#222\" stroke=\"none\">M</text><text x=\"150\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">meta</text><text x=\"150\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">phase</text><circle cx=\"210\" cy=\"28\" r=\"9\" fill=\"#E0B400\" stroke-width=\"1\"/><text x=\"210\" y=\"32\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#222\" stroke=\"none\">A</text><text x=\"210\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ana</text><text x=\"210\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">phase</text><circle cx=\"270\" cy=\"28\" r=\"9\" fill=\"#E0B400\" stroke-width=\"1\"/><text x=\"270\" y=\"32\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#222\" stroke=\"none\">T</text><text x=\"270\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">telo</text><text x=\"270\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">phase</text>\n</svg>",
+  "back": "Interphase, Prophase, Metaphase, Anaphase, Telophase.",
+  "stars": 2,
+  "tags": [
+   "mnemonic"
+  ]
+ },
+ {
+  "id": "p1-card",
+  "kind": "process",
+  "title": "Prophase I, five stages",
+  "svg": "<svg viewBox=\"0 0 340 130\" role=\"img\" aria-label=\"The five stages of prophase I on one pair of chromosomes\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<g data-step=\"1\"><path d=\"M22.0,10C34.8,28 9.2,44 22.0,58S28.4,78 22.0,90\" stroke-width=\"4.6\"/><path d=\"M22.0,10C34.8,28 9.2,44 22.0,58S28.4,78 22.0,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M22.0,10C34.8,28 9.2,44 22.0,58S28.4,78 22.0,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M46.0,10C33.2,28 58.8,44 46.0,58S39.6,78 46.0,90\" stroke-width=\"4.6\"/><path d=\"M46.0,10C33.2,28 58.8,44 46.0,58S39.6,78 46.0,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M46.0,10C33.2,28 58.8,44 46.0,58S39.6,78 46.0,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><text x=\"34\" y=\"110\" font-size=\"10.3\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Leptotene</text><text x=\"34\" y=\"123\" font-size=\"9.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">threads</text></g><g data-step=\"2\"><path d=\"M97,10L107,10\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,16L107,16\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,22L107,22\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,28L107,28\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,34L107,34\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,40L107,40\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,46L107,46\" stroke-width=\"1.6\" stroke=\"#E0B400\"/><path d=\"M97,10V52Q96,72 88,88\" stroke-width=\"4.6\"/><path d=\"M97,10V52Q96,72 88,88\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M97,10V52Q96,72 88,88\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M107,10V52Q108,72 116,88\" stroke-width=\"4.6\"/><path d=\"M107,10V52Q108,72 116,88\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M107,10V52Q108,72 116,88\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><text x=\"102\" y=\"110\" font-size=\"10.3\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Zygotene</text><text x=\"102\" y=\"123\" font-size=\"9.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">pairing</text></g><g data-step=\"3\"><path d=\"M159.5,10V90\" stroke-width=\"4.6\"/><path d=\"M159.5,10V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M159.5,10V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M165,10V90\" stroke-width=\"4.6\"/><path d=\"M165,10V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M165,10V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M175,10V90\" stroke-width=\"4.6\"/><path d=\"M175,10V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M175,10V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><path d=\"M180.5,10V90\" stroke-width=\"4.6\"/><path d=\"M180.5,10V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M180.5,10V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><path d=\"M165,64V90\" stroke-width=\"4.6\"/><path d=\"M165,64V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M165,64V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><path d=\"M175,64V90\" stroke-width=\"4.6\"/><path d=\"M175,64V90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M175,64V90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M165,64L175,64\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"64\" r=\"3.4\" fill=\"#E0B400\" stroke-width=\"0.9\"/><path d=\"M167,14L173,14\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,21L173,21\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,28L173,28\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,35L173,35\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,42L173,42\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,49L173,49\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><path d=\"M167,56L173,56\" stroke-width=\"1.4\" stroke=\"#E0B400\"/><text x=\"170\" y=\"110\" font-size=\"10.3\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Pachytene</text><text x=\"170\" y=\"123\" font-size=\"9.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">crossing</text></g><g data-step=\"4\"><path d=\"M223,10Q225,54 226,90\" stroke-width=\"4.6\"/><path d=\"M223,10Q225,54 226,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M223,10Q225,54 226,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M253,10Q251,54 250,90\" stroke-width=\"4.6\"/><path d=\"M253,10Q251,54 250,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M253,10Q251,54 250,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><path d=\"M228.5,10Q228,46 238,62\" stroke-width=\"4.6\"/><path d=\"M228.5,10Q228,46 238,62\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M228.5,10Q228,46 238,62\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M247.5,10Q248,46 238,62\" stroke-width=\"4.6\"/><path d=\"M247.5,10Q248,46 238,62\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M247.5,10Q248,46 238,62\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><path d=\"M238,62Q244,72 244.5,90\" stroke-width=\"4.6\"/><path d=\"M238,62Q244,72 244.5,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M238,62Q244,72 244.5,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"1\"/><path d=\"M238,62Q232,72 231.5,90\" stroke-width=\"4.6\"/><path d=\"M238,62Q232,72 231.5,90\" stroke=\"var(--surface, #fff)\" stroke-width=\"2.8\"/><path d=\"M238,62Q232,72 231.5,90\" class=\"u\" stroke-width=\"2.8\" stroke-opacity=\"0.28\"/><circle cx=\"238\" cy=\"62\" r=\"3.4\" fill=\"#E0B400\" stroke-width=\"0.9\"/><text x=\"238\" y=\"110\" font-size=\"10.3\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Diplotene</text><text x=\"238\" y=\"123\" font-size=\"9.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">X shapes</text></g><g data-step=\"5\"><g transform=\"translate(306 52) scale(1.50)\"><g transform=\"translate(-8.6 0)\"><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" stroke-width=\"5.8\"/><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"1\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" stroke-width=\"5.8\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"1\"/><path d=\"M3.0,8.1Q4.2,10.4 5.4,13\" stroke-width=\"5.8\"/><path d=\"M3.0,8.1Q4.2,10.4 5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M3.0,8.1Q4.2,10.4 5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"0.28\"/><circle cx=\"0\" cy=\"0\" r=\"3\" fill=\"#E0B400\" stroke-width=\"0.9\"/></g><g transform=\"translate(8.6 0)\"><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" stroke-width=\"5.8\"/><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M-5.4,-11Q-1.8,-5.0 -2.1,0Q-1.8,5.9 -5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"0.28\"/><path d=\"M-3.0,8.1Q-4.2,10.4 -5.4,13\" stroke-width=\"5.8\"/><path d=\"M-3.0,8.1Q-4.2,10.4 -5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M-3.0,8.1Q-4.2,10.4 -5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"1\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" stroke-width=\"5.8\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" stroke=\"var(--surface, #fff)\" stroke-width=\"4\"/><path d=\"M5.4,-11Q1.8,-5.0 2.1,0Q1.8,5.9 5.4,13\" class=\"u\" stroke-width=\"4\" stroke-opacity=\"0.28\"/><circle cx=\"0\" cy=\"0\" r=\"3\" fill=\"#E0B400\" stroke-width=\"0.9\"/></g><path d=\"M-3.2,13L3.2,13\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"13\" r=\"2.8\" fill=\"#E0B400\" stroke-width=\"0.9\"/></g><text x=\"306\" y=\"110\" font-size=\"10.3\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Diakinesis</text><text x=\"306\" y=\"123\" font-size=\"9.6\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">to the ends</text></g>\n</svg>",
+  "back": "Lazy Zebras Prefer Dinner in Diamonds: Lepto-, Zygo-, Pachy-, Diplotene, Diakinesis.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "crossing-card",
+  "kind": "figure",
+  "title": "Crossing over",
+  "svg": "ref: notes#crossing",
+  "back": "Non-sister chromatids of homologous chromosomes exchange parts, in pachytene.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "bivalent-card",
+  "kind": "figure",
+  "title": "Bivalent and chiasma",
+  "svg": "ref: notes#bivalent",
+  "back": "Two partners, four chromatids. The chiasma is seen in diplotene.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "3-mark"
+  ]
+ },
+ {
+  "id": "meiosis1-card",
+  "kind": "process",
+  "title": "Meiosis I",
+  "svg": "ref: notes#meiosis1",
+  "back": "Homologous chromosomes separate. Sisters stay together. 2n becomes n.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "meiosis2-card",
+  "kind": "process",
+  "title": "Meiosis II",
+  "svg": "ref: notes#meiosis2",
+  "back": "Centromeres split, sister chromatids separate: four haploid cells.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "anaphase-card",
+  "kind": "compare",
+  "title": "Three anaphases",
+  "svg": "ref: notes#anaphases",
+  "back": "Mitosis: sisters. Meiosis I: partners. Meiosis II: sisters.",
+  "stars": 3,
+  "tags": [
+   "trap",
+   "3-mark"
+  ]
+ },
+ {
+  "id": "compare-card",
+  "kind": "compare",
+  "title": "Mitosis and meiosis",
+  "svg": "ref: notes#compare",
+  "back": "Two alike cells with 2n, or four different cells with n.",
+  "stars": 3,
+  "tags": [
+   "diagram",
+   "5-mark"
+  ]
+ },
+ {
+  "id": "gamete-card",
+  "kind": "formula",
+  "title": "Kinds of gamete by line-up",
+  "tex": "2^{n}",
+  "legend": [
+   "n = number of pairs"
+  ],
+  "back": "Each pair can face two ways. Human: 2²³, about 84 lakh. Crossing over adds more.",
+  "stars": 1,
+  "tags": [
+   "formula"
+  ]
+ }
+]

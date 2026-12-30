@@ -343,6 +343,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+### 30 Dec 2026 · Class 11 Biology ch-10 Cell Cycle and Cell Division
+- A process chapter needs one thing to follow with the eye: *where is the gold hold now?* carries mitosis, both meioses, crossing over and non-disjunction, and gives the shortest test for anaphase I (still an X on the way to the pole).
+- Use one small cell (2n = 4, two sizes, two shades) in every picture; draw poles left and right, so that sisters face them and the plate stands up.
+- Students mix up sisters and homologous partners, and number with C: give each its own section before prophase I, and count centromeres.
+- Draw dashed leaders into a cropped figure and put the pins at their ends, in the empty corners; pins on a 20-unit chromosome hide it.
+- A labelled drawing 388 units wide falls under 9 px on a card: cards take the version without words.
+- Recipe: margin question boxes on pages 2 and 3 mix with the body and cannot be skipped.
+
 ### 30 Dec 2026 · Class 11 Biology ch-09 Biomolecules
 - A chemistry chapter becomes a biology one when every molecule answers *what does its shape let it do?* Pairs with one difference carry it: potato and cotton, ghee and til oil, enzyme and look-alike.
 - Four `ng-graph` in a row work for enzymes because each asks a new question; put the rival's curve beside the free one so the shared Vmax can be seen.

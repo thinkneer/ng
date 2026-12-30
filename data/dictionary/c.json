@@ -1550,6 +1550,28 @@
    ]
   },
   {
+   "id": "cell-cycle",
+   "word": "cell cycle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEL SY-kul",
+   "short": "the ordered steps from one cell division to the next",
+   "senses": [
+    {
+     "meaning": "The sequence of events by which a cell copies its DNA, grows and divides into two daughter cells.",
+     "example": "A human cell in culture completes one cell cycle in about 24 hours.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "interphase",
+    "mitosis"
+   ]
+  },
+  {
    "id": "cell-membrane",
    "word": "cell membrane",
    "kind": "term",
@@ -1588,6 +1610,7 @@
      "example": "A cell plate shows that the cell is a plant cell.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2312,6 +2335,7 @@
      "example": "Chiasmata show where crossing over took place.",
      "subject": "biology",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2509,6 +2533,33 @@
    "related": [
     "dispersion",
     "spherical-aberration"
+   ]
+  },
+  {
+   "id": "chromatid",
+   "word": "chromatid",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KROH-muh-tid",
+   "short": "one of the two copies in a copied chromosome",
+   "senses": [
+    {
+     "meaning": "One of the two identical DNA threads of a chromosome after S phase, joined to its sister at the centromere.",
+     "example": "In anaphase each chromatid moves to its own pole.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek chroma, colour + -id: a part of the coloured body.",
+   "forms": [
+    "chromatids",
+    "sister chromatids"
+   ],
+   "related": [
+    "centromere",
+    "chromosome"
    ]
   },
   {
@@ -6854,6 +6905,29 @@
    "origin": "In 49 BCE Julius Caesar led his army across the Rubicon river into Italy against Roman law, starting a civil war that could not be undone."
   },
   {
+   "id": "crossing-over",
+   "word": "crossing over",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KROS-ing OH-ver",
+   "short": "exchange between non-sister chromatids",
+   "senses": [
+    {
+     "meaning": "The exchange of genetic material between non-sister chromatids of homologous chromosomes in pachytene.",
+     "example": "Crossing over makes new combinations of genes.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "chiasma",
+    "recombination",
+    "pachytene"
+   ]
+  },
+  {
    "id": "cry-gene",
    "word": "cry gene",
    "kind": "term",
@@ -7236,6 +7310,29 @@
    "related": [
     "racemose",
     "inflorescence"
+   ]
+  },
+  {
+   "id": "cytokinesis",
+   "word": "cytokinesis",
+   "kind": "term",
+   "pos": "noun",
+   "say": "sy-toh-kih-NEE-sis",
+   "short": "division of the cytoplasm",
+   "senses": [
+    {
+     "meaning": "The part of cell division in which the cytoplasm divides, giving two separate cells.",
+     "example": "In a plant cell cytokinesis begins with a cell-plate.",
+     "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek kytos, hollow vessel (cell) + kinesis, movement.",
+   "related": [
+    "karyokinesis",
+    "cell-plate"
    ]
   },
   {
