@@ -354,6 +354,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Chemistry ch-03 Periodicity:** *how far out is the last electron, how tightly is it held?* turns seven trends into one; teach effective nuclear charge **before** the first trend (the book brings it inside ionisation enthalpy).
+- Plot real values (ionisation enthalpies to Z = 60, radii to scale, successive values): the dips and jumps then ask the questions themselves. The whole table fits a phone: 18 columns of 18 units, symbols at size 10.
+- A case with unknown elements must not use letters that are symbols (P, S, U). Table headers are shown in capitals, so a Greek letter there changes (λ becomes Λ): write a word.
+- Recipe: when headings are not linked, sort the sections by their place in `items.txt`; a page's right column can come before its left one.
 - **30 Dec 2026, Class 11 Chemistry ch-02 Structure of Atom:** *where can the electron be, and which energies may it have?* turns a history of models into one search: each model is dropped because one observation breaks it.
 - Draw energy levels, spectra and orbit radii to scale from the formulas: the crowding of the lines then explains itself.
 - A living graph can pass every check and still be flat: look at it at its default slider value (a wrong scale factor hid the hot-body curve).
