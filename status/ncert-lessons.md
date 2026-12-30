@@ -343,6 +343,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-08 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+### 30 Dec 2026 · Class 11 Biology ch-14 Breathing and Exchange of Gases
+- One physical rule can carry a whole organ system: *where is the pressure higher?* explains breathing, exchange, haemoglobin, altitude and even a hole in the chest. For ch-15 try the same (blood too goes from higher to lower pressure).
+- Draw one map with every number of the table on it (alveolus, two vessels, tissue); most questions on exchange are then read off it.
+- Puzzles that end in a real danger (fast breathing before a dive, a gas heater in a closed bathroom) teach the regulation and the binding better than a definition; give the safety line in the answer.
+- Two mechanism panels must show the pressure inside (759, 761): students then see that room comes first and air second.
+- Recipe: a doubled word in a heading ("Respiratory VRespiratory Volumes") links with the anchor cut before it. A labelled figure wider than 340 needs a word-free version for its card.
+
 ### 30 Dec 2026 · Class 11 Biology ch-13 Plant Growth and Development
 - A list chapter (five regulators with many effects) needs one puzzle for each item, set on the first page, before the lists begin; each list then answers something.
 - One gold rule (the place that is growing now) joins the growth half and the hormone half: apical dominance, bolting and callus are read from where the gold is.
