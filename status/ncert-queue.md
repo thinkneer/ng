@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 biology ch-18 · 2026-12-30 16:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -282,7 +281,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] biology ch-15 Body Fluids and Circulation (kebo115) · 30 Dec 2026
 - [x] biology ch-16 Excretory Products and their Elimination (kebo116) · 30 Dec 2026
 - [x] biology ch-17 Locomotion and Movement (kebo117) · 30 Dec 2026
-- [ ] biology ch-18 (kebo118)
+- [x] biology ch-18 Neural Control and Coordination (kebo118) · 30 Dec 2026
 - [ ] biology ch-19 (kebo119)
 - [ ] chemistry setup + every chapter, one per run (kech1 + kech2, 9 chapters)
 - [ ] physics setup + every chapter, one per run (keph1 + keph2, 14 chapters)
@@ -610,3 +609,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-30 13:37 UTC · Class 11 · biology ch-15 Body Fluids and Circulation · new chapter: 30 sections on one question (what keeps it moving here, and what would stop it?), six puzzles as puzzle and answer, 32 own figures in which gold is always blood rich in oxygen, 2 living graphs, 29 questions, 15 cards, Sheets page (3 famous problems), 6 videos, 31 new dictionary entries (+3 senses), 4 timeline events, recipe kebo115 (23 sections linked); X: not searched · next: Class 11 biology ch-16 Excretory Products and their Elimination (kebo116)
 - 2026-12-30 14:43 UTC · Class 11 · biology ch-16 Excretory Products and their Elimination · new chapter: 31 sections on one question (is it on its way out, or is it coming back?), six puzzles as puzzle and answer, 24 own figures in which gold is always the fluid on its way out, 2 living graphs, 29 questions, 15 cards, Sheets page (3 famous problems), 4 videos, 34 new dictionary entries, 4 timeline events, recipe kebo116 (24 sections linked); X: not searched · next: Class 11 biology ch-17 Locomotion and Movement (kebo117)
 - 2026-12-30 15:37 UTC · Class 11 · biology ch-17 Locomotion and Movement · new chapter: 30 sections, 24 drawings, 29 questions, 15 cards, Sheets page, 4 videos + 1 admin, 35 new dictionary terms (+5 senses), 4 timeline events, recipe kebo117 (19 sections) · next: Class 11 biology ch-18
+- 2026-12-30 16:35 UTC · Class 11 · biology ch-18 Neural Control and Coordination · new chapter: 32 sections on one question (where is the message now, and what carries it?), six puzzles, 19 own drawings, 29 questions, 15 cards, Sheets page (3 famous problems), 5 videos, 35 new dictionary terms (+1 sense), 4 timeline events, recipe kebo118 (23 sections linked); X: not searched · next: Class 11 biology ch-19 Chemical Coordination and Integration (kebo119)

@@ -354,6 +354,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Biology ch-15 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **30 Dec 2026, Class 11 Biology ch-18 Neural Control and Coordination:** *where is the message now, and what carries it?* joins ions, synapse and brain parts; one catch of a ball at the end walks the whole road again.
+- Two ions, two verbs: Na⁺ in turns it over, K⁺ out turns it back. A tip box says that the pump does not end the impulse, the commonest wrong answer.
+- A list of brain parts sticks when each part explains one patient or one puzzle, not when it gets a longer definition.
+- An exercise can ask for what the reprint has dropped (cranial and spinal nerves): answer it and say so in a side note.
+- In `ng-steps` a white mask shows on the tinted panel: lay one surface-coloured base under the whole drawing first.
+- The YouTube oEmbed fetch is sometimes rate-limited: go on with other work and try one id at a time later.
 - **30 Dec 2026, Class 11 Biology ch-17 Locomotion and Movement:** *what pulls here, and on what?* ties filaments, muscles, bones and joints together; the skeleton half stops being a list once each bone is something that is pulled.
 - Draw the sarcomere to scale (thick 1.6 µm, thin 1.0 µm) with one function of its length: relaxed, contracted, card and answer all agree, and the bands can be measured.
 - Say apart what calcium does (uncovers) and what ATP does (loads, frees, pumps back): most wrong answers mix the two. The stiff fish shows that letting go costs ATP.
