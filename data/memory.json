@@ -3773,6 +3773,54 @@
    "card": true
   }
  ],
+ "physics/ch-03": [
+  {
+   "id": "cos-close",
+   "title": "Cos or sin?",
+   "trick": "**Cos** is **clos**e to the angle, **sin** stands **in** front of it",
+   "meaning": [
+    "The component that touches the angle takes cos; the one facing it takes sin."
+   ],
+   "prompt": "An angle is measured from the vertical. Does the vertical component take cos or sin?"
+  },
+  {
+   "id": "vrow",
+   "title": "From angle to arc",
+   "trick": "**V**ery **R**ound **O**range: **v** = **R** **ω**",
+   "meaning": [
+    "Multiply by R to go from the angle to the arc: s = Rθ, v = Rω. The acceleration takes one more ω: a = vω = ω²R."
+   ],
+   "prompt": "Two points of one wheel, one twice as far out. Compare their ω, v and centripetal acceleration."
+  },
+  {
+   "id": "virat",
+   "title": "Ohm's law",
+   "trick": "**\"V = IR — think VIRat\"**",
+   "meaning": [
+    "$V=IR$, with $R=\\rho\\dfrac lA$ and $\\rho=\\dfrac{m}{ne^2\\tau}$."
+   ],
+   "prompt": "Write Ohm's law and the expression for resistivity from the drift model."
+  },
+  {
+   "id": "kirchhoff-hooks",
+   "title": "What each Kirchhoff rule conserves",
+   "trick": "**\"Junction pe charge, loop pe energy\"**",
+   "meaning": [
+    "**Junction rule** = conservation of **charge**: no charge piles up at a point.",
+    "**Loop rule** = conservation of **energy**: back at the start, back to the same potential."
+   ],
+   "prompt": "Which conservation law does each of Kirchhoff's rules express?"
+  },
+  {
+   "id": "kirchhoff-conservation",
+   "title": "What do Kirchhoff’s rules conserve?",
+   "trick": "What do Kirchhoff’s rules conserve?",
+   "meaning": [
+    "\"Junction pe charge, loop pe energy\": junction rule = charge conservation; loop rule = energy conservation."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -5861,36 +5909,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-03": [
-  {
-   "id": "virat",
-   "title": "Ohm's law",
-   "trick": "**\"V = IR — think VIRat\"**",
-   "meaning": [
-    "$V=IR$, with $R=\\rho\\dfrac lA$ and $\\rho=\\dfrac{m}{ne^2\\tau}$."
-   ],
-   "prompt": "Write Ohm's law and the expression for resistivity from the drift model."
-  },
-  {
-   "id": "kirchhoff-hooks",
-   "title": "What each Kirchhoff rule conserves",
-   "trick": "**\"Junction pe charge, loop pe energy\"**",
-   "meaning": [
-    "**Junction rule** = conservation of **charge**: no charge piles up at a point.",
-    "**Loop rule** = conservation of **energy**: back at the start, back to the same potential."
-   ],
-   "prompt": "Which conservation law does each of Kirchhoff's rules express?"
-  },
-  {
-   "id": "kirchhoff-conservation",
-   "title": "What do Kirchhoff’s rules conserve?",
-   "trick": "What do Kirchhoff’s rules conserve?",
-   "meaning": [
-    "\"Junction pe charge, loop pe energy\": junction rule = charge conservation; loop rule = energy conservation."
-   ],
-   "card": true
   }
  ],
  "physics/ch-04": [
