@@ -396,6 +396,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 15:36 UTC · Class 11 Physics ch-13**
+- Calling the mean position "home" from the first line made signs easy: every arrow for F and a points home, so the minus sign explains itself.
+- The reference circle comes before v and a: then velocity and acceleration are read off a picture, and calculus is only the check.
+- One picture per kind of swing (spring, bob, cork, U-tube), then a table "which length goes in?", replaces five formulas by one.
+- Bold around a sign (`**+**ωt`) shows raw stars, and "1. … 2. …" on one line is one list item: only the phone picture showed it; content-check passed.
+
 **2026-12-31 14:43 UTC · Class 11 Physics ch-12**
 - Every relation of kinetic theory became easy once it was read as "how many" times "how fast": let students tag n and v in each formula before they put numbers in.
 - One test gas (nitrogen at 300 K, 100 kPa) from first to last section lets a student check each new number against the one before.

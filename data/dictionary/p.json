@@ -1768,6 +1768,29 @@
    ]
   },
   {
+   "id": "periodic-motion",
+   "word": "periodic motion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "peer-ee-OD-ik MOH-shun",
+   "short": "motion that repeats itself after equal times",
+   "senses": [
+    {
+     "meaning": "A motion that repeats itself after equal intervals of time. It need not go to and fro: a circular orbit is periodic too.",
+     "example": "The beating of a heart at rest is nearly a periodic motion.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek periodos, a going round.",
+   "related": [
+    "period",
+    "oscillation"
+   ]
+  },
+  {
    "id": "periodic-sentence",
    "word": "periodic sentence",
    "kind": "grammar",
@@ -2350,6 +2373,52 @@
    "tip": "Pharynx first, larynx below it.",
    "related": [
     "larynx"
+   ]
+  },
+  {
+   "id": "phase",
+   "word": "phase",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fayz",
+   "short": "the stage a repeating motion has reached",
+   "senses": [
+    {
+     "meaning": "The angle ωt + φ in x = A cos(ωt + φ). It tells at which stage of its swing an oscillating body is.",
+     "example": "When the phase has grown by 2π, the motion starts again.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek phasis, appearance; first used for the shapes of the Moon.",
+   "related": [
+    "phase-constant",
+    "phase-difference"
+   ]
+  },
+  {
+   "id": "phase-constant",
+   "word": "phase constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "fayz KON-stunt",
+   "short": "the phase at the moment t = 0",
+   "senses": [
+    {
+     "meaning": "The angle φ in x = A cos(ωt + φ). It is fixed by where and how fast the body starts.",
+     "example": "A body released at its greatest displacement has the phase constant zero.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "The part of the phase that does not change with time.",
+   "related": [
+    "phase",
+    "amplitude"
    ]
   },
   {
@@ -6218,6 +6287,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "The foot of the perpendicular from a moving point on a line, like a shadow in parallel light.",
+     "example": "The projection of a point on a steady circle makes simple harmonic motion.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Latin proicere, 'to throw forward'.",
@@ -7953,6 +8030,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "A small heavy bob on a light string. For small swings it moves in simple harmonic motion with T = 2π√(L/g), whatever its mass.",
+     "example": "A simple pendulum of 25 cm has a period of 1 s.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Latin pendulus, hanging down (pendere, to hang).",
@@ -8109,6 +8194,14 @@
      "meaning": "A horizontal row of the periodic table; its number is the highest principal quantum number in use.",
      "example": "Period 4 has 18 elements, from potassium to krypton.",
      "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "The smallest time after which a motion repeats itself; T = 1/ν.",
+     "example": "A heart that beats 75 times a minute has a period of 0.8 s.",
+     "subject": "physics",
      "classes": [
       "11"
      ]

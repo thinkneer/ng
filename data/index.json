@@ -9661,12 +9661,46 @@
                       "number": 13,
                       "title": "Oscillations",
                       "unit": "X",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 5
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit X (Chapters 13 and 14) = 10 marks (CBSE 2026–27)",
+                      "summary": "How far from home, and how hard is it pulled back? Springs, pendulums, floating corks and the shadow of a wheel all follow a = −ω²x; from it come the period, the speed at every place and the energy.",
+                      "questions": 33,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 10,
+                        "case": 2,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 15,
+                        "fill": 10,
+                        "steps": 1,
+                        "mnemonic": 3,
+                        "video": 6,
+                        "graph": 2,
+                        "numerical": 11,
+                        "derive": 3,
+                        "draw": 3,
+                        "figure": 2
+                      },
+                      "words": 4350,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "cards": 15,
+                      "mnemonics": 8
                     },
                     {
                       "id": "ch-14",
@@ -9703,10 +9737,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 12,
-                "mustknow": 12,
-                "formulas": 12,
-                "questions": 12,
+                "notes": 13,
+                "mustknow": 13,
+                "formulas": 13,
+                "questions": 13,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -15644,7 +15678,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 5
+                      "mnemonics": 8
                     }
                   ]
                 },

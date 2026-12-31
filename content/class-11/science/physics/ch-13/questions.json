@@ -1,0 +1,843 @@
+[
+ {
+  "id": "phy11-13-q01",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Period and amplitude",
+  "stem": "A block on a spring swings with the period T. Its amplitude is made twice as large. The period is now",
+  "hint": "Is there an A in T = 2π√(m/k)?",
+  "options": [
+   "T/2",
+   "T",
+   "√2 T",
+   "2T"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) T.** The way is twice as long, but the speed is twice as large at every stage."
+ },
+ {
+  "id": "phy11-13-q02",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Test for SHM",
+  "stem": "For which acceleration is the motion simple harmonic?",
+  "hint": "Minus sign and first power of x.",
+  "options": [
+   "a = 6x",
+   "a = −6x²",
+   "a = −6x",
+   "a = −6x³"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) a = −6x.** Only here a is in step with x and always points home; ω = √6 rad/s."
+ },
+ {
+  "id": "phy11-13-q03",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Turning point",
+  "stem": "At the extreme position of an SHM",
+  "hint": "F = −kx.",
+  "options": [
+   "speed and acceleration are both zero",
+   "the speed is zero, the acceleration largest",
+   "the speed is largest, the acceleration zero",
+   "both are largest"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) the speed is zero, the acceleration largest.** x = A there, so a = −ω²A, while the body turns round."
+ },
+ {
+  "id": "phy11-13-q04",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reading the equation",
+  "stem": "A particle moves according to x = 5 cos (4πt + π/3), x in cm and t in s. Its period is",
+  "hint": "Compare with ωt.",
+  "options": [
+   "0.25 s",
+   "0.5 s",
+   "2 s",
+   "4 s"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 0.5 s.** ω = 4π rad/s and T = 2π/ω = 0.5 s."
+ },
+ {
+  "id": "phy11-13-q05",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Half a spring",
+  "stem": "A spring with a block has the period T. The spring is cut into two equal halves and the same block is hung on one half. The new period is",
+  "hint": "Half a spring is twice as stiff.",
+  "options": [
+   "T/2",
+   "T/√2",
+   "√2 T",
+   "2T"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) T/√2.** k doubles, and T ∝ 1/√k."
+ },
+ {
+  "id": "phy11-13-q06",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Energy in time",
+  "stem": "A particle makes SHM with the frequency ν. Its kinetic energy goes up and down with the frequency",
+  "hint": "It is largest at every passage through home.",
+  "options": [
+   "ν/2",
+   "ν",
+   "2ν",
+   "4ν"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2ν.** It passes home twice in each period."
+ },
+ {
+  "id": "phy11-13-q07",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Pendulum in free fall",
+  "stem": "A pendulum hangs in a lift. The cable breaks and the lift falls freely. The pendulum now",
+  "hint": "Which pull is felt inside?",
+  "options": [
+   "swings faster",
+   "swings slower",
+   "swings as before",
+   "does not swing at all"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) does not swing at all.** The felt pull is g − g = 0: nothing drives the bob home."
+ },
+ {
+  "id": "phy11-13-q08",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Time to half the amplitude",
+  "stem": "A particle in SHM of period T starts at the mean position. It reaches x = A/2 for the first time after",
+  "hint": "sin ωt = ½.",
+  "options": [
+   "T/12",
+   "T/8",
+   "T/6",
+   "T/4"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) T/12.** ωt = π/6, one twelfth of a full round."
+ },
+ {
+  "id": "phy11-13-q09",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pendulum and mass",
+  "stem": "**Assertion (A):** The period of a simple pendulum does not depend on the mass of its bob.<br>**Reason (R):** The restoring force on the bob is proportional to its mass.",
+  "hint": "Force and inertia both grow with m.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** a = F/m: the mass in the force cancels the mass that is accelerated."
+ },
+ {
+  "id": "phy11-13-q10",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Periodic and simple harmonic",
+  "stem": "**Assertion (A):** Every periodic motion is simple harmonic.<br>**Reason (R):** In simple harmonic motion the force is proportional to the displacement and directed towards the mean position.",
+  "hint": "Think of a bouncing ball.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A bouncing ball or a planet is periodic but not SHM, so A is false. R is the force law of SHM."
+ },
+ {
+  "id": "phy11-13-q11",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Energy at home and at the ends",
+  "stem": "**Assertion (A):** The total energy of a particle in SHM is the same at every place.<br>**Reason (R):** The kinetic energy of a particle in SHM is the same at every place.",
+  "hint": "K + U.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Only the sum is constant. K falls from ½kA² at home to zero at the ends."
+ },
+ {
+  "id": "phy11-13-q12",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Recognising SHM",
+  "stem": "State with a reason whether each motion is simple harmonic, only periodic, or not periodic: (a) a planet on a circular orbit, (b) a small ball released near the lowest point of a smooth round bowl, (c) a ball bouncing on a floor without loss, (d) a stone thrown upwards and caught once.",
+  "hint": "Is there a home? Is the pull in step with the distance?",
+  "scheme": [
+   {
+    "step": "(a) periodic, (b) SHM, with reasons",
+    "marks": 1
+   },
+   {
+    "step": "(c) periodic, (d) not periodic, with reasons",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** <u>Only periodic</u>: it goes round, not to and fro about a mean position.\n\n**(b)** <u>SHM</u>: for small displacements the pull towards the lowest point is <mark>proportional to the displacement</mark>, as for a pendulum of length R.\n\n**(c)** <u>Only periodic</u>: in the air the acceleration is always g and does not grow with a displacement.\n\n**(d)** <u>Not periodic</u>: the motion happens once.\n\n:::tip Your answer must contain\n- one reason for each part\n- the words “proportional” and “towards the mean position” for (b)\n:::\n\n**Marks are lost for:** the bare words “yes” and “no”."
+ },
+ {
+  "id": "phy11-13-q13",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Signs of v, a and F",
+  "stem": "A particle makes SHM between P and Q, 12 cm apart; the direction from P to Q is positive. Give the signs of velocity, acceleration and force when it is (a) at Q, (b) at the mid-point going towards P, (c) 2 cm from Q going towards P, (d) 3 cm from P going towards Q.",
+  "hint": "a and F point to the middle. v points where it goes.",
+  "scheme": [
+   {
+    "step": "(a) and (b)",
+    "marks": 1
+   },
+   {
+    "step": "(c) and (d)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: a sketch and 4 lines · 3 minutes*\n\nHome is the mid-point, 6 cm from each end. <mark>a and F always point to it; v points along the motion.</mark>\n\n**(a)** at Q: v = 0; a and F negative\n\n**(b)** mid-point, towards P: v negative; a = F = 0\n\n**(c)** near Q, towards P: v negative; a and F negative\n\n**(d)** near P, towards Q: v positive; a and F positive\n\n:::tip Your answer must contain\n- the rule for a and F\n- zero where it is zero\n:::\n\n**Marks are lost for:** giving a the sign of v."
+ },
+ {
+  "id": "phy11-13-q14",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Spring balance",
+  "stem": "The scale of a spring balance reads from 0 to 20 kg and is 16 cm long. A body hung from it swings up and down with a period of 0.50 s. What is its mass? (g = 9.8 m s⁻²)",
+  "hint": "First k from the scale.",
+  "scheme": [
+   {
+    "step": "k = 1225 N/m",
+    "marks": 1
+   },
+   {
+    "step": "m = 7.8 kg",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**Given:** 20 kg stretch it by 0.16 m; T = 0.50 s\n\n**Spring constant:**\n\n$$k=\\frac{20\\times9.8}{0.16}=1225\\ \\text{N/m}$$\n\n**Mass:** from T = 2π√(m/k)\n\n$$m=\\frac{kT^2}{4\\pi^2}=\\frac{1225\\times0.25}{39.5}$$\n\n$$\\boxed{m=7.8\\ \\text{kg}}$$\n\n:::tip Your answer must contain\n- k in N/m, with 0.16 m\n- <mark>m = kT²/4π²</mark>\n:::\n\n**Marks are lost for:** 20 kg used as a force, without g."
+ },
+ {
+  "id": "phy11-13-q15",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Pendulum on the Moon",
+  "stem": "A simple pendulum has a period of 2.5 s on the Earth. What is its period on the Moon? (g = 9.8 m s⁻² on the Earth and 1.7 m s⁻² on the Moon)",
+  "hint": "T ∝ 1/√g.",
+  "scheme": [
+   {
+    "step": "Ratio of the periods",
+    "marks": 1
+   },
+   {
+    "step": "6.0 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes*\n\n**Formula:** T = 2π√(L/g), with the same L\n\n$$\\frac{T_M}{T_E}=\\sqrt{\\frac{g_E}{g_M}}=\\sqrt{\\frac{9.8}{1.7}}$$\n\n$$=2.4$$\n\n$$T_M=2.4\\times2.5$$\n\n$$\\boxed{T_M=6.0\\ \\text{s}}$$\n\n:::tip Your answer must contain\n- T ∝ 1/√g\n- <mark>a longer period</mark> where g is smaller\n:::\n\n**Marks are lost for:** the ratio upside down (1.04 s)."
+ },
+ {
+  "id": "phy11-13-q16",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Piston",
+  "stem": "The piston of an old steam engine has a stroke (whole way from end to end) of 0.80 m. It moves in SHM with an angular frequency of 180 rad per minute. Find its greatest speed. Where does it have it?",
+  "hint": "Amplitude = half the stroke.",
+  "scheme": [
+   {
+    "step": "A = 0.40 m, ω = 3.0 rad/s",
+    "marks": 1
+   },
+   {
+    "step": "1.2 m/s, at the mean position",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes*\n\n**Given:** A = 0.80/2 = 0.40 m\n\n$$\\omega=\\frac{180}{60}=3.0\\ \\text{rad/s}$$\n\n**Greatest speed:**\n\n$$v_\\text{max}=\\omega A=3.0\\times0.40$$\n\n$$\\boxed{v_\\text{max}=1.2\\ \\text{m/s}}$$\n\n<mark>It has it at the mean position.</mark>\n\n:::tip Your answer must contain\n- half the stroke\n- ω in rad per **second**\n- the place\n:::\n\n**Marks are lost for:** 2.4 m/s from the full stroke."
+ },
+ {
+  "id": "phy11-13-q17",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Amplitude and phase from the start",
+  "stem": "A particle in SHM, x = A cos (ωt + φ), is at x = √3 cm at t = 0 and has the velocity +ω cm/s there. Find its amplitude and phase constant.",
+  "hint": "x₀ = A cos φ, v₀ = −ωA sin φ.",
+  "scheme": [
+   {
+    "step": "A = 2 cm",
+    "marks": 1
+   },
+   {
+    "step": "φ = −π/6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**At t = 0:**\n\n$$A\\cos\\phi=\\sqrt3$$\n\n$$-\\omega A\\sin\\phi=\\omega\\ \\Rightarrow\\ A\\sin\\phi=-1$$\n\n**Square and add:**\n\n$$A^2=3+1,\\qquad\\boxed{A=2\\ \\text{cm}}$$\n\n**Angle:** cos φ = √3/2 and <mark>sin φ = −½</mark>\n\n$$\\boxed{\\phi=-\\frac\\pi6}$$\n\n:::tip Your answer must contain\n- both equations\n- the sign of sin φ\n:::\n\n**Marks are lost for:** φ = +π/6: then it would start towards home."
+ },
+ {
+  "id": "phy11-13-q18",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mass on a spring",
+  "stem": "A block of 2.0 kg on a smooth table is fastened to a spring of 800 N/m. It is pulled 3.0 cm to the side and released. Find (a) the frequency, (b) the greatest acceleration, (c) the greatest speed.",
+  "hint": "ω first; everything follows from it.",
+  "scheme": [
+   {
+    "step": "ω = 20 rad/s, ν = 3.2 Hz",
+    "marks": 1
+   },
+   {
+    "step": "12 m s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "0.60 m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Given:** m = 2.0 kg, k = 800 N/m, A = 0.030 m\n\n**Angular frequency:**\n\n$$\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{800}{2.0}}=20\\ \\text{rad/s}$$\n\n**(a) Frequency:**\n\n$$\\nu=\\frac{\\omega}{2\\pi}=\\frac{20}{6.28}$$\n\n$$\\boxed{\\nu=3.2\\ \\text{Hz}}$$\n\n**(b) Greatest acceleration** (<u>at the ends</u>):\n\n$$a=\\omega^2A=400\\times0.030$$\n\n$$\\boxed{a=12\\ \\text{m s}^{-2}}$$\n\n**(c) Greatest speed** (<u>at the mean position</u>):\n\n$$v=\\omega A=20\\times0.030$$\n\n$$\\boxed{v=0.60\\ \\text{m/s}}$$\n\n:::tip Your answer must contain\n- <mark>ω = √(k/m)</mark> as the first line\n- A in metres\n- where each greatest value occurs\n:::\n\n**Marks are lost for:** ν and ω mixed up."
+ },
+ {
+  "id": "phy11-13-q19",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Which functions are SHM?",
+  "stem": "Say for each function whether it is simple harmonic, or periodic but not simple harmonic, or not periodic, and give the period where there is one (ω > 0): (a) sin ωt + √3 cos ωt, (b) sin³ ωt, (c) e<sup>−ωt</sup>.",
+  "hint": "(a) one sine; (b) sin³θ = ¼(3 sin θ − sin 3θ).",
+  "scheme": [
+   {
+    "step": "(a) SHM, 2π/ω",
+    "marks": 1
+   },
+   {
+    "step": "(b) periodic, 2π/ω",
+    "marks": 1
+   },
+   {
+    "step": "(c) not periodic, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**(a)** Put the two into one sine:\n\n$$\\sin\\omega t+\\sqrt3\\cos\\omega t$$\n\n$$=2\\sin\\left(\\omega t+\\tfrac\\pi3\\right)$$\n\n<u>SHM</u>, amplitude 2, period 2π/ω.\n\n**(b)** Use the formula for the triple angle:\n\n$$\\sin^3\\omega t=\\tfrac34\\sin\\omega t-\\tfrac14\\sin3\\omega t$$\n\n<mark>Two different frequencies: periodic, but not SHM.</mark> The second part makes three rounds while the first makes one, so the period is 2π/ω.\n\n**(c)** It only falls towards zero and never takes a value twice: <u>not periodic</u>.\n\n:::tip Your answer must contain\n- one single sine in (a)\n- two frequencies in (b)\n- a reason in (c)\n:::\n\n**Marks are lost for:** calling (b) an SHM because it contains only a sine."
+ },
+ {
+  "id": "phy11-13-q20",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Block between two springs",
+  "stem": "A block of mass m on a smooth table is held between two equal springs of constant k, each fastened to a wall. Show that it makes SHM when moved a little along the line of the springs, and find its period for m = 1.5 kg and k = 300 N/m.",
+  "hint": "Move it by x: one spring is stretched, the other pressed.",
+  "scheme": [
+   {
+    "step": "Forces of both springs, sketch",
+    "marks": 1
+   },
+   {
+    "step": "F = −2kx, so SHM",
+    "marks": 1
+   },
+   {
+    "step": "T = 2π√(m/2k) = 0.31 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: sketch and 8 lines · 5 minutes*\n\n**Move the block by x to the right.**\n\n- Left spring <u>stretched</u> by x: pulls to the left, −kx\n- Right spring <u>pressed</u> by x: pushes to the left, −kx\n\n**Total force:**\n\n$$F=-kx-kx=-2kx$$\n\n<mark>In step with x and always towards the mean position: SHM</mark> with the constant 2k.\n\n**Period:**\n\n$$T=2\\pi\\sqrt{\\frac m{2k}}=2\\pi\\sqrt{\\frac{1.5}{600}}$$\n\n$$\\boxed{T=0.31\\ \\text{s}}$$\n\n:::tip Your answer must contain\n- a sketch or a sentence for each spring\n- F = −2kx and the conclusion\n- the number with its unit\n:::\n\n**Marks are lost for:** subtracting the two forces."
+ },
+ {
+  "id": "phy11-13-q21",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Energy at a place",
+  "stem": "A block of 0.50 kg swings on a spring of 200 N/m with an amplitude of 5.0 cm. Find its potential energy, kinetic energy and speed when it is 3.0 cm from the mean position.",
+  "hint": "E = ½kA² first.",
+  "scheme": [
+   {
+    "step": "E = 0.25 J",
+    "marks": 1
+   },
+   {
+    "step": "U = 0.09 J, K = 0.16 J",
+    "marks": 1
+   },
+   {
+    "step": "v = 0.80 m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Total energy:**\n\n$$E=\\tfrac12kA^2=\\tfrac12\\times200\\times0.05^2$$\n\n$$=0.25\\ \\text{J}$$\n\n**Potential energy at 3 cm:**\n\n$$U=\\tfrac12\\times200\\times0.03^2$$\n\n$$\\boxed{U=0.09\\ \\text{J}}$$\n\n**Kinetic energy:** <mark>the rest</mark>\n\n$$\\boxed{K=0.25-0.09=0.16\\ \\text{J}}$$\n\n**Speed:**\n\n$$v=\\sqrt{\\frac{2K}m}=\\sqrt{\\frac{0.32}{0.50}}$$\n\n$$\\boxed{v=0.80\\ \\text{m/s}}$$\n\n**Check:** ω√(A² − x²) = 20 × 0.04 = 0.80 m/s.\n\n:::tip Your answer must contain\n- centimetres turned into metres\n- E = U + K\n- all three values with units\n:::\n\n**Marks are lost for:** K = ½kx²."
+ },
+ {
+  "id": "phy11-13-q22",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "x, v and a at a moment",
+  "stem": "A particle moves according to x = 6 cos (πt + π/3), x in cm and t in s. Find its displacement, velocity and acceleration at t = 1.0 s. Is it going home or away from home?",
+  "hint": "Find the phase first.",
+  "scheme": [
+   {
+    "step": "Phase 4π/3, x = −3 cm",
+    "marks": 1
+   },
+   {
+    "step": "v = +16 cm/s",
+    "marks": 1
+   },
+   {
+    "step": "a = +30 cm s⁻², going home",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Phase at 1 s:** π + π/3 = 4π/3 (240°)\n\n**Displacement:**\n\n$$x=6\\cos\\frac{4\\pi}3=6\\times(-0.5)$$\n\n$$\\boxed{x=-3\\ \\text{cm}}$$\n\n**Velocity:**\n\n$$v=-\\omega A\\sin\\frac{4\\pi}3$$\n\n$$=-\\pi\\times6\\times(-0.866)$$\n\n$$\\boxed{v=+16\\ \\text{cm/s}}$$\n\n**Acceleration:**\n\n$$a=-\\omega^2x=-\\pi^2\\times(-3)$$\n\n$$\\boxed{a=+30\\ \\text{cm s}^{-2}}$$\n\n<mark>x is negative and v positive: it is going home.</mark>\n\n:::tip Your answer must contain\n- the phase in radians\n- both minus signs in v\n- the direction read from the signs of x and v\n:::\n\n**Marks are lost for:** a calculator in degree mode."
+ },
+ {
+  "id": "phy11-13-q23",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "From the circle to SHM",
+  "stem": "Write x(t) for the x-projection of a particle that moves uniformly on a circle about the origin: (a) radius 5 cm, period 4 s, at t = 0 on the positive y-axis, anticlockwise; (b) radius 3 cm, period 6 s, at t = 0 on the negative x-axis, clockwise.",
+  "hint": "Starting angle, then + or − ωt.",
+  "scheme": [
+   {
+    "step": "ω for both",
+    "marks": 1
+   },
+   {
+    "step": "(a) x = −5 sin (πt/2)",
+    "marks": 1
+   },
+   {
+    "step": "(b) x = −3 cos (πt/3)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: two sketches and 8 lines · 5 minutes*\n\n**(a)** Starting angle π/2, ω = 2π/4 = π/2, <u>anticlockwise: +ωt</u>\n\n$$x=5\\cos\\left(\\tfrac\\pi2t+\\tfrac\\pi2\\right)$$\n\n$$\\boxed{x=-5\\sin\\left(\\tfrac\\pi2t\\right)\\ \\text{cm}}$$\n\n**(b)** Starting angle π, ω = 2π/6 = π/3, <u>clockwise: −ωt</u>\n\n$$x=3\\cos\\left(\\pi-\\tfrac\\pi3t\\right)$$\n\n$$\\boxed{x=-3\\cos\\left(\\tfrac\\pi3t\\right)\\ \\text{cm}}$$\n\n**Check at t = 0:** <mark>(a) x = 0, (b) x = −3 cm</mark>, as in the sketches.\n\n:::tip Your answer must contain\n- a circle with the start marked for each\n- the sign of ωt from the sense of turning\n- the check at t = 0\n:::\n\n**Marks are lost for:** a start on the y-axis written as φ = 0."
+ },
+ {
+  "id": "phy11-13-q24",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Pendulum on a bend",
+  "stem": "A pendulum of length L hangs in a car that goes round a bend of radius R at a steady speed v. Find its period for small swings about its new position of rest. Work it out for L = 1.25 m, v = 15 m/s, R = 30 m (g = 10 m s⁻²).",
+  "hint": "Which pull is felt in the car?",
+  "scheme": [
+   {
+    "step": "Felt pull √(g² + v⁴/R²)",
+    "marks": 1
+   },
+   {
+    "step": "Formula for T",
+    "marks": 1
+   },
+   {
+    "step": "2.0 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: sketch and 8 lines · 5 minutes*\n\n**In the car** the bob feels its weight, g downwards, and v²/R outwards, <u>at right angles</u> to it:\n\n$$g'=\\sqrt{g^2+\\frac{v^4}{R^2}}$$\n\n<mark>The string sets itself along this felt pull, and g′ takes the place of g:</mark>\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac L{\\sqrt{g^2+v^4/R^2}}}}$$\n\n**Numbers:**\n\n$$\\frac{v^2}R=\\frac{225}{30}=7.5\\ \\text{m s}^{-2}$$\n\n$$g'=\\sqrt{100+56.25}=12.5\\ \\text{m s}^{-2}$$\n\n$$T=2\\pi\\sqrt{\\frac{1.25}{12.5}}$$\n\n$$\\boxed{T=2.0\\ \\text{s}}$$\n\n:::tip Your answer must contain\n- a right-angled triangle of g and v²/R\n- g′ in the place of g\n:::\n\n**Marks are lost for:** adding g and v²/R as numbers (17.5)."
+ },
+ {
+  "id": "phy11-13-q25",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Half the way, a third of the time",
+  "stem": "A particle in SHM of period T passes the mean position at t = 0. Show that it needs T/12 to reach half the amplitude and T/6 for the rest of the way to the end. Why is the second half slower? Give both times for T = 1.2 s.",
+  "hint": "x = A sin ωt.",
+  "scheme": [
+   {
+    "step": "ωt = π/6, t = T/12",
+    "marks": 1
+   },
+   {
+    "step": "Whole way T/4, rest T/6",
+    "marks": 1
+   },
+   {
+    "step": "Reason, 0.10 s and 0.20 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Starts at home:** x = A sin ωt\n\n**Half the amplitude:**\n\n$$\\sin\\omega t=\\tfrac12\\ \\Rightarrow\\ \\omega t=\\frac\\pi6$$\n\n$$t=\\frac\\pi6\\cdot\\frac T{2\\pi}=\\boxed{\\frac T{12}}$$\n\n**End:** ωt = π/2, so t = T/4. The rest takes\n\n$$\\frac T4-\\frac T{12}=\\boxed{\\frac T6}$$\n\n**Reason:** the speed is ω√(A² − x²): <mark>it is largest at the mean position and falls to zero at the end.</mark>\n\n**For T = 1.2 s:** 0.10 s and 0.20 s\n\n:::tip Your answer must contain\n- sine, because the clock starts at home\n- both times\n- the reason\n:::\n\n**Marks are lost for:** T/8 for “half of a quarter”."
+ },
+ {
+  "id": "phy11-13-q26",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "One end or both ends",
+  "stem": "A spring of constant k carries (i) a mass m at one end while the other end is fixed, (ii) a mass m at each end, both free. In both cases each end is pulled with the force F. (a) What is the extension in each case? (b) What are the periods after letting go?",
+  "hint": "In (ii) the middle of the spring stays at rest.",
+  "scheme": [
+   {
+    "step": "Extension F/k in both",
+    "marks": 1
+   },
+   {
+    "step": "(i) T = 2π√(m/k)",
+    "marks": 1
+   },
+   {
+    "step": "(ii) T = 2π√(m/2k), with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: sketch and 7 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 106\" role=\"img\" aria-label=\"Two equal blocks on one spring: the middle stays at rest, each block has half a spring\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M14,70L326,70\" stroke-width=\"1.8\"/><path d=\"M19,70L14,75\" stroke-width=\"0.8\"/><path d=\"M28,70L23,75\" stroke-width=\"0.8\"/><path d=\"M37,70L32,75\" stroke-width=\"0.8\"/><path d=\"M46,70L41,75\" stroke-width=\"0.8\"/><path d=\"M55,70L50,75\" stroke-width=\"0.8\"/><path d=\"M64,70L59,75\" stroke-width=\"0.8\"/><path d=\"M73,70L68,75\" stroke-width=\"0.8\"/><path d=\"M82,70L77,75\" stroke-width=\"0.8\"/><path d=\"M91,70L86,75\" stroke-width=\"0.8\"/><path d=\"M100,70L95,75\" stroke-width=\"0.8\"/><path d=\"M109,70L104,75\" stroke-width=\"0.8\"/><path d=\"M118,70L113,75\" stroke-width=\"0.8\"/><path d=\"M127,70L122,75\" stroke-width=\"0.8\"/><path d=\"M136,70L131,75\" stroke-width=\"0.8\"/><path d=\"M145,70L140,75\" stroke-width=\"0.8\"/><path d=\"M154,70L149,75\" stroke-width=\"0.8\"/><path d=\"M163,70L158,75\" stroke-width=\"0.8\"/><path d=\"M172,70L167,75\" stroke-width=\"0.8\"/><path d=\"M181,70L176,75\" stroke-width=\"0.8\"/><path d=\"M190,70L185,75\" stroke-width=\"0.8\"/><path d=\"M199,70L194,75\" stroke-width=\"0.8\"/><path d=\"M208,70L203,75\" stroke-width=\"0.8\"/><path d=\"M217,70L212,75\" stroke-width=\"0.8\"/><path d=\"M226,70L221,75\" stroke-width=\"0.8\"/><path d=\"M235,70L230,75\" stroke-width=\"0.8\"/><path d=\"M244,70L239,75\" stroke-width=\"0.8\"/><path d=\"M253,70L248,75\" stroke-width=\"0.8\"/><path d=\"M262,70L257,75\" stroke-width=\"0.8\"/><path d=\"M271,70L266,75\" stroke-width=\"0.8\"/><path d=\"M280,70L275,75\" stroke-width=\"0.8\"/><path d=\"M289,70L284,75\" stroke-width=\"0.8\"/><path d=\"M298,70L293,75\" stroke-width=\"0.8\"/><path d=\"M307,70L302,75\" stroke-width=\"0.8\"/><path d=\"M316,70L311,75\" stroke-width=\"0.8\"/><path d=\"M325,70L320,75\" stroke-width=\"0.8\"/><rect x=\"60\" y=\"42\" width=\"28\" height=\"28\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><rect x=\"60\" y=\"42\" width=\"28\" height=\"28\" rx=\"0\" stroke-width=\"1.4\"/><rect x=\"252\" y=\"42\" width=\"28\" height=\"28\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><rect x=\"252\" y=\"42\" width=\"28\" height=\"28\" rx=\"0\" stroke-width=\"1.4\"/><path d=\"M88,56L94,56L96.7,49L102.1,63L107.6,49L113,63L118.4,49L123.9,63L129.3,49L134.7,63L140.1,49L145.6,63L151,49L156.4,63L161.9,49L167.3,63L172.7,49L178.1,63L183.6,49L189,63L194.4,49L199.9,63L205.3,49L210.7,63L216.1,49L221.6,63L227,49L232.4,63L237.9,49L243.3,63L246,56L252,56\" stroke-width=\"1.4\"/><path d=\"M170,24L170,84\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">centre: stays at rest</text><text x=\"74\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"266\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">m</text><path d=\"M56,30L43,30\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><path d=\"M36,30L43,26.5L43,33.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M284,30L297,30\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><path d=\"M304,30L297,33.5L297,26.5Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"118\" y=\"98\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">half spring: 2k</text><text x=\"222\" y=\"98\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">half spring: 2k</text>\n</svg>\n</figure>\n\n**(a)** In (i) the wall pulls back with F as well. <mark>The spring feels the same in both cases</mark>, so the extension is\n\n$$\\boxed{x=\\frac Fk\\ \\text{in both}}$$\n\n**(b) (i)** One mass on the whole spring:\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac mk}}$$\n\n**(ii)** No force from outside: the <u>centre of mass, the middle of the spring, stays at rest</u>. Each mass swings on half the spring, whose constant is 2k:\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac m{2k}}}$$\n\n:::tip Your answer must contain\n- F/k, not 2F/k, in (ii)\n- the middle at rest\n- half a spring = 2k\n:::\n\n**Marks are lost for:** an extension of 2F/k for two pulls."
+ },
+ {
+  "id": "phy11-13-q27",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Three times as much motion",
+  "stem": "At what displacement is the kinetic energy of a particle in SHM three times its potential energy? How long after release from the extreme position does it get there for the first time? Give the time as a part of T.",
+  "hint": "E = 4U.",
+  "scheme": [
+   {
+    "step": "U = E/4",
+    "marks": 1
+   },
+   {
+    "step": "x = A/2",
+    "marks": 1
+   },
+   {
+    "step": "t = T/6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Energy:** K = 3U, so E = K + U = 4U\n\n$$\\tfrac12kx^2=\\tfrac14\\cdot\\tfrac12kA^2$$\n\n$$\\boxed{x=\\pm\\frac A2}$$\n\n**Time from the end:** x = A cos ωt\n\n$$\\cos\\omega t=\\tfrac12\\ \\Rightarrow\\ \\omega t=\\frac\\pi3$$\n\n$$t=\\frac\\pi3\\cdot\\frac T{2\\pi}$$\n\n$$\\boxed{t=\\frac T6}$$\n\n<mark>At half the amplitude three quarters of the energy is motion.</mark>\n\n:::tip Your answer must contain\n- E = 4U\n- both signs of x\n- cosine, because it starts at the end\n:::\n\n**Marks are lost for:** x = A/4 (forgetting the root)."
+ },
+ {
+  "id": "phy11-13-q28",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Weighing without weight",
+  "stem": "In a space station nothing presses on a scale. To follow the health of the astronauts, their mass is found with a swinging chair: the chair hangs between springs, joint spring constant 600 N/m. Empty it swings with a period of 0.90 s, with an astronaut strapped in with 2.2 s.",
+  "hint": "T = 2π√(m/k), with everything that swings.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Why does an ordinary scale show nothing there, while the chair still works?",
+    "model_answer": "Station and astronaut fall together, so nothing <u>presses</u> on a scale. The period of the chair depends on <mark>mass and spring constant only, not on g</mark>.",
+    "scheme": [
+     {
+      "step": "No pressing force; T without g",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "What is the mass of the astronaut?",
+    "model_answer": "$$m=\\frac{kT^2}{4\\pi^2}$$\n\n**With the astronaut:**\n\n$$\\frac{600\\times2.2^2}{39.5}=73.6\\ \\text{kg}$$\n\n**Empty chair:**\n\n$$\\frac{600\\times0.90^2}{39.5}=12.3\\ \\text{kg}$$\n\n<mark>Astronaut: 61 kg</mark>",
+    "scheme": [
+     {
+      "step": "Both masses from T",
+      "marks": 1
+     },
+     {
+      "step": "Difference 61 kg",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "The astronaut pulls the chair out twice as far. What does the clock show for one swing? Give the reason.",
+    "model_answer": "<mark>Again 2.2 s</mark>: the period of an SHM does not depend on the amplitude.",
+    "scheme": [
+     {
+      "step": "2.2 s, no amplitude in T",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 6 for (B), 2 for (C) · 8 minutes*\n\n**(A)** Station and astronaut fall together, so nothing <u>presses</u> on a scale. The period of the chair depends on <mark>mass and spring constant only, not on g</mark>.\n\n**(B)** $$m=\\frac{kT^2}{4\\pi^2}$$\n\n**With the astronaut:**\n\n$$\\frac{600\\times2.2^2}{39.5}=73.6\\ \\text{kg}$$\n\n**Empty chair:**\n\n$$\\frac{600\\times0.90^2}{39.5}=12.3\\ \\text{kg}$$\n\n<mark>Astronaut: 61 kg</mark>\n\n**(C)** <mark>Again 2.2 s</mark>: the period of an SHM does not depend on the amplitude.\n\n:::tip Your answer must contain\n- T does not contain g\n- the empty chair taken off\n- the same period in (C)\n:::\n\n**Marks are lost for:** 73.6 kg as the final answer: that includes the chair."
+ },
+ {
+  "id": "phy11-13-q29",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "The clock in summer",
+  "stem": "An old clock has a pendulum with a thin brass rod (α = 1.9 × 10⁻⁵ K⁻¹). It ticks at each end of the swing, once a second, and is right in winter. In summer the room is 20 K warmer. Treat it as a simple pendulum; g = 9.8 m s⁻².",
+  "hint": "T ∝ √L: half the percentage.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "How long is the pendulum in winter?",
+    "model_answer": "The period is <u>2 s</u> (two ticks).\n\n$$L=\\frac{gT^2}{4\\pi^2}=\\frac{9.8\\times4}{39.5}$$\n\n<mark>0.99 m</mark>",
+    "scheme": [
+     {
+      "step": "T = 2 s, L = 0.99 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Does the clock gain or lose in summer, and by how many seconds a day?",
+    "model_answer": "**Length:**\n\n$$\\frac{\\Delta L}L=1.9\\times10^{-5}\\times20=3.8\\times10^{-4}$$\n\n**Period:** T ∝ √L, so half of that:\n\n$$\\frac{\\Delta T}T=1.9\\times10^{-4}$$\n\n**In a day** (86 400 s):\n\n$$1.9\\times10^{-4}\\times86400=16\\ \\text{s}$$\n\n<mark>Slower swings: it loses 16 s a day.</mark>",
+    "scheme": [
+     {
+      "step": "ΔT/T = ½ΔL/L = 1.9 × 10⁻⁴",
+      "marks": 1
+     },
+     {
+      "step": "Loses 16 s a day",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "The bob sits on a small screw. Which way must it be moved to put the clock right?",
+    "model_answer": "<mark>Up</mark>: this makes the pendulum shorter again and the swings quicker.",
+    "scheme": [
+     {
+      "step": "Up, shorter",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines for (A), 7 for (B), 1 for (C) · 8 minutes*\n\n**(A)** The period is <u>2 s</u> (two ticks).\n\n$$L=\\frac{gT^2}{4\\pi^2}=\\frac{9.8\\times4}{39.5}$$\n\n<mark>0.99 m</mark>\n\n**(B)** **Length:**\n\n$$\\frac{\\Delta L}L=1.9\\times10^{-5}\\times20=3.8\\times10^{-4}$$\n\n**Period:** T ∝ √L, so half of that:\n\n$$\\frac{\\Delta T}T=1.9\\times10^{-4}$$\n\n**In a day** (86 400 s):\n\n$$1.9\\times10^{-4}\\times86400=16\\ \\text{s}$$\n\n<mark>Slower swings: it loses 16 s a day.</mark>\n\n**(C)** <mark>Up</mark>: this makes the pendulum shorter again and the swings quicker.\n\n:::tip Your answer must contain\n- two ticks = one period\n- the factor ½\n- “loses”, with a reason\n:::\n\n**Marks are lost for:** T = 1 s in (A), which gives a pendulum of 25 cm."
+ },
+ {
+  "id": "phy11-13-q30",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Simple pendulum",
+  "stem": "(a) Show that a simple pendulum makes SHM when its swings are small, and derive its period. Draw the forces on the bob. (b) What is the length of a pendulum with a period of 2.0 s? (g = 9.8 m s⁻²)",
+  "hint": "Torque about the support, then sin θ ≈ θ.",
+  "scheme": [
+   {
+    "step": "Sketch: tension, mg, its two parts",
+    "marks": 1
+   },
+   {
+    "step": "τ = −mgL sin θ and τ = Iα, I = mL²",
+    "marks": 1
+   },
+   {
+    "step": "Small angle: α = −(g/L)θ, so SHM",
+    "marks": 1
+   },
+   {
+    "step": "T = 2π√(L/g)",
+    "marks": 1
+   },
+   {
+    "step": "L = 0.99 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 220\" role=\"img\" aria-label=\"Forces on a pendulum bob: tension along the string, weight split into mg cos theta along the string and mg sin theta towards home\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M90,18L150,18\" stroke-width=\"2\"/><path d=\"M93,18L98,12\" stroke-width=\"0.9\"/><path d=\"M101,18L106,12\" stroke-width=\"0.9\"/><path d=\"M109,18L114,12\" stroke-width=\"0.9\"/><path d=\"M117,18L122,12\" stroke-width=\"0.9\"/><path d=\"M125,18L130,12\" stroke-width=\"0.9\"/><path d=\"M133,18L138,12\" stroke-width=\"0.9\"/><path d=\"M141,18L146,12\" stroke-width=\"0.9\"/><path d=\"M120,18L120,162\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M120,18L181,132.8\" stroke-width=\"1.6\"/><path d=\"M47.3,125.8L51.6,128.6L56.1,131.2L60.6,133.6L65.2,135.9L69.9,138L74.7,139.8L79.5,141.5L84.5,143L89.4,144.4L94.5,145.5L99.5,146.4L104.6,147.1L109.7,147.6L114.9,147.9L120,148L125.1,147.9L130.3,147.6L135.4,147.1L140.5,146.4L145.5,145.5L150.6,144.4L155.5,143L160.5,141.5L165.3,139.8L170.1,138L174.8,135.9L179.4,133.6L183.9,131.2L188.4,128.6L192.7,125.8\" stroke-width=\"0.9\" stroke-dasharray=\"2 4\"/><circle cx=\"181\" cy=\"132.8\" r=\"9\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/><circle cx=\"181\" cy=\"132.8\" r=\"9\" stroke-width=\"1.4\"/><path d=\"M120,52L120.6,52L121.1,52L121.7,52L122.2,51.9L122.8,51.9L123.3,51.8L123.9,51.8L124.4,51.7L125,51.6L125.5,51.5L126.1,51.5L126.6,51.4L127.1,51.2L127.7,51.1L128.2,51L128.8,50.9L129.3,50.7L129.8,50.5L130.4,50.4L130.9,50.2L131.4,50L131.9,49.8L132.4,49.6L133,49.4L133.5,49.2L134,49L134.5,48.8L135,48.5L135.5,48.3L136,48\" stroke-width=\"1.4\"/><text x=\"129\" y=\"68\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><path d=\"M181,132.8L181,183.8\" stroke-width=\"2.4\"/><path d=\"M181,190.8L177.5,183.8L184.5,183.8Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"200.8\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><path d=\"M181,132.8L160.8,94.8\" stroke-width=\"2.2\"/><path d=\"M157.6,88.6L163.9,93.2L157.8,96.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"167.6\" y=\"92.6\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text><path d=\"M181,132.8L163.2,142.3\" stroke-width=\"2.6\"/><path d=\"M157,145.6L161.5,139.2L164.8,145.4Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M181,132.8L201.8,171.8\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><path d=\"M205.1,178L198.7,173.5L204.9,170.2Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"151\" y=\"171.6\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg sin θ</text><text x=\"211.1\" y=\"181\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg cos θ</text><text x=\"148\" y=\"48\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">L</text>\n</svg>\n</figure>\n\n**(a) Forces:** tension T along the string and weight mg. The part <u>mg cos θ</u> lies along the string and has no torque. The part <u>mg sin θ</u> drives the bob back.\n\n**Torque** about the point of support:\n\n$$\\tau=-L\\,(mg\\sin\\theta)$$\n\n**Second law for rotation**, with I = mL²:\n\n$$mL^2\\alpha=-mgL\\sin\\theta$$\n\n$$\\alpha=-\\frac gL\\sin\\theta$$\n\n**Small angles** (θ in radians): sin θ ≈ θ\n\n$$\\alpha=-\\frac gL\\,\\theta$$\n\n<mark>The angular acceleration is proportional to the displacement and directed towards the mean position: SHM.</mark>\n\n**Compare** with a = −ω²x:\n\n$$\\omega^2=\\frac gL$$\n\n$$\\boxed{T=\\frac{2\\pi}\\omega=2\\pi\\sqrt{\\frac Lg}}$$\n\n**(b)**\n\n$$L=\\frac{gT^2}{4\\pi^2}=\\frac{9.8\\times4.0}{39.5}$$\n\n$$\\boxed{L=0.99\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- a figure with θ, L and both parts of mg\n- the minus sign\n- the words “small angle, in radians”\n- the comparison with a = −ω²x\n:::\n\n**Marks are lost for:** writing sin θ = θ without saying when it holds."
+ },
+ {
+  "id": "phy11-13-q31",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Energy in SHM",
+  "stem": "Derive expressions for the kinetic and the potential energy of a particle in SHM as functions of its displacement. Show that the total energy is constant, draw all three against x, and find where the kinetic and the potential energy are equal.",
+  "hint": "v² = ω²(A² − x²), k = mω².",
+  "scheme": [
+   {
+    "step": "K = ½mω²(A² − x²)",
+    "marks": 1
+   },
+   {
+    "step": "U = ½mω²x²",
+    "marks": 1
+   },
+   {
+    "step": "E = ½mω²A², constant",
+    "marks": 1
+   },
+   {
+    "step": "Graph",
+    "marks": 1
+   },
+   {
+    "step": "x = ±A/√2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**Kinetic energy.** In SHM v = −ωA sin(ωt + φ), so <u>v² = ω²(A² − x²)</u>:\n\n$$K=\\tfrac12mv^2=\\tfrac12m\\omega^2(A^2-x^2)$$\n\n**Potential energy** = work done against the force F = −kx from 0 to x (area of a triangle), with k = mω²:\n\n$$U=\\tfrac12kx^2=\\tfrac12m\\omega^2x^2$$\n\n**Sum:**\n\n$$E=K+U$$\n\n$$\\boxed{E=\\tfrac12m\\omega^2A^2=\\tfrac12kA^2}$$\n\n<mark>There is no x and no t in it: the total energy is constant.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 154\" role=\"img\" aria-label=\"Potential energy as a parabola, kinetic energy as the parabola upside down; their sum is a level line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,132L328,132\" stroke-width=\"1.3\"/><path d=\"M334,132L328,135L328,129Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M170,132L170,16\" stroke-width=\"1.3\"/><path d=\"M170,10L173,16L167,16Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"334\" y=\"147\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M40,32L300,32\" stroke-width=\"2\"/><path d=\"M40,32L44.3,38.6L48.7,44.9L53,51L57.3,56.9L61.7,62.6L66,68L70.3,73.2L74.7,78.2L79,83L83.3,87.6L87.7,91.9L92,96L96.3,99.9L100.7,103.6L105,107L109.3,110.2L113.7,113.2L118,116L122.3,118.6L126.7,120.9L131,123L135.3,124.9L139.7,126.6L144,128L148.3,129.2L152.7,130.2L157,131L161.3,131.6L165.7,131.9L170,132L174.3,131.9L178.7,131.6L183,131L187.3,130.2L191.7,129.2L196,128L200.3,126.6L204.7,124.9L209,123L213.3,120.9L217.7,118.6L222,116L226.3,113.2L230.7,110.2L235,107L239.3,103.6L243.7,99.9L248,96L252.3,91.9L256.7,87.6L261,83L265.3,78.2L269.7,73.2L274,68L278.3,62.6L282.7,56.9L287,51L291.3,44.9L295.7,38.6L300,32L300,132L40,132Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.28\" stroke=\"none\"/><path d=\"M40,32L43.2,36.9L46.5,41.8L49.8,46.4L53,51L56.2,55.4L59.5,59.8L62.8,63.9L66,68L69.2,71.9L72.5,75.8L75.8,79.4L79,83L82.2,86.4L85.5,89.8L88.8,92.9L92,96L95.2,98.9L98.5,101.8L101.8,104.4L105,107L108.2,109.4L111.5,111.8L114.8,113.9L118,116L121.2,117.9L124.5,119.8L127.8,121.4L131,123L134.2,124.4L137.5,125.8L140.8,126.9L144,128L147.2,128.9L150.5,129.8L153.8,130.4L157,131L160.2,131.4L163.5,131.8L166.8,131.9L170,132L173.2,131.9L176.5,131.8L179.8,131.4L183,131L186.2,130.4L189.5,129.8L192.8,128.9L196,128L199.2,126.9L202.5,125.8L205.8,124.4L209,123L212.2,121.4L215.5,119.8L218.8,117.9L222,116L225.2,113.9L228.5,111.8L231.8,109.4L235,107L238.2,104.4L241.5,101.8L244.8,98.9L248,96L251.2,92.9L254.5,89.8L257.8,86.4L261,83L264.2,79.4L267.5,75.8L270.8,71.9L274,68L277.2,63.9L280.5,59.7L283.8,55.4L287,51L290.2,46.4L293.5,41.8L296.8,36.9L300,32\" stroke-width=\"2.6\"/><path d=\"M40,132L43.2,127.1L46.5,122.2L49.8,117.6L53,113L56.2,108.6L59.5,104.2L62.8,100.1L66,96L69.2,92.1L72.5,88.2L75.8,84.6L79,81L82.2,77.6L85.5,74.2L88.8,71.1L92,68L95.2,65.1L98.5,62.2L101.8,59.6L105,57L108.2,54.6L111.5,52.2L114.8,50.1L118,48L121.2,46.1L124.5,44.2L127.8,42.6L131,41L134.2,39.6L137.5,38.2L140.8,37.1L144,36L147.2,35.1L150.5,34.2L153.8,33.6L157,33L160.2,32.6L163.5,32.2L166.8,32.1L170,32L173.2,32.1L176.5,32.2L179.8,32.6L183,33L186.2,33.6L189.5,34.2L192.8,35.1L196,36L199.2,37.1L202.5,38.2L205.8,39.6L209,41L212.2,42.6L215.5,44.2L218.8,46.1L222,48L225.2,50.1L228.5,52.2L231.8,54.6L235,57L238.2,59.6L241.5,62.2L244.8,65.1L248,68L251.2,71.1L254.5,74.2L257.8,77.6L261,81L264.2,84.6L267.5,88.2L270.8,92.1L274,96L277.2,100.1L280.5,104.3L283.8,108.6L287,113L290.2,117.6L293.5,122.2L296.8,127.1L300,132\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><path d=\"M300,132L300,32\" stroke-width=\"1\"/><path d=\"M40,132L40,32\" stroke-width=\"1\"/><text x=\"300\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"40\" y=\"147\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">−A</text><text x=\"178\" y=\"26\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">E = ½kA²</text><text x=\"138.8\" y=\"66\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">K</text><text x=\"242.8\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">U</text><circle cx=\"261.9\" cy=\"82\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"78.1\" cy=\"82\" r=\"4\" fill=\"#E0B400\" stroke=\"none\"/>\n</svg>\n</figure>\n\n**Equal shares:** K = U\n\n$$A^2-x^2=x^2$$\n\n$$\\boxed{x=\\pm\\frac A{\\sqrt2}=\\pm0.71\\,A}$$\n\n:::tip Your answer must contain\n- k = mω²\n- a graph with −A, A and the level line E\n- both signs in the last line\n:::\n\n**Marks are lost for:** curves that do not cross at half the height."
+ },
+ {
+  "id": "phy11-13-q32",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Circle, velocity and acceleration",
+  "stem": "Show that the projection of a uniform circular motion on a diameter is simple harmonic. Obtain the velocity and the acceleration of the projection and draw x, v and a against t for one period (φ = 0).",
+  "hint": "Project the radius, the tangent, the central acceleration.",
+  "scheme": [
+   {
+    "step": "Figure, x = A cos (ωt + φ)",
+    "marks": 1
+   },
+   {
+    "step": "v = −ωA sin (ωt + φ)",
+    "marks": 1
+   },
+   {
+    "step": "a = −ω²x",
+    "marks": 1
+   },
+   {
+    "step": "Three graphs, one below the other",
+    "marks": 2
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 202\" role=\"img\" aria-label=\"A peg P on a turning wheel and its shadow P dash on a line below: x is A cos omega t\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<circle cx=\"92\" cy=\"82\" r=\"56\" stroke-width=\"1.6\"/><path d=\"M18,82L170,82\" stroke-width=\"1\"/><path d=\"M92,82L128,39.1\" stroke-width=\"1.6\"/><circle cx=\"128\" cy=\"39.1\" r=\"6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"128\" cy=\"39.1\" r=\"6\" stroke-width=\"1.4\"/><text x=\"137\" y=\"35.1\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M110,82L110,81.5L110,81L109.9,80.4L109.9,79.9L109.8,79.4L109.7,78.9L109.6,78.4L109.5,77.8L109.4,77.3L109.2,76.8L109.1,76.3L108.9,75.8L108.7,75.4L108.5,74.9L108.3,74.4L108.1,73.9L107.8,73.5L107.6,73L107.3,72.6L107,72.1L106.7,71.7L106.4,71.3L106.1,70.8L105.8,70.4L105.4,70L105.1,69.6L104.7,69.3L104.4,68.9L104,68.6L103.6,68.2\" stroke-width=\"1.4\"/><text x=\"114\" y=\"75\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">ωt</text><path d=\"M128,46.1L128,170\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M26,176L160,176\" stroke-width=\"2\"/><path d=\"M92,170L92,182\" stroke-width=\"1.4\"/><path d=\"M92,166L121,166\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><path d=\"M128,166L121,169.5L121,162.5Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"128\" cy=\"176\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"110\" y=\"161\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"136\" y=\"190\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P′</text><text x=\"92\" y=\"196\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">home</text><path d=\"M80.5,17L79,17.3L77.5,17.6L76,18L74.5,18.3L73.1,18.8L71.6,19.2L70.1,19.7L68.7,20.2L67.3,20.8L65.9,21.4L64.5,22L63.1,22.7L61.7,23.4L60.3,24.1L59,24.8L57.7,25.6L56.4,26.4L55.1,27.3L53.8,28.2L52.6,29.1L51.4,30L50.2,31L49,31.9L47.8,33L46.7,34L45.6,35.1L44.5,36.2L43.5,37.3L42.4,38.4L41.4,39.6\" stroke-width=\"1.4\"/><path d=\"M43,37.8L41,40.4\" stroke-width=\"1.4\"/><path d=\"M37.3,45.1L38.6,38.5L43.3,42.2Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"196\" y=\"44\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P goes round</text><text x=\"196\" y=\"60\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">at a steady ω.</text><text x=\"196\" y=\"92\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Its shadow P′</text><text x=\"196\" y=\"108\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">goes to and fro:</text><text x=\"196\" y=\"132\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x = A cos ωt</text>\n</svg>\n</figure>\n\n**Displacement.** P moves on a circle of radius A with constant ω. After the time t its radius makes the angle ωt + φ with the x-axis. The foot of the perpendicular from P has\n\n$$\\boxed{x=A\\cos(\\omega t+\\phi)}$$\n\nThis is <u>SHM</u> of amplitude A.\n\n**Velocity.** P has the speed ωA along the tangent. Its part along x:\n\n$$\\boxed{v=-\\omega A\\sin(\\omega t+\\phi)}$$\n\n**Acceleration.** P has ω²A towards the centre. Its part along x:\n\n$$a=-\\omega^2A\\cos(\\omega t+\\phi)$$\n\n$$\\boxed{a=-\\omega^2x}$$\n\n<mark>Proportional to the displacement and directed towards the mean position.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 222\" role=\"img\" aria-label=\"x, v and a against time one below the other: v is a quarter ahead of x, a is upside down to x\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M40,68L40,13\" stroke-width=\"1.2\"/><path d=\"M40,8L42.5,13L37.5,13Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,40L329,40\" stroke-width=\"1.2\"/><path d=\"M334,40L329,42.5L329,37.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,16L42.4,16.1L44.7,16.6L47.1,17.2L49.4,18.2L51.8,19.4L54.1,20.8L56.5,22.5L58.9,24.3L61.2,26.4L63.6,28.5L65.9,30.9L68.3,33.3L70.6,35.8L73,38.4L75.4,40.9L77.7,43.5L80.1,46L82.4,48.5L84.8,50.8L87.2,53.1L89.5,55.2L91.9,57.1L94.2,58.8L96.6,60.3L98.9,61.5L101.3,62.5L103.7,63.3L106,63.8L108.4,64L110.7,63.9L113.1,63.6L115.4,63L117.8,62.1L120.2,61L122.5,59.6L124.9,58L127.2,56.2L129.6,54.2L131.9,52.1L134.3,49.8L136.7,47.4L139,44.9L141.4,42.3L143.7,39.7L146.1,37.2L148.4,34.6L150.8,32.2L153.2,29.8L155.5,27.5L157.9,25.4L160.2,23.4L162.6,21.7L164.9,20.1L167.3,18.8L169.7,17.7L172,16.9L174.4,16.3L176.7,16L179.1,16L181.4,16.3L183.8,16.8L186.2,17.6L188.5,18.7L190.9,20L193.2,21.5L195.6,23.3L198,25.2L200.3,27.4L202.7,29.6L205,32L207.4,34.5L209.7,37L212.1,39.6L214.5,42.1L216.8,44.7L219.2,47.2L221.5,49.6L223.9,51.9L226.2,54.1L228.6,56.1L231,57.9L233.3,59.5L235.7,60.9L238,62L240.4,62.9L242.7,63.6L245.1,63.9L247.5,64L249.8,63.8L252.2,63.3L254.5,62.6L256.9,61.6L259.2,60.4L261.6,58.9L264,57.2L266.3,55.3L268.7,53.2L271,51L273.4,48.7L275.8,46.2L278.1,43.7L280.5,41.1L282.8,38.6L285.2,36L287.5,33.5L289.9,31L292.3,28.7L294.6,26.5L297,24.5L299.3,22.6L301.7,20.9L304,19.5L306.4,18.3L308.8,17.3L311.1,16.6L313.5,16.2L315.8,16L318.2,16.1L320.5,16.5L322.9,17.2\" stroke-width=\"2.5\" stroke=\"#E0B400\"/><text x=\"48\" y=\"16\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"16\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M37,16L43,16\" stroke-width=\"1.4\"/><text x=\"35\" y=\"19\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">A</text><path d=\"M40,136L40,81\" stroke-width=\"1.2\"/><path d=\"M40,76L42.5,81L37.5,81Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,108L329,108\" stroke-width=\"1.2\"/><path d=\"M334,108L329,110.5L329,105.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,108L42.4,110.6L44.7,113.1L47.1,115.6L49.4,118L51.8,120.3L54.1,122.4L56.5,124.4L58.9,126.2L61.2,127.7L63.6,129.1L65.9,130.2L68.3,131L70.6,131.6L73,131.9L75.4,132L77.7,131.7L80.1,131.2L82.4,130.5L84.8,129.4L87.2,128.1L89.5,126.6L91.9,124.9L94.2,123L96.6,120.9L98.9,118.6L101.3,116.2L103.7,113.8L106,111.3L108.4,108.7L110.7,106.1L113.1,103.6L115.4,101.1L117.8,98.6L120.2,96.3L122.5,94.1L124.9,92.1L127.2,90.3L129.6,88.7L131.9,87.2L134.3,86.1L136.7,85.2L139,84.5L141.4,84.1L143.7,84L146.1,84.2L148.4,84.6L150.8,85.3L153.2,86.3L155.5,87.5L157.9,89L160.2,90.6L162.6,92.5L164.9,94.6L167.3,96.8L169.7,99.1L172,101.5L174.4,104.1L176.7,106.6L179.1,109.2L181.4,111.8L183.8,114.3L186.2,116.7L188.5,119.1L190.9,121.3L193.2,123.3L195.6,125.2L198,126.9L200.3,128.4L202.7,129.6L205,130.6L207.4,131.4L209.7,131.8L212.1,132L214.5,131.9L216.8,131.5L219.2,130.9L221.5,130L223.9,128.8L226.2,127.5L228.6,125.8L231,124L233.3,122L235.7,119.8L238,117.5L240.4,115.1L242.7,112.6L245.1,110.1L247.5,107.5L249.8,104.9L252.2,102.4L254.5,99.9L256.9,97.6L259.2,95.3L261.6,93.2L264,91.3L266.3,89.5L268.7,88L271,86.7L273.4,85.6L275.8,84.8L278.1,84.3L280.5,84L282.8,84L285.2,84.3L287.5,84.9L289.9,85.7L292.3,86.8L294.6,88.2L297,89.7L299.3,91.5L301.7,93.4L304,95.6L306.4,97.8L308.8,100.2L311.1,102.7L313.5,105.2L315.8,107.8L318.2,110.4L320.5,112.9L322.9,115.4\" stroke-width=\"2.5\"/><text x=\"48\" y=\"84\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"16\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M37,84L43,84\" stroke-width=\"1.4\"/><text x=\"35\" y=\"87\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ωA</text><path d=\"M40,204L40,149\" stroke-width=\"1.2\"/><path d=\"M40,144L42.5,149L37.5,149Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,176L329,176\" stroke-width=\"1.2\"/><path d=\"M334,176L329,178.5L329,173.5Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M40,200L42.4,199.9L44.7,199.4L47.1,198.8L49.4,197.8L51.8,196.6L54.1,195.2L56.5,193.5L58.9,191.7L61.2,189.6L63.6,187.5L65.9,185.1L68.3,182.7L70.6,180.2L73,177.6L75.4,175.1L77.7,172.5L80.1,170L82.4,167.5L84.8,165.2L87.2,162.9L89.5,160.8L91.9,158.9L94.2,157.2L96.6,155.7L98.9,154.5L101.3,153.5L103.7,152.7L106,152.2L108.4,152L110.7,152.1L113.1,152.4L115.4,153L117.8,153.9L120.2,155L122.5,156.4L124.9,158L127.2,159.8L129.6,161.8L131.9,163.9L134.3,166.2L136.7,168.6L139,171.1L141.4,173.7L143.7,176.3L146.1,178.8L148.4,181.4L150.8,183.8L153.2,186.2L155.5,188.5L157.9,190.6L160.2,192.6L162.6,194.3L164.9,195.9L167.3,197.2L169.7,198.3L172,199.1L174.4,199.7L176.7,200L179.1,200L181.4,199.7L183.8,199.2L186.2,198.4L188.5,197.3L190.9,196L193.2,194.5L195.6,192.7L198,190.8L200.3,188.6L202.7,186.4L205,184L207.4,181.5L209.7,179L212.1,176.4L214.5,173.9L216.8,171.3L219.2,168.8L221.5,166.4L223.9,164.1L226.2,161.9L228.6,159.9L231,158.1L233.3,156.5L235.7,155.1L238,154L240.4,153.1L242.7,152.4L245.1,152.1L247.5,152L249.8,152.2L252.2,152.7L254.5,153.4L256.9,154.4L259.2,155.6L261.6,157.1L264,158.8L266.3,160.7L268.7,162.8L271,165L273.4,167.3L275.8,169.8L278.1,172.3L280.5,174.9L282.8,177.4L285.2,180L287.5,182.5L289.9,185L292.3,187.3L294.6,189.5L297,191.5L299.3,193.4L301.7,195.1L304,196.5L306.4,197.7L308.8,198.7L311.1,199.4L313.5,199.8L315.8,200L318.2,199.9L320.5,199.5L322.9,198.8\" stroke-width=\"2.5\"/><text x=\"48\" y=\"152\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"16\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">a</text><path d=\"M37,152L43,152\" stroke-width=\"1.4\"/><text x=\"35\" y=\"155\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ω²A</text><path d=\"M74.5,14L74.5,206\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><path d=\"M109,14L109,206\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><path d=\"M143.5,14L143.5,206\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><path d=\"M178,14L178,206\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"74.5\" y=\"218\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">T/4</text><text x=\"109\" y=\"218\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">T/2</text><text x=\"143.5\" y=\"218\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3T/4</text><text x=\"178\" y=\"218\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">T</text>\n</svg>\n</figure>\n\nv is a quarter of a period ahead of x; a is opposite to x.\n\n:::tip Your answer must contain\n- the circle with P, its foot and the angle\n- both minus signs\n- graphs with T/4, T/2, 3T/4, T and the values A, ωA, ω²A\n:::\n\n**Marks are lost for:** graphs drawn beside each other without a common time axis."
+ },
+ {
+  "id": "phy11-13-q33",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Floating cylinder",
+  "stem": "A cylinder of height h and density ρ floats upright in a liquid of density ρ<sub>l</sub>. It is pressed down a little and released. (a) Show that it makes SHM with T = 2π√(hρ/ρ<sub>l</sub>g). (b) Find T for a cork with h = 20 cm and ρ/ρ<sub>l</sub> = 0.25 (g = 9.8 m s⁻²). (c) How does T change if the liquid is replaced by a denser one? Neglect friction.",
+  "hint": "Extra upthrust = weight of the extra liquid pushed away.",
+  "scheme": [
+   {
+    "step": "Equilibrium: ρ<sub>l</sub>Sd = ρSh, sketch",
+    "marks": 1
+   },
+   {
+    "step": "Extra force F = −ρ<sub>l</sub>Sgx, SHM",
+    "marks": 1
+   },
+   {
+    "step": "ω² = ρ<sub>l</sub>g/(ρh), T",
+    "marks": 1
+   },
+   {
+    "step": "0.45 s",
+    "marks": 1
+   },
+   {
+    "step": "Shorter, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: sketch and 14 lines · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 172\" role=\"img\" aria-label=\"A floating block at rest and pressed down by x: the extra upthrust drives it back\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M26,60L146,60L146,148L26,148Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M26,60L146,60\" stroke-width=\"1.4\"/><path d=\"M26,40L26,148L146,148L146,40\" stroke-width=\"1.8\"/><rect x=\"68\" y=\"24\" width=\"36\" height=\"72\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/><rect x=\"68\" y=\"24\" width=\"36\" height=\"72\" rx=\"0\" stroke-width=\"1.8\"/><path d=\"M176,60L296,60L296,148L176,148Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M176,60L296,60\" stroke-width=\"1.4\"/><path d=\"M176,40L176,148L296,148L296,40\" stroke-width=\"1.8\"/><rect x=\"218\" y=\"44\" width=\"36\" height=\"72\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/><rect x=\"218\" y=\"44\" width=\"36\" height=\"72\" rx=\"0\" stroke-width=\"1.8\"/><path d=\"M62,60L62,91\" stroke-width=\"1.4\"/><path d=\"M62,96L59.5,91L64.5,91Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M62,96L62,65\" stroke-width=\"1.4\"/><path d=\"M62,60L64.5,65L59.5,65Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"56\" y=\"82\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">d</text><path d=\"M200,96L218,96\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M208,96L208,109\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><path d=\"M208,116L204.5,109L211.5,109Z\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"200\" y=\"111\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M236,142L236,126\" stroke-width=\"2.6\"/><path d=\"M236,119L239.5,126L232.5,126Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"244\" y=\"140\" font-size=\"10.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">upthrust</text><text x=\"86\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">at rest</text><text x=\"236\" y=\"166\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">pressed down by x</text>\n</svg>\n</figure>\n\n**(a) At rest,** base area S, depth d under the surface: weight = upthrust\n\n$$\\rho Sh\\,g=\\rho_l Sd\\,g$$\n\n$$d=\\frac{\\rho h}{\\rho_l}$$\n\n**Pressed down by x more,** the weight is the same, but the upthrust grows by the weight of the extra liquid Sx:\n\n$$F=-\\rho_l\\,S\\,g\\,x$$\n\n<mark>Proportional to x and directed towards the position of rest: SHM</mark> with k = ρ<sub>l</sub>Sg.\n\n**Mass** of the cylinder: m = ρSh\n\n$$\\omega^2=\\frac km=\\frac{\\rho_l\\,g}{\\rho\\,h}$$\n\n$$\\boxed{T=2\\pi\\sqrt{\\frac{h\\rho}{\\rho_l\\,g}}}$$\n\n**(b)** hρ/ρ<sub>l</sub> = 0.20 × 0.25 = 0.050 m\n\n$$T=2\\pi\\sqrt{\\frac{0.050}{9.8}}$$\n\n$$\\boxed{T=0.45\\ \\text{s}}$$\n\n**(c)** <u>Shorter.</u> In a denser liquid the same x gives a larger extra upthrust, while the mass of the cylinder stays the same.\n\n:::tip Your answer must contain\n- the equation at rest\n- only the **extra** upthrust as restoring force\n- the mass of the cylinder, not of the liquid\n:::\n\n**Marks are lost for:** using the whole upthrust as the restoring force."
+ }
+]
