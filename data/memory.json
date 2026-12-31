@@ -3871,6 +3871,64 @@
    "prompt": "How is a galvanometer converted into an ammeter and into a voltmeter?"
   }
  ],
+ "physics/ch-05": [
+  {
+   "id": "help-hold",
+   "title": "The sign of work",
+   "trick": "**H**elps → plus, **H**inders → minus, **H**its sideways → zero",
+   "meaning": [
+    "Compare the force with the direction of motion: with it, against it, across it."
+   ],
+   "prompt": "A force makes 120° with the displacement. Is its work positive or negative?"
+  },
+  {
+   "id": "five-three-one",
+   "title": "Speeds in a vertical circle",
+   "trick": "**Five, three, one**, and the circle is done",
+   "meaning": [
+    "v² = 5gL at the bottom, 3gL at the side, 1gL at the top."
+   ],
+   "prompt": "Least v² at the bottom, side and top of a vertical circle?"
+  },
+  {
+   "id": "must-kind",
+   "title": "What is kept in a collision?",
+   "trick": "**M**omentum **m**ust, **k**inetic only if **k**ind",
+   "meaning": [
+    "Momentum is kept in every collision; kinetic energy only in the kind (elastic) ones."
+   ],
+   "prompt": "Which quantity is conserved in every collision, and which only in an elastic one?"
+  },
+  {
+   "id": "dur-paas-fida",
+   "title": "How dia, para and ferro behave in a field",
+   "trick": "**\"Dia dur bhaage, Para paas aaye, Ferro fida ho jaaye\"**",
+   "meaning": [
+    "**Dia**: runs away (repelled, $\\chi<0$).",
+    "**Para**: comes a little closer (weakly attracted, small $\\chi>0$).",
+    "**Ferro**: falls for it completely (strongly attracted, $\\chi\\gg1$)."
+   ],
+   "prompt": "How do dia-, para- and ferromagnetic materials behave in a non-uniform magnetic field?"
+  },
+  {
+   "id": "ferro-examples",
+   "title": "The four ferromagnets",
+   "trick": "**\"Fe-Co-Ni ki Gaadi\"** → Fe, Co, Ni, Gd",
+   "meaning": [
+    "Iron, cobalt, nickel and gadolinium are ferromagnetic."
+   ],
+   "prompt": "Name four ferromagnetic elements."
+  },
+  {
+   "id": "dur-paas-fida-card",
+   "title": "Dia, para, ferro in one line",
+   "trick": "Dia, para, ferro in one line",
+   "meaning": [
+    "\"Dia dur bhaage, Para paas aaye, Ferro fida ho jaaye\": repelled, weakly attracted, strongly attracted."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -5959,37 +6017,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-05": [
-  {
-   "id": "dur-paas-fida",
-   "title": "How dia, para and ferro behave in a field",
-   "trick": "**\"Dia dur bhaage, Para paas aaye, Ferro fida ho jaaye\"**",
-   "meaning": [
-    "**Dia**: runs away (repelled, $\\chi<0$).",
-    "**Para**: comes a little closer (weakly attracted, small $\\chi>0$).",
-    "**Ferro**: falls for it completely (strongly attracted, $\\chi\\gg1$)."
-   ],
-   "prompt": "How do dia-, para- and ferromagnetic materials behave in a non-uniform magnetic field?"
-  },
-  {
-   "id": "ferro-examples",
-   "title": "The four ferromagnets",
-   "trick": "**\"Fe-Co-Ni ki Gaadi\"** → Fe, Co, Ni, Gd",
-   "meaning": [
-    "Iron, cobalt, nickel and gadolinium are ferromagnetic."
-   ],
-   "prompt": "Name four ferromagnetic elements."
-  },
-  {
-   "id": "dur-paas-fida-card",
-   "title": "Dia, para, ferro in one line",
-   "trick": "Dia, para, ferro in one line",
-   "meaning": [
-    "\"Dia dur bhaage, Para paas aaye, Ferro fida ho jaaye\": repelled, weakly attracted, strongly attracted."
-   ],
-   "card": true
   }
  ],
  "physics/ch-06": [

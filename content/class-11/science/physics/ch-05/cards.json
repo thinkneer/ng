@@ -1,0 +1,173 @@
+[
+ {
+  "id": "zero",
+  "kind": "figure",
+  "title": "When is the work zero?",
+  "svg": "ref: notes#zero",
+  "back": "Nothing moves, no force along the way, or force at a right angle.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "sign",
+  "kind": "figure",
+  "title": "Plus, zero, minus",
+  "svg": "ref: notes#sign",
+  "back": "W = Fd cos θ. With the motion plus, across it zero, against it minus.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "brake",
+  "kind": "figure",
+  "title": "Twice the speed?",
+  "svg": "ref: notes#brake",
+  "back": "K = ½mv², so four times the braking distance. The mass drops out.",
+  "stars": 3,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "account",
+  "kind": "figure",
+  "title": "An energy account",
+  "svg": "ref: notes#account",
+  "back": "Works of all forces add up to the change of K: 100 − 36 = 64 J.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "pk",
+  "kind": "figure",
+  "title": "Same momentum, same energy?",
+  "svg": "ref: notes#pk",
+  "back": "No. K = p²/2m: the lighter body has more kinetic energy.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "theorem",
+  "kind": "formula",
+  "title": "Work–energy theorem",
+  "tex": "\\begin{gathered}K_f-K_i=W_{\\text{net}}\\\\ W=\\int F\\,dx\\end{gathered}",
+  "legend": [
+   "K = ½mv²"
+  ],
+  "back": "Change of kinetic energy = work of all forces together. Work = area under F against x.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "paths",
+  "kind": "figure",
+  "title": "Which way costs least?",
+  "svg": "ref: notes#paths",
+  "back": "None. Gravity does −mgh on every path: it is conservative.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cliff",
+  "kind": "figure",
+  "title": "A ball falls",
+  "svg": "ref: notes#cliff",
+  "back": "V turns into K. The sum mgH stays the same at every height.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "circle",
+  "kind": "figure",
+  "title": "Just round a vertical circle",
+  "svg": "ref: notes#circle",
+  "back": "v² = 5gL at A, 3gL at B, gL at C. Tension 6mg, 3mg, 0.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "spring-energy",
+  "kind": "figure",
+  "title": "K, V and E on a spring",
+  "svg": "ref: notes#springE",
+  "back": "Ends: all V. Middle: all K. E = ½kxₘ² everywhere.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "valley",
+  "kind": "figure",
+  "title": "Where can the body go?",
+  "svg": "ref: notes#valley",
+  "back": "Only where V ≤ E. It turns back where the lines meet (K = 0).",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "stairs",
+  "kind": "figure",
+  "title": "Same work, other power",
+  "svg": "ref: notes#stairs",
+  "back": "P = W ÷ t = F·v. 1 hp = 746 W.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "stick",
+  "kind": "figure",
+  "title": "They stick together",
+  "svg": "ref: notes#stick",
+  "back": "p is kept: 12 = 3 × 4. K falls from 36 to 24 J.",
+  "stars": 3,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "three",
+  "kind": "figure",
+  "title": "Three elastic cases",
+  "svg": "ref: notes#three",
+  "back": "Equal: swap. Light on heavy: back. Heavy on light: the light one gets 2u.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "elastic",
+  "kind": "formula",
+  "title": "Elastic head-on hit",
+  "tex": "\\begin{gathered}v_1=\\frac{m_1-m_2}{m_1+m_2}\\,u\\\\ v_2=\\frac{2m_1}{m_1+m_2}\\,u\\end{gathered}",
+  "legend": [
+   "u = speed of m₁ before"
+  ],
+  "back": "m₂ at rest at first. Speed of parting = speed of meeting: v₂ − v₁ = u.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ }
+]

@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-05 Work, Energy and Power:** *who gave energy, who took it, and where is it now?* turns the chapter into an account book. Say "by whom, on whom" before the sign of work; the sign then means giver or taker.
+- One picture type, two bars of the same total height (V and K), serves falling, springs and slides; equal totals need no words.
+- In a wide drawing a pin can land on a letter only on the phone: look at the 390 px read page, not only the contact sheet.
+- Full-page screenshots show blank prose unless `content-visibility` is switched off in the test page first.
+- Teach the area under the graph before the integral sign, and the dot product first of all, as a shadow picture.
 - **31 Dec 2026, Class 11 Physics ch-04 Laws of Motion:** *who pushes on it, and what is left over?* carries all of mechanics. One colour (gold) for the net force only: lifts, slopes and bends then read as the same drawing.
 - Name every force "by whom" on the first drawings; the third-law mix-up (N and mg as a pair) then disappears by itself. Centripetal force is a job some real force does: a fill table "who does the job?" says it best.
 - Box titles are shown in capitals, so μN, mg and ma turn into MN, MG and MA: use words in titles.
