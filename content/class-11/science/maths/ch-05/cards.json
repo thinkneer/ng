@@ -1,0 +1,156 @@
+[
+ {
+  "id": "border-side-end",
+  "kind": "figure",
+  "title": "What does ring or dot tell you?",
+  "svg": "ref: notes#anatomy",
+  "back": "Ring: the border 3 is out (<, >). Dot: it is in (≤, ≥).",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "mirror-card",
+  "kind": "figure",
+  "title": "What does times −1 do to 2 < 5?",
+  "svg": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Times minus 1 mirrors 2 and 5 to minus 2 and minus 5 and turns their order round\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,120L320,120\" stroke-opacity=\"0.55\"/><path d=\"M34,116L34,124\" stroke-opacity=\"0.45\"/><path d=\"M56.7,116L56.7,124\" stroke-opacity=\"0.45\"/><path d=\"M79.3,116L79.3,124\" stroke-opacity=\"0.45\"/><path d=\"M102,116L102,124\" stroke-opacity=\"0.45\"/><path d=\"M124.7,116L124.7,124\" stroke-opacity=\"0.45\"/><path d=\"M147.3,116L147.3,124\" stroke-opacity=\"0.45\"/><path d=\"M170,116L170,124\" stroke-opacity=\"0.45\"/><path d=\"M192.7,116L192.7,124\" stroke-opacity=\"0.45\"/><path d=\"M215.3,116L215.3,124\" stroke-opacity=\"0.45\"/><path d=\"M238,116L238,124\" stroke-opacity=\"0.45\"/><path d=\"M260.7,116L260.7,124\" stroke-opacity=\"0.45\"/><path d=\"M283.3,116L283.3,124\" stroke-opacity=\"0.45\"/><path d=\"M306,116L306,124\" stroke-opacity=\"0.45\"/><text x=\"56.7\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−5</text><text x=\"124.7\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"215.3\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"283.3\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><circle cx=\"215.3\" cy=\"120\" r=\"5.5\" fill=\"currentColor\"/><circle cx=\"283.3\" cy=\"120\" r=\"5.5\" fill=\"currentColor\"/><text x=\"215.3\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">a</text><text x=\"283.3\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">b</text><text x=\"249.3\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&lt;</text><path d=\"M170,30L170,112\" class=\"u\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M215.3,112C215.3,62 124.7,62 124.7,112\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M120.2,106L124.7,112L129.2,106\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M283.3,112C283.3,8 56.7,8 56.7,112\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><path d=\"M52.2,106L56.7,112L61.2,106\" stroke=\"#E0B400\" stroke-width=\"2.5\"/><text x=\"176\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">mirror at 0</text><circle cx=\"124.7\" cy=\"120\" r=\"6.5\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"56.7\" cy=\"120\" r=\"6.5\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"56.7\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">−b</text><text x=\"124.7\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">−a</text><text x=\"90.7\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&lt;</text></svg>",
+  "back": "It mirrors the line at 0: −5 < −2. So a negative factor turns the sign.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "slide-card",
+  "kind": "figure",
+  "title": "Does adding c change the sign?",
+  "svg": "ref: notes#slide",
+  "back": "No. Both points slide by the same step and keep their order.",
+  "stars": 2,
+  "tags": [
+   "rule"
+  ]
+ },
+ {
+  "id": "stretch-card",
+  "kind": "figure",
+  "title": "Does times 2 change the sign?",
+  "svg": "ref: notes#stretch",
+  "back": "No. A positive factor stretches the line. Nobody overtakes.",
+  "stars": 2,
+  "tags": [
+   "rule"
+  ]
+ },
+ {
+  "id": "three-kinds",
+  "kind": "figure",
+  "title": "x < 3.5: which numbers?",
+  "svg": "ref: notes#three-lines",
+  "back": "Natural: 1, 2, 3. Integers: …, 2, 3. Real: (−∞, 3.5).",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "line-level",
+  "kind": "figure",
+  "title": "Why is the answer on the right for −2x + 1 < 5?",
+  "svg": "ref: notes#graph",
+  "back": "The line falls, so it is below the level 5 to the right of −2.",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "test-card",
+  "kind": "figure",
+  "title": "How do you test a solution?",
+  "svg": "ref: notes#test",
+  "back": "Border: both sides equal. One number inside: true. One outside: false.",
+  "stars": 3,
+  "tags": [
+   "method"
+  ]
+ },
+ {
+  "id": "double-card",
+  "kind": "figure",
+  "title": "How do you solve −3 < 2x − 1 ≤ 5?",
+  "svg": "ref: notes#double",
+  "back": "The same step in all three places: add 1, divide by 2. −1 < x ≤ 3.",
+  "stars": 3,
+  "tags": [
+   "method"
+  ]
+ },
+ {
+  "id": "overlap-card",
+  "kind": "figure",
+  "title": "x < 5 and x ≥ −1 together?",
+  "svg": "ref: notes#overlap",
+  "back": "The overlap of the two rays: −1 ≤ x < 5.",
+  "stars": 3,
+  "tags": [
+   "method"
+  ]
+ },
+ {
+  "id": "cases-card",
+  "kind": "figure",
+  "title": "Two rays: which three cases have no usual piece?",
+  "svg": "ref: notes#cases",
+  "back": "A gap: no solution. A touch: one point. Same way: the stricter ray.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "fridge-card",
+  "kind": "figure",
+  "title": "2 °C to 8 °C is what in °F?",
+  "svg": "ref: notes#fridge",
+  "back": "35.6 °F to 46.4 °F. Put 5/9 (F − 32) in the middle and free F.",
+  "stars": 2,
+  "tags": [
+   "word-problem"
+  ]
+ },
+ {
+  "id": "mix-card",
+  "kind": "figure",
+  "title": "How do you set up a mixture?",
+  "svg": "ref: notes#mix",
+  "back": "Pure part over total. One inequality for each border, then the overlap.",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "recip-card",
+  "kind": "figure",
+  "title": "Is 1/x < ½ the same as x > 2?",
+  "svg": "ref: notes#recip",
+  "back": "No. Every negative x works too. Never multiply by x if its sign is unknown.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "triangle-card",
+  "kind": "figure",
+  "title": "Sides 7 and 4: how long is the third?",
+  "svg": "ref: notes#triangle",
+  "back": "Longer than 3 and shorter than 11. At the ends the triangle is flat.",
+  "stars": 1,
+  "tags": [
+   "lengths"
+  ]
+ }
+]

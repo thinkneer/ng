@@ -1523,6 +1523,32 @@
    ]
   },
   {
+   "id": "linear-inequality",
+   "word": "linear inequality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "LIN-ee-er in-ee-KWOL-uh-tee",
+   "short": "an inequality with the letter only to the first power",
+   "senses": [
+    {
+     "meaning": "An inequality such as ax + b < c with a ≠ 0. Its solutions on the number line are everything on one side of a border.",
+     "example": "3x + 5 > 11 is a linear inequality; its solutions are all x > 2.",
+     "subject": "maths",
+     "classes": [
+      "11",
+      "12"
+     ]
+    }
+   ],
+   "origin": "Latin linea 'line' + in 'not' + aequalis 'equal'.",
+   "related": [
+    "inequality",
+    "linear-equation",
+    "solution-set"
+   ],
+   "tip": "The border comes from the equation ax + b = c; the sign decides the side."
+  },
+  {
    "id": "linear-mass-density",
    "word": "linear mass density",
    "kind": "term",
@@ -2845,7 +2871,8 @@
      "example": "lcm(6, 8) = 24, and 24 × 2 = 6 × 8.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

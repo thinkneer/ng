@@ -815,6 +815,24 @@
    "prompt": "Say the sum of an AP in words."
   },
   {
+   "id": "mn-atleast",
+   "title": "At least or at most?",
+   "trick": "At **least**: the **least** is the floor. At **most**: the **most** is the ceiling.",
+   "meaning": [
+    "From a floor you go up, so ≥. Under a ceiling you stay below, so ≤."
+   ],
+   "prompt": "Which sign belongs to \"at least\", and which to \"at most\"?"
+  },
+  {
+   "id": "mn-mirror",
+   "title": "When does the sign turn?",
+   "trick": "**M**inus **M**ultiplies like a **M**irror",
+   "meaning": [
+    "Multiply or divide by a minus number and left becomes right. Adding or subtracting is only a slide."
+   ],
+   "prompt": "Which steps turn the inequality sign round?"
+  },
+  {
    "id": "three-way-handshake",
    "title": "Continuity at x = a",
    "trick": "A **three-way handshake**: left, right and the point itself",

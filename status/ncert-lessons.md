@@ -406,6 +406,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 22:00 UTC · Class 11 Maths ch-05**
+- Three moves of the number line (slide, stretch, mirror) explain all rules for inequalities; the turned sign is then seen before it is proved.
+- A short chapter grows well sideways: the same answer on a graph, a test with two numbers, the cases where nothing or everything works.
+- Mixtures land with one curve, strength against litres added, and a strip for the wanted range.
+- Braces round a short formula, `${x\ge8}$`, keep KaTeX from breaking it after the sign; no-break spaces do the same in plain text. One script over all files at the end does both.
+- `**−2x < 6.**` at the start of a list item stays raw: bold words, not signs.
+- Check every solved inequality by script: a grid of twelfths from −40 to 40 against the claimed answer.
+
 **2026-12-31 20:53 UTC · Class 11 Maths ch-04**
 - A complex number drawn as an arrow makes every rule visible: add = walk on, times i = a quarter turn, conjugate = mirror, modulus = length. Algebra then only confirms the picture.
 - One pair (3 + i and 1 + 2i) gives whole numbers for sum, product, quotient and moduli, so results can be compared all through the chapter.
