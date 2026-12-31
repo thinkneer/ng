@@ -7457,6 +7457,71 @@
    ]
   },
   {
+   "id": "cosine",
+   "word": "cosine",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOH-syn",
+   "short": "how far across a point on the unit circle is",
+   "senses": [
+    {
+     "meaning": "For a real number x, the first coordinate of the point reached after an arc x on the unit circle; in a right triangle, adjacent side over hypotenuse.",
+     "example": "The cosine of π is −1.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin complementi sinus, the sine of the complement.",
+   "related": [
+    "sine",
+    "unit-circle"
+   ]
+  },
+  {
+   "id": "cotangent",
+   "word": "cotangent",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-TAN-junt",
+   "short": "cosine divided by sine",
+   "senses": [
+    {
+     "meaning": "The function cot x = cos x / sin x, the reciprocal of the tangent.",
+     "example": "The cotangent of 45° is 1.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "tangent"
+   ]
+  },
+  {
+   "id": "coterminal-angles",
+   "word": "coterminal angles",
+   "kind": "term",
+   "pos": "noun",
+   "say": "koh-TUR-mi-nul ANG-gulz",
+   "short": "angles that end on the same ray",
+   "senses": [
+    {
+     "meaning": "Angles whose turns differ by a whole number of full turns, so that they finish in the same position.",
+     "example": "−30° and 330° are coterminal.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "terminal-side"
+   ]
+  },
+  {
    "id": "cotyledon",
    "word": "cotyledon",
    "kind": "term",
@@ -8943,7 +9008,8 @@
      "example": "A tight string tied between two spokes' ends on a wheel's rim is a chord of the wheel.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     },
     {
@@ -9144,7 +9210,8 @@
      "example": "A circle of radius 7 cm has circumference 2 × 22/7 × 7 = 44 cm.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

@@ -396,6 +396,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 19:40 UTC · Class 11 Maths ch-03**
+- One point walking round the unit circle carries all of trigonometry: height = sine (gold), across = cosine (blue), kept in every drawing, graph and card.
+- Allied angles in two steps, name first (half turn keeps it, quarter turn swaps it), then the sign of the old function: no table to learn.
+- A long inline formula before a comma or full stop gets a line of its own and leaves the mark stranded. Put it in `$$…$$` or in plain words. Quick test at 390 px: no `.math-wide` element on Read, Sheets and Must know.
+- `[[…]]` inside any `ng-` block shows its brackets, and no check catches it: grep the blocks before publishing.
+
 **2026-12-31 18:40 UTC · Class 11 Maths ch-02**
 - Two small sets with one member left over on each side (5 has no partner, 7 is not reached) show domain, codomain, range and both ways to fail as a function in one picture.
 - "Two gates" (no 0 below, no negative under a root) and "three ways to the range" turn the most feared question into a checklist.

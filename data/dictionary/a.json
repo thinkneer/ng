@@ -2599,6 +2599,29 @@
    ]
   },
   {
+   "id": "allied-angles",
+   "word": "allied angles",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-LYD ANG-gulz",
+   "short": "angles such as π − x or π/2 + x, tied to x",
+   "senses": [
+    {
+     "meaning": "Two angles whose sum or difference is a multiple of 90°; their functions agree up to name and sign.",
+     "example": "sin(180° − x) = sin x is a rule for allied angles.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "Quarter turns swap the name, half turns keep it.",
+   "related": [
+    "quadrant",
+    "sine"
+   ]
+  },
+  {
    "id": "alnico",
    "word": "alnico",
    "kind": "term",
@@ -6027,6 +6050,7 @@
      "example": "Draw the asymptotes as dashed lines before you sketch the curve.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -6708,6 +6732,30 @@
    ],
    "related": [
     "diazonium-salt"
+   ]
+  },
+  {
+   "id": "arc-minute",
+   "word": "minute of arc",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MIN-it uv ark",
+   "short": "one sixtieth of a degree",
+   "senses": [
+    {
+     "meaning": "A small unit of angle: 60 minutes make one degree and 60 seconds make one minute.",
+     "example": "7°30′ is seven and a half degrees.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin pars minuta prima, the first small part; the second small part gave the word second.",
+   "tip": "12°30′ is 12.5°, not 12.3°.",
+   "related": [
+    "degree",
+    "radian"
    ]
   },
   {
