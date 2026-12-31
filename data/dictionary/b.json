@@ -917,6 +917,31 @@
    ]
   },
   {
+   "id": "brittle",
+   "word": "brittle",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "BRIT-ul",
+   "short": "breaking with hardly any stretching first",
+   "senses": [
+    {
+     "meaning": "Breaking soon after the elastic part, with almost no plastic strain.",
+     "example": "Glass is brittle: it cracks without a warning.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "opposites": [
+    "ductile"
+   ],
+   "origin": "Old English breotan, to break.",
+   "related": [
+    "ductile"
+   ]
+  },
+  {
    "id": "bronchiole",
    "word": "bronchiole",
    "kind": "term",
@@ -1002,6 +1027,49 @@
     }
    ],
    "origin": "Latin bucca, cheek."
+  },
+  {
+   "id": "buckling",
+   "word": "buckling",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BUK-ling",
+   "short": "sudden sideways bending of a thin bar under a push",
+   "senses": [
+    {
+     "meaning": "The sideways bending of a slender column or a thin deep beam under a load, long before the material is crushed.",
+     "example": "Press a plastic ruler from both ends and you see buckling.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "stress"
+   ]
+  },
+  {
+   "id": "bulk-modulus",
+   "word": "bulk modulus",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BULK MOD-yoo-lus",
+   "short": "pressure divided by the fraction of volume lost",
+   "senses": [
+    {
+     "meaning": "The ratio of hydraulic stress to volume strain, with a minus sign so that it is positive.",
+     "example": "The bulk modulus of water is 2.2 GPa.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "compressibility",
+    "hydraulic-stress"
+   ]
   },
   {
    "id": "bulliform-cell",
