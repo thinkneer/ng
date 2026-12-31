@@ -1395,5 +1395,115 @@
         "marks": 1
       }
     ]
+  },
+  {
+    "id": "bio-08-q46",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Sewage treatment",
+    "stem": "(a) How does secondary treatment of sewage differ from primary treatment? [1]<br>(b) What are flocs? How do they change the BOD of the effluent? [1]<br>(c) Excess activated sludge goes to a digester. What kind of microbes work there, and which gases do they produce? [1]",
+    "hint": "Ask of each stage: is anything being eaten? Then ask who needs air and who does not.",
+    "model_answer": "*How much to write: 7–8 lines · 6 minutes*\n\n**(a)** **Primary** treatment is <mark>physical</mark>: floating debris is removed by <u>filtration</u> and grit by <u>sedimentation</u>. **Secondary** treatment is <mark>biological</mark>: microbes digest the organic matter in the primary effluent.\n\n**(b)** Flocs are <mark>masses of bacteria associated with fungal filaments</mark>, forming mesh-like structures in the aeration tank. As they grow they consume most of the organic matter, so the <u>BOD falls</u>. (BOD is the oxygen bacteria would use to oxidise all the organic matter in one litre of water.)\n\n**(c)** <u>Anaerobic</u> bacteria digest the bacteria and fungi of the sludge. They give <mark>methane, hydrogen sulphide and carbon dioxide</mark>, which together form <u>biogas</u>.\n\n**The order to remember:** filter and settle → aerate (flocs) → settle (activated sludge) → digest (biogas).\n\n:::tip Your answer must contain\n- primary <u>physical</u>, secondary <u>biological</u>\n- flocs = <mark>bacteria + fungal filaments</mark>; BOD falls\n- <u>anaerobic</u>; CH₄, H₂S, CO₂\n:::\n\n**Marks are lost for:** calling flocs “bacteria” only; writing that the BOD rises because microbes grow; leaving out hydrogen sulphide.",
+    "scheme": [
+      {
+        "step": "Primary: physical (filtration, sedimentation)",
+        "marks": 0.5
+      },
+      {
+        "step": "Secondary: biological (microbes digest organic matter)",
+        "marks": 0.5
+      },
+      {
+        "step": "Flocs: bacteria with fungal filaments",
+        "marks": 0.5
+      },
+      {
+        "step": "Organic matter consumed, so BOD falls",
+        "marks": 0.5
+      },
+      {
+        "step": "Anaerobic bacteria",
+        "marks": 0.5
+      },
+      {
+        "step": "Methane, hydrogen sulphide, carbon dioxide",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q47",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Industrial products",
+    "stem": "Identify P, Q, R, S, T and U in the table of microbes and their products.\n\n| Microbe | Product, and its kind or use |\n|---|---|\n| *Aspergillus niger* | **P**, an organic acid |\n| *Trichoderma polysporum* | cyclosporin A, used as **Q** |\n| **R** | statins, which lower blood cholesterol |\n| *Streptococcus* | **S**, used to **T** |\n| *Clostridium butylicum* | **U**, an organic acid |",
+    "hint": "Two acids, one yeast, one enzyme and two medical uses. The name of the last microbe gives its acid away.",
+    "model_answer": "*How much to write: six short lines · 5 minutes*\n\n- **P:** <mark>citric acid</mark>\n- **Q:** an <u>immunosuppressant</u> in organ-transplant patients\n- **R:** <mark>*Monascus purpureus*</mark> (a yeast)\n- **S:** <mark>streptokinase</mark> (an enzyme, modified by genetic engineering)\n- **T:** <u>remove clots</u> (“clot buster”) from the blood vessels of patients who have had a heart attack (myocardial infarction)\n- **U:** <u>butyric acid</u>\n\n**Kinds:** *Aspergillus* and *Trichoderma* are fungi, *Monascus* is a yeast, *Streptococcus* and *Clostridium* are bacteria.\n\n:::tip Your answer must contain\n- six letters, six answers\n- <u>genus and species</u> for R, underlined when handwritten\n- the <u>use</u>, not only the name, for Q and T\n:::\n\n**Marks are lost for:** writing “antibiotic” for cyclosporin A; swapping *Monascus* and *Trichoderma*; writing “streptomycin” for S.",
+    "scheme": [
+      {
+        "step": "P: citric acid",
+        "marks": 0.5
+      },
+      {
+        "step": "Q: immunosuppressant in organ transplants",
+        "marks": 0.5
+      },
+      {
+        "step": "R: Monascus purpureus",
+        "marks": 0.5
+      },
+      {
+        "step": "S: streptokinase",
+        "marks": 0.5
+      },
+      {
+        "step": "T: clot buster, removes clots from blood vessels",
+        "marks": 0.5
+      },
+      {
+        "step": "U: butyric acid",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-08-q48",
+    "chapter": "ch-08",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Biocontrol",
+    "stem": "(a) What is biocontrol? [1]<br>(b) What does each of these control: *Trichoderma*, ladybird beetle, baculovirus? [1½]<br>(c) Why are baculoviruses preferred in integrated pest management? [½]",
+    "hint": "One is a fungus living near roots, one is a hunter, one is a pathogen of insects. For (c), think of the insects you do not want to kill.",
+    "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** Biocontrol is the use of <mark>biological methods, instead of chemicals, to control plant diseases and pests</mark>. It relies on natural predation, not on wiping the pest out.\n\n**(b)**\n- ***Trichoderma*** (a free-living fungus of root ecosystems): several <u>plant pathogens</u>.\n- **Ladybird beetle:** <u>aphids</u>, which it eats.\n- **Baculovirus** (genus *Nucleopolyhedrovirus*): <u>insects and other arthropods</u>, in which it causes disease.\n\n**(c)** They are <mark>species-specific, narrow-spectrum</mark> insecticides. They do not harm plants, mammals, birds, fish or even <u>non-target insects</u>.\n\n:::tip Your answer must contain\n- biological methods for <u>diseases and pests</u>\n- <u>one target for each</u> agent\n- <mark>species-specific, narrow spectrum</mark>\n:::\n\n**Marks are lost for:** defining biocontrol as killing all pests; writing that *Trichoderma* kills insects; writing “broad-spectrum” for baculoviruses.",
+    "scheme": [
+      {
+        "step": "Biocontrol: biological methods to control plant diseases and pests",
+        "marks": 1
+      },
+      {
+        "step": "Trichoderma: plant pathogens",
+        "marks": 0.5
+      },
+      {
+        "step": "Ladybird: aphids",
+        "marks": 0.5
+      },
+      {
+        "step": "Baculovirus: insects and other arthropods",
+        "marks": 0.5
+      },
+      {
+        "step": "Species-specific, narrow spectrum: spares other organisms",
+        "marks": 0.5
+      }
+    ]
   }
 ]
