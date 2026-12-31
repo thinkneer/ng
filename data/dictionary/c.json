@@ -4240,6 +4240,30 @@
    ]
   },
   {
+   "id": "collision",
+   "word": "collision",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kuh-LIZH-un",
+   "short": "a short, strong push between two bodies that meet",
+   "senses": [
+    {
+     "meaning": "A meeting of two bodies in which large forces act for a short time. Momentum is always conserved; kinetic energy only if it is elastic.",
+     "example": "In the collision of two carrom coins the first one stopped.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin collidere, “to strike together”.",
+   "related": [
+    "elastic-collision",
+    "inelastic-collision",
+    "momentum"
+   ]
+  },
+  {
    "id": "collision-frequency",
    "word": "collision frequency",
    "kind": "term",
@@ -4969,6 +4993,28 @@
     "radian"
    ],
    "origin": "From Latin complementum, 'that which fills up': each angle fills the other up to a right angle."
+  },
+  {
+   "id": "completely-inelastic-collision",
+   "word": "completely inelastic collision",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kum-PLEET-lee in-i-LAS-tik kuh-LIZH-un",
+   "short": "a collision after which the bodies move on together",
+   "senses": [
+    {
+     "meaning": "A collision in which the bodies stick together. Momentum is conserved, and as much kinetic energy is lost as momentum allows.",
+     "example": "Two wagons that lock when they meet make a completely inelastic collision.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "inelastic-collision",
+    "collision"
+   ]
   },
   {
    "id": "completing-the-square",
@@ -6091,6 +6137,7 @@
      "example": "Because the electrostatic force is a conservative force, we can define electric potential.",
      "subject": "physics",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -10375,6 +10422,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The total energy of an isolated system, with all its forms counted, never changes.",
+     "example": "Conservation of energy tells us that the lost motion must be heat.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
