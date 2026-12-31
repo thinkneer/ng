@@ -1,0 +1,821 @@
+[
+ {
+  "id": "phy11-11-q01",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "State variables",
+  "stem": "Which of these is **not** a state variable of a gas?",
+  "hint": "Can you say “the gas contains so much of it”?",
+  "options": [
+   "temperature",
+   "heat",
+   "internal energy",
+   "volume"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) heat.** It exists only while it passes from one body to another. How much passes depends on the path."
+ },
+ {
+  "id": "phy11-11-q02",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Isothermal process",
+  "stem": "An ideal gas takes in 400 J of heat while it expands at constant temperature. Its internal energy",
+  "hint": "On what does U of an ideal gas depend?",
+  "options": [
+   "rises by 400 J",
+   "falls by 400 J",
+   "does not change",
+   "cannot be found without the volume"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) does not change.** U of an ideal gas depends only on T. All the 400 J leave as work."
+ },
+ {
+  "id": "phy11-11-q03",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "First law",
+  "stem": "A gas receives 120 J of heat each second and does 45 J of work each second. Its internal energy grows at",
+  "hint": "In = stays + out.",
+  "options": [
+   "165 W",
+   "75 W",
+   "45 W",
+   "2.7 W"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 75 W.** ΔU = ΔQ − ΔW = 120 − 45 = 75 J in each second."
+ },
+ {
+  "id": "phy11-11-q04",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Slopes on the P–V graph",
+  "stem": "An isotherm and an adiabat of the same gas cross in one point. There the slope of the adiabat is",
+  "hint": "PV to the power γ falls faster than PV.",
+  "options": [
+   "γ times that of the isotherm",
+   "equal to that of the isotherm",
+   "1/γ times that of the isotherm",
+   "zero"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) γ times that of the isotherm.** The slopes are −γP/V and −P/V. The gas also cools, so its pressure falls faster."
+ },
+ {
+  "id": "phy11-11-q05",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Molar heat capacities",
+  "stem": "For one mole of an ideal gas, $C_P-C_V$ equals",
+  "hint": "What does the free piston cost extra?",
+  "options": [
+   "γ",
+   "R/2",
+   "3R",
+   "R"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) R.** At constant pressure the gas also does the work PΔV = RΔT."
+ },
+ {
+  "id": "phy11-11-q06",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Free expansion",
+  "stem": "An ideal gas in an insulated vessel expands into a vacuum to three times its volume. Its temperature",
+  "hint": "Is anybody pushed?",
+  "options": [
+   "falls to one third",
+   "falls, but not to one third",
+   "stays the same",
+   "rises"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) stays the same.** Q = 0 and W = 0, so ΔU = 0. The pressure falls to one third."
+ },
+ {
+  "id": "phy11-11-q07",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Cyclic process",
+  "stem": "A gas is taken once **anticlockwise** round a loop on the P–V graph. The area inside is 50 J. In one round the gas",
+  "hint": "Which road lies higher, the way out or the way back?",
+  "options": [
+   "gives out 50 J of heat in all",
+   "takes in 50 J of heat in all",
+   "gains 50 J of internal energy",
+   "exchanges no heat"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) gives out 50 J of heat in all.** Anticlockwise the net work is −50 J. ΔU = 0, so Q = −50 J."
+ },
+ {
+  "id": "phy11-11-q08",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Second law",
+  "stem": "Which process obeys the first law but is forbidden by the second?",
+  "hint": "Look for a “sole result” that runs uphill.",
+  "options": [
+   "a gas warms when it is pressed",
+   "friction stops a sliding box",
+   "heat flows from tea into the room",
+   "a cup of tea in a cool room gets hotter by itself"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) a cup of tea in a cool room gets hotter by itself.** Energy would be conserved, but heat would pass from cold to hot with no other change."
+ },
+ {
+  "id": "phy11-11-q09",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Adiabatic expansion",
+  "stem": "**Assertion (A):** A gas that expands adiabatically gets colder.<br>**Reason (R):** In an adiabatic expansion the gas does work at the cost of its internal energy.",
+  "hint": "W = −ΔU.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Q = 0, so the work is paid from U. For an ideal gas a smaller U means a lower T."
+ },
+ {
+  "id": "phy11-11-q10",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Extensive and intensive",
+  "stem": "**Assertion (A):** Internal energy is an intensive variable.<br>**Reason (R):** The internal energy of half a system is half of that of the whole system.",
+  "hint": "Halve the system in your mind.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** What is halved with the system is **extensive**. So A is false, and R is true."
+ },
+ {
+  "id": "phy11-11-q11",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Refrigerator",
+  "stem": "**Assertion (A):** A room cannot be cooled by leaving the door of a refrigerator in it open.<br>**Reason (R):** A refrigerator gives out more heat at the back than it takes in from inside.",
+  "hint": "Q₁ = Q₂ + W.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The heat given out is larger by the electric energy W. So the room warms up."
+ },
+ {
+  "id": "phy11-11-q12",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Zeroth law",
+  "stem": "State the zeroth law of thermodynamics. Which physical quantity does it lead to?",
+  "hint": "Three systems, one of them a thermometer.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Temperature",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n<u>Zeroth law:</u> two systems that are each in <u>thermal equilibrium with a third</u> system are in thermal equilibrium <u>with each other</u>.\n\nSo there is a quantity that has the same value for all of them: <mark>temperature</mark>. The third system can be a thermometer.\n\n:::tip Your answer must contain\n- “separately with a third system”\n- “temperature”\n:::\n\n**Marks are lost for:** saying only “heat flows from hot to cold”."
+ },
+ {
+  "id": "phy11-11-q13",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Heat and internal energy",
+  "stem": "“A gas in this cylinder contains 80 J of heat.” What is wrong with this sentence? Write a correct one.",
+  "hint": "Which quantity belongs to the state?",
+  "scheme": [
+   {
+    "step": "Heat is energy in transit, not a state variable",
+    "marks": 1
+   },
+   {
+    "step": "Correct sentence",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nHeat is energy <u>in transit</u>, because of a difference of temperature. It is <u>not a state variable</u>, so a gas cannot contain it.\n\nCorrect: “80 J of heat was supplied to the gas”, or <mark>“the gas has a certain internal energy”</mark>.\n\n:::tip Your answer must contain\n- heat = energy in transit\n- one correct sentence\n:::\n\n**Marks are lost for:** writing “heat” where internal energy is meant in the corrected sentence."
+ },
+ {
+  "id": "phy11-11-q14",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Final temperature",
+  "stem": "Two bodies at 20 °C and 80 °C are brought into thermal contact. Why is the final temperature in general not 50 °C?",
+  "hint": "Heat lost = heat gained, but the bodies differ.",
+  "scheme": [
+   {
+    "step": "Heat lost = heat gained",
+    "marks": 1
+   },
+   {
+    "step": "Different heat capacities",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe heat lost by one body is equal to the heat gained by the other: S₁ΔT₁ = S₂ΔT₂.\n\nThe changes of temperature are equal only if the two <u>heat capacities</u> are equal. <mark>The body with the larger heat capacity changes less</mark>, and the end lies nearer to its temperature.\n\n:::tip Your answer must contain\n- heat lost = heat gained\n- comparison of the heat capacities (mass × s)\n:::\n\n**Marks are lost for:** naming only the masses and forgetting the specific heats."
+ },
+ {
+  "id": "phy11-11-q15",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Adiabatic heating",
+  "stem": "The barrel of a bicycle pump gets warm when a tyre is pumped up quickly. Explain with the first law.",
+  "hint": "Fast means no time for heat.",
+  "scheme": [
+   {
+    "step": "Adiabatic, ΔQ = 0",
+    "marks": 1
+   },
+   {
+    "step": "ΔU = −ΔW > 0, T rises",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe compression is so quick that almost no heat escapes: it is <u>adiabatic</u>, ΔQ = 0.\n\nWork is done <u>on</u> the air, so ΔW is negative and\n\n$$\\Delta U=-\\Delta W>0$$\n\n<mark>The internal energy rises, and with it the temperature.</mark>\n\n:::tip Your answer must contain\n- ΔQ = 0 with the reason\n- ΔU = −ΔW, positive\n:::\n\n**Marks are lost for:** explaining it by friction alone."
+ },
+ {
+  "id": "phy11-11-q16",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Quasi-static process",
+  "stem": "What is a quasi-static process? Give one process that is not quasi-static.",
+  "hint": "Equilibrium at every stage.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Example",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\nA <u>quasi-static process</u> is so slow that the system is <mark>in thermal and mechanical equilibrium with its surroundings at every stage</mark>.\n\nNot quasi-static: the <u>free expansion</u> of a gas into a vacuum (or an explosion).\n\n:::tip Your answer must contain\n- “at every stage”\n- one correct example\n:::\n\n**Marks are lost for:** writing only “a slow process”."
+ },
+ {
+  "id": "phy11-11-q17",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reversible process",
+  "stem": "Name the two conditions for a process to be reversible. Why is no real process quite reversible?",
+  "hint": "One is about equilibrium, one about friction.",
+  "scheme": [
+   {
+    "step": "Two conditions",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nA process is reversible if it is <u>quasi-static</u> and has <u>no dissipation</u> (friction, viscosity).\n\nReal processes run in a finite time, so the system is not in full equilibrium, and <mark>friction can be made small but never zero</mark>.\n\n:::tip Your answer must contain\n- both conditions\n- a reason for real processes\n:::\n\n**Marks are lost for:** “it can go backwards” without the surroundings."
+ },
+ {
+  "id": "phy11-11-q18",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Isothermal work",
+  "stem": "Derive the work done by μ moles of an ideal gas in an isothermal expansion from V₁ to V₂. How much heat does the gas take in?",
+  "hint": "P = μRT/V under the integral.",
+  "scheme": [
+   {
+    "step": "W = ∫P dV with P = μRT/V",
+    "marks": 1
+   },
+   {
+    "step": "Integration, result",
+    "marks": 1
+   },
+   {
+    "step": "ΔU = 0, Q = W",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\nThe gas expands quasi-statically at the constant temperature T.\n\n**Work:**\n\n$$W=\\int_{V_1}^{V_2}P\\,dV$$\n\nFrom PV = μRT, <u>P = μRT/V</u>. T is constant and comes out of the integral:\n\n$$W=\\mu RT\\int_{V_1}^{V_2}\\frac{dV}V$$\n\n$$\\boxed{W=\\mu RT\\,\\ln\\frac{V_2}{V_1}}$$\n\n**Heat:** for an ideal gas at constant T, <u>ΔU = 0</u>. So <mark>Q = W</mark>.\n\n:::tip Your answer must contain\n- W = ∫P dV\n- P replaced by μRT/V\n- ΔU = 0, so Q = W\n:::\n\n**Marks are lost for:** taking P out of the integral as if it were constant."
+ },
+ {
+  "id": "phy11-11-q19",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Difference of the molar heats",
+  "stem": "Show that $C_P-C_V=R$ for one mole of an ideal gas.",
+  "hint": "First law twice: once with V fixed, once with P fixed.",
+  "scheme": [
+   {
+    "step": "C<sub>V</sub> = ΔU/ΔT",
+    "marks": 1
+   },
+   {
+    "step": "C<sub>P</sub> with PΔV/ΔT",
+    "marks": 1
+   },
+   {
+    "step": "PΔV = RΔT, result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**First law** for one mole: ΔQ = ΔU + PΔV.\n\n**Constant volume**, ΔV = 0:\n\n$$C_V=\\frac{\\Delta U}{\\Delta T}$$\n\n**Constant pressure:**\n\n$$C_P=\\frac{\\Delta U}{\\Delta T}+P\\,\\frac{\\Delta V}{\\Delta T}$$\n\n<u>U of an ideal gas depends only on T</u>, so the first term is C<sub>V</sub> again.\n\nFrom PV = RT at constant P: PΔV = RΔT. So\n\n$$\\boxed{C_P-C_V=R}$$\n\n<mark>The extra heat R does the work of expansion.</mark>\n\n:::tip Your answer must contain\n- ΔU the same in both cases, with the reason\n- PΔV = RΔT\n:::\n\n**Marks are lost for:** leaving out why ΔU/ΔT is the same in both cases."
+ },
+ {
+  "id": "phy11-11-q20",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Nitrogen at constant pressure",
+  "stem": "35 g of nitrogen at room temperature is warmed by 40 K at constant pressure. Find the heat supplied, the work done and the rise of internal energy. (M = 28 g mol⁻¹, C<sub>P</sub> = 7R/2, R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "First the number of moles.",
+  "scheme": [
+   {
+    "step": "μ = 1.25 mol, ΔQ = 1.45 kJ",
+    "marks": 1
+   },
+   {
+    "step": "ΔW = μRΔT = 416 J",
+    "marks": 1
+   },
+   {
+    "step": "ΔU = 1.04 kJ",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** m = 35 g, ΔT = 40 K, P constant<br>**To find:** ΔQ, ΔW, ΔU\n\n$$\\mu=\\frac{35}{28}=1.25\\ \\text{mol}$$\n\n**Heat:**\n\n$$\\Delta Q=\\mu C_P\\Delta T$$\n\n$$=1.25\\times29.1\\times40$$\n\n$$\\boxed{\\Delta Q=1.45\\ \\text{kJ}}$$\n\n**Work:** ΔW = PΔV = μRΔT\n\n$$=1.25\\times8.31\\times40=416\\ \\text{J}$$\n\n**First law:**\n\n$$\\Delta U=1454-416=1038\\ \\text{J}$$\n\n<mark>ΔQ = 1.45 kJ, ΔW = 0.42 kJ, ΔU = 1.04 kJ</mark>\n\n:::tip Your answer must contain\n- 1.25 mol\n- C<sub>P</sub>, not C<sub>V</sub>\n- ΔU from the first law\n:::\n\n**Marks are lost for:** putting 35 g in place of the number of moles."
+ },
+ {
+  "id": "phy11-11-q21",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Adiabatic compression",
+  "stem": "A cylinder with insulated walls and piston holds 2 mol of hydrogen at 0 °C and 1 atm. The gas is pressed to one third of its volume. Find the new pressure and temperature. (γ = 1.4; $3^{0.4}=1.55$)",
+  "hint": "No heat: which product stays constant?",
+  "scheme": [
+   {
+    "step": "Adiabatic, PV<sup>γ</sup> constant",
+    "marks": 1
+   },
+   {
+    "step": "4.7 atm",
+    "marks": 1
+   },
+   {
+    "step": "424 K",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** V₂ = V₁/3, T₁ = 273 K, P₁ = 1 atm, γ = 1.4<br>**To find:** P₂, T₂\n\nThe walls let no heat pass: <u>adiabatic</u>.\n\n$$P_1V_1^\\gamma=P_2V_2^\\gamma$$\n\n$$\\frac{P_2}{P_1}=3^{1.4}=3\\times1.55=4.66$$\n\n$$\\boxed{P_2=4.7\\ \\text{atm}}$$\n\n**Temperature,** from PV/T constant:\n\n$$T_2=273\\times\\frac{4.66}3=424\\ \\text{K}$$\n\n<mark>4.7 atm and 424 K (151 °C).</mark> The 2 mol were not needed.\n\n:::tip Your answer must contain\n- “adiabatic” with the reason\n- PV<sup>γ</sup> constant\n- T in kelvin\n:::\n\n**Marks are lost for:** using Boyle’s law, which would give 3 atm."
+ },
+ {
+  "id": "phy11-11-q22",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two paths",
+  "stem": "A gas goes from state A to state B adiabatically, while 18.0 J of work is done on it. On another path from A to B it takes in 10.0 cal of heat. How much work does it do on this path? (1 cal = 4.19 J)",
+  "hint": "ΔU is the same for both.",
+  "scheme": [
+   {
+    "step": "ΔU = +18.0 J",
+    "marks": 1
+   },
+   {
+    "step": "Same ΔU, state variable",
+    "marks": 1
+   },
+   {
+    "step": "23.9 J by the gas",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**First path:** ΔQ = 0, ΔW = −18.0 J\n\n$$\\Delta U=\\Delta Q-\\Delta W=+18.0\\ \\text{J}$$\n\n**Second path:** <mark>U is a state variable, so ΔU is again 18.0 J.</mark>\n\n$$\\Delta Q=10.0\\times4.19=41.9\\ \\text{J}$$\n\n$$\\Delta W=\\Delta Q-\\Delta U=41.9-18.0$$\n\n$$\\boxed{\\Delta W=23.9\\ \\text{J}}$$\n\nIt is positive: work is done <u>by</u> the gas.\n\n:::tip Your answer must contain\n- ΔU = +18.0 J with sign\n- the same ΔU, with the reason\n- calories in joule\n:::\n\n**Marks are lost for:** the sign of the 18.0 J."
+ },
+ {
+  "id": "phy11-11-q23",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Through the stopcock",
+  "stem": "Vessel A (2 L) holds an ideal gas at 0 °C and 1 atm. Vessel B (6 L) is empty. Both are insulated and joined by a stopcock, which is suddenly opened. Find (a) the final temperature, (b) the final pressure. (c) Can the change be drawn as a curve on the P–V graph?",
+  "hint": "Heat? Work?",
+  "scheme": [
+   {
+    "step": "ΔU = 0, 0 °C",
+    "marks": 1
+   },
+   {
+    "step": "0.25 atm",
+    "marks": 1
+   },
+   {
+    "step": "No curve: not in equilibrium",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes*\n\n**(a)** The vessels are insulated: <u>ΔQ = 0</u>. The gas pushes against nothing: <u>ΔW = 0</u>. So ΔU = 0, and for an ideal gas the temperature stays at <mark>0 °C</mark>.\n\n**(b)** At constant T:\n\n$$P_2=\\frac{P_1V_1}{V_2}=\\frac{1\\times2}{8}$$\n\n$$\\boxed{P_2=0.25\\ \\text{atm}}$$\n\n**(c)** No. The free expansion is <u>not quasi-static</u>. In between the gas is not in equilibrium and has no single pressure.\n\n:::tip Your answer must contain\n- Q = 0 and W = 0, each with a reason\n- total volume 8 L\n- “not in equilibrium”\n:::\n\n**Marks are lost for:** using 6 L as the final volume, or PV<sup>γ</sup>."
+ },
+ {
+  "id": "phy11-11-q24",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Heat of vaporisation",
+  "stem": "2.0 g of a liquid boil away at 1.0 × 10⁵ Pa. The latent heat is 850 J g⁻¹. One gram of the vapour has a volume of 620 cm³, that of the liquid can be neglected. Find the work done and the rise of internal energy.",
+  "hint": "Work against the air: PΔV.",
+  "scheme": [
+   {
+    "step": "ΔQ = 1700 J",
+    "marks": 1
+   },
+   {
+    "step": "ΔW = 124 J",
+    "marks": 1
+   },
+   {
+    "step": "ΔU = 1576 J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Heat:**\n\n$$\\Delta Q=mL=2.0\\times850=1700\\ \\text{J}$$\n\n**Work against the air:** ΔV = 2.0 × 620 cm³ = 1.24 × 10⁻³ m³\n\n$$\\Delta W=P\\Delta V=124\\ \\text{J}$$\n\n**First law:**\n\n$$\\Delta U=1700-124$$\n\n$$\\boxed{\\Delta U=1576\\ \\text{J}}$$\n\n<mark>Most of the heat separates the molecules</mark>; the temperature stays the same.\n\n:::tip Your answer must contain\n- cm³ changed to m³\n- ΔU = ΔQ − ΔW\n:::\n\n**Marks are lost for:** 1 cm³ = 10⁻² m³ or 10⁻³ m³; it is 10⁻⁶ m³."
+ },
+ {
+  "id": "phy11-11-q25",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Isotherm and adiabat",
+  "stem": "Draw an isotherm and an adiabat of an ideal gas through the same point of a P–V graph. Which one is steeper, and why?",
+  "hint": "What happens to T on the adiabat?",
+  "scheme": [
+   {
+    "step": "Sketch with labels",
+    "marks": 1
+   },
+   {
+    "step": "Adiabat steeper (factor γ)",
+    "marks": 1
+   },
+   {
+    "step": "Cooling lowers P further",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: a sketch and 4 lines · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Isotherm and adiabat through one point: the adiabat is steeper on both sides\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,150L287.5,150\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M294,150L287.5,152.9L287.5,147.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,150L44,22.5\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M44,16L46.9,22.5L41.1,22.5Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"292\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"40\" y=\"24\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M88,32.9L92.4,43.5L96.8,52.4L101.2,59.9L105.6,66.4L110,71.9L114.4,76.8L118.8,81.1L123.2,84.9L127.6,88.4L132,91.5L136.4,94.2L140.8,96.8L145.2,99.1L149.6,101.2L154,103.2L158.4,105L162.8,106.6L167.2,108.2L171.6,109.6L176,111L180.4,112.2L184.8,113.4L189.2,114.5L193.6,115.6L198,116.5L202.4,117.5L206.8,118.4L211.2,119.2L215.6,120L220,120.7L224.4,121.4L228.8,122.1L233.2,122.8L237.6,123.4L242,124L246.4,124.5L250.8,125.1L255.2,125.6L259.6,126.1L264,126.6\" stroke-width=\"2.2\" class=\"u\"/><path d=\"M98.4,29.3L102.5,41.1L106.7,51L110.8,59.5L115,66.8L119.1,73.2L123.2,78.7L127.4,83.6L131.5,88L135.7,91.9L139.8,95.3L143.9,98.5L148.1,101.3L152.2,103.9L156.4,106.3L160.5,108.4L164.6,110.4L168.8,112.3L172.9,113.9L177.1,115.5L181.2,116.9L185.3,118.3L189.5,119.6L193.6,120.7L197.8,121.8L201.9,122.8L206,123.8L210.2,124.7L214.3,125.6L218.5,126.4L222.6,127.2L226.7,127.9L230.9,128.6L235,129.2L239.2,129.8L243.3,130.4L247.4,131L251.6,131.5L255.7,132L259.9,132.5L264,132.9\" stroke-width=\"2.8\"/><circle cx=\"143.7\" cy=\"98.3\" r=\"4.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"151.7\" y=\"92.3\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"269\" y=\"127.6\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T fixed</text><text x=\"269\" y=\"141.9\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Q = 0</text><text x=\"150\" y=\"34\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">squeezed: warmer, so P is higher</text><path d=\"M147,31L107,40\" stroke-width=\"0.9\"/><text x=\"180\" y=\"72\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">let out: colder, so P is lower</text><path d=\"M214,76L214,106\" stroke-width=\"0.9\"/>\n</svg>\n<figcaption>1 mol of air through S. The adiabatic curve is steeper by the factor γ.</figcaption>\n</figure>\n\nThe <u>adiabat</u> is steeper, by the factor γ.\n\n**Reason:** on the isotherm the pressure falls only because the volume grows. In an adiabatic expansion the gas does work from its internal energy, so <mark>it also cools, and its pressure falls further</mark>.\n\nSlopes: isotherm −P/V, adiabat −γP/V, with γ > 1.\n\n:::tip Your answer must contain\n- both curves through one point, labelled\n- the cooling as the reason\n:::\n\n**Marks are lost for:** curves that touch the axes, or no labels."
+ },
+ {
+  "id": "phy11-11-q26",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Gas geyser",
+  "stem": "A gas geyser heats 4.0 litres of water per minute from 25 °C to 65 °C. The fuel gives 4.0 × 10⁴ J for each gram. How much fuel is burnt per minute? (s = 4.2 × 10³ J kg⁻¹ K⁻¹)",
+  "hint": "Heat for the water in one minute = heat from the fuel.",
+  "scheme": [
+   {
+    "step": "Q = msΔT",
+    "marks": 1
+   },
+   {
+    "step": "6.72 × 10⁵ J per minute",
+    "marks": 1
+   },
+   {
+    "step": "16.8 g per minute",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**In one minute:** 4.0 L of water have the mass 4.0 kg, ΔT = 40 K.\n\n$$Q=ms\\Delta T$$\n\n$$=4.0\\times4200\\times40$$\n\n$$=6.72\\times10^5\\ \\text{J}$$\n\n**Fuel:**\n\n$$m_f=\\frac{6.72\\times10^5}{4.0\\times10^4}$$\n\n$$\\boxed{m_f=16.8\\ \\text{g per minute}}$$\n\n<mark>About 17 g per minute</mark>, if no heat is lost.\n\n:::tip Your answer must contain\n- 4.0 L = 4.0 kg\n- “per minute” in the result\n:::\n\n**Marks are lost for:** the difference of temperature: 40 K, not 65 K."
+ },
+ {
+  "id": "phy11-11-q27",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The fire piston",
+  "stem": "A fire piston is a strong tube with a plunger, used in South-East Asia for centuries to light a fire. A little dry cotton lies at the bottom. A hard, quick blow presses the air to 1/16 of its volume, and the cotton glows. The air is at 27 °C before. (γ = 1.4; $16^{0.4}=3.03$)",
+  "hint": "Quick means: which term of the first law is zero?",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What kind of process is the quick compression? Give the reason.",
+    "model_answer": "<u>Adiabatic</u>: it is so quick that <mark>almost no heat can pass</mark>.",
+    "scheme": [
+     {
+      "step": "Adiabatic, no time for heat",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "How hot does the air become?",
+    "model_answer": "$$T_2=T_1\\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1}$$\n\n$$=300\\times3.03=909\\ \\text{K}$$\n\n<mark>About 640 °C</mark>, more than enough for cotton.",
+    "scheme": [
+     {
+      "step": "TV<sup>γ−1</sup> constant, T in kelvin",
+      "marks": 1
+     },
+     {
+      "step": "909 K",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Why does the cotton stay dark if the plunger is pushed in slowly?",
+    "model_answer": "Then heat has time to pass through the wall. The air stays near <u>room temperature</u>: the process is almost <mark>isothermal</mark>.",
+    "scheme": [
+     {
+      "step": "Heat escapes, nearly isothermal",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 5 for (B), 2 for (C) · 8 minutes*\n\n**(A)** <u>Adiabatic</u>: it is so quick that <mark>almost no heat can pass</mark>.\n\n**(B)** $$T_2=T_1\\left(\\frac{V_1}{V_2}\\right)^{\\gamma-1}$$\n\n$$=300\\times3.03=909\\ \\text{K}$$\n\n<mark>About 640 °C</mark>, more than enough for cotton.\n\n**(C)** Then heat has time to pass through the wall. The air stays near <u>room temperature</u>: the process is almost <mark>isothermal</mark>.\n\n:::tip Your answer must contain\n- the reason “no time for heat”\n- 300 K, not 27 °C\n- “isothermal” in (C)\n:::\n\n**Marks are lost for:** putting 27 into the formula, which gives 82."
+ },
+ {
+  "id": "phy11-11-q28",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The account of a climb",
+  "stem": "Riya (60 kg) climbs a tower of 70 m height in 5 minutes. In that time her muscles use up 200 kJ of the chemical energy of her body. Take the heat capacity of the body as 3500 J kg⁻¹ K⁻¹ and g = 10 m s⁻².",
+  "hint": "System: Riya. Work first, heat second.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "How much work does she do against gravity?",
+    "model_answer": "$$W=mgh=60\\times10\\times70$$\n\n<mark>42 kJ</mark>",
+    "scheme": [
+     {
+      "step": "42 kJ",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "How much heat must her body give out, if its temperature is to stay the same? How much warmer would she get if none escaped?",
+    "model_answer": "What is not work becomes heat:\n\n$$200-42=158\\ \\text{kJ}$$\n\nIf it stayed inside:\n\n$$\\Delta T=\\frac{158\\times10^3}{60\\times3500}=0.75\\ \\text{K}$$\n\n<mark>158 kJ; 0.75 °C</mark>",
+    "scheme": [
+     {
+      "step": "158 kJ",
+      "marks": 1
+     },
+     {
+      "step": "0.75 °C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Why can the muscles not be a heat engine?",
+    "model_answer": "A heat engine needs a <u>hot and a cold reservoir</u>. The body has almost the same temperature everywhere, so <mark>its efficiency would be close to zero</mark>. Here it is 21 %.",
+    "scheme": [
+     {
+      "step": "No difference of temperature",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 5 for (B), 3 for (C) · 8 minutes*\n\n**(A)** $$W=mgh=60\\times10\\times70$$\n\n<mark>42 kJ</mark>\n\n**(B)** What is not work becomes heat:\n\n$$200-42=158\\ \\text{kJ}$$\n\nIf it stayed inside:\n\n$$\\Delta T=\\frac{158\\times10^3}{60\\times3500}=0.75\\ \\text{K}$$\n\n<mark>158 kJ; 0.75 °C</mark>\n\n**(C)** A heat engine needs a <u>hot and a cold reservoir</u>. The body has almost the same temperature everywhere, so <mark>its efficiency would be close to zero</mark>. Here it is 21 %.\n\n:::tip Your answer must contain\n- mgh for the work\n- subtraction before the ΔT\n- “difference of temperature” in (C)\n:::\n\n**Marks are lost for:** taking the whole 200 kJ as heat."
+ },
+ {
+  "id": "phy11-11-q29",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Work from a P–V graph",
+  "stem": "A diatomic ideal gas (C<sub>V</sub> = 5R/2) is taken from D to E along a straight line and back to the first volume along E to F at constant pressure, as in the graph.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 152\" role=\"img\" aria-label=\"P–V graph: straight line from D at 1 and 7 down to E at 5 and 3, then level back to F at 1 and 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M70,130L263.5,130\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M270,130L263.5,132.9L263.5,127.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M70,130L70,26.5\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M70,20L72.9,26.5L67.1,26.5Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"268\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"66\" y=\"28\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M101.7,42.5L228.3,92.5\" stroke-width=\"2.4\"/><path d=\"M175.5,71.7L165.7,72.1L168.6,64.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M228.3,92.5L101.7,92.5\" stroke-width=\"2.4\"/><path d=\"M154.2,92.5L163.2,88.5L163.2,96.5Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"101.7\" cy=\"42.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"228.3\" cy=\"92.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"101.7\" cy=\"92.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"113.7\" y=\"39.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"240.3\" y=\"96.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"111.7\" y=\"107.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><path d=\"M101.7,128L101.7,133\" stroke-width=\"1\"/><text x=\"101.7\" y=\"144\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M228.3,128L228.3,133\" stroke-width=\"1\"/><text x=\"228.3\" y=\"144\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M67,92.5L72,92.5\" stroke-width=\"1\"/><text x=\"64\" y=\"96.5\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M67,42.5L72,42.5\" stroke-width=\"1\"/><text x=\"64\" y=\"46.5\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">7</text>\n</svg>\n<figcaption>P in 10⁵ Pa, V in litre.</figcaption>\n</figure>\n\n(a) State the first law with the meaning of its symbols. (b) Find the work done from D to E and from E to F. (c) Find the net work. (d) Find the heat taken in from D to E.",
+  "hint": "Work is an area. For (d) use PV = μRT to get ΔU.",
+  "scheme": [
+   {
+    "step": "First law with symbols",
+    "marks": 1
+   },
+   {
+    "step": "W<sub>DE</sub> = 2000 J",
+    "marks": 1
+   },
+   {
+    "step": "W<sub>EF</sub> = −1200 J",
+    "marks": 1
+   },
+   {
+    "step": "Net 800 J",
+    "marks": 1
+   },
+   {
+    "step": "ΔQ = 4000 J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** <mark>ΔQ = ΔU + ΔW</mark>: the heat supplied <u>to</u> the system is equal to the rise of its internal energy plus the work done <u>by</u> the system.\n\n**(b)** D → E: area of the trapezium,\n\n$$W_{DE}=\\frac{(7+3)\\times10^5}2\\times4\\times10^{-3}$$\n\n$$=2000\\ \\text{J}$$\n\nE → F: P constant, the gas shrinks by 4 L,\n\n$$W_{EF}=-3\\times10^5\\times4\\times10^{-3}$$\n\n$$=-1200\\ \\text{J}$$\n\n**(c)**\n\n$$\\boxed{W=2000-1200=800\\ \\text{J}}$$\n\nIt is the area of the triangle:\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 152\" role=\"img\" aria-label=\"The same graph with the triangle between the lines shaded\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M101.7,42.5L228.3,92.5L101.7,92.5Z\" fill=\"#E0B400\" fill-opacity=\"0.8\" stroke=\"none\"/><path d=\"M70,130L263.5,130\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M270,130L263.5,132.9L263.5,127.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M70,130L70,26.5\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M70,20L72.9,26.5L67.1,26.5Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"268\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"66\" y=\"28\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M101.7,42.5L228.3,92.5\" stroke-width=\"2.4\"/><path d=\"M175.5,71.7L165.7,72.1L168.6,64.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M228.3,92.5L101.7,92.5\" stroke-width=\"2.4\"/><path d=\"M154.2,92.5L163.2,88.5L163.2,96.5Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"101.7\" cy=\"42.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"228.3\" cy=\"92.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"101.7\" cy=\"92.5\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"113.7\" y=\"39.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">D</text><text x=\"240.3\" y=\"96.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"111.7\" y=\"107.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><path d=\"M101.7,128L101.7,133\" stroke-width=\"1\"/><text x=\"101.7\" y=\"144\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M228.3,128L228.3,133\" stroke-width=\"1\"/><text x=\"228.3\" y=\"144\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M67,92.5L72,92.5\" stroke-width=\"1\"/><text x=\"64\" y=\"96.5\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M67,42.5L72,42.5\" stroke-width=\"1\"/><text x=\"64\" y=\"46.5\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">7</text>\n</svg>\n<figcaption>The triangle is the net work.</figcaption>\n</figure>\n\n**(d)** ΔU = μC<sub>V</sub>ΔT = (5/2)Δ(PV). In D, PV = 700 J; in E, PV = 1500 J.\n\n$$\\Delta U=2.5\\times800=2000\\ \\text{J}$$\n\n$$\\Delta Q=2000+2000$$\n\n$$\\boxed{\\Delta Q=4000\\ \\text{J}}$$\n\n:::tip Your answer must contain\n- the minus sign for the compression\n- litre changed to m³\n- ΔU from PV, not from the area\n:::\n\n**Marks are lost for:** adding 1200 J in place of subtracting it."
+ },
+ {
+  "id": "phy11-11-q30",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Isothermal and adiabatic expansion",
+  "stem": "(a) Define isothermal and adiabatic process. (b) 1 mol of an ideal gas (γ = 1.4) at 300 K doubles its volume, once isothermally and once adiabatically. Find the work in both cases. ($\\ln2=0.693$, $2^{0.4}=1.32$, R = 8.31 J mol⁻¹ K⁻¹) (c) Why is the first larger?",
+  "hint": "For the adiabatic work find T₂ first.",
+  "scheme": [
+   {
+    "step": "Two definitions",
+    "marks": 1
+   },
+   {
+    "step": "1.73 kJ",
+    "marks": 1
+   },
+   {
+    "step": "T₂ = 227 K",
+    "marks": 1
+   },
+   {
+    "step": "1.51 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Reason: the gas cools, P falls faster",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** <u>Isothermal</u>: the temperature stays constant. <u>Adiabatic</u>: no heat passes between system and surroundings.\n\n**(b) Isothermal:**\n\n$$W=\\mu RT\\ln\\frac{V_2}{V_1}$$\n\n$$=8.31\\times300\\times0.693$$\n\n$$\\boxed{W=1.73\\ \\text{kJ}}$$\n\n**Adiabatic:** TV<sup>γ−1</sup> is constant,\n\n$$T_2=\\frac{300}{1.32}=227.3\\ \\text{K}$$\n\n$$W=\\frac{\\mu R(T_1-T_2)}{\\gamma-1}$$\n\n$$=\\frac{8.31\\times72.7}{0.4}$$\n\n$$\\boxed{W=1.51\\ \\text{kJ}}$$\n\n**(c)** In the isothermal case <u>heat flows in</u> and keeps the gas warm. In the adiabatic case the gas <mark>cools, so its pressure falls faster</mark> and the area under the curve is smaller.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Isotherm and adiabat through one point: the adiabat is steeper on both sides\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,150L287.5,150\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M294,150L287.5,152.9L287.5,147.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,150L44,22.5\" stroke-width=\"1.3\" stroke=\"currentColor\" stroke-linecap=\"butt\"/><path d=\"M44,16L46.9,22.5L41.1,22.5Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"292\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">V</text><text x=\"40\" y=\"24\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M88,32.9L92.4,43.5L96.8,52.4L101.2,59.9L105.6,66.4L110,71.9L114.4,76.8L118.8,81.1L123.2,84.9L127.6,88.4L132,91.5L136.4,94.2L140.8,96.8L145.2,99.1L149.6,101.2L154,103.2L158.4,105L162.8,106.6L167.2,108.2L171.6,109.6L176,111L180.4,112.2L184.8,113.4L189.2,114.5L193.6,115.6L198,116.5L202.4,117.5L206.8,118.4L211.2,119.2L215.6,120L220,120.7L224.4,121.4L228.8,122.1L233.2,122.8L237.6,123.4L242,124L246.4,124.5L250.8,125.1L255.2,125.6L259.6,126.1L264,126.6\" stroke-width=\"2.2\" class=\"u\"/><path d=\"M98.4,29.3L102.5,41.1L106.7,51L110.8,59.5L115,66.8L119.1,73.2L123.2,78.7L127.4,83.6L131.5,88L135.7,91.9L139.8,95.3L143.9,98.5L148.1,101.3L152.2,103.9L156.4,106.3L160.5,108.4L164.6,110.4L168.8,112.3L172.9,113.9L177.1,115.5L181.2,116.9L185.3,118.3L189.5,119.6L193.6,120.7L197.8,121.8L201.9,122.8L206,123.8L210.2,124.7L214.3,125.6L218.5,126.4L222.6,127.2L226.7,127.9L230.9,128.6L235,129.2L239.2,129.8L243.3,130.4L247.4,131L251.6,131.5L255.7,132L259.9,132.5L264,132.9\" stroke-width=\"2.8\"/><circle cx=\"143.7\" cy=\"98.3\" r=\"4.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"151.7\" y=\"92.3\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"269\" y=\"127.6\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T fixed</text><text x=\"269\" y=\"141.9\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Q = 0</text><text x=\"150\" y=\"34\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">squeezed: warmer, so P is higher</text><path d=\"M147,31L107,40\" stroke-width=\"0.9\"/><text x=\"180\" y=\"72\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">let out: colder, so P is lower</text><path d=\"M214,76L214,106\" stroke-width=\"0.9\"/>\n</svg>\n<figcaption>1 mol of air through S. The adiabatic curve is steeper by the factor γ.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- both definitions\n- T₂ = 227 K\n- the comparison of the pressures\n:::\n\n**Marks are lost for:** using T₁ in the adiabatic formula with ln."
+ },
+ {
+  "id": "phy11-11-q31",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Second law",
+  "stem": "(a) What does the first law not tell us? Give one example. (b) State the second law in the forms of Kelvin–Planck and Clausius. (c) An engine takes in 800 J of heat in each cycle and does 200 J of work. Find its efficiency and the heat given out. (d) Give the two causes of irreversibility.",
+  "hint": "Direction, two “sole results”, one energy bill.",
+  "scheme": [
+   {
+    "step": "Direction, with an example",
+    "marks": 1
+   },
+   {
+    "step": "Kelvin–Planck",
+    "marks": 1
+   },
+   {
+    "step": "Clausius",
+    "marks": 1
+   },
+   {
+    "step": "25 %, 600 J",
+    "marks": 1
+   },
+   {
+    "step": "Two causes",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** The first law only demands that energy is conserved. It <u>does not give the direction</u> of a process. A book on a table never jumps up while the table cools, though the energy would be there.\n\n**(b)** <u>Kelvin–Planck</u>: no process is possible whose <mark>sole result</mark> is the absorption of heat from a reservoir and its complete conversion into work.\n\n<u>Clausius</u>: no process is possible whose <mark>sole result</mark> is the transfer of heat from a colder to a hotter body.\n\n**(c)**\n\n$$\\eta=\\frac W{Q_1}=\\frac{200}{800}$$\n\n$$\\boxed{\\eta=25\\ \\%}$$\n\nIn a cycle ΔU = 0:\n\n$$\\boxed{Q_2=800-200=600\\ \\text{J}}$$\n\n**(d)** 1. The system passes through <u>non-equilibrium</u> states (free expansion, explosion). 2. <u>Dissipation</u>: friction, viscosity.\n\n:::tip Your answer must contain\n- “sole result” in both statements\n- ΔU = 0 for a cycle\n- both causes\n:::\n\n**Marks are lost for:** leaving out “sole result”: then the statements are false."
+ },
+ {
+  "id": "phy11-11-q32",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Three heatings of one gas",
+  "stem": "2 mol of an ideal gas with $C_V=\\frac52R$ are at 300 K and 1.0 × 10⁵ Pa. The gas is (a) heated at constant volume to 450 K, (b) heated from the same start at constant pressure to 450 K. Find Q, ΔU and W for both. (c) Explain why one heat is larger. (R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "ΔU is the same in both cases.",
+  "scheme": [
+   {
+    "step": "ΔU = 6.23 kJ",
+    "marks": 1
+   },
+   {
+    "step": "(a) W = 0, Q = 6.23 kJ",
+    "marks": 1
+   },
+   {
+    "step": "(b) W = 2.49 kJ",
+    "marks": 1
+   },
+   {
+    "step": "(b) Q = 8.73 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**Given:** μ = 2, ΔT = 150 K\n\n**Rise of internal energy**, the same for both:\n\n$$\\Delta U=\\mu C_V\\Delta T$$\n\n$$=2\\times20.8\\times150=6.23\\ \\text{kJ}$$\n\n**(a) V constant:** <u>W = 0</u>\n\n$$\\boxed{Q=\\Delta U=6.23\\ \\text{kJ}}$$\n\n**(b) P constant:**\n\n$$W=\\mu R\\Delta T$$\n\n$$=2\\times8.31\\times150=2.49\\ \\text{kJ}$$\n\n$$\\boxed{Q=\\Delta U+W=8.73\\ \\text{kJ}}$$\n\n**(c)** <mark>At constant pressure the gas also expands and does work.</mark> The heat must pay for that as well: for each mole and kelvin R more, C<sub>P</sub> − C<sub>V</sub> = R.\n\n:::tip Your answer must contain\n- the same ΔU, with the reason (U depends on T)\n- W = 0 and W = μRΔT\n- the explanation in words\n:::\n\n**Marks are lost for:** using 450 K in place of the difference 150 K."
+ }
+]

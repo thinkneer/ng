@@ -3219,6 +3219,14 @@
       "11",
       "12"
      ]
+    },
+    {
+     "meaning": "A quantity such as P, T or density that stays the same when the system is cut in two.",
+     "example": "Half a cup of tea has the same temperature: temperature is intensive.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "opposites": [
@@ -3421,6 +3429,14 @@
      "meaning": "The sum of all kinds of energy of the particles of a system. Only its change, ΔU = q + w, can be measured.",
      "example": "Squeezing the air in a pump raises its internal energy.",
      "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "The kinetic and potential energy of all the molecules of a body, without the motion of the body as a whole. For an ideal gas it depends only on temperature.",
+     "example": "A flying ball has no more internal energy than the same ball at rest.",
+     "subject": "physics",
      "classes": [
       "11"
      ]
@@ -4012,6 +4028,28 @@
    ]
   },
   {
+   "id": "irreversible-process",
+   "word": "irreversible process",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-ri-VUR-suh-bul PROH-ses",
+   "short": "a change that cannot be undone without a trace",
+   "senses": [
+    {
+     "meaning": "A process after which system and surroundings cannot both be brought back to where they were. All natural processes are irreversible.",
+     "example": "The mixing of milk and tea is an irreversible process.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "reversible-process",
+    "second-law-of-thermodynamics"
+   ]
+  },
+  {
    "id": "islets-of-langerhans",
    "word": "islets of Langerhans",
    "kind": "term",
@@ -4035,6 +4073,29 @@
    ]
   },
   {
+   "id": "isobaric",
+   "word": "isobaric",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-BAR-ik",
+   "short": "at constant pressure",
+   "senses": [
+    {
+     "meaning": "Describing a process in which the pressure stays the same.",
+     "example": "A gas warmed under a free piston expands in an isobaric process.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek isos, equal, and baros, weight.",
+   "related": [
+    "isochoric",
+    "isothermal"
+   ]
+  },
+  {
    "id": "isobilateral",
    "word": "isobilateral",
    "kind": "term",
@@ -4055,6 +4116,29 @@
    "related": [
     "dorsiventral",
     "mesophyll"
+   ]
+  },
+  {
+   "id": "isochoric",
+   "word": "isochoric",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-soh-KOR-ik",
+   "short": "at constant volume",
+   "senses": [
+    {
+     "meaning": "Describing a process in which the volume does not change, so that no work is done by the gas.",
+     "example": "Heating a closed can is an isochoric process.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek isos, equal, and khora, space.",
+   "related": [
+    "isobaric",
+    "isothermal"
    ]
   },
   {
@@ -4206,6 +4290,29 @@
    "origin": "Greek isos, \"equal\", + morphe, \"form\".",
    "related": [
     "potash-alum"
+   ]
+  },
+  {
+   "id": "isotherm",
+   "word": "isotherm",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EYE-soh-thurm",
+   "short": "a curve of equal temperature",
+   "senses": [
+    {
+     "meaning": "A curve on the P–V graph that joins all states with the same temperature. On a weather map, a line through places of equal temperature.",
+     "example": "The isotherm of a hotter gas lies higher.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek isos, equal, and therme, heat.",
+   "related": [
+    "isothermal",
+    "equation-of-state"
    ]
   },
   {
@@ -6420,6 +6527,14 @@
      "meaning": "Describing a process in which the temperature of the system stays the same. For an ideal gas ΔU is then zero.",
      "example": "In an isothermal expansion heat flows in to pay for the work.",
      "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "At constant temperature. An ideal gas then turns all the heat it takes in into work.",
+     "example": "A slow expansion in a large water bath is isothermal.",
+     "subject": "physics",
      "classes": [
       "11"
      ]

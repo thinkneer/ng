@@ -2939,6 +2939,28 @@
    ]
   },
   {
+   "id": "equation-of-state",
+   "word": "equation of state",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-KWAY-zhun uv STAYT",
+   "short": "the rule that ties P, V and T together",
+   "senses": [
+    {
+     "meaning": "The relation between the state variables of a system in equilibrium. For an ideal gas it is PV = μRT.",
+     "example": "With the equation of state, two quantities give the third.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "state-variable",
+    "isotherm"
+   ]
+  },
+  {
    "id": "equational-division",
    "word": "equational division",
    "kind": "term",
@@ -4139,6 +4161,14 @@
      "meaning": "A property whose value grows with the amount of matter in the system, such as mass, volume, internal energy or enthalpy.",
      "example": "Halve the sample and every extensive property is halved.",
      "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "A quantity such as V, U or mass that is halved when the system is cut into two equal halves.",
+     "example": "Volume is extensive, pressure is not.",
+     "subject": "physics",
      "classes": [
       "11"
      ]
