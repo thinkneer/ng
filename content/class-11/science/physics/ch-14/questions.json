@@ -1,0 +1,873 @@
+[
+ {
+  "id": "phy11-14-q01",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "What a wave carries",
+  "stem": "A wave runs along a rope. From one end to the other it carries",
+  "hint": "Think of the cork on the pond.",
+  "options": [
+   "rope",
+   "energy, but no rope",
+   "both rope and energy",
+   "neither rope nor energy"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) energy, but no rope.** Each piece of rope swings about its own place and hands the push on."
+ },
+ {
+  "id": "phy11-14-q02",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Into another medium",
+  "stem": "Sound passes from air into water. Which quantity stays the same?",
+  "hint": "What does the source decide?",
+  "options": [
+   "speed",
+   "wavelength",
+   "frequency",
+   "speed and wavelength"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) frequency.** Every squeeze that arrives is handed on, so as many pass each second. The speed grows, and with it the wavelength."
+ },
+ {
+  "id": "phy11-14-q03",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reading the equation",
+  "stem": "The speed of the wave y = 0.02 sin (4πx − 200πt), in SI units, is",
+  "hint": "The number before t over the number before x.",
+  "options": [
+   "0.02 m/s",
+   "50 m/s",
+   "200 m/s",
+   "800 m/s"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 50 m/s.** v = ω/k = 200π/4π = 50 m/s, towards +x."
+ },
+ {
+  "id": "phy11-14-q04",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed on a string",
+  "stem": "The tension in a string is made four times as large. The speed of a wave on it becomes",
+  "hint": "The tension stands under a root.",
+  "options": [
+   "half as large",
+   "twice as large",
+   "four times as large",
+   "sixteen times as large"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) twice as large.** v is proportional to √T, and √4 = 2."
+ },
+ {
+  "id": "phy11-14-q05",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed of sound and pressure",
+  "stem": "The pressure of the air is doubled at constant temperature. The speed of sound in it",
+  "hint": "What happens to ρ?",
+  "options": [
+   "is halved",
+   "becomes √2 times as large",
+   "is doubled",
+   "stays the same"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) stays the same.** The density doubles too, so P/ρ in √(γP/ρ) does not change."
+ },
+ {
+  "id": "phy11-14-q06",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Nodes and antinodes",
+  "stem": "In a standing wave the two running waves have λ = 60 cm. The distance from a node to the next antinode is",
+  "hint": "Half a wavelength is one whole loop.",
+  "options": [
+   "15 cm",
+   "30 cm",
+   "60 cm",
+   "120 cm"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 15 cm.** Node to node is λ/2 = 30 cm; the antinode lies half way."
+ },
+ {
+  "id": "phy11-14-q07",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Open and closed pipes",
+  "stem": "A pipe closed at one end has the fundamental frequency 250 Hz. The closed end is opened. The fundamental frequency is now",
+  "hint": "Compare v/4L with v/2L.",
+  "options": [
+   "125 Hz",
+   "250 Hz",
+   "500 Hz",
+   "750 Hz"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 500 Hz.** From v/4L it becomes v/2L: twice as high."
+ },
+ {
+  "id": "phy11-14-q08",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Beats",
+  "stem": "Tuning forks of 256 Hz and 260 Hz sound together. One hears",
+  "hint": "Average and difference.",
+  "options": [
+   "two notes side by side",
+   "a note of 258 Hz, 4 times loud each second",
+   "a note of 258 Hz, 2 times loud each second",
+   "a note of 516 Hz, 4 times loud each second"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) a note of 258 Hz, 4 times loud each second.** The average sounds, the difference beats."
+ },
+ {
+  "id": "phy11-14-q09",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Transverse waves in gases",
+  "stem": "**Assertion (A):** Transverse mechanical waves cannot travel through a gas.<br>**Reason (R):** A gas does not spring back when its layers are shifted sideways.",
+  "hint": "What pulls back in a transverse wave?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Without a force that pulls the layers back sideways there is no swing across the wave."
+ },
+ {
+  "id": "phy11-14-q10",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Moist air",
+  "stem": "**Assertion (A):** Sound runs a little faster in moist air than in dry air of the same temperature.<br>**Reason (R):** A water molecule is heavier than the average molecule of air.",
+  "hint": "Compare 18 with 29.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** R is false: water has the molar mass 18, air about 29. Moist air is lighter, and that is why A is true."
+ },
+ {
+  "id": "phy11-14-q11",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Sound in steel",
+  "stem": "**Assertion (A):** Sound runs faster in steel than in air because steel is denser.<br>**Reason (R):** The speed of a longitudinal wave grows with the stiffness of the medium.",
+  "hint": "Is ρ above or below the line?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A large density alone makes the wave slower: v = √(Y/ρ). Steel wins because its stiffness is so very much larger."
+ },
+ {
+  "id": "phy11-14-q12",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Phase difference",
+  "stem": "A wave is given by y = 3.0 cos 2π (8.0 t − 0.010 x), with x and y in cm and t in s. Find the phase difference of two points that are (a) 25 cm, (b) 50 cm apart.",
+  "hint": "Read λ first.",
+  "scheme": [
+   {
+    "step": "λ = 100 cm, Δφ = 2πΔx/λ",
+    "marks": 1
+   },
+   {
+    "step": "(a) π/2, (b) π",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Compare** with y = a cos 2π (νt − x/λ): <u>1/λ = 0.010 cm⁻¹</u>, so λ = 100 cm.\n\n$$\\Delta\\phi=\\frac{2\\pi}\\lambda\\,\\Delta x$$\n\n**(a)**\n\n$$\\Delta\\phi=2\\pi\\times\\frac{25}{100}$$\n\n$$\\boxed{\\Delta\\phi=\\frac\\pi2}$$\n\n**(b)** Half a wavelength:\n\n$$\\boxed{\\Delta\\phi=\\pi}$$\n\n<mark>These two points always swing in opposite directions.</mark>\n\n:::tip Your answer must contain\n- λ = 100 cm\n- the formula for Δφ\n- both answers in radians\n:::\n\n**Marks are lost for:** taking 0.010 for k: the 2π stands in front of the bracket."
+ },
+ {
+  "id": "phy11-14-q13",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Time along a rope",
+  "stem": "A rope 12 m long has a mass of 3.0 kg and is stretched with a force of 400 N. One end is jerked sideways. After what time does the jerk reach the other end?",
+  "hint": "μ = m/L, then v.",
+  "scheme": [
+   {
+    "step": "v = √(T/μ) = 40 m/s",
+    "marks": 1
+   },
+   {
+    "step": "t = 0.30 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**Given:** L = 12 m, m = 3.0 kg, T = 400 N\n\n**Mass per metre:** μ = 3.0/12 = 0.25 kg/m\n\n$$v=\\sqrt{\\frac T\\mu}=\\sqrt{\\frac{400}{0.25}}=40\\ \\text{m/s}$$\n\n$$t=\\frac Lv=\\frac{12}{40}$$\n\n$$\\boxed{t=0.30\\ \\text{s}}$$\n\n:::tip Your answer must contain\n- <mark>μ = m/L</mark> before anything else\n- v with its unit\n- the time\n:::\n\n**Marks are lost for:** putting the whole mass under the root."
+ },
+ {
+  "id": "phy11-14-q14",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Which function travels?",
+  "stem": "Say for each function whether it can stand for a travelling wave, a standing wave or neither: (a) y = 3 cos 4x sin 9t, (b) y = 5 sin (2x − 7t) + 12 cos (2x − 7t), (c) y = √(x − vt), (d) y = 2 sin (6x + 5t).",
+  "hint": "Do x and t stand together or apart? Is y finite?",
+  "scheme": [
+   {
+    "step": "(a) standing, (b) travelling",
+    "marks": 1
+   },
+   {
+    "step": "(c) neither, (d) travelling, with reasons",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(a)** <u>Standing wave</u>: x and t stand in separate factors.\n\n**(b)** <u>Travelling wave</u> towards +x: x and t only as 2x − 7t. Together the two parts are one wave of amplitude √(5² + 12²) = 13.\n\n**(c)** <u>Neither</u>: it grows without end, and for x < vt it has no real value. <mark>The form x − vt alone is not enough; y must be finite everywhere.</mark>\n\n**(d)** <u>Travelling wave</u> towards −x.\n\n:::tip Your answer must contain\n- a reason for each function\n- the direction in (b) and (d)\n:::\n\n**Marks are lost for:** calling (c) a wave because it contains x − vt."
+ },
+ {
+  "id": "phy11-14-q15",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Two reasons",
+  "stem": "Give the reason: (a) In a pipe, a place where the air does not move is a place where the pressure changes most. (b) A sitar and a violin play the same note, and yet we can tell them apart.",
+  "hint": "(a) Look at the air on both sides. (b) What else sounds beside the fundamental?",
+  "scheme": [
+   {
+    "step": "(a) air comes from both sides, then leaves to both sides",
+    "marks": 1
+   },
+   {
+    "step": "(b) different mixture of harmonics",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** On the two sides of a displacement node the air moves in <u>opposite directions</u>: first from both sides towards the node, half a period later away from it. <mark>So the air there is squeezed and thinned the most.</mark>\n\n**(b)** Both make the same <u>fundamental frequency</u>, but the higher <u>harmonics</u> are mixed in with different strengths. The mixture gives the sound its quality.\n\n:::tip Your answer must contain\n- opposite motion on the two sides\n- the word harmonics\n:::\n\n**Marks are lost for:** repeating the question instead of giving a reason."
+ },
+ {
+  "id": "phy11-14-q16",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Beats and tuning",
+  "stem": "String A sounds at 300 Hz. With string B it gives 4 beats a second. The tension of B is raised slightly, and the beats fall to 2 a second. What was the frequency of B at first?",
+  "hint": "More tension means a higher note.",
+  "scheme": [
+   {
+    "step": "296 Hz or 304 Hz",
+    "marks": 1
+   },
+   {
+    "step": "296 Hz, with the reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**4 beats:** ν<sub>B</sub> = 300 ± 4, so 296 Hz or 304 Hz.\n\n**More tension** <u>raises</u> ν<sub>B</sub>, because ν is proportional to √T.\n\nIf B had been at 304 Hz, it would move away from 300 Hz and the beats would become more. <mark>They became fewer, so B was below A.</mark>\n\n$$\\boxed{\\nu_B=296\\ \\text{Hz}}$$\n\n:::tip Your answer must contain\n- both possible values\n- the effect of the tension\n- why one value is ruled out\n:::\n\n**Marks are lost for:** the bare number 296 without the argument."
+ },
+ {
+  "id": "phy11-14-q17",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Ultrasound in tissue",
+  "stem": "A scanner works at 4.0 MHz. Sound runs at 1.6 km/s in the tissue. (a) Find the wavelength. (b) Why is a scanner for small details built for a higher frequency?",
+  "hint": "Details smaller than λ do not show.",
+  "scheme": [
+   {
+    "step": "λ = 0.40 mm",
+    "marks": 1
+   },
+   {
+    "step": "Higher ν, shorter λ, finer details",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**(a)**\n\n$$\\lambda=\\frac v\\nu=\\frac{1.6\\times10^3}{4.0\\times10^6}$$\n\n$$\\boxed{\\lambda=4.0\\times10^{-4}\\ \\text{m}=0.40\\ \\text{mm}}$$\n\n**(b)** The speed is fixed by the tissue. So a <u>higher frequency gives a shorter wavelength</u>, and <mark>a wave can show only details that are not much smaller than its wavelength</mark>.\n\n:::tip Your answer must contain\n- km/s and MHz changed into SI units\n- speed fixed by the medium\n:::\n\n**Marks are lost for:** a wrong power of ten."
+ },
+ {
+  "id": "phy11-14-q18",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reading a wave equation",
+  "stem": "A wave on a string is y = 0.040 sin (5πx − 200πt + π/3), in SI units. Find (a) its direction, wavelength and frequency, (b) its speed, (c) the greatest speed of a point of the string.",
+  "hint": "k and ω first.",
+  "scheme": [
+   {
+    "step": "Towards +x, λ = 0.40 m, ν = 100 Hz",
+    "marks": 1
+   },
+   {
+    "step": "v = 40 m/s",
+    "marks": 1
+   },
+   {
+    "step": "aω = 25 m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Compare** with y = a sin (kx − ωt + φ): a = 0.040 m, k = 5π rad/m, ω = 200π rad/s.\n\n**(a)** <u>Opposite signs of kx and ωt</u>: it runs towards **+x**.\n\n$$\\lambda=\\frac{2\\pi}k=\\frac{2\\pi}{5\\pi}$$\n\n$$\\boxed{\\lambda=0.40\\ \\text{m}}$$\n\n$$\\nu=\\frac\\omega{2\\pi}\\quad\\boxed{\\nu=100\\ \\text{Hz}}$$\n\n**(b)**\n\n$$v=\\nu\\lambda=100\\times0.40$$\n\n$$\\boxed{v=40\\ \\text{m/s}}$$\n\n**(c)** <mark>A point of the string makes SHM; its greatest speed is aω.</mark>\n\n$$a\\omega=0.040\\times200\\pi$$\n\n$$\\boxed{25\\ \\text{m/s}}$$\n\n:::tip Your answer must contain\n- the comparison with the standard equation\n- two different speeds in (b) and (c)\n- units\n:::\n\n**Marks are lost for:** giving 40 m/s for the string itself."
+ },
+ {
+  "id": "phy11-14-q19",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Newton and Laplace",
+  "stem": "What did Newton assume about the speed of sound in air, and what does his formula give at 0 °C? How did Laplace correct it? (P = 1.01 × 10⁵ Pa, ρ = 1.29 kg/m³, γ = 1.4)",
+  "hint": "Which bulk modulus belongs to which change?",
+  "scheme": [
+   {
+    "step": "Isothermal, B = P, 280 m/s",
+    "marks": 1
+   },
+   {
+    "step": "Adiabatic with reason, B = γP",
+    "marks": 1
+   },
+   {
+    "step": "331 m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 11 lines · 5 minutes*\n\n**Start:** in a fluid v = √(B/ρ).\n\n**Newton** took the change as <u>isothermal</u>: PV = constant, so B = P.\n\n$$v=\\sqrt{\\frac P\\rho}=\\sqrt{\\frac{1.01\\times10^5}{1.29}}$$\n\n$$=280\\ \\text{m/s}$$\n\nThis is about 15 % less than the measured 331 m/s.\n\n**Laplace:** <mark>squeezing and thinning follow each other so quickly that no heat can flow: the change is adiabatic.</mark> PV<sup>γ</sup> = constant gives <u>B = γP</u>:\n\n$$v=\\sqrt{\\frac{\\gamma P}\\rho}=\\sqrt{1.4}\\times280$$\n\n$$\\boxed{v=331\\ \\text{m/s}}$$\n\n:::tip Your answer must contain\n- both assumptions by name\n- the reason: no time for heat to flow\n- both numbers\n:::\n\n**Marks are lost for:** “Laplace added γ” without saying why."
+ },
+ {
+  "id": "phy11-14-q20",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "What changes the speed of sound",
+  "stem": "Use v = √(γP/ρ) to explain why the speed of sound in air (a) does not depend on the pressure, (b) grows with the temperature, (c) grows with the humidity.",
+  "hint": "Put the gas law in for ρ.",
+  "scheme": [
+   {
+    "step": "P/ρ constant at constant T",
+    "marks": 1
+   },
+   {
+    "step": "v ∝ √T",
+    "marks": 1
+   },
+   {
+    "step": "Moist air has a smaller density",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Gas law** for one mole: PV = RT and ρ = M/V, so P/ρ = RT/M and\n\n$$v=\\sqrt{\\frac{\\gamma RT}M}$$\n\n**(a) Pressure:** at constant temperature <u>ρ grows in step with P</u>. P/ρ stays the same, and so does v.\n\n**(b) Temperature:** γ, R and M are constant, so <mark>v ∝ √T</mark> with T in kelvin.\n\n**(c) Humidity:** water vapour (M = 18) takes the place of heavier air (M ≈ 29). <u>Moist air has a smaller density</u> at the same pressure, so v is larger.\n\n:::tip Your answer must contain\n- P/ρ = RT/M\n- kelvin\n- 18 compared with 29\n:::\n\n**Marks are lost for:** “moist air is heavier”: it is lighter."
+ },
+ {
+  "id": "phy11-14-q21",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Interference",
+  "stem": "Two waves y₁ = 4.0 sin (kx − ωt) and y₂ = 4.0 sin (kx − ωt + φ), in cm, run along the same string. Find the resulting wave and its amplitude for φ = π/3 and for φ = π.",
+  "hint": "sin A + sin B.",
+  "scheme": [
+   {
+    "step": "y = 2a cos ½φ sin (kx − ωt + ½φ)",
+    "marks": 1
+   },
+   {
+    "step": "6.9 cm for π/3",
+    "marks": 1
+   },
+   {
+    "step": "0 for π, destructive",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Superposition:** y = y₁ + y₂. With\n\n$$\\sin A+\\sin B=2\\sin\\tfrac{A+B}2\\cos\\tfrac{A-B}2$$\n\n$$y=2a\\cos\\frac\\phi2\\,\\sin\\left(kx-\\omega t+\\frac\\phi2\\right)$$\n\n<mark>The same k and ω: again a wave running along +x, with the amplitude 2a cos ½φ.</mark>\n\n**φ = π/3:**\n\n$$8.0\\cos30°$$\n\n$$\\boxed{6.9\\ \\text{cm}}$$\n\n**φ = π:**\n\n$$8.0\\cos90°$$\n\n$$\\boxed{0}$$\n\nThe waves are opposite and cancel: <u>destructive interference</u>.\n\n:::tip Your answer must contain\n- the superposition written as a sum\n- the amplitude 2a cos ½φ\n- the name of the second case\n:::\n\n**Marks are lost for:** adding the amplitudes to 8.0 cm in both cases."
+ },
+ {
+  "id": "phy11-14-q22",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A stretched wire",
+  "stem": "A wire 0.80 m long with a mass of 32 g is stretched between two rigid supports. Its fundamental frequency is 50 Hz. Find (a) the speed of the waves on it, (b) the tension.",
+  "hint": "One loop: L = λ/2.",
+  "scheme": [
+   {
+    "step": "λ = 1.6 m",
+    "marks": 1
+   },
+   {
+    "step": "v = 80 m/s",
+    "marks": 1
+   },
+   {
+    "step": "T = 256 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** L = 0.80 m, m = 0.032 kg, ν₁ = 50 Hz\n\n**(a)** In the fundamental mode <u>one loop fits: L = λ/2</u>, so λ = 1.60 m.\n\n$$v=\\nu\\lambda=50\\times1.60$$\n\n$$\\boxed{v=80\\ \\text{m/s}}$$\n\n**(b)** Mass per metre:\n\n$$\\mu=\\frac{0.032}{0.80}=0.040\\ \\text{kg/m}$$\n\nFrom v = √(T/μ): <mark>T = μv²</mark>\n\n$$T=0.040\\times80^2$$\n\n$$\\boxed{T=256\\ \\text{N}\\approx2.6\\times10^2\\ \\text{N}}$$\n\n:::tip Your answer must contain\n- λ = 2L with its reason\n- μ in kg/m\n- T = μv²\n:::\n\n**Marks are lost for:** λ = L for the fundamental."
+ },
+ {
+  "id": "phy11-14-q23",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A standing wave",
+  "stem": "A string of 6.0 m, fixed at both ends, swings as y = 0.080 sin (πx/2) cos (100πt), in SI units. Its mass is 0.12 kg. Find (a) λ, ν and v of the two running waves, (b) the number of loops, (c) the tension.",
+  "hint": "sin kx cos ωt: k = π/2.",
+  "scheme": [
+   {
+    "step": "λ = 4.0 m, ν = 50 Hz, v = 200 m/s",
+    "marks": 1
+   },
+   {
+    "step": "3 loops",
+    "marks": 1
+   },
+   {
+    "step": "T = 800 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 5 minutes*\n\n**Compare** with y = 2a sin kx cos ωt.\n\n**(a)** k = π/2 rad/m and ω = 100π rad/s:\n\n$$\\lambda=\\frac{2\\pi}k=4.0\\ \\text{m}$$\n\n$$\\nu=\\frac\\omega{2\\pi}=50\\ \\text{Hz}$$\n\n$$\\boxed{v=\\nu\\lambda=200\\ \\text{m/s}}$$\n\n**(b)** <u>One loop is λ/2 = 2.0 m long</u>:\n\n$$\\boxed{\\frac{6.0}{2.0}=3\\ \\text{loops}}$$\n\n**(c)** μ = 0.12/6.0 = 0.020 kg/m\n\n$$T=\\mu v^2=0.020\\times200^2$$\n\n$$\\boxed{T=800\\ \\text{N}}$$\n\n<mark>The standing wave itself does not run; v belongs to the two waves it is made of.</mark>\n\n:::tip Your answer must contain\n- the comparison with 2a sin kx cos ωt\n- one loop = λ/2\n- T = μv²\n:::\n\n**Marks are lost for:** counting whole wavelengths instead of loops."
+ },
+ {
+  "id": "phy11-14-q24",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Resonance tube",
+  "stem": "A tuning fork of 512 Hz is held over a tube with water. The tube is loud when the air column is 16.0 cm long and next when it is 49.6 cm long. Find (a) the speed of sound, (b) how far outside the open end the antinode lies.",
+  "hint": "From loud to loud is half a wavelength.",
+  "scheme": [
+   {
+    "step": "l₂ − l₁ = λ/2, λ = 0.672 m",
+    "marks": 1
+   },
+   {
+    "step": "v = 344 m/s",
+    "marks": 1
+   },
+   {
+    "step": "λ/4 − l₁ = 0.8 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Node at the water, antinode at the open end:** l₁ = λ/4 and l₂ = 3λ/4, each short by the same small end piece e.\n\n**(a)** <mark>In the difference e drops out:</mark>\n\n$$\\frac\\lambda2=49.6-16.0=33.6\\ \\text{cm}$$\n\n$$v=\\nu\\lambda=512\\times0.672$$\n\n$$\\boxed{v=344\\ \\text{m/s}}$$\n\n**(b)** <u>l₁ + e = λ/4</u>:\n\n$$e=\\frac{67.2}4-16.0$$\n\n$$\\boxed{e=0.8\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- λ/2 as the difference\n- metres in v = νλ\n- l₁ + e = λ/4\n:::\n\n**Marks are lost for:** v = 4νl₁, which carries the end error with it."
+ },
+ {
+  "id": "phy11-14-q25",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Which harmonic?",
+  "stem": "A pipe 25 cm long is closed at one end. (a) Which of its harmonics answers to a source of 1020 Hz? (b) Does the same source find resonance when both ends are open? (v = 340 m/s)",
+  "hint": "ν₁ first, then divide.",
+  "scheme": [
+   {
+    "step": "ν₁ = 340 Hz",
+    "marks": 1
+   },
+   {
+    "step": "Third harmonic, allowed",
+    "marks": 1
+   },
+   {
+    "step": "Open: ν₁ = 680 Hz, 1.5 times, no",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a) Closed at one end:**\n\n$$\\nu_1=\\frac v{4L}=\\frac{340}{4\\times0.25}=340\\ \\text{Hz}$$\n\n$$\\frac{1020}{340}=3$$\n\n3 is odd, and a closed pipe has <u>all odd harmonics</u>:\n\n$$\\boxed{\\text{third harmonic}}$$\n\n**(b) Open at both ends:**\n\n$$\\nu_1=\\frac v{2L}=680\\ \\text{Hz}$$\n\n$$\\frac{1020}{680}=1.5$$\n\n<mark>Not a whole number: no resonance.</mark>\n\n:::tip Your answer must contain\n- both fundamentals\n- the ratio in each case\n- the word odd in (a)\n:::\n\n**Marks are lost for:** answering (b) without a number."
+ },
+ {
+  "id": "phy11-14-q26",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Stone and splash",
+  "stem": "A stone is dropped from a cliff 80 m above the sea. After what time is the splash heard at the top? (g = 10 m s⁻², speed of sound 340 m/s)",
+  "hint": "Two trips, two kinds of motion.",
+  "scheme": [
+   {
+    "step": "Fall: 4.0 s",
+    "marks": 1
+   },
+   {
+    "step": "Sound: 0.24 s",
+    "marks": 1
+   },
+   {
+    "step": "Sum 4.2 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\n**Stone** (<u>speeds up</u>):\n\n$$h=\\tfrac12gt_1^2$$\n\n$$t_1=\\sqrt{\\frac{2\\times80}{10}}=4.0\\ \\text{s}$$\n\n**Sound** (<u>steady speed</u>):\n\n$$t_2=\\frac{80}{340}=0.24\\ \\text{s}$$\n\n**Together:**\n\n$$\\boxed{t=4.2\\ \\text{s}}$$\n\n<mark>The sound adds only about 6 %, because it is so much faster than the stone.</mark>\n\n:::tip Your answer must contain\n- two separate times\n- the right formula for each part\n:::\n\n**Marks are lost for:** using v = d/t for the falling stone."
+ },
+ {
+  "id": "phy11-14-q27",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Running and standing waves",
+  "stem": "Give three differences between a progressive and a standing wave. Write an equation for each.",
+  "hint": "Energy, amplitude, phase.",
+  "scheme": [
+   {
+    "step": "Both equations",
+    "marks": 1
+   },
+   {
+    "step": "Energy and amplitude",
+    "marks": 1
+   },
+   {
+    "step": "Phase",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Equations:** progressive y = a sin (kx − ωt); standing y = 2a sin kx cos ωt.\n\n1. **Energy:** a progressive wave <u>carries energy on</u>; in a standing wave the energy stays in the loops.\n2. **Amplitude:** in a progressive wave all particles have the <u>same amplitude</u>; in a standing wave it goes from 0 at the nodes to 2a at the antinodes.\n3. **Phase:** in a progressive wave the phase changes from particle to particle; <mark>in a standing wave all particles of one loop swing in the same phase</mark>, and those of the next loop are opposite.\n\n:::tip Your answer must contain\n- the same feature compared in both waves\n- the words node and antinode\n:::\n\n**Marks are lost for:** three facts about one wave and none about the other."
+ },
+ {
+  "id": "phy11-14-q28",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "As fast as sound",
+  "stem": "A steel wire is 10 m long and has a mass of 0.80 kg. (a) With what tension do transverse waves run along it as fast as sound in air, 340 m/s? (b) The wire tears at 1.2 × 10⁴ N. How fast can a transverse wave run on it at best?",
+  "hint": "T = μv².",
+  "scheme": [
+   {
+    "step": "μ = 0.080 kg/m",
+    "marks": 1
+   },
+   {
+    "step": "T = 9.2 × 10³ N",
+    "marks": 1
+   },
+   {
+    "step": "v = 3.9 × 10² m/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Mass per metre:** μ = 0.80/10 = 0.080 kg/m\n\n**(a)** From v = √(T/μ):\n\n$$T=\\mu v^2=0.080\\times340^2$$\n\n$$\\boxed{T=9.2\\times10^3\\ \\text{N}}$$\n\n**(b)** <u>The largest tension gives the largest speed</u>:\n\n$$v=\\sqrt{\\frac{1.2\\times10^4}{0.080}}$$\n\n$$\\boxed{v=3.9\\times10^2\\ \\text{m/s}}$$\n\n<mark>Longitudinal waves in the same wire run at about 5000 m/s</mark>: they use the stiffness of the steel, not the tension.\n\n:::tip Your answer must contain\n- μ = m/L\n- T = μv² solved before the numbers\n- units\n:::\n\n**Marks are lost for:** forgetting to square 340."
+ },
+ {
+  "id": "phy11-14-q29",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Looking inside with sound",
+  "stem": "An ultrasound scanner sends short sounds of 3.5 MHz into the body and listens for echoes. In soft tissue sound runs at 1540 m/s, in air at 340 m/s. Between the probe and the skin a gel is spread. One echo from a boundary comes back 65 microseconds after the sound was sent.",
+  "hint": "The echo runs the way twice.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What changes, and what does not, when the sound passes from the tissue into bone, where it runs faster?",
+    "model_answer": "The <u>frequency stays</u> 3.5 MHz. The speed is larger, so by λ = v/ν <mark>the wavelength is longer</mark>.",
+    "scheme": [
+     {
+      "step": "ν same, λ longer",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the wavelength in soft tissue and the depth of the boundary.",
+    "model_answer": "$$\\lambda=\\frac{1540}{3.5\\times10^6}$$\n\n$$\\boxed{\\lambda=0.44\\ \\text{mm}}$$\n\n<u>There and back</u> is 2d:\n\n$$d=\\frac{vt}2=\\frac{1540\\times65\\times10^{-6}}2$$\n\n$$\\boxed{d=5.0\\ \\text{cm}}$$",
+    "scheme": [
+     {
+      "step": "λ = 0.44 mm",
+      "marks": 1
+     },
+     {
+      "step": "d = 5.0 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Why is the gel needed?",
+    "model_answer": "Air and skin are so different that <mark>nearly all of the sound would be reflected at a layer of air</mark>. The gel drives the air out and lets the sound in.",
+    "scheme": [
+     {
+      "step": "Reflection at the air layer",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 6 for (B), 2 for (C) · 8 minutes*\n\n**(A)** The <u>frequency stays</u> 3.5 MHz. The speed is larger, so by λ = v/ν <mark>the wavelength is longer</mark>.\n\n**(B)** $$\\lambda=\\frac{1540}{3.5\\times10^6}$$\n\n$$\\boxed{\\lambda=0.44\\ \\text{mm}}$$\n\n<u>There and back</u> is 2d:\n\n$$d=\\frac{vt}2=\\frac{1540\\times65\\times10^{-6}}2$$\n\n$$\\boxed{d=5.0\\ \\text{cm}}$$\n\n**(C)** Air and skin are so different that <mark>nearly all of the sound would be reflected at a layer of air</mark>. The gel drives the air out and lets the sound in.\n\n:::tip Your answer must contain\n- frequency unchanged\n- half of the way in (B)\n- reflection as the reason in (C)\n:::\n\n**Marks are lost for:** a depth of 10 cm: that is the way there and back."
+ },
+ {
+  "id": "phy11-14-q30",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "One string, many notes",
+  "stem": "A musician tunes a string that is 75 cm long between its fixed ends. It has a mass of 0.50 g per metre and shall give a fundamental note of 300 Hz. Later the string is pressed against a fret, so that only a part of it can swing.",
+  "hint": "ν₁ = v/2L.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "How fast do the waves run on the string?",
+    "model_answer": "$$v=2L\\nu_1=2\\times0.75\\times300$$\n\n$$\\boxed{v=450\\ \\text{m/s}}$$",
+    "scheme": [
+     {
+      "step": "v = 2Lν₁ = 450 m/s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "What tension does the string need?",
+    "model_answer": "<u>μ = 5.0 × 10⁻⁴ kg/m</u>\n\n$$T=\\mu v^2=5.0\\times10^{-4}\\times450^2$$\n\n$$\\boxed{T=1.0\\times10^2\\ \\text{N}}$$",
+    "scheme": [
+     {
+      "step": "T = μv² with μ in kg/m",
+      "marks": 1
+     },
+     {
+      "step": "1.0 × 10² N",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "How long must the swinging part be for a note of 400 Hz?",
+    "model_answer": "<mark>v stays the same, so L goes down as ν goes up:</mark>\n\n$$L=75\\times\\frac{300}{400}$$\n\n$$\\boxed{L=56\\ \\text{cm}}$$",
+    "scheme": [
+     {
+      "step": "L = 56 cm",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for (A), 4 for (B), 3 for (C) · 8 minutes*\n\n**(A)** $$v=2L\\nu_1=2\\times0.75\\times300$$\n\n$$\\boxed{v=450\\ \\text{m/s}}$$\n\n**(B)** <u>μ = 5.0 × 10⁻⁴ kg/m</u>\n\n$$T=\\mu v^2=5.0\\times10^{-4}\\times450^2$$\n\n$$\\boxed{T=1.0\\times10^2\\ \\text{N}}$$\n\n**(C)** <mark>v stays the same, so L goes down as ν goes up:</mark>\n\n$$L=75\\times\\frac{300}{400}$$\n\n$$\\boxed{L=56\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- λ = 2L in the fundamental\n- μ in kg/m\n- the same v in (C)\n:::\n\n**Marks are lost for:** grams per metre put into T = μv²."
+ },
+ {
+  "id": "phy11-14-q31",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pipes",
+  "stem": "(a) Show with drawings that a pipe closed at one end gives only odd harmonics, while an open pipe gives all. (b) An open pipe and a closed pipe have the same fundamental frequency. What is the ratio of their lengths?",
+  "hint": "Node at the closed end, antinode at an open end.",
+  "scheme": [
+   {
+    "step": "End conditions stated",
+    "marks": 1
+   },
+   {
+    "step": "Closed pipe: v/4L, 3v/4L, 5v/4L with drawings",
+    "marks": 1
+   },
+   {
+    "step": "Open pipe: v/2L, 2v/2L, 3v/2L with drawings",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: odd ones only / all",
+    "marks": 1
+   },
+   {
+    "step": "L(open) : L(closed) = 2 : 1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**End conditions:** at a <u>closed end</u> the air cannot move: node. At an <u>open end</u> it moves freely: antinode.\n\n**(a) Pipe closed at one end**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 164\" role=\"img\" aria-label=\"A pipe closed at the left: one, three and five quarter waves fit\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,10L250,10\" stroke-width=\"1.7\"/><path d=\"M60,38L250,38\" stroke-width=\"1.7\"/><path d=\"M60,10L60,38\" stroke-width=\"3.4\"/><path class=\"u\" d=\"M60,24C70.6,23 81.1,22.1 91.7,21.2C102.2,20.2 112.8,19.3 123.3,18.5C133.9,17.7 144.4,16.9 155,16.2C165.6,15.5 176.1,15 186.7,14.5C197.2,14 207.8,13.6 218.3,13.4C228.9,13.1 239.4,13 250,13\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,24C70.6,25 81.1,25.9 91.7,26.8C102.2,27.8 112.8,28.7 123.3,29.5C133.9,30.3 144.4,31.1 155,31.8C165.6,32.5 176.1,33 186.7,33.5C197.2,34 207.8,34.4 218.3,34.6C228.9,34.9 239.4,35 250,35\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"60\" cy=\"24\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"13\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"28\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ν₁</text><text x=\"262\" y=\"28\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = λ/4</text><path d=\"M60,54L250,54\" stroke-width=\"1.7\"/><path d=\"M60,82L250,82\" stroke-width=\"1.7\"/><path d=\"M60,54L60,82\" stroke-width=\"3.4\"/><path class=\"u\" d=\"M60,68C65.3,66.6 70.6,65.1 75.8,63.8C81.1,62.5 86.4,61.2 91.7,60.2C96.9,59.2 102.2,58.4 107.5,57.8C112.8,57.3 118.1,57 123.3,57C128.6,57 133.9,57.3 139.2,57.8C144.4,58.4 149.7,59.2 155,60.2C160.3,61.2 165.6,62.5 170.8,63.8C176.1,65.1 181.4,66.6 186.7,68C191.9,69.4 197.2,70.9 202.5,72.2C207.8,73.5 213.1,74.8 218.3,75.8C223.6,76.8 228.9,77.6 234.2,78.2C239.4,78.7 244.7,79 250,79\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,68C65.3,69.4 70.6,70.9 75.8,72.2C81.1,73.5 86.4,74.8 91.7,75.8C96.9,76.8 102.2,77.6 107.5,78.2C112.8,78.7 118.1,79 123.3,79C128.6,79 133.9,78.7 139.2,78.2C144.4,77.6 149.7,76.8 155,75.8C160.3,74.8 165.6,73.5 170.8,72.2C176.1,70.9 181.4,69.4 186.7,68C191.9,66.6 197.2,65.1 202.5,63.8C207.8,62.5 213.1,61.2 218.3,60.2C223.6,59.2 228.9,58.4 234.2,57.8C239.4,57.3 244.7,57 250,57\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"60\" cy=\"68\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"186.7\" cy=\"68\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"123.3\" cy=\"57\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"250\" cy=\"79\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"72\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3ν₁</text><text x=\"262\" y=\"72\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = 3λ/4</text><path d=\"M60,98L250,98\" stroke-width=\"1.7\"/><path d=\"M60,126L250,126\" stroke-width=\"1.7\"/><path d=\"M60,98L60,126\" stroke-width=\"3.4\"/><path class=\"u\" d=\"M60,112C63.2,110.6 66.3,109.1 69.5,107.8C72.7,106.5 75.8,105.2 79,104.2C82.2,103.2 85.3,102.4 88.5,101.8C91.7,101.3 94.8,101 98,101C101.2,101 104.3,101.3 107.5,101.8C110.7,102.4 113.8,103.2 117,104.2C120.2,105.2 123.3,106.5 126.5,107.8C129.7,109.1 132.8,110.6 136,112C139.2,113.4 142.3,114.9 145.5,116.2C148.7,117.5 151.8,118.8 155,119.8C158.2,120.8 161.3,121.6 164.5,122.2C167.7,122.7 170.8,123 174,123C177.2,123 180.3,122.7 183.5,122.2C186.7,121.6 189.8,120.8 193,119.8C196.2,118.8 199.3,117.5 202.5,116.2C205.7,114.9 208.8,113.4 212,112C215.2,110.6 218.3,109.1 221.5,107.8C224.7,106.5 227.8,105.2 231,104.2C234.2,103.2 237.3,102.4 240.5,101.8C243.7,101.3 246.8,101 250,101\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,112C63.2,113.4 66.3,114.9 69.5,116.2C72.7,117.5 75.8,118.8 79,119.8C82.2,120.8 85.3,121.6 88.5,122.2C91.7,122.7 94.8,123 98,123C101.2,123 104.3,122.7 107.5,122.2C110.7,121.6 113.8,120.8 117,119.8C120.2,118.8 123.3,117.5 126.5,116.2C129.7,114.9 132.8,113.4 136,112C139.2,110.6 142.3,109.1 145.5,107.8C148.7,106.5 151.8,105.2 155,104.2C158.2,103.2 161.3,102.4 164.5,101.8C167.7,101.3 170.8,101 174,101C177.2,101 180.3,101.3 183.5,101.8C186.7,102.4 189.8,103.2 193,104.2C196.2,105.2 199.3,106.5 202.5,107.8C205.7,109.1 208.8,110.6 212,112C215.2,113.4 218.3,114.9 221.5,116.2C224.7,117.5 227.8,118.8 231,119.8C234.2,120.8 237.3,121.6 240.5,122.2C243.7,122.7 246.8,123 250,123\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"60\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"136\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"212\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"98\" cy=\"101\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"174\" cy=\"123\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"250\" cy=\"101\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"116\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5ν₁</text><text x=\"262\" y=\"116\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = 5λ/4</text><path d=\"M64.8,144L245.2,144\" stroke-width=\"1.3\"/><path d=\"M250,144L244,146.7L244,141.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M60,144L66,141.3L66,146.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"155\" y=\"159\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">L</text>\n</svg>\n</figure>\n\nFrom node to antinode:\n\n$$L=\\frac\\lambda4,\\ \\frac{3\\lambda}4,\\ \\frac{5\\lambda}4,\\dots$$\n\nWith ν = v/λ:\n\n$$\\nu=\\frac v{4L},\\ \\frac{3v}{4L},\\ \\frac{5v}{4L},\\dots$$\n\n<mark>Only the odd multiples of ν₁ = v/4L.</mark>\n\n**Pipe open at both ends**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 164\" role=\"img\" aria-label=\"A pipe open at both ends: one, two and three half waves fit, with an antinode at each end\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,10L250,10\" stroke-width=\"1.7\"/><path d=\"M60,38L250,38\" stroke-width=\"1.7\"/><path class=\"u\" d=\"M60,13C67.9,13 75.8,13.3 83.8,13.8C91.7,14.4 99.6,15.2 107.5,16.2C115.4,17.2 123.3,18.5 131.2,19.8C139.2,21.1 147.1,22.6 155,24C162.9,25.4 170.8,26.9 178.8,28.2C186.7,29.5 194.6,30.8 202.5,31.8C210.4,32.8 218.3,33.6 226.2,34.2C234.2,34.7 242.1,35 250,35\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,35C67.9,35 75.8,34.7 83.8,34.2C91.7,33.6 99.6,32.8 107.5,31.8C115.4,30.8 123.3,29.5 131.2,28.2C139.2,26.9 147.1,25.4 155,24C162.9,22.6 170.8,21.1 178.8,19.8C186.7,18.5 194.6,17.2 202.5,16.2C210.4,15.2 218.3,14.4 226.2,13.8C234.2,13.3 242.1,13 250,13\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"155\" cy=\"24\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"13\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"250\" cy=\"35\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"28\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ν₁</text><text x=\"262\" y=\"28\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = λ/2</text><path d=\"M60,54L250,54\" stroke-width=\"1.7\"/><path d=\"M60,82L250,82\" stroke-width=\"1.7\"/><path class=\"u\" d=\"M60,57C64,57 67.9,57.3 71.9,57.8C75.8,58.4 79.8,59.2 83.8,60.2C87.7,61.2 91.7,62.5 95.6,63.8C99.6,65.1 103.5,66.6 107.5,68C111.5,69.4 115.4,70.9 119.4,72.2C123.3,73.5 127.3,74.8 131.2,75.8C135.2,76.8 139.2,77.6 143.1,78.2C147.1,78.7 151,79 155,79C159,79 162.9,78.7 166.9,78.2C170.8,77.6 174.8,76.8 178.8,75.8C182.7,74.8 186.7,73.5 190.6,72.2C194.6,70.9 198.5,69.4 202.5,68C206.5,66.6 210.4,65.1 214.4,63.8C218.3,62.5 222.3,61.2 226.2,60.2C230.2,59.2 234.2,58.4 238.1,57.8C242.1,57.3 246,57 250,57\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,79C64,79 67.9,78.7 71.9,78.2C75.8,77.6 79.8,76.8 83.8,75.8C87.7,74.8 91.7,73.5 95.6,72.2C99.6,70.9 103.5,69.4 107.5,68C111.5,66.6 115.4,65.1 119.4,63.8C123.3,62.5 127.3,61.2 131.2,60.2C135.2,59.2 139.2,58.4 143.1,57.8C147.1,57.3 151,57 155,57C159,57 162.9,57.3 166.9,57.8C170.8,58.4 174.8,59.2 178.8,60.2C182.7,61.2 186.7,62.5 190.6,63.8C194.6,65.1 198.5,66.6 202.5,68C206.5,69.4 210.4,70.9 214.4,72.2C218.3,73.5 222.3,74.8 226.2,75.8C230.2,76.8 234.2,77.6 238.1,78.2C242.1,78.7 246,79 250,79\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"107.5\" cy=\"68\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"202.5\" cy=\"68\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"57\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"155\" cy=\"79\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"250\" cy=\"57\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"72\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2ν₁</text><text x=\"262\" y=\"72\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = λ</text><path d=\"M60,98L250,98\" stroke-width=\"1.7\"/><path d=\"M60,126L250,126\" stroke-width=\"1.7\"/><path class=\"u\" d=\"M60,101C62.6,101 65.3,101.3 67.9,101.8C70.6,102.4 73.2,103.2 75.8,104.2C78.5,105.2 81.1,106.5 83.8,107.8C86.4,109.1 89,110.6 91.7,112C94.3,113.4 96.9,114.9 99.6,116.2C102.2,117.5 104.9,118.8 107.5,119.8C110.1,120.8 112.8,121.6 115.4,122.2C118.1,122.7 120.7,123 123.3,123C126,123 128.6,122.7 131.2,122.2C133.9,121.6 136.5,120.8 139.2,119.8C141.8,118.8 144.4,117.5 147.1,116.2C149.7,114.9 152.4,113.4 155,112C157.6,110.6 160.3,109.1 162.9,107.8C165.6,106.5 168.2,105.2 170.8,104.2C173.5,103.2 176.1,102.4 178.8,101.8C181.4,101.3 184,101 186.7,101C189.3,101 191.9,101.3 194.6,101.8C197.2,102.4 199.9,103.2 202.5,104.2C205.1,105.2 207.8,106.5 210.4,107.8C213.1,109.1 215.7,110.6 218.3,112C221,113.4 223.6,114.9 226.2,116.2C228.9,117.5 231.5,118.8 234.2,119.8C236.8,120.8 239.4,121.6 242.1,122.2C244.7,122.7 247.4,123 250,123\" stroke-width=\"1.9\"/><path class=\"u\" d=\"M60,123C62.6,123 65.3,122.7 67.9,122.2C70.6,121.6 73.2,120.8 75.8,119.8C78.5,118.8 81.1,117.5 83.8,116.2C86.4,114.9 89,113.4 91.7,112C94.3,110.6 96.9,109.1 99.6,107.8C102.2,106.5 104.9,105.2 107.5,104.2C110.1,103.2 112.8,102.4 115.4,101.8C118.1,101.3 120.7,101 123.3,101C126,101 128.6,101.3 131.2,101.8C133.9,102.4 136.5,103.2 139.2,104.2C141.8,105.2 144.4,106.5 147.1,107.8C149.7,109.1 152.4,110.6 155,112C157.6,113.4 160.3,114.9 162.9,116.2C165.6,117.5 168.2,118.8 170.8,119.8C173.5,120.8 176.1,121.6 178.8,122.2C181.4,122.7 184,123 186.7,123C189.3,123 191.9,122.7 194.6,122.2C197.2,121.6 199.9,120.8 202.5,119.8C205.1,118.8 207.8,117.5 210.4,116.2C213.1,114.9 215.7,113.4 218.3,112C221,110.6 223.6,109.1 226.2,107.8C228.9,106.5 231.5,105.2 234.2,104.2C236.8,103.2 239.4,102.4 242.1,101.8C244.7,101.3 247.4,101 250,101\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"91.7\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"155\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"218.3\" cy=\"112\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60\" cy=\"101\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"123.3\" cy=\"123\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"186.7\" cy=\"101\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"250\" cy=\"123\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"50\" y=\"116\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3ν₁</text><text x=\"262\" y=\"116\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">L = 3λ/2</text><path d=\"M64.8,144L245.2,144\" stroke-width=\"1.3\"/><path d=\"M250,144L244,146.7L244,141.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M60,144L66,141.3L66,146.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"155\" y=\"159\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">L</text>\n</svg>\n</figure>\n\nFrom antinode to antinode:\n\n$$L=\\frac\\lambda2,\\ \\lambda,\\ \\frac{3\\lambda}2,\\dots$$\n\n$$\\nu=\\frac v{2L},\\ \\frac{2v}{2L},\\ \\frac{3v}{2L},\\dots$$\n\n<mark>All multiples of ν₁ = v/2L.</mark>\n\n**(b)** Equal fundamentals:\n\n$$\\frac v{2L_o}=\\frac v{4L_c}$$\n\n$$\\boxed{L_o:L_c=2:1}$$\n\n:::tip Your answer must contain\n- the end conditions in words\n- at least two modes drawn for each pipe\n- ν = v/λ\n- the words odd harmonics\n:::\n\n**Marks are lost for:** an antinode drawn at the closed end."
+ },
+ {
+  "id": "phy11-14-q32",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Standing waves on a string",
+  "stem": "(a) Two waves y₁ = a sin (kx − ωt) and y₂ = a sin (kx + ωt) meet on a string. Derive the resulting wave and the places of its nodes. (b) Find the frequencies with which a string of length L, fixed at both ends, can swing. Draw the first three. (c) A string 60 cm long with v = 240 m/s: which frequencies are possible below 900 Hz?",
+  "hint": "sin (A + B) + sin (A − B) = 2 sin A cos B.",
+  "scheme": [
+   {
+    "step": "y = 2a sin kx cos ωt",
+    "marks": 1
+   },
+   {
+    "step": "Nodes at x = nλ/2",
+    "marks": 1
+   },
+   {
+    "step": "ν = nv/2L",
+    "marks": 1
+   },
+   {
+    "step": "Drawing",
+    "marks": 1
+   },
+   {
+    "step": "200, 400, 600, 800 Hz",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 11 minutes*\n\n**(a) Superposition:**\n\n$$y=a\\,[\\sin(kx-\\omega t)+\\sin(kx+\\omega t)]$$\n\n$$\\boxed{y=2a\\sin kx\\cos\\omega t}$$\n\n<mark>x and t stand in separate factors: the wave does not run.</mark> The amplitude 2a sin kx depends on the place. **Nodes:**\n\n$$\\sin kx=0,\\quad kx=n\\pi$$\n\n$$\\boxed{x=\\frac{n\\lambda}2}$$\n\n**(b)** <u>Both ends must be nodes</u>. x = 0 is one; x = L is one if\n\n$$L=\\frac{n\\lambda}2,\\quad\\lambda=\\frac{2L}n$$\n\n$$\\boxed{\\nu_n=\\frac{nv}{2L},\\ n=1,2,3,\\dots}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 226\" role=\"img\" aria-label=\"The first four harmonics of a string fixed at both ends, with one to four loops\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,12L60,44\" stroke-width=\"2\"/><path d=\"M250,12L250,44\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,28C67.9,26 75.8,24.1 83.8,22.3C91.7,20.4 99.6,18.8 107.5,17.4C115.4,16 123.3,14.9 131.2,14.1C139.2,13.4 147.1,13 155,13C162.9,13 170.8,13.4 178.8,14.1C186.7,14.9 194.6,16 202.5,17.4C210.4,18.8 218.3,20.4 226.2,22.3C234.2,24.1 242.1,26 250,28\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,28C67.9,30 75.8,31.9 83.8,33.7C91.7,35.6 99.6,37.2 107.5,38.6C115.4,40 123.3,41.1 131.2,41.9C139.2,42.6 147.1,43 155,43C162.9,43 170.8,42.6 178.8,41.9C186.7,41.1 194.6,40 202.5,38.6C210.4,37.2 218.3,35.6 226.2,33.7C234.2,31.9 242.1,30 250,28\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"155\" cy=\"13\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"60\" cy=\"28\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"28\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"32\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">n = 1</text><text x=\"262\" y=\"32\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">λ = 2L</text><path d=\"M60,62L60,94\" stroke-width=\"2\"/><path d=\"M250,62L250,94\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,78C64,76 67.9,74.1 71.9,72.3C75.8,70.4 79.8,68.8 83.8,67.4C87.7,66 91.7,64.9 95.6,64.1C99.6,63.4 103.5,63 107.5,63C111.5,63 115.4,63.4 119.4,64.1C123.3,64.9 127.3,66 131.2,67.4C135.2,68.8 139.2,70.4 143.1,72.3C147.1,74.1 151,76 155,78C159,80 162.9,81.9 166.9,83.7C170.8,85.6 174.8,87.2 178.8,88.6C182.7,90 186.7,91.1 190.6,91.9C194.6,92.6 198.5,93 202.5,93C206.5,93 210.4,92.6 214.4,91.9C218.3,91.1 222.3,90 226.2,88.6C230.2,87.2 234.2,85.6 238.1,83.7C242.1,81.9 246,80 250,78\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,78C64,80 67.9,81.9 71.9,83.7C75.8,85.6 79.8,87.2 83.8,88.6C87.7,90 91.7,91.1 95.6,91.9C99.6,92.6 103.5,93 107.5,93C111.5,93 115.4,92.6 119.4,91.9C123.3,91.1 127.3,90 131.2,88.6C135.2,87.2 139.2,85.6 143.1,83.7C147.1,81.9 151,80 155,78C159,76 162.9,74.1 166.9,72.3C170.8,70.4 174.8,68.8 178.8,67.4C182.7,66 186.7,64.9 190.6,64.1C194.6,63.4 198.5,63 202.5,63C206.5,63 210.4,63.4 214.4,64.1C218.3,64.9 222.3,66 226.2,67.4C230.2,68.8 234.2,70.4 238.1,72.3C242.1,74.1 246,76 250,78\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"107.5\" cy=\"63\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"202.5\" cy=\"93\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"60\" cy=\"78\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"155\" cy=\"78\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"78\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"82\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">n = 2</text><text x=\"262\" y=\"82\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">λ = L</text><path d=\"M60,112L60,144\" stroke-width=\"2\"/><path d=\"M250,112L250,144\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,128C63.5,125.4 67,122.8 70.6,120.5C74.1,118.2 77.6,116.3 81.1,115C84.6,113.7 88.1,113 91.7,113C95.2,113 98.7,113.7 102.2,115C105.7,116.3 109.3,118.2 112.8,120.5C116.3,122.8 119.8,125.4 123.3,128C126.9,130.6 130.4,133.2 133.9,135.5C137.4,137.8 140.9,139.7 144.4,141C148,142.3 151.5,143 155,143C158.5,143 162,142.3 165.6,141C169.1,139.7 172.6,137.8 176.1,135.5C179.6,133.2 183.1,130.6 186.7,128C190.2,125.4 193.7,122.8 197.2,120.5C200.7,118.2 204.3,116.3 207.8,115C211.3,113.7 214.8,113 218.3,113C221.9,113 225.4,113.7 228.9,115C232.4,116.3 235.9,118.2 239.4,120.5C243,122.8 246.5,125.4 250,128\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,128C63.5,130.6 67,133.2 70.6,135.5C74.1,137.8 77.6,139.7 81.1,141C84.6,142.3 88.1,143 91.7,143C95.2,143 98.7,142.3 102.2,141C105.7,139.7 109.3,137.8 112.8,135.5C116.3,133.2 119.8,130.6 123.3,128C126.9,125.4 130.4,122.8 133.9,120.5C137.4,118.2 140.9,116.3 144.4,115C148,113.7 151.5,113 155,113C158.5,113 162,113.7 165.6,115C169.1,116.3 172.6,118.2 176.1,120.5C179.6,122.8 183.1,125.4 186.7,128C190.2,130.6 193.7,133.2 197.2,135.5C200.7,137.8 204.3,139.7 207.8,141C211.3,142.3 214.8,143 218.3,143C221.9,143 225.4,142.3 228.9,141C232.4,139.7 235.9,137.8 239.4,135.5C243,133.2 246.5,130.6 250,128\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"91.7\" cy=\"113\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"155\" cy=\"143\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"218.3\" cy=\"113\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"60\" cy=\"128\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"123.3\" cy=\"128\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"186.7\" cy=\"128\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"128\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"132\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">n = 3</text><text x=\"262\" y=\"132\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">λ = 2L/3</text><path d=\"M60,162L60,194\" stroke-width=\"2\"/><path d=\"M250,162L250,194\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,178C62.6,175.4 65.3,172.8 67.9,170.5C70.6,168.2 73.2,166.3 75.8,165C78.5,163.7 81.1,163 83.8,163C86.4,163 89,163.7 91.7,165C94.3,166.3 96.9,168.2 99.6,170.5C102.2,172.8 104.9,175.4 107.5,178C110.1,180.6 112.8,183.2 115.4,185.5C118.1,187.8 120.7,189.7 123.3,191C126,192.3 128.6,193 131.2,193C133.9,193 136.5,192.3 139.2,191C141.8,189.7 144.4,187.8 147.1,185.5C149.7,183.2 152.4,180.6 155,178C157.6,175.4 160.3,172.8 162.9,170.5C165.6,168.2 168.2,166.3 170.8,165C173.5,163.7 176.1,163 178.8,163C181.4,163 184,163.7 186.7,165C189.3,166.3 191.9,168.2 194.6,170.5C197.2,172.8 199.9,175.4 202.5,178C205.1,180.6 207.8,183.2 210.4,185.5C213.1,187.8 215.7,189.7 218.3,191C221,192.3 223.6,193 226.2,193C228.9,193 231.5,192.3 234.2,191C236.8,189.7 239.4,187.8 242.1,185.5C244.7,183.2 247.4,180.6 250,178\" stroke-width=\"2\"/><path class=\"u\" d=\"M60,178C62.6,180.6 65.3,183.2 67.9,185.5C70.6,187.8 73.2,189.7 75.8,191C78.5,192.3 81.1,193 83.8,193C86.4,193 89,192.3 91.7,191C94.3,189.7 96.9,187.8 99.6,185.5C102.2,183.2 104.9,180.6 107.5,178C110.1,175.4 112.8,172.8 115.4,170.5C118.1,168.2 120.7,166.3 123.3,165C126,163.7 128.6,163 131.2,163C133.9,163 136.5,163.7 139.2,165C141.8,166.3 144.4,168.2 147.1,170.5C149.7,172.8 152.4,175.4 155,178C157.6,180.6 160.3,183.2 162.9,185.5C165.6,187.8 168.2,189.7 170.8,191C173.5,192.3 176.1,193 178.8,193C181.4,193 184,192.3 186.7,191C189.3,189.7 191.9,187.8 194.6,185.5C197.2,183.2 199.9,180.6 202.5,178C205.1,175.4 207.8,172.8 210.4,170.5C213.1,168.2 215.7,166.3 218.3,165C221,163.7 223.6,163 226.2,163C228.9,163 231.5,163.7 234.2,165C236.8,166.3 239.4,168.2 242.1,170.5C244.7,172.8 247.4,175.4 250,178\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/><circle cx=\"83.8\" cy=\"163\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"131.2\" cy=\"193\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"178.8\" cy=\"163\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"226.2\" cy=\"193\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"60\" cy=\"178\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"107.5\" cy=\"178\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"155\" cy=\"178\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"202.5\" cy=\"178\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"250\" cy=\"178\" r=\"2.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"182\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">n = 4</text><text x=\"262\" y=\"182\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">λ = L/2</text><path d=\"M64.8,206L245.2,206\" stroke-width=\"1.3\"/><path d=\"M250,206L244,208.7L244,203.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M60,206L66,203.3L66,208.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"155\" y=\"221\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">L</text>\n</svg>\n</figure>\n\n**(c)**\n\n$$\\nu_1=\\frac{240}{2\\times0.60}=200\\ \\text{Hz}$$\n\n$$\\boxed{200,\\ 400,\\ 600,\\ 800\\ \\text{Hz}}$$\n\n:::tip Your answer must contain\n- the sum of the two waves\n- node condition at both ends\n- one, two and three loops drawn\n- all four values in (c)\n:::\n\n**Marks are lost for:** writing the result without the superposition step."
+ },
+ {
+  "id": "phy11-14-q33",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Beats",
+  "stem": "(a) What are beats? Derive the beat frequency for two sounds of equal amplitude and the frequencies ν₁ and ν₂. (b) A fork P gives 5 beats a second with a fork Q of 288 Hz. When a little wax is stuck on P, the beats become 3 a second. Find the frequency of P without wax.",
+  "hint": "cos A + cos B. Then: does wax raise or lower the note?",
+  "scheme": [
+   {
+    "step": "Meaning of beats",
+    "marks": 1
+   },
+   {
+    "step": "Sum as a product of two cosines",
+    "marks": 1
+   },
+   {
+    "step": "Loud when the slow cosine is ±1: ν₁ − ν₂",
+    "marks": 1
+   },
+   {
+    "step": "283 or 293 Hz; wax lowers",
+    "marks": 1
+   },
+   {
+    "step": "293 Hz",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a) Beats** are the <u>regular swelling and fading</u> of the sound when two notes of nearly equal frequency are heard together.\n\nAt one place:\n\n$$s_1=a\\cos2\\pi\\nu_1t,\\quad s_2=a\\cos2\\pi\\nu_2t$$\n\n**Superposition:**\n\n$$s=2a\\cos2\\pi\\tfrac{\\nu_1-\\nu_2}2t$$\n\n$$\\qquad\\times\\cos2\\pi\\tfrac{\\nu_1+\\nu_2}2t$$\n\nThe second factor is the note we hear, with the average frequency. The first factor changes slowly: it is the <u>amplitude</u>.\n\n<mark>The sound is loud whenever this amplitude is +2a or −2a, that is twice in each period of the slow cosine:</mark>\n\n$$\\nu_b=2\\times\\frac{\\nu_1-\\nu_2}2$$\n\n$$\\boxed{\\nu_b=\\nu_1-\\nu_2}$$\n\n**(b)** 5 beats: P has 288 + 5 = 293 Hz or 288 − 5 = 283 Hz.\n\nWax makes P heavier, so its frequency <u>falls</u>. From 283 Hz it would move away from 288 Hz and the beats would become more. They became fewer:\n\n$$\\boxed{\\nu_P=293\\ \\text{Hz}}$$\n\n:::tip Your answer must contain\n- the word superposition\n- why the loud moments come twice in a period\n- both possible values in (b)\n- the effect of the wax\n:::\n\n**Marks are lost for:** ½(ν₁ − ν₂) as the beat frequency."
+ },
+ {
+  "id": "phy11-14-q34",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "The travelling wave",
+  "stem": "(a) Derive the equation of a sine wave that runs along +x with the speed v, and show that v = ω/k. (b) A wave of amplitude 2.0 cm and frequency 25 Hz runs along +x at 10 m/s; at x = 0 and t = 0 the displacement is zero. Write its equation. (c) What is the displacement at x = 0.30 m and t = 0.020 s?",
+  "hint": "What is at x now was at x − vt.",
+  "scheme": [
+   {
+    "step": "y = f(x − vt) with the reason",
+    "marks": 1
+   },
+   {
+    "step": "y = a sin (kx − ωt)",
+    "marks": 1
+   },
+   {
+    "step": "v = ω/k",
+    "marks": 1
+   },
+   {
+    "step": "k = 5π, ω = 50π, equation",
+    "marks": 1
+   },
+   {
+    "step": "y = +2.0 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 11 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 132\" role=\"img\" aria-label=\"The shape of a wave at time zero and the same shape a distance v t farther to the right at time t\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,92L326,92\" stroke-width=\"1.1\"/><path d=\"M330,92L325,94.2L325,89.8Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M20,128L20,22\" stroke-width=\"1.1\"/><path d=\"M20,18L22.2,23L17.8,23Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"330\" y=\"106\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"25\" y=\"25\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M20,92C22.5,92 25,92 27.5,92C30,91.9 32.5,91.9 35,91.7C37.5,91.5 40,91.3 42.5,90.6C45,90 47.5,89 50,87.2C52.5,85.3 55,82.7 57.5,79C60,75.4 62.5,70.7 65,65.8C67.5,60.9 70,55.8 72.5,52C75,48.3 77.5,46 80,46C82.5,46 85,48.2 87.5,51.7C90,55.2 92.5,59.8 95,63.4C97.5,67 100,69.3 102.5,69.9C105,70.4 107.5,69.3 110,69C112.5,68.6 115,69.5 117.5,72C120,74.6 122.5,78.6 125,81.9C127.5,85.3 130,87.8 132.5,89.3C135,90.8 137.5,91.3 140,91.6C142.5,91.9 145,91.9 147.5,92C150,92 152.5,92 155,92C157.5,92 160,92 162.5,92C165,92 167.5,92 170,92C172.5,92 175,92 177.5,92C180,92 182.5,92 185,92C187.5,92 190,92 192.5,92C195,92 197.5,92 200,92C202.5,92 205,92 207.5,92C210,92 212.5,92 215,92C217.5,92 220,92 222.5,92C225,92 227.5,92 230,92C232.5,92 235,92 237.5,92C240,92 242.5,92 245,92C247.5,92 250,92 252.5,92C255,92 257.5,92 260,92C262.5,92 265,92 267.5,92C270,92 272.5,92 275,92C277.5,92 280,92 282.5,92C285,92 287.5,92 290,92C292.5,92 295,92 297.5,92C300,92 302.5,92 305,92C307.5,92 310,92 312.5,92C315,92 317.5,92 320,92\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><path class=\"u\" d=\"M20,92C22.5,92 25,92 27.5,92C30,92 32.5,92 35,92C37.5,92 40,92 42.5,92C45,92 47.5,92 50,92C52.5,92 55,92 57.5,92C60,92 62.5,92 65,92C67.5,92 70,92 72.5,92C75,92 77.5,92 80,92C82.5,92 85,92 87.5,92C90,92 92.5,92 95,92C97.5,92 100,92 102.5,92C105,92 107.5,92 110,92C112.5,92 115,92 117.5,92C120,92 122.5,92 125,92C127.5,92 130,92 132.5,92C135,92 137.5,92 140,92C142.5,92 145,92 147.5,92C150,91.9 152.5,91.9 155,91.7C157.5,91.5 160,91.3 162.5,90.6C165,90 167.5,89 170,87.2C172.5,85.3 175,82.7 177.5,79C180,75.4 182.5,70.7 185,65.8C187.5,60.9 190,55.8 192.5,52C195,48.3 197.5,46 200,46C202.5,46 205,48.2 207.5,51.7C210,55.2 212.5,59.8 215,63.4C217.5,67 220,69.3 222.5,69.9C225,70.4 227.5,69.3 230,69C232.5,68.6 235,69.5 237.5,72C240,74.6 242.5,78.6 245,81.9C247.5,85.3 250,87.8 252.5,89.3C255,90.8 257.5,91.3 260,91.6C262.5,91.9 265,91.9 267.5,92C270,92 272.5,92 275,92C277.5,92 280,92 282.5,92C285,92 287.5,92 290,92C292.5,92 295,92 297.5,92C300,92 302.5,92 305,92C307.5,92 310,92 312.5,92C315,92 317.5,92 320,92\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"46\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"200\" cy=\"46\" r=\"3.6\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M84,34L191.2,34\" stroke-width=\"1.6\"/><path d=\"M196,34L190,36.7L190,31.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"140\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">vt</text><text x=\"52\" y=\"60\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">t = 0</text><text x=\"238\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">t</text><path d=\"M200,92L200,98\" stroke-width=\"1.2\"/><text x=\"200\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M80,92L80,98\" stroke-width=\"1.2\"/><text x=\"80\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x − vt</text>\n</svg>\n</figure>\n\n**(a)** The shape keeps its form and moves by vt. <mark>What is at x at the time t was at x − vt at the start:</mark>\n\n$$y=f(x-vt)$$\n\nFor a sine of wavelength λ:\n\n$$y=a\\sin\\frac{2\\pi}\\lambda(x-vt)$$\n\nWith <u>k = 2π/λ</u> and <u>ω = 2πv/λ = 2πν</u>:\n\n$$\\boxed{y=a\\sin(kx-\\omega t)}$$\n\nA point of fixed phase: kx − ωt = constant, so kΔx = ωΔt:\n\n$$\\boxed{v=\\frac{\\Delta x}{\\Delta t}=\\frac\\omega k}$$\n\n**(b)** ω = 2π × 25 = 50π rad/s, k = ω/v = 5π rad/m:\n\n$$\\boxed{y=0.020\\sin(5\\pi x-50\\pi t)}$$\n\nin SI units.\n\n**(c)**\n\n$$5\\pi\\times0.30-50\\pi\\times0.020$$\n\n$$=1.5\\pi-1.0\\pi=\\tfrac\\pi2$$\n\n$$\\boxed{y=+2.0\\ \\text{cm: a crest}}$$\n\n:::tip Your answer must contain\n- the shifted shape, drawn\n- x − vt\n- k and ω with their units\n- the phase worked out in radians\n:::\n\n**Marks are lost for:** a calculator in degree mode in (c)."
+ }
+]

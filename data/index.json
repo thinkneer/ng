@@ -9707,12 +9707,45 @@
                       "number": 14,
                       "title": "Waves",
                       "unit": "X",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 3
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit X (Chapters 13 and 14) = 10 marks (CBSE 2026–27)",
+                      "summary": "What moves on, and what only swings? Ropes, sound, echoes, strings, pipes and beats: one equation for the wave that runs, one for the wave that stands, and the speed that only the medium decides.",
+                      "questions": 34,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 11,
+                        "case": 2,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 15,
+                        "fill": 11,
+                        "mnemonic": 2,
+                        "video": 5,
+                        "figure": 2,
+                        "draw": 4,
+                        "numerical": 10,
+                        "derive": 4,
+                        "graph": 3
+                      },
+                      "words": 4436,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "cards": 15,
+                      "mnemonics": 5
                     }
                   ]
                 }
@@ -9737,10 +9770,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 13,
-                "mustknow": 13,
-                "formulas": 13,
-                "questions": 13,
+                "notes": 14,
+                "mustknow": 14,
+                "formulas": 14,
+                "questions": 14,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -15828,7 +15861,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 3
+                      "mnemonics": 5
                     }
                   ]
                 },
