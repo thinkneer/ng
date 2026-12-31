@@ -1,0 +1,175 @@
+[
+ {
+  "id": "pick-card",
+  "kind": "figure",
+  "title": "Where does 3a²b come from?",
+  "svg": "ref: notes#pick",
+  "back": "One letter from each bracket. The b can come from three places: 3 ways.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "words-card",
+  "kind": "figure",
+  "title": "How high is each pile?",
+  "svg": "ref: notes#words",
+  "back": "Pile r holds all words with r letters b. There are ⁿCᵣ of them.",
+  "stars": 3,
+  "tags": [
+   "coefficient"
+  ]
+ },
+ {
+  "id": "square-card",
+  "kind": "figure",
+  "title": "Why is there a 2ab?",
+  "svg": "ref: notes#square",
+  "back": "a from one side, b from the other: this happens twice.",
+  "stars": 3,
+  "tags": [
+   "identity"
+  ]
+ },
+ {
+  "id": "cube-card",
+  "kind": "figure",
+  "title": "Eight blocks of a cube?",
+  "svg": "ref: notes#cube",
+  "back": "a³ + 3a²b + 3ab² + b³: 1 + 3 + 3 + 1 blocks.",
+  "stars": 2,
+  "tags": [
+   "identity"
+  ]
+ },
+ {
+  "id": "triangle-card",
+  "kind": "figure",
+  "title": "What does row n give?",
+  "svg": "ref: notes#triangle",
+  "back": "The coefficients of (a + b)ⁿ. Two neighbours add up to the number below.",
+  "stars": 3,
+  "tags": [
+   "pascal"
+  ]
+ },
+ {
+  "id": "shift-card",
+  "kind": "figure",
+  "title": "One more bracket: what happens?",
+  "svg": "ref: notes#shift",
+  "back": "Copy the row, shift it by one place, add. That is Pascal’s rule.",
+  "stars": 2,
+  "tags": [
+   "pascal"
+  ]
+ },
+ {
+  "id": "stairs-card",
+  "kind": "figure",
+  "title": "How many terms, which powers?",
+  "svg": "ref: notes#stairs",
+  "back": "n + 1 terms. a goes down, b goes up, together always n.",
+  "stars": 3,
+  "tags": [
+   "shape"
+  ]
+ },
+ {
+  "id": "theorem-card",
+  "kind": "formula",
+  "title": "Binomial theorem",
+  "tex": "\\begin{gathered}(a+b)^n=\\\\\\sum_{r=0}^{n}{}^{n}C_{r}\\,a^{n-r}b^{r}\\end{gathered}",
+  "legend": [
+   "n = natural number",
+   "r = how many b"
+  ],
+  "back": "For each r: choose the r brackets that give b.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "rows-card",
+  "kind": "figure",
+  "title": "How do you expand (3x + 2)⁴?",
+  "svg": "ref: notes#rows",
+  "back": "Three rows: numbers, falling powers of 3x, rising powers of 2. Multiply downwards.",
+  "stars": 3,
+  "tags": [
+   "expand"
+  ]
+ },
+ {
+  "id": "half-card",
+  "kind": "figure",
+  "title": "Row 6 with changing signs?",
+  "svg": "ref: notes#half",
+  "back": "Up and down are equal: 32 and 32. Put x = −1 to see it.",
+  "stars": 2,
+  "tags": [
+   "sums"
+  ]
+ },
+ {
+  "id": "thin-card",
+  "kind": "figure",
+  "title": "Why are three terms enough?",
+  "svg": "ref: notes#thin",
+  "back": "If h is small, h² is tiny and h³ even more so.",
+  "stars": 2,
+  "tags": [
+   "approximation"
+  ]
+ },
+ {
+  "id": "weeks-card",
+  "kind": "figure",
+  "title": "Remainder of 8ⁿ by 7?",
+  "svg": "ref: notes#weeks",
+  "back": "8 = 7 + 1. Every term but the last contains 7. Remainder 1.",
+  "stars": 3,
+  "tags": [
+   "remainder"
+  ]
+ },
+ {
+  "id": "cancel-card",
+  "kind": "figure",
+  "title": "Two fourth powers, added or subtracted?",
+  "svg": "ref: notes#cancel",
+  "back": "Sum: twice the even places. Difference: twice the odd places.",
+  "stars": 3,
+  "tags": [
+   "roots"
+  ]
+ },
+ {
+  "id": "larger-card",
+  "kind": "formula",
+  "title": "Bernoulli’s inequality",
+  "tex": "(1+x)^n\\ge1+nx",
+  "legend": [
+   "x = positive number",
+   "n = natural number"
+  ],
+  "back": "All other terms are positive, so leave them out. Good for “which is larger?”",
+  "stars": 3,
+  "tags": [
+   "compare"
+  ]
+ },
+ {
+  "id": "coins-card",
+  "kind": "figure",
+  "title": "Ten tosses: which is most common?",
+  "svg": "ref: notes#coins",
+  "back": "5 heads: 252 of 1024 results, about 25 %. Row 10 of the triangle.",
+  "stars": 2,
+  "tags": [
+   "pascal"
+  ]
+ }
+]

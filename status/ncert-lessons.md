@@ -406,6 +406,15 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 23:33 UTC · Class 11 Maths ch-07**
+- “One letter from each bracket” carries the whole Binomial chapter: the words sorted by b explain the coefficient, the shape and the proof before any formula.
+- A split square does four jobs: (a + b)², the tiny corner in an approximation, 8² = 7 · 7 + 7 + 7 + 1 for remainders, and the first look at a slope.
+- Give students a ten-second test for every expansion (put x = 1); it also checks our own answers.
+- In `ng-numerical` keep a space between a TeX brace and the double brace of a value; three braces in a row are cut at the wrong place.
+- A table cell that starts with + or − becomes a bullet and loses its sign, and no check sees it: write signs inside `$…$`; tap *Show all* once on every fill table.
+- Pins go at the end of a row, never above a number; stagger the pins of neighbouring rows.
+- Drive had the PDF, and Wikimedia gave the 1303 triangle at the first try.
+
 **2026-12-31 22:34 UTC · Class 11 Maths ch-06**
 - Counting is taught by boxes first; a formula is then only the short way to write them. The same grid of pairs, folded, turns P into C without a new idea.
 - Pick numbers that expose the wrong way: “2 girls first, then any 2” gives 126, as many as there are teams at all.

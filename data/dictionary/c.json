@@ -1275,7 +1275,8 @@
      "example": "In 6 + 9 = 15 you write 5 and carry 1 to the tens column.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
@@ -6502,6 +6503,32 @@
    ]
   },
   {
+   "id": "constant-term",
+   "word": "constant term",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KON-stunt turm",
+   "short": "the term without a variable",
+   "senses": [
+    {
+     "meaning": "The term of an expression in which the variable does not appear, because its power is 0.",
+     "example": "In x² + 6 + 9/x² the constant term is 6.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin constare, to stand firm: it stays the same whatever x is.",
+   "forms": [
+    "constant terms"
+   ],
+   "related": [
+    "term",
+    "polynomial"
+   ]
+  },
+  {
    "id": "constantan",
    "word": "constantan",
    "kind": "term",
@@ -9598,6 +9625,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
@@ -10251,6 +10279,14 @@
      "subject": "social-science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "Growth by the same percentage again and again, each time on the new amount: after n steps the factor is (1 + x)ⁿ.",
+     "example": "At 10 % for 3 years the factor is 1.1³ = 1.331, not 1.3.",
+     "subject": "maths",
+     "classes": [
+      "11"
      ]
     }
    ],
