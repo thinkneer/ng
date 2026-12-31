@@ -1750,12 +1750,20 @@
    "kind": "term",
    "pos": "noun",
    "say": "meh-TAM-er-iz-um",
-   "short": "a body made of repeated segments, inside and out",
+   "short": "body segments in animals; in chemistry, isomers that differ in side groups",
    "senses": [
     {
      "meaning": "The division of an animal's body into segments, outside and inside, with some organs repeated in each.",
      "example": "Metamerism is easy to see in an earthworm.",
      "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "Structural isomerism in which different alkyl groups stand on the two sides of the same functional group, such as –O–.",
+     "example": "Methoxypropane and ethoxyethane show metamerism.",
+     "subject": "chemistry",
      "classes": [
       "11"
      ]
@@ -3016,6 +3024,27 @@
    ]
   },
   {
+   "id": "molecular-model",
+   "word": "molecular model",
+   "kind": "term",
+   "pos": "noun",
+   "say": "muh-LEK-yuh-ler MOD-ul",
+   "short": "a solid copy of a molecule, much enlarged",
+   "senses": [
+    {
+     "meaning": "A model that shows the shape of a molecule: framework (bonds only), ball-and-stick, or space-filling.",
+     "example": "The space-filling model showed that the group would not fit.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "bond-line-formula"
+   ]
+  },
+  {
    "id": "molecular-orbital",
    "word": "molecular orbital",
    "kind": "term",
@@ -3361,6 +3390,7 @@
      "example": "Pour off the mother liquor before washing the crystals.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }

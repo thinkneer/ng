@@ -367,6 +367,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Chemistry ch-08 Organic Basics:** *who are you, molecule?* (draw, name, electrons, purify, prove) joins two halves the book keeps apart, naming and laboratory. The melamine milk shows why a test must be asked what it really counts.
+- Draw molecules by script: a small helper with atoms, bonds and arrows as lists gave about 30 figures in one style; then look at them all on one contact sheet.
+- Garbled PDF text (kech202): read the page images, four to a sheet, and skip the recipe.
+- A table cell that starts with `>` turns into a quote ("C=O", never ">C=O"); `R_f` in a box title or a question stays raw, write *retardation factor*.
+- Pins on a drawing of three bonds go beside the bonds, not on them, or the wedge disappears.
 - **31 Dec 2026, Class 11 Chemistry ch-07 Redox Reactions:** *who gives, who takes, how many?* runs from the nail to the titration, the cell and the body. Call them giver and taker first, the word *agent* second: the usual mix-up disappears.
 - Oxidation numbers: an ordered list (F, metals, H, then O) where an earlier rule wins settles OF₂, H₂O₂ and NaH without exceptions to learn.
 - Check every equation by script (atoms and charge, read from the text): 132 equations in a minute, and only the deliberate skeletons fail.

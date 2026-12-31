@@ -1301,6 +1301,27 @@
    ]
   },
   {
+   "id": "addition-reaction",
+   "word": "addition reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-DISH-un ree-AK-shun",
+   "short": "a reagent joins on across a multiple bond",
+   "senses": [
+    {
+     "meaning": "A reaction in which atoms add to the two ends of a double or triple bond and nothing leaves.",
+     "example": "Bromine and ethene give 1,2-dibromoethane by an addition reaction.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "elimination-reaction"
+   ]
+  },
+  {
    "id": "adenohypophysis",
    "word": "adenohypophysis",
    "kind": "term",
@@ -2081,6 +2102,29 @@
    ]
   },
   {
+   "id": "alicyclic",
+   "word": "alicyclic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "al-ih-SY-klik",
+   "short": "ring-shaped, but behaving like an open chain",
+   "senses": [
+    {
+     "meaning": "Of an organic compound: with a ring of atoms that is not aromatic, so that it reacts like an open-chain compound.",
+     "example": "Cyclohexane is alicyclic, benzene is not.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Aliphatic + cyclic.",
+   "related": [
+    "aliphatic",
+    "aromatic"
+   ]
+  },
+  {
    "id": "alien-species",
    "word": "alien species",
    "kind": "term",
@@ -2166,6 +2210,29 @@
    ]
   },
   {
+   "id": "aliphatic",
+   "word": "aliphatic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "al-ih-FAT-ik",
+   "short": "with carbon atoms in open chains",
+   "senses": [
+    {
+     "meaning": "Of an organic compound: with its carbon atoms in straight or branched open chains, not in an aromatic ring.",
+     "example": "Ethane and acetic acid are aliphatic.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek aleiphar, fat or oil: fats have long open chains.",
+   "related": [
+    "aromatic",
+    "alicyclic"
+   ]
+  },
+  {
    "id": "alkali-metal",
    "word": "alkali metal",
    "kind": "term",
@@ -2230,6 +2297,28 @@
    "related": [
     "alcohol",
     "williamson-synthesis"
+   ]
+  },
+  {
+   "id": "alkyl-group",
+   "word": "alkyl group",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-kil groop",
+   "short": "what is left of an alkane without one hydrogen",
+   "senses": [
+    {
+     "meaning": "A branch of carbon and hydrogen made by taking one H from an alkane: methyl, ethyl, propyl.",
+     "example": "Alkyl groups push electrons a little.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "iupac",
+    "inductive-effect"
    ]
   },
   {
@@ -4952,6 +5041,30 @@
    "origin": "Latin armatura, 'armour, equipment': first the iron bar across a magnet's poles.",
    "related": [
     "ac-generator"
+   ]
+  },
+  {
+   "id": "aromatic",
+   "word": "aromatic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "a-roh-MAT-ik",
+   "short": "with a specially stable ring of shared electrons, like benzene",
+   "senses": [
+    {
+     "meaning": "Of an organic compound: with a flat ring in which π electrons are shared all round, which makes it specially stable.",
+     "example": "Naphthalene and pyridine are aromatic.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek aroma, spice: the first ones known smelt pleasant.",
+   "tip": "In chemistry it says nothing about smell.",
+   "related": [
+    "aliphatic",
+    "resonance-hybrid"
    ]
   },
   {
