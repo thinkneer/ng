@@ -4383,6 +4383,55 @@
    "card": true
   }
  ],
+ "physics/ch-14": [
+  {
+   "id": "mn-kinds",
+   "title": "Which one is which?",
+   "trick": "**T** goes across like the bar of the **T**. **L** goes along like a **L**ine.",
+   "meaning": [
+    "**T**ransverse: swing across the wave. **L**ongitudinal: swing along the **l**ine of the wave."
+   ],
+   "prompt": "In which kind of wave do the particles swing along the direction of the wave?"
+  },
+  {
+   "id": "mn-node",
+   "title": "Node or antinode?",
+   "trick": "**NO**de = **NO** motion.",
+   "meaning": [
+    "At a **no**de nothing moves. The antinode is its opposite: the largest swing."
+   ],
+   "prompt": "At which places of a standing wave is the displacement always zero?"
+  },
+  {
+   "id": "pentavalent-negative",
+   "title": "Which dopant makes which type?",
+   "trick": "**\"Paanch se N, Teen se P\"** (five gives N, three gives P)",
+   "meaning": [
+    "**Pentavalent** (5 valence electrons: P, As, Sb) → extra electron → **n-type**.",
+    "**Trivalent** (3: B, Al, Ga, In) → missing electron (hole) → **p-type**."
+   ],
+   "prompt": "Which impurity makes an n-type semiconductor and which makes a p-type one?"
+  },
+  {
+   "id": "forward-patla",
+   "title": "Depletion layer in forward and reverse bias",
+   "trick": "**\"Forward mein patla, reverse mein mota\"** (thin in forward, thick in reverse)",
+   "meaning": [
+    "Forward bias: barrier and depletion layer get **thinner**, current flows easily.",
+    "Reverse bias: both get **wider**, only a tiny current."
+   ],
+   "prompt": "What happens to the depletion layer in forward and in reverse bias?"
+  },
+  {
+   "id": "patla-mota-card",
+   "title": "Depletion layer and bias",
+   "trick": "Depletion layer and bias",
+   "meaning": [
+    "\"Forward mein patla, reverse mein mota\": forward bias thins the barrier and depletion layer; reverse bias widens them."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6471,37 +6520,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-14": [
-  {
-   "id": "pentavalent-negative",
-   "title": "Which dopant makes which type?",
-   "trick": "**\"Paanch se N, Teen se P\"** (five gives N, three gives P)",
-   "meaning": [
-    "**Pentavalent** (5 valence electrons: P, As, Sb) → extra electron → **n-type**.",
-    "**Trivalent** (3: B, Al, Ga, In) → missing electron (hole) → **p-type**."
-   ],
-   "prompt": "Which impurity makes an n-type semiconductor and which makes a p-type one?"
-  },
-  {
-   "id": "forward-patla",
-   "title": "Depletion layer in forward and reverse bias",
-   "trick": "**\"Forward mein patla, reverse mein mota\"** (thin in forward, thick in reverse)",
-   "meaning": [
-    "Forward bias: barrier and depletion layer get **thinner**, current flows easily.",
-    "Reverse bias: both get **wider**, only a tiny current."
-   ],
-   "prompt": "What happens to the depletion layer in forward and in reverse bias?"
-  },
-  {
-   "id": "patla-mota-card",
-   "title": "Depletion layer and bias",
-   "trick": "Depletion layer and bias",
-   "meaning": [
-    "\"Forward mein patla, reverse mein mota\": forward bias thins the barrier and depletion layer; reverse bias widens them."
-   ],
-   "card": true
   }
  ],
  "physics/ch-15": [

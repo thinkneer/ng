@@ -396,6 +396,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 16:40 UTC · Class 11 Physics ch-14 (last Physics chapter)**
+- Two graphs side by side (a photograph over place, a film of one point over time) before v = νλ end the usual mix-up of wavelength and period.
+- "The source decides ν, the medium decides v, λ is what is left" as three short lines answers most reasoning questions of the chapter.
+- One rope with round numbers (10 N, 0.10 kg/m, 10 m/s) lets every formula be checked in the head.
+- Check a sign by putting in the place where it must hold: the book's wave from a fixed end does not cancel at x = 0, so the notes give the rule in words.
+- A four-column table is too wide for 360 px; three columns fit. Dictionary `forms` is a list, never a plain string.
+
 **2026-12-31 15:36 UTC · Class 11 Physics ch-13**
 - Calling the mean position "home" from the first line made signs easy: every arrow for F and a points home, so the minus sign explains itself.
 - The reference circle comes before v and a: then velocity and acceleration are read off a picture, and calculus is only the check.
