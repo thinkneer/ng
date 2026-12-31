@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 physics ch-04 · 2026-12-31 06:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -296,7 +295,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics setup + ch-01 Units and Measurements (31 Dec 2026; keph101; no recipe, see *Ideas for the Site chat*)
 - [x] physics ch-02 Motion in a Straight Line (31 Dec 2026; keph102; no recipe, columns interleave)
 - [x] physics ch-03 Motion in a Plane (31 Dec 2026; keph103; no recipe, columns interleave)
-- [ ] physics ch-04 Laws of Motion (keph104)
+- [x] physics ch-04 Laws of Motion (keph104)
 - [ ] physics ch-05 to ch-14, one per run in book order (keph105 to keph107, then keph201 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
@@ -638,3 +637,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 03:41 UTC · Class 11 · physics setup + ch-01 Units and Measurements · new subject (14 chapters listed, provisional pattern, timeline of 6 events) and new chapter: 37 sections on one question (compared with what, and how sure?), six puzzles, about 20 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 6 videos, 9 new dictionary terms (+3 senses); no recipe (columns interleave) · next: Class 11 physics ch-02 Motion in a Straight Line (keph102)
 - 2026-12-31 04:38 UTC · Class 11 · physics ch-02 Motion in a Straight Line · new chapter: 37 sections on one question asked three times (where, how fast does that change, and that?), six puzzles, 25 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 6 new dictionary terms (+7 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-03 Motion in a Plane (keph103)
 - 2026-12-31 05:38 UTC · Class 11 · physics ch-03 Motion in a Plane · new chapter: 41 sections on one question (how much this way, how much that way?), six puzzles, 33 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 10 new dictionary terms (+12 senses), 3 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-04 Laws of Motion (keph104)
+- 2026-12-31 06:40 UTC · Class 11 · physics ch-04 Laws of Motion · new chapter: 37 sections on one question (who pushes on it, and what is left over?), six puzzles, 33 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 10 new dictionary terms (+16 senses), 3 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-05 Work, Energy and Power (keph105)

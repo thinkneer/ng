@@ -380,6 +380,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-04 Laws of Motion:** *who pushes on it, and what is left over?* carries all of mechanics. One colour (gold) for the net force only: lifts, slopes and bends then read as the same drawing.
+- Name every force "by whom" on the first drawings; the third-law mix-up (N and mg as a pair) then disappears by itself. Centripetal force is a job some real force does: a fill table "who does the job?" says it best.
+- Box titles are shown in capitals, so μN, mg and ma turn into MN, MG and MA: use words in titles.
+- Look at one contact sheet of all figures before writing the notes; content-check was then clean at the first go. Drive was faster than ncert.nic.in for the PDF.
 - **31 Dec 2026, Class 11 Physics ch-03 Motion in a Plane:** *how much this way, and how much that way?* makes vectors, projectiles and rivers one idea: split, treat each part alone, put together. Teach the split before the unit vectors.
 - Circular motion comes last because it breaks the habit: speed constant, no part constant, and still accelerating. The velocity arrows drawn from one point show it at once.
 - Rain, river and wind need one line first: same body with two causes, add; one body seen from another, subtract.

@@ -3821,6 +3821,56 @@
    "card": true
   }
  ],
+ "physics/ch-04": [
+  {
+   "id": "rest-steady",
+   "title": "What does a body do when left alone?",
+   "trick": "**R**est stays **R**est, **S**teady stays **S**traight",
+   "meaning": [
+    "With no net force the velocity does not change: neither its size nor its direction."
+   ],
+   "prompt": "The net force on a moving body becomes zero. What does it do?"
+  },
+  {
+   "id": "ab-ba",
+   "title": "Which force is the partner?",
+   "trick": "**A by B** ↔ **B by A**",
+   "meaning": [
+    "Swap the two names and turn the arrow. Nothing else changes."
+   ],
+   "prompt": "What is the third-law partner of the pull of the Earth on the Moon?"
+  },
+  {
+   "id": "fleming-left-hand",
+   "title": "Direction of the force on a current",
+   "trick": "**Fleming's left hand = \"FBI\"**: Thumb = **F**orce, First finger = **B** (field), middle finger = **I** (current)",
+   "meaning": [
+    "Hold the three at right angles; the thumb gives the force on a current-carrying wire (or a positive charge's motion along I).",
+    "For an electron, the force is the other way."
+   ],
+   "prompt": "Which rule gives the force on a current in a magnetic field, and what does each finger show?"
+  },
+  {
+   "id": "currents-are-friends",
+   "title": "Do parallel currents attract or repel?",
+   "trick": "**\"Ek hi disha, pakke dost\"** (same direction, close friends)",
+   "meaning": [
+    "Currents in the **same** direction **attract**; opposite currents repel.",
+    "It is the reverse of charges, where like charges repel."
+   ],
+   "prompt": "Do two parallel wires carrying current in the same direction attract or repel?"
+  },
+  {
+   "id": "ammeter-shunt",
+   "title": "Where does the extra resistance go?",
+   "trick": "**\"Ammeter ko chhota shunt, Voltmeter ko bada resistor\"**",
+   "meaning": [
+    "Ammeter: a **small** resistance in **parallel** (shunt).",
+    "Voltmeter: a **large** resistance in **series**."
+   ],
+   "prompt": "How is a galvanometer converted into an ammeter and into a voltmeter?"
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -5909,38 +5959,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-04": [
-  {
-   "id": "fleming-left-hand",
-   "title": "Direction of the force on a current",
-   "trick": "**Fleming's left hand = \"FBI\"**: Thumb = **F**orce, First finger = **B** (field), middle finger = **I** (current)",
-   "meaning": [
-    "Hold the three at right angles; the thumb gives the force on a current-carrying wire (or a positive charge's motion along I).",
-    "For an electron, the force is the other way."
-   ],
-   "prompt": "Which rule gives the force on a current in a magnetic field, and what does each finger show?"
-  },
-  {
-   "id": "currents-are-friends",
-   "title": "Do parallel currents attract or repel?",
-   "trick": "**\"Ek hi disha, pakke dost\"** (same direction, close friends)",
-   "meaning": [
-    "Currents in the **same** direction **attract**; opposite currents repel.",
-    "It is the reverse of charges, where like charges repel."
-   ],
-   "prompt": "Do two parallel wires carrying current in the same direction attract or repel?"
-  },
-  {
-   "id": "ammeter-shunt",
-   "title": "Where does the extra resistance go?",
-   "trick": "**\"Ammeter ko chhota shunt, Voltmeter ko bada resistor\"**",
-   "meaning": [
-    "Ammeter: a **small** resistance in **parallel** (shunt).",
-    "Voltmeter: a **large** resistance in **series**."
-   ],
-   "prompt": "How is a galvanometer converted into an ammeter and into a voltmeter?"
   }
  ],
  "physics/ch-05": [
