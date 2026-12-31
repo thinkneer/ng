@@ -139,7 +139,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 10
+                      "mnemonics": 15
                     },
                     {
                       "id": "ch-11",
@@ -8076,7 +8076,7 @@
                         ]
                       },
                       "cards": 9,
-                      "mnemonics": 10
+                      "mnemonics": 15
                     },
                     {
                       "id": "ch-04",
@@ -11252,12 +11252,98 @@
                       "number": 3,
                       "title": "Trigonometric Functions",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 10
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit I (Chapters 1 to 3) = 23 marks (CBSE 2025–26 scheme)",
+                      "summary": "Walk x along a circle of radius 1: where are you? Radians, sine and cosine of any real number, signs, graphs, domain and range of all six functions, and every formula for sums, double, half and triple angles grown from one picture.",
+                      "questions": 34,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 7,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 22,
+                        "fill": 7,
+                        "video": 7,
+                        "numerical": 4,
+                        "figure": 3,
+                        "mnemonic": 5,
+                        "draw": 3,
+                        "steps": 1,
+                        "graph": 2,
+                        "derive": 2
+                      },
+                      "words": 4657,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh103",
+                        "pages": [
+                          1,
+                          31
+                        ],
+                        "start_at": "3.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "3.1 Introduction",
+                            "notes": "Six questions to settle"
+                          },
+                          {
+                            "at": "3.2 Angles",
+                            "notes": "An angle is a turn"
+                          },
+                          {
+                            "at": "3.2.1 Degree measure",
+                            "notes": "Degrees, minutes, seconds"
+                          },
+                          {
+                            "at": "3.2.2 Radian measure",
+                            "notes": "The radian: bend the radius"
+                          },
+                          {
+                            "at": "3.2.3 Relation between radian",
+                            "notes": "Every real number is a walk"
+                          },
+                          {
+                            "at": "3.2.4 Relation between degree",
+                            "notes": "From degrees to radians and"
+                          },
+                          {
+                            "at": "3.3 Trigonometric Functions",
+                            "notes": "Sine and cosine of any"
+                          },
+                          {
+                            "at": "3.3.1 Sign of trigonometric",
+                            "notes": "Signs in the four quadrants"
+                          },
+                          {
+                            "at": "3.3.2 Domain and range",
+                            "notes": "Domain and range of all"
+                          },
+                          {
+                            "at": "3.4 Trigonometric Functions of",
+                            "notes": "cos (x + y): two equal"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 15
                     }
                   ]
                 },
@@ -11453,10 +11539,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -19599,7 +19685,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 10
+                      "mnemonics": 15
                     },
                     {
                       "id": "ch-04",

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "across-then-up",
+  "kind": "figure",
+  "title": "Where is P after walking x?",
+  "svg": "ref: notes#point",
+  "back": "P = (cos x, sin x). Across is the cosine, up is the sine.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "bend-the-radius",
+  "kind": "figure",
+  "title": "What is one radian?",
+  "svg": "ref: notes#radian",
+  "back": "The angle whose arc is as long as the radius: about 57.3°. π radians make 180°.",
+  "stars": 3,
+  "tags": [
+   "definition"
+  ]
+ },
+ {
+  "id": "arc-length",
+  "kind": "formula",
+  "title": "How long is an arc?",
+  "tex": "l=r\\,\\theta",
+  "legend": [
+   "l = length of the arc",
+   "r = radius",
+   "θ = angle in radians"
+  ],
+  "back": "θ must be in radians. Double the radius, double the arc.",
+  "stars": 3
+ },
+ {
+  "id": "three-triangles",
+  "kind": "figure",
+  "title": "Read sin and cos of 30°, 45°, 60°",
+  "svg": "ref: notes#special",
+  "back": "Gold is the sine: 1/2, 1/√2, √3/2. The cosines are the same in reverse.",
+  "stars": 3
+ },
+ {
+  "id": "add-sugar-to-coffee",
+  "kind": "figure",
+  "title": "What is positive in each quadrant?",
+  "svg": "ref: notes#signs",
+  "back": "Add Sugar To Coffee: All, Sine, Tan, Cos. Reciprocals go with their partners.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "minus-x",
+  "kind": "figure",
+  "title": "What does −x do to sin and cos?",
+  "svg": "ref: notes#mirror",
+  "back": "Same across, opposite height: cos(−x) = cos x, sin(−x) = −sin x.",
+  "stars": 3
+ },
+ {
+  "id": "two-points-one-cosine",
+  "kind": "figure",
+  "title": "One value given: who picks the sign?",
+  "svg": "ref: notes#choice",
+  "back": "The quadrant. The identity gives only the size.",
+  "stars": 3,
+  "tags": [
+   "3-mark"
+  ]
+ },
+ {
+  "id": "sine-wave",
+  "kind": "figure",
+  "title": "Period, highest and lowest value?",
+  "svg": "ref: notes#sinegraph",
+  "back": "Period 2π, between −1 and 1, zero at every nπ.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "tan-branches",
+  "kind": "figure",
+  "title": "Why the dashed lines?",
+  "svg": "ref: notes#tangraph",
+  "back": "cos x = 0 at odd multiples of π/2, so tan x has no value there. Period π.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "never-below-one",
+  "kind": "figure",
+  "title": "Which values can cosec x never take?",
+  "svg": "ref: notes#cosecgraph",
+  "back": "Everything between −1 and 1. It is 1 divided by a number of size at most 1.",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "two-equal-chords",
+  "kind": "figure",
+  "title": "Which formula do the two equal chords prove?",
+  "svg": "ref: notes#addproof",
+  "back": "cos(x + y) = cos x cos y − sin x sin y.",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "rectangle-of-four",
+  "kind": "figure",
+  "title": "sin and cos of π − x, π + x, 2π − x?",
+  "svg": "ref: notes#four",
+  "back": "Same sizes, new signs. Half turns keep the name, quarter turns swap it.",
+  "stars": 3
+ },
+ {
+  "id": "double-by-area",
+  "kind": "figure",
+  "title": "What does the area of this triangle prove?",
+  "svg": "ref: notes#double",
+  "back": "½ sin 2x = sin x cos x, so sin 2x = 2 sin x cos x.",
+  "stars": 3
+ },
+ {
+  "id": "half-sum-half-difference",
+  "kind": "formula",
+  "title": "sin x + sin y as a product",
+  "tex": "2\\sin S\\cos D",
+  "legend": [
+   "S = (x + y)/2",
+   "D = (x − y)/2"
+  ],
+  "back": "S is the half sum, D the half difference. Only cos − cos carries a minus.",
+  "stars": 3
+ },
+ {
+  "id": "name-all-six",
+  "kind": "figure",
+  "title": "Name A to F",
+  "svg": "ref: notes#gallery",
+  "back": "sin, cos, tan, cosec, sec, cot. Say period, domain and range of each.",
+  "stars": 3,
+  "tags": [
+   "graph",
+   "5-mark"
+  ]
+ }
+]

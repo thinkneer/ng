@@ -67,6 +67,56 @@
    "prompt": "In elimination, when do you subtract the equations?"
   },
   {
+   "id": "mn-cos-sin-order",
+   "title": "Which comes first, cos or sin?",
+   "trick": "**C** before **S**, like **x** before **y**: first **C**ross, then **S**tand up.",
+   "meaning": [
+    "The first coordinate is the cosine: go across.",
+    "The second coordinate is the sine: go up."
+   ],
+   "prompt": "P on the unit circle is (?, ?). Which coordinate is the cosine?"
+  },
+  {
+   "id": "mn-roots",
+   "title": "The sine table in one line",
+   "trick": "$\\frac{\\sqrt0}2,\\ \\frac{\\sqrt1}2,\\ \\frac{\\sqrt2}2,\\ \\frac{\\sqrt3}2,\\ \\frac{\\sqrt4}2$",
+   "meaning": [
+    "Count 0, 1, 2, 3, 4 under the root, always over 2: the sines of 0°, 30°, 45°, 60°, 90°.",
+    "Read it backwards for the cosines."
+   ],
+   "prompt": "Which pattern of roots gives the sines of 0°, 30°, 45°, 60°, 90°?"
+  },
+  {
+   "id": "mn-astc",
+   "title": "What is positive where?",
+   "trick": "**A**dd **S**ugar **T**o **C**offee",
+   "meaning": [
+    "Quadrant I: **A**ll. II: **S**ine. III: **T**an. IV: **C**os.",
+    "The reciprocal always goes with its partner: cosec with sin, sec with cos, cot with tan."
+   ],
+   "prompt": "Which functions are positive in quadrants I, II, III, IV?"
+  },
+  {
+   "id": "mn-sum",
+   "title": "Which formula mixes, which changes the sign?",
+   "trick": "**S**ine is **s**ociable and keeps its **s**ign. **C**osine keeps to its **c**lan and **c**hanges it.",
+   "meaning": [
+    "Sine mixes: sin cos + cos sin, with the sign you started with.",
+    "Cosine: cos cos, sin sin, with the opposite sign."
+   ],
+   "prompt": "In the formulas for sin (x + y) and cos (x + y): who mixes, who flips the sign?"
+  },
+  {
+   "id": "mn-triple",
+   "title": "3 and 4 in the triple angle",
+   "trick": "**S**ine **s**tarts **s**mall: 3, then 4. **C**osine **c**ounts down: 4, then 3.",
+   "meaning": [
+    "sin 3x = 3 sin x − 4 sin³ x.",
+    "cos 3x = 4 cos³ x − 3 cos x. In both the cube carries the 4."
+   ],
+   "prompt": "Which numbers stand in sin 3x and in cos 3x, and in which order?"
+  },
+  {
    "id": "rows-then-columns",
    "title": "Order of a matrix",
    "trick": "**R**ows first, **C**olumns next: think **RC** cola",

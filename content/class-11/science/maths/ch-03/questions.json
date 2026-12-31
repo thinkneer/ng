@@ -1,0 +1,903 @@
+[
+ {
+  "id": "mat11-03-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The radian measure of $-75^\\circ$ is",
+  "options": [
+   "$-\\dfrac{5\\pi}{12}$",
+   "$-\\dfrac{5\\pi}{6}$",
+   "$-\\dfrac{7\\pi}{12}$",
+   "$-\\dfrac{12\\pi}{5}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $-75\\times\\dfrac{\\pi}{180}=-\\dfrac{5\\pi}{12}$.",
+  "hint": "Multiply by π/180 and cancel 15.",
+  "topic": "Degrees and radians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "An arc of 11 cm in a circle of radius 42 cm subtends at the centre an angle of (use $\\pi=\\frac{22}7$)",
+  "options": [
+   "$10^\\circ$",
+   "$15^\\circ$",
+   "$22^\\circ$",
+   "$30^\\circ$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $\\theta=\\dfrac{11}{42}$ radian $=\\dfrac{11}{42}\\times\\dfrac{180\\times7}{22}=15^\\circ$.",
+  "hint": "θ = l/r is in radians first.",
+  "topic": "Arc length",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If $\\sin x=\\dfrac{8}{17}$ and $x$ lies in the second quadrant, then $\\cos x$ is",
+  "options": [
+   "$\\dfrac{15}{17}$",
+   "$\\dfrac{9}{17}$",
+   "$-\\dfrac{15}{17}$",
+   "$-\\dfrac{9}{17}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $\\cos^2x=1-\\dfrac{64}{289}=\\dfrac{225}{289}$, and cosine is negative in quadrant II.",
+  "hint": "Size from the identity, sign from the quadrant.",
+  "topic": "Signs of functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Which value is **not** possible?",
+  "options": [
+   "$\\tan x=-50$",
+   "$\\sec x=\\dfrac34$",
+   "$\\sin x=-\\dfrac{9}{10}$",
+   "$\\operatorname{cosec}x=1$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $\\sec x=\\dfrac34$ would need $\\cos x=\\dfrac43>1$.",
+  "hint": "Turn sec and cosec into cos and sin.",
+  "topic": "Domain and range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q05",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$\\sin\\dfrac{17\\pi}{6}$ equals",
+  "options": [
+   "$-\\dfrac12$",
+   "$\\dfrac{\\sqrt3}2$",
+   "$-\\dfrac{\\sqrt3}2$",
+   "$\\dfrac12$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $\\dfrac{17\\pi}6=2\\pi+\\dfrac{5\\pi}6$, and $\\sin\\dfrac{5\\pi}6=\\sin\\dfrac\\pi6=\\dfrac12$.",
+  "hint": "Take away one full turn, 12π/6.",
+  "topic": "Periodicity",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q06",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$\\cos70^\\circ\\cos10^\\circ+\\sin70^\\circ\\sin10^\\circ$ equals",
+  "options": [
+   "$\\dfrac12$",
+   "$\\dfrac{\\sqrt3}2$",
+   "$\\cos80^\\circ$",
+   "$0$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** It is $\\cos(70^\\circ-10^\\circ)=\\cos60^\\circ=\\dfrac12$.",
+  "hint": "cos cos + sin sin: sum or difference?",
+  "topic": "Sum and difference",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q07",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The value of $\\dfrac{2\\tan15^\\circ}{1+\\tan^215^\\circ}$ is",
+  "options": [
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\dfrac{\\sqrt3}2$",
+   "$\\dfrac12$",
+   "$1$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** It is $\\sin2x$ with $x=15^\\circ$: $\\sin30^\\circ=\\dfrac12$. With $1-\\tan^2x$ below it would be $\\tan30^\\circ$.",
+  "hint": "Plus or minus below? sin 2x or tan 2x?",
+  "topic": "Double angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q08",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The period of $y=\\sin3x$ is",
+  "options": [
+   "$6\\pi$",
+   "$3\\pi$",
+   "$2\\pi$",
+   "$\\dfrac{2\\pi}3$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $3x$ must grow by $2\\pi$, so $x$ grows by $\\dfrac{2\\pi}3$.",
+  "hint": "How far must x go for 3x to make a full turn?",
+  "topic": "Graphs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q09",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "$\\cos\\left(\\dfrac{3\\pi}2+x\\right)$ equals",
+  "options": [
+   "$\\sin x$",
+   "$-\\sin x$",
+   "$\\cos x$",
+   "$-\\cos x$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Three quarter turns: the name changes to sin. For small $x$ the angle lies in quadrant IV, where cosine is positive.",
+  "hint": "Name first, then sign.",
+  "topic": "Allied angles",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q10",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The greatest value of $6\\sin x\\cos x$ is",
+  "options": [
+   "$6$",
+   "$3$",
+   "$3\\sqrt2$",
+   "$12$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $6\\sin x\\cos x=3\\sin2x$, and $\\sin2x\\le1$.",
+  "hint": "2 sin x cos x is one function.",
+  "topic": "Double angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q11",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** $\\sin1>\\sin1^\\circ$.<br>**Reason (R):** 1 without a degree sign means 1 radian, which is about $57^\\circ$, and $\\sin x$ rises from $0^\\circ$ to $90^\\circ$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $\\sin1\\approx0.84$ and $\\sin1^\\circ\\approx0.017$. R gives exactly the reason.",
+  "hint": "What does 1 mean without a unit?",
+  "topic": "Degrees and radians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q12",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** $\\tan x$ and $\\sin x$ have the same period.<br>**Reason (R):** $\\tan(\\pi+x)=\\tan x$ for every $x$ in the domain of tan.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true: the period of tan is $\\pi$. That of sin is $2\\pi$, so A is false.",
+  "hint": "Compare the graphs.",
+  "topic": "Graphs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q13",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** $\\cos(x+y)=\\cos x+\\cos y$ is not an identity.<br>**Reason (R):** $\\cos x$ is an even function.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $x=y=0$ gives $1$ on the left and $2$ on the right, so A is true. R is true as well, but has nothing to do with it: one counter-example is the reason.",
+  "hint": "Test one pair of values. Does R explain it?",
+  "topic": "Sum and difference",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q14",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "A wheel makes 90 revolutions a minute. Through how many radians does it turn in one second?",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\nIn one second: $\\dfrac{90}{60}=\\dfrac32$ revolutions.\n\nOne revolution is <u>$2\\pi$ radians</u>.\n\n$$\\frac32\\times2\\pi=\\boxed{3\\pi\\text{ radians}}$$\n\n:::tip Your answer must contain\n- revolutions per second\n- 2π for each\n:::\n\n**Marks are lost for:** stopping at revolutions, or using 360 and calling it radians.",
+  "scheme": [
+   {
+    "step": "$\\frac32$ revolutions a second",
+    "marks": 1
+   },
+   {
+    "step": "$3\\pi$ radians",
+    "marks": 1
+   }
+  ],
+  "hint": "First per second, then turns to radians.",
+  "topic": "Degrees and radians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q15",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the value of $\\tan\\dfrac{19\\pi}{4}$ and of $\\sin(-330^\\circ)$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$\\dfrac{19\\pi}4=5\\pi-\\dfrac\\pi4$. The <u>period of tan is $\\pi$</u>, so\n\n$$\\tan\\frac{19\\pi}4=\\tan\\left(-\\frac\\pi4\\right)=\\boxed{-1}$$\n\n$-330^\\circ+360^\\circ=30^\\circ$, so\n\n$$\\sin(-330^\\circ)=\\sin30^\\circ=\\boxed{\\tfrac12}$$\n\n:::tip Your answer must contain\n- multiples of π removed for tan\n- a full turn added for sin\n:::\n\n**Marks are lost for:** removing 5π from a sine, or losing the minus sign.",
+  "scheme": [
+   {
+    "step": "$-1$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac12$",
+    "marks": 1
+   }
+  ],
+  "hint": "tan may lose any multiple of π, sin only full turns.",
+  "topic": "Periodicity",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q16",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Prove that $\\dfrac{\\sin2x}{1+\\cos2x}=\\tan x$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\begin{aligned}\\text{LHS}&=\\frac{2\\sin x\\cos x}{1+(2\\cos^2x-1)}\\\\[4pt]&=\\frac{2\\sin x\\cos x}{2\\cos^2x}\\end{aligned}$$\n\nCancel <u>$2\\cos x$</u>:\n\n$$\\frac{\\sin x}{\\cos x}=\\tan x=\\text{RHS}$$\n\n:::tip Your answer must contain\n- the face of cos 2x that removes the 1\n- the cancelled factor\n:::\n\n**Marks are lost for:** choosing cos²x − sin²x and getting stuck.",
+  "scheme": [
+   {
+    "step": "Both double-angle formulas",
+    "marks": 1
+   },
+   {
+    "step": "Cancel and conclude",
+    "marks": 1
+   }
+  ],
+  "hint": "Which form of cos 2x kills the +1?",
+  "topic": "Double angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q17",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "If $\\sec x+\\tan x=4$, find $\\cos x$.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n<u>$\\sec^2x-\\tan^2x=1$</u>, that is $(\\sec x+\\tan x)(\\sec x-\\tan x)=1$.\n\nSo $\\sec x-\\tan x=\\dfrac14$.\n\nAdd: $2\\sec x=\\dfrac{17}4$, so $\\sec x=\\dfrac{17}8$ and\n\n$$\\boxed{\\cos x=\\frac8{17}}$$\n\n:::tip Your answer must contain\n- the factorised identity\n- both equations added\n:::\n\n**Marks are lost for:** squaring the given equation and losing the way.",
+  "scheme": [
+   {
+    "step": "$\\sec x-\\tan x=\\frac14$",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos x=\\frac8{17}$",
+    "marks": 1
+   }
+  ],
+  "hint": "Difference of two squares.",
+  "topic": "Identities",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q18",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the exact value of $\\sin105^\\circ$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\begin{aligned}\\sin105^\\circ&=\\sin(60^\\circ+45^\\circ)\\\\&=\\sin60^\\circ\\cos45^\\circ\\\\&\\quad+\\cos60^\\circ\\sin45^\\circ\\end{aligned}$$\n\n$$=\\frac{\\sqrt3}{2\\sqrt2}+\\frac1{2\\sqrt2}=\\boxed{\\frac{\\sqrt3+1}{2\\sqrt2}}$$\n\n:::tip Your answer must contain\n- the split 60° + 45°\n- sin cos + cos sin\n:::\n\n**Marks are lost for:** writing sin 60° + sin 45°.",
+  "scheme": [
+   {
+    "step": "Split and formula",
+    "marks": 1
+   },
+   {
+    "step": "Exact value",
+    "marks": 1
+   }
+  ],
+  "hint": "105 = 60 + 45.",
+  "topic": "Sum and difference",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q19",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Express $\\cos9x-\\cos3x$ as a product. For which $x$ between $0$ and $\\dfrac\\pi3$ is it zero?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nHalf sum $6x$, half difference $3x$:\n\n$$\\cos9x-\\cos3x=-2\\sin6x\\sin3x$$\n\nZero if <u>one factor is zero</u>. For $0<x<\\dfrac\\pi3$ we have $0<3x<\\pi$, so $\\sin3x\\ne0$. And $0<6x<2\\pi$, so $\\sin6x=0$ only for $6x=\\pi$:\n\n$$\\boxed{x=\\frac\\pi6}$$\n\n:::tip Your answer must contain\n- the minus sign\n- a reason why the other factor is not zero\n:::\n\n**Marks are lost for:** forgetting the minus in cos − cos.",
+  "scheme": [
+   {
+    "step": "$-2\\sin6x\\sin3x$",
+    "marks": 1
+   },
+   {
+    "step": "$x=\\frac\\pi6$",
+    "marks": 1
+   }
+  ],
+  "hint": "Half sum, half difference, minus.",
+  "topic": "Sum to product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q20",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "If $\\cot x=-\\dfrac{8}{15}$ and $x$ lies in the second quadrant, find the other five trigonometric functions.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n$\\tan x=-\\dfrac{15}8$\n\n$\\sec^2x=1+\\tan^2x=1+\\dfrac{225}{64}=\\dfrac{289}{64}$\n\n<u>In quadrant II sec is negative</u>: $\\sec x=-\\dfrac{17}8$, so $\\cos x=-\\dfrac8{17}$\n\n$\\sin x=\\tan x\\cos x=\\left(-\\dfrac{15}8\\right)\\left(-\\dfrac8{17}\\right)=\\dfrac{15}{17}$\n\n$\\operatorname{cosec}x=\\dfrac{17}{15}$\n\n<mark>Only sin and cosec are positive, as quadrant II demands.</mark>\n\n:::tip Your answer must contain\n- the reason for the sign\n- five values\n:::\n\n**Marks are lost for:** taking the positive root of 289/64.",
+  "scheme": [
+   {
+    "step": "$\\tan x=-\\frac{15}8$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\sec x=-\\frac{17}8$ with the reason for the sign",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos x=-\\frac8{17}$, $\\sin x=\\frac{15}{17}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\operatorname{cosec}x=\\frac{17}{15}$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "tan first, then sec² = 1 + tan².",
+  "topic": "Signs of functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q21",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Two circles have arcs of equal length. The arcs subtend $48^\\circ$ and $80^\\circ$ at the centres. Find the ratio of the radii. Which circle is larger?",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**Given:** $\\theta_1=48^\\circ$, $\\theta_2=80^\\circ$, $l_1=l_2$\n\n**Formula:** $l=r\\theta$, $\\theta$ in <u>radians</u>\n\n$\\theta_1=48\\times\\dfrac\\pi{180}=\\dfrac{4\\pi}{15}$, $\\quad\\theta_2=80\\times\\dfrac\\pi{180}=\\dfrac{4\\pi}9$\n\n$r_1\\cdot\\dfrac{4\\pi}{15}=r_2\\cdot\\dfrac{4\\pi}9$\n\n$$\\boxed{r_1:r_2=5:3}$$\n\n<mark>The first circle, with the smaller angle, is larger.</mark>\n\n:::tip Your answer must contain\n- both angles in radians\n- r₁θ₁ = r₂θ₂\n- the ratio the right way round\n:::\n\n**Marks are lost for:** writing 48 : 80, the ratio turned over.",
+  "scheme": [
+   {
+    "step": "Angles in radians",
+    "marks": 1
+   },
+   {
+    "step": "$r_1\\theta_1=r_2\\theta_2$",
+    "marks": 1
+   },
+   {
+    "step": "5 : 3 and the first is larger",
+    "marks": 1
+   }
+  ],
+  "hint": "Same l, so rθ is the same.",
+  "topic": "Arc length",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q22",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Prove that $\\dfrac{\\sin8x-\\sin2x}{\\cos8x+\\cos2x}=\\tan3x$.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nHalf sum $=5x$, half difference $=3x$.\n\nNumerator: $\\sin8x-\\sin2x=2\\cos5x\\sin3x$\n\nDenominator: $\\cos8x+\\cos2x=2\\cos5x\\cos3x$\n\nThe <u>common factor $2\\cos5x$</u> cancels:\n\n$$\\text{LHS}=\\frac{\\sin3x}{\\cos3x}=\\tan3x=\\text{RHS}$$\n\n:::tip Your answer must contain\n- both sum-to-product lines\n- the cancelled factor\n:::\n\n**Marks are lost for:** using sin S cos D for a difference of sines.",
+  "scheme": [
+   {
+    "step": "Numerator",
+    "marks": 1
+   },
+   {
+    "step": "Denominator",
+    "marks": 1
+   },
+   {
+    "step": "Cancel, conclude",
+    "marks": 1
+   }
+  ],
+  "hint": "Name the half sum and the half difference.",
+  "topic": "Sum to product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q23",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Prove that $\\tan5x\\tan3x\\tan2x=\\tan5x-\\tan3x-\\tan2x$.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n<u>$5x=3x+2x$</u>, so\n\n$$\\tan5x=\\frac{\\tan3x+\\tan2x}{1-\\tan3x\\tan2x}$$\n\nMultiply by the denominator:\n\n$$\\begin{aligned}\\tan5x&-\\tan5x\\tan3x\\tan2x\\\\&=\\tan3x+\\tan2x\\end{aligned}$$\n\nRearrange:\n\n$$\\begin{aligned}&\\tan5x\\tan3x\\tan2x\\\\&=\\tan5x-\\tan3x-\\tan2x\\end{aligned}$$\n\n:::tip Your answer must contain\n- 5x = 3x + 2x\n- the formula for tan (x + y)\n- the multiplied line\n:::\n\n**Marks are lost for:** expanding everything in tan x.",
+  "scheme": [
+   {
+    "step": "Split of the angle",
+    "marks": 0.5
+   },
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "Multiply out",
+    "marks": 1
+   },
+   {
+    "step": "Rearrange",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Which two angles add up to the third?",
+  "topic": "Tangent of a sum",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q24",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Prove that $\\cos^2x+\\cos^2\\left(x+\\dfrac{2\\pi}3\\right)+\\cos^2\\left(x-\\dfrac{2\\pi}3\\right)=\\dfrac32$.",
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\nUse <u>$\\cos^2\\theta=\\dfrac{1+\\cos2\\theta}2$</u> three times:\n\n$$\\begin{aligned}\\text{LHS}=\\tfrac12\\big[&3+\\cos2x\\\\&+\\cos(2x+\\tfrac{4\\pi}3)\\\\&+\\cos(2x-\\tfrac{4\\pi}3)\\big]\\end{aligned}$$\n\nThe last two add up to $2\\cos2x\\cos\\dfrac{4\\pi}3$. Since $\\cos\\dfrac{4\\pi}3=-\\dfrac12$, this is $-\\cos2x$.\n\n$$\\text{LHS}=\\tfrac12\\left[3+\\cos2x-\\cos2x\\right]=\\boxed{\\tfrac32}$$\n\n:::tip Your answer must contain\n- squares changed into double angles\n- cos 4π/3 = −1/2\n:::\n\n**Marks are lost for:** multiplying out the squares of the sum formulas.",
+  "scheme": [
+   {
+    "step": "Square formula three times",
+    "marks": 1
+   },
+   {
+    "step": "$2\\cos2x\\cos\\frac{4\\pi}3=-\\cos2x$",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\frac32$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Get rid of the squares first.",
+  "topic": "Sum to product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q25",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Prove that $\\cos4x=1-8\\cos^2x+8\\cos^4x$.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n<u>$4x$ is twice $2x$</u>:\n\n$$\\begin{aligned}\\cos4x&=2\\cos^22x-1\\\\&=2(2\\cos^2x-1)^2-1\\\\&=2(4\\cos^4x-4\\cos^2x+1)-1\\\\&=8\\cos^4x-8\\cos^2x+1\\end{aligned}$$\n\n**Check** with $x=0$: $8-8+1=1=\\cos0$.\n\n:::tip Your answer must contain\n- the form 2cos² − 1, used twice\n- the square multiplied out\n:::\n\n**Marks are lost for:** using 1 − 2 sin², which brings in sines.",
+  "scheme": [
+   {
+    "step": "$\\cos4x=2\\cos^22x-1$",
+    "marks": 1
+   },
+   {
+    "step": "Insert $2\\cos^2x-1$",
+    "marks": 1
+   },
+   {
+    "step": "Expand and conclude",
+    "marks": 1
+   }
+  ],
+  "hint": "Double, and double again.",
+  "topic": "Double angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q26",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "In a circle of diameter 36 cm a chord is 18 cm long. Find the length of the minor arc of the chord, and say by how much it is longer than the chord ($\\pi=3.14$).",
+  "model_answer": "*How much to write: 6 lines and a sketch · 4 minutes.*\n\nRadius 18 cm, chord 18 cm: with the two radii the chord makes an <u>equilateral triangle</u>.\n\nSo the angle at the centre is $60^\\circ=\\dfrac\\pi3$ radian.\n\n$$l=r\\theta=18\\times\\frac\\pi3=6\\pi\\text{ cm}$$\n\n$6\\times3.14=18.84$, so $\\boxed{l=18.84\\text{ cm}}$\n\n<mark>It is 0.84 cm longer than the chord.</mark>\n\n:::tip Your answer must contain\n- the equilateral triangle as reason for 60°\n- the angle in radians\n:::\n\n**Marks are lost for:** taking 36 cm as the radius.",
+  "scheme": [
+   {
+    "step": "Angle 60° with reason",
+    "marks": 1
+   },
+   {
+    "step": "$l=6\\pi$ cm",
+    "marks": 1
+   },
+   {
+    "step": "18.84 cm and 0.84 cm",
+    "marks": 1
+   }
+  ],
+  "hint": "Compare the chord with the radius.",
+  "topic": "Arc length",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q27",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Prove that $\\cos(x+y)=\\cos x\\cos y-\\sin x\\sin y$ with the help of a unit circle. Use it to find the exact value of $\\cos75^\\circ$.",
+  "model_answer": "*How much to write: a figure and 9 lines · 10 minutes.*\n\n<figure class=\"fig\"><svg viewBox=\"0 0 310 218\" role=\"img\" aria-label=\"Unit circle with four points. The chords P1P3 and P2P4 both span the angle x plus y\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,112L226,112\" stroke-opacity=\"0.35\"/><path d=\"M220.6,109.5L226,112L220.6,114.5\"/><path d=\"M120,210L120,12\" stroke-opacity=\"0.35\"/><path d=\"M117.5,17.4L120,12L122.5,17.4\"/><circle cx=\"120\" cy=\"112\" r=\"84\" stroke-opacity=\"0.35\"/><path d=\"M120,112L112.7,28.3L204,112Z\" fill=\"#E0B400\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M120,112L184.3,58L168.2,180.8Z\" class=\"uf\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M120,112L184.3,58\"/><circle cx=\"184.3\" cy=\"58\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,112L112.7,28.3\"/><circle cx=\"112.7\" cy=\"28.3\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,112L168.2,180.8\"/><circle cx=\"168.2\" cy=\"180.8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M120,112L204,112\"/><circle cx=\"204\" cy=\"112\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M112.7,28.3L204,112\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M184.3,58L168.2,180.8\" class=\"u\" stroke-width=\"3\"/><path d=\"M144,112L144,110.7L143.9,109.4L143.7,108.2L143.4,106.9L143.1,105.6L142.8,104.4L142.3,103.2L141.8,102L141.3,100.8L140.6,99.7L139.9,98.6L139.2,97.6L138.4,96.6\"/><path d=\"M143,92.7L141.9,91.5L140.8,90.4L139.6,89.3L138.4,88.3L137.1,87.3L135.7,86.5L134.4,85.7L132.9,84.9L131.5,84.3L130,83.7L128.5,83.2L126.9,82.8L125.4,82.5L123.8,82.2L122.2,82.1L120.6,82L119,82L117.4,82.1\"/><path d=\"M144,112L144,113.3L143.9,114.6L143.7,115.8L143.5,117.1L143.2,118.3L142.8,119.5L142.3,120.8L141.8,121.9L141.3,123.1L140.7,124.2L140,125.3L139.3,126.3L138.5,127.3L137.6,128.3L136.7,129.2L135.8,130.1L134.8,130.9L133.8,131.7\"/><text x=\"153.8\" y=\"103.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">x</text><text x=\"135.7\" y=\"78.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">y</text><text x=\"152.4\" y=\"135.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">−y</text><text x=\"192.3\" y=\"56\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P₁ (cos x, sin x)</text><text x=\"103.7\" y=\"26.3\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">P₂ at x + y</text><text x=\"176.2\" y=\"190.8\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P₃ (cos y, −sin y)</text><text x=\"211\" y=\"105\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">P₄ (1, 0)</text></svg><figcaption>Both triangles have the angle x + y between two radii. So the two chords are equal.</figcaption></figure>\n\nOn the unit circle take $P_1(\\cos x,\\sin x)$, $P_2(\\cos(x+y),\\sin(x+y))$, $P_3(\\cos y,-\\sin y)$ and $P_4(1,0)$.\n\n$\\angle P_1OP_3=\\angle P_2OP_4=x+y$ and all radii are 1. The triangles are <u>congruent (SAS)</u>, so $P_1P_3=P_2P_4$.\n\n$$\\begin{aligned}P_1P_3^2&=(\\cos x-\\cos y)^2\\\\&\\quad+(\\sin x+\\sin y)^2\\\\&=2-2(\\cos x\\cos y\\\\&\\qquad\\quad-\\sin x\\sin y)\\end{aligned}$$\n\n$$\\begin{aligned}P_2P_4^2&=(\\cos(x+y)-1)^2\\\\&\\quad+\\sin^2(x+y)\\\\&=2-2\\cos(x+y)\\end{aligned}$$\n\nEquate: <mark>$\\cos(x+y)=\\cos x\\cos y-\\sin x\\sin y$</mark>\n\n**Use:** $\\cos75^\\circ=\\cos(45^\\circ+30^\\circ)$\n\n$$=\\frac{\\sqrt3}{2\\sqrt2}-\\frac1{2\\sqrt2}=\\boxed{\\frac{\\sqrt3-1}{2\\sqrt2}}$$\n\n:::tip Your answer must contain\n- figure with four points and coordinates\n- reason why the chords are equal\n- both squares of distances\n- the value of cos 75°\n:::\n\n**Marks are lost for:** no reason for the equal chords, or a wrong sign in P₃.",
+  "scheme": [
+   {
+    "step": "Figure with coordinates",
+    "marks": 1
+   },
+   {
+    "step": "Equal chords with reason",
+    "marks": 1
+   },
+   {
+    "step": "$P_1P_3^2$",
+    "marks": 1
+   },
+   {
+    "step": "$P_2P_4^2$ and conclusion",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos75^\\circ$",
+    "marks": 1
+   }
+  ],
+  "hint": "One chord from 0 to x + y, the other from −y to x.",
+  "topic": "Sum and difference",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q28",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "If $\\tan x=-\\dfrac{5}{12}$ and $\\dfrac{3\\pi}2<x<2\\pi$, find $\\sin\\dfrac x2$, $\\cos\\dfrac x2$ and $\\tan\\dfrac x2$.",
+  "model_answer": "*How much to write: 9 lines · 8 minutes.*\n\n**Quadrant of** $\\dfrac x2$: $\\ \\dfrac{3\\pi}4<\\dfrac x2<\\pi$, <u>quadrant II</u>. So $\\sin\\dfrac x2>0$ and $\\cos\\dfrac x2<0$.\n\n**cos x:** $\\sec^2x=1+\\dfrac{25}{144}=\\dfrac{169}{144}$. In quadrant IV cos is positive: $\\cos x=\\dfrac{12}{13}$.\n\n**Half angle:**\n\n$\\sin^2\\dfrac x2=\\dfrac{1-\\cos x}2=\\dfrac1{26}$, so $\\boxed{\\sin\\dfrac x2=\\dfrac1{\\sqrt{26}}}$\n\n$\\cos^2\\dfrac x2=\\dfrac{1+\\cos x}2=\\dfrac{25}{26}$, so $\\boxed{\\cos\\dfrac x2=-\\dfrac5{\\sqrt{26}}}$\n\n$$\\boxed{\\tan\\frac x2=-\\frac15}$$\n\n**Check:** $\\tan x=\\dfrac{2(-\\frac15)}{1-\\frac1{25}}=-\\dfrac{5}{12}$\n\n:::tip Your answer must contain\n- the halved interval\n- cos x with its sign\n- three values with signs\n:::\n\n**Marks are lost for:** putting x/2 into quadrant IV because x is there.",
+  "scheme": [
+   {
+    "step": "Interval of x/2 and signs",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos x=\\frac{12}{13}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\sin\\frac x2$",
+    "marks": 1
+   },
+   {
+    "step": "$\\cos\\frac x2$",
+    "marks": 1
+   },
+   {
+    "step": "$\\tan\\frac x2$",
+    "marks": 1
+   }
+  ],
+  "hint": "Halve all parts of 3π/2 < x < 2π first.",
+  "topic": "Half angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q29",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Draw the graph of $y=\\sin x$ for $0\\le x\\le2\\pi$. In the same diagram draw $y=\\cos x$. Read off for which $x$ the two are equal and for which $x$ the sine is greater.",
+  "model_answer": "*How much to write: a graph and 4 lines · 9 minutes.*\n\n**Table:** steps of $\\dfrac\\pi2$\n\n$\\sin x$: $\\ 0,\\ 1,\\ 0,\\ -1,\\ 0$\n\n$\\cos x$: $\\ 1,\\ 0,\\ -1,\\ 0,\\ 1$\n\n<figure class=\"fig\"><svg viewBox=\"0 0 330 132\" role=\"img\" aria-label=\"Cosine curve solid, sine curve dashed: the cosine is the sine moved a quarter turn to the left\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7.7,70L319.3,70\" stroke-opacity=\"0.35\"/><path d=\"M313.8,67.5L319.3,70L313.8,72.5\"/><path d=\"M64,118L64,20\" stroke-opacity=\"0.35\"/><path d=\"M61.5,25.4L64,20L66.5,25.4\"/><path d=\"M13.7,67L13.7,73\"/><text x=\"27.7\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−π/2</text><path d=\"M114.3,67L114.3,73\"/><text x=\"100.3\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">π/2</text><path d=\"M164.5,67L164.5,73\"/><text x=\"175.5\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">π</text><path d=\"M214.8,67L214.8,73\"/><text x=\"230.8\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3π/2</text><path d=\"M265.1,67L265.1,73\"/><text x=\"277.1\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2π</text><path d=\"M13.7,70L16.2,66.8L18.6,63.6L21,60.5L23.5,57.4L25.9,54.4L28.3,51.5L30.7,48.7L33.2,46L35.6,43.5L38,41.1L40.5,38.9L42.9,36.8L45.3,35L47.7,33.3L50.2,31.9L52.6,30.6L55,29.6L57.5,28.9L59.9,28.3L62.3,28.1L64.8,28L67.2,28.2L69.6,28.6L72,29.3L74.5,30.2L76.9,31.4L79.3,32.7L81.8,34.3L84.2,36.1L86.6,38.1L89,40.2L91.5,42.6L93.9,45L96.3,47.7L98.8,50.4L101.2,53.3L103.6,56.3L106.1,59.3L108.5,62.5L110.9,65.6L113.3,68.8L115.8,72L118.2,75.2L120.6,78.3L123.1,81.4L125.5,84.4L127.9,87.4L130.4,90.2L132.8,93L135.2,95.6L137.6,98L140.1,100.3L142.5,102.4L144.9,104.4L147.4,106.1L149.8,107.6L152.2,108.9L154.6,110L157.1,110.9L159.5,111.5L161.9,111.9L164.4,112L166.8,111.9L169.2,111.5L171.7,111L174.1,110.1L176.5,109.1L178.9,107.8L181.4,106.3L183.8,104.6L186.2,102.7L188.7,100.6L191.1,98.3L193.5,95.9L195.9,93.3L198.4,90.6L200.8,87.8L203.2,84.8L205.7,81.8L208.1,78.7L210.5,75.6L213,72.4L215.4,69.2L217.8,66L220.2,62.9L222.7,59.8L225.1,56.7L227.5,53.7L230,50.8L232.4,48.1L234.8,45.4L237.2,42.9L239.7,40.5L242.1,38.4L244.5,36.3L247,34.5L249.4,32.9L251.8,31.5L254.3,30.4L256.7,29.4L259.1,28.7L261.5,28.3L264,28L266.4,28L268.8,28.3L271.3,28.8L273.7,29.5L276.1,30.5L278.5,31.7L281,33.1L283.4,34.7L285.8,36.5L288.3,38.6L290.7,40.8L293.1,43.1L295.6,45.7L298,48.3L300.4,51.1L302.8,54L305.3,57\" class=\"u\" stroke-width=\"3\"/><path d=\"M13.7,112L16.2,111.9L18.6,111.5L21,110.9L23.5,110.1L25.9,109L28.3,107.7L30.7,106.2L33.2,104.5L35.6,102.6L38,100.5L40.5,98.2L42.9,95.7L45.3,93.2L47.7,90.4L50.2,87.6L52.6,84.6L55,81.6L57.5,78.5L59.9,75.4L62.3,72.2L64.8,69L67.2,65.8L69.6,62.7L72,59.6L74.5,56.5L76.9,53.5L79.3,50.6L81.8,47.9L84.2,45.2L86.6,42.7L89,40.4L91.5,38.2L93.9,36.2L96.3,34.4L98.8,32.8L101.2,31.5L103.6,30.3L106.1,29.4L108.5,28.7L110.9,28.2L113.3,28L115.8,28L118.2,28.3L120.6,28.8L123.1,29.6L125.5,30.6L127.9,31.8L130.4,33.2L132.8,34.8L135.2,36.7L137.6,38.7L140.1,40.9L142.5,43.3L144.9,45.8L147.4,48.5L149.8,51.3L152.2,54.2L154.6,57.2L157.1,60.3L159.5,63.4L161.9,66.6L164.4,69.8L166.8,73L169.2,76.1L171.7,79.3L174.1,82.3L176.5,85.4L178.9,88.3L181.4,91.1L183.8,93.8L186.2,96.3L188.7,98.8L191.1,101L193.5,103.1L195.9,104.9L198.4,106.6L200.8,108L203.2,109.3L205.7,110.3L208.1,111.1L210.5,111.6L213,111.9L215.4,112L217.8,111.8L220.2,111.4L222.7,110.7L225.1,109.8L227.5,108.7L230,107.4L232.4,105.8L234.8,104L237.2,102.1L239.7,99.9L242.1,97.6L244.5,95.1L247,92.5L249.4,89.8L251.8,86.9L254.3,83.9L256.7,80.9L259.1,77.8L261.5,74.6L264,71.4L266.4,68.2L268.8,65.1L271.3,61.9L273.7,58.8L276.1,55.8L278.5,52.8L281,50L283.4,47.2L285.8,44.6L288.3,42.1L290.7,39.8L293.1,37.7L295.6,35.8L298,34L300.4,32.5L302.8,31.2L305.3,30.1\" stroke=\"#E0B400\" stroke-width=\"2.4\" stroke-dasharray=\"5 4\"/><path d=\"M114.3,22L68,22\"/><path d=\"M73.4,24.5L68,22L73.4,19.5\"/><text x=\"89.1\" y=\"15\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">π/2</text><text x=\"267.1\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">cos x</text><text x=\"136\" y=\"27\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">sin x</text></svg><figcaption>Dashed: sin x. Solid: cos x. In your answer 0 to 2π is enough.</figcaption></figure>\n\n**Equal:** $\\sin x=\\cos x$ means $\\tan x=1$: $\\boxed{x=\\dfrac\\pi4\\text{ and }x=\\dfrac{5\\pi}4}$\n\n**Sine greater:** between them the sine curve is above, so <mark>$\\dfrac\\pi4<x<\\dfrac{5\\pi}4$</mark>.\n\n:::tip Your answer must contain\n- axes with π/2, π, 3π/2, 2π and ±1\n- two smooth curves, no corners\n- both crossing points\n:::\n\n**Marks are lost for:** curves drawn with straight lines, or a missing scale.",
+  "scheme": [
+   {
+    "step": "Axes with scale",
+    "marks": 1
+   },
+   {
+    "step": "Sine curve",
+    "marks": 1
+   },
+   {
+    "step": "Cosine curve",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac\\pi4$ and $\\frac{5\\pi}4$",
+    "marks": 1
+   },
+   {
+    "step": "Interval",
+    "marks": 1
+   }
+  ],
+  "hint": "Five points for each curve, then join them smoothly.",
+  "topic": "Graphs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q30",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The big wheel.** A wheel of radius 40 m turns evenly, once in 12 minutes. A cabin starts at the lowest point. After turning through the angle $x$ its height above that point is $h=40(1-\\cos x)$ metres.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many degrees does the wheel turn in one minute? Write the angle in radians, too.",
+    "marks": 1,
+    "model_answer": "$\\dfrac{360^\\circ}{12}=30^\\circ=\\dfrac\\pi6$",
+    "scheme": [
+     {
+      "step": "$30^\\circ=\\frac\\pi6$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How high above the lowest point is the cabin after 4 minutes?",
+    "marks": 1,
+    "model_answer": "$x=120^\\circ$ and $\\cos120^\\circ=-\\dfrac12$, so $h=40\\left(1+\\dfrac12\\right)=$ <mark>60 m</mark>.",
+    "scheme": [
+     {
+      "step": "60 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "During one round, at which times is the cabin exactly 20 m above the lowest point?<br>**OR** How far does the cabin travel along its circle in 5 minutes ($\\pi=3.14$)?",
+    "marks": 2,
+    "model_answer": "$40(1-\\cos x)=20$ gives $\\cos x=\\dfrac12$. So $x=60^\\circ$ on the way up and $x=300^\\circ$ on the way down: <u>after 2 and after 10 minutes</u>.\n\n**OR** $\\theta=5\\times\\dfrac\\pi6=\\dfrac{5\\pi}6$, $\\ l=r\\theta=40\\times\\dfrac{5\\times3.14}6\\approx$ <u>104.7 m</u>.",
+    "scheme": [
+     {
+      "step": "$\\cos x=\\frac12$ (or: $\\theta=\\frac{5\\pi}6$)",
+      "marks": 1
+     },
+     {
+      "step": "2 min and 10 min (or: about 104.7 m)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** $\\dfrac{360^\\circ}{12}=30^\\circ=\\dfrac\\pi6$\n\n**(ii)** $x=120^\\circ$ and $\\cos120^\\circ=-\\dfrac12$, so $h=40\\left(1+\\dfrac12\\right)=$ <mark>60 m</mark>.\n\n**(iii)** $40(1-\\cos x)=20$ gives $\\cos x=\\dfrac12$. So $x=60^\\circ$ on the way up and $x=300^\\circ$ on the way down: <u>after 2 and after 10 minutes</u>.\n\n**OR** $\\theta=5\\times\\dfrac\\pi6=\\dfrac{5\\pi}6$, $\\ l=r\\theta=40\\times\\dfrac{5\\times3.14}6\\approx$ <u>104.7 m</u>.\n\n:::tip Your answer must contain\n- the angle for the given time\n- both times in (iii)\n:::\n\n**Marks are lost for:** giving only one of the two times.",
+  "hint": "30° for every minute.",
+  "topic": "Values of cosine",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q31",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The tide.** In a harbour the depth of the water in metres, $t$ hours after midnight, is roughly $d(t)=5+3\\sin\\dfrac{\\pi t}6$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the greatest and the least depth.",
+    "marks": 1,
+    "model_answer": "$\\sin$ lies between $-1$ and $1$: greatest $8$ m, least $2$ m.",
+    "scheme": [
+     {
+      "step": "8 m and 2 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "After how many hours does the water rise and fall in the same way again?",
+    "marks": 1,
+    "model_answer": "$\\dfrac{\\pi t}6$ must grow by $2\\pi$, so $t$ grows by <mark>12 hours</mark>.",
+    "scheme": [
+     {
+      "step": "12 hours",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "A boat needs 6.5 m of water. Between which times after midnight can it enter for the first time?<br>**OR** Find the depth at 1 a.m. and at 8 a.m. (use $\\sqrt3=1.73$).",
+    "marks": 2,
+    "model_answer": "$5+3\\sin\\dfrac{\\pi t}6\\ge6.5$ means $\\sin\\dfrac{\\pi t}6\\ge\\dfrac12$, so $\\dfrac\\pi6\\le\\dfrac{\\pi t}6\\le\\dfrac{5\\pi}6$. That is $1\\le t\\le5$: <u>from 1 a.m. to 5 a.m.</u>\n\n**OR** 1 a.m.: $5+3\\sin\\dfrac\\pi6=6.5$ m. 8 a.m.: $5+3\\sin\\dfrac{4\\pi}3=5-3\\times\\dfrac{1.73}2\\approx$ <u>2.4 m</u>.",
+    "scheme": [
+     {
+      "step": "$\\sin\\frac{\\pi t}6\\ge\\frac12$ (or: 6.5 m)",
+      "marks": 1
+     },
+     {
+      "step": "1 a.m. to 5 a.m. (or: about 2.4 m)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** $\\sin$ lies between $-1$ and $1$: greatest $8$ m, least $2$ m.\n\n**(ii)** $\\dfrac{\\pi t}6$ must grow by $2\\pi$, so $t$ grows by <mark>12 hours</mark>.\n\n**(iii)** $5+3\\sin\\dfrac{\\pi t}6\\ge6.5$ means $\\sin\\dfrac{\\pi t}6\\ge\\dfrac12$, so $\\dfrac\\pi6\\le\\dfrac{\\pi t}6\\le\\dfrac{5\\pi}6$. That is $1\\le t\\le5$: <u>from 1 a.m. to 5 a.m.</u>\n\n**OR** 1 a.m.: $5+3\\sin\\dfrac\\pi6=6.5$ m. 8 a.m.: $5+3\\sin\\dfrac{4\\pi}3=5-3\\times\\dfrac{1.73}2\\approx$ <u>2.4 m</u>.\n\n:::tip Your answer must contain\n- the range of sine used in (i)\n- an interval of angles, not one angle, in (iii)\n:::\n\n**Marks are lost for:** working in degrees with πt/6.",
+  "hint": "πt/6 is an angle in radians.",
+  "topic": "Graphs and period",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q32",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**The oldest sine table.** Around the year 499 Aryabhata gave 24 half chords, called *jya*, for the angles $3^\\circ45',\\ 7^\\circ30',\\ \\dots,\\ 90^\\circ$. In a circle of radius $R$ the jya of an angle $x$ is $R\\sin x$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Aryabhata's circle has a radius of 3438 units. Which length is his jya of $30^\\circ$?",
+    "marks": 1,
+    "model_answer": "jya $=3438\\times\\sin30^\\circ=$ <mark>1719</mark>",
+    "scheme": [
+     {
+      "step": "1719",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "His circle measures $360\\times60=21600$ units round, one unit for every minute of arc. Show that this gives the radius ($\\pi=3.1416$).",
+    "marks": 1,
+    "model_answer": "$r=\\dfrac{21600}{2\\pi}=\\dfrac{21600}{6.2832}\\approx3437.7$, rounded 3438.",
+    "scheme": [
+     {
+      "step": "$\\frac{21600}{2\\pi}\\approx3438$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find his jya of $15^\\circ$ from $\\cos30^\\circ$, with $\\sqrt3=1.7321$.<br>**OR** Show without a table that $\\sin15^\\circ\\cos15^\\circ=\\dfrac14$ and find $\\dfrac{\\text{jya of }15^\\circ}{3438}+\\cos15^\\circ$ exactly.",
+    "marks": 2,
+    "model_answer": "$\\sin^215^\\circ=\\dfrac{1-\\cos30^\\circ}2=\\dfrac{1-0.86605}2=0.066975$, so $\\sin15^\\circ\\approx0.2588$ and jya $\\approx$ <u>890</u>.\n\n**OR** $\\sin15^\\circ\\cos15^\\circ=\\dfrac12\\sin30^\\circ=\\dfrac14$. The sum squared is $1+2\\cdot\\dfrac14=\\dfrac32$, so the sum is <u>$\\sqrt{\\tfrac32}=\\dfrac{\\sqrt6}2$</u>.",
+    "scheme": [
+     {
+      "step": "$\\sin^215^\\circ=\\frac{1-\\cos30^\\circ}2$ (or: $\\frac14$)",
+      "marks": 1
+     },
+     {
+      "step": "about 890 (or: $\\frac{\\sqrt6}2$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 8 minutes.*\n\n**(i)** jya $=3438\\times\\sin30^\\circ=$ <mark>1719</mark>\n\n**(ii)** $r=\\dfrac{21600}{2\\pi}=\\dfrac{21600}{6.2832}\\approx3437.7$, rounded 3438.\n\n**(iii)** $\\sin^215^\\circ=\\dfrac{1-\\cos30^\\circ}2=\\dfrac{1-0.86605}2=0.066975$, so $\\sin15^\\circ\\approx0.2588$ and jya $\\approx$ <u>890</u>.\n\n**OR** $\\sin15^\\circ\\cos15^\\circ=\\dfrac12\\sin30^\\circ=\\dfrac14$. The sum squared is $1+2\\cdot\\dfrac14=\\dfrac32$, so the sum is <u>$\\sqrt{\\tfrac32}=\\dfrac{\\sqrt6}2$</u>.\n\n:::tip Your answer must contain\n- jya = R sin x\n- the half-angle formula in (iii)\n:::\n\n**Marks are lost for:** giving the full chord instead of the half.",
+  "hint": "sin² of an angle from the cos of the double angle.",
+  "topic": "Half angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q33",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Prove that $\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\dfrac18$.",
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\nLet $P=\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ$. Multiply by <u>$2\\sin20^\\circ$</u> and use $2\\sin x\\cos x=\\sin2x$ again and again:\n\n$$\\begin{aligned}2\\sin20^\\circ\\,P&=\\sin40^\\circ\\cos40^\\circ\\cos80^\\circ\\\\&=\\tfrac12\\sin80^\\circ\\cos80^\\circ\\\\&=\\tfrac14\\sin160^\\circ\\end{aligned}$$\n\n$\\sin160^\\circ=\\sin(180^\\circ-20^\\circ)=\\sin20^\\circ$, so\n\n$$2\\sin20^\\circ\\,P=\\tfrac14\\sin20^\\circ$$\n\n$\\sin20^\\circ\\ne0$ may be cancelled: $\\boxed{P=\\dfrac18}$\n\n:::tip Your answer must contain\n- the helping factor\n- the double angle three times\n- sin 160° = sin 20°\n- why you may cancel\n:::\n\n**Marks are lost for:** using decimals: that is a check, not a proof.",
+  "scheme": [
+   {
+    "step": "Multiply by 2 sin 20°",
+    "marks": 1
+   },
+   {
+    "step": "Double angle, first time",
+    "marks": 1
+   },
+   {
+    "step": "Second and third time",
+    "marks": 1
+   },
+   {
+    "step": "$\\sin160^\\circ=\\sin20^\\circ$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac18$",
+    "marks": 1
+   }
+  ],
+  "hint": "Each angle is twice the one before. What does sin 20° do?",
+  "topic": "Double angle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-03-q34",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Prove that $\\sin x+\\sin3x+\\sin5x+\\sin7x=4\\cos x\\cos2x\\sin4x$. Then find all $x$ with $0<x<\\dfrac\\pi2$ for which the sum is 0.",
+  "model_answer": "*How much to write: 9 lines · 9 minutes.*\n\nPair <u>first with last</u>: both half sums are $4x$.\n\n$\\sin7x+\\sin x=2\\sin4x\\cos3x$\n\n$\\sin5x+\\sin3x=2\\sin4x\\cos x$\n\n$$\\begin{aligned}\\text{Sum}&=2\\sin4x\\,(\\cos3x+\\cos x)\\\\&=2\\sin4x\\cdot2\\cos2x\\cos x\\\\&=4\\cos x\\cos2x\\sin4x\\end{aligned}$$\n\n**Zeros:** one factor must be 0. For $0<x<\\dfrac\\pi2$:\n\n$\\cos x\\ne0$\n\n$\\cos2x=0$: $x=\\dfrac\\pi4$\n\n$\\sin4x=0$: $4x=\\pi$, so $x=\\dfrac\\pi4$ again\n\n$$\\boxed{x=\\frac\\pi4}$$\n\n:::tip Your answer must contain\n- the right pairs\n- the second use of sum to product\n- every factor examined\n:::\n\n**Marks are lost for:** pairing neighbours, which leaves 2x and 6x.",
+  "scheme": [
+   {
+    "step": "Two pairs",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\cos3x+\\cos x=2\\cos2x\\cos x$",
+    "marks": 1
+   },
+   {
+    "step": "Product form",
+    "marks": 0.5
+   },
+   {
+    "step": "Zeros of each factor",
+    "marks": 1.5
+   },
+   {
+    "step": "$x=\\frac\\pi4$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Pair so that the half sums are equal.",
+  "topic": "Sum to product",
+  "label": "NCERT-based"
+ }
+]
