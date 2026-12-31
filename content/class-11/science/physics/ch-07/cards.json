@@ -1,0 +1,175 @@
+[
+ {
+  "id": "areas",
+  "kind": "figure",
+  "title": "Where is the planet fast?",
+  "svg": "ref: notes#areas",
+  "back": "Near the Sun. Equal areas in equal times.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "arms",
+  "kind": "figure",
+  "title": "Near and far",
+  "svg": "ref: notes#arms",
+  "back": "No torque from the Sun, so r₁v₁ = r₂v₂.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "moonfall",
+  "kind": "figure",
+  "title": "Does the Moon fall?",
+  "svg": "ref: notes#moonfall",
+  "back": "Yes: 60 times as far, 60² times as weak, 1.4 mm a second.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "inverse",
+  "kind": "figure",
+  "title": "Twice as far",
+  "svg": "ref: notes#inverse",
+  "back": "A quarter of the pull; three times as far, a ninth.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "shell",
+  "kind": "figure",
+  "title": "Inside a hollow ball",
+  "svg": "ref: notes#shell",
+  "back": "No pull at all. Outside: as if all sat at the centre.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "gcurve",
+  "kind": "figure",
+  "title": "Where is g largest?",
+  "svg": "ref: notes#gcurve",
+  "back": "At the surface. Inside g ∝ r, outside g ∝ 1/r².",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "g-forms",
+  "kind": "formula",
+  "title": "g up and down",
+  "tex": "\\begin{gathered}g_h=g\\left(1-\\frac{2h}R\\right)\\\\ g_d=g\\left(1-\\frac dR\\right)\\end{gathered}",
+  "legend": [
+   "h = height",
+   "d = depth"
+  ],
+  "back": "Height costs twice as much as depth. The first only for h ≪ R.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "well",
+  "kind": "figure",
+  "title": "We live in a well",
+  "svg": "ref: notes#well",
+  "back": "V = −GMm/r: zero far away, negative here.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "escape",
+  "kind": "figure",
+  "title": "Just enough to leave",
+  "svg": "ref: notes#escape",
+  "back": "K pays the whole depth: ½mv² = GMm/R.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "air",
+  "kind": "figure",
+  "title": "Who keeps its air?",
+  "svg": "ref: notes#air",
+  "back": "The world whose escape speed is six times that of the molecules.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cannon",
+  "kind": "figure",
+  "title": "Newton’s cannon",
+  "svg": "ref: notes#cannon",
+  "back": "Fast enough, the ball falls round the Earth.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "orbit",
+  "kind": "figure",
+  "title": "What holds it in orbit?",
+  "svg": "ref: notes#orbit",
+  "back": "Only gravity: GMm/r² = mv²/r, so v = √(GM/r).",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "speeds",
+  "kind": "formula",
+  "title": "Two speeds",
+  "tex": "\\begin{gathered}v_e=\\sqrt{2gR}\\\\ v_0=\\sqrt{gR}\\end{gathered}",
+  "legend": [
+   "vₑ = 11.2 km/s",
+   "v₀ = 7.9 km/s"
+  ],
+  "back": "To leave: √2 times the speed of the lowest orbit.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "bars",
+  "kind": "figure",
+  "title": "K, V and E of a satellite",
+  "svg": "ref: notes#bars",
+  "back": "+1, −2, −1 in units of GMm/2r. Negative: bound.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "float",
+  "kind": "figure",
+  "title": "Why does the scale read zero?",
+  "svg": "ref: notes#float",
+  "back": "Cabin and person fall together: no push of the floor.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ }
+]

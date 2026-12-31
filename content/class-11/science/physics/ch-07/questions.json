@@ -1,0 +1,743 @@
+[
+ {
+  "id": "phy11-07-q01",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of gravitation",
+  "stem": "Two bodies attract each other with a force F. Both masses are doubled and the distance is doubled too. The force becomes",
+  "hint": "Count the factors, no numbers needed.",
+  "options": [
+   "F/4",
+   "F",
+   "2F",
+   "4F"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) F** 2 × 2 = 4 from the masses, divided by 2² = 4 from the distance."
+ },
+ {
+  "id": "phy11-07-q02",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "g at a height",
+  "stem": "At a height equal to the Earth’s radius, the acceleration due to gravity is",
+  "hint": "How far is that from the centre?",
+  "options": [
+   "g",
+   "g/2",
+   "g/4",
+   "zero"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) g/4** r = 2R, and g falls as 1/r²."
+ },
+ {
+  "id": "phy11-07-q03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "g at a depth",
+  "stem": "For an Earth of uniform density, g at a depth of R/4 is",
+  "hint": "Only the inner ball counts.",
+  "options": [
+   "g/4",
+   "3g/4",
+   "9g/16",
+   "16g/9"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 3g/4** g(1 − d/R) = g(1 − 1/4)."
+ },
+ {
+  "id": "phy11-07-q04",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Elliptical orbit",
+  "stem": "A comet moves round the Sun on a long ellipse. Which quantity stays constant?",
+  "hint": "Which way does the Sun’s force point?",
+  "options": [
+   "its speed",
+   "its kinetic energy",
+   "its linear momentum",
+   "its angular momentum about the Sun"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) its angular momentum about the Sun** The force points to the Sun, so its torque about the Sun is zero."
+ },
+ {
+  "id": "phy11-07-q05",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Escape speed",
+  "stem": "A probe of 10 kg needs 11.2 km/s to escape from the Earth. A probe of 40 kg needs",
+  "hint": "Where is m in the formula?",
+  "options": [
+   "2.8 km/s",
+   "5.6 km/s",
+   "11.2 km/s",
+   "22.4 km/s"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 11.2 km/s** The mass of the probe drops out: v = √(2GM/R)."
+ },
+ {
+  "id": "phy11-07-q06",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Energy of a satellite",
+  "stem": "The potential energy of a satellite on a circular orbit is −8 GJ. Its total energy is",
+  "hint": "K : V : E = 1 : −2 : −1",
+  "options": [
+   "−4 GJ",
+   "+4 GJ",
+   "−8 GJ",
+   "−16 GJ"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) −4 GJ** K = +4 GJ, so E = 4 − 8 = −4 GJ."
+ },
+ {
+  "id": "phy11-07-q07",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Inside a shell",
+  "stem": "A small ball is moved about inside a hollow uniform spherical shell. The pull of the shell on it is",
+  "hint": "Near small piece, far large piece.",
+  "options": [
+   "largest at the centre",
+   "largest near the wall",
+   "zero only at the centre",
+   "zero everywhere inside"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) zero everywhere inside** The pulls of opposite parts cancel at every inner point."
+ },
+ {
+  "id": "phy11-07-q08",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of periods",
+  "stem": "The orbit of satellite B has four times the radius of the orbit of A. The period of B is",
+  "hint": "T² ∝ r³",
+  "options": [
+   "2 times that of A",
+   "4 times that of A",
+   "8 times that of A",
+   "16 times that of A"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 8 times that of A** 4 to the power 3/2 is 8."
+ },
+ {
+  "id": "phy11-07-q09",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Weightlessness",
+  "stem": "**Assertion (A):** An astronaut in a space station feels weightless.<br>**Reason (R):** The gravitational pull of the Earth is zero at the height of the station.",
+  "hint": "How much of g is left at 400 km?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** About 89 % of g is left. Astronaut and station fall together, so the floor does not push. R is false."
+ },
+ {
+  "id": "phy11-07-q10",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Law of areas",
+  "stem": "**Assertion (A):** The line from the Sun to a planet sweeps equal areas in equal times.<br>**Reason (R):** The gravitational force falls as 1/r².",
+  "hint": "Would the law of areas hold for another central force?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true. But equal areas follow from the force pointing to the Sun (no torque), whatever its dependence on r."
+ },
+ {
+  "id": "phy11-07-q11",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Atmosphere of the Moon",
+  "stem": "**Assertion (A):** The Moon has almost no atmosphere.<br>**Reason (R):** The escape speed on the Moon is small, so fast gas molecules leave it.",
+  "hint": "2.4 km/s against 11.2 km/s.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** At 2.4 km/s the fast molecules escape, and in the long run all of them. R explains A."
+ },
+ {
+  "id": "phy11-07-q12",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of areas and torque",
+  "stem": "State Kepler’s second law. Which conserved quantity stands behind it, and why is it conserved?",
+  "hint": "The Sun’s force points along r.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Angular momentum, because the torque is zero",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe line from the Sun to a planet sweeps <u>equal areas in equal intervals of time</u>.\n\nBehind it stands <mark>angular momentum</mark>. The Sun’s force acts along the line to the Sun, so its <u>torque about the Sun is zero</u> and L is constant; the area per second is L/2m.\n\n:::tip Your answer must contain\n- “equal areas in equal times”\n- torque zero, with the reason\n:::\n\n**Marks are lost for:** writing “equal distances in equal times”."
+ },
+ {
+  "id": "phy11-07-q13",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Height for a given weight",
+  "stem": "At what height above the ground is the weight of a body one ninth of its weight on the ground? (R = 6400 km)",
+  "hint": "1/r²: which distance gives one ninth?",
+  "scheme": [
+   {
+    "step": "R/(R + h) = 1/3",
+    "marks": 1
+   },
+   {
+    "step": "h = 2R = 12 800 km",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n$$\\left(\\frac{R}{R+h}\\right)^2=\\frac19$$\n\n<u>R + h = 3R</u>\n\n<mark>h = 2R = 12 800 km</mark>\n\n:::tip Your answer must contain\n- the exact formula, not 1 − 2h/R\n- height from the ground, not from the centre\n:::\n\n**Marks are lost for:** giving 3R, which is the distance from the centre."
+ },
+ {
+  "id": "phy11-07-q14",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "G and g",
+  "stem": "Give two differences between G and g.",
+  "hint": "Where does each one change?",
+  "scheme": [
+   {
+    "step": "First difference",
+    "marks": 1
+   },
+   {
+    "step": "Second difference",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n1. <u>G is a universal constant</u>, the same everywhere; <u>g changes</u> with planet, height and depth.\n2. G is 6.67 × 10⁻¹¹ N m² kg⁻², a scalar; g is an acceleration, about 9.8 m s⁻² on the ground, a vector towards the centre.\n\n<mark>They are joined by g = GM/R²</mark>.\n\n:::tip Your answer must contain\n- both sides of each difference\n- the units\n:::\n\n**Marks are lost for:** two statements about G and none about g."
+ },
+ {
+  "id": "phy11-07-q15",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Force and potential at a midpoint",
+  "stem": "Two small spheres of 50 kg each are 2 m apart. Find the gravitational force on a 1 kg body half way between them, and the gravitational potential there.",
+  "hint": "One is a vector, the other a number.",
+  "scheme": [
+   {
+    "step": "Force zero",
+    "marks": 1
+   },
+   {
+    "step": "Potential −6.67 × 10⁻⁹ J/kg",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nThe two pulls are <u>equal and opposite</u>: <mark>F = 0</mark>.\n\nPotentials are numbers and add:\n\n$$U=-2\\times\\frac{G\\times50}{1}$$\n\n<mark>U = −6.67 × 10⁻⁹ J kg⁻¹</mark>\n\n:::tip Your answer must contain\n- the reason for F = 0\n- the minus sign and the unit\n:::\n\n**Marks are lost for:** saying that the potential is zero because the force is."
+ },
+ {
+  "id": "phy11-07-q16",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of periods",
+  "stem": "Jupiter goes round the Sun in 11.9 years. How many times the Earth’s distance is it from the Sun?",
+  "hint": "T in years, a in Earth distances.",
+  "scheme": [
+   {
+    "step": "a = T to the power 2/3",
+    "marks": 1
+   },
+   {
+    "step": "5.2 times",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\n<u>T² ∝ a³</u>, compared with the Earth:\n\n$$\\frac{a_J}{a_E}=(11.9)^{2/3}$$\n\n<mark>5.2 times as far as the Earth</mark>\n\n:::tip Your answer must contain\n- the law with the right powers\n- an answer as a ratio\n:::\n\n**Marks are lost for:** exchanging the powers 2 and 3."
+ },
+ {
+  "id": "phy11-07-q17",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Escape speed",
+  "stem": "Define escape speed and derive its value for the Earth. (g = 9.8 m s⁻², R = 6400 km)",
+  "hint": "Total energy zero is just enough.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Energy equation",
+    "marks": 1
+   },
+   {
+    "step": "Formula and 11.2 km/s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n<u>Escape speed is the least speed with which a body must be thrown from the surface so that it never comes back.</u>\n\nAt infinity V = 0, and in the least case K = 0 too. Energy is conserved:\n\n$$\\frac12mv_e^2-\\frac{GMm}{R}=0$$\n\n$$v_e=\\sqrt{\\frac{2GM}{R}}=\\sqrt{2gR}$$\n\n$$v_e=\\sqrt{2(9.8)(6.4\\times10^6)}$$\n\n$$\\boxed{v_e=1.12\\times10^4\\ \\text{m s}^{-1}}$$\n\n:::tip Your answer must contain\n- the word “least”\n- total energy zero at infinity\n- 11.2 km/s\n:::\n\n**Marks are lost for:** a definition without “least” or “minimum”."
+ },
+ {
+  "id": "phy11-07-q18",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "g at a height",
+  "stem": "Derive g at a height h above the ground. Show that for small heights it is g(1 − 2h/R).",
+  "hint": "Take the factor (1 + h/R) out.",
+  "scheme": [
+   {
+    "step": "Exact formula",
+    "marks": 1
+   },
+   {
+    "step": "Division by g = GM/R²",
+    "marks": 1
+   },
+   {
+    "step": "Binomial step",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nOn the ground <u>g = GM/R²</u>. At height h the distance from the centre is R + h:\n\n$$g_h=\\frac{GM}{(R+h)^2}$$\n\n$$\\frac{g_h}{g}=\\frac{R^2}{(R+h)^2}=\\left(1+\\frac hR\\right)^{-2}$$\n\nFor h ≪ R, the binomial expansion, <u>higher powers of h/R left out</u>:\n\n$$\\boxed{g_h=g\\left(1-\\frac{2h}{R}\\right)}$$\n\n:::tip Your answer must contain\n- r = R + h\n- the condition h ≪ R\n:::\n\n**Marks are lost for:** using the short formula without its condition."
+ },
+ {
+  "id": "phy11-07-q19",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Height against depth",
+  "stem": "A body has a mass of 80 kg. Find its weight (a) 1600 km above the ground, (b) 1600 km below the ground of a uniform Earth. (R = 6400 km, g = 9.8 m s⁻²)",
+  "hint": "1600 = 6400/4",
+  "scheme": [
+   {
+    "step": "At the height: 502 N",
+    "marks": 1.5
+   },
+   {
+    "step": "At the depth: 588 N",
+    "marks": 1.5
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\n**Given:** m = 80 kg, h = d = R/4\n\n**(a)** <u>r = 5R/4</u>\n\n$$W_h=mg\\left(\\frac45\\right)^2=784\\times0.64$$\n\n<mark>502 N</mark>\n\n**(b)** Only the inner ball pulls:\n\n$$W_d=mg\\left(1-\\frac14\\right)=784\\times0.75$$\n\n<mark>588 N</mark>\n\n:::tip Your answer must contain\n- two different formulas\n- weight in newton\n:::\n\n**Marks are lost for:** using 1 − 2h/R for a height that is not small."
+ },
+ {
+  "id": "phy11-07-q20",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed and period of a satellite",
+  "stem": "A satellite circles 800 km above the ground. Find its speed and its period. (M = 6.0 × 10²⁴ kg, R = 6400 km, G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+  "hint": "r is not 800 km.",
+  "scheme": [
+   {
+    "step": "r = 7.2 × 10⁶ m and formula",
+    "marks": 1
+   },
+   {
+    "step": "v = 7.46 km/s",
+    "marks": 1
+   },
+   {
+    "step": "T = 101 min",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n<u>r = R + h</u> = 7.2 × 10⁶ m\n\nGravity is the centripetal force:\n\n$$v=\\sqrt{\\frac{GM}{r}}=\\sqrt{\\frac{4.0\\times10^{14}}{7.2\\times10^6}}$$\n\n<mark>v = 7.46 × 10³ m s⁻¹</mark>\n\n$$T=\\frac{2\\pi r}{v}=\\frac{2\\pi(7.2\\times10^6)}{7.46\\times10^3}$$\n\n<mark>T = 6.07 × 10³ s, about 101 min</mark>\n\n:::tip Your answer must contain\n- r measured from the centre\n- gravity = centripetal force\n:::\n\n**Marks are lost for:** putting h in place of R + h."
+ },
+ {
+  "id": "phy11-07-q21",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mass from an orbit",
+  "stem": "A moon of Jupiter circles it at a distance of 6.71 × 10⁸ m once in 3.55 days. Find the mass of Jupiter.",
+  "hint": "Kepler’s third law, solved for M.",
+  "scheme": [
+   {
+    "step": "Formula for M",
+    "marks": 1
+   },
+   {
+    "step": "T = 3.07 × 10⁵ s",
+    "marks": 1
+   },
+   {
+    "step": "1.9 × 10²⁷ kg",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\n**Given:** r = 6.71 × 10⁸ m, T = 3.55 × 86 400 s = 3.07 × 10⁵ s\n\nFrom <u>T² = 4π²r³/GM</u>:\n\n$$M=\\frac{4\\pi^2r^3}{GT^2}$$\n\n$$M=\\frac{4\\pi^2(6.71\\times10^8)^3}{6.67\\times10^{-11}(3.07\\times10^5)^2}$$\n\n$$\\boxed{M=1.9\\times10^{27}\\ \\text{kg}}$$\n\n:::tip Your answer must contain\n- the period in seconds\n- the cube and the square in the right places\n:::\n\n**Marks are lost for:** leaving T in days."
+ },
+ {
+  "id": "phy11-07-q22",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A rocket that comes back",
+  "stem": "A rocket is fired straight up from the ground with 6.0 km/s. How far above the ground does it get? Leave out the air. (R = 6400 km, g = 9.8 m s⁻²)",
+  "hint": "mgh is not good enough here.",
+  "scheme": [
+   {
+    "step": "Energy equation",
+    "marks": 1
+   },
+   {
+    "step": "Solved for R + h",
+    "marks": 1
+   },
+   {
+    "step": "2580 km",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nAt the highest point v = 0. <u>Energy is conserved</u>, with GM = gR²:\n\n$$\\frac{v^2}{2}-gR=-\\frac{gR^2}{R+h}$$\n\n$$\\frac{R}{R+h}=1-\\frac{v^2}{2gR}$$\n\n$$\\frac{R}{R+h}=1-\\frac{36\\times10^6}{125.4\\times10^6}=0.713$$\n\nR + h = 8976 km\n\n<mark>h ≈ 2580 km</mark>\n\nCheck: mgh would give only 1840 km, because it takes g as constant.\n\n:::tip Your answer must contain\n- V = −GMm/r at both points\n- height = distance − R\n:::\n\n**Marks are lost for:** using v² = 2gh."
+ },
+ {
+  "id": "phy11-07-q23",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Three equal masses",
+  "stem": "Three balls of 200 kg each lie at the corners of an equilateral triangle of side 0.50 m. Find the size and direction of the gravitational force on one of them.",
+  "hint": "Two equal forces with 60° between them.",
+  "scheme": [
+   {
+    "step": "Force of one ball",
+    "marks": 1
+   },
+   {
+    "step": "Vector sum with 60°",
+    "marks": 1
+   },
+   {
+    "step": "1.8 × 10⁻⁵ N, towards the centre",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\nOne ball pulls with\n\n$$F_1=\\frac{G(200)^2}{(0.50)^2}=1.07\\times10^{-5}\\ \\text{N}$$\n\nThe two forces make an angle of 60°. <u>Components along the line to the centre add</u>, the others cancel:\n\n$$F=2F_1\\cos30^\\circ=\\sqrt3\\,F_1$$\n\n<mark>F = 1.8 × 10⁻⁵ N, towards the centre of the triangle</mark>\n\n:::tip Your answer must contain\n- the angle 60°\n- a direction in the answer\n:::\n\n**Marks are lost for:** adding the two forces like numbers: 2F₁."
+ },
+ {
+  "id": "phy11-07-q24",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A space station",
+  "stem": "A space station circles the Earth 400 km above the ground. A teacher asks the class: “If the Earth still pulls the astronauts, why do they float?” Take R = 6400 km, M = 6.0 × 10²⁴ kg, G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+  "hint": "Work with r = 6800 km.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What percentage of the g of the ground is left at the station?",
+    "model_answer": "$$\\left(\\frac{6400}{6800}\\right)^2=0.89$$\n\n<mark>About 89 %</mark>",
+    "scheme": [
+     {
+      "step": "89 %",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the speed of the station and its time for one round.",
+    "model_answer": "$$v=\\sqrt{\\frac{GM}{r}}=\\sqrt{\\frac{4.0\\times10^{14}}{6.8\\times10^6}}$$\n\n<mark>v = 7.7 × 10³ m s⁻¹</mark>\n\n$$T=\\frac{2\\pi r}{v}=5.6\\times10^3\\ \\text{s}$$\n\n<mark>T ≈ 93 min</mark>",
+    "scheme": [
+     {
+      "step": "7.7 km/s",
+      "marks": 1
+     },
+     {
+      "step": "93 min",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Answer the teacher’s question.",
+    "model_answer": "Station and astronauts <u>fall towards the Earth with the same acceleration</u>. So the floor does not push on them, and <mark>it is the missing push, not a missing pull, that feels like floating</mark>.",
+    "scheme": [
+     {
+      "step": "Common free fall, no push of the floor",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 6 for (B), 2 for (C) · 7 minutes*\n\n**(A)** $$\\left(\\frac{6400}{6800}\\right)^2=0.89$$\n\n<mark>About 89 %</mark>\n\n**(B)** $$v=\\sqrt{\\frac{GM}{r}}=\\sqrt{\\frac{4.0\\times10^{14}}{6.8\\times10^6}}$$\n\n<mark>v = 7.7 × 10³ m s⁻¹</mark>\n\n$$T=\\frac{2\\pi r}{v}=5.6\\times10^3\\ \\text{s}$$\n\n<mark>T ≈ 93 min</mark>\n\n**(C)** Station and astronauts <u>fall towards the Earth with the same acceleration</u>. So the floor does not push on them, and <mark>it is the missing push, not a missing pull, that feels like floating</mark>.\n\n:::tip Your answer must contain\n- r = 6800 km\n- “free fall” in (C)\n:::\n\n**Marks are lost for:** writing that there is no gravity in space."
+ },
+ {
+  "id": "phy11-07-q25",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "A comet on a long ellipse",
+  "stem": "A comet comes back to the Sun every 76 years. At its nearest point it is only 0.59 AU from the Sun (1 AU is the distance from the Earth to the Sun). Its orbit is a very long ellipse.",
+  "hint": "T² = a³ in years and AU.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Name two quantities of the comet that stay the same all the way round.",
+    "model_answer": "Its <mark>angular momentum about the Sun</mark> and its <mark>total mechanical energy</mark>.",
+    "scheme": [
+     {
+      "step": "Both quantities",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the semi-major axis and the farthest distance from the Sun, in AU.",
+    "model_answer": "<u>T² = a³</u> with T in years:\n\n$$a=76^{2/3}=17.9\\ \\text{AU}$$\n\n$$r_A=2a-r_P=35.9-0.59$$\n\n<mark>a = 17.9 AU, farthest point 35.3 AU</mark>",
+    "scheme": [
+     {
+      "step": "a = 17.9 AU",
+      "marks": 1
+     },
+     {
+      "step": "35.3 AU",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "How many times as fast is the comet at the nearest point as at the farthest?",
+    "model_answer": "$$\\frac{v_P}{v_A}=\\frac{r_A}{r_P}=\\frac{35.3}{0.59}$$\n\n<mark>About 60 times</mark>",
+    "scheme": [
+     {
+      "step": "60 times",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 5 for (B), 2 for (C) · 7 minutes*\n\n**(A)** Its <mark>angular momentum about the Sun</mark> and its <mark>total mechanical energy</mark>.\n\n**(B)** <u>T² = a³</u> with T in years:\n\n$$a=76^{2/3}=17.9\\ \\text{AU}$$\n\n$$r_A=2a-r_P=35.9-0.59$$\n\n<mark>a = 17.9 AU, farthest point 35.3 AU</mark>\n\n**(C)** $$\\frac{v_P}{v_A}=\\frac{r_A}{r_P}=\\frac{35.3}{0.59}$$\n\n<mark>About 60 times</mark>\n\n:::tip Your answer must contain\n- r₁v₁ = r₂v₂ in (C)\n- 2a as the whole long axis\n:::\n\n**Marks are lost for:** taking a as the farthest distance."
+ },
+ {
+  "id": "phy11-07-q26",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Variation of g",
+  "stem": "(a) Derive g at a depth d in an Earth of uniform density. (b) Draw the graph of g against the distance from the centre, from the centre to far outside. (c) At which height is g the same as at a depth of 100 km?",
+  "hint": "Shells outside the point do not pull.",
+  "scheme": [
+   {
+    "step": "Inner mass M(R − d)³/R³, shell gives no force",
+    "marks": 1
+   },
+   {
+    "step": "g(1 − d/R)",
+    "marks": 1
+   },
+   {
+    "step": "Graph: straight line up to R",
+    "marks": 1
+   },
+   {
+    "step": "Graph: 1/r² beyond R",
+    "marks": 1
+   },
+   {
+    "step": "50 km, by 2h = d",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a graph · 9 minutes*\n\n**(a)** At depth d the body is on the surface of an inner ball of radius R − d. <u>The shell outside it exerts no force.</u> For uniform density the inner ball has the mass\n\n$$M'=M\\frac{(R-d)^3}{R^3}$$\n\n$$g_d=\\frac{GM'}{(R-d)^2}=\\frac{GM}{R^2}\\cdot\\frac{R-d}{R}$$\n\n$$\\boxed{g_d=g\\left(1-\\frac dR\\right)}$$\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Graph of g against the distance from the centre: a straight rise from zero to 9.8 at the surface, then a fall as one over r squared\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,170L326,170\" stroke-width=\"1.4\"/><path d=\"M334,170L326,173.6L326,166.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,170L44,26\" stroke-width=\"1.4\"/><path d=\"M44,18L47.6,26L40.4,26Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,170L114,40L121,62.6L128,79.7L135,93.1L142,103.7L149,112.2L156,119.2L163,125L170,129.9L177,134L184,137.5L191,140.5L198,143.1L205,145.4L212,147.4L219,149.2L226,150.8L233,152.2L240,153.4L247,154.5L254,155.6L261,156.5L268,157.3L275,158.1L282,158.8L289,159.4L296,160L303,160.5L310,161L317,161.5L324,161.9\" stroke-width=\"2.8\" class=\"u\"/><path d=\"M114,40L114,170\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M184,137.5L184,170\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M44,40L114,40\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M44,170L114,170\" stroke-width=\"4\" stroke=\"#E0B400\"/><text x=\"26\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">9.8</text><text x=\"26\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"114\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"184\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2R</text><text x=\"254\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3R</text><text x=\"44\" y=\"188\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"320\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">r</text>\n</svg>\n<figcaption>g against the distance r from the centre.</figcaption>\n</figure>\n\nInside <u>g ∝ r</u>, outside <u>g ∝ 1/r²</u>, the largest value is at the surface.\n\n**(c)** For small heights the loss is 2h/R, for depths d/R. Equal losses:\n\n$$2h=d$$\n\n<mark>h = 50 km</mark>\n\n:::tip Your answer must contain\n- the reason why the shell drops out\n- both branches of the graph with labels\n- zero at the centre\n:::\n\n**Marks are lost for:** a graph that is curved inside or straight outside."
+ },
+ {
+  "id": "phy11-07-q27",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Satellite: speed, period, energy",
+  "stem": "(a) Derive the speed, the period and the total energy of a satellite on a circular orbit of radius r. (b) A satellite of 500 kg is raised from an orbit of radius 6800 km to one of 13 600 km. How much energy must be supplied? (GM = 4.0 × 10¹⁴ N m² kg⁻¹)",
+  "hint": "Start with gravity = centripetal force.",
+  "scheme": [
+   {
+    "step": "Drawing and v",
+    "marks": 1
+   },
+   {
+    "step": "T² = 4π²r³/GM",
+    "marks": 1
+   },
+   {
+    "step": "K, V and E",
+    "marks": 1
+   },
+   {
+    "step": "Difference of the two energies",
+    "marks": 1
+   },
+   {
+    "step": "7.4 GJ",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A satellite on a circle: the velocity points along the circle, the pull of the Earth to the centre\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<circle cx=\"130\" cy=\"100\" r=\"78\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"130\" cy=\"100\" r=\"34\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M130,100L196.5,59.2\" stroke-width=\"4\" stroke=\"#E0B400\"/><rect x=\"190.5\" y=\"54.2\" width=\"12\" height=\"10\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.7\"/><path d=\"M196.5,59.2L170.9,74.9\" stroke-width=\"2.8\"/><path d=\"M164.1,79.1L169,71.8L172.8,78Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M196.5,59.2L173.5,21.7\" stroke-width=\"2.8\" class=\"u\"/><path d=\"M169.3,14.9L176.6,19.8L170.4,23.6Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><text x=\"152\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">r</text><text x=\"184.5\" y=\"17.2\" font-size=\"14.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"156\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"194\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><text x=\"130\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">M</text><text x=\"214\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"276\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">gravity is the</text><text x=\"276\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">centripetal force</text>\n</svg>\n<figcaption>One force: the pull of the Earth.</figcaption>\n</figure>\n\n<u>Gravity is the centripetal force:</u>\n\n$$\\frac{mv^2}{r}=\\frac{GMm}{r^2}$$\n\n$$\\boxed{v=\\sqrt{\\frac{GM}{r}}}$$\n\n$$T=\\frac{2\\pi r}{v}\\;\\Rightarrow\\;\\boxed{T^2=\\frac{4\\pi^2r^3}{GM}}$$\n\n$$K=\\frac{GMm}{2r}\\qquad V=-\\frac{GMm}{r}$$\n\n$$\\boxed{E=-\\frac{GMm}{2r}}$$\n\n**(b)** <u>Energy supplied = E₂ − E₁</u>, with r₂ = 2r₁:\n\n$$\\Delta E=\\frac{GMm}{2r_1}\\left(1-\\frac12\\right)=\\frac{GMm}{4r_1}$$\n\n$$\\Delta E=\\frac{4.0\\times10^{14}\\times500}{4\\times6.8\\times10^6}$$\n\n<mark>ΔE = 7.4 × 10⁹ J</mark>\n\n:::tip Your answer must contain\n- the drawing with F towards the centre\n- the minus sign of E\n- final minus initial energy\n:::\n\n**Marks are lost for:** using only the change of V; the kinetic energy changes too."
+ },
+ {
+  "id": "phy11-07-q28",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Potential energy and mgh",
+  "stem": "(a) Derive the gravitational potential energy of a body of mass m at a distance r from the Earth’s centre, with zero at infinity. (b) Show that near the ground the change of it is mgh. (c) How much energy does it take to lift 1000 kg from the ground to a height R? (g = 9.8 m s⁻², R = 6400 km)",
+  "hint": "The force changes on the way: integrate.",
+  "scheme": [
+   {
+    "step": "Work as an integral",
+    "marks": 1
+   },
+   {
+    "step": "V = −GMm/r",
+    "marks": 1
+   },
+   {
+    "step": "Difference for R and R + h",
+    "marks": 1
+   },
+   {
+    "step": "h ≪ R gives mgh",
+    "marks": 1
+   },
+   {
+    "step": "3.1 × 10¹⁰ J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** Work against gravity to move the body from r to infinity:\n\n$$W=\\int_r^\\infty\\frac{GMm}{x^2}\\,dx=\\frac{GMm}{r}$$\n\nThis work raises V(r) to <u>V(∞) = 0</u>, so\n\n$$\\boxed{V(r)=-\\frac{GMm}{r}}$$\n\n**(b)** From R to R + h:\n\n$$\\Delta V=GMm\\left(\\frac1R-\\frac1{R+h}\\right)$$\n\n$$\\Delta V=\\frac{GMm\\,h}{R(R+h)}$$\n\nFor <u>h ≪ R</u> take R + h ≈ R, and GM/R² = g:\n\n<mark>ΔV = mgh</mark>\n\n**(c)** With h = R the exact form gives\n\n$$\\Delta V=\\frac{GMm}{2R}=\\frac{mgR}{2}$$\n\n$$=\\frac{1000\\times9.8\\times6.4\\times10^6}{2}$$\n\n<mark>ΔV = 3.1 × 10¹⁰ J</mark>\n\n:::tip Your answer must contain\n- the integral with its limits\n- the choice V = 0 at infinity\n- the exact form in (c)\n:::\n\n**Marks are lost for:** using mgh in (c): that is twice too much."
+ },
+ {
+  "id": "phy11-07-q29",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Kepler’s laws",
+  "stem": "(a) State Kepler’s three laws. (b) Derive the law of areas. (c) Derive the law of periods for a circular orbit and use it to find the mass of the Sun. (Earth: r = 1.5 × 10¹¹ m, T = 3.15 × 10⁷ s)",
+  "hint": "Torque for (b), centripetal force for (c).",
+  "scheme": [
+   {
+    "step": "Three laws",
+    "marks": 1
+   },
+   {
+    "step": "Area per time = L/2m",
+    "marks": 1
+   },
+   {
+    "step": "Torque zero, L constant",
+    "marks": 1
+   },
+   {
+    "step": "T² = 4π²r³/GM",
+    "marks": 1
+   },
+   {
+    "step": "2.0 × 10³⁰ kg",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)**\n1. <u>Orbits:</u> planets move on ellipses with the Sun at one focus.\n2. <u>Areas:</u> the line from the Sun to a planet sweeps equal areas in equal times.\n3. <u>Periods:</u> T² is proportional to the cube of the semi-major axis.\n\n**(b)** In a short time Δt the line sweeps\n\n$$\\Delta\\vec A=\\tfrac12\\,\\vec r\\times\\vec v\\,\\Delta t$$\n\n$$\\frac{\\Delta\\vec A}{\\Delta t}=\\frac{\\vec r\\times\\vec p}{2m}=\\frac{\\vec L}{2m}$$\n\nThe force points along r, so its <u>torque is zero and L is constant</u>. The area per time is constant.\n\n**(c)**\n\n$$m\\frac{4\\pi^2}{T^2}r=\\frac{GMm}{r^2}$$\n\n$$\\boxed{T^2=\\frac{4\\pi^2}{GM}r^3}$$\n\n$$M=\\frac{4\\pi^2r^3}{GT^2}$$\n\n$$M=\\frac{4\\pi^2(1.5\\times10^{11})^3}{6.67\\times10^{-11}(3.15\\times10^7)^2}$$\n\n<mark>M = 2.0 × 10³⁰ kg</mark>\n\n:::tip Your answer must contain\n- “at one focus”\n- the reason for zero torque\n- seconds and metres in (c)\n:::\n\n**Marks are lost for:** stating the third law with the powers exchanged."
+ }
+]
