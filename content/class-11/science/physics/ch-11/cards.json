@@ -1,0 +1,167 @@
+[
+ {
+  "id": "walls",
+  "kind": "compare",
+  "title": "Which wall lets heat through?",
+  "svg": "ref: notes#walls",
+  "back": "The diathermic one. The adiabatic wall lets none pass.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "zeroth",
+  "kind": "figure",
+  "title": "Why can a thermometer compare?",
+  "svg": "ref: notes#zeroth",
+  "back": "Zeroth law: A with C and B with C means A with B.",
+  "stars": 3,
+  "tags": [
+   "law"
+  ]
+ },
+ {
+  "id": "account",
+  "kind": "figure",
+  "title": "What is the first law?",
+  "svg": "ref: notes#account",
+  "back": "ΔQ = ΔU + ΔW: in as heat, stays inside, out as work.",
+  "stars": 3,
+  "tags": [
+   "law"
+  ]
+ },
+ {
+  "id": "parea",
+  "kind": "figure",
+  "title": "Where is work on a P–V graph?",
+  "svg": "ref: notes#parea",
+  "back": "It is the area under the curve: W = PΔV.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "steam",
+  "kind": "figure",
+  "title": "Where does the heat of boiling go?",
+  "svg": "ref: notes#steam",
+  "back": "Most of it separates the molecules. A little pushes the air back.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "roads",
+  "kind": "compare",
+  "title": "Same ends, two roads: what is equal?",
+  "svg": "ref: notes#roads",
+  "back": "ΔU. Heat and work depend on the road.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "four",
+  "kind": "figure",
+  "title": "Four roads from S: name them",
+  "svg": "ref: notes#four",
+  "back": "V fixed, P fixed, T fixed, no heat. The adiabat is the steepest curve.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cpcv",
+  "kind": "compare",
+  "title": "Why does a free piston cost 8.3 J more?",
+  "svg": "ref: notes#cpcv",
+  "back": "$C_P-C_V$ = R: the extra heat lifts the piston.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "isowork",
+  "kind": "figure",
+  "title": "T fixed: what about heat and work?",
+  "svg": "ref: notes#isowork",
+  "back": "ΔU = 0, so Q = W = μRT ln (V₂/V₁).",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "steeper",
+  "kind": "compare",
+  "title": "Which curve is steeper, and why?",
+  "svg": "ref: notes#steeper",
+  "back": "The adiabat, by the factor γ. The gas also cools, so P falls faster.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "bills",
+  "kind": "compare",
+  "title": "Which doubling gives most work?",
+  "svg": "ref: notes#bills",
+  "back": "P fixed, then T fixed, then no heat.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "free",
+  "kind": "figure",
+  "title": "Does the gas get colder?",
+  "svg": "ref: notes#free",
+  "back": "No. Q = 0 and W = 0, so an ideal gas keeps its T.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "cycle",
+  "kind": "process",
+  "title": "What does a loop tell you?",
+  "svg": "ref: notes#cycle",
+  "back": "ΔU = 0. The net work is the area inside.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "machines",
+  "kind": "compare",
+  "title": "Engine or refrigerator?",
+  "svg": "ref: notes#machines",
+  "back": "Q₁ = Q₂ + W for both. The refrigerator needs W.",
+  "stars": 3,
+  "tags": [
+   "law"
+  ]
+ },
+ {
+  "id": "oneway",
+  "kind": "figure",
+  "title": "Why can the film not run backwards?",
+  "svg": "ref: notes#oneway",
+  "back": "No equilibrium on the way, or friction: irreversible.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ }
+]

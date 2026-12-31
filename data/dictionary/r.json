@@ -1633,6 +1633,29 @@
    ]
   },
   {
+   "id": "refrigerator",
+   "word": "refrigerator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ri-FRIJ-uh-ray-tur",
+   "short": "a machine that carries heat from cold to hot, using work",
+   "senses": [
+    {
+     "meaning": "A machine that takes heat from a cold space and gives it out at a higher temperature. It needs work to do so.",
+     "example": "The refrigerator gives its heat to the kitchen through the coil at the back.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin re-, thoroughly, and frigus, cold.",
+   "related": [
+    "heat-engine",
+    "second-law-of-thermodynamics"
+   ]
+  },
+  {
    "id": "refuge",
    "word": "refuge",
    "kind": "word",
@@ -3257,6 +3280,14 @@
      "meaning": "A process that runs through states of near equilibrium, so that an infinitely small change can reverse it. It gives the greatest possible work.",
      "example": "No real expansion is quite a reversible process; it would take for ever.",
      "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "A quasi-static process without friction. It can be turned back so that system and surroundings are both as before.",
+     "example": "No real process is quite reversible.",
+     "subject": "physics",
      "classes": [
       "11"
      ]

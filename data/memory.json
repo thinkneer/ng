@@ -4200,6 +4200,63 @@
    "card": true
   }
  ],
+ "physics/ch-11": [
+  {
+   "id": "mn-zero",
+   "title": "The zeroth law",
+   "trick": "A **friend** of my **friend** is no **stranger** to me.",
+   "meaning": [
+    "A with C, B with C → A with B. The common friend C is the **thermometer**."
+   ],
+   "prompt": "Which law lets a thermometer compare two bodies that never touch?"
+  },
+  {
+   "id": "mn-four",
+   "title": "What is constant?",
+   "trick": "**CH**amber, **BAR**ometer, **THERM**ometer",
+   "meaning": [
+    "iso**ch**oric: **ch**amber, V. iso**bar**ic: **bar**ometer, P. iso**therm**al: **therm**ometer, T. **Adiabatic**: no heat passes."
+   ],
+   "prompt": "Isochoric, isobaric, isothermal: what stays constant in each?"
+  },
+  {
+   "id": "mn-second",
+   "title": "Two people, one law",
+   "trick": "**K**elvin: no engine **k**eeps it all. **C**lausius: **c**old never pays hot for nothing.",
+   "meaning": [
+    "**K**elvin–Planck: some heat must be handed on, so η < 1. **C**lausius: heat goes from **c**old to hot only with work."
+   ],
+   "prompt": "Which statement of the second law is about engines, and which about refrigerators?"
+  },
+  {
+   "id": "intensity-vs-frequency",
+   "title": "Intensity or frequency: what changes what?",
+   "trick": "**\"Intensity = Itne electrons (how many); Frequency = Force (how fast)\"**",
+   "meaning": [
+    "Brighter light → more photons → larger photocurrent; $V_0$ unchanged.",
+    "Higher frequency → more energetic photons → larger $K_\\text{max}$ and $V_0$."
+   ],
+   "prompt": "How do intensity and frequency each affect the photoelectric current and the stopping potential?"
+  },
+  {
+   "id": "hp-printer",
+   "title": "de Broglie wavelength",
+   "trick": "**\"λ = h/p — remember the HP printer\"**",
+   "meaning": [
+    "$\\lambda=\\dfrac hp=\\dfrac{h}{mv}=\\dfrac{h}{\\sqrt{2mK}}$; through a voltage $V$: $\\dfrac{h}{\\sqrt{2mqV}}$."
+   ],
+   "prompt": "Write the de Broglie relation and its form for a charge accelerated through V."
+  },
+  {
+   "id": "intensity-frequency-card",
+   "title": "Intensity or frequency?",
+   "trick": "Intensity or frequency?",
+   "meaning": [
+    "\"Intensity = itne electrons; Frequency = force\": intensity changes the photocurrent, frequency changes K_max and V₀."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6288,36 +6345,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-11": [
-  {
-   "id": "intensity-vs-frequency",
-   "title": "Intensity or frequency: what changes what?",
-   "trick": "**\"Intensity = Itne electrons (how many); Frequency = Force (how fast)\"**",
-   "meaning": [
-    "Brighter light → more photons → larger photocurrent; $V_0$ unchanged.",
-    "Higher frequency → more energetic photons → larger $K_\\text{max}$ and $V_0$."
-   ],
-   "prompt": "How do intensity and frequency each affect the photoelectric current and the stopping potential?"
-  },
-  {
-   "id": "hp-printer",
-   "title": "de Broglie wavelength",
-   "trick": "**\"λ = h/p — remember the HP printer\"**",
-   "meaning": [
-    "$\\lambda=\\dfrac hp=\\dfrac{h}{mv}=\\dfrac{h}{\\sqrt{2mK}}$; through a voltage $V$: $\\dfrac{h}{\\sqrt{2mqV}}$."
-   ],
-   "prompt": "Write the de Broglie relation and its form for a charge accelerated through V."
-  },
-  {
-   "id": "intensity-frequency-card",
-   "title": "Intensity or frequency?",
-   "trick": "Intensity or frequency?",
-   "meaning": [
-    "\"Intensity = itne electrons; Frequency = force\": intensity changes the photocurrent, frequency changes K_max and V₀."
-   ],
-   "card": true
   }
  ],
  "physics/ch-12": [

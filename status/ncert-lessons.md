@@ -374,47 +374,24 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **PDFs:** try Drive first below 10 MB (ncert.nic.in sometimes hangs). kech104, 202 and 203 have scrambled fonts, Physics Part I interleaves its columns: check page 1 of the reflow, then skip the recipe.
 - **Length:** write to 85 words a section from the start; 550 words of cutting at the end costs more than it gives.
 
+### Class 11 Physics ch-04 to ch-11, new chapters (condensed 31 Dec 2026)
+- One plain question carries a chapter: *who pushes, and what is left over?* (forces) · *who gave energy, who took it?* (work) · *how much, and how far out?* (rotation) · *towards which centre, how far?* (gravitation) · *how hard on each square metre?* (solids) · *what is the pressure here, why different there?* (fluids) · *how hot, how much heat, how fast?* (heat) · *what came in, went out, stayed inside?* (thermodynamics). Close with a fill table “the question says … you write …”.
+- Gold means one thing per chapter (net force, distance, r, heat, work). Then lifts, slopes and bends, or four gas processes, read as the same drawing.
+- One test body with round numbers goes through the whole chapter (steel wire 2 m, 1 mm²; 1 mol of air at 300 K and 100 kPa): every new formula is checked in one line and the results can be compared.
+- Say the giver before the sign: force “by whom”, work “by whom, on whom”, heat in and work **by** the gas. Name Chemistry's opposite sign (ΔU = q + w) once, in its own tip.
+- Draw to scale (a station 400 km up, latent heats, bars V + K of equal height, mass × s against ΔT): the picture settles what sentences do not.
+- Teach the misread cause first: suction is a push from outside; fast water was speeded up by a higher pressure behind it; free expansion pushes nobody, so W = 0.
+- Teach the area before the integral, each turning law beside its straight twin, *end to end* and *side by side* apart, and the ice check before any balance.
+- Length: about 36 to 40 short sections; the first draft always overshoots 3600 words. Cut prose, never checks (blocks and side notes are not counted).
+- Phone traps content-check does not see: two long `\dfrac`s joined by "=" in a box; `\qquad\text{…}` over about 18 letters; μ, m, g in box titles (shown as capitals); raw `T_s` in plain-text blocks; repeated tick labels on a narrow graph axis; a pin less than 20 units from a small label. Look at the 390 px pages.
+- Full-page pictures: switch off `content-visibility`, and set `html, body, #app, .main` (chapter pages) or the reader's scroll containers to `height: auto; overflow: visible`.
+- One contact sheet of all figures before the notes are written saves a whole round. Drive has the keph PDFs when ncert.nic.in answers with nothing. Scrambled fonts (keph107): read the pages as pictures.
+- Videos: Khan Academy's per-chapter sitemap.xml lists YouTube ids; oEmbed also shows which are MCAT or college clips (drop them). oEmbed refuses fast repeats: one every few seconds.
+- A one-letter dictionary link (`[[g|…]]`) does not become a link.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **31 Dec 2026, Class 11 Physics ch-10 Thermal Properties of Matter:** *how hot, how much heat, how fast?* splits a chapter that mixes three quantities. Every formula then belongs to one of the three; close with a fill table “the question says … you write …”.
-- Draw amounts as areas: mass × s wide, ΔT tall. “Lost = gained” is then two equal rectangles, and latent heat to scale (335, 419, 2260 kJ) surprises more than the usual curve.
-- Ice in warm water: teach the check (msΔT against mL) as its own section before any balance; 100 g ice with 100 g water at 80 °C ends at 0 °C and makes the point.
-- Plain-text questions in blocks show `α_l` and `T_s` raw: grep for underscores outside `$…$`. A graph axis whose range is under 5 with large numbers repeats its tick labels: plot the difference instead.
-- Full read page for checking: set the scroll containers to `overflow: visible` first, else the full-page picture is one screen high.
-- **31 Dec 2026, Class 11 Physics ch-09 Mechanical Properties of Fluids:** *what is the pressure here, and why is it different there?* joins rest, flow, friction and skin: four reasons for one difference (depth, speed, friction, curved surface). Close with a fill table of the four.
-- "Fast, so low pressure" is learnt backwards. Say first that the liquid was speeded up on the way in, so the pressure behind must be higher; then write Bernoulli.
-- Suction is never a pull: name the outside air as the pusher (straw, strip of paper, thin tube) and keep "sucks" out of every sentence.
-- A `:::formula` line with `\qquad\text{…}` of about 25 letters is cut off at the edge on the phone and content-check stays silent: `\quad` and at most 18 letters.
-- Work derivations that reuse one drawing (pipe, thin tube) in notes, `ng-draw` and Sheets need that drawing only once in the script.
-- **31 Dec 2026, Class 11 Physics ch-08 Mechanical Properties of Solids:** *how hard on each square metre, how much for each metre?* makes stress and strain two halves of one idea: divide the size of the body away, and the material is left.
-- One test wire with round numbers (steel, 2 m, 1 mm², 100 N → 100 MPa, 0.0005, 1 mm, 0.05 J) carries stress, strain, Y and energy; every new formula is then checked in one line.
-- Give *end to end* (same pull) and *side by side* (same stretch) a section each: most errors with two wires are a mix of these.
-- Khan Academy's per-chapter sitemap.xml (khanacademy.org/sitemaps/science/…) lists all its videos with YouTube ids: one fetch, then oEmbed.
-- Two long `\dfrac`s joined by "=" in a `:::skeleton` collide on a phone: one per line. Content-check does not see it.
-- **31 Dec 2026, Class 11 Physics ch-07 Gravitation:** *towards which centre, and how far from it?* joins force, g, energy and orbits. Gold is only r, always drawn from the centre, so "h instead of R + h" is seen as wrong at once.
-- One drawing to scale (a station 400 km above a 6400 km radius) settles "no gravity in space" before any sentence does.
-- Energy as a well with zero at the rim: teach "below zero" first, the minus sign then needs no rule. K, V, E as bars +1, −2, −1.
-- `min(x, 1/x^2)` draws g inside and outside in one living graph.
-- keph107 has pages in a scrambled font: read those as pictures (`pdftoppm`). A one-letter dictionary link like `[[g|…]]` does not become a link: write the full term.
-- **31 Dec 2026, Class 11 Physics ch-06 Rotational Motion:** *how much, and how far out?* makes centre of mass, torque, inertia and angular momentum one idea: a quantity with a distance on it. Gold is only that distance.
-- Teach each turning law right after its straight twin and close with a swap table (x, m, F → θ, I, τ); then nine formulas cost one line.
-- One body part with real numbers (the forearm: 494 N to hold 5 kg) explains levers better than three classes of lever.
-- 41 short sections overshoot: the first draft had 4 058 words. Side notes and blocks are not counted, so cut prose, not checks.
-- A pin 16 units from a small label still covers it on the phone: put the label beside the pin, not under it.
-- **31 Dec 2026, Class 11 Physics ch-05 Work, Energy and Power:** *who gave energy, who took it, and where is it now?* turns the chapter into an account book. Say "by whom, on whom" before the sign of work; the sign then means giver or taker.
-- One picture type, two bars of the same total height (V and K), serves falling, springs and slides; equal totals need no words.
-- In a wide drawing a pin can land on a letter only on the phone: look at the 390 px read page, not only the contact sheet.
-- Full-page screenshots show blank prose unless `content-visibility` is switched off in the test page first.
-- Teach the area under the graph before the integral sign, and the dot product first of all, as a shadow picture.
-- **31 Dec 2026, Class 11 Physics ch-04 Laws of Motion:** *who pushes on it, and what is left over?* carries all of mechanics. One colour (gold) for the net force only: lifts, slopes and bends then read as the same drawing.
-- Name every force "by whom" on the first drawings; the third-law mix-up (N and mg as a pair) then disappears by itself. Centripetal force is a job some real force does: a fill table "who does the job?" says it best.
-- Box titles are shown in capitals, so μN, mg and ma turn into MN, MG and MA: use words in titles.
-- Look at one contact sheet of all figures before writing the notes; content-check was then clean at the first go. Drive was faster than ncert.nic.in for the PDF.
-- **31 Dec 2026, Class 11 Physics ch-03 Motion in a Plane:** *how much this way, and how much that way?* makes vectors, projectiles and rivers one idea: split, treat each part alone, put together. Teach the split before the unit vectors.
-- Circular motion comes last because it breaks the habit: speed constant, no part constant, and still accelerating. The velocity arrows drawn from one point show it at once.
-- Rain, river and wind need one line first: same body with two causes, add; one body seen from another, subtract.
-- "Falling fruit" (everything falls ½gt² below the line of aim) explains projectiles better than the parabola formula.
+_Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
