@@ -1,0 +1,173 @@
+[
+ {
+  "id": "stop",
+  "kind": "figure",
+  "title": "Why does it stop?",
+  "svg": "ref: notes#stop",
+  "back": "Not because the pull ended, but because friction is left over. No net force: steady motion.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "book",
+  "kind": "figure",
+  "title": "A book at rest",
+  "svg": "ref: notes#book",
+  "back": "It is at rest, so R = W (first law). R and W are not a third-law pair: both act on the book.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "same",
+  "kind": "figure",
+  "title": "Same push, same time",
+  "svg": "ref: notes#same",
+  "back": "Equal momentum for both. The light one is faster.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "catch",
+  "kind": "figure",
+  "title": "Hands drawn back",
+  "svg": "ref: notes#catch",
+  "back": "Same area, same impulse. More time, less force.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "second",
+  "kind": "formula",
+  "title": "Second law",
+  "tex": "\\begin{gathered}\\vec F=\\frac{d\\vec p}{dt}=m\\vec a\\\\ F\\,\\Delta t=\\Delta p\\end{gathered}",
+  "legend": [
+   "p = mv, momentum"
+  ],
+  "back": "Net force = rate of change of momentum. Impulse is the area under F against t.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "horse",
+  "kind": "figure",
+  "title": "Why does the cart move?",
+  "svg": "ref: notes#horse",
+  "back": "The two pulls act on two bodies. The ground pushes the horse forwards.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "consa",
+  "kind": "figure",
+  "title": "What A loses, B gains",
+  "svg": "ref: notes#consA",
+  "back": "Equal and opposite forces, same time: total momentum stays. Isolated system only.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "line",
+  "kind": "figure",
+  "title": "A bag on a line",
+  "svg": "ref: notes#line",
+  "back": "2T sin θ = W. The flatter the line, the larger T. Level is impossible.",
+  "stars": 2,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "lift",
+  "kind": "figure",
+  "title": "A scale in a lift",
+  "svg": "ref: notes#lift",
+  "back": "N = m(g + a), a upwards positive. Steady: mg. Rope cut: 0.",
+  "stars": 3,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "fself",
+  "kind": "figure",
+  "title": "Push harder and harder",
+  "svg": "ref: notes#fself",
+  "back": "At rest f = push. Limit μₛN. Sliding: μₖN, smaller.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "tilt",
+  "kind": "figure",
+  "title": "Tilt until it slips",
+  "svg": "ref: notes#tilt",
+  "back": "f = mg sin θ, N = mg cos θ. At the limit tan θ = μₛ.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "pulley",
+  "kind": "figure",
+  "title": "Two loads, one string",
+  "svg": "ref: notes#pulley",
+  "back": "One equation each, then add. a = 2 m/s², T = 48 N, between 40 and 60.",
+  "stars": 3,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "level",
+  "kind": "figure",
+  "title": "A level bend",
+  "svg": "ref: notes#level",
+  "back": "Only static friction points to the centre: v² ≤ μₛRg. The mass drops out.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "bank",
+  "kind": "figure",
+  "title": "A banked bend",
+  "svg": "ref: notes#bank",
+  "back": "N cos θ = mg, N sin θ = mv²/R. So tan θ = v₀²/Rg, no friction needed.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "bankmax",
+  "kind": "formula",
+  "title": "Banked road, largest speed",
+  "tex": "\\begin{gathered}v_{\\max}^2=Rg\\\\ \\times\\,\\frac{\\mu_s+\\tan\\theta}{1-\\mu_s\\tan\\theta}\\end{gathered}",
+  "legend": [
+   "θ = banking angle"
+  ],
+  "back": "With μₛ = 0 it gives v₀; with θ = 0 the level road.",
+  "stars": 2,
+  "tags": [
+   "formula"
+  ]
+ }
+]

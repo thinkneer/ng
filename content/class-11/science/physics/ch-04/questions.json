@@ -1,0 +1,747 @@
+[
+ {
+  "id": "phy11-04-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "First law",
+  "stem": "A 70 kg parachutist comes down at a **steady** 5 m s⁻¹. The net force on the parachutist is",
+  "hint": "Is the velocity changing?",
+  "options": [
+   "700 N downwards",
+   "700 N upwards",
+   "zero",
+   "350 N downwards"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) zero** The velocity is constant, so nothing is left over: the air pushes up with 700 N."
+ },
+ {
+  "id": "phy11-04-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Net force at the top",
+  "stem": "A ball of 0.2 kg is thrown straight up. The net force on it at the highest point is (g = 10 m s⁻², no air)",
+  "hint": "The speed is zero there. Is the acceleration?",
+  "options": [
+   "zero",
+   "2 N upwards",
+   "2 N downwards",
+   "it depends on the speed of the throw"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2 N downwards** v = 0 for an instant, but the weight still acts and a = g."
+ },
+ {
+  "id": "phy11-04-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Third law",
+  "stem": "A book lies on a table. The third-law partner of the weight of the book is",
+  "hint": "Swap the two names in “on the book by the Earth”.",
+  "options": [
+   "the normal force on the book by the table",
+   "the pull on the Earth by the book",
+   "the push on the table by the book",
+   "the weight of the table"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) the pull on the Earth by the book** Weight = on the book by the Earth. Swapped: on the Earth by the book."
+ },
+ {
+  "id": "phy11-04-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Force and momentum",
+  "stem": "The same force acts for the same time on bodies of 1 kg and 4 kg, both at rest at first. Their momenta afterwards are in the ratio",
+  "hint": "What does force × time give?",
+  "options": [
+   "1 : 4",
+   "4 : 1",
+   "1 : 2",
+   "1 : 1"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 1 : 1** FΔt = Δp is the same for both."
+ },
+ {
+  "id": "phy11-04-q05",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Impulse from a graph",
+  "stem": "The force on a ball rises evenly from 0 to 400 N and falls evenly back to 0, all in 0.01 s. The impulse is",
+  "hint": "The area of a triangle.",
+  "options": [
+   "4 N s",
+   "2 N s",
+   "400 N s",
+   "40 N s"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 2 N s** ½ × 0.01 × 400 = 2 N s."
+ },
+ {
+  "id": "phy11-04-q06",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Static friction",
+  "stem": "A box of 20 kg stands on a floor with μₛ = 0.5. It is pushed with 60 N along the floor. The friction on it is (g = 10 m s⁻²)",
+  "hint": "First compare the push with the limit.",
+  "options": [
+   "100 N",
+   "60 N",
+   "40 N",
+   "zero"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 60 N** The limit is 0.5 × 200 = 100 N. The push is smaller, so the box rests and friction equals the push."
+ },
+ {
+  "id": "phy11-04-q07",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Net force on a circle",
+  "stem": "A particle of mass m on a string of length r moves at speed v in a circle on a smooth table. T is the tension. The net force on it is",
+  "hint": "List only the real forces in the plane of the table.",
+  "options": [
+   "T",
+   "T − mv²/r",
+   "T + mv²/r",
+   "zero"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) T** T is the only force in the plane. mv²/r is not another force: T **equals** mv²/r."
+ },
+ {
+  "id": "phy11-04-q08",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Level bend",
+  "stem": "The safe speed on a level bend is v. On a bend of **four times** the radius with the same surface it is",
+  "hint": "v² = μₛRg.",
+  "options": [
+   "v",
+   "4v",
+   "2v",
+   "v/2"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2v** v grows as √R, and √4 = 2."
+ },
+ {
+  "id": "phy11-04-q09",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Inertia",
+  "stem": "**Assertion (A):** When a bus brakes suddenly, a standing passenger falls forwards.<br>**Reason (R):** A body keeps its velocity unless a net force changes it.",
+  "hint": "What stops the feet, and what stops the body?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true, and R explains A: the feet stop with the floor, the body goes on."
+ },
+ {
+  "id": "phy11-04-q10",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Third law",
+  "stem": "**Assertion (A):** The two forces of an action–reaction pair do not cancel each other.<br>**Reason (R):** The two forces of an action–reaction pair are equal in size and opposite in direction.",
+  "hint": "Does R give the *reason* why they do not cancel?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true, but R is not the reason. They do not cancel because they act on **different bodies**."
+ },
+ {
+  "id": "phy11-04-q11",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Static friction",
+  "stem": "**Assertion (A):** The force of static friction on a body at rest is always μₛN.<br>**Reason (R):** Static friction adjusts itself to the applied force, up to a limit.",
+  "hint": "What is the friction on a box that nobody pushes?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: μₛN is only the largest value. R is true."
+ },
+ {
+  "id": "phy11-04-q12",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Second law",
+  "stem": "A constant force changes the speed of a 2 kg body from 3 m s⁻¹ to 7 m s⁻¹ in 8 s, without changing its direction. Find the size and the direction of the force.",
+  "hint": "Rate of change of momentum.",
+  "scheme": [
+   {
+    "step": "F = m(v − u)/t",
+    "marks": 1
+   },
+   {
+    "step": "1 N along the motion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** m = 2 kg, u = 3 m s⁻¹, v = 7 m s⁻¹, t = 8 s<br>**To find:** F\n\n<u>F = m(v − u) ÷ t</u>\n\nF = 2 × 4 ÷ 8\n\n<mark>F = 1 N, in the direction of motion</mark>\n\n:::tip Your answer must contain\n- the change of velocity, 4 m s⁻¹\n- the direction\n:::\n\n**Marks are lost for:** giving no direction."
+ },
+ {
+  "id": "phy11-04-q13",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Impulse",
+  "stem": "A long jumper lands in loose sand and not on a hard floor. Explain why, using impulse.",
+  "hint": "What is fixed, and what can be made longer?",
+  "scheme": [
+   {
+    "step": "Same change of momentum",
+    "marks": 1
+   },
+   {
+    "step": "Longer time, smaller force",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 30 words · 3 minutes*\n\nThe <u>change of momentum</u> on landing is the same on sand and on a floor.\n\nSince F = Δp/Δt, and sand gives way so that the <u>time of stopping is longer</u>, <mark>the average force on the legs is much smaller.</mark>\n\n:::tip Your answer must contain\n- F = Δp/Δt\n- longer time → smaller force\n:::\n\n**Marks are lost for:** writing that sand “reduces the momentum” or “absorbs the force”."
+ },
+ {
+  "id": "phy11-04-q14",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Rebound",
+  "stem": "A ball of 0.2 kg hits a wall at right angles with 10 m s⁻¹ and comes straight back with 8 m s⁻¹. Find the impulse on the ball.",
+  "hint": "Give the two velocities opposite signs.",
+  "scheme": [
+   {
+    "step": "Change of velocity 18 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "3.6 N s, away from the wall",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** m = 0.2 kg; towards the wall positive: u = +10 m s⁻¹, v = −8 m s⁻¹<br>**To find:** impulse\n\n<u>Impulse = m(v − u)</u>\n\n= 0.2 × (−8 − 10) = −3.6 N s\n\n<mark>3.6 N s, away from the wall</mark>\n\n:::tip Your answer must contain\n- opposite signs for the two velocities\n- the direction\n:::\n\n**Marks are lost for:** taking the difference as 2 m s⁻¹, which gives 0.4 N s."
+ },
+ {
+  "id": "phy11-04-q15",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Pull or push",
+  "stem": "Why is it easier to pull a heavy roller than to push it with a force at the same angle?",
+  "hint": "What does the slanting force do to N?",
+  "scheme": [
+   {
+    "step": "Push raises N, pull lowers N",
+    "marks": 1
+   },
+   {
+    "step": "Friction depends on N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 40 words and a small sketch · 4 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 180\" role=\"img\" aria-label=\"Pushing a roller presses it into the ground, pulling it lifts it a little\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M8,138L160,138\" stroke-width=\"1.6\"/><path d=\"M10,144L16,138M22,144L28,138M34,144L40,138M46,144L52,138M58,144L64,138M70,144L76,138M82,144L88,138M94,144L100,138M106,144L112,138M118,144L124,138M130,144L136,138M142,144L148,138\" stroke-width=\"0.7\"/><circle cx=\"110\" cy=\"114\" r=\"24\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><circle cx=\"110\" cy=\"114\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M110,114L40,60\" stroke-width=\"2\"/><path d=\"M56,72L93.8,101.7\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M98,105L88.4,102.6L93.4,96.3Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M126,84L126,106.6\" stroke-width=\"2.4\"/><path d=\"M126,112L122,103L130.1,103Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"140\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">down part</text><text x=\"84\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">push</text><text x=\"84\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N larger</text><path d=\"M170,14L170,170\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><path d=\"M180,138L332,138\" stroke-width=\"1.6\"/><path d=\"M182,144L188,138M194,144L200,138M206,144L212,138M218,144L224,138M230,144L236,138M242,144L248,138M254,144L260,138M266,144L272,138M278,144L284,138M290,144L296,138M302,144L308,138M314,144L320,138\" stroke-width=\"0.7\"/><circle cx=\"222\" cy=\"114\" r=\"24\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><circle cx=\"222\" cy=\"114\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M222,114L300,54\" stroke-width=\"2\"/><path d=\"M234,105L287.7,63.3\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M292,60L287.4,68.7L282.4,62.3Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M198,100L198,77.4\" stroke-width=\"2.4\"/><path d=\"M198,72L202.1,81L193.9,81Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"206\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">up part</text><text x=\"260\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">pull</text><text x=\"256\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N smaller</text>\n</svg>\n<figcaption>A push presses down, a pull lifts.</figcaption>\n</figure>\n\nPushed: <u>N = mg + F sin θ</u>. Pulled: <u>N = mg − F sin θ</u>.\n\nFriction is proportional to N, so <mark>it is smaller when the roller is pulled.</mark>\n\n:::tip Your answer must contain\n- both expressions for N\n- friction ∝ N\n:::\n\n**Marks are lost for:** saying only that “pulling uses less force”."
+ },
+ {
+  "id": "phy11-04-q16",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Force has no memory",
+  "stem": "A stone of 0.2 kg is in a train that accelerates at 1 m s⁻². Give the net force on it (a) just after it is dropped from the window, (b) while it lies at rest on the floor of the train. (g = 10 m s⁻², no air)",
+  "hint": "Who touches the stone in each case?",
+  "scheme": [
+   {
+    "step": "(a) 2 N down",
+    "marks": 1
+   },
+   {
+    "step": "(b) 0.2 N forwards",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** Nothing touches it: only <u>its weight</u> acts.\n\nF = 0.2 × 10 = <mark>2 N, downwards</mark>\n\n**(b)** It accelerates with the train; weight and normal force cancel.\n\nF = ma = 0.2 × 1 = <mark>0.2 N, forwards</mark> (friction)\n\n:::tip Your answer must contain\n- a direction in each part\n- no forward force in (a)\n:::\n\n**Marks are lost for:** adding 0.2 N forwards in (a). The stone keeps its velocity, not its acceleration."
+ },
+ {
+  "id": "phy11-04-q17",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Scale in a lift",
+  "stem": "A person of 50 kg stands on a scale in a lift. What force does it show when the lift (a) goes up at a steady 4 m s⁻¹, (b) accelerates upwards at 2 m s⁻², (c) accelerates downwards at 3 m s⁻², and (d) falls freely? (g = 10 m s⁻²)",
+  "hint": "One equation for all: N − mg = ma.",
+  "scheme": [
+   {
+    "step": "N = m(g + a)",
+    "marks": 1
+   },
+   {
+    "step": "(a) and (b)",
+    "marks": 1
+   },
+   {
+    "step": "(c) and (d)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** m = 50 kg<br>**To find:** the normal force N\n\nUpwards positive: N − mg = ma\n\n<u>N = m(g + a)</u>\n\n**(a)** a = 0: N = <mark>500 N</mark>\n\n**(b)** a = +2: N = 50 × 12 = <mark>600 N</mark>\n\n**(c)** a = −3: N = 50 × 7 = <mark>350 N</mark>\n\n**(d)** a = −10: N = <mark>0</mark>\n\n:::tip Your answer must contain\n- N − mg = ma with signs\n- 500 N in (a): speed does not matter\n:::\n\n**Marks are lost for:** using the 4 m s⁻¹ in (a)."
+ },
+ {
+  "id": "phy11-04-q18",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Conservation of momentum",
+  "stem": "Two bodies A and B collide. Use Newton’s second and third laws to show that their total momentum is conserved. State the condition.",
+  "hint": "Write the second law once for each body, with the same time.",
+  "scheme": [
+   {
+    "step": "Second law for A and for B",
+    "marks": 1
+   },
+   {
+    "step": "Third law",
+    "marks": 1
+   },
+   {
+    "step": "Result and condition",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines and a sketch · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Before the hit A moves faster than B; during the hit equal and opposite forces; afterwards B is faster; the total momentum stays\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"8\" y=\"32\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">before</text><path d=\"M74,44L332,44\" stroke-width=\"1.2\"/><circle cx=\"120\" cy=\"34\" r=\"10\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M132,34L172.6,34\" stroke-width=\"2.4\"/><path d=\"M178,34L169,38L169,29.9Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"220\" cy=\"34\" r=\"10\" stroke-width=\"1.2\"/><path d=\"M232,34L246.6,34\" stroke-width=\"2.4\"/><path d=\"M252,34L243,38L243,29.9Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"8\" y=\"84\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">touching</text><path d=\"M74,96L332,96\" stroke-width=\"1.2\"/><circle cx=\"190\" cy=\"86\" r=\"10\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.4\"/><circle cx=\"210\" cy=\"86\" r=\"10\" stroke-width=\"1.2\"/><path d=\"M178,86L141.4,86\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M136,86L145,82L145,90Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M222,86L258.6,86\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M264,86L255,90L255,82Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><text x=\"120\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">−F</text><text x=\"280\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">+F</text><text x=\"8\" y=\"136\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">after</text><path d=\"M74,148L332,148\" stroke-width=\"1.2\"/><circle cx=\"180\" cy=\"138\" r=\"10\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M192,138L206.6,138\" stroke-width=\"2.4\"/><path d=\"M212,138L203,142.1L203,133.9Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"260\" cy=\"138\" r=\"10\" stroke-width=\"1.2\"/><path d=\"M272,138L312.6,138\" stroke-width=\"2.4\"/><path d=\"M318,138L309,142.1L309,133.9Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"170\" y=\"166\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">what A loses, B gains</text>\n</svg>\n<figcaption>The two forces are equal, opposite and equally long.</figcaption>\n</figure>\n\nThey touch for the time Δt. <u>Second law:</u>\n\n$$\\vec F_{AB}\\,\\Delta t=\\vec p_A{}'-\\vec p_A$$\n\n$$\\vec F_{BA}\\,\\Delta t=\\vec p_B{}'-\\vec p_B$$\n\n<u>Third law:</u> $\\vec F_{AB}=-\\vec F_{BA}$. So the two changes are equal and opposite:\n\n$$\\boxed{\\vec p_A{}'+\\vec p_B{}'=\\vec p_A+\\vec p_B}$$\n\n<mark>Condition: the system is isolated, no net external force acts on it.</mark>\n\n:::tip Your answer must contain\n- the same Δt for both\n- the third law by name\n- the condition\n:::\n\n**Marks are lost for:** leaving out the condition."
+ },
+ {
+  "id": "phy11-04-q19",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Recoil",
+  "stem": "A rifle of 4 kg fires a bullet of 10 g at 600 m s⁻¹. (a) Find the recoil velocity of the rifle. (b) The shoulder stops the rifle within 3 cm. What average force acts on the shoulder?",
+  "hint": "First momentum, then v² = u² + 2as.",
+  "scheme": [
+   {
+    "step": "Recoil 1.5 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "a = 37.5 m s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "150 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**Given:** M = 4 kg, m = 0.010 kg, v = 600 m s⁻¹, s = 0.03 m<br>**To find:** V and F\n\n**(a)** The total momentum is zero before and after:\n\n<u>mv + MV = 0</u>\n\nV = −(0.010 × 600) ÷ 4 = <mark>−1.5 m s⁻¹</mark> (backwards)\n\n**(b)** 0 = 1.5² − 2a × 0.03\n\na = 37.5 m s⁻²\n\nF = 4 × 37.5 = <mark>150 N</mark>\n\n:::tip Your answer must contain\n- 10 g changed into 0.010 kg\n- the minus sign or the word backwards\n:::\n\n**Marks are lost for:** leaving the mass in grams."
+ },
+ {
+  "id": "phy11-04-q20",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Angle of repose",
+  "stem": "A block lies on a plank that is slowly tilted. Show that it begins to slide when tan θ = μₛ. Find μₛ if this happens at 30°.",
+  "hint": "Split the weight along and into the plank.",
+  "scheme": [
+   {
+    "step": "Figure with forces",
+    "marks": 1
+   },
+   {
+    "step": "f = mg sin θ, N = mg cos θ, limit",
+    "marks": 1
+   },
+   {
+    "step": "μₛ = 0.58",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: half a page and a figure · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A block at rest on a slope: weight mg, normal force N, friction f up the slope; mg split into mg sin theta and mg cos theta\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M30,160L300,160L300,16.4Z\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.08\"/><path d=\"M159.1,91.4L197.9,70.7L183.8,44.2L145,64.9Z\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M171.5,67.8L171.5,134.4\" stroke-width=\"2.4\"/><path d=\"M171.5,139.8L167.4,130.8L175.5,130.8Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M171.5,67.8L144.1,16.4\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M141.6,11.7L149.4,17.7L142.3,21.5Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M190.9,57.5L216,44.1\" stroke-width=\"2.4\"/><path d=\"M220.7,41.6L214.7,49.4L210.9,42.2Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M171.5,67.8L141.6,83.7\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M141.6,83.7L171.5,139.8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M171.5,67.8L201.3,123.9\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M201.3,123.9L171.5,139.8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"171.5\" cy=\"67.8\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M70,160A40,40 0 0 0 65.3,141.2\" stroke-width=\"1.2\"/><text x=\"82\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"127.7\" y=\"26.2\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"177.5\" y=\"151.8\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><text x=\"214.3\" y=\"29.1\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">f</text><text x=\"94\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg sin θ</text><text x=\"258\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg cos θ</text>\n</svg>\n<figcaption>Forces on the block at rest.</figcaption>\n</figure>\n\nAt rest the forces balance:\n\nalong the plank: <u>f = mg sin θ</u>\n\ninto the plank: <u>N = mg cos θ</u>\n\nJust before slipping f = μₛN:\n\nmg sin θ = μₛ mg cos θ\n\n$$\\boxed{\\mu_s=\\tan\\theta}$$\n\nFor 30°: <mark>μₛ = tan 30° = 0.58</mark> (no unit, any mass)\n\n:::tip Your answer must contain\n- mg split into two parts\n- the words “at the limit”\n:::\n\n**Marks are lost for:** writing f = μₛN from the start, without saying that it holds only at the limit."
+ },
+ {
+  "id": "phy11-04-q21",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Equilibrium of three forces",
+  "stem": "A load of 8 kg hangs on a light rope from the ceiling. A horizontal force of 60 N at the point P pulls the rope aside. Find the angle of the upper part with the vertical, and its tension. (g = 10 m s⁻²)",
+  "hint": "Draw the free-body diagram of P.",
+  "scheme": [
+   {
+    "step": "Free-body diagram of P",
+    "marks": 1
+   },
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "37° and 100 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines and a figure · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A load on a rope pulled aside by a horizontal force: the rope makes the angle theta with the vertical; three forces meet at P\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,18L110,18\" stroke-width=\"1.6\"/><path d=\"M22,18L28,12M34,18L40,12M46,18L52,12M58,18L64,12M70,18L76,12M82,18L88,12M94,18L100,12\" stroke-width=\"0.7\"/><path d=\"M40,18L88,82\" stroke-width=\"1.8\"/><path d=\"M40,18L40,96\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><path d=\"M88,82L88,122\" stroke-width=\"1.8\"/><rect x=\"72\" y=\"122\" width=\"32\" height=\"28\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"88\" y=\"140\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">8 kg</text><path d=\"M88,82L134.6,82\" stroke-width=\"2.4\"/><path d=\"M140,82L131,86L131,78Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"124\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">60 N</text><circle cx=\"88\" cy=\"82\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"78\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"50\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><path d=\"M166,14L166,176\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><circle cx=\"262\" cy=\"104\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M262,104L262,152.6\" stroke-width=\"2.4\"/><path d=\"M262,158L257.9,149L266.1,149Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M262,104L296.6,104\" stroke-width=\"2.4\"/><path d=\"M302,104L293,108L293,100Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M262,104L225.2,54.3\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M222,50L230.6,54.8L224.1,59.6Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><text x=\"272\" y=\"154\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">80 N</text><text x=\"302\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">60 N</text><text x=\"216\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text><path d=\"M262,104L262,50\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><text x=\"250\" y=\"72\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"90\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">the scene</text><text x=\"250\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">point P alone</text>\n</svg>\n<figcaption>Left: the scene. Right: the three forces on P.</figcaption>\n</figure>\n\n**Given:** W = 80 N, F = 60 N<br>**To find:** θ and T\n\nUp and down: <u>T cos θ = 80</u>\n\nAcross: <u>T sin θ = 60</u>\n\nDivide: tan θ = 60 ÷ 80 = 0.75\n\n<mark>θ = 37° with the vertical</mark>\n\nT = √(80² + 60²) = <mark>100 N</mark>\n\n:::tip Your answer must contain\n- the lower rope pulls P with 80 N\n- one equation for each direction\n:::\n\n**Marks are lost for:** exchanging sin and cos: the angle is measured from the vertical."
+ },
+ {
+  "id": "phy11-04-q22",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Connected bodies",
+  "stem": "A trolley of 10 kg on a table (μₖ = 0.05) is joined by a light string over a smooth pulley to a hanging load of 2 kg. Find the acceleration and the tension. (g = 10 m s⁻²)",
+  "hint": "One free-body diagram and one equation for each.",
+  "scheme": [
+   {
+    "step": "Equation of the load",
+    "marks": 1
+   },
+   {
+    "step": "Friction and equation of the trolley",
+    "marks": 1
+   },
+   {
+    "step": "1.25 m s⁻² and 17.5 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines and a figure · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"A trolley on a table pulled by a string over a pulley with a hanging load\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,86L250,86\" stroke-width=\"2\"/><path d=\"M40,86L40,160\" stroke-width=\"2\"/><path d=\"M236,86L236,160\" stroke-width=\"2\"/><rect x=\"70\" y=\"50\" width=\"70\" height=\"26\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><circle cx=\"86\" cy=\"81\" r=\"5\" stroke-width=\"1.2\"/><circle cx=\"124\" cy=\"81\" r=\"5\" stroke-width=\"1.2\"/><text x=\"105\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">M</text><path d=\"M140,62L258,62\" stroke-width=\"1.4\"/><circle cx=\"258\" cy=\"74\" r=\"12\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.15\"/><circle cx=\"258\" cy=\"74\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M270,74L270,112\" stroke-width=\"1.4\"/><rect x=\"256\" y=\"112\" width=\"28\" height=\"26\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"270\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">m</text><path d=\"M140,62L180.6,62\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M186,62L177,66L177,58Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M70,72L39.4,72\" stroke-width=\"2.4\"/><path d=\"M34,72L43,68L43,76Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"176\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"46\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">f</text><path d=\"M270,138L270,156.6\" stroke-width=\"2.4\"/><path d=\"M270,162L265.9,153L274.1,153Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"298\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><text x=\"284\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text>\n</svg>\n<figcaption>T pulls the trolley forwards and holds the load back.</figcaption>\n</figure>\n\n**Given:** M = 10 kg, m = 2 kg, μₖ = 0.05\n\n**Load:** <u>20 − T = 2a</u>\n\n**Trolley:** f = 0.05 × 100 = 5 N, so <u>T − 5 = 10a</u>\n\n**Add:** 15 = 12a\n\n<mark>a = 1.25 m s⁻²</mark>\n\nT = 5 + 12.5 = <mark>17.5 N</mark>\n\nCheck: 20 − 2 × 1.25 = 17.5 N\n\n:::tip Your answer must contain\n- friction from N = Mg\n- T smaller than 20 N\n:::\n\n**Marks are lost for:** taking T = 20 N. Then the load could not accelerate."
+ },
+ {
+  "id": "phy11-04-q23",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Impulse from a position–time graph",
+  "stem": "The graph shows the position of a 2 kg body on a line. Find the force on it (a) for t < 0, between 0 and 3 s, and after 3 s, and (b) the impulse at t = 0 and at t = 3 s.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Position against time: 0 until t = 0, a straight line up to 6 metres at 3 seconds, then level\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,140L321.8,140\" stroke-width=\"1.4\"/><path d=\"M326,140L319,143.2L319,136.8Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M90,150L90,20.2\" stroke-width=\"1.4\"/><path d=\"M90,16L93.2,23L86.8,23Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"312\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">t (s)</text><text x=\"100\" y=\"22\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">x (m)</text><path d=\"M28,140L90,140\" stroke-width=\"2.8\" class=\"u\"/><path d=\"M90,140L226,50\" stroke-width=\"2.8\" class=\"u\"/><path d=\"M226,50L312,50\" stroke-width=\"2.8\" class=\"u\"/><path d=\"M226,50L226,140\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><path d=\"M90,50L226,50\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><text x=\"226\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"78\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"80\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0</text>\n</svg>\n<figcaption>Position against time.</figcaption>\n</figure>",
+  "hint": "The slope is the velocity. Where does it change?",
+  "scheme": [
+   {
+    "step": "v = 0, 2, 0 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Force zero in all three parts",
+    "marks": 1
+   },
+   {
+    "step": "+4 and −4 kg m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Slope = velocity:** 0, then 6 ÷ 3 = 2 m s⁻¹, then 0.\n\n**(a)** In each part the velocity is constant, so a = 0 and <mark>F = 0</mark>.\n\n**(b)** <u>Impulse = change of momentum</u>\n\nt = 0: 2 × (2 − 0) = <mark>+4 kg m s⁻¹</mark>\n\nt = 3 s: 2 × (0 − 2) = <mark>−4 kg m s⁻¹</mark>\n\n:::tip Your answer must contain\n- straight line = constant velocity = no force\n- the minus sign at 3 s\n:::\n\n**Marks are lost for:** giving a force between 0 and 3 s because the body moves."
+ },
+ {
+  "id": "phy11-04-q24",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A wet bend",
+  "stem": "A level road has a bend of radius 50 m. For tyres on the dry road μₛ = 0.8, on the wet road μₛ = 0.2. A car of 900 kg and a loaded truck of 9000 kg come to the bend. Take g = 10 m s⁻².",
+  "hint": "Which force points to the centre, and what is its limit?",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Which force makes the car turn?",
+    "model_answer": "<u>Static friction</u> between tyres and road, towards the centre of the bend.",
+    "scheme": [
+     {
+      "step": "Static friction",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "What is the largest safe speed of the car on the dry road?",
+    "model_answer": "v = √(μₛRg) = √(0.8 × 50 × 10) = <mark>20 m s⁻¹</mark> (72 km/h)",
+    "scheme": [
+     {
+      "step": "20 m s⁻¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "What is it on the wet road? Must the truck go slower than the car? Give the reason.",
+    "model_answer": "v = √(0.2 × 50 × 10) = <mark>10 m s⁻¹</mark> (36 km/h)\n\nNo. From mv²/R ≤ μₛmg <u>the mass cancels</u>, so <mark>the limit is the same for both.</mark>",
+    "scheme": [
+     {
+      "step": "10 m s⁻¹",
+      "marks": 1
+     },
+     {
+      "step": "Mass cancels",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 2 for (B), 5 for (C) · 6 minutes*\n\n**(A)** <u>Static friction</u> between tyres and road, towards the centre of the bend.\n\n**(B)** v = √(μₛRg) = √(0.8 × 50 × 10) = <mark>20 m s⁻¹</mark> (72 km/h)\n\n**(C)** v = √(0.2 × 50 × 10) = <mark>10 m s⁻¹</mark> (36 km/h)\n\nNo. From mv²/R ≤ μₛmg <u>the mass cancels</u>, so <mark>the limit is the same for both.</mark>\n\n:::tip Your answer must contain\n- “static”, not only “friction”\n- mv²/R ≤ μₛmg in (C)\n:::\n\n**Marks are lost for:** calling it “centripetal force” in (A) without naming the real force."
+ },
+ {
+  "id": "phy11-04-q25",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Belt and airbag",
+  "stem": "In a test crash a car stops very quickly from 15 m s⁻¹. A dummy of 60 kg sits inside. With belt and airbag it is brought to rest in 0.15 s. Without them it goes on until it hits the dashboard, and is stopped there in 0.005 s.",
+  "hint": "The change of momentum is the same in both cases.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What is the change of momentum of the dummy?",
+    "model_answer": "Δp = 60 × 15 = <mark>900 kg m s⁻¹</mark>, in both cases.",
+    "scheme": [
+     {
+      "step": "900 kg m s⁻¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "What average force acts with belt and airbag?",
+    "model_answer": "F = 900 ÷ 0.15 = <mark>6000 N</mark>",
+    "scheme": [
+     {
+      "step": "6000 N",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "How many times larger is the force without them? Why does the dummy move forwards at all, although nothing pushes it?",
+    "model_answer": "F = 900 ÷ 0.005 = 180 000 N, <mark>30 times as large</mark>.\n\nBy <u>inertia</u> it keeps its velocity of 15 m s⁻¹ while the car stops around it.",
+    "scheme": [
+     {
+      "step": "30 times",
+      "marks": 1
+     },
+     {
+      "step": "Inertia",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line each for (A) and (B), 4 for (C) · 6 minutes*\n\n**(A)** Δp = 60 × 15 = <mark>900 kg m s⁻¹</mark>, in both cases.\n\n**(B)** F = 900 ÷ 0.15 = <mark>6000 N</mark>\n\n**(C)** F = 900 ÷ 0.005 = 180 000 N, <mark>30 times as large</mark>.\n\nBy <u>inertia</u> it keeps its velocity of 15 m s⁻¹ while the car stops around it.\n\n:::tip Your answer must contain\n- F = Δp/Δt\n- keeps its velocity (inertia)\n:::\n\n**Marks are lost for:** writing that a force throws the dummy forwards."
+ },
+ {
+  "id": "phy11-04-q26",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Second law and impulse",
+  "stem": "(a) State Newton’s second law of motion and derive F = ma from it. (b) Define the SI unit of force. (c) Show that impulse equals the change of momentum. (d) A ball of 0.15 kg moving at 20 m s⁻¹ is caught and stopped in 0.1 s. Find the average force on the hands.",
+  "hint": "Start from the rate of change of momentum.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "F = dp/dt = ma",
+    "marks": 1
+   },
+   {
+    "step": "One newton",
+    "marks": 1
+   },
+   {
+    "step": "Impulse = Δp",
+    "marks": 1
+   },
+   {
+    "step": "30 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** <u>The rate of change of momentum of a body is directly proportional to the net applied force and takes place in the direction of the force.</u>\n\n$$F\\propto\\frac{dp}{dt},\\quad F=k\\frac{dp}{dt}$$\n\nWith p = mv and a constant mass:\n\n$$F=k\\,m\\frac{dv}{dt}=k\\,ma$$\n\nThe unit of force is chosen so that k = 1:\n\n$$\\boxed{F=ma}$$\n\n**(b)** <u>One newton</u> is the force that gives a mass of 1 kg an acceleration of 1 m s⁻². 1 N = 1 kg m s⁻².\n\n**(c)** From F = Δp ÷ Δt:\n\n$$F\\,\\Delta t=\\Delta p$$\n\nThe left side is the impulse.\n\n**(d)** Δp = 0.15 × 20 = 3 kg m s⁻¹\n\nF = 3 ÷ 0.1 = <mark>30 N</mark>, against the motion of the ball. By the third law the ball pushes the hands forwards with 30 N.\n\n:::tip Your answer must contain\n- “rate of change of momentum” in the statement\n- constant mass, and k = 1\n- the direction in (d)\n:::\n\n**Marks are lost for:** stating the law only as F = ma."
+ },
+ {
+  "id": "phy11-04-q27",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Banked road",
+  "stem": "(a) Why are roads banked at bends? (b) Derive an expression for the largest speed of a car on a road banked at θ, with coefficient of static friction μₛ. (c) At what speed is no friction needed?",
+  "hint": "Use level and upright axes: the acceleration is level.",
+  "scheme": [
+   {
+    "step": "Reason for banking",
+    "marks": 1
+   },
+   {
+    "step": "Figure with forces",
+    "marks": 1
+   },
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "v_max",
+    "marks": 1
+   },
+   {
+    "step": "v₀",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a figure · 10 minutes*\n\n**(a)** On a banked road the <u>level part of the normal force</u> points to the centre. The car depends less on friction, and the tyres wear less.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"A fast car on a banked road: friction points down the slope and helps the normal force\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,184L300,184L300,70.9Z\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.08\"/><g transform=\"rotate(-22 182.4 118.4)\"><path d=\"M154.4,112.1L154.4,95.3L162.2,76.4L202.6,76.4L210.4,95.3L210.4,112.1Z\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"156.6\" y=\"110.8\" width=\"10.1\" height=\"7.6\" rx=\"1\" stroke-width=\"1.2\" fill=\"currentColor\" fill-opacity=\"1\"/><rect x=\"198.1\" y=\"110.8\" width=\"10.1\" height=\"7.6\" rx=\"1\" stroke-width=\"1.2\" fill=\"currentColor\" fill-opacity=\"1\"/></g><path d=\"M174.2,98L145.5,27\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M143.4,22L150.6,28.8L143.1,31.8Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M174.2,98L174.2,168.6\" stroke-width=\"2.4\"/><path d=\"M174.2,174L170.1,165L178.2,165Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M154.9,125.2L111.7,142.6\" stroke-width=\"2.4\"/><path d=\"M106.7,144.6L113.6,137.5L116.6,145Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"174.2\" cy=\"98\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M64,184A44,44 0 0 0 60.8,167.5\" stroke-width=\"1.2\"/><text x=\"76\" y=\"177\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"133.4\" y=\"26\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"186.2\" y=\"162.2\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><text x=\"104\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">f</text><path d=\"M56,40L26.2,40\" stroke-width=\"1.6\"/><path d=\"M22,40L29,36.9L29,43.1Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"16\" y=\"28\" font-size=\"11.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">to the centre</text>\n</svg>\n<figcaption>At the largest speed friction points down the slope.</figcaption>\n</figure>\n\n**(b)** Up and down:\n\n$$N\\cos\\theta=mg+f\\sin\\theta$$\n\nTo the centre:\n\n$$N\\sin\\theta+f\\cos\\theta=\\frac{mv^2}{R}$$\n\nAt the limit f = μₛN. Then\n\n$$N(\\cos\\theta-\\mu_s\\sin\\theta)=mg$$\n\n$$N(\\sin\\theta+\\mu_s\\cos\\theta)=\\frac{mv_{\\max}^2}{R}$$\n\nDivide, and divide top and bottom by cos θ:\n\n$$\\boxed{v_{\\max}=\\sqrt{Rg\\,\\frac{\\mu_s+\\tan\\theta}{1-\\mu_s\\tan\\theta}}}$$\n\n**(c)** Put μₛ = 0:\n\n$$\\boxed{v_0=\\sqrt{Rg\\tan\\theta}}$$\n\n:::tip Your answer must contain\n- f down the slope in the figure\n- one equation for each axis\n- f = μₛN only at the limit\n:::\n\n**Marks are lost for:** splitting mg along the slope as for a block at rest: here the acceleration is level."
+ },
+ {
+  "id": "phy11-04-q28",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two masses over a pulley",
+  "stem": "Two masses m₁ and m₂ (m₂ > m₁) hang on a light string over a smooth pulley. (a) Draw the free-body diagrams. (b) Derive the acceleration and the tension. (c) Find both for 3 kg and 5 kg. (d) What happens if the masses are equal? (g = 10 m s⁻²)",
+  "hint": "One equation per mass, each with its own direction of motion as positive.",
+  "scheme": [
+   {
+    "step": "Free-body diagrams",
+    "marks": 1
+   },
+   {
+    "step": "Acceleration",
+    "marks": 1
+   },
+   {
+    "step": "Tension",
+    "marks": 1
+   },
+   {
+    "step": "2.5 m s⁻² and 37.5 N",
+    "marks": 1
+   },
+   {
+    "step": "Equal masses",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a figure · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Two masses of 4 and 6 kilograms over a pulley, and the forces on each\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,18L140,18\" stroke-width=\"1.6\"/><path d=\"M62,18L68,12M74,18L80,12M86,18L92,12M98,18L104,12M110,18L116,12M122,18L128,12\" stroke-width=\"0.7\"/><path d=\"M100,18L100,44\" stroke-width=\"1.2\"/><circle cx=\"100\" cy=\"60\" r=\"18\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.15\"/><circle cx=\"100\" cy=\"60\" r=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M82,60L82,120\" stroke-width=\"1.6\"/><path d=\"M118,60L118,136\" stroke-width=\"1.6\"/><rect x=\"68\" y=\"120\" width=\"28\" height=\"26\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"82\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">4</text><rect x=\"102\" y=\"136\" width=\"34\" height=\"32\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"119\" y=\"157\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M52,144L52,117.4\" stroke-width=\"2\"/><path d=\"M52,112L56,121L48,121Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M152,130L152,156.6\" stroke-width=\"2\"/><path d=\"M152,162L147.9,153L156.1,153Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"44\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">a</text><text x=\"162\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">a</text><path d=\"M184,14L184,186\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><rect x=\"212\" y=\"88\" width=\"28\" height=\"26\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"226\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M226,88L226,45.4\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M226,40L230.1,49L221.9,49Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M226,114L226,144.6\" stroke-width=\"2.4\"/><path d=\"M226,150L221.9,141L230.1,141Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"212\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"226\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">40 N</text><rect x=\"284\" y=\"85\" width=\"34\" height=\"32\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\"/><text x=\"301\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M301,85L301,45.4\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M301,40L305.1,49L296.9,49Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M301,117L301,164.6\" stroke-width=\"2.4\"/><path d=\"M301,170L296.9,161L305.1,161Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"287\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"301\" y=\"186\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">60 N</text>\n</svg>\n<figcaption>T up and the weight down on each (drawn for 4 kg and 6 kg).</figcaption>\n</figure>\n\n**(b)** m₂ goes down, m₁ goes up:\n\n$$m_2g-T=m_2a$$\n\n$$T-m_1g=m_1a$$\n\n<u>Add</u>, and T drops out:\n\n$$\\boxed{a=\\frac{(m_2-m_1)g}{m_1+m_2}}$$\n\nPut a into T = m₁(g + a):\n\n$$\\boxed{T=\\frac{2m_1m_2g}{m_1+m_2}}$$\n\n**(c)** a = 2 × 10 ÷ 8 = <mark>2.5 m s⁻²</mark>\n\nT = 2 × 3 × 5 × 10 ÷ 8 = <mark>37.5 N</mark>, between 30 N and 50 N\n\n**(d)** a = 0 and T = mg: they stay at rest or go on at a steady speed.\n\n:::tip Your answer must contain\n- the same T and the same a for both\n- T between the two weights\n:::\n\n**Marks are lost for:** writing T = m₂g for the falling mass."
+ },
+ {
+  "id": "phy11-04-q29",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Block on a rough slope",
+  "stem": "A block of 10 kg is on a slope of 37° (sin θ = 0.6, cos θ = 0.8) with μₖ = 0.5. (a) Derive its acceleration when it slides down. (b) How long does it take for the first 4 m from rest, and how fast is it then? (c) What force along the slope pulls it **up** at a steady speed? (g = 10 m s⁻²)",
+  "hint": "Friction turns round when the motion turns round.",
+  "scheme": [
+   {
+    "step": "Figure and N = mg cos θ",
+    "marks": 1
+   },
+   {
+    "step": "a = g(sin θ − μₖ cos θ)",
+    "marks": 1
+   },
+   {
+    "step": "2 m s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "2 s and 4 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "100 N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a figure · 9 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A block sliding down a slope: mg sin theta down the slope, friction up the slope, the difference is left over\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M30,160L300,160L300,16.4Z\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.08\"/><path d=\"M159.1,91.4L197.9,70.7L183.8,44.2L145,64.9Z\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M152,78.1L105.6,102.8\" stroke-width=\"2.4\"/><path d=\"M100.8,105.4L106.9,97.6L110.7,104.7Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M190.9,57.5L209.1,47.8\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M213.8,45.3L207.8,53.1L204,45.9Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><text x=\"88\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg sin θ</text><text x=\"206.3\" y=\"31.1\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">f</text><path d=\"M70,160A40,40 0 0 0 65.3,141.2\" stroke-width=\"1.2\"/><text x=\"82\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text>\n</svg>\n<figcaption>Sliding down: friction points up the slope.</figcaption>\n</figure>\n\n**(a)** Into the slope: <u>N = mg cos θ</u>\n\nAlong the slope: mg sin θ − μₖN = ma\n\n$$\\boxed{a=g(\\sin\\theta-\\mu_k\\cos\\theta)}$$\n\na = 10 × (0.6 − 0.4) = <mark>2 m s⁻²</mark>\n\n**(b)** s = ½at²: 4 = t², t = <mark>2 s</mark>\n\nv = at = <mark>4 m s⁻¹</mark>\n\n**(c)** Going up, friction points **down** the slope. Steady speed: net force zero.\n\nF = mg sin θ + μₖ mg cos θ\n\nF = 60 + 40 = <mark>100 N</mark>\n\n:::tip Your answer must contain\n- N = mg cos θ, not mg\n- friction reversed in (c)\n:::\n\n**Marks are lost for:** using 60 − 40 = 20 N in (c)."
+ }
+]
