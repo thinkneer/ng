@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-08 Mechanical Properties of Solids:** *how hard on each square metre, how much for each metre?* makes stress and strain two halves of one idea: divide the size of the body away, and the material is left.
+- One test wire with round numbers (steel, 2 m, 1 mm², 100 N → 100 MPa, 0.0005, 1 mm, 0.05 J) carries stress, strain, Y and energy; every new formula is then checked in one line.
+- Give *end to end* (same pull) and *side by side* (same stretch) a section each: most errors with two wires are a mix of these.
+- Khan Academy's per-chapter sitemap.xml (khanacademy.org/sitemaps/science/…) lists all its videos with YouTube ids: one fetch, then oEmbed.
+- Two long `\dfrac`s joined by "=" in a `:::skeleton` collide on a phone: one per line. Content-check does not see it.
 - **31 Dec 2026, Class 11 Physics ch-07 Gravitation:** *towards which centre, and how far from it?* joins force, g, energy and orbits. Gold is only r, always drawn from the centre, so "h instead of R + h" is seen as wrong at once.
 - One drawing to scale (a station 400 km above a 6400 km radius) settles "no gravity in space" before any sentence does.
 - Energy as a well with zero at the rim: teach "below zero" first, the minus sign then needs no rule. K, V, E as bars +1, −2, −1.

@@ -1909,6 +1909,27 @@
    ]
   },
   {
+   "id": "permanent-set",
+   "word": "permanent set",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PUR-muh-nunt set",
+   "short": "the strain that is left when the load is gone",
+   "senses": [
+    {
+     "meaning": "The strain that remains at zero stress after a body was loaded beyond its yield point.",
+     "example": "The old spring had a permanent set and no longer closed.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "yield-point"
+   ]
+  },
+  {
    "id": "permeability",
    "word": "permeability",
    "kind": "term",
@@ -3638,6 +3659,14 @@
      "classes": [
       "11"
      ]
+    },
+    {
+     "meaning": "The property of a body to keep a new shape after the deforming force is gone.",
+     "example": "The plasticity of clay lets a potter shape it.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "From Greek *plastikos*, that can be moulded.",
@@ -4122,6 +4151,28 @@
    ],
    "related": [
     "narrator"
+   ]
+  },
+  {
+   "id": "poissons-ratio",
+   "word": "Poisson’s ratio",
+   "kind": "term",
+   "pos": "noun",
+   "say": "PWAH-sonz RAY-shee-oh",
+   "short": "how much thinner compared with how much longer",
+   "senses": [
+    {
+     "meaning": "The lateral strain of a stretched body divided by its longitudinal strain; a pure number.",
+     "example": "Poisson’s ratio of steel is about 0.3.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after the French mathematician Siméon Denis Poisson.",
+   "related": [
+    "strain"
    ]
   },
   {

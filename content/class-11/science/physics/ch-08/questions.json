@@ -1,0 +1,795 @@
+[
+ {
+  "id": "phy11-08-q01",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stress",
+  "stem": "A wire carries a load. It is replaced by a wire of the same metal with half the radius. For the same load the stress becomes",
+  "hint": "The area goes with r².",
+  "options": [
+   "2 times",
+   "4 times",
+   "half",
+   "one quarter"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 4 times** Half the radius is a quarter of the area, and stress = F/A."
+ },
+ {
+  "id": "phy11-08-q02",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stretch of a wire",
+  "stem": "Two wires of the same steel carry equal loads. The second is twice as long and has twice the diameter. Compared with the first, its stretch is",
+  "hint": "ΔL = FL/AY.",
+  "options": [
+   "the same",
+   "twice as large",
+   "half as large",
+   "one quarter"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) half as large** Length × 2, area × 4: the stretch is 2/4."
+ },
+ {
+  "id": "phy11-08-q03",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Dimensions",
+  "stem": "The dimensional formula of Young’s modulus is",
+  "hint": "Strain has no dimensions.",
+  "options": [
+   "[MLT⁻²]",
+   "[ML⁻¹T⁻²]",
+   "[ML²T⁻²]",
+   "[M⁰L⁰T⁰]"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) [ML⁻¹T⁻²]** Y has the dimensions of stress, force ÷ area."
+ },
+ {
+  "id": "phy11-08-q04",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stress in a hanging wire",
+  "stem": "A wire of area A hangs from a ceiling and carries a load W. Its own weight is small. The stress in the middle of the wire is",
+  "hint": "Cut the wire there and look at the lower part.",
+  "options": [
+   "zero",
+   "W/2A",
+   "W/A",
+   "2W/A"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) W/A** The upper part pulls the lower part up with W, at every cut."
+ },
+ {
+  "id": "phy11-08-q05",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Moduli and states",
+  "stem": "Which modulus can be given for a gas?",
+  "hint": "A gas has neither length nor shape of its own.",
+  "options": [
+   "Young’s modulus",
+   "shear modulus",
+   "bulk modulus",
+   "all three"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) bulk modulus** A gas has only a volume of its own, so only a volume strain."
+ },
+ {
+  "id": "phy11-08-q06",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Rigid body",
+  "stem": "Young’s modulus of a perfectly rigid body would be",
+  "hint": "What is its strain, whatever the stress?",
+  "options": [
+   "zero",
+   "1",
+   "a few hundred GPa",
+   "infinite"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) infinite** The strain is zero for every stress, so stress ÷ strain has no limit."
+ },
+ {
+  "id": "phy11-08-q07",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Breaking load",
+  "stem": "A wire breaks under 400 N. It is cut into two equal pieces. One piece alone breaks under",
+  "hint": "Which quantity decides about breaking, and does it contain L?",
+  "options": [
+   "100 N",
+   "200 N",
+   "400 N",
+   "800 N"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 400 N** Breaking depends on F/A. The area has not changed."
+ },
+ {
+  "id": "phy11-08-q08",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Sag of a beam",
+  "stem": "The depth of a rectangular beam is doubled; load, span and breadth stay. The sag becomes",
+  "hint": "Look for the power of d.",
+  "options": [
+   "half",
+   "one quarter",
+   "one eighth",
+   "8 times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) one eighth** δ ∝ 1/d³ and 2³ = 8."
+ },
+ {
+  "id": "phy11-08-q09",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Which is more elastic?",
+  "stem": "**Assertion (A):** Steel is more elastic than rubber.<br>**Reason (R):** For the same stress the strain of steel is much smaller than that of rubber.",
+  "hint": "What does “more elastic” mean in physics?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** A smaller strain for the same stress means a larger Young’s modulus, and that is what “more elastic” means."
+ },
+ {
+  "id": "phy11-08-q10",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Crane ropes",
+  "stem": "**Assertion (A):** A crane rope is braided from many thin wires.<br>**Reason (R):** Thin wires have a larger Young’s modulus than a thick rod of the same steel.",
+  "hint": "Does Y depend on thickness?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Y belongs to the material, not to the size. Thin wires are used because the rope bends easily, is simple to make and survives one broken wire. R is false."
+ },
+ {
+  "id": "phy11-08-q11",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Strain and length",
+  "stem": "**Assertion (A):** For the same load the strain of a wire is doubled when its length is doubled.<br>**Reason (R):** For the same load the stretch of a wire is proportional to its length.",
+  "hint": "Divide the stretch by the length.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** ΔL doubles and so does L. The strain F/AY stays the same. A is false, R is true."
+ },
+ {
+  "id": "phy11-08-q12",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hooke’s law",
+  "stem": "State Hooke’s law. Up to which point of the stress–strain curve of a metal does it hold?",
+  "hint": "Which part of the curve is straight?",
+  "scheme": [
+   {
+    "step": "Statement, with “small deformations”",
+    "marks": 1
+   },
+   {
+    "step": "Up to the proportional limit, the straight part",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nFor <u>small deformations</u> <mark>stress is directly proportional to strain</mark>: stress = k × strain, where k is the modulus of elasticity.\n\nIt holds only along the <u>straight part</u> of the curve, from O up to the proportional limit A.\n\n:::tip Your answer must contain\n- “small deformations”\n- proportional limit\n:::\n\n**Marks are lost for:** writing that it holds up to the breaking point."
+ },
+ {
+  "id": "phy11-08-q13",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ductile and brittle",
+  "stem": "How do you see from the stress–strain curve whether a material is ductile or brittle? Give one example of each.",
+  "hint": "Compare the point of the largest stress and the point of fracture.",
+  "scheme": [
+   {
+    "step": "D and E far apart: ductile; close: brittle",
+    "marks": 1
+   },
+   {
+    "step": "Two examples",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nCompare the point D of the <u>ultimate strength</u> with the <u>fracture point</u> E.\n\n- D and E <mark>far apart: ductile</mark>, e.g. copper.\n- D and E <mark>close together: brittle</mark>, e.g. glass.\n\n:::tip Your answer must contain\n- both points named\n- one example each\n:::\n\n**Marks are lost for:** saying that brittle means weak."
+ },
+ {
+  "id": "phy11-08-q14",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Energy in a wire",
+  "stem": "A load of 150 N stretches a wire by 1.2 mm within the elastic limit. How much energy is stored in the wire?",
+  "hint": "The force grew from zero.",
+  "scheme": [
+   {
+    "step": "U = ½FΔL",
+    "marks": 1
+   },
+   {
+    "step": "0.09 J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n$$U=\\tfrac12\\,F\\,\\Delta L$$\n\n$$U=\\tfrac12(150)(1.2\\times10^{-3})$$\n\n$$\\boxed{U=0.090\\ \\text{J}}$$\n\n:::tip Your answer must contain\n- the factor ½\n- millimetres changed into metres\n:::\n\n**Marks are lost for:** 0.18 J: the ½ is missing."
+ },
+ {
+  "id": "phy11-08-q15",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Bulk modulus",
+  "stem": "Find the fractional change in volume of a glass slab under a hydraulic pressure of 20 atm. (1 atm = 1.013 × 10⁵ Pa, B = 37 × 10⁹ Pa)",
+  "hint": "Volume strain = p/B.",
+  "scheme": [
+   {
+    "step": "p in Pa and formula",
+    "marks": 1
+   },
+   {
+    "step": "5.5 × 10⁻⁵",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n$$p=20\\times1.013\\times10^5=2.03\\times10^6\\ \\text{Pa}$$\n\n$$\\frac{\\Delta V}{V}=\\frac pB=\\frac{2.03\\times10^6}{37\\times10^9}$$\n\n$$\\boxed{5.5\\times10^{-5}}$$\n\nThe volume <u>decreases</u> by this fraction.\n\n:::tip Your answer must contain\n- atm changed into Pa\n- no unit in the answer\n:::\n\n**Marks are lost for:** leaving the pressure in atm."
+ },
+ {
+  "id": "phy11-08-q16",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "True or false",
+  "stem": "True or false? Give the reason. (a) Rubber has a larger Young’s modulus than steel. (b) The stretching of a coil spring is decided by its shear modulus.",
+  "hint": "(a) Same stress, which strain? (b) What happens to the wire of the coil?",
+  "scheme": [
+   {
+    "step": "(a) False with reason",
+    "marks": 1
+   },
+   {
+    "step": "(b) True with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a) False.** For the same stress rubber has a <u>much larger strain</u>, so stress ÷ strain is smaller.\n\n**(b) True.** When a coil is pulled, its wire is <mark>twisted, not stretched</mark>. A twist is a shear.\n\n:::tip Your answer must contain\n- a reason for each\n:::\n\n**Marks are lost for:** answers without a reason."
+ },
+ {
+  "id": "phy11-08-q17",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reading two curves",
+  "stem": "The curves of two materials P and Q are drawn to the same scale. Which has the larger Young’s modulus, and which is stronger?\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Two curves to the same scale: P is steeper but ends lower, Q is less steep and reaches higher\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M50,166L50,22\" stroke-width=\"1.4\"/><path d=\"M50,14L53.6,22L46.4,22Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,166L318,166\" stroke-width=\"1.4\"/><path d=\"M326,166L318,169.6L318,162.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"38\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">σ</text><text x=\"322\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ε</text><path d=\"M50,166L84,82Q88,72 104,72L150,76\" stroke-width=\"2.8\"/><text x=\"164\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M50,166L144,54Q160,38 196,34Q232,32 254,40\" stroke-width=\"2.8\"/><text x=\"268\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Q</text><path d=\"M50,34L210,34\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M50,71L100,71\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n</svg>\n<figcaption>Stress against strain.</figcaption>\n</figure>",
+  "hint": "Slope and height.",
+  "scheme": [
+   {
+    "step": "P: larger slope",
+    "marks": 1
+   },
+   {
+    "step": "Q: higher maximum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nYoung’s modulus is the <u>slope</u> of the straight part: <mark>P</mark> has the larger one.\n\nThe stronger material bears the <u>larger maximum stress</u>: <mark>Q</mark>.\n\n:::tip Your answer must contain\n- slope for Y\n- largest stress for strength\n:::\n\n**Marks are lost for:** mixing stiff and strong."
+ },
+ {
+  "id": "phy11-08-q18",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stress–strain curve",
+  "stem": "Draw the stress–strain curve of a metal wire under increasing load. Mark the proportional limit, the yield point, the point of ultimate strength and the fracture point. What is a permanent set?",
+  "hint": "Straight, bent, flowing, necking, broken.",
+  "scheme": [
+   {
+    "step": "Curve with labelled axes",
+    "marks": 1
+   },
+   {
+    "step": "Four points marked",
+    "marks": 1
+   },
+   {
+    "step": "Permanent set",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: a drawing and 3 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 224\" role=\"img\" aria-label=\"Stress against strain for a metal wire: straight from O to A, then B the yield point, C, the highest point D and the break at E\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M50,190L50,20\" stroke-width=\"1.4\"/><path d=\"M50,12L53.6,20L46.4,20Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,190L322,190\" stroke-width=\"1.4\"/><path d=\"M330,190L322,193.6L322,186.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"40\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">σ</text><text x=\"326\" y=\"208\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ε</text><path d=\"M50,190L78,72Q84,54 96,58Q104,62 116,58Q160,36 220,28Q262,24 296,48\" stroke-width=\"2.8\"/><path d=\"M110,60L79,190\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M50,190L79,190\" stroke-width=\"4.5\" stroke=\"#E0B400\"/><circle cx=\"50\" cy=\"190\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"204\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"78\" cy=\"72\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"90\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"87\" cy=\"57\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"77\" y=\"57\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"110\" cy=\"60\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"122\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"220\" cy=\"28\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"220\" y=\"48\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">D</text><circle cx=\"296\" cy=\"48\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"296\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"66\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">set</text>\n</svg>\n<figcaption>A proportional limit, B yield point, D ultimate strength, E fracture.</figcaption>\n</figure>\n\nIf the wire is unloaded from a point C <u>beyond the yield point</u>, it does not return to its old length. <mark>The strain that remains at zero stress is the permanent set.</mark>\n\n:::tip Your answer must contain\n- σ up, ε to the right\n- a straight part first\n- “beyond the elastic limit”\n:::\n\n**Marks are lost for:** axes without names, or a curve that ends at D."
+ },
+ {
+  "id": "phy11-08-q19",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Steel rod",
+  "stem": "A steel rod of radius 10 mm and length 1.5 m is pulled with 50 kN. Find the stress, the strain and the elongation. (Y = 2.0 × 10¹¹ Pa)",
+  "hint": "In this order; each answer feeds the next.",
+  "scheme": [
+   {
+    "step": "Stress 1.59 × 10⁸ Pa",
+    "marks": 1
+   },
+   {
+    "step": "Strain 7.96 × 10⁻⁴",
+    "marks": 1
+   },
+   {
+    "step": "Elongation 1.2 mm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** r = 0.010 m, L = 1.5 m, F = 5.0 × 10⁴ N<br>**To find:** σ, ε, ΔL\n\n$$\\sigma=\\frac{F}{\\pi r^2}=\\frac{5.0\\times10^4}{3.14\\times10^{-4}}$$\n\n$$\\boxed{\\sigma=1.59\\times10^8\\ \\text{Pa}}$$\n\n$$\\varepsilon=\\frac\\sigma Y=\\frac{1.59\\times10^8}{2.0\\times10^{11}}$$\n\n$$\\boxed{\\varepsilon=7.96\\times10^{-4}}$$\n\n$$\\Delta L=\\varepsilon L=7.96\\times10^{-4}\\times1.5$$\n\n$$\\boxed{\\Delta L=1.2\\ \\text{mm}}$$\n\n:::tip Your answer must contain\n- A = πr² with r in metres\n- strain without a unit\n:::\n\n**Marks are lost for:** using the diameter as radius."
+ },
+ {
+  "id": "phy11-08-q20",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two wires, two loads",
+  "stem": "A steel wire 2.0 m long hangs from a hook. A 5.0 kg body is fixed at its lower end, and from this body a copper wire 1.0 m long carries another 3.0 kg. Both wires have an area of 4.0 mm². Find the elongation of each. (Y: steel 2.0 × 10¹¹ Pa, copper 1.1 × 10¹¹ Pa; g = 9.8 m s⁻²)",
+  "hint": "What hangs below each wire?",
+  "scheme": [
+   {
+    "step": "Loads 78.4 N and 29.4 N",
+    "marks": 1
+   },
+   {
+    "step": "Steel 0.20 mm",
+    "marks": 1
+   },
+   {
+    "step": "Copper 0.067 mm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nThe steel wire carries <u>both bodies</u>, the copper wire only the lower one:\n\n$$F_s=8.0\\times9.8=78.4\\ \\text{N}$$\n\n$$F_c=3.0\\times9.8=29.4\\ \\text{N}$$\n\n$$\\Delta L_s=\\frac{78.4\\times2.0}{4.0\\times10^{-6}\\times2.0\\times10^{11}}$$\n\n$$\\boxed{\\Delta L_s=2.0\\times10^{-4}\\ \\text{m}}$$\n\n$$\\Delta L_c=\\frac{29.4\\times1.0}{4.0\\times10^{-6}\\times1.1\\times10^{11}}$$\n\n$$\\boxed{\\Delta L_c=6.7\\times10^{-5}\\ \\text{m}}$$\n\n:::tip Your answer must contain\n- the load on each wire, said in words\n- mm² changed into m²\n:::\n\n**Marks are lost for:** giving the steel wire only 5.0 kg."
+ },
+ {
+  "id": "phy11-08-q21",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Density in the deep sea",
+  "stem": "The density of sea water at the surface is 1.03 × 10³ kg m⁻³. What is it where the pressure is 100 atm? (B = 2.2 × 10⁹ Pa, 1 atm = 1.013 × 10⁵ Pa)",
+  "hint": "The mass stays, the volume shrinks.",
+  "scheme": [
+   {
+    "step": "Volume strain 4.6 × 10⁻³",
+    "marks": 1
+   },
+   {
+    "step": "Mass constant, ρ = ρ₀/(1 − ΔV/V)",
+    "marks": 1
+   },
+   {
+    "step": "1.035 × 10³ kg m⁻³",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n$$\\frac{\\Delta V}{V}=\\frac pB=\\frac{1.013\\times10^7}{2.2\\times10^9}$$\n\n$$\\frac{\\Delta V}{V}=4.6\\times10^{-3}$$\n\nThe <u>mass does not change</u>, so\n\n$$\\rho=\\frac{\\rho_0}{1-\\Delta V/V}=\\frac{1.03\\times10^3}{0.9954}$$\n\n$$\\boxed{\\rho=1.035\\times10^3\\ \\text{kg m}^{-3}}$$\n\n:::tip Your answer must contain\n- constant mass\n- a density that is larger, not smaller\n:::\n\n**Marks are lost for:** multiplying by 0.9954 and getting less than at the surface."
+ },
+ {
+  "id": "phy11-08-q22",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Energy density",
+  "stem": "Derive the expression for the elastic potential energy per unit volume of a stretched wire.",
+  "hint": "The force at stretch x is YAx/L.",
+  "scheme": [
+   {
+    "step": "F = YAx/L",
+    "marks": 1
+   },
+   {
+    "step": "Integral YAl²/2L",
+    "marks": 1
+   },
+   {
+    "step": "½ × stress × strain",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nAt a stretch x the force is\n\n$$F=\\frac{YA}{L}\\,x$$\n\nWork for a further small stretch: dW = F dx. From 0 to l:\n\n$$W=\\int_0^l\\frac{YA}{L}x\\,dx=\\frac{YA\\,l^2}{2L}$$\n\n$$W=\\tfrac12\\,Y\\left(\\frac lL\\right)^2AL$$\n\nThis work is stored. AL is the <u>volume</u>, and Y × strain is the stress:\n\n$$\\boxed{u=\\tfrac12\\times\\text{stress}\\times\\text{strain}}$$\n\n:::tip Your answer must contain\n- a force that grows with x\n- AL recognised as the volume\n:::\n\n**Marks are lost for:** W = F × l with a constant force."
+ },
+ {
+  "id": "phy11-08-q23",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "I-shaped girders",
+  "stem": "A beam of length l, breadth b and depth d is loaded with W in the middle and sags by δ = Wl³/4bd³Y. Explain why girders are made with an I-shaped section.",
+  "hint": "Depth helps most. What goes wrong with a thin deep beam?",
+  "scheme": [
+   {
+    "step": "Large d is most effective",
+    "marks": 1
+   },
+   {
+    "step": "A thin deep bar buckles",
+    "marks": 1
+   },
+   {
+    "step": "Broad top and foot, thin middle: strong and light",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines and a sketch · 5 minutes*\n\nδ goes as 1/b but as <u>1/d³</u>: a larger <u>depth</u> reduces the sag most.\n\nBut a thin, deep bar bends sideways when the load is not exactly in the middle: it <u>buckles</u>.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 178\" role=\"img\" aria-label=\"Four cross-sections: a flat plank, a plank on edge, a thin blade that buckles, and the I shape\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"16\" y=\"84\" width=\"62\" height=\"20\" rx=\"0\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"116\" y=\"54\" width=\"20\" height=\"62\" rx=\"0\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M196,24Q214,64 196,124L202,124Q220,64 202,24Z\" stroke-width=\"1.4\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M262,40H322V54H299V110H322V124H262V110H285V54H262Z\" stroke-width=\"1.4\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\"/><path d=\"M126,24L126,42\" stroke-width=\"2.4\"/><path d=\"M126,50L122.4,42L129.6,42Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M47,54L47,72\" stroke-width=\"2.4\"/><path d=\"M47,80L43.4,72L50.6,72Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M199,2L199,12\" stroke-width=\"2.4\"/><path d=\"M199,20L195.4,12L202.6,12Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M292,12L292,28\" stroke-width=\"2.4\"/><path d=\"M292,36L288.4,28L295.6,28Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"47\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">flat</text><text x=\"47\" y=\"168\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">sags much</text><text x=\"126\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">on edge</text><text x=\"126\" y=\"168\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">sags little</text><text x=\"204\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">thin blade</text><text x=\"204\" y=\"168\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">buckles</text><text x=\"292\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">I shape</text><text x=\"292\" y=\"168\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">strong, light</text>\n</svg>\n<figcaption>From flat to I.</figcaption>\n</figure>\n\nThe I-shape has a <mark>broad top and foot against buckling and great depth against sagging</mark>. The middle carries little stress, so material is saved there: less weight, less cost.\n\n:::tip Your answer must contain\n- 1/d³ against 1/b\n- the word buckling\n- less weight without loss of strength\n:::\n\n**Marks are lost for:** “because it looks stable” or no use of the formula."
+ },
+ {
+  "id": "phy11-08-q24",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Same tension, different wires",
+  "stem": "A rigid bar of mass 20 kg hangs level on three wires of equal length: steel at both ends and aluminium in the middle. All three have the same tension. Find the ratio of the diameters of the aluminium and the steel wire. (Y: aluminium 70 GPa, steel 200 GPa)",
+  "hint": "The bar stays level, so the stretch is the same too.",
+  "scheme": [
+   {
+    "step": "Same ΔL and same F",
+    "marks": 1
+   },
+   {
+    "step": "A ∝ 1/Y",
+    "marks": 1
+   },
+   {
+    "step": "Ratio 1.7",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\nThe bar stays level: all wires have the <u>same stretch</u>. Length and tension are equal too. From\n\n$$\\Delta L=\\frac{FL}{AY}$$\n\n<u>A·Y must be the same</u>, and A ∝ d²:\n\n$$d_a^2\\,Y_a=d_s^2\\,Y_s$$\n\n$$\\frac{d_a}{d_s}=\\sqrt{\\frac{200}{70}}$$\n\n$$\\boxed{\\frac{d_a}{d_s}=1.7}$$\n\nThe mass of the bar is not needed.\n\n:::tip Your answer must contain\n- same strain, with the reason\n- the square root\n:::\n\n**Marks are lost for:** 2.9, the ratio of the areas."
+ },
+ {
+  "id": "phy11-08-q25",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Whirled in a vertical circle",
+  "stem": "A 5.0 kg body at the end of a steel wire of natural length 1.0 m is whirled in a vertical circle, 2.0 turns per second at the lowest point. The area is 0.050 cm². Find the elongation there. (Y = 2.0 × 10¹¹ Pa, g = 9.8 m s⁻²)",
+  "hint": "At the bottom the tension must lift the weight and turn the body.",
+  "scheme": [
+   {
+    "step": "ω = 12.6 rad/s and T = mg + mω²L",
+    "marks": 1
+   },
+   {
+    "step": "T = 839 N",
+    "marks": 1
+   },
+   {
+    "step": "0.84 mm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n$$\\omega=2\\pi\\times2.0=12.6\\ \\text{rad s}^{-1}$$\n\nAt the lowest point the centre is <u>above</u>, so\n\n$$T-mg=m\\omega^2L$$\n\n$$T=5.0\\,(9.8+157.9)=839\\ \\text{N}$$\n\n$$\\Delta L=\\frac{TL}{AY}=\\frac{839\\times1.0}{5.0\\times10^{-6}\\times2.0\\times10^{11}}$$\n\n$$\\boxed{\\Delta L=8.4\\times10^{-4}\\ \\text{m}}$$\n\nThis is small against 1.0 m, so using r = L was allowed.\n\n:::tip Your answer must contain\n- mg and mω²L added at the bottom\n- 0.050 cm² = 5.0 × 10⁻⁶ m²\n:::\n\n**Marks are lost for:** forgetting the weight, or subtracting it."
+ },
+ {
+  "id": "phy11-08-q26",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A wire under test",
+  "stem": "A student loads a steel wire (length 2.0 m, area 1.0 mm²) step by step and notes the stretch: 50 N: 0.5 mm; 100 N: 1.0 mm; 150 N: 1.5 mm; 200 N: 2.0 mm; 300 N: 5.4 mm. When all loads are taken off, the wire is still 2.4 mm longer than at the beginning.",
+  "hint": "Which readings lie on a straight line through zero?",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 2,
+    "stem": "Find Young’s modulus of the wire from the readings.",
+    "model_answer": "From 100 N and 1.0 mm (any of the first four pairs will do):\n\n$$Y=\\frac{FL}{A\\,\\Delta L}=\\frac{100\\times2.0}{10^{-6}\\times10^{-3}}$$\n\n<mark>Y = 2.0 × 10¹¹ Pa</mark>",
+    "scheme": [
+     {
+      "step": "Formula with units changed",
+      "marks": 1
+     },
+     {
+      "step": "2.0 × 10¹¹ Pa",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How do the readings show that 300 N is beyond the elastic limit?",
+    "model_answer": "By proportion 300 N should give 3.0 mm, but it gives 5.4 mm, and <mark>the wire does not return to its old length</mark>.",
+    "scheme": [
+     {
+      "step": "No return, or not in proportion",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "How large is the permanent set as a strain?",
+    "model_answer": "$$\\frac{2.4\\times10^{-3}}{2.0}$$\n\n<mark>1.2 × 10⁻³</mark>",
+    "scheme": [
+     {
+      "step": "1.2 × 10⁻³",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines for (A), 2 for (B), 1 for (C) · 7 minutes*\n\n**(A)** From 100 N and 1.0 mm (any of the first four pairs will do):\n\n$$Y=\\frac{FL}{A\\,\\Delta L}=\\frac{100\\times2.0}{10^{-6}\\times10^{-3}}$$\n\n<mark>Y = 2.0 × 10¹¹ Pa</mark>\n\n**(B)** By proportion 300 N should give 3.0 mm, but it gives 5.4 mm, and <mark>the wire does not return to its old length</mark>.\n\n**(C)** $$\\frac{2.4\\times10^{-3}}{2.0}$$\n\n<mark>1.2 × 10⁻³</mark>\n\n:::tip Your answer must contain\n- a reading from the straight part in (A)\n- “does not come back” in (B)\n:::\n\n**Marks are lost for:** using the 300 N reading for Y."
+ },
+ {
+  "id": "phy11-08-q27",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A thighbone",
+  "stem": "A person lands from a jump and each thighbone is pressed with 2400 N. The bone is 0.45 m long, its cross-section measures 6.0 cm². For bone under compression Y = 9.4 × 10⁹ Pa and the compressive strength is 1.7 × 10⁸ Pa.",
+  "hint": "6.0 cm² = 6.0 × 10⁻⁴ m².",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the stress in the bone.",
+    "model_answer": "$$\\sigma=\\frac{2400}{6.0\\times10^{-4}}$$\n\n<mark>4.0 × 10⁶ Pa</mark>",
+    "scheme": [
+     {
+      "step": "4.0 × 10⁶ Pa",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "By how much is the bone shortened?",
+    "model_answer": "$$\\Delta L=\\frac{\\sigma}{Y}\\,L=\\frac{4.0\\times10^6}{9.4\\times10^9}\\times0.45$$\n\n<mark>1.9 × 10⁻⁴ m, about 0.2 mm</mark>",
+    "scheme": [
+     {
+      "step": "Strain σ/Y",
+      "marks": 1
+     },
+     {
+      "step": "0.19 mm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Which force would crush it? Why do thighbones break at much smaller forces?",
+    "model_answer": "F = 1.7 × 10⁸ × 6.0 × 10⁻⁴ ≈ <mark>1.0 × 10⁵ N</mark>. Real breaks come from <u>bending or twisting</u>, when one side of the bone is pulled.",
+    "scheme": [
+     {
+      "step": "10⁵ N and bending",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 4 for (B), 3 for (C) · 7 minutes*\n\n**(A)** $$\\sigma=\\frac{2400}{6.0\\times10^{-4}}$$\n\n<mark>4.0 × 10⁶ Pa</mark>\n\n**(B)** $$\\Delta L=\\frac{\\sigma}{Y}\\,L=\\frac{4.0\\times10^6}{9.4\\times10^9}\\times0.45$$\n\n<mark>1.9 × 10⁻⁴ m, about 0.2 mm</mark>\n\n**(C)** F = 1.7 × 10⁸ × 6.0 × 10⁻⁴ ≈ <mark>1.0 × 10⁵ N</mark>. Real breaks come from <u>bending or twisting</u>, when one side of the bone is pulled.\n\n:::tip Your answer must contain\n- cm² changed into m²\n- bending named in (C)\n:::\n\n**Marks are lost for:** taking 1 cm² = 10⁻² m²."
+ },
+ {
+  "id": "phy11-08-q28",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Behaviour under load",
+  "stem": "(a) Draw the stress–strain curve of a ductile metal and describe what happens to the wire from O to the fracture. (b) How does the curve of the tissue of the aorta differ from it? Why is that useful in the body?",
+  "hint": "(a) Go from letter to letter. (b) No straight part, no plastic part.",
+  "scheme": [
+   {
+    "step": "Curve with labelled axes and points",
+    "marks": 1
+   },
+   {
+    "step": "Straight and elastic part, O–A–B",
+    "marks": 1
+   },
+   {
+    "step": "Plastic part, permanent set, neck and fracture",
+    "marks": 1
+   },
+   {
+    "step": "Aorta: no Hooke’s law, very large elastic strain, no clear plastic part",
+    "marks": 1
+   },
+   {
+    "step": "Use: widens and narrows at every beat",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 224\" role=\"img\" aria-label=\"Stress against strain for a metal wire: straight from O to A, then B the yield point, C, the highest point D and the break at E\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M50,190L50,20\" stroke-width=\"1.4\"/><path d=\"M50,12L53.6,20L46.4,20Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,190L322,190\" stroke-width=\"1.4\"/><path d=\"M330,190L322,193.6L322,186.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"40\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">σ</text><text x=\"326\" y=\"208\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ε</text><path d=\"M50,190L78,72Q84,54 96,58Q104,62 116,58Q160,36 220,28Q262,24 296,48\" stroke-width=\"2.8\"/><path d=\"M110,60L79,190\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M50,190L79,190\" stroke-width=\"4.5\" stroke=\"#E0B400\"/><circle cx=\"50\" cy=\"190\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"204\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text><circle cx=\"78\" cy=\"72\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"90\" y=\"80\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><circle cx=\"87\" cy=\"57\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"77\" y=\"57\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B</text><circle cx=\"110\" cy=\"60\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"122\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C</text><circle cx=\"220\" cy=\"28\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"220\" y=\"48\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">D</text><circle cx=\"296\" cy=\"48\" r=\"3.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"296\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">E</text><text x=\"66\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">set</text>\n</svg>\n<figcaption>Stress against strain for a ductile metal.</figcaption>\n</figure>\n\n- **O–A:** a straight line, <u>stress ∝ strain</u> (Hooke’s law).\n- **A–B:** no longer in proportion, but still elastic. B is the <u>yield point</u>.\n- **B–D:** small extra stress, large strain. The deformation is <u>plastic</u>; after unloading a <u>permanent set</u> remains.\n- **D–E:** beyond the <u>ultimate strength</u> D a neck forms, and at E the wire breaks. D and E are far apart: ductile.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 206\" role=\"img\" aria-label=\"Stress against strain for the tissue of the aorta: flat first, then steeper and steeper, up to a strain of one\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,170L60,22\" stroke-width=\"1.4\"/><path d=\"M60,14L63.6,22L56.4,22Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M60,170L318,170\" stroke-width=\"1.4\"/><path d=\"M326,170L318,173.6L318,166.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M60,170Q180,164 214,120Q240,86 258,26\" stroke-width=\"2.8\"/><text x=\"66\" y=\"20\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">stress (MPa)</text><text x=\"326\" y=\"196\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">strain</text><path d=\"M159,167L159,173\" stroke-width=\"1.6\"/><text x=\"159\" y=\"186\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0.5</text><path d=\"M258,167L258,173\" stroke-width=\"1.6\"/><text x=\"258\" y=\"186\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1.0</text><path d=\"M57,98L63,98\" stroke-width=\"1.6\"/><text x=\"50\" y=\"102\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0.5</text><path d=\"M57,32L63,32\" stroke-width=\"1.6\"/><text x=\"50\" y=\"36\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1.0</text><text x=\"138\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">soft</text><text x=\"290\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">stiff</text>\n</svg>\n<figcaption>Elastic tissue of the aorta.</figcaption>\n</figure>\n\nThe tissue is an <u>elastomer</u>. Its curve has <mark>no straight part (no Hooke’s law), a very large elastic region and no clear plastic region</mark>.\n\nSo the aorta can widen at each heartbeat and return, pushing the blood on between two beats.\n\n:::tip Your answer must contain\n- four stretches of the curve\n- permanent set\n- elastomer: elastic but not Hooke\n:::\n\n**Marks are lost for:** calling the aorta “not elastic” because the curve is not straight."
+ },
+ {
+  "id": "phy11-08-q29",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Three moduli",
+  "stem": "(a) Define Young’s modulus, shear modulus and bulk modulus with their formulas. (b) Why can only solids have all three? (c) A copper cube with 10 cm edges is under a hydraulic pressure of 5.6 × 10⁶ Pa. Find its loss of volume. (B = 140 × 10⁹ Pa)",
+  "hint": "(c) Volume strain first, then × 1000 cm³.",
+  "scheme": [
+   {
+    "step": "Y with formula",
+    "marks": 1
+   },
+   {
+    "step": "G with formula",
+    "marks": 1
+   },
+   {
+    "step": "B with formula and sign",
+    "marks": 1
+   },
+   {
+    "step": "Length and shape only in solids",
+    "marks": 1
+   },
+   {
+    "step": "0.040 cm³",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** Within the limit of Hooke’s law:\n\n<u>Young’s modulus</u> = longitudinal stress ÷ longitudinal strain\n\n$$Y=\\frac{F\\,L}{A\\,\\Delta L}$$\n\n<u>Shear modulus</u> = shearing stress ÷ shearing strain\n\n$$G=\\frac{F}{A\\,\\theta}$$\n\n<u>Bulk modulus</u> = hydraulic pressure ÷ volume strain\n\n$$B=-\\frac{p}{\\Delta V/V}$$\n\nThe minus sign: the volume falls when the pressure rises. The unit of all three is Pa.\n\n**(b)** <mark>Only solids have a length and a shape of their own.</mark> Liquids and gases have just a volume, so only B.\n\n**(c)**\n\n$$\\frac{\\Delta V}{V}=\\frac{5.6\\times10^6}{140\\times10^9}=4.0\\times10^{-5}$$\n\n$$\\Delta V=4.0\\times10^{-5}\\times1000\\ \\text{cm}^3$$\n\n$$\\boxed{\\Delta V=0.040\\ \\text{cm}^3}$$\n\n:::tip Your answer must contain\n- stress and strain named for each modulus\n- the reason for the minus sign\n- V = 1000 cm³\n:::\n\n**Marks are lost for:** formulas without words, or 10 cm³ for the volume."
+ },
+ {
+  "id": "phy11-08-q30",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Rope of a crane",
+  "stem": "(a) A crane lifts 5.0 tonnes. The steel of the rope has a yield strength of 3.0 × 10⁸ Pa. Find the least area of the rope, and the radius with a safety factor of 10. (g = 9.8 m s⁻²) (b) Why is a safety factor used, and why is the rope braided from thin wires?",
+  "hint": "Stress must stay below the yield strength.",
+  "scheme": [
+   {
+    "step": "A = Mg/σy",
+    "marks": 1
+   },
+   {
+    "step": "1.6 × 10⁻⁴ m²",
+    "marks": 1
+   },
+   {
+    "step": "Radius 2.3 cm",
+    "marks": 1
+   },
+   {
+    "step": "Reason for the safety factor",
+    "marks": 1
+   },
+   {
+    "step": "Two reasons for thin wires",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes*\n\n**(a)** <u>The stress must not exceed the yield strength</u>, or the rope stays longer:\n\n$$A\\ge\\frac{Mg}{\\sigma_y}=\\frac{5000\\times9.8}{3.0\\times10^8}$$\n\n$$\\boxed{A=1.6\\times10^{-4}\\ \\text{m}^2}$$\n\nWith ten times the load, ten times the area:\n\n$$r=\\sqrt{\\frac{1.63\\times10^{-3}}{\\pi}}$$\n\n$$\\boxed{r=2.3\\times10^{-2}\\ \\text{m}}$$\n\n**(b)** Loads <u>jerk and swing</u>, ropes wear and rust. The true stress can be far above Mg/A.\n\nA rod 2.3 cm in radius would be <mark>rigid and could not run over a pulley</mark>. Thin wires braided together are flexible, easy to make, and the rope still holds when one wire breaks.\n\n:::tip Your answer must contain\n- yield strength, not breaking strength\n- area × 10, so radius × √10\n- flexibility\n:::\n\n**Marks are lost for:** ten times the radius instead of ten times the area."
+ },
+ {
+  "id": "phy11-08-q31",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Work in a stretched wire",
+  "stem": "(a) Show that the work done in stretching a wire is ½ × stress × strain × volume. (b) A steel wire of 2.5 m and 2.0 mm² carries 200 N. Find the stress, the elongation and the stored energy. (Y = 2.0 × 10¹¹ Pa)",
+  "hint": "(b) Check the energy with ½FΔL.",
+  "scheme": [
+   {
+    "step": "F = YAx/L and integral",
+    "marks": 1
+   },
+   {
+    "step": "YAl²/2L",
+    "marks": 1
+   },
+   {
+    "step": "½ × stress × strain × volume",
+    "marks": 1
+   },
+   {
+    "step": "1.0 × 10⁸ Pa and 1.25 mm",
+    "marks": 1
+   },
+   {
+    "step": "0.125 J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** At a stretch x: F = YAx/L.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Force against stretch is a straight line; the triangle under it is the work stored\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M60,160L260,160L260,40Z\" stroke-width=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\"/><path d=\"M60,160L60,22\" stroke-width=\"1.4\"/><path d=\"M60,14L63.6,22L56.4,22Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M60,160L318,160\" stroke-width=\"1.4\"/><path d=\"M326,160L318,163.6L318,156.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M60,160L260,40\" stroke-width=\"2.8\"/><path d=\"M260,40L260,160\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><path d=\"M60,40L260,40\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><text x=\"260\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">l</text><path d=\"M60,160L260,160\" stroke-width=\"4\" stroke=\"#E0B400\"/><text x=\"318\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">stretch</text><text x=\"66\" y=\"20\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">force</text><text x=\"198\" y=\"132\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">½ F l</text>\n</svg>\n<figcaption>Work = area under the line.</figcaption>\n</figure>\n\n$$W=\\int_0^l\\frac{YA}{L}\\,x\\,dx=\\frac{YA\\,l^2}{2L}$$\n\n$$W=\\tfrac12\\cdot Y\\frac lL\\cdot\\frac lL\\cdot AL$$\n\n<mark>W = ½ × stress × strain × volume</mark>\n\n**(b)**\n\n$$\\sigma=\\frac{200}{2.0\\times10^{-6}}=1.0\\times10^8\\ \\text{Pa}$$\n\n$$\\Delta L=\\frac{\\sigma L}{Y}=\\frac{1.0\\times10^8\\times2.5}{2.0\\times10^{11}}$$\n\n$$\\boxed{\\Delta L=1.25\\ \\text{mm}}$$\n\n$$U=\\tfrac12F\\,\\Delta L=\\tfrac12(200)(1.25\\times10^{-3})$$\n\n$$\\boxed{U=0.125\\ \\text{J}}$$\n\nCheck: ½ × 10⁸ × 5 × 10⁻⁴ × 5 × 10⁻⁶ m³ = 0.125 J.\n\n:::tip Your answer must contain\n- a growing force\n- AL = volume\n- the ½ in (b)\n:::\n\n**Marks are lost for:** a constant force in the integral."
+ }
+]

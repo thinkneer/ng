@@ -1,0 +1,171 @@
+[
+ {
+  "id": "curve",
+  "kind": "figure",
+  "title": "Which letter is which?",
+  "svg": "ref: notes#curve",
+  "back": "A straight ends · B yield point · C flows · D ultimate strength · E breaks.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "kinds",
+  "kind": "compare",
+  "title": "Three loadings",
+  "svg": "ref: notes#kinds",
+  "back": "Pull: ΔL/L. Slide: Δx/L. All round: ΔV/V.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "stress",
+  "kind": "figure",
+  "title": "Which wire is in danger?",
+  "svg": "ref: notes#stress",
+  "back": "The thin one: 100 N on each mm² against 25.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "strain",
+  "kind": "figure",
+  "title": "Same strain?",
+  "svg": "ref: notes#strain",
+  "back": "Yes: 0.5 mm for each metre. ΔL/L is the same.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cut",
+  "kind": "figure",
+  "title": "Tension: F or 2F?",
+  "svg": "ref: notes#cut",
+  "back": "F. Two pulls, one at each end, stretch every wire.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "young-formula",
+  "kind": "formula",
+  "title": "Young’s modulus",
+  "tex": "Y=\\dfrac{F\\,L}{A\\,\\Delta L}",
+  "legend": [
+   "F/A = stress",
+   "ΔL/L = strain"
+  ],
+  "back": "Slope of the straight line. Steel: 200 GPa.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "levers",
+  "kind": "figure",
+  "title": "What stretches more?",
+  "svg": "ref: notes#levers",
+  "back": "Load × 2 and length × 2: double. Diameter × 2: a quarter.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "set",
+  "kind": "figure",
+  "title": "What stays?",
+  "svg": "ref: notes#set",
+  "back": "Past the yield point it unloads along a parallel line. Gold is the permanent set.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "ductile",
+  "kind": "compare",
+  "title": "Ductile or brittle?",
+  "svg": "ref: notes#ductile",
+  "back": "Long way to the break: ductile. Hardly any: brittle.",
+  "stars": 3,
+  "tags": [
+   "compare"
+  ]
+ },
+ {
+  "id": "steep",
+  "kind": "figure",
+  "title": "Stiffer? Stronger?",
+  "svg": "ref: notes#steep",
+  "back": "P is stiffer (slope), Q is stronger (height).",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "bulk",
+  "kind": "figure",
+  "title": "Which modulus is this?",
+  "svg": "ref: notes#bulk",
+  "back": "Bulk modulus B = −p ÷ (ΔV/V). Shape stays.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "poisson",
+  "kind": "figure",
+  "title": "Longer, and what else?",
+  "svg": "ref: notes#poisson",
+  "back": "Thinner. Lateral ÷ longitudinal strain = Poisson’s ratio, steel 0.3.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "energy",
+  "kind": "figure",
+  "title": "Work in the wire?",
+  "svg": "ref: notes#energy",
+  "back": "The area: ½ F ΔL. Per volume ½ stress × strain.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "sections",
+  "kind": "figure",
+  "title": "Why an I?",
+  "svg": "ref: notes#sections",
+  "back": "Depth stops the sag (1/d³), broad top and foot stop the buckling.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "mountain",
+  "kind": "figure",
+  "title": "Why not 30 km?",
+  "svg": "ref: notes#mountain",
+  "back": "hρg reaches the limit of rock at about 10 km. The foot would flow.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ }
+]

@@ -2286,6 +2286,50 @@
    "full_line": true
   },
   {
+   "id": "shear-modulus",
+   "word": "shear modulus",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHEER MOD-yoo-lus",
+   "short": "shearing stress divided by the angle of lean",
+   "senses": [
+    {
+     "meaning": "The ratio of shearing stress to shearing strain, also called modulus of rigidity. For most solids about a third of Young’s modulus.",
+     "example": "The shear modulus of its wire decides how far a coil spring stretches.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "shearing-stress",
+    "modulus-of-elasticity"
+   ]
+  },
+  {
+   "id": "shearing-stress",
+   "word": "shearing stress",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SHEER-ing stress",
+   "short": "force along a face, divided by the area of that face",
+   "senses": [
+    {
+     "meaning": "The stress made by a force that acts along a surface and makes the body lean. Also called tangential stress.",
+     "example": "Scissors cut paper by a large shearing stress.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "shear-modulus",
+    "stress"
+   ]
+  },
+  {
    "id": "shielding-effect",
    "word": "shielding effect",
    "kind": "term",
@@ -5855,6 +5899,28 @@
    ]
   },
   {
+   "id": "strain",
+   "word": "strain",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STRAYN",
+   "short": "change in size divided by the original size",
+   "senses": [
+    {
+     "meaning": "The change in a dimension divided by the original dimension. It has no unit.",
+     "example": "A 2 m wire that gets 1 mm longer has a strain of 0.0005.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin stringere, to draw tight.",
+   "related": [
+    "stress"
+   ]
+  },
+  {
    "id": "stratagem",
    "word": "stratagem",
    "kind": "word",
@@ -5984,6 +6050,29 @@
    ],
    "related": [
     "enzyme"
+   ]
+  },
+  {
+   "id": "stress",
+   "word": "stress",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STRESS",
+   "short": "force on each unit of area inside a body",
+   "senses": [
+    {
+     "meaning": "The restoring force per unit area inside a loaded body, measured in pascal.",
+     "example": "A load of 100 N on a wire of 1 mm² makes a stress of 100 MPa.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin strictus, drawn tight.",
+   "related": [
+    "strain",
+    "youngs-modulus"
    ]
   },
   {
