@@ -364,6 +364,29 @@
    ]
   },
   {
+   "id": "temperature",
+   "word": "temperature",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TEM-pruh-cher",
+   "short": "how hot or cold a body is",
+   "senses": [
+    {
+     "meaning": "The quantity that decides which way heat flows: from the higher to the lower. Bodies in thermal equilibrium have the same temperature.",
+     "example": "Both spoons in the drawer have the same temperature.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin temperare, to mix in the right measure.",
+   "related": [
+    "heat",
+    "kelvin"
+   ]
+  },
+  {
    "id": "temperature-coefficient-of-resistivity",
    "word": "temperature coefficient of resistivity",
    "kind": "term",
@@ -978,6 +1001,73 @@
    "from": "The Human Abstract · Kaleidoscope, Poem 3 (Songs of Experience, 1794)",
    "use": "End an answer on how virtues get distorted, or an article on prejudice, hatred or lies as things people learn and can unlearn.",
    "full_line": true
+  },
+  {
+   "id": "thermal-conductivity",
+   "word": "thermal conductivity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul kon-duk-TIV-ih-tee",
+   "short": "how well a material lets heat through",
+   "senses": [
+    {
+     "meaning": "The heat current through unit area of a material when the temperature falls by one kelvin per metre.",
+     "example": "Copper has a high thermal conductivity, still air a very low one.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "heat-current",
+    "conductor"
+   ]
+  },
+  {
+   "id": "thermal-expansion",
+   "word": "thermal expansion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul ik-SPAN-shun",
+   "short": "the growth of a body when it is heated",
+   "senses": [
+    {
+     "meaning": "The increase in length, area or volume of a body when its temperature rises.",
+     "example": "Gaps in a bridge leave room for thermal expansion.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek therme, heat, and Latin expandere, to spread out.",
+   "related": [
+    "thermal-stress",
+    "bimetallic-strip"
+   ]
+  },
+  {
+   "id": "thermal-stress",
+   "word": "thermal stress",
+   "kind": "term",
+   "pos": "noun",
+   "say": "THUR-mul STRESS",
+   "short": "stress in a body that may not expand",
+   "senses": [
+    {
+     "meaning": "The stress set up in a body when its expansion or contraction is prevented. It equals Young’s modulus × αΔT.",
+     "example": "Thermal stress cracked the thick glass.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "thermal-expansion",
+    "stress"
+   ]
   },
   {
    "id": "thermionic-emission",
@@ -2716,6 +2806,28 @@
    "related": [
     "tetrameter",
     "metre"
+   ]
+  },
+  {
+   "id": "triple-point",
+   "word": "triple point",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TRIP-ul POYNT",
+   "short": "where solid, liquid and vapour exist together",
+   "senses": [
+    {
+     "meaning": "The one temperature and pressure at which the solid, liquid and vapour of a substance are in equilibrium.",
+     "example": "The triple point of water is 273.16 K.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "phase-diagram",
+    "sublimation"
    ]
   },
   {

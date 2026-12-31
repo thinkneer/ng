@@ -607,6 +607,28 @@
    ]
   },
   {
+   "id": "heat",
+   "word": "heat",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET",
+   "short": "energy on its way from hot to cold",
+   "senses": [
+    {
+     "meaning": "Energy that passes from one body to another because of a difference in temperature. Measured in joule.",
+     "example": "Heat flows from the tea into the cooler room.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "temperature",
+    "latent-heat"
+   ]
+  },
+  {
    "id": "heat-capacity",
    "word": "heat capacity",
    "kind": "term",
@@ -621,10 +643,39 @@
      "classes": [
       "11"
      ]
+    },
+    {
+     "meaning": "The heat needed to raise the temperature of a whole body by one kelvin: mass × specific heat capacity.",
+     "example": "The full pot has a greater heat capacity than the cup.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "related": [
     "calorimeter"
+   ]
+  },
+  {
+   "id": "heat-current",
+   "word": "heat current",
+   "kind": "term",
+   "pos": "noun",
+   "say": "HEET KUR-ent",
+   "short": "heat that passes in each second",
+   "senses": [
+    {
+     "meaning": "The heat that passes through a body per second, measured in watt.",
+     "example": "In the steady state the heat current is the same in both bars.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "thermal-conductivity"
    ]
   },
   {

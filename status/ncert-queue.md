@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 physics ch-10 · 2026-12-31 12:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -302,7 +301,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics ch-07 Gravitation (keph107) · 31 Dec 2026
 - [x] physics ch-08 Mechanical Properties of Solids (keph201) · 31 Dec 2026
 - [x] physics ch-09 Mechanical Properties of Fluids (keph202)
-- [ ] physics ch-10 Thermal Properties of Matter (keph203)
+- [x] physics ch-10 Thermal Properties of Matter (keph203) · 31 Dec 2026
 - [ ] physics ch-11 to ch-14, one per run in book order (keph204 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
@@ -650,3 +649,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 09:34 UTC · Class 11 · physics ch-07 Gravitation · new chapter: 34 sections on one question (towards which centre, and how far from it?), six puzzles, 26 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 8 new dictionary terms (+13 senses), 3 timeline events; no recipe (columns interleave, some pages in a scrambled font); X: not searched · next: Class 11 physics ch-08 Mechanical Properties of Solids (keph201)
 - 2026-12-31 11:05 UTC · Class 11 · physics ch-08 Mechanical Properties of Solids · new chapter: 33 sections on one question (how hard on each square metre, how much for each metre?), six puzzles, 31 own drawings, 3 living graphs, 31 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 18 new dictionary terms (+3 senses), 3 timeline events; no recipe (tested: columns interleave line by line); X: not searched · next: Class 11 physics ch-09 Mechanical Properties of Fluids (keph202)
 - 2026-12-31 11:40 UTC · Class 11 · physics ch-09 Mechanical Properties of Fluids · new chapter: 42 sections on one question (what is the pressure here, and why is it different there?), six puzzles, 36 own drawings, 4 living graphs, 31 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 18 new dictionary terms (+6 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-10 Thermal Properties of Matter (keph203)
+- 2026-12-31 12:38 UTC · Class 11 · physics ch-10 Thermal Properties of Matter · new chapter: 41 sections on one question in three parts (how hot, how much heat, how fast?), six puzzles, 38 own drawings, 5 living graphs, 31 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 16 new dictionary terms (+12 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-11 Thermodynamics (keph204)

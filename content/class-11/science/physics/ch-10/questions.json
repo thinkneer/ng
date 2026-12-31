@@ -1,0 +1,795 @@
+[
+ {
+  "id": "phy11-10-q01",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Temperature scales",
+  "stem": "On which temperature do the Celsius and the Fahrenheit scale show the same number?",
+  "hint": "Put t for both in the conversion.",
+  "options": [
+   "0",
+   "−32",
+   "−40",
+   "−273"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) −40.** (t − 32)/180 = t/100 gives 80t = −3200, so t = −40."
+ },
+ {
+  "id": "phy11-10-q02",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hole in a plate",
+  "stem": "A copper sheet with a round hole is heated evenly. The diameter of the hole",
+  "hint": "Think of a photograph that is enlarged.",
+  "options": [
+   "decreases",
+   "increases",
+   "stays the same",
+   "increases only if the sheet is thick"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) increases.** The edge of the hole expands like every other line on the sheet: Δd = αdΔT."
+ },
+ {
+  "id": "phy11-10-q03",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Water at 4 °C",
+  "stem": "Water at 4 °C fills a flask exactly to the brim. It overflows",
+  "hint": "Which way does the density go on each side of 4 °C?",
+  "options": [
+   "only when it is heated",
+   "only when it is cooled",
+   "when it is heated and when it is cooled",
+   "in neither case"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) when it is heated and when it is cooled.** At 4 °C the density is greatest, so the volume is smallest. Any change of temperature makes it larger."
+ },
+ {
+  "id": "phy11-10-q04",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Heat capacity",
+  "stem": "Equal heat is given to 1 kg of water and 1 kg of copper (s = 386 J kg⁻¹ K⁻¹). Water warms by 1 °C. Copper warms by about",
+  "hint": "Q = msΔT with the same Q and m.",
+  "options": [
+   "0.1 °C",
+   "1 °C",
+   "4 °C",
+   "11 °C"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 11 °C.** ΔT goes with 1/s: 4186/386 ≈ 10.8."
+ },
+ {
+  "id": "phy11-10-q05",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pressure and change of state",
+  "stem": "When the pressure on water is raised, its",
+  "hint": "Two examples: pressure cooker, wire through ice.",
+  "options": [
+   "boiling point and freezing point both rise",
+   "boiling point rises, freezing point falls",
+   "boiling point falls, freezing point rises",
+   "boiling point and freezing point both fall"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) boiling point rises, freezing point falls.** In a pressure cooker water boils above 100 °C. Under a loaded wire ice melts below 0 °C."
+ },
+ {
+  "id": "phy11-10-q06",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Heat current",
+  "stem": "A rod carries a heat current H between two fixed temperatures. Another rod of the same metal is twice as long and has twice the diameter. It carries",
+  "hint": "The area goes with the square of the diameter.",
+  "options": [
+   "H/2",
+   "H",
+   "2H",
+   "4H"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2H.** H = KAΔT/L: the area is 4 times, the length 2 times, so 4/2 = 2."
+ },
+ {
+  "id": "phy11-10-q07",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stefan–Boltzmann law",
+  "stem": "A black body is heated from 27 °C to 327 °C. The power it radiates becomes",
+  "hint": "Change to kelvin first.",
+  "options": [
+   "2 times",
+   "12 times",
+   "16 times",
+   "about 20 000 times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 16 times.** 300 K → 600 K is twice, and 2⁴ = 16."
+ },
+ {
+  "id": "phy11-10-q08",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Wien’s displacement law",
+  "stem": "The radiation of star X is strongest at 400 nm, that of star Y at 800 nm. The surface temperatures T(X) : T(Y) are",
+  "hint": "λT is the same for both.",
+  "options": [
+   "1 : 2",
+   "2 : 1",
+   "4 : 1",
+   "16 : 1"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 2 : 1.** T is inversely proportional to the peak wavelength: 800/400 = 2."
+ },
+ {
+  "id": "phy11-10-q09",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Steam burns",
+  "stem": "**Assertion (A):** Steam at 100 °C burns the skin worse than the same mass of water at 100 °C.<br>**Reason (R):** Steam at 100 °C has a higher temperature than boiling water.",
+  "hint": "Compare the temperatures first.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** Both have 100 °C. The steam does more harm because it gives out its latent heat, 22.6 × 10⁵ J kg⁻¹, when it condenses."
+ },
+ {
+  "id": "phy11-10-q10",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Metal and wood",
+  "stem": "**Assertion (A):** On a cold morning a brass tumbler feels colder than a wooden tray in the same room.<br>**Reason (R):** Brass conducts heat away from the hand faster than wood.",
+  "hint": "What does the hand really feel?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both have the temperature of the room. The hand feels the rate at which it loses heat, and that is larger for brass."
+ },
+ {
+  "id": "phy11-10-q11",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Lakes in winter",
+  "stem": "**Assertion (A):** A deep lake freezes from the surface downwards.<br>**Reason (R):** Ice is a poor conductor of heat.",
+  "hint": "Is R the reason for the top, or for something else?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true. But the freezing starts on top because water below 4 °C becomes lighter again. The poor conduction of ice only slows the further growth."
+ },
+ {
+  "id": "phy11-10-q12",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Specific and latent heat",
+  "stem": "Define specific heat capacity and latent heat. Give the SI unit of each.",
+  "hint": "One changes the temperature, the other does not.",
+  "scheme": [
+   {
+    "step": "Specific heat capacity with unit",
+    "marks": 1
+   },
+   {
+    "step": "Latent heat with unit",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n<u>Specific heat capacity</u>: the heat needed to raise the temperature of <u>1 kg</u> of a substance by <u>1 K</u>. Unit: J kg⁻¹ K⁻¹.\n\n<u>Latent heat</u>: the heat needed to change the state of 1 kg of a substance <mark>at constant temperature</mark>. Unit: J kg⁻¹.\n\n:::tip Your answer must contain\n- “per kilogram” in both\n- “constant temperature” for the latent heat\n:::\n\n**Marks are lost for:** writing K⁻¹ in the unit of latent heat."
+ },
+ {
+  "id": "phy11-10-q13",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Expansion of a hole",
+  "stem": "A hole of diameter 4.24 cm is drilled in a copper sheet at 27 °C. By how much does the diameter change when the sheet is heated to 227 °C? (α = 1.70 × 10⁻⁵ K⁻¹)",
+  "hint": "The hole expands like the metal.",
+  "scheme": [
+   {
+    "step": "Δd = αdΔT with values",
+    "marks": 1
+   },
+   {
+    "step": "Result, and “increases”",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** d = 4.24 cm, ΔT = 200 K<br>**To find:** Δd\n\nA hole expands <u>like the metal</u>:\n\n$$\\Delta d=\\alpha d\\,\\Delta T$$\n\n$$=1.70\\times10^{-5}\\times4.24\\times200$$\n\n$$\\boxed{\\Delta d=1.44\\times10^{-2}\\ \\text{cm}}$$\n\nThe diameter <mark>increases</mark>.\n\n:::tip Your answer must contain\n- ΔT = 200 K\n- the word “increases”\n:::\n\n**Marks are lost for:** writing that the hole gets smaller."
+ },
+ {
+  "id": "phy11-10-q14",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Fixed points",
+  "stem": "Why is the triple point of water a better fixed point for a scale than the melting point of ice?",
+  "hint": "What must be kept constant for each of the two?",
+  "scheme": [
+   {
+    "step": "Melting point depends on pressure",
+    "marks": 1
+   },
+   {
+    "step": "Triple point has one definite temperature and pressure",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nThe melting point of ice (and the boiling point of water) <u>changes with the pressure</u>, so the pressure must be kept exactly right.\n\nAt the triple point ice, water and vapour are in equilibrium. This happens at <mark>only one temperature, 273.16 K, and one pressure</mark>.\n\n:::tip Your answer must contain\n- dependence on pressure\n- “only one temperature”\n:::\n\n**Marks are lost for:** giving 273.15 K for the triple point."
+ },
+ {
+  "id": "phy11-10-q15",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Two bodies that cool",
+  "stem": "Two spheres of the same material have the same temperature, but one has twice the radius. Which one cools faster in the same room? Give the reason.",
+  "hint": "Loss goes with the surface, the store of heat with the volume.",
+  "scheme": [
+   {
+    "step": "Surface ∝ r², mass ∝ r³",
+    "marks": 1
+   },
+   {
+    "step": "Small sphere cools faster",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe heat lost per second goes with the <u>surface</u>, r². The heat stored goes with the <u>mass</u>, r³. So\n\n$$\\frac{\\Delta T}{\\Delta t}\\propto\\frac{r^2}{r^3}=\\frac1r$$\n\n<mark>The small sphere cools twice as fast.</mark> For the same reason a small baby loses heat faster than an adult.\n\n:::tip Your answer must contain\n- surface and mass compared\n- the result as a factor\n:::\n\n**Marks are lost for:** comparing only the surfaces."
+ },
+ {
+  "id": "phy11-10-q16",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Greenhouse effect",
+  "stem": "Without its atmosphere the Earth would be much colder. Explain.",
+  "hint": "Which wavelengths come in, which go out?",
+  "scheme": [
+   {
+    "step": "Light passes, ground radiates infrared",
+    "marks": 1
+   },
+   {
+    "step": "Gases absorb and send part back",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nSunlight passes through the air and warms the ground. The ground is much cooler than the Sun and radiates in the <u>infrared</u>.\n\n<u>Water vapour and carbon dioxide</u> absorb this infrared and <mark>send part of it back</mark>. Without them the heat would escape to space: about −18 °C instead of +15 °C.\n\n:::tip Your answer must contain\n- infrared\n- the names of two gases\n:::\n\n**Marks are lost for:** saying that the gases reflect the sunlight."
+ },
+ {
+  "id": "phy11-10-q17",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Glycerine",
+  "stem": "The coefficient of volume expansion of glycerine is 49 × 10⁻⁵ K⁻¹. What is the fractional change in its density for a rise of 30 °C?",
+  "hint": "The mass does not change.",
+  "scheme": [
+   {
+    "step": "Δρ/ρ = −α_VΔT",
+    "marks": 1
+   },
+   {
+    "step": "−1.5 × 10⁻²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe mass stays, the volume grows by the factor 1 + α<sub>V</sub>ΔT. So for small changes\n\n$$\\frac{\\Delta\\rho}\\rho=-\\alpha_V\\,\\Delta T$$\n\n$$=-49\\times10^{-5}\\times30$$\n\n$$\\boxed{\\frac{\\Delta\\rho}\\rho\\approx-1.5\\times10^{-2}}$$\n\nThe density <mark>falls by about 1.5 %</mark>.\n\n:::tip Your answer must contain\n- constant mass\n- the minus sign\n:::\n\n**Marks are lost for:** leaving out the sign or the word “falls”."
+ },
+ {
+  "id": "phy11-10-q18",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ice in water",
+  "stem": "0.10 kg of ice at 0 °C is put into 0.40 kg of water at 40 °C. Find the final temperature. (s = 4.2 × 10³ J kg⁻¹ K⁻¹, L = 3.36 × 10⁵ J kg⁻¹)",
+  "hint": "First: can the water melt all the ice?",
+  "scheme": [
+   {
+    "step": "Check: 67.2 kJ available, 33.6 kJ needed",
+    "marks": 1
+   },
+   {
+    "step": "Balance with melting and warming",
+    "marks": 1
+   },
+   {
+    "step": "16 °C",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**Given:** ice 0.10 kg at 0 °C, water 0.40 kg at 40 °C<br>**To find:** final temperature T\n\n<u>Does all the ice melt?</u> Water on its way to 0 °C can give\n\n$$0.40\\times4200\\times40=67.2\\ \\text{kJ}$$\n\nThe ice needs\n\n$$0.10\\times3.36\\times10^5=33.6\\ \\text{kJ}$$\n\n<mark>All of it melts.</mark> Heat lost = heat gained:\n\n$$0.40\\times4200\\,(40-T)$$\n\n$$=33600+0.10\\times4200\\,T$$\n\n$$67200-33600=2100\\,T$$\n\n$$\\boxed{T=16\\ ^\\circ\\text{C}}$$\n\n:::tip Your answer must contain\n- the check before the balance\n- warming of the melted ice\n- °C in the result\n:::\n\n**Marks are lost for:** forgetting that the melted ice must still be warmed."
+ },
+ {
+  "id": "phy11-10-q19",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Junction temperature",
+  "stem": "A steel rod 15.0 cm long and a copper rod 10.0 cm long are joined end to end. The free end of the steel is at 300 °C, that of the copper at 0 °C. The steel is twice as thick in cross-section. Find the temperature of the junction. (K: steel 50.2, copper 385 W m⁻¹ K⁻¹)",
+  "hint": "In the steady state H is the same in both rods.",
+  "scheme": [
+   {
+    "step": "Same heat current stated",
+    "marks": 1
+   },
+   {
+    "step": "Equation with K, A, L",
+    "marks": 1
+   },
+   {
+    "step": "44.4 °C",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Given:** A₁ = 2A₂, L₁ = 15.0 cm, L₂ = 10.0 cm<br>**To find:** junction temperature T\n\nIn the <u>steady state the same heat current</u> flows through both rods:\n\n$$\\frac{K_1A_1(300-T)}{L_1}=\\frac{K_2A_2(T-0)}{L_2}$$\n\n$$\\frac{50.2\\times2\\,(300-T)}{15}=\\frac{385\\,T}{10}$$\n\n$$6.69\\,(300-T)=38.5\\,T$$\n\n$$\\boxed{T=44.4\\ ^\\circ\\text{C}}$$\n\n<mark>Most of the drop lies in the steel</mark>, the poor conductor.\n\n:::tip Your answer must contain\n- “steady state”\n- the areas 2 : 1\n- T with unit\n:::\n\n**Marks are lost for:** forgetting the factor 2 of the areas."
+ },
+ {
+  "id": "phy11-10-q20",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Average method",
+  "stem": "A body cools from 80 °C to 50 °C in 5 minutes. How long does it take to cool from 60 °C to 30 °C? The surroundings are at 20 °C.",
+  "hint": "Average temperature of each stretch, minus 20 °C.",
+  "scheme": [
+   {
+    "step": "First stretch: 30/5 = k × 45",
+    "marks": 1
+   },
+   {
+    "step": "Second stretch: 30/t = k × 25",
+    "marks": 1
+   },
+   {
+    "step": "9 minutes",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Formula:** for a short stretch\n\n$$\\frac{T_1-T_2}t=k\\left(\\frac{T_1+T_2}2-T_s\\right)$$\n\n<u>First stretch</u>, average 65 °C:\n\n$$\\frac{30}5=k\\times45$$\n\n<u>Second stretch</u>, average 45 °C:\n\n$$\\frac{30}t=k\\times25$$\n\n<u>Divide:</u>\n\n$$\\frac t5=\\frac{45}{25}$$\n\n$$\\boxed{t=9\\ \\text{minutes}}$$\n\n<mark>Same drop, smaller difference, longer time.</mark>\n\n:::tip Your answer must contain\n- both averages\n- 20 °C subtracted each time\n- division, so k drops out\n:::\n\n**Marks are lost for:** using the averages without taking away the 20 °C."
+ },
+ {
+  "id": "phy11-10-q21",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Thermal stress",
+  "stem": "A brass wire 1.8 m long and 2.0 mm thick is held taut between two rigid supports at 27 °C. What tension develops when it is cooled to −39 °C? (α = 2.0 × 10⁻⁵ K⁻¹, Y = 0.91 × 10¹¹ Pa)",
+  "hint": "Strain = αΔT. Is the length needed?",
+  "scheme": [
+   {
+    "step": "Strain αΔT, stress YαΔT",
+    "marks": 1
+   },
+   {
+    "step": "Area and ΔT = 66 K",
+    "marks": 1
+   },
+   {
+    "step": "3.8 × 10² N",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** d = 2.0 mm, ΔT = 66 K<br>**To find:** tension F\n\nThe supports do not let the wire shorten. Its <u>strain is αΔT</u>, so\n\n$$F=YA\\alpha\\,\\Delta T$$\n\n$$A=\\pi(1.0\\times10^{-3})^2=3.14\\times10^{-6}\\ \\text{m}^2$$\n\nStress:\n\n$$0.91\\times10^{11}\\times2.0\\times10^{-5}\\times66$$\n\n$$=1.2\\times10^8\\ \\text{Pa}$$\n\n$$\\boxed{F\\approx3.8\\times10^2\\ \\text{N}}$$\n\n<mark>The length 1.8 m is not needed.</mark>\n\n:::tip Your answer must contain\n- strain = αΔT\n- radius, not diameter, in the area\n- F in newton\n:::\n\n**Marks are lost for:** putting the length into the formula."
+ },
+ {
+  "id": "phy11-10-q22",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Heating curve",
+  "stem": "Draw the temperature–heat graph for ice at −10 °C that is turned into steam above 100 °C. Mark the two latent heats. Why is one flat part much longer?",
+  "hint": "Five parts: three slopes and two levels.",
+  "scheme": [
+   {
+    "step": "Graph with five parts",
+    "marks": 1
+   },
+   {
+    "step": "Levels at 0 °C and 100 °C labelled",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: drawing and 3 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Heating curve of water: temperature rises, stands still at 0, rises, stands still at 100, rises\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M50,158L323.5,158\" stroke-width=\"1.3\"/><path d=\"M330,158L323.5,160.9L323.5,155.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,158L50,20.5\" stroke-width=\"1.3\"/><path d=\"M50,14L52.9,20.5L47.1,20.5Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M50,142L74,118L130,118L196,54L272,54L296,30\" stroke-width=\"2.4\"/><path d=\"M74,118H130\" stroke-width=\"5\" stroke=\"#E0B400\"/><path d=\"M196,54H272\" stroke-width=\"5\" stroke=\"#E0B400\"/><path d=\"M50,118L74,118\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M50,54L196,54\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"44\" y=\"122\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0 °C</text><text x=\"44\" y=\"58\" font-size=\"10.5\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">100</text><text x=\"42\" y=\"22\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">T</text><text x=\"190\" y=\"178\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">heat given →</text><text x=\"78\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ice</text><text x=\"112\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">melting</text><text x=\"176\" y=\"96\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">water</text><text x=\"236\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">boiling</text><text x=\"318\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">steam</text>\n</svg>\n<figcaption>Heat supplied steadily. Not to scale.</figcaption>\n</figure>\n\nOn the flat parts the heat <u>changes the state</u> and not the temperature: L<sub>f</sub> at 0 °C and L<sub>v</sub> at 100 °C.\n\n<mark>L<sub>v</sub> is nearly seven times L<sub>f</sub></mark> (22.6 against 3.33 × 10⁵ J kg⁻¹). Melting only loosens the order of the molecules. Boiling must separate them completely and push back the air.\n\n:::tip Your answer must contain\n- axes with names\n- 0 °C and 100 °C at the levels\n- names of the five parts\n:::\n\n**Marks are lost for:** a slope drawn where the state changes."
+ },
+ {
+  "id": "phy11-10-q23",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Thermos flask",
+  "stem": "Draw a thermos flask and explain how it cuts down each of the three ways of heat transfer.",
+  "hint": "Go through conduction, convection, radiation.",
+  "scheme": [
+   {
+    "step": "Labelled drawing",
+    "marks": 1
+   },
+   {
+    "step": "Vacuum, stopper, cork: conduction and convection",
+    "marks": 1
+   },
+   {
+    "step": "Silvered walls: radiation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: drawing and 4 lines · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 204\" role=\"img\" aria-label=\"Section of a thermos flask: stopper, two glass walls with silver, vacuum between, cork support\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M132,34V54Q108,64 108,84V176Q108,190 122,190H198Q212,190 212,176V84Q212,64 188,54V34\" stroke-width=\"2.4\"/><path d=\"M144,34V60Q122,70 122,88V166Q122,176 132,176H188Q198,176 198,166V88Q198,70 176,60V34\" stroke-width=\"2.4\"/><path d=\"M132,34L144,34\" stroke-width=\"2.4\"/><path d=\"M176,34L188,34\" stroke-width=\"2.4\"/><path d=\"M123,92H197V166Q197,175 188,175H132Q123,175 123,166Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/><path d=\"M123,92L197,92\" stroke-width=\"1\"/><path d=\"M145,22H175V52H145Z\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"none\"/><rect x=\"145\" y=\"22\" width=\"30\" height=\"30\" rx=\"2\" stroke-width=\"1.4\"/><path d=\"M150,176h20v14h-20Z\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/>\n</svg>\n<figcaption>Double glass wall, vacuum between, stopper above, cork below.</figcaption>\n</figure>\n\n- <u>Conduction:</u> the space between the walls is a <mark>vacuum</mark>. The stopper and the support are cork, a poor conductor.\n- <u>Convection:</u> no air between the walls, and the stopper keeps warm air in.\n- <u>Radiation:</u> the walls are <mark>silvered</mark>. They reflect the infrared back and send out little.\n\nIt works just as well for keeping ice cold.\n\n:::tip Your answer must contain\n- vacuum\n- silvered walls\n- all three ways by name\n:::\n\n**Marks are lost for:** saying that the vacuum stops radiation."
+ },
+ {
+  "id": "phy11-10-q24",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Radiation of a body",
+  "stem": "A person has 1.9 m² of skin at 28 °C with emissivity 0.97 and sits in a room at 22 °C. (a) Find the net loss of heat by radiation. (b) How does a shiny foil help an accident victim? (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+  "hint": "Kelvin, and two terms with T⁴.",
+  "scheme": [
+   {
+    "step": "Formula with both terms",
+    "marks": 1
+   },
+   {
+    "step": "66 W",
+    "marks": 1
+   },
+   {
+    "step": "Reflects radiation back, low emissivity",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** T = 301 K, T<sub>s</sub> = 295 K\n\n$$H=e\\sigma A(T^4-T_s^4)$$\n\n$$301^4-295^4=6.35\\times10^8\\ \\text{K}^4$$\n\n$$e\\sigma A=0.97\\times5.67\\times10^{-8}\\times1.9$$\n\n$$H=1.045\\times10^{-7}\\times6.35\\times10^8$$\n\n$$\\boxed{H\\approx66\\ \\text{W}}$$\n\n**(b)** The foil <mark>reflects the infrared of the body back</mark>, and being shiny it radiates very little itself. It also stops wind and drying.\n\n:::tip Your answer must contain\n- temperatures in kelvin\n- difference of fourth powers\n- “reflects”\n:::\n\n**Marks are lost for:** taking (T − Tₛ)⁴ instead of T⁴ − Tₛ⁴."
+ },
+ {
+  "id": "phy11-10-q25",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Gas thermometers",
+  "stem": "Two constant-volume gas thermometers A and B show 1.250 × 10⁵ Pa and 0.200 × 10⁵ Pa at the triple point of water, and 1.797 × 10⁵ Pa and 0.287 × 10⁵ Pa at the melting point of sulphur. (a) What temperature does each give? (b) Why do they differ, and what would you do?",
+  "hint": "P ∝ T at fixed volume, with 273.16 K.",
+  "scheme": [
+   {
+    "step": "A: 392.7 K",
+    "marks": 1
+   },
+   {
+    "step": "B: 392.0 K",
+    "marks": 1
+   },
+   {
+    "step": "Gas not quite ideal; go to low pressure",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** At constant volume <u>P ∝ T</u>:\n\n$$T=273.16\\times\\frac{P}{P_{tr}}$$\n\n$$T_A=273.16\\times\\frac{1.797}{1.250}=392.7\\ \\text{K}$$\n\n$$T_B=273.16\\times\\frac{0.287}{0.200}=392.0\\ \\text{K}$$\n\n<mark>392.7 K and 392.0 K</mark>\n\n**(b)** Real gases are <u>not quite ideal</u>. Repeat with less and less gas and prolong the results to P → 0. There all gases agree.\n\n:::tip Your answer must contain\n- 273.16 K\n- “not ideal”\n- “low pressure”\n:::\n\n**Marks are lost for:** using 273.15 K or Celsius degrees in the ratio."
+ },
+ {
+  "id": "phy11-10-q26",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A fever and its treatment",
+  "stem": "A child of 30 kg has a fever of 101 °F. A medicine makes the child sweat, and in 20 minutes the temperature falls to 98 °F. Take 4.2 × 10³ J kg⁻¹ K⁻¹ for the body and 2.43 × 10⁶ J kg⁻¹ for the evaporation of sweat. No heat is lost in any other way.",
+  "hint": "A difference in °F times 5/9 is the difference in °C.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "By how many degrees Celsius does the temperature fall?",
+    "model_answer": "$$\\Delta T=3\\times\\frac59$$\n\n<mark>1.67 °C</mark>. For a difference the 32 plays no part.",
+    "scheme": [
+     {
+      "step": "1.67 °C",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "How much extra sweat evaporates in one minute?",
+    "model_answer": "Heat given up by the body:\n\n$$Q=30\\times4200\\times1.67=2.1\\times10^5\\ \\text{J}$$\n\nSweat in 20 minutes:\n\n$$m=\\frac QL=\\frac{2.1\\times10^5}{2.43\\times10^6}=0.086\\ \\text{kg}$$\n\n<mark>About 4.3 g per minute</mark>",
+    "scheme": [
+     {
+      "step": "Q = msΔT = 2.1 × 10⁵ J",
+      "marks": 1
+     },
+     {
+      "step": "4.3 g per minute",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Why does a wet cloth on the forehead work better near a fan?",
+    "model_answer": "The fan takes the <u>moist air</u> away, so more water <mark>evaporates</mark> in a minute and takes its latent heat from the skin.",
+    "scheme": [
+     {
+      "step": "Faster evaporation, latent heat from the skin",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 5 for (B), 2 for (C) · 8 minutes*\n\n**(A)** $$\\Delta T=3\\times\\frac59$$\n\n<mark>1.67 °C</mark>. For a difference the 32 plays no part.\n\n**(B)** Heat given up by the body:\n\n$$Q=30\\times4200\\times1.67=2.1\\times10^5\\ \\text{J}$$\n\nSweat in 20 minutes:\n\n$$m=\\frac QL=\\frac{2.1\\times10^5}{2.43\\times10^6}=0.086\\ \\text{kg}$$\n\n<mark>About 4.3 g per minute</mark>\n\n**(C)** The fan takes the <u>moist air</u> away, so more water <mark>evaporates</mark> in a minute and takes its latent heat from the skin.\n\n:::tip Your answer must contain\n- ΔT in °C\n- mL for the evaporation\n- “latent heat” in (C)\n:::\n\n**Marks are lost for:** taking away 32 from the difference of 3 °F."
+ },
+ {
+  "id": "phy11-10-q27",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A box for ice",
+  "stem": "A foam box is a cube with sides of 30 cm and walls 5.0 cm thick (K = 0.01 W m⁻¹ K⁻¹). It holds 4.0 kg of ice at 0 °C. Outside it is 45 °C. For ice L = 3.35 × 10⁵ J kg⁻¹.",
+  "hint": "Six walls, one formula. Then Q = mL.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 2,
+    "stem": "Find the heat current into the box.",
+    "model_answer": "$$A=6\\times0.30^2=0.54\\ \\text{m}^2$$\n\n$$H=\\frac{KA\\,\\Delta T}{L}=\\frac{0.01\\times0.54\\times45}{0.050}$$\n\n<mark>H ≈ 4.9 W</mark>",
+    "scheme": [
+     {
+      "step": "Area of six walls",
+      "marks": 1
+     },
+     {
+      "step": "4.9 W",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How much ice is left after 6 hours?",
+    "model_answer": "$$m=\\frac{Ht}L=\\frac{4.86\\times21600}{3.35\\times10^5}=0.31\\ \\text{kg}$$\n\nLeft: <mark>about 3.7 kg</mark>",
+    "scheme": [
+     {
+      "step": "3.7 kg",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Foam is mostly air. Why is the box not simply made with empty hollow walls?",
+    "model_answer": "In a wide hollow space the air would <u>move</u> and carry heat by <mark>convection</mark>. In the small bubbles of the foam it stays still.",
+    "scheme": [
+     {
+      "step": "Convection stopped by small bubbles",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines for (A), 2 for (B), 2 for (C) · 8 minutes*\n\n**(A)** $$A=6\\times0.30^2=0.54\\ \\text{m}^2$$\n\n$$H=\\frac{KA\\,\\Delta T}{L}=\\frac{0.01\\times0.54\\times45}{0.050}$$\n\n<mark>H ≈ 4.9 W</mark>\n\n**(B)** $$m=\\frac{Ht}L=\\frac{4.86\\times21600}{3.35\\times10^5}=0.31\\ \\text{kg}$$\n\nLeft: <mark>about 3.7 kg</mark>\n\n**(C)** In a wide hollow space the air would <u>move</u> and carry heat by <mark>convection</mark>. In the small bubbles of the foam it stays still.\n\n:::tip Your answer must contain\n- six walls\n- time in seconds\n- “still air”\n:::\n\n**Marks are lost for:** using the area of one wall only."
+ },
+ {
+  "id": "phy11-10-q28",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Newton’s law of cooling",
+  "stem": "(a) State Newton’s law of cooling and the condition for it. (b) Derive the temperature of a cooling body as a function of time. (c) Draw the two graphs that belong to it.",
+  "hint": "dQ = −ms dT; then separate T and t.",
+  "scheme": [
+   {
+    "step": "Law with condition",
+    "marks": 1
+   },
+   {
+    "step": "−ms dT/dt = k′(T − Tₛ)",
+    "marks": 1
+   },
+   {
+    "step": "Separated and integrated",
+    "marks": 1
+   },
+   {
+    "step": "Exponential result",
+    "marks": 1
+   },
+   {
+    "step": "Two graphs",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with drawings · 10 minutes*\n\n**(a)** <mark>The rate of loss of heat of a body is proportional to the difference of temperature between the body and its surroundings.</mark> It holds for <u>small differences</u>.\n\n**(b)** A body of mass m and specific heat capacity s has the temperature T in surroundings at T<sub>s</sub>. The heat it loses when it cools by dT is ms dT, so\n\n$$-ms\\frac{dT}{dt}=k'(T-T_s)$$\n\nWith k = k′/(ms), <u>separate</u>:\n\n$$\\frac{dT}{T-T_s}=-k\\,dt$$\n\n<u>Integrate:</u>\n\n$$\\ln(T-T_s)=-kt+c$$\n\n$$\\boxed{T=T_s+Ce^{-kt}}$$\n\nC is the difference at the start.\n\n**(c)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 182\" role=\"img\" aria-label=\"Left: temperature excess against time, steep at first and then flat. Right: its logarithm against time, a straight falling line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M34,150L157.5,150\" stroke-width=\"1.3\"/><path d=\"M164,150L157.5,152.9L157.5,147.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M34,150L34,20.5\" stroke-width=\"1.3\"/><path d=\"M34,14L36.9,20.5L31.1,20.5Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M34,30L37,36.7L39.9,43.1L42.9,49.1L45.9,54.8L48.9,60.1L51.8,65.1L54.8,69.9L57.8,74.4L60.7,78.6L63.7,82.6L66.7,86.4L69.6,90L72.6,93.4L75.6,96.5L78.6,99.5L81.5,102.4L84.5,105L87.5,107.6L90.4,109.9L93.4,112.2L96.4,114.3L99.3,116.3L102.3,118.2L105.3,120L108.2,121.7L111.2,123.3L114.2,124.8L117.2,126.2L120.1,127.5L123.1,128.8L126.1,130L129,131.1L132,132.2L135,133.2L137.9,134.1L140.9,135L143.9,135.8L146.9,136.6L149.8,137.4L152.8,138.1\" stroke-width=\"2.4\"/><text x=\"40\" y=\"20\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">T − Tₛ</text><text x=\"158\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"92\" y=\"60\" font-size=\"10.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">fast first,</text><text x=\"92\" y=\"74\" font-size=\"10.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">then slow</text><path d=\"M204,150L321.5,150\" stroke-width=\"1.3\"/><path d=\"M328,150L321.5,152.9L321.5,147.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M204,150L204,20.5\" stroke-width=\"1.3\"/><path d=\"M204,14L206.9,20.5L201.1,20.5Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M204,43.5L260.1,73.6L316.2,103.6\" stroke-width=\"2.4\"/><text x=\"210\" y=\"20\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ln (T − Tₛ)</text><text x=\"322\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"278\" y=\"64\" font-size=\"10.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">slope −k</text>\n</svg>\n<figcaption>The same cooling, drawn twice.</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- “small difference”\n- the minus sign\n- axes named T − Tₛ and ln(T − Tₛ)\n:::\n\n**Marks are lost for:** drawing a curve that reaches the time axis."
+ },
+ {
+  "id": "phy11-10-q29",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Conduction in series",
+  "stem": "(a) Define thermal conductivity. (b) Two bars of equal length L and area A with conductivities K₁ and K₂ are joined end to end; the free ends are at T₁ and T₂. Derive the junction temperature and the equivalent conductivity. (c) Work them out for K₁ = 79 (iron), K₂ = 109 (brass, W m⁻¹ K⁻¹), T₁ = 373 K, T₂ = 273 K.",
+  "hint": "Same H in both bars, then the same H in one bar of length 2L.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Same H; T₀",
+    "marks": 1
+   },
+   {
+    "step": "Equivalent K",
+    "marks": 1
+   },
+   {
+    "step": "T₀ = 315 K",
+    "marks": 1
+   },
+   {
+    "step": "K′ = 91.6 W m⁻¹ K⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 10 minutes*\n\n**(a)** <mark>Heat current per unit area for a fall of temperature of one kelvin per metre</mark>: K = HL/(AΔT), in W m⁻¹ K⁻¹.\n\n**(b)** In the <u>steady state</u> the same H passes both bars:\n\n$$\\frac{K_1A(T_1-T_0)}L=\\frac{K_2A(T_0-T_2)}L$$\n\n$$\\boxed{T_0=\\frac{K_1T_1+K_2T_2}{K_1+K_2}}$$\n\nEach bar takes a part of the drop: HL/(K₁A) and HL/(K₂A). <u>Add them:</u>\n\n$$T_1-T_2=\\frac{HL}A\\left(\\frac1{K_1}+\\frac1{K_2}\\right)$$\n\nOne bar of length 2L would have T₁ − T₂ = 2HL/(K′A). Compare:\n\n$$\\boxed{K'=\\frac{2K_1K_2}{K_1+K_2}}$$\n\n**(c)**\n\n$$T_0=\\frac{79\\times373+109\\times273}{188}=315\\ \\text{K}$$\n\n$$K'=\\frac{2\\times79\\times109}{188}=91.6$$\n\nin W m⁻¹ K⁻¹: between the two values, <mark>nearer the smaller one</mark>.\n\n:::tip Your answer must contain\n- “steady state”\n- length 2L for the compound bar\n- both units\n:::\n\n**Marks are lost for:** adding the conductivities as if the bars lay side by side."
+ },
+ {
+  "id": "phy11-10-q30",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ice to steam",
+  "stem": "(a) What is latent heat? (b) Find the heat needed to turn 3.0 kg of ice at −12 °C into steam at 100 °C. (c) Which step takes most, and what does that mean for a burn by steam? (Ice 2100, water 4186 J kg⁻¹ K⁻¹; L = 3.35 × 10⁵ and 2.256 × 10⁶ J kg⁻¹)",
+  "hint": "Four steps: warm, melt, warm, boil.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Ice: 75.6 kJ; melting 1005 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Water: 1256 kJ; boiling 6768 kJ",
+    "marks": 1
+   },
+   {
+    "step": "Total 9.1 × 10⁶ J",
+    "marks": 1
+   },
+   {
+    "step": "Largest step and burn",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** The heat for 1 kg to change its state <u>at constant temperature</u>, in J kg⁻¹.\n\n**(b)** <u>1. Ice to 0 °C:</u>\n\n$$3\\times2100\\times12=7.56\\times10^4\\ \\text{J}$$\n\n<u>2. Melting:</u>\n\n$$3\\times3.35\\times10^5=1.005\\times10^6\\ \\text{J}$$\n\n<u>3. Water to 100 °C:</u>\n\n$$3\\times4186\\times100=1.256\\times10^6\\ \\text{J}$$\n\n<u>4. Boiling away:</u>\n\n$$3\\times2.256\\times10^6=6.768\\times10^6\\ \\text{J}$$\n\nTogether:\n\n$$\\boxed{Q=9.1\\times10^6\\ \\text{J}}$$\n\n**(c)** <mark>Boiling takes about three quarters of it.</mark> When steam condenses on the skin, it gives just this heat back. So it burns far worse than the same mass of boiling water.\n\n:::tip Your answer must contain\n- four separate steps\n- both latent heats\n- the total with unit\n:::\n\n**Marks are lost for:** leaving out one of the two latent heats."
+ },
+ {
+  "id": "phy11-10-q31",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Black-body radiation",
+  "stem": "(a) Draw the energy–wavelength curves of a black body for two temperatures and name two things they show. (b) State Wien’s and Stefan’s law. (c) Sunlight is strongest at 475 nm. Find the temperature of the Sun’s surface and the power that leaves each square metre. (b = 2.9 × 10⁻³ m K, σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+  "hint": "Wien gives T, Stefan then gives the power.",
+  "scheme": [
+   {
+    "step": "Curves with axes",
+    "marks": 1
+   },
+   {
+    "step": "Two features",
+    "marks": 1
+   },
+   {
+    "step": "Both laws",
+    "marks": 1
+   },
+   {
+    "step": "T ≈ 6100 K",
+    "marks": 1
+   },
+   {
+    "step": "7.9 × 10⁷ W m⁻²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 182\" role=\"img\" aria-label=\"Radiation of a black body against wavelength for three temperatures; the hotter, the higher the peak and the shorter its wavelength\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,156L319.5,156\" stroke-width=\"1.3\"/><path d=\"M326,156L319.5,158.9L319.5,153.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M44,156L44,22.5\" stroke-width=\"1.3\"/><path d=\"M44,16L46.9,22.5L41.1,22.5Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M55,156L59.4,153.8L63.7,141.4L68.1,115.2L72.4,83.8L76.7,56.5L81.1,38.4L85.4,29.6L89.8,28.3L94.1,32.2L98.4,39.3L102.8,48L107.1,57.4L111.5,66.8L115.8,75.7L120.1,84L124.5,91.6L128.8,98.4L133.1,104.5L137.5,109.9L141.8,114.7L146.2,119L150.5,122.8L154.8,126.2L159.2,129.1L163.5,131.7L167.9,134.1L172.2,136.1L176.5,138L180.9,139.6L185.2,141.1L189.6,142.4L193.9,143.6L198.2,144.6L202.6,145.6L206.9,146.4L211.3,147.2L215.6,147.9L219.9,148.5L224.3,149.1L228.6,149.6L233,150.1L237.3,150.5L241.6,150.9L246,151.3L250.3,151.6L254.6,151.9L259,152.2L263.3,152.4L267.7,152.6L272,152.9L276.3,153.1L280.7,153.2L285,153.4L289.4,153.6L293.7,153.7L298,153.8L302.4,154L306.7,154.1L311.1,154.2L315.4,154.3\" stroke-width=\"2.2\"/><path d=\"M88.4,28L88.4,156\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><circle cx=\"88.4\" cy=\"28\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"88.4\" cy=\"28\" r=\"3\" stroke-width=\"1.4\"/><path d=\"M55,156L59.4,155.9L63.7,154.4L68.1,149.5L72.4,140.7L76.7,130.2L81.1,120.3L85.4,112.6L89.8,107.5L94.1,105.1L98.4,104.6L102.8,105.7L107.1,107.8L111.5,110.5L115.8,113.5L120.1,116.7L124.5,119.8L128.8,122.8L133.1,125.7L137.5,128.3L141.8,130.8L146.2,133L150.5,135.1L154.8,136.9L159.2,138.6L163.5,140.2L167.9,141.5L172.2,142.8L176.5,143.9L180.9,144.9L185.2,145.8L189.6,146.6L193.9,147.4L198.2,148.1L202.6,148.7L206.9,149.3L211.3,149.8L215.6,150.2L219.9,150.7L224.3,151L228.6,151.4L233,151.7L237.3,152L241.6,152.3L246,152.5L250.3,152.8L254.6,153L259,153.2L263.3,153.3L267.7,153.5L272,153.7L276.3,153.8L280.7,153.9L285,154.1L289.4,154.2L293.7,154.3L298,154.4L302.4,154.5L306.7,154.6L311.1,154.6L315.4,154.7\" stroke-width=\"2.2\"/><path d=\"M97.3,104.6L97.3,156\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><circle cx=\"97.3\" cy=\"104.6\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"97.3\" cy=\"104.6\" r=\"3\" stroke-width=\"1.4\"/><path d=\"M55,156L59.4,156L63.7,155.9L68.1,155.6L72.4,154.5L76.7,152.6L81.1,150L85.4,147.2L89.8,144.6L94.1,142.5L98.4,140.8L102.8,139.8L107.1,139.3L111.5,139.1L115.8,139.4L120.1,139.8L124.5,140.4L128.8,141.2L133.1,142L137.5,142.8L141.8,143.6L146.2,144.4L150.5,145.2L154.8,146L159.2,146.7L163.5,147.3L167.9,148L172.2,148.5L176.5,149.1L180.9,149.6L185.2,150L189.6,150.5L193.9,150.8L198.2,151.2L202.6,151.5L206.9,151.8L211.3,152.1L215.6,152.4L219.9,152.6L224.3,152.9L228.6,153.1L233,153.2L237.3,153.4L241.6,153.6L246,153.7L250.3,153.9L254.6,154L259,154.1L263.3,154.2L267.7,154.3L272,154.4L276.3,154.5L280.7,154.6L285,154.7L289.4,154.8L293.7,154.8L298,154.9L302.4,154.9L306.7,155L311.1,155.1L315.4,155.1\" stroke-width=\"2.2\"/><path d=\"M110.7,139.1L110.7,156\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><circle cx=\"110.7\" cy=\"139.1\" r=\"3\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"none\"/><circle cx=\"110.7\" cy=\"139.1\" r=\"3\" stroke-width=\"1.4\"/><path d=\"M79,150h34v6h-34Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.8\" stroke=\"none\"/><text x=\"118\" y=\"44\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6000 K</text><text x=\"126\" y=\"88\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5000 K</text><path d=\"M124,92L101,105.1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><text x=\"152\" y=\"120\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">4000 K</text><path d=\"M150,122L122.2,140.1\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><text x=\"96.4\" y=\"172\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">visible</text><text x=\"228\" y=\"172\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2 µm</text><text x=\"320\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">λ</text><text x=\"38\" y=\"24\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">E</text>\n</svg>\n<figcaption>Hotter: a higher peak, further to the left.</figcaption>\n</figure>\n\nAll wavelengths are present, with <u>one peak</u>. For a hotter body the whole curve lies higher, and <mark>the peak moves to shorter wavelengths</mark>. The curve depends on T alone, not on the material.\n\n**(b)** <u>Wien:</u> λ<sub>m</sub>T = constant. <u>Stefan:</u> the power radiated by each square metre of a black body goes with T⁴: H/A = σT⁴.\n\n**(c)**\n\n$$T=\\frac{2.9\\times10^{-3}}{475\\times10^{-9}}$$\n\n$$\\boxed{T\\approx6.1\\times10^3\\ \\text{K}}$$\n\n$$\\frac HA=5.67\\times10^{-8}\\times(6.1\\times10^3)^4$$\n\n$$\\boxed{\\frac HA\\approx7.9\\times10^7\\ \\text{W m}^{-2}}$$\n\n:::tip Your answer must contain\n- the higher curve with the peak further left\n- both laws in words or symbols\n- nm changed into m\n:::\n\n**Marks are lost for:** drawing curves that cross each other."
+ }
+]
