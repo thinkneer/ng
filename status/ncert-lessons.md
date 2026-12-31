@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-09 Mechanical Properties of Fluids:** *what is the pressure here, and why is it different there?* joins rest, flow, friction and skin: four reasons for one difference (depth, speed, friction, curved surface). Close with a fill table of the four.
+- "Fast, so low pressure" is learnt backwards. Say first that the liquid was speeded up on the way in, so the pressure behind must be higher; then write Bernoulli.
+- Suction is never a pull: name the outside air as the pusher (straw, strip of paper, thin tube) and keep "sucks" out of every sentence.
+- A `:::formula` line with `\qquad\text{…}` of about 25 letters is cut off at the edge on the phone and content-check stays silent: `\quad` and at most 18 letters.
+- Work derivations that reuse one drawing (pipe, thin tube) in notes, `ng-draw` and Sheets need that drawing only once in the script.
 - **31 Dec 2026, Class 11 Physics ch-08 Mechanical Properties of Solids:** *how hard on each square metre, how much for each metre?* makes stress and strain two halves of one idea: divide the size of the body away, and the material is left.
 - One test wire with round numbers (steel, 2 m, 1 mm², 100 N → 100 MPa, 0.0005, 1 mm, 0.05 J) carries stress, strain, Y and energy; every new formula is then checked in one line.
 - Give *end to end* (same pull) and *side by side* (same stretch) a section each: most errors with two wires are a mix of these.

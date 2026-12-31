@@ -1,0 +1,172 @@
+[
+ {
+  "id": "depth",
+  "kind": "figure",
+  "title": "Why harder below?",
+  "svg": "ref: notes#depth",
+  "back": "It also carries the column: P₂ − P₁ = hρg.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "paradox",
+  "kind": "figure",
+  "title": "Which bottom is pressed most?",
+  "svg": "ref: notes#paradox",
+  "back": "None. Equal depth, equal pressure.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "barometer",
+  "kind": "figure",
+  "title": "What holds the column up?",
+  "svg": "ref: notes#barometer",
+  "back": "The air outside. 76 cm of mercury = 10.3 m of water = 1 atm.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "lift",
+  "kind": "figure",
+  "title": "Little force, big load?",
+  "svg": "ref: notes#lift",
+  "back": "Same pressure: F₁/A₁ = F₂/A₂. The way is shorter by the same factor.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "body",
+  "kind": "figure",
+  "title": "Where is the pressure highest?",
+  "svg": "ref: notes#body",
+  "back": "At the feet: 1.3 m of blood add 100 mm Hg.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "aorta",
+  "kind": "compare",
+  "title": "Where does blood creep?",
+  "svg": "ref: notes#aorta",
+  "back": "In the capillaries: together 1000 times the area, so a thousandth of the speed.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "venturi",
+  "kind": "figure",
+  "title": "Where is the pressure low?",
+  "svg": "ref: notes#venturi",
+  "back": "Where the liquid runs fast.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "bernoulli-formula",
+  "kind": "formula",
+  "title": "Bernoulli’s equation",
+  "tex": "\\begin{gathered}P+\\tfrac12\\rho v^2\\\\+\\rho gh=\\text{const}\\end{gathered}",
+  "legend": [
+   "P = work",
+   "½ρv² = moving",
+   "ρgh = height"
+  ],
+  "back": "Energy of each cubic metre. Steady, no friction, not squeezed.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "efflux",
+  "kind": "figure",
+  "title": "How fast is the jet?",
+  "svg": "ref: notes#efflux",
+  "back": "√(2gh), like a fall from the surface. Density cancels.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "magnus",
+  "kind": "compare",
+  "title": "Why does the ball curve?",
+  "svg": "ref: notes#magnus",
+  "back": "Spin crowds the air on one side. Low pressure there, and the ball follows.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "stokes",
+  "kind": "process",
+  "title": "When does the speed settle?",
+  "svg": "ref: notes#stokes",
+  "back": "Drag 6πηav + upthrust = weight. Final speed goes with a².",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "film",
+  "kind": "figure",
+  "title": "Why 2l?",
+  "svg": "ref: notes#film",
+  "back": "A film has two faces: S = F/2l.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "contact",
+  "kind": "compare",
+  "title": "Wet or not?",
+  "svg": "ref: notes#contact",
+  "back": "Acute: wets. Obtuse: beads. Measured inside the liquid.",
+  "stars": 3,
+  "tags": [
+   "compare"
+  ]
+ },
+ {
+  "id": "bubbles",
+  "kind": "compare",
+  "title": "Two or four?",
+  "svg": "ref: notes#bubbles",
+  "back": "One surface 2S/r, two surfaces 4S/r.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "capillary",
+  "kind": "figure",
+  "title": "Why higher in the thin tube?",
+  "svg": "ref: notes#capillary",
+  "back": "h = 2S cos θ/(aρg): half the radius, twice the height.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ }
+]

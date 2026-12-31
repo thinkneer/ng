@@ -5876,6 +5876,29 @@
    ]
   },
   {
+   "id": "stokes-law",
+   "word": "Stokes’ law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STOHKS law",
+   "short": "drag on a small slow ball: 6πηav",
+   "senses": [
+    {
+     "meaning": "The viscous drag on a small sphere moving slowly through a fluid is 6π times viscosity, radius and speed.",
+     "example": "Stokes’ law explains why mist hangs in the air.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after the physicist George Gabriel Stokes (1819–1903).",
+   "related": [
+    "viscosity",
+    "terminal-velocity"
+   ]
+  },
+  {
    "id": "stopping-potential",
    "word": "stopping potential",
    "kind": "term",
@@ -6029,6 +6052,28 @@
    "origin": "The psychologist William James first wrote of the 'stream of thought' or consciousness in 1890; Virginia Woolf and James Joyce used it in fiction.",
    "related": [
     "genre"
+   ]
+  },
+  {
+   "id": "streamline",
+   "word": "streamline",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STREEM-line",
+   "short": "the path of a particle in a steady flow",
+   "senses": [
+    {
+     "meaning": "A curve in a steady flow whose tangent at every point gives the direction of the velocity there. Streamlines never cross.",
+     "example": "The streamlines crowd together where the pipe is narrow.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "laminar-flow",
+    "turbulent-flow"
    ]
   },
   {
@@ -6936,6 +6981,49 @@
    ]
   },
   {
+   "id": "surface-energy",
+   "word": "surface energy",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-fiss EN-er-jee",
+   "short": "the extra energy of each unit of surface",
+   "senses": [
+    {
+     "meaning": "The extra energy that molecules at a surface have compared with those inside, for each unit of area.",
+     "example": "Two drops that join give up surface energy.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "surface-tension"
+   ]
+  },
+  {
+   "id": "surface-tension",
+   "word": "surface tension",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SUR-fiss TEN-shun",
+   "short": "the pull along the skin of a liquid",
+   "senses": [
+    {
+     "meaning": "The force per unit length that acts along the surface of a liquid, equal to its surface energy per unit area.",
+     "example": "Surface tension lets a pond skater stand on water.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "surface-energy",
+    "meniscus"
+   ]
+  },
+  {
    "id": "surfactant",
    "word": "surfactant",
    "kind": "term",
@@ -6949,6 +7037,14 @@
      "subject": "chemistry",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "A substance that lowers surface tension. The one made in the lungs keeps the small air sacs from collapsing.",
+     "example": "Babies born very early may lack surfactant.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
