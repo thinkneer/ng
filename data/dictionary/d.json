@@ -3089,6 +3089,28 @@
    ]
   },
   {
+   "id": "discriminant",
+   "word": "discriminant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dis-KRIM-ih-nunt",
+   "short": "b² − 4ac, which decides what kind of roots a quadratic has",
+   "senses": [
+    {
+     "meaning": "The number D = b² − 4ac of the equation ax² + bx + c = 0. Positive: two real roots; zero: one double root; negative: two conjugate complex roots.",
+     "example": "For x² − 4x + 5 = 0 the discriminant is −4.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin discriminare, 'to tell apart': it tells the cases apart.",
+   "related": [
+    "quadratic-equation"
+   ]
+  },
+  {
    "id": "disdain",
    "word": "disdain",
    "kind": "word",
@@ -3510,6 +3532,7 @@
      "example": "(A + B)² = A² + AB + BA + B² comes from the distributive law.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }

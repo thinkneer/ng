@@ -5354,6 +5354,28 @@
    ]
   },
   {
+   "id": "argand-plane",
+   "word": "Argand plane",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AR-gand playn",
+   "short": "the plane in which a + ib is the point (a, b)",
+   "senses": [
+    {
+     "meaning": "The coordinate plane used to draw complex numbers: the real part is measured across, the imaginary part up. Also called the complex plane.",
+     "example": "In the Argand plane the conjugate of a number is its mirror image.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Jean-Robert Argand, who published the picture in 1806; Wessel had it before him.",
+   "related": [
+    "complex-number"
+   ]
+  },
+  {
    "id": "armature",
    "word": "armature",
    "kind": "term",
@@ -7042,6 +7064,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
@@ -7291,7 +7314,8 @@
      "example": "The additive inverse of 3/4 is −3/4, because 3/4 + (−3/4) = 0.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

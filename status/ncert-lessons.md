@@ -389,49 +389,26 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Videos: Khan Academy's per-chapter sitemap.xml lists YouTube ids; oEmbed also shows which are MCAT or college clips (drop them). oEmbed refuses fast repeats: one every few seconds.
 - A one-letter dictionary link (`[[g|…]]`) does not become a link.
 
+### Class 11 Physics ch-12 to ch-14 and Maths ch-01 to ch-03, new chapters (condensed 31 Dec 2026)
+- One question a chapter again: *how many, how fast?* (kinetic theory) · *where is home?* (oscillations) · *what moves on, what only swings?* (waves) · *in or out?* (sets) · *does every x have exactly one y?* (functions) · *how far round the circle?* (trigonometry).
+- One test object with round numbers from first to last section (nitrogen at 300 K; a rope of 10 N and 0.10 kg/m; the sets inside 1 to 12; one point on the unit circle) lets a student check each law by eye before proving it.
+- Picture before formula: the reference circle before v and a; a photograph over place beside a film over time before v = νλ; a bag inside a bag for ∈ and ⊂; two small sets with one member left over on each side for domain, codomain and range.
+- Turn a feared question into a short checklist: "two gates" for a domain, "three ways" to a range, "name, then sign" for allied angles, "which length goes in?" for swings.
+- Check a book's sign by putting in the place where it must hold; work out every `ng-numerical` once by hand (two had a wrong factor that build-index cannot see).
+- Read the CBSE line beside the book: some topics are only in one of them, some are formative only.
+- Class 11 Maths PDFs reflow with `maths: true`; the box map fails. If ncert.nic.in resets the connection, Drive has the PDF.
+- Breaks silently, look at 390 px: `[[…]]` inside any `ng-` block; `|` in `ng-graph` labels; bold round a sign (`**+**ωt`); "1. … 2. …" on one line; four-column tables; symbols in tip titles; signs outside `$…$` without no-break spaces; a long inline formula before a comma or full stop (no `.math-wide` on any page). Dictionary `forms` is a list.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+_Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
-**2026-12-31 19:40 UTC · Class 11 Maths ch-03**
-- One point walking round the unit circle carries all of trigonometry: height = sine (gold), across = cosine (blue), kept in every drawing, graph and card.
-- Allied angles in two steps, name first (half turn keeps it, quarter turn swaps it), then the sign of the old function: no table to learn.
-- A long inline formula before a comma or full stop gets a line of its own and leaves the mark stranded. Put it in `$$…$$` or in plain words. Quick test at 390 px: no `.math-wide` element on Read, Sheets and Must know.
-- `[[…]]` inside any `ng-` block shows its brackets, and no check catches it: grep the blocks before publishing.
-
-**2026-12-31 18:40 UTC · Class 11 Maths ch-02**
-- Two small sets with one member left over on each side (5 has no partner, 7 is not reached) show domain, codomain, range and both ways to fail as a function in one picture.
-- "Two gates" (no 0 below, no negative under a root) and "three ways to the range" turn the most feared question into a checklist.
-- Read the CBSE line beside the book: exponential and logarithmic graphs are in the syllabus and not in the chapter.
-- `|` inside `ng-graph` labels and `[[ ]]` as part of a cell break blocks silently: write "the V", hide whole cells only.
-- Pins on a staircase hide its dots and rings: put them beside the end they name. ncert.nic.in reset every connection; Drive had the PDF.
-
-**2026-12-31 17:42 UTC · Class 11 Maths ch-01 (first Class 11 Maths chapter)**
-- One yes-or-no question ("in or out?") carries the whole chapter: every sign is that question joined by or, and, not.
-- The same small sets (1 to 12) under every operation let a student check a law by eye before proving it.
-- "∈ looks at the thing, ⊂ takes off its braces" with one drawn bag inside a bag settles the hardest slip of the chapter.
-- Class 11 Maths PDFs do reflow: a recipe with `maths: true` links all numbered sections, though the box map fails. Try one for each chapter.
-- Signs outside `$…$` need no-break spaces round them, or "A ⊂ B" splits over two lines. A pin beside a small label needs its own free corner: look at each pinned figure on the phone.
-
-**2026-12-31 16:40 UTC · Class 11 Physics ch-14 (last Physics chapter)**
-- Two graphs side by side (a photograph over place, a film of one point over time) before v = νλ end the usual mix-up of wavelength and period.
-- "The source decides ν, the medium decides v, λ is what is left" as three short lines answers most reasoning questions of the chapter.
-- One rope with round numbers (10 N, 0.10 kg/m, 10 m/s) lets every formula be checked in the head.
-- Check a sign by putting in the place where it must hold: the book's wave from a fixed end does not cancel at x = 0, so the notes give the rule in words.
-- A four-column table is too wide for 360 px; three columns fit. Dictionary `forms` is a list, never a plain string.
-
-**2026-12-31 15:36 UTC · Class 11 Physics ch-13**
-- Calling the mean position "home" from the first line made signs easy: every arrow for F and a points home, so the minus sign explains itself.
-- The reference circle comes before v and a: then velocity and acceleration are read off a picture, and calculus is only the check.
-- One picture per kind of swing (spring, bob, cork, U-tube), then a table "which length goes in?", replaces five formulas by one.
-- Bold around a sign (`**+**ωt`) shows raw stars, and "1. … 2. …" on one line is one list item: only the phone picture showed it; content-check passed.
-
-**2026-12-31 14:43 UTC · Class 11 Physics ch-12**
-- Every relation of kinetic theory became easy once it was read as "how many" times "how fast": let students tag n and v in each formula before they put numbers in.
-- One test gas (nitrogen at 300 K, 100 kPa) from first to last section lets a student check each new number against the one before.
-- N, n and μ (or k and R) are the real trap, not the algebra: give the moles-or-molecules tip before the first numerical.
-- Work out every `ng-numerical` once by hand: two of mine had a wrong factor that build-index cannot see.
-- Phone pictures at 390 px caught pins on labels and a capitalised symbol in a tip title that content-check passed.
+**2026-12-31 20:53 UTC · Class 11 Maths ch-04**
+- A complex number drawn as an arrow makes every rule visible: add = walk on, times i = a quarter turn, conjugate = mirror, modulus = length. Algebra then only confirms the picture.
+- One pair (3 + i and 1 + 2i) gives whole numbers for sum, product, quotient and moduli, so results can be compared all through the chapter.
+- Put the full stop or comma inside `$…$`: it can then never be stranded on the next line.
+- Labels beside a line that slopes towards them collide at phone size: put them where the lines are widest apart.
+- Wikimedia refuses pictures after a few tries (429, then its robot policy): publish the event without one and say so in the status file.

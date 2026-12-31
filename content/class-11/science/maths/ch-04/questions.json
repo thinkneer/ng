@@ -1,0 +1,917 @@
+[
+ {
+  "id": "mat11-04-q01",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$i^{99}$ is equal to",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$i$",
+   "$-i$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $99=4\\times24+3{,}$ so $i^{99}=i^3=-i.$",
+  "hint": "Divide by 4 and look at the rest.",
+  "topic": "Powers of i",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q02",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The conjugate of $-4-7i$ is",
+  "options": [
+   "$4+7i$",
+   "$-4+7i$",
+   "$4-7i$",
+   "$-7-4i$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Only the sign of the imaginary part changes. Option A is the negative.",
+  "hint": "A mirror on the real axis.",
+  "topic": "Conjugate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q03",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The modulus of $5-12i$ is",
+  "options": [
+   "$13$",
+   "$-7$",
+   "$17$",
+   "$\\sqrt{119}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $\\sqrt{25+144}=\\sqrt{169}=13.$",
+  "hint": "Pythagoras with the parts 5 and −12.",
+  "topic": "Modulus",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q04",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$\\sqrt{-3}\\times\\sqrt{-12}$ is equal to",
+  "options": [
+   "$6$",
+   "$6i$",
+   "$-6$",
+   "$-6i$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $i\\sqrt3\\times i\\sqrt{12}=i^2\\sqrt{36}=-6.$",
+  "hint": "Take i out of each root first.",
+  "topic": "Roots of negative numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q05",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The arrow from 0 to $2+3i$ is turned by $90^\\circ$ anticlockwise. It now ends at",
+  "options": [
+   "$3-2i$",
+   "$-2+3i$",
+   "$-3+2i$",
+   "$-3-2i$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $i(2+3i)=2i+3i^2=-3+2i.$",
+  "hint": "Which multiplication is a quarter turn?",
+  "topic": "Multiplying by i",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q06",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If $(x+2)+i(y-1)=5-3i$ with real $x,y{,}$ then $x+y$ is",
+  "options": [
+   "$5$",
+   "$1$",
+   "$-1$",
+   "$7$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $x+2=5$ gives $x=3{,}$ and $y-1=-3$ gives $y=-2.$ The sum is 1.",
+  "hint": "Two equations in one.",
+  "topic": "Equality",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q07",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The multiplicative inverse of $1-i$ is",
+  "options": [
+   "$1+i$",
+   "$\\dfrac{1+i}2$",
+   "$\\dfrac{1-i}2$",
+   "$-1+i$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Conjugate over modulus squared: $\\dfrac{1+i}{1+1}.$",
+  "hint": "Conjugate over modulus squared.",
+  "topic": "Multiplicative inverse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q08",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "$(1-i)^6$ is equal to",
+  "options": [
+   "$8i$",
+   "$-8i$",
+   "$8$",
+   "$-8$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $(1-i)^2=-2i{,}$ and $(-2i)^3=-8i^3=8i.$",
+  "hint": "Square first, then cube.",
+  "topic": "Powers and identities",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q09",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The least positive integer $m$ with $\\left(\\dfrac{1-i}{1+i}\\right)^m=-1$ is",
+  "options": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $\\dfrac{1-i}{1+i}=\\dfrac{(1-i)^2}2=-i{,}$ and $(-i)^2=-1{,}$ while $(-i)^1\\ne-1.$",
+  "hint": "Simplify the fraction before raising it.",
+  "topic": "Powers of i",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q10",
+  "chapter": "ch-04",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The modulus of $\\dfrac{(3-4i)^2}{4+3i}$ is",
+  "options": [
+   "$1$",
+   "$5$",
+   "$25$",
+   "$\\sqrt5$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $\\dfrac{5^2}5=5.$ Nothing needs to be multiplied out.",
+  "hint": "The modulus goes through powers and quotients.",
+  "topic": "Modulus rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q11",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** $4+3i$ is greater than $3+i.$<br>**Reason (R):** $|4+3i|$ is greater than $|3+i|.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true: $5>\\sqrt{10}.$ A has no meaning, since complex numbers that are not real have no order. Only the moduli can be compared.",
+  "hint": "Is there an order in the plane?",
+  "topic": "Order",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q12",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** $\\sqrt{-4}\\times\\sqrt{-25}=-10.$<br>**Reason (R):** For $a>0{,}$ $\\sqrt{-a}=i\\sqrt a.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** With R the product is $2i\\times5i=10i^2=-10.$ So R is true and gives exactly the reason for A.",
+  "hint": "Use R to work out A.",
+  "topic": "Roots of negative numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q13",
+  "chapter": "ch-04",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** $z\\bar z$ is real for every complex number $z.$<br>**Reason (R):** $z+\\bar z$ is real for every complex number $z.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $z\\bar z=a^2+b^2$ and $z+\\bar z=2a$ are both real. But the sum says nothing about the product, so R does not explain A.",
+  "hint": "Check each alone, then ask: does R give the reason?",
+  "topic": "Conjugate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q14",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Express $(-4i)\\left(\\dfrac12i\\right)^3$ in the form $a+ib.$",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n$$\\left(\\frac12i\\right)^3=\\frac18i^3=-\\frac18i$$\n\n$$(-4i)\\left(-\\frac18i\\right)=\\frac12i^2=-\\frac12$$\n\n$$\\boxed{-\\frac12+0i}$$\n\n:::tip Your answer must contain\n- <u>i³ = −i</u>\n- the form a + ib, with 0 as imaginary part\n:::\n\n**Marks are lost for:** cubing i but not the one half.",
+  "scheme": [
+   {
+    "step": "$\\left(\\frac12i\\right)^3=-\\frac18i$",
+    "marks": 1
+   },
+   {
+    "step": "$-\\frac12+0i$",
+    "marks": 1
+   }
+  ],
+  "hint": "Cube the bracket first.",
+  "topic": "Powers of i",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q15",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "If $3x+i(2x-y)=12+3i{,}$ where $x$ and $y$ are real numbers, find $x$ and $y.$",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nComparing <u>real parts</u>: $3x=12{,}$ so $x=4.$\n\nComparing <u>imaginary parts</u>: $2x-y=3{,}$ so $8-y=3.$\n\n$$\\boxed{x=4,\\ y=5}$$\n\n:::tip Your answer must contain\n- both comparisons in words\n- both values\n:::\n\n**Marks are lost for:** not saying that x and y are real, the reason why you may compare.",
+  "scheme": [
+   {
+    "step": "Real parts, $x=4$",
+    "marks": 1
+   },
+   {
+    "step": "Imaginary parts, $y=5$",
+    "marks": 1
+   }
+  ],
+  "hint": "Compare the real parts first.",
+  "topic": "Equality",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q16",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the multiplicative inverse of $\\sqrt5+2i.$",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nLet $z=\\sqrt5+2i.$ Then $\\bar z=\\sqrt5-2i$ and\n\n$$|z|^2=(\\sqrt5)^2+2^2=9$$\n\n$$z^{-1}=\\frac{\\bar z}{|z|^2}=\\boxed{\\frac{\\sqrt5}9-\\frac29i}$$\n\n:::tip Your answer must contain\n- the conjugate\n- the <u>square</u> of the modulus\n:::\n\n**Marks are lost for:** dividing by 3 instead of 9.",
+  "scheme": [
+   {
+    "step": "$\\bar z$ and $|z|^2=9$",
+    "marks": 1
+   },
+   {
+    "step": "Inverse",
+    "marks": 1
+   }
+  ],
+  "hint": "Conjugate over modulus squared.",
+  "topic": "Multiplicative inverse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q17",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Express $\\dfrac{4+3i}{1-2i}$ in the form $a+ib.$",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nMultiply top and bottom by the <u>conjugate of the denominator</u>, $1+2i{:}$\n\n$$\\begin{aligned}&\\frac{(4+3i)(1+2i)}{1^2+2^2}\\\\[4pt]&=\\frac{4+8i+3i-6}5\\end{aligned}$$\n\n$$\\boxed{-\\frac25+\\frac{11}5i}$$\n\n:::tip Your answer must contain\n- the factor on top and below\n- −6 from 6i²\n:::\n\n**Marks are lost for:** writing 1 − 4 = −3 in the denominator.",
+  "scheme": [
+   {
+    "step": "Conjugate, denominator 5",
+    "marks": 1
+   },
+   {
+    "step": "$-\\frac25+\\frac{11}5i$",
+    "marks": 1
+   }
+  ],
+  "hint": "Conjugate of the bottom.",
+  "topic": "Division",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q18",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Show that $(1+i)(1+2i)(1+3i)$ is a real number. Check your result with moduli.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$(1+i)(1+2i)=1+2i+i-2=-1+3i$\n\n$(-1+3i)(1+3i)=-1-3i+3i-9$\n\n$$\\boxed{-10}$$\n\nThe imaginary part is 0, so the product is <u>real</u>.\n\n**Check:** $\\sqrt2\\times\\sqrt5\\times\\sqrt{10}=\\sqrt{100}=10=|-10|.$\n\n:::tip Your answer must contain\n- the product of two brackets first\n- imaginary part 0\n- the check with moduli\n:::\n\n**Marks are lost for:** forgetting that −10 has the modulus 10.",
+  "scheme": [
+   {
+    "step": "Product $-10$",
+    "marks": 1
+   },
+   {
+    "step": "Imaginary part 0 and the check",
+    "marks": 1
+   }
+  ],
+  "hint": "Two brackets first.",
+  "topic": "Product and modulus",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q19",
+  "chapter": "ch-04",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For $z=-2+3i$ show $z{,}$ $\\bar z{,}$ $-z$ and $iz$ in one Argand plane. Which of them is a mirror image of $z{,}$ which is $z$ after a turn?",
+  "model_answer": "*How much to write: 4 numbers and a figure · 4 minutes.*\n\n$\\bar z=-2-3i{,}$ $\\ -z=2-3i$\n\n$iz=-2i+3i^2=-3-2i$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 232\" role=\"img\" aria-label=\"The points −2 + 3i, −2 − 3i, 2 − 3i and −3 − 2i\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M34,199L34,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M63,199L63,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M92,199L92,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M121,199L121,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M150,199L150,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M179,199L179,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M208,199L208,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M237,199L237,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,199L237,199\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,170L237,170\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,141L237,141\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,112L237,112\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,83L237,83\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,54L237,54\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,25L237,25\" stroke-width=\"1\" stroke-opacity=\"0.13\"/><path d=\"M34,112L250.5,112\" stroke-opacity=\"0.55\"/><path d=\"M245,109.6L250.5,112L245,114.4\" stroke-opacity=\"0.55\"/><path d=\"M150,199L150,11.5\" stroke-opacity=\"0.55\"/><path d=\"M147.6,17L150,11.5L152.4,17\" stroke-opacity=\"0.55\"/><text x=\"252.5\" y=\"127\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">Re</text><text x=\"143\" y=\"19.5\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">Im</text><path d=\"M150,112L92,25\" class=\"u\" stroke-width=\"3\"/><path d=\"M93.3,32.9L92,25L98.8,29.3\" class=\"u\" stroke-width=\"3\"/><text x=\"83\" y=\"29\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">z</text><path d=\"M150,112L92,199\"/><path d=\"M98.8,194.7L92,199L93.3,191.1\"/><text x=\"100\" y=\"211\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">conjugate</text><path d=\"M150,112L208,199\"/><path d=\"M206.7,191.1L208,199L201.2,194.7\"/><text x=\"217\" y=\"203\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">−z</text><path d=\"M150,112L63,170\" stroke=\"#E0B400\" stroke-width=\"3\"/><path d=\"M70.9,168.7L63,170L67.3,163.2\" stroke=\"#E0B400\" stroke-width=\"3\"/><text x=\"54\" y=\"174\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">iz</text></svg>\n<figcaption>z and its three relatives.</figcaption>\n</figure>\n\n$\\bar z$ is the <u>mirror image in the real axis</u>. $-z$ is $z$ after a half turn, $iz$ after a <u>quarter turn anticlockwise</u>.\n\n:::tip Your answer must contain\n- axes named real and imaginary\n- four labelled points\n- mirror and turns named\n:::\n\n**Marks are lost for:** mixing up the conjugate and the negative.",
+  "scheme": [
+   {
+    "step": "Four points",
+    "marks": 1
+   },
+   {
+    "step": "Mirror and turns",
+    "marks": 1
+   }
+  ],
+  "hint": "Work out the four numbers first.",
+  "topic": "Argand plane",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q20",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Express $\\left(\\dfrac12+2i\\right)^3$ in the form $a+ib.$",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nBy $(p+q)^3=p^3+3p^2q+3pq^2+q^3{:}$\n\n$$\\begin{aligned}&\\frac18+3\\cdot\\frac14\\cdot2i\\\\&\\ +3\\cdot\\frac12(2i)^2+(2i)^3\\end{aligned}$$\n\nWith <u>$(2i)^2=-4$</u> and <u>$(2i)^3=-8i$</u>:\n\n$$\\begin{aligned}&\\frac18+\\frac32i-6-8i\\end{aligned}$$\n\n$$\\boxed{-\\frac{47}8-\\frac{13}2i}$$\n\n:::tip Your answer must contain\n- the identity\n- the values of (2i)² and (2i)³\n- real and imaginary parts collected\n:::\n\n**Marks are lost for:** (2i)³ = 8i with the wrong sign.",
+  "scheme": [
+   {
+    "step": "Expansion",
+    "marks": 1
+   },
+   {
+    "step": "$(2i)^2=-4{,}$ $(2i)^3=-8i$",
+    "marks": 1
+   },
+   {
+    "step": "$-\\frac{47}8-\\frac{13}2i$",
+    "marks": 1
+   }
+  ],
+  "hint": "The cube of a sum, with b = 2i.",
+  "topic": "Identities",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q21",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the conjugate and the modulus of $\\dfrac{(2+3i)(1-i)}{3+i}.$",
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nTop: $(2+3i)(1-i)=2-2i+3i+3=5+i$\n\n$$\\begin{aligned}\\frac{5+i}{3+i}&=\\frac{(5+i)(3-i)}{10}\\\\[4pt]&=\\frac{16-2i}{10}=\\frac{8-i}5\\end{aligned}$$\n\nConjugate: $\\boxed{\\dfrac85+\\dfrac15i}$\n\nModulus:\n\n$$\\frac{\\sqrt{64+1}}5=\\boxed{\\frac{\\sqrt{65}}5}$$\n\n:::tip Your answer must contain\n- the standard form first\n- the conjugate\n- the modulus as a positive number\n:::\n\n**Marks are lost for:** giving the standard form when the conjugate was asked.",
+  "scheme": [
+   {
+    "step": "Standard form $\\frac{8-i}5$",
+    "marks": 1.5
+   },
+   {
+    "step": "Conjugate",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\frac{\\sqrt{65}}5$",
+    "marks": 1
+   }
+  ],
+  "hint": "Open the top, then use the conjugate of the bottom.",
+  "topic": "Conjugate and modulus",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q22",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the real numbers $x$ and $y$ if $(x-iy)(3+2i)$ is the conjugate of $8-i.$",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nThe conjugate of $8-i$ is <u>$8+i$</u>. So\n\n$$x-iy=\\frac{8+i}{3+2i}=\\frac{(8+i)(3-2i)}{13}$$\n\n$$=\\frac{24-16i+3i+2}{13}=2-i$$\n\nComparing parts: $x=2$ and $-y=-1.$\n\n$$\\boxed{x=2,\\ y=1}$$\n\n:::tip Your answer must contain\n- the equation with 8 + i\n- the division\n- −y compared with −1\n:::\n\n**Marks are lost for:** y = −1: the left side is x − iy.",
+  "scheme": [
+   {
+    "step": "$(x-iy)(3+2i)=8+i$",
+    "marks": 1
+   },
+   {
+    "step": "$x-iy=2-i$",
+    "marks": 1
+   },
+   {
+    "step": "$x=2{,}$ $y=1$",
+    "marks": 1
+   }
+  ],
+  "hint": "Write the equation, then divide by 3 + 2i.",
+  "topic": "Equality and conjugate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q23",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "If $a+ib=\\dfrac{(2x+i)^2}{x^2+3}$ with real $a,b,x{,}$ prove that $a^2+b^2=\\dfrac{(4x^2+1)^2}{(x^2+3)^2}.$",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nTake the <u>modulus of both sides</u>. The denominator is real and positive:\n\n$$|a+ib|=\\frac{|2x+i|^2}{x^2+3}$$\n\n$|2x+i|^2=(2x)^2+1^2=4x^2+1{,}$ so\n\n$$\\sqrt{a^2+b^2}=\\frac{4x^2+1}{x^2+3}$$\n\nSquaring:\n\n$$\\boxed{a^2+b^2=\\frac{(4x^2+1)^2}{(x^2+3)^2}}$$\n\n:::tip Your answer must contain\n- |z²| = |z|⁠²\n- the modulus of 2x + i\n- the last squaring\n:::\n\n**Marks are lost for:** expanding the square and losing time in the algebra.",
+  "scheme": [
+   {
+    "step": "Modulus of both sides",
+    "marks": 1
+   },
+   {
+    "step": "$|2x+i|^2=4x^2+1$",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   }
+  ],
+  "hint": "a² + b² is the square of a modulus.",
+  "topic": "Proof with moduli",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q24",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "If $|z|=1{,}$ show that $\\left|\\dfrac{z-2}{1-2z}\\right|=1.$",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nLet $z=x+iy$ with <u>$x^2+y^2=1$</u>.\n\n$$\\begin{aligned}|z-2|^2&=(x-2)^2+y^2\\\\&=1-4x+4=5-4x\\end{aligned}$$\n\n$$\\begin{aligned}|1-2z|^2&=(1-2x)^2+4y^2\\\\&=1-4x+4=5-4x\\end{aligned}$$\n\nThe two are equal. They are not 0, because $x\\le1.$ So the quotient of the moduli is\n\n$$\\boxed{1}$$\n\n:::tip Your answer must contain\n- z = x + iy with x² + y² = 1\n- both squares\n- why the denominator is not 0\n:::\n\n**Marks are lost for:** testing one number such as z = i instead of proving it.",
+  "scheme": [
+   {
+    "step": "$|z-2|^2=5-4x$",
+    "marks": 1
+   },
+   {
+    "step": "$|1-2z|^2=5-4x$",
+    "marks": 1
+   },
+   {
+    "step": "Quotient 1 with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Put z = x + iy and compare the squares of the moduli.",
+  "topic": "Proof with moduli",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q25",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "If $z_1=3-i$ and $z_2=1+2i{,}$ find $\\left|\\dfrac{z_1+z_2+1}{z_1-z_2+i}\\right|.$",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nTop: $3-i+1+2i+1=5+i$\n\nBottom: $3-i-1-2i+i=2-2i$\n\n<u>Modulus of a quotient = quotient of the moduli:</u>\n\n$$\\frac{|5+i|}{|2-2i|}=\\frac{\\sqrt{26}}{\\sqrt8}=\\sqrt{\\frac{13}4}$$\n\n$$\\boxed{\\frac{\\sqrt{13}}2}$$\n\n:::tip Your answer must contain\n- both numbers in standard form\n- the rule for quotients\n:::\n\n**Marks are lost for:** dividing first: right, but three times as long.",
+  "scheme": [
+   {
+    "step": "$5+i$ and $2-2i$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac{\\sqrt{26}}{\\sqrt8}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac{\\sqrt{13}}2$",
+    "marks": 1
+   }
+  ],
+  "hint": "Top and bottom separately, then the modulus of the quotient.",
+  "topic": "Modulus rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q26",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Solve $2x^2-6x+5=0$ in complex numbers and check the sum and the product of the roots.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$D=36-40=-4{,}$ so $\\sqrt D=2i.$\n\n$$x=\\frac{6\\pm2i}4=\\boxed{\\frac{3\\pm i}2}$$\n\nThe roots are <u>conjugates</u>.\n\n**Sum:** $\\dfrac{3+i+3-i}2=3=-\\dfrac ba$\n\n**Product:** $\\dfrac{9+1}4=\\dfrac52=\\dfrac ca$\n\n:::tip Your answer must contain\n- D = −4\n- √D = 2i\n- sum and product\n:::\n\n**Marks are lost for:** writing “no solution”: that is true only for real numbers.",
+  "scheme": [
+   {
+    "step": "$D=-4{,}$ $\\sqrt D=2i$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac{3\\pm i}2$",
+    "marks": 1
+   },
+   {
+    "step": "Sum and product",
+    "marks": 1
+   }
+  ],
+  "hint": "D is negative: take i out of its root.",
+  "topic": "Quadratic equations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q27",
+  "chapter": "ch-04",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Evaluate $\\left[i^{21}+\\left(\\dfrac1i\\right)^{30}\\right]^3$ and give its modulus.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$i^{21}=i{,}$ since $21=4\\times5+1.$\n\n$i^{30}=i^2=-1{,}$ so $\\dfrac1{i^{30}}=-1.$\n\nThe bracket is $-1+i.$\n\n$$(-1+i)^2=1-2i-1=-2i$$\n\n$$(-2i)(-1+i)=2i-2i^2$$\n\n$$\\boxed{2+2i}$$\n\nModulus: $\\sqrt{4+4}=2\\sqrt2{,}$ the same as $(\\sqrt2)^3.$\n\n:::tip Your answer must contain\n- both powers with their rest\n- square first, then the third factor\n- the modulus\n:::\n\n**Marks are lost for:** (1/i)³⁰ = 1.",
+  "scheme": [
+   {
+    "step": "Bracket $-1+i$",
+    "marks": 1
+   },
+   {
+    "step": "$2+2i$",
+    "marks": 1
+   },
+   {
+    "step": "$2\\sqrt2$",
+    "marks": 1
+   }
+  ],
+  "hint": "Each power alone, by its rest modulo 4.",
+  "topic": "Powers of i",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q28",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Prove that $|z_1z_2|=|z_1|\\,|z_2|$ for any two complex numbers. Use it to write 85 as a sum of two squares in two different ways.",
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\n**Proof.** Let $z_1=a+ib$ and $z_2=c+id.$ Then\n\n$$z_1z_2=(ac-bd)+i(ad+bc)$$\n\n$$\\begin{aligned}|z_1z_2|^2&=(ac-bd)^2+(ad+bc)^2\\\\&=a^2c^2+b^2d^2\\\\&\\ \\ +a^2d^2+b^2c^2\\\\&=(a^2+b^2)(c^2+d^2)\\end{aligned}$$\n\nThe terms $\\mp2abcd$ cancel. So <u>$|z_1z_2|^2=|z_1|^2|z_2|^2$</u>. Moduli are not negative, so the roots are equal as well.\n\n**Use.** $5=|1+2i|^2$ and $17=|4+i|^2.$\n\n$$(1+2i)(4+i)=2+9i$$\n\n$$(1-2i)(4+i)=6-7i$$\n\n$$\\boxed{\\begin{aligned}85&=2^2+9^2\\\\&=6^2+7^2\\end{aligned}}$$\n\n:::tip Your answer must contain\n- the product in standard form\n- the cancelling of 2abcd\n- why the root may be taken\n- conjugate of one factor for the second way\n:::\n\n**Marks are lost for:** “proving” with one pair of numbers.",
+  "scheme": [
+   {
+    "step": "Product in standard form",
+    "marks": 1
+   },
+   {
+    "step": "Expansion and factors",
+    "marks": 1.5
+   },
+   {
+    "step": "Root, moduli not negative",
+    "marks": 0.5
+   },
+   {
+    "step": "$2^2+9^2$",
+    "marks": 1
+   },
+   {
+    "step": "$6^2+7^2$",
+    "marks": 1
+   }
+  ],
+  "hint": "Square both sides. 85 = 5 × 17.",
+  "topic": "Modulus rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q29",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "If $x+iy=(a+ib)^3$ with real $a,b\\ne0{,}$ prove that $\\dfrac xa+\\dfrac yb=4(a^2-b^2).$ Verify it for $a=2,\\ b=1.$",
+  "model_answer": "*How much to write: 9 lines · 8 minutes.*\n\n$$\\begin{aligned}(a+ib)^3&=a^3+3a^2(ib)\\\\&\\ \\ +3a(ib)^2+(ib)^3\\\\&=(a^3-3ab^2)\\\\&\\ \\ +i(3a^2b-b^3)\\end{aligned}$$\n\nComparing <u>real and imaginary parts</u>:\n\n$x=a^3-3ab^2{,}$ so $\\dfrac xa=a^2-3b^2$\n\n$y=3a^2b-b^3{,}$ so $\\dfrac yb=3a^2-b^2$\n\nAdding:\n\n$$\\boxed{\\frac xa+\\frac yb=4a^2-4b^2=4(a^2-b^2)}$$\n\n**Check:** $(2+i)^3=8+12i-6-i=2+11i$\n\n$\\dfrac22+\\dfrac{11}1=12$ and $4(4-1)=12.$ <mark>Both sides agree.</mark>\n\n:::tip Your answer must contain\n- the expansion with i² = −1 and i³ = −i\n- both quotients\n- the check with 2 + 11i\n:::\n\n**Marks are lost for:** losing the minus of (ib)³ = −ib³.",
+  "scheme": [
+   {
+    "step": "Expansion",
+    "marks": 1.5
+   },
+   {
+    "step": "Comparison and quotients",
+    "marks": 1.5
+   },
+   {
+    "step": "Sum",
+    "marks": 0.5
+   },
+   {
+    "step": "$(2+i)^3=2+11i$",
+    "marks": 1
+   },
+   {
+    "step": "Both sides 12",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Expand, compare the parts, divide by a and by b.",
+  "topic": "Comparing parts",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q30",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Let $z=1+2i.$ (a) Find $z^2{,}$ $\\dfrac1z$ and $\\dfrac z{\\bar z}$ in the form $a+ib.$ (b) Show that $\\left|\\dfrac z{\\bar z}\\right|=1$ for every $z\\ne0.$ (c) What does this say about the point of $\\dfrac z{\\bar z}$ in the Argand plane?",
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\n**(a)** $z^2=1+4i-4=\\boxed{-3+4i}$\n\n$$\\frac1z=\\frac{\\bar z}{|z|^2}=\\boxed{\\frac15-\\frac25i}$$\n\n$$\\frac z{\\bar z}=\\frac{z\\cdot z}{\\bar z\\cdot z}=\\frac{z^2}{|z|^2}=\\boxed{-\\frac35+\\frac45i}$$\n\n**(b)** For $z=a+ib{:}$ $|\\bar z|=\\sqrt{a^2+(-b)^2}=|z|.$ <u>A number and its conjugate have the same modulus.</u> So\n\n$$\\left|\\frac z{\\bar z}\\right|=\\frac{|z|}{|\\bar z|}=1$$\n\n**(c)** Its distance from 0 is 1: the point lies on the <u>circle of radius 1 about 0</u>. For our $z{:}$ $\\left(\\frac35\\right)^2+\\left(\\frac45\\right)^2=1.$\n\n:::tip Your answer must contain\n- z² used for z/z̄\n- |z̄| = |z| with a reason\n- the circle of radius 1\n:::\n\n**Marks are lost for:** showing (b) only for z = 1 + 2i.",
+  "scheme": [
+   {
+    "step": "$z^2$",
+    "marks": 0.5
+   },
+   {
+    "step": "$\\frac1z$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac z{\\bar z}$",
+    "marks": 1
+   },
+   {
+    "step": "Proof for every $z$",
+    "marks": 1.5
+   },
+   {
+    "step": "Circle of radius 1",
+    "marks": 1
+   }
+  ],
+  "hint": "z divided by its conjugate is z² divided by |z|⁠².",
+  "topic": "Mixed",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q31",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Let $z\\ne-1.$ If $\\dfrac{z-1}{z+1}$ is purely imaginary, prove that $|z|=1.$ Check the converse with $z=\\dfrac{3+4i}5.$",
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\nThe conjugate of $z+1$ is $\\bar z+1.$ So\n\n$$\\frac{z-1}{z+1}=\\frac{(z-1)(\\bar z+1)}{|z+1|^2}$$\n\n$$(z-1)(\\bar z+1)=|z|^2-1+(z-\\bar z)$$\n\n$z-\\bar z=2ib$ is purely imaginary. So the <u>real part</u> of the fraction is\n\n$$\\frac{|z|^2-1}{|z+1|^2}$$\n\nA purely imaginary number has real part 0. Hence $|z|^2=1{,}$ and\n\n$$\\boxed{|z|=1}$$\n\n**Check:** $z=\\dfrac{3+4i}5$ has $|z|=1{,}$ and\n\n$$\\begin{aligned}\\frac{z-1}{z+1}&=\\frac{-2+4i}{8+4i}\\\\[4pt]&=\\frac{(-2+4i)(8-4i)}{80}\\\\[4pt]&=\\frac{40i}{80}=\\frac i2\\end{aligned}$$\n\npurely imaginary, as expected.\n\n:::tip Your answer must contain\n- the conjugate of z + 1\n- the product split into real and imaginary part\n- real part = 0\n- the check\n:::\n\n**Marks are lost for:** proving it backwards only: |z| = 1 was to be shown.",
+  "scheme": [
+   {
+    "step": "Conjugate of the denominator",
+    "marks": 1
+   },
+   {
+    "step": "Product split",
+    "marks": 1.5
+   },
+   {
+    "step": "Real part 0, $|z|=1$",
+    "marks": 1
+   },
+   {
+    "step": "Check, $\\frac i2$",
+    "marks": 1.5
+   }
+  ],
+  "hint": "Multiply top and bottom by the conjugate of z + 1.",
+  "topic": "Proof with conjugates",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q32",
+  "chapter": "ch-04",
+  "type": "la5",
+  "marks": 5,
+  "stars": 1,
+  "stem": "Around 1572 Bombelli puzzled over $x^3=15x+4.$ The old formula gives $x=\\sqrt[3]{2+\\sqrt{-121}}+\\sqrt[3]{2-\\sqrt{-121}}.$ (a) Write both roots of $-121$ with $i$ and show that $(2+i)^3=2+11i.$ (b) What is the other cube, and what is $x$? (c) Check $x{,}$ and find the other two roots. Are they real?",
+  "model_answer": "*How much to write: 11 lines · 10 minutes.*\n\n**(a)** $\\sqrt{-121}=11i.$ So the numbers under the cube roots are $2+11i$ and $2-11i.$\n\n$$(2+i)^3=8+12i-6-i=2+11i$$\n\n**(b)** Change every $i$ into $-i{:}$ <u>$(2-i)^3=2-11i$</u>. So\n\n$$x=(2+i)+(2-i)=\\boxed4$$\n\n**(c)** $4^3=64$ and $15\\times4+4=64.$ Correct.\n\nDivide $x^3-15x-4$ by $x-4{:}$\n\n$$x^2+4x+1=0$$\n\n$$x=\\frac{-4\\pm\\sqrt{12}}2=\\boxed{-2\\pm\\sqrt3}$$\n\n<mark>All three roots are real, but the formula reaches 4 only by way of complex numbers.</mark>\n\n:::tip Your answer must contain\n- 11i\n- the cube worked out\n- the conjugate cube\n- the quadratic x² + 4x + 1\n:::\n\n**Marks are lost for:** cubing term by term: 2³ + i³.",
+  "scheme": [
+   {
+    "step": "$11i$ and $(2+i)^3$",
+    "marks": 1.5
+   },
+   {
+    "step": "$(2-i)^3$ and $x=4$",
+    "marks": 1
+   },
+   {
+    "step": "Check",
+    "marks": 0.5
+   },
+   {
+    "step": "$x^2+4x+1=0$",
+    "marks": 1
+   },
+   {
+    "step": "$-2\\pm\\sqrt3{,}$ real",
+    "marks": 1
+   }
+  ],
+  "hint": "Conjugates have conjugate cubes.",
+  "topic": "Why complex numbers were needed",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q33",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A turning drone.** The computer of a drone stores its place as a complex number: metres to the east as real part, metres to the north as imaginary part. The pilot stands at 0. The drone hovers at $z=4+3i.$",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How far is the drone from the pilot?",
+    "marks": 1,
+    "model_answer": "$|z|=\\sqrt{4^2+3^2}=$ <mark>5 m</mark>",
+    "scheme": [
+     {
+      "step": "5 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "It flies a quarter circle anticlockwise about the pilot. Where is it now?",
+    "marks": 1,
+    "model_answer": "$iz=4i+3i^2=$ <mark>$-3+4i$</mark>: 3 m west, 4 m north.",
+    "scheme": [
+     {
+      "step": "$-3+4i$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How far apart are the old and the new place in a straight line?<br>**OR** Which multiplication would be a quarter turn **clockwise**? Find the place it leads to and show that the two new places are opposite each other.",
+    "marks": 2,
+    "model_answer": "$z-iz=(4+3i)-(-3+4i)=7-i.$ Distance $|7-i|=\\sqrt{50}=$ <u>$5\\sqrt2$ m</u>, about 7.07 m.\n\n**OR** Multiply by $-i{:}$ $-i(4+3i)=$ <u>$3-4i$</u>. It is $-(-3+4i){,}$ the negative of the first one: a half turn apart.",
+    "scheme": [
+     {
+      "step": "$7-i$ (or: times $-i$)",
+      "marks": 1
+     },
+     {
+      "step": "$5\\sqrt2$ m (or: $3-4i{,}$ negative of the other)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** $|z|=\\sqrt{4^2+3^2}=$ <mark>5 m</mark>\n\n**(ii)** $iz=4i+3i^2=$ <mark>$-3+4i$</mark>: 3 m west, 4 m north.\n\n**(iii)** $z-iz=(4+3i)-(-3+4i)=7-i.$ Distance $|7-i|=\\sqrt{50}=$ <u>$5\\sqrt2$ m</u>, about 7.07 m.\n\n**OR** Multiply by $-i{:}$ $-i(4+3i)=$ <u>$3-4i$</u>. It is $-(-3+4i){,}$ the negative of the first one: a half turn apart.\n\n:::tip Your answer must contain\n- the modulus as a distance\n- iz with i² = −1\n:::\n\n**Marks are lost for:** giving 7.07 m as the length of the curved path.",
+  "hint": "A quarter turn is one multiplication.",
+  "topic": "Argand plane and turning",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q34",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 1,
+  "stem": "**Numbers for a circuit.** For alternating current an engineer gives every device one complex number $Z{,}$ measured in ohm. The real part stands for heating, the imaginary part for the back and forth of energy. (Engineers write j for $i;$ we keep $i.$) Two devices have $Z_1=3+4i$ and $Z_2=5+2i.$",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In a row (in series) the numbers are added. Find the sum and its modulus.",
+    "marks": 1,
+    "model_answer": "$Z_1+Z_2=8+6i$ and $|8+6i|=\\sqrt{100}=$ <mark>10 ohm</mark>",
+    "scheme": [
+     {
+      "step": "$8+6i{,}$ 10 ohm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "The current through the first device alone at 20 volt is $\\dfrac{20}{Z_1}.$ Write it in the form $a+ib.$",
+    "marks": 1,
+    "model_answer": "$\\dfrac{20(3-4i)}{25}=$ <mark>$2.4-3.2i$</mark> (ampere)",
+    "scheme": [
+     {
+      "step": "$2.4-3.2i$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Side by side (in parallel) the two act like $\\dfrac{Z_1Z_2}{Z_1+Z_2}.$ Write it in the form $a+ib.$<br>**OR** Find the modulus of $\\dfrac{Z_1Z_2}{Z_1+Z_2}$ **without** multiplying out.",
+    "marks": 2,
+    "model_answer": "$Z_1Z_2=15+6i+20i-8=7+26i$\n\n$$\\begin{aligned}\\frac{(7+26i)(8-6i)}{100}&=\\frac{212+166i}{100}\\\\[4pt]&=2.12+1.66i\\end{aligned}$$\n\n**OR** $\\dfrac{|Z_1||Z_2|}{|Z_1+Z_2|}=\\dfrac{5\\sqrt{29}}{10}=$ <u>$\\dfrac{\\sqrt{29}}2$ ohm</u>, about 2.69 ohm.",
+    "scheme": [
+     {
+      "step": "$7+26i$ (or: rule for moduli)",
+      "marks": 1
+     },
+     {
+      "step": "$2.12+1.66i$ (or: $\\frac{\\sqrt{29}}2$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 8 minutes.*\n\n**(i)** $Z_1+Z_2=8+6i$ and $|8+6i|=\\sqrt{100}=$ <mark>10 ohm</mark>\n\n**(ii)** $\\dfrac{20(3-4i)}{25}=$ <mark>$2.4-3.2i$</mark> (ampere)\n\n**(iii)** $Z_1Z_2=15+6i+20i-8=7+26i$\n\n$$\\begin{aligned}\\frac{(7+26i)(8-6i)}{100}&=\\frac{212+166i}{100}\\\\[4pt]&=2.12+1.66i\\end{aligned}$$\n\n**OR** $\\dfrac{|Z_1||Z_2|}{|Z_1+Z_2|}=\\dfrac{5\\sqrt{29}}{10}=$ <u>$\\dfrac{\\sqrt{29}}2$ ohm</u>, about 2.69 ohm.\n\n:::tip Your answer must contain\n- conjugate of the denominator\n- moduli as positive numbers\n:::\n\n**Marks are lost for:** adding the moduli 5 and 5.39 instead of the numbers.",
+  "hint": "Add, divide, take the modulus.",
+  "topic": "Algebra of complex numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-04-q35",
+  "chapter": "ch-04",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A robot that always turns left.** A toy robot starts at 0. Its first step goes from 0 to $i.$ After every step it turns left by $90^\\circ.$ So step number $n$ is the arrow $i^n.$",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Where is the robot after 4 steps of length 1?",
+    "marks": 1,
+    "model_answer": "$i+i^2+i^3+i^4=i-1-i+1=$ <mark>0</mark>: back at the start.",
+    "scheme": [
+     {
+      "step": "0",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Where is it after 2027 steps of length 1?",
+    "marks": 1,
+    "model_answer": "$2027=4\\times506+3.$ Every four steps give 0, so three are left: $i-1-i=$ <mark>$-1$</mark>",
+    "scheme": [
+     {
+      "step": "$-1$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Now step $n$ is $n$ units long: the arrows are $i,\\ 2i^2,\\ 3i^3,\\ 4i^4,\\dots$ Where is the robot after 4 steps, and how far from the start?<br>**OR** Where is it after 8 of these steps, and how far from the start?",
+    "marks": 2,
+    "model_answer": "$i-2-3i+4=$ <u>$2-2i$</u>, at the distance $\\sqrt8=2\\sqrt2.$\n\n**OR** The next four are $5i-6-7i+8=2-2i$ again. Together <u>$4-4i$</u>, at the distance $\\sqrt{32}=4\\sqrt2.$",
+    "scheme": [
+     {
+      "step": "$2-2i$ (or: $4-4i$)",
+      "marks": 1
+     },
+     {
+      "step": "$2\\sqrt2$ (or: $4\\sqrt2$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** $i+i^2+i^3+i^4=i-1-i+1=$ <mark>0</mark>: back at the start.\n\n**(ii)** $2027=4\\times506+3.$ Every four steps give 0, so three are left: $i-1-i=$ <mark>$-1$</mark>\n\n**(iii)** $i-2-3i+4=$ <u>$2-2i$</u>, at the distance $\\sqrt8=2\\sqrt2.$\n\n**OR** The next four are $5i-6-7i+8=2-2i$ again. Together <u>$4-4i$</u>, at the distance $\\sqrt{32}=4\\sqrt2.$\n\n:::tip Your answer must contain\n- the sum of four powers = 0\n- the rest of 2027\n:::\n\n**Marks are lost for:** adding exponents: the steps are added, not multiplied.",
+  "hint": "Four steps in a row: what do they add up to?",
+  "topic": "Powers of i",
+  "label": "NCERT-based"
+ }
+]

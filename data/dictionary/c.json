@@ -5209,6 +5209,30 @@
    ]
   },
   {
+   "id": "complex-number",
+   "word": "complex number",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOM-pleks NUM-ber",
+   "short": "a number a + ib, drawn as a point of the plane",
+   "senses": [
+    {
+     "meaning": "A number of the form a + ib, where a and b are real and i² = −1. Every real number is one too, with b = 0.",
+     "example": "3 + 2i is the point three to the right and two up.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin complexus, 'woven together': two parts make one number. Gauss made the name common in 1831.",
+   "related": [
+    "argand-plane",
+    "imaginary-number",
+    "real-number"
+   ]
+  },
+  {
    "id": "complex-sentence",
    "word": "complex sentence",
    "kind": "grammar",
@@ -5926,6 +5950,14 @@
      "subject": "maths",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "For a complex number a + ib the number a − ib: its mirror image in the real axis. The product of the two is the real number a² + b².",
+     "example": "The conjugate of 2 + 5i is 2 − 5i, and their product is 29.",
+     "subject": "maths",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -10049,6 +10081,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
