@@ -1419,6 +1419,27 @@
    ]
   },
   {
+   "id": "derived-unit",
+   "word": "derived unit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-RYVD YOO-nit",
+   "short": "a unit built from base units",
+   "senses": [
+    {
+     "meaning": "A unit made by multiplying and dividing base units.",
+     "example": "The unit of speed, m s⁻¹, is a derived unit.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "base-unit"
+   ]
+  },
+  {
    "id": "descriptive-grammar",
    "word": "descriptive grammar",
    "kind": "grammar",
@@ -2339,11 +2360,34 @@
    ]
   },
   {
+   "id": "dimension",
+   "word": "dimension",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-MEN-shun",
+   "short": "the power of a base quantity inside another quantity",
+   "senses": [
+    {
+     "meaning": "The powers to which mass, length, time and the other base quantities are raised to represent a physical quantity.",
+     "example": "Force has one dimension in mass, one in length and −2 in time.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin dimensio, a measuring out.",
+   "related": [
+    "dimensional-formula",
+    "dimensional-analysis"
+   ]
+  },
+  {
    "id": "dimensional-analysis",
    "word": "dimensional analysis",
    "kind": "term",
    "pos": "noun",
-   "short": "changing units by multiplying with fractions equal to 1",
+   "short": "using units or dimensions to convert, check or find a formula",
    "senses": [
     {
      "meaning": "A way to change units: the quantity is multiplied by unit factors, fractions equal to 1, so that unwanted units cancel. Also called the factor label method.",
@@ -2352,11 +2396,62 @@
      "classes": [
       "11"
      ]
+    },
+    {
+     "meaning": "Using the powers of M, L and T in each quantity to check an equation or to find how one quantity depends on others.",
+     "example": "Dimensional analysis shows that the mass of the bob cannot affect a pendulum's time.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "tip": "For volumes, cube the whole unit factor.",
    "related": [
     "si-unit"
+   ]
+  },
+  {
+   "id": "dimensional-formula",
+   "word": "dimensional formula",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dy-MEN-shu-nul FOR-myoo-luh",
+   "short": "a quantity written as powers of M, L, T and the rest",
+   "senses": [
+    {
+     "meaning": "The expression that shows which base quantities, and which powers of them, make up a physical quantity.",
+     "example": "The dimensional formula of force is [M L T⁻²].",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "dimension"
+   ]
+  },
+  {
+   "id": "dimensionless",
+   "word": "dimensionless",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "dy-MEN-shun-lus",
+   "short": "having no dimensions; a pure number",
+   "senses": [
+    {
+     "meaning": "Said of a quantity that is a ratio of two like quantities or a pure number, so that no power of M, L or T is left.",
+     "example": "Relative density is dimensionless.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "A dimensionless quantity can still have a unit: an angle has the radian.",
+   "related": [
+    "dimension"
    ]
   },
   {

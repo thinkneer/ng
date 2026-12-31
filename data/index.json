@@ -9011,9 +9011,330 @@
               "id": "physics",
               "name": "Physics",
               "short": "Physics",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "042",
+              "status": "live",
+              "path": "content/class-11/science/physics",
+              "units": [
+                {
+                  "id": "I",
+                  "name": "Physical World and Measurement",
+                  "colour": "1F5FAD",
+                  "marks": 23,
+                  "marks_group": "I–III",
+                  "chapters": [
+                    {
+                      "id": "ch-01",
+                      "number": 1,
+                      "title": "Units and Measurements",
+                      "unit": "I",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Units I to III together = 23 marks (CBSE 2026–27)",
+                      "summary": "Six puzzles, from a spacecraft lost at Mars to a page measured with a school ruler, and two questions: compared with what, and how sure? SI units, significant figures, doubt, and how dimensions check a formula or even find one.",
+                      "questions": 29,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 7,
+                        "case": 2,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 17,
+                        "fill": 13,
+                        "mnemonic": 2,
+                        "video": 6,
+                        "numerical": 8,
+                        "figure": 4,
+                        "steps": 2,
+                        "graph": 2,
+                        "derive": 1,
+                        "draw": 4
+                      },
+                      "words": 4541,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 1,
+                        "problems": 3
+                      },
+                      "cards": 15,
+                      "mnemonics": 6
+                    }
+                  ]
+                },
+                {
+                  "id": "II",
+                  "name": "Kinematics",
+                  "colour": "0E8A7E",
+                  "marks": 23,
+                  "marks_group": "I–III",
+                  "chapters": [
+                    {
+                      "id": "ch-02",
+                      "number": 2,
+                      "title": "Motion in a Straight Line",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-03",
+                      "number": 3,
+                      "title": "Motion in a Plane",
+                      "unit": "II",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "III",
+                  "name": "Laws of Motion",
+                  "colour": "B0204F",
+                  "marks": 23,
+                  "marks_group": "I–III",
+                  "chapters": [
+                    {
+                      "id": "ch-04",
+                      "number": 4,
+                      "title": "Laws of Motion",
+                      "unit": "III",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "IV",
+                  "name": "Work, Energy and Power",
+                  "colour": "C2571A",
+                  "marks": 17,
+                  "marks_group": "IV–VI",
+                  "chapters": [
+                    {
+                      "id": "ch-05",
+                      "number": 5,
+                      "title": "Work, Energy and Power",
+                      "unit": "IV",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "V",
+                  "name": "Motion of System of Particles and Rigid Body",
+                  "colour": "6A3FA0",
+                  "marks": 17,
+                  "marks_group": "IV–VI",
+                  "chapters": [
+                    {
+                      "id": "ch-06",
+                      "number": 6,
+                      "title": "System of Particles and Rotational Motion",
+                      "unit": "V",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "VI",
+                  "name": "Gravitation",
+                  "colour": "2B6F8F",
+                  "marks": 17,
+                  "marks_group": "IV–VI",
+                  "chapters": [
+                    {
+                      "id": "ch-07",
+                      "number": 7,
+                      "title": "Gravitation",
+                      "unit": "VI",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "VII",
+                  "name": "Properties of Bulk Matter",
+                  "colour": "2E8B3A",
+                  "marks": 20,
+                  "marks_group": "VII–IX",
+                  "chapters": [
+                    {
+                      "id": "ch-08",
+                      "number": 8,
+                      "title": "Mechanical Properties of Solids",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-09",
+                      "number": 9,
+                      "title": "Mechanical Properties of Fluids",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "ch-10",
+                      "number": 10,
+                      "title": "Thermal Properties of Matter",
+                      "unit": "VII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "VIII",
+                  "name": "Thermodynamics",
+                  "colour": "9A4A1E",
+                  "marks": 20,
+                  "marks_group": "VII–IX",
+                  "chapters": [
+                    {
+                      "id": "ch-11",
+                      "number": 11,
+                      "title": "Thermodynamics",
+                      "unit": "VIII",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "IX",
+                  "name": "Behaviour of Perfect Gases and Kinetic Theory of Gases",
+                  "colour": "8A6D00",
+                  "marks": 20,
+                  "marks_group": "VII–IX",
+                  "chapters": [
+                    {
+                      "id": "ch-12",
+                      "number": 12,
+                      "title": "Kinetic Theory",
+                      "unit": "IX",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "X",
+                  "name": "Oscillations and Waves",
+                  "colour": "4455A8",
+                  "marks": 10,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "ch-13",
+                      "number": 13,
+                      "title": "Oscillations",
+                      "unit": "X",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "ch-14",
+                      "number": 14,
+                      "title": "Waves",
+                      "unit": "X",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F5FAD",
+              "theory_marks": 70,
+              "internal_marks": 30,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Physical World (the old first chapter)",
+                "Parallax method and measuring large distances as a topic of its own",
+                "Theorems of parallel and perpendicular axes",
+                "Rolling motion",
+                "Geostationary and polar satellites",
+                "Heat engines and refrigerators",
+                "Damped and forced oscillations, resonance",
+                "Doppler effect"
+              ],
+              "links": {},
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 14
+              },
+              "exam_mode": "built"
             },
             {
               "id": "chemistry",
@@ -13407,7 +13728,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 4
+                      "mnemonics": 6
                     },
                     {
                       "id": "ch-02",
@@ -34687,6 +35008,7 @@
     "10/maths": "data/patterns/class-10/maths.json",
     "11/biology": "data/patterns/class-11/biology.json",
     "11/chemistry": "data/patterns/class-11/chemistry.json",
+    "11/physics": "data/patterns/class-11/physics.json",
     "12/biology": "data/patterns/class-12/biology.json",
     "12/chemistry": "data/patterns/class-12/chemistry.json",
     "12/english-core": "data/patterns/class-12/english-core.json",

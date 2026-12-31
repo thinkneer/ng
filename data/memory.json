@@ -3666,6 +3666,64 @@
    "prompt": "\"घर की याद\" के छह मुहावरे कौन-से हैं?"
   }
  ],
+ "physics/ch-01": [
+  {
+   "id": "seven-trick",
+   "title": "Seven base units in order",
+   "trick": "**M**eera **K**eeps **S**even **A**pples **K**ept **M**ostly **C**old",
+   "meaning": [
+    "**M**etre, **K**ilogram, **S**econd, **A**mpere, **K**elvin, **M**ole, **C**andela."
+   ],
+   "prompt": "Name the seven SI base units in order."
+  },
+  {
+   "id": "zero-trick",
+   "title": "Which zeros count?",
+   "trick": "**Front zeros are fakes. Middle zeros are members. End zeros need a point.**",
+   "meaning": [
+    "0.0032 → 2 · 2.05 → 3 · 3.500 → 4 but 3500 → 2."
+   ],
+   "prompt": "Front, middle and end zeros: which are significant?"
+  },
+  {
+   "id": "field-line-rules",
+   "title": "The four rules of field lines",
+   "trick": "**\"Plus se shuru, minus pe khatam, kabhi na kaatein, kabhi na ghoomein\"**",
+   "meaning": [
+    "Lines **start on +** and **end on −**.",
+    "They **never cross** (one direction of E at a point) and **never form closed loops** (electrostatic field is conservative)."
+   ],
+   "prompt": "State four properties of electric field lines."
+  },
+  {
+   "id": "axial-double",
+   "title": "Axial or equatorial: which is bigger?",
+   "trick": "**\"A for Axial, A for Aage (ahead), A for twice\"**: axial field = 2 × equatorial field",
+   "meaning": [
+    "Short dipole: $E_\\text{axial}=\\dfrac{2kp}{r^3}$ along $\\vec p$; $E_\\text{equatorial}=\\dfrac{kp}{r^3}$ opposite to $\\vec p$."
+   ],
+   "prompt": "At the same distance, how does the axial field of a short dipole compare with the equatorial field?"
+  },
+  {
+   "id": "andar-wala-ginta-hai",
+   "title": "Which charges count for flux?",
+   "trick": "**\"Flux mein sirf andar wala ginta hai\"** (for flux, only the charge inside counts)",
+   "meaning": [
+    "Total flux $=q_\\text{enclosed}/\\varepsilon_0$; charges outside add zero net flux.",
+    "But the **field** on the surface still depends on every charge, inside and outside."
+   ],
+   "prompt": "Does a charge outside a closed surface change the total flux through it?"
+  },
+  {
+   "id": "flux-inside-only",
+   "title": "Which charges count for flux?",
+   "trick": "Which charges count for flux?",
+   "meaning": [
+    "\"Flux mein sirf andar wala ginta hai\": only the charge inside a closed surface sets the total flux."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -5754,46 +5812,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-01": [
-  {
-   "id": "field-line-rules",
-   "title": "The four rules of field lines",
-   "trick": "**\"Plus se shuru, minus pe khatam, kabhi na kaatein, kabhi na ghoomein\"**",
-   "meaning": [
-    "Lines **start on +** and **end on −**.",
-    "They **never cross** (one direction of E at a point) and **never form closed loops** (electrostatic field is conservative)."
-   ],
-   "prompt": "State four properties of electric field lines."
-  },
-  {
-   "id": "axial-double",
-   "title": "Axial or equatorial: which is bigger?",
-   "trick": "**\"A for Axial, A for Aage (ahead), A for twice\"**: axial field = 2 × equatorial field",
-   "meaning": [
-    "Short dipole: $E_\\text{axial}=\\dfrac{2kp}{r^3}$ along $\\vec p$; $E_\\text{equatorial}=\\dfrac{kp}{r^3}$ opposite to $\\vec p$."
-   ],
-   "prompt": "At the same distance, how does the axial field of a short dipole compare with the equatorial field?"
-  },
-  {
-   "id": "andar-wala-ginta-hai",
-   "title": "Which charges count for flux?",
-   "trick": "**\"Flux mein sirf andar wala ginta hai\"** (for flux, only the charge inside counts)",
-   "meaning": [
-    "Total flux $=q_\\text{enclosed}/\\varepsilon_0$; charges outside add zero net flux.",
-    "But the **field** on the surface still depends on every charge, inside and outside."
-   ],
-   "prompt": "Does a charge outside a closed surface change the total flux through it?"
-  },
-  {
-   "id": "flux-inside-only",
-   "title": "Which charges count for flux?",
-   "trick": "Which charges count for flux?",
-   "meaning": [
-    "\"Flux mein sirf andar wala ginta hai\": only the charge inside a closed surface sets the total flux."
-   ],
-   "card": true
   }
  ],
  "physics/ch-02": [

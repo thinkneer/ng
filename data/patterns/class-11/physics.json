@@ -1,0 +1,73 @@
+{
+ "$schema": "../../../schemas/pattern.schema.json",
+ "class": "11",
+ "subject": "physics",
+ "syllabus_year": "2026-27",
+ "source": "Provisional. CBSE publishes no Class 11 sample paper; this follows the Class 12 Physics sample paper (70 marks, 33 questions) that most schools copy. Schools set the annual paper, so check your school's blueprint (checked 31 Dec 2026).",
+ "total_marks": 70,
+ "duration_minutes": 180,
+ "reading_time_minutes": 15,
+ "sections": [
+  {
+   "id": "A",
+   "name": "Section A",
+   "count": 16,
+   "marks_each": 1,
+   "types": [
+    "mcq",
+    "ar"
+   ],
+   "mix": {
+    "mcq": 12,
+    "ar": 4
+   },
+   "internal_choice": 0
+  },
+  {
+   "id": "B",
+   "name": "Section B",
+   "count": 5,
+   "marks_each": 2,
+   "types": [
+    "vsa2"
+   ],
+   "internal_choice": 2
+  },
+  {
+   "id": "C",
+   "name": "Section C",
+   "count": 7,
+   "marks_each": 3,
+   "types": [
+    "sa3"
+   ],
+   "internal_choice": 2
+  },
+  {
+   "id": "D",
+   "name": "Section D",
+   "count": 2,
+   "marks_each": 4,
+   "types": [
+    "case"
+   ],
+   "internal_choice": 2,
+   "note": "Case/source-based; one sub-part in each has an internal choice."
+  },
+  {
+   "id": "E",
+   "name": "Section E",
+   "count": 3,
+   "marks_each": 5,
+   "types": [
+    "la5"
+   ],
+   "internal_choice": 3
+  }
+ ],
+ "notes": [
+  "All questions compulsory; internal choices as marked.",
+  "A–R uses the standard four options.",
+  "Provisional pattern: replace with CBSE's design if one is published."
+ ]
+}
