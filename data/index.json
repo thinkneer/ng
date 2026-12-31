@@ -390,7 +390,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 7
+                      "mnemonics": 9
                     },
                     {
                       "id": "ch-04",
@@ -8004,7 +8004,7 @@
                         ]
                       },
                       "cards": 9,
-                      "mnemonics": 7
+                      "mnemonics": 9
                     },
                     {
                       "id": "ch-03",
@@ -11170,12 +11170,82 @@
                       "number": 2,
                       "title": "Relations and Functions",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 7
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit I (Chapters 1 to 3) = 23 marks (CBSE 2025–26 scheme)",
+                      "summary": "Who goes with whom? All pairs A × B, relations as some of the pairs, and functions, where every x has exactly one y. Domain and range, the graphs every paper asks for, from |x| to the staircase [x], and how to add, multiply and divide functions.",
+                      "questions": 34,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 7,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 18,
+                        "numerical": 6,
+                        "draw": 4,
+                        "derive": 1,
+                        "video": 5,
+                        "figure": 3,
+                        "mnemonic": 2,
+                        "fill": 6,
+                        "graph": 2,
+                        "steps": 1
+                      },
+                      "words": 4586,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh102",
+                        "pages": [
+                          1,
+                          18
+                        ],
+                        "start_at": "2.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "2.1 Introduction",
+                            "notes": "Six questions to settle"
+                          },
+                          {
+                            "at": "2.2 Cartesian Products of Sets",
+                            "notes": "All the pairs: A × B"
+                          },
+                          {
+                            "at": "2.3 Relations",
+                            "notes": "A relation: keep some of"
+                          },
+                          {
+                            "at": "2.4 Functions",
+                            "notes": "A function: exactly one y"
+                          },
+                          {
+                            "at": "2.4.1 Some functions and their",
+                            "notes": "Straight graphs: identity, constant, linear"
+                          },
+                          {
+                            "at": "2.4.2 Algebra of real functions",
+                            "notes": "Add, subtract, multiply functions"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 9
                     },
                     {
                       "id": "ch-03",
@@ -11383,10 +11453,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -19375,7 +19445,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 7
+                      "mnemonics": 9
                     }
                   ]
                 },
