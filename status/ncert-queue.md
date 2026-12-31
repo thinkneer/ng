@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 maths setup + ch-01 · 2026-12-31 17:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -306,7 +307,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics ch-12 Kinetic Theory (keph205) · 31 Dec 2026
 - [x] physics ch-13 Oscillations (keph206) · 31 Dec 2026
 - [x] physics ch-14 Waves (keph207) · 31 Dec 2026
-- [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
+- [ ] maths setup + ch-01 Sets (kemh101)
+- [ ] maths ch-02 to ch-14, one per run (kemh102 to kemh114)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
