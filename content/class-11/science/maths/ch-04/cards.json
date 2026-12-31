@@ -1,0 +1,142 @@
+[
+ {
+  "id": "two-equal-turns",
+  "kind": "figure",
+  "title": "Which step, done twice, takes 1 to −1?",
+  "svg": "ref: notes#halfturn",
+  "back": "A quarter turn. That step is i, so i² = −1.",
+  "stars": 3,
+  "tags": [
+   "definition"
+  ]
+ },
+ {
+  "id": "four-stops",
+  "kind": "figure",
+  "title": "What is i to the power n?",
+  "svg": "ref: notes#clock",
+  "back": "Divide n by 4. Rest 0, 1, 2, 3 gives 1, i, −1, −i.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "read-the-point",
+  "kind": "figure",
+  "title": "What are Re z and Im z?",
+  "svg": "ref: notes#address",
+  "back": "Re z = 3 is across, Im z = 1 is up. Im z is a real number, without i.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "six-points",
+  "kind": "figure",
+  "title": "Name A to F as complex numbers",
+  "svg": "ref: notes#points",
+  "back": "3 + i, 1 + 2i, −2 + 3i, −3, −2i, 2 − 2i.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "walk-on",
+  "kind": "figure",
+  "title": "What does adding do?",
+  "svg": "ref: notes#add",
+  "back": "Walk z, then w. Add real parts and imaginary parts: 4 + 3i.",
+  "stars": 3
+ },
+ {
+  "id": "from-w-to-z",
+  "kind": "figure",
+  "title": "Which arrow is z − w?",
+  "svg": "ref: notes#sub",
+  "back": "The one from w to z. Its length |z − w| is the distance of the two points.",
+  "stars": 2
+ },
+ {
+  "id": "quarter-turn",
+  "kind": "figure",
+  "title": "What does multiplying by i do?",
+  "svg": "ref: notes#timesi",
+  "back": "It turns the arrow by 90° anticlockwise: a + ib becomes −b + ia.",
+  "stars": 3
+ },
+ {
+  "id": "mirror-image",
+  "kind": "figure",
+  "title": "What is the conjugate of z?",
+  "svg": "ref: notes#mirror",
+  "back": "a − ib, the mirror image in the real axis. Only the imaginary part changes its sign.",
+  "stars": 3
+ },
+ {
+  "id": "arrow-length",
+  "kind": "figure",
+  "title": "How far is 4 + 3i from 0?",
+  "svg": "ref: notes#modulus",
+  "back": "|4 + 3i| = √(16 + 9) = 5. The modulus is never negative.",
+  "stars": 3
+ },
+ {
+  "id": "the-key",
+  "kind": "formula",
+  "title": "What is z times its conjugate?",
+  "tex": "z\\,\\bar z=|z|^2",
+  "legend": [
+   "z = a + ib",
+   "z̄ = a − ib"
+  ],
+  "back": "(a + ib)(a − ib) = a² + b². The i is gone: use it for every division.",
+  "stars": 3
+ },
+ {
+  "id": "mirror-then-shrink",
+  "kind": "figure",
+  "title": "How do you get 1/w from w?",
+  "svg": "ref: notes#inverse",
+  "back": "Take the mirror image, then divide by |w|². Here 1/w = (1 − 2i)/5.",
+  "stars": 3
+ },
+ {
+  "id": "modulus-goes-through",
+  "kind": "formula",
+  "title": "Modulus of a quotient without dividing",
+  "tex": "\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}",
+  "legend": [
+   "z₁ = the top number",
+   "z₂ = the bottom number, not 0"
+  ],
+  "back": "The same for products. Not for sums!",
+  "stars": 3
+ },
+ {
+  "id": "mirror-goes-through",
+  "kind": "figure",
+  "title": "Conjugate of z + w?",
+  "svg": "ref: notes#mirrorsum",
+  "back": "Mirror each and add: the same point. In a long expression change every i into −i.",
+  "stars": 2
+ },
+ {
+  "id": "distance-of-five",
+  "kind": "figure",
+  "title": "Which numbers have |z| = 5?",
+  "svg": "ref: notes#circle5",
+  "back": "All points of the circle of radius 5 about 0, for example 3 + 4i, 4 + 3i, −5 and 5i.",
+  "stars": 2
+ },
+ {
+  "id": "parabola-over",
+  "kind": "figure",
+  "title": "Where are the roots if the parabola stays above the axis?",
+  "svg": "ref: notes#flip",
+  "back": "At 2 ± i. A negative discriminant always gives two conjugate roots.",
+  "stars": 2
+ }
+]

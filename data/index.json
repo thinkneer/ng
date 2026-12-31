@@ -484,7 +484,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 12
+                      "mnemonics": 14
                     },
                     {
                       "id": "ch-08",
@@ -8150,7 +8150,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 12
+                      "mnemonics": 14
                     },
                     {
                       "id": "ch-05",
@@ -11359,12 +11359,102 @@
                       "number": 4,
                       "title": "Complex Numbers and Quadratic Equations",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 12
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II (Chapters 4 to 8) = 25 marks (CBSE 2025–26 scheme)",
+                      "summary": "Numbers that live in a plane. Add and the arrow walks on, multiply by i and it makes a quarter turn, conjugate and it is mirrored. Powers of i, a + ib, modulus, conjugate, inverse, division and the proofs that use them.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 18,
+                        "fill": 6,
+                        "video": 5,
+                        "mnemonic": 2,
+                        "numerical": 5,
+                        "figure": 2,
+                        "draw": 2,
+                        "steps": 1,
+                        "graph": 2,
+                        "derive": 1
+                      },
+                      "words": 3902,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh104",
+                        "pages": [
+                          1,
+                          13
+                        ],
+                        "start_at": "4.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "4.1 Introduction",
+                            "notes": "An equation without an answer"
+                          },
+                          {
+                            "at": "4.2 Complex Numbers",
+                            "notes": "The number i"
+                          },
+                          {
+                            "at": "4.3 Algebra of",
+                            "notes": "Adding: walk on"
+                          },
+                          {
+                            "at": "4.3.2 Difference of two",
+                            "notes": "Subtracting: the way"
+                          },
+                          {
+                            "at": "4.3.3 Multiplication of two",
+                            "notes": "Multiplying: open"
+                          },
+                          {
+                            "at": "4.3.4 Division of two",
+                            "notes": "Dividing"
+                          },
+                          {
+                            "at": "4.3.5 Power of",
+                            "notes": "Powers of i go"
+                          },
+                          {
+                            "at": "4.3.6 The square roots",
+                            "notes": "Roots of negative"
+                          },
+                          {
+                            "at": "4.3.7 Identities",
+                            "notes": "The old identities"
+                          },
+                          {
+                            "at": "4.4 The Modulus and",
+                            "notes": "The mirror image"
+                          },
+                          {
+                            "at": "4.5 Argand Plane",
+                            "notes": "Every number gets"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 14
                     },
                     {
                       "id": "ch-05",
@@ -11539,10 +11629,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -19825,7 +19915,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 12
+                      "mnemonics": 14
                     }
                   ]
                 },

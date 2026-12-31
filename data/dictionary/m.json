@@ -2967,6 +2967,30 @@
    ]
   },
   {
+   "id": "modulus-complex",
+   "word": "modulus (of a complex number)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MOD-yoo-lus",
+   "short": "the distance of a + ib from 0: √(a² + b²)",
+   "senses": [
+    {
+     "meaning": "The length of the arrow from 0 to the point z, written |z|. For a real number it is the absolute value.",
+     "example": "|3 + 4i| = √(9 + 16) = 5.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin modulus, 'a small measure'.",
+   "tip": "Never negative, and there is no i under the root.",
+   "related": [
+    "complex-number",
+    "absolute-value"
+   ]
+  },
+  {
    "id": "modulus-function",
    "word": "modulus function",
    "kind": "term",
@@ -3835,6 +3859,28 @@
    "related": [
     "conditional-probability",
     "independent-events"
+   ]
+  },
+  {
+   "id": "multiplicative-inverse",
+   "word": "multiplicative inverse",
+   "kind": "term",
+   "pos": "noun",
+   "say": "mul-tih-PLIK-uh-tiv IN-vurs",
+   "short": "the number that gives 1 when you multiply by it",
+   "senses": [
+    {
+     "meaning": "For z ≠ 0 the number 1/z. For a complex number it is the conjugate divided by the square of the modulus.",
+     "example": "The inverse of 1 + i is (1 − i)/2.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "reciprocal",
+    "additive-inverse"
    ]
   },
   {
