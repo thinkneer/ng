@@ -1,0 +1,917 @@
+[
+ {
+  "id": "mat11-05-q01",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The solution of ${-5x>20}$ for real $x$ is",
+  "options": [
+   "$x>-4$",
+   "$x<-4$",
+   "$x>4$",
+   "$x<4$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Divide by −5 and turn the sign: ${x<-4.}$ Test: ${x=-5}$ gives ${25>20.}$",
+  "hint": "What does a negative divisor do to the sign?",
+  "topic": "Negative factor",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q02",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The solution set of ${3x<14{,}}$ where $x$ is a natural number, is",
+  "options": [
+   "$\\{0,1,2,3,4\\}$",
+   "$\\{1,2,3,4,5\\}$",
+   "$\\{1,2,3,4\\}$",
+   "$\\left(-\\infty,\\tfrac{14}3\\right)$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${x<4\\tfrac23{,}}$ and natural numbers start at 1. Option D would be the answer for real $x.$",
+  "hint": "Find the border, then list.",
+  "topic": "Solution sets",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q03",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "On a number line there is a filled dot at −2 and a thick line from it to the right. The solution set is",
+  "options": [
+   "$(-2,\\infty)$",
+   "$(-\\infty,-2]$",
+   "$(-\\infty,-2)$",
+   "$[-2,\\infty)$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The dot means that −2 belongs, so a square bracket. To the right means larger: ${x\\ge-2.}$",
+  "hint": "Dot: in or out?",
+  "topic": "Number line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q04",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A school bag of $w$ kg may weigh at most 5 kg. In signs:",
+  "options": [
+   "$w\\le5$",
+   "$w\\ge5$",
+   "$w<5$",
+   "$w>5$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** “At most 5” allows 5 and everything below it: ${w\\le5.}$",
+  "hint": "Would exactly 5 kg be allowed? Would 6 kg?",
+  "topic": "Words into signs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q05",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Let ${a<b}$ and ${c<0.}$ Which statement is always true?",
+  "options": [
+   "$a+c>b+c$",
+   "$ac<bc$",
+   "$\\dfrac ac>\\dfrac bc$",
+   "$a-c>b-c$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Dividing by a negative number turns the sign. Adding or subtracting never does, so A and D are false.",
+  "hint": "Test with a = 2, b = 6, c = −2.",
+  "topic": "Rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q06",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The solution set of ${-1<3-2x\\le7}$ is",
+  "options": [
+   "$(-2,2]$",
+   "$[-2,2)$",
+   "$[-2,2]$",
+   "$(2,-2)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Minus 3: ${-4<-2x\\le4.}$ Divide by −2: ${2>x\\ge-2{,}}$ so ${-2\\le x<2.}$",
+  "hint": "Both signs turn. Which end keeps the dot?",
+  "topic": "Double inequality",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q07",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The solution set of ${x+3<x+1}$ for real $x$ is",
+  "options": [
+   "$\\mathbf R$",
+   "$(-\\infty,0)$",
+   "$\\{-2\\}$",
+   "$\\varnothing$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Subtract $x{:}$ ${3<1}$ is left, which is false for every $x.$",
+  "hint": "Subtract x on both sides.",
+  "topic": "All or nothing",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q08",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Two sides of a triangle are 8 cm and 5 cm. The third side **cannot** be",
+  "options": [
+   "13 cm",
+   "12 cm",
+   "7 cm",
+   "4 cm"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** The third side satisfies ${8-5<x<8+5{,}}$ so ${3<x<13.}$ With 13 cm the triangle is flat.",
+  "hint": "Two sides together must be longer than the third.",
+  "topic": "Lengths",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q09",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "stem": "For real $x\\ne0{,}$ the solutions of ${\\dfrac1x<\\dfrac13}$ are",
+  "options": [
+   "$x>3$ only",
+   "$x<3$",
+   "$x>3$ or $x<0$",
+   "$0<x<3$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** For ${x>0}$ multiply by ${3x>0{:}}$ ${x>3.}$ For ${x<0}$ the left side is negative, so the inequality is always true.",
+  "hint": "Try x = −1 before you decide.",
+  "topic": "Factor with a letter",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q10",
+  "chapter": "ch-05",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "How many integers satisfy both ${2x+3>7}$ and ${x\\le5}$?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${x>2}$ and ${x\\le5}$ leave 3, 4 and 5.",
+  "hint": "Is 2 a solution? Is 5?",
+  "topic": "System",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q11",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** ${-2x\\ge6}$ gives ${x\\le-3.}$<br>**Reason (R):** If both sides of an inequality are divided by the same negative number, the sign is reversed.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** R is the rule, and dividing by −2 with this rule gives A.",
+  "hint": "Which rule leads from one line to the other?",
+  "topic": "Negative factor",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q12",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The system ${x<2{,}}$ ${x>5}$ has no solution.<br>**Reason (R):** The inequality ${x<2}$ has infinitely many solutions.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But the system is empty because the two rays do not overlap, not because one of them is infinite.",
+  "hint": "Check each alone, then ask: does R give the reason?",
+  "topic": "System",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q13",
+  "chapter": "ch-05",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** From ${x>3}$ it follows that ${ax>3a}$ for every real number $a.$<br>**Reason (R):** Multiplying both sides of an inequality by a positive number keeps the sign.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** For ${a=-1}$ the claim would be ${-x>-3{,}}$ which is false for ${x>3.}$ So A is false. R is a true rule, for positive factors only.",
+  "hint": "Try a = −1 and a = 0.",
+  "topic": "Rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q14",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Solve ${4x-9<11}$ when (i) $x$ is a natural number, (ii) $x$ is a real number.",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nAdd 9 on both sides: ${4x<20.}$\n\nDivide by 4, a <u>positive</u> number: ${x<5.}$\n\n**(i)** <mark>$\\{1,2,3,4\\}$</mark>\n\n**(ii)** <mark>$(-\\infty,5)$</mark>\n\n:::tip Your answer must contain\n- the border x < 5\n- a list for (i), an interval for (ii)\n:::\n\n**Marks are lost for:** 0 in the first list, or 5 in either answer.",
+  "scheme": [
+   {
+    "step": "${x<5}$",
+    "marks": 1
+   },
+   {
+    "step": "Both solution sets",
+    "marks": 1
+   }
+  ],
+  "hint": "One border, two kinds of numbers.",
+  "topic": "Solution sets",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q15",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Solve ${5(x-2)\\ge7x-4}$ for real $x$ and show the solutions on a number line.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n${5x-10\\ge7x-4}$\n\n${-2x\\ge6}$\n\nDividing by −2 <u>reverses the sign</u>:\n\n$$\\boxed{x\\le-3}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 56\" role=\"img\" aria-label=\"Filled dot at minus 3, thick line to the left\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,26L316,26\" stroke-opacity=\"0.55\"/><path d=\"M38,22L38,30\" stroke-opacity=\"0.45\"/><path d=\"M67.3,22L67.3,30\" stroke-opacity=\"0.45\"/><path d=\"M96.7,22L96.7,30\" stroke-opacity=\"0.45\"/><path d=\"M126,22L126,30\" stroke-opacity=\"0.45\"/><path d=\"M155.3,22L155.3,30\" stroke-opacity=\"0.45\"/><path d=\"M184.7,22L184.7,30\" stroke-opacity=\"0.45\"/><path d=\"M214,22L214,30\" stroke-opacity=\"0.45\"/><path d=\"M243.3,22L243.3,30\" stroke-opacity=\"0.45\"/><path d=\"M272.7,22L272.7,30\" stroke-opacity=\"0.45\"/><path d=\"M302,22L302,30\" stroke-opacity=\"0.45\"/><text x=\"155.3\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−3</text><text x=\"243.3\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><path d=\"M22,26L155.3,26\" stroke=\"#E0B400\" stroke-width=\"6\" stroke-opacity=\"0.8\"/><path d=\"M27,20L19,26L27,32\" stroke=\"#E0B400\" stroke-width=\"2.6\"/><circle cx=\"155.3\" cy=\"26\" r=\"5.5\" fill=\"currentColor\"/></svg>\n</figure>\n\n:::tip Your answer must contain\n- the turned sign\n- a filled dot at −3 with a thick line to the left\n:::\n\n**Marks are lost for:** a ring instead of a dot, or a line without the number −3.",
+  "scheme": [
+   {
+    "step": "${x\\le-3}$",
+    "marks": 1
+   },
+   {
+    "step": "Number line with dot, left",
+    "marks": 1
+   }
+  ],
+  "hint": "Bracket first. Watch the divisor.",
+  "topic": "Number line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q16",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Solve ${-7\\le2x-3<5.}$",
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nAdd 3 in all three places: ${-4\\le2x<8.}$\n\nDivide by 2: ${-2\\le x<4.}$\n\n$$\\boxed{x\\in[-2,4)}$$\n\n:::tip Your answer must contain\n- the same step in three places\n- −2 included, 4 not included\n:::\n\n**Marks are lost for:** adding 3 only in the middle and on the right.",
+  "scheme": [
+   {
+    "step": "${-4\\le2x<8}$",
+    "marks": 1
+   },
+   {
+    "step": "$[-2,4)$",
+    "marks": 1
+   }
+  ],
+  "hint": "Free the x in the middle.",
+  "topic": "Double inequality",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q17",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "A student has 64, 75 and 68 marks in three tests. Find the least marks in the fourth test for an average of at least 70.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nLet $x$ be the marks in the fourth test.\n\n$$\\frac{64+75+68+x}4\\ge70$$\n\n${207+x\\ge280{,}}$ so ${x\\ge73.}$\n\n<mark>At least 73 marks</mark> are needed.\n\n:::tip Your answer must contain\n- “let x be …”\n- ≥ for “at least”\n- a sentence as answer\n:::\n\n**Marks are lost for:** an equation instead of an inequality.",
+  "scheme": [
+   {
+    "step": "Inequality",
+    "marks": 1
+   },
+   {
+    "step": "73 marks",
+    "marks": 1
+   }
+  ],
+  "hint": "Four tests, so divide by 4.",
+  "topic": "Averages",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q18",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A lift carries at most 600 kg. A box of 80 kg is already inside. How many persons of 65 kg each can ride with it?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nLet $n$ be the number of persons.\n\n$$65n+80\\le600$$\n\n${65n\\le520{,}}$ so ${n\\le8.}$\n\n<mark>At most 8 persons.</mark>\n\n:::tip Your answer must contain\n- ≤ for “at most”\n- the box counted\n- a whole number of persons\n:::\n\n**Marks are lost for:** forgetting the box.",
+  "scheme": [
+   {
+    "step": "Inequality",
+    "marks": 1
+   },
+   {
+    "step": "At most 8 persons",
+    "marks": 1
+   }
+  ],
+  "hint": "Persons and box together stay under the limit.",
+  "topic": "Words into signs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q19",
+  "chapter": "ch-05",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "A student writes: “${2-3x>8{,}}$ so ${-3x>6{,}}$ so ${x>-2.}$” Find the mistake with a test number, and correct it.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nTest ${x=0{,}}$ which satisfies ${x>-2{:}}$ ${\\ 2-0>8}$ is <u>false</u>. So the answer is wrong.\n\nThe last step divides by −3, and the sign must turn:\n\n$$\\boxed{x<-2}$$\n\n:::tip Your answer must contain\n- a test number with its result\n- the reason: division by a negative number\n:::\n\n**Marks are lost for:** only writing the correct answer without the test.",
+  "scheme": [
+   {
+    "step": "Test number shows the mistake",
+    "marks": 1
+   },
+   {
+    "step": "${x<-2}$ with reason",
+    "marks": 1
+   }
+  ],
+  "hint": "Put x = 0 into the first line.",
+  "topic": "Negative factor",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q20",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Solve $\\dfrac{3x-2}5\\le\\dfrac{2x+1}3-1$ and show the solutions on a number line.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nMultiply every term by the LCM 15, a <u>positive</u> number:\n\n$$3(3x-2)\\le5(2x+1)-15$$\n\n$$9x-6\\le10x-10$$\n\n$$4\\le x$$\n\n$$\\boxed{x\\in[4,\\infty)}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 56\" role=\"img\" aria-label=\"Filled dot at 4, thick line to the right\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,26L316,26\" stroke-opacity=\"0.55\"/><path d=\"M38,22L38,30\" stroke-opacity=\"0.45\"/><path d=\"M64.4,22L64.4,30\" stroke-opacity=\"0.45\"/><path d=\"M90.8,22L90.8,30\" stroke-opacity=\"0.45\"/><path d=\"M117.2,22L117.2,30\" stroke-opacity=\"0.45\"/><path d=\"M143.6,22L143.6,30\" stroke-opacity=\"0.45\"/><path d=\"M170,22L170,30\" stroke-opacity=\"0.45\"/><path d=\"M196.4,22L196.4,30\" stroke-opacity=\"0.45\"/><path d=\"M222.8,22L222.8,30\" stroke-opacity=\"0.45\"/><path d=\"M249.2,22L249.2,30\" stroke-opacity=\"0.45\"/><path d=\"M275.6,22L275.6,30\" stroke-opacity=\"0.45\"/><path d=\"M302,22L302,30\" stroke-opacity=\"0.45\"/><text x=\"64.4\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"170\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><path d=\"M170,26L318,26\" stroke=\"#E0B400\" stroke-width=\"6\" stroke-opacity=\"0.8\"/><circle cx=\"170\" cy=\"26\" r=\"5.5\" fill=\"currentColor\"/><path d=\"M313,20L321,26L313,32\" stroke=\"#E0B400\" stroke-width=\"2.6\"/></svg>\n</figure>\n\n:::tip Your answer must contain\n- every term multiplied, also the 1\n- the interval\n- a filled dot at 4\n:::\n\n**Marks are lost for:** multiplying the fractions by 15 but not the 1.",
+  "scheme": [
+   {
+    "step": "Times 15, brackets",
+    "marks": 1
+   },
+   {
+    "step": "${x\\ge4}$",
+    "marks": 1
+   },
+   {
+    "step": "Interval and number line",
+    "marks": 1
+   }
+  ],
+  "hint": "15 is the LCM. The −1 has to be multiplied too.",
+  "topic": "Fractions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q21",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Solve $\\dfrac{2x+1}3-\\dfrac{x-4}2>2.$",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nMultiply by 6:\n\n$$2(2x+1)-3(x-4)>12$$\n\nThe minus acts on the <u>whole bracket</u>:\n\n$$4x+2-3x+12>12$$\n\n$$x+14>12$$\n\n$$\\boxed{x>-2}$$\n\nCheck at the border ${x=-2{:}}$ ${\\ -1-(-3)=2.}$ Both sides are equal.\n\n:::tip Your answer must contain\n- brackets round both tops\n- −3 times −4 = +12\n:::\n\n**Marks are lost for:** writing 4x + 2 − 3x − 12.",
+  "scheme": [
+   {
+    "step": "Times 6, brackets",
+    "marks": 1
+   },
+   {
+    "step": "${4x+2-3x+12>12}$",
+    "marks": 1
+   },
+   {
+    "step": "${x>-2}$",
+    "marks": 1
+   }
+  ],
+  "hint": "Put brackets before you open them.",
+  "topic": "Fractions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q22",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Solve ${-3<\\dfrac{4-5x}2\\le12.}$",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nTimes 2 in all three places:\n\n$$-6<4-5x\\le24$$\n\nSubtract 4:\n\n$$-10<-5x\\le20$$\n\nDivide by −5: <u>both signs turn</u>.\n\n$$2>x\\ge-4$$\n\n$$\\boxed{-4\\le x<2}$$\n\n:::tip Your answer must contain\n- each step in three places\n- both signs turned\n- the answer from small to large\n:::\n\n**Marks are lost for:** mixing up which end is included.",
+  "scheme": [
+   {
+    "step": "${-6<4-5x\\le24}$",
+    "marks": 1
+   },
+   {
+    "step": "${-10<-5x\\le20}$",
+    "marks": 0.5
+   },
+   {
+    "step": "Both signs turned",
+    "marks": 1
+   },
+   {
+    "step": "$[-4,2)$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "The minus before 5x matters at the last step.",
+  "topic": "Double inequality",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q23",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find all pairs of consecutive odd positive integers, both smaller than 16, whose sum is more than 20.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nLet the numbers be $x$ and $x+2.$\n\nThe <u>larger</u> one is below 16: ${x+2<16{,}}$ so ${x<14.}$\n\nSum: ${x+(x+2)>20{,}}$ so ${2x>18}$ and ${x>9.}$\n\nSo ${9<x<14}$ with $x$ odd: ${x=11}$ or ${x=13.}$\n\nThe pairs are <mark>(11, 13) and (13, 15)</mark>.\n\n:::tip Your answer must contain\n- the condition for the larger number\n- both limits for x\n- pairs, not only x\n:::\n\n**Marks are lost for:** using x < 16, which lets (15, 17) slip in.",
+  "scheme": [
+   {
+    "step": "${x+2<16}$ and sum ${>20}$",
+    "marks": 1
+   },
+   {
+    "step": "${9<x<14}$",
+    "marks": 1
+   },
+   {
+    "step": "Both pairs",
+    "marks": 1
+   }
+  ],
+  "hint": "Which of the two must stay below 16?",
+  "topic": "Consecutive numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q24",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Solve the system ${4x-5<2x+7{,}}$ ${\\ 3(x+1)\\ge x-3}$ and show it on a number line.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nFirst: ${2x<12{,}}$ so ${x<6.}$\n\nSecond: ${3x+3\\ge x-3{,}}$ so ${2x\\ge-6}$ and ${x\\ge-3.}$\n\nBoth together, the <u>common part</u>:\n\n$$\\boxed{-3\\le x<6}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 56\" role=\"img\" aria-label=\"Filled dot at minus 3, ring at 6, thick line between\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,26L316,26\" stroke-opacity=\"0.55\"/><path d=\"M38,22L38,30\" stroke-opacity=\"0.45\"/><path d=\"M58.3,22L58.3,30\" stroke-opacity=\"0.45\"/><path d=\"M78.6,22L78.6,30\" stroke-opacity=\"0.45\"/><path d=\"M98.9,22L98.9,30\" stroke-opacity=\"0.45\"/><path d=\"M119.2,22L119.2,30\" stroke-opacity=\"0.45\"/><path d=\"M139.5,22L139.5,30\" stroke-opacity=\"0.45\"/><path d=\"M159.8,22L159.8,30\" stroke-opacity=\"0.45\"/><path d=\"M180.2,22L180.2,30\" stroke-opacity=\"0.45\"/><path d=\"M200.5,22L200.5,30\" stroke-opacity=\"0.45\"/><path d=\"M220.8,22L220.8,30\" stroke-opacity=\"0.45\"/><path d=\"M241.1,22L241.1,30\" stroke-opacity=\"0.45\"/><path d=\"M261.4,22L261.4,30\" stroke-opacity=\"0.45\"/><path d=\"M281.7,22L281.7,30\" stroke-opacity=\"0.45\"/><path d=\"M302,22L302,30\" stroke-opacity=\"0.45\"/><text x=\"78.6\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−3</text><text x=\"139.5\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"261.4\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">6</text><path d=\"M78.6,26L261.4,26\" stroke=\"#E0B400\" stroke-width=\"6\" stroke-opacity=\"0.8\"/><circle cx=\"78.6\" cy=\"26\" r=\"5.5\" fill=\"currentColor\"/><circle cx=\"261.4\" cy=\"26\" r=\"5.5\" style=\"fill:var(--bg, #fff)\"/></svg>\n</figure>\n\n:::tip Your answer must contain\n- both solutions\n- the common part\n- dot at −3 and ring at 6\n:::\n\n**Marks are lost for:** stopping after two separate answers.",
+  "scheme": [
+   {
+    "step": "${x<6}$",
+    "marks": 1
+   },
+   {
+    "step": "${x\\ge-3}$",
+    "marks": 1
+   },
+   {
+    "step": "Common part and number line",
+    "marks": 1
+   }
+  ],
+  "hint": "Solve each alone, then overlap.",
+  "topic": "System",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q25",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A plant tissue is grown in a chamber kept between 59 °F and 86 °F. Find the range in °C, if ${F=\\dfrac95C+32.}$",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$$59<\\frac95C+32<86$$\n\nSubtract 32:\n\n$$27<\\frac95C<54$$\n\nMultiply by <u>$\\tfrac59$</u>, a positive number:\n\n$$\\boxed{15<C<30}$$\n\nThe chamber is kept between 15 °C and 30 °C.\n\n:::tip Your answer must contain\n- the formula in the middle\n- 32 subtracted first\n- unit °C in the answer\n:::\n\n**Marks are lost for:** multiplying by 5/9 before subtracting 32.",
+  "scheme": [
+   {
+    "step": "Double inequality",
+    "marks": 1
+   },
+   {
+    "step": "${27<\\frac95C<54}$",
+    "marks": 1
+   },
+   {
+    "step": "15 °C to 30 °C",
+    "marks": 1
+   }
+  ],
+  "hint": "Put the formula between the two borders.",
+  "topic": "Temperature",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q26",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The longest side of a triangle is twice the shortest side. The third side is 3 cm longer than the shortest. The perimeter is at least 43 cm. Find the least length of the shortest side.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nLet the shortest side be $x$ cm. The others are $2x$ cm and $(x+3)$ cm.\n\n$$x+2x+(x+3)\\ge43$$\n\n${4x\\ge40{,}}$ so ${x\\ge10.}$\n\nThe shortest side is <mark>at least 10 cm</mark>.\n\nCheck: 10, 20, 13 is a triangle, because ${10+13>20.}$\n\n:::tip Your answer must contain\n- all three sides in terms of x\n- ≥ for “at least”\n- unit\n:::\n\n**Marks are lost for:** taking the third side 3 cm longer than the longest.",
+  "scheme": [
+   {
+    "step": "Three sides",
+    "marks": 1
+   },
+   {
+    "step": "${4x+3\\ge43}$",
+    "marks": 1
+   },
+   {
+    "step": "10 cm",
+    "marks": 1
+   }
+  ],
+  "hint": "Call the shortest side x.",
+  "topic": "Lengths",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q27",
+  "chapter": "ch-05",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Prove: if ${a<b}$ and ${c<0{,}}$ then ${ac>bc.}$ Give one example with numbers.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n${a<b}$ means that <u>$b-a$ is positive</u>.\n\n$c$ is negative, so the product $c(b-a)$ is negative:\n\n$$bc-ac<0$$\n\nAdd $ac{:}$ ${\\ bc<ac{,}}$ that is ${\\boxed{ac>bc}.}$\n\nExample: ${2<5}$ and ${c=-3}$ give ${-6>-15.}$\n\n:::tip Your answer must contain\n- the meaning of a < b\n- sign of the product\n- one example\n:::\n\n**Marks are lost for:** giving only the example. One case is no proof.",
+  "scheme": [
+   {
+    "step": "${b-a>0}$",
+    "marks": 1
+   },
+   {
+    "step": "${c(b-a)<0{,}}$ so ${ac>bc}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Example",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Look at the sign of b − a.",
+  "topic": "Proof",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q28",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Solve the system and list all integers that satisfy it. Show it on a number line. $$\\frac{x-1}2<\\frac{x+2}3$$ $$\\frac{5-2x}3\\le3$$",
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n**First inequality.** Times 6, positive:\n\n$$3(x-1)<2(x+2)$$\n\n$$3x-3<2x+4$$\n\n$$x<7$$\n\n**Second inequality.** Times 3:\n\n$$5-2x\\le9$$\n\n$$-2x\\le4$$\n\nDivide by −2, <u>the sign turns</u>: ${x\\ge-2.}$\n\n**Both:**\n\n$$\\boxed{-2\\le x<7}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 56\" role=\"img\" aria-label=\"Filled dot at minus 2, ring at 7\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,26L316,26\" stroke-opacity=\"0.55\"/><path d=\"M38,22L38,30\" stroke-opacity=\"0.45\"/><path d=\"M58.3,22L58.3,30\" stroke-opacity=\"0.45\"/><path d=\"M78.6,22L78.6,30\" stroke-opacity=\"0.45\"/><path d=\"M98.9,22L98.9,30\" stroke-opacity=\"0.45\"/><path d=\"M119.2,22L119.2,30\" stroke-opacity=\"0.45\"/><path d=\"M139.5,22L139.5,30\" stroke-opacity=\"0.45\"/><path d=\"M159.8,22L159.8,30\" stroke-opacity=\"0.45\"/><path d=\"M180.2,22L180.2,30\" stroke-opacity=\"0.45\"/><path d=\"M200.5,22L200.5,30\" stroke-opacity=\"0.45\"/><path d=\"M220.8,22L220.8,30\" stroke-opacity=\"0.45\"/><path d=\"M241.1,22L241.1,30\" stroke-opacity=\"0.45\"/><path d=\"M261.4,22L261.4,30\" stroke-opacity=\"0.45\"/><path d=\"M281.7,22L281.7,30\" stroke-opacity=\"0.45\"/><path d=\"M302,22L302,30\" stroke-opacity=\"0.45\"/><text x=\"78.6\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"119.2\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"261.4\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">7</text><path d=\"M78.6,26L261.4,26\" stroke=\"#E0B400\" stroke-width=\"6\" stroke-opacity=\"0.8\"/><circle cx=\"78.6\" cy=\"26\" r=\"5.5\" fill=\"currentColor\"/><circle cx=\"261.4\" cy=\"26\" r=\"5.5\" style=\"fill:var(--bg, #fff)\"/></svg>\n</figure>\n\nIntegers: −2, −1, 0, 1, 2, 3, 4, 5, 6. These are <mark>nine integers</mark>.\n\n:::tip Your answer must contain\n- both solutions with the rule used\n- common part\n- number line with dot and ring\n- −2 in the list, 7 not\n:::\n\n**Marks are lost for:** listing 7, or forgetting 0.",
+  "scheme": [
+   {
+    "step": "${x<7}$",
+    "marks": 1.5
+   },
+   {
+    "step": "${x\\ge-2}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Common part",
+    "marks": 0.5
+   },
+   {
+    "step": "Number line",
+    "marks": 0.5
+   },
+   {
+    "step": "Nine integers",
+    "marks": 1
+   }
+  ],
+  "hint": "Clear the fractions in each one separately.",
+  "topic": "System",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q29",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "A laboratory has 500 litres of a 12 % acid. How many litres of a 30 % acid must be added so that the mixture is stronger than 15 % but weaker than 20 %?",
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\nLet $x$ litres of the 30 % acid be added.\n\n<u>Pure acid:</u> $\\ 12\\,\\%$ of $500+30\\,\\%$ of $x$\n\n$$=60+0.3x$$\n\n<u>Total:</u> $500+x$\n\n**Stronger than 15 %:**\n\n$$60+0.3x>0.15(500+x)$$\n\n$$0.15x>15$$\n\n$$x>100$$\n\n**Weaker than 20 %:**\n\n$$60+0.3x<0.20(500+x)$$\n\n$$0.1x<40$$\n\n$$x<400$$\n\n$$\\boxed{100<x<400}$$\n\nMore than 100 litres and less than 400 litres must be added.\n\nCheck: 100 litres give 90 litres in 600, which is 15 %. 400 litres give 180 in 900, which is 20 %.\n\n:::tip Your answer must contain\n- pure acid and total\n- both inequalities\n- the range in a sentence with litres\n:::\n\n**Marks are lost for:** taking 15 % of 500 instead of 15 % of the new total.",
+  "scheme": [
+   {
+    "step": "Pure acid and total",
+    "marks": 1
+   },
+   {
+    "step": "Two inequalities",
+    "marks": 1
+   },
+   {
+    "step": "${x>100}$",
+    "marks": 1
+   },
+   {
+    "step": "${x<400}$",
+    "marks": 1
+   },
+   {
+    "step": "Range in words",
+    "marks": 1
+   }
+  ],
+  "hint": "Per cent of the new total, not of the old one.",
+  "topic": "Mixtures",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q30",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "How much water must be added to 1200 litres of a 45 % solution of acid so that the mixture contains more than 20 % but less than 30 % acid?",
+  "model_answer": "*How much to write: 11 lines · 8 minutes.*\n\nLet $x$ litres of water be added. Water contains no acid, so the <u>pure acid stays</u>\n\n$$0.45\\times1200=540\\text{ litres}$$\n\nThe total becomes $1200+x.$\n\n**More than 20 %:**\n\n$$540>0.20(1200+x)$$\n\n${2700>1200+x{,}}$ so ${x<1500.}$\n\n**Less than 30 %:**\n\n$$540<0.30(1200+x)$$\n\n${1800<1200+x{,}}$ so ${x>600.}$\n\n$$\\boxed{600<x<1500}$$\n\nMore than 600 and less than 1500 litres of water.\n\n:::tip Your answer must contain\n- 540 litres of pure acid\n- new total 1200 + x\n- both inequalities\n- a sentence with litres\n:::\n\n**Marks are lost for:** swapping the two limits: more water means weaker acid.",
+  "scheme": [
+   {
+    "step": "Pure acid 540 litres",
+    "marks": 1
+   },
+   {
+    "step": "Two inequalities",
+    "marks": 1
+   },
+   {
+    "step": "${x<1500}$",
+    "marks": 1
+   },
+   {
+    "step": "${x>600}$",
+    "marks": 1
+   },
+   {
+    "step": "Range in words",
+    "marks": 1
+   }
+  ],
+  "hint": "Which part of the mixture does water change?",
+  "topic": "Mixtures",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q31",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "A rope of 85 m is to be cut into three pieces. The second is 5 m longer than the shortest, and the third is three times as long as the shortest. The third piece must be at least 7 m longer than the second. What lengths are possible for the shortest piece? Check both ends of your range.",
+  "model_answer": "*How much to write: 11 lines · 8 minutes.*\n\nLet the shortest piece be $x$ m. The others are $(x+5)$ m and $3x$ m.\n\n**The rope is long enough:**\n\n$$x+(x+5)+3x\\le85$$\n\n${5x\\le80{,}}$ so ${x\\le16.}$\n\n**The third piece:**\n\n$$3x\\ge(x+5)+7$$\n\n${2x\\ge12{,}}$ so ${x\\ge6.}$\n\n$$\\boxed{6\\le x\\le16}$$\n\n<u>Check.</u> 6, 11, 18: the third is 7 m longer than the second. 16, 21, 48: together 85 m.\n\nThe shortest piece is from 6 m to 16 m long.\n\n:::tip Your answer must contain\n- three lengths in terms of x\n- one inequality for the rope, one for the third piece\n- both checks\n:::\n\n**Marks are lost for:** an equation for the rope: a rest may be left over.",
+  "scheme": [
+   {
+    "step": "Three lengths",
+    "marks": 1
+   },
+   {
+    "step": "${x\\le16}$",
+    "marks": 1.5
+   },
+   {
+    "step": "${x\\ge6}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Range and checks",
+    "marks": 1
+   }
+  ],
+  "hint": "Two conditions give two inequalities.",
+  "topic": "Lengths",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q32",
+  "chapter": "ch-05",
+  "type": "la5",
+  "marks": 5,
+  "stars": 1,
+  "stem": "(i) Prove that ${\\dfrac{a+b}2\\ge\\sqrt{ab}}$ for positive numbers $a$ and $b.$ (ii) A rectangle has an area of 49 cm². Show that its perimeter is at least 28 cm. When is it exactly 28 cm?",
+  "model_answer": "*How much to write: 11 lines · 9 minutes.*\n\n**(i)** The square of a real number is <u>never negative</u>:\n\n$$(\\sqrt a-\\sqrt b)^2\\ge0$$\n\n$$a-2\\sqrt{ab}+b\\ge0$$\n\nAdd $2\\sqrt{ab}$ and divide by 2, a positive number:\n\n$$\\boxed{\\frac{a+b}2\\ge\\sqrt{ab}}$$\n\n**(ii)** Let the sides be $a$ and $b$ cm. Then ${ab=49}$ and by (i)\n\n$$\\frac{a+b}2\\ge\\sqrt{49}=7$$\n\nMultiply by 4: ${2(a+b)\\ge28.}$ The perimeter is at least 28 cm.\n\nEquality needs ${\\sqrt a=\\sqrt b{,}}$ so <mark>${a=b=7}$ cm: a square</mark>.\n\n:::tip Your answer must contain\n- a true statement as the start\n- the rule for each step\n- the case of equality\n:::\n\n**Marks are lost for:** starting with the inequality that is to be proved.",
+  "scheme": [
+   {
+    "step": "${(\\sqrt a-\\sqrt b)^2\\ge0}$",
+    "marks": 1
+   },
+   {
+    "step": "Result of (i)",
+    "marks": 1.5
+   },
+   {
+    "step": "Perimeter at least 28 cm",
+    "marks": 1.5
+   },
+   {
+    "step": "Square of 7 cm",
+    "marks": 1
+   }
+  ],
+  "hint": "Which expression is never negative?",
+  "topic": "Proof",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q33",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Two cabs.** Cab A charges ₹60 at the start and ₹14 for each kilometre. Cab B charges ₹100 at the start and ₹10 for each kilometre. A trip is $x$ km long.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write an inequality for “Cab A is cheaper than Cab B”.",
+    "marks": 1,
+    "model_answer": "<mark>${60+14x<100+10x}$</mark>",
+    "scheme": [
+     {
+      "step": "Inequality",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "For which distances is Cab A cheaper?",
+    "marks": 1,
+    "model_answer": "${4x<40{,}}$ so ${x<10{:}}$ <mark>trips shorter than 10 km</mark>",
+    "scheme": [
+     {
+      "step": "${x<10}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Your trip is 16 km long. Which cab is cheaper, and by how much?<br>**OR** You have ₹270. How far can you go at most with each cab?",
+    "marks": 2,
+    "model_answer": "A: ${60+14\\times16=}$ ₹284. B: ${100+10\\times16=}$ ₹260. <u>Cab B is cheaper by ₹24</u>.\n\n**OR** A: ${60+14x\\le270}$ gives ${x\\le15.}$ B: ${100+10x\\le270}$ gives ${x\\le17.}$ <u>At most 15 km with A and 17 km with B</u>.",
+    "scheme": [
+     {
+      "step": "Both prices (or: 15 km with A)",
+      "marks": 1
+     },
+     {
+      "step": "B by ₹24 (or: 17 km with B)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** <mark>${60+14x<100+10x}$</mark>\n\n**(ii)** ${4x<40{,}}$ so ${x<10{:}}$ <mark>trips shorter than 10 km</mark>\n\n**(iii)** A: ${60+14\\times16=}$ ₹284. B: ${100+10\\times16=}$ ₹260. <u>Cab B is cheaper by ₹24</u>.\n\n**OR** A: ${60+14x\\le270}$ gives ${x\\le15.}$ B: ${100+10x\\le270}$ gives ${x\\le17.}$ <u>At most 15 km with A and 17 km with B</u>.\n\n:::tip Your answer must contain\n- prices as start + rate × distance\n- “shorter than 10 km”, with the unit\n:::\n\n**Marks are lost for:** calling Cab A cheaper at exactly 10 km, where both cost ₹200.",
+  "hint": "Write both prices for x km first.",
+  "topic": "Words into signs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q34",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The vaccine box.** On the way to a village a vaccine must stay from 2 °C to 8 °C. The thermometer in the box shows degrees Fahrenheit, with ${C=\\dfrac59(F-32).}$",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the condition for the temperature C as a double inequality.",
+    "marks": 1,
+    "model_answer": "<mark>${2\\le C\\le8}$</mark>",
+    "scheme": [
+     {
+      "step": "${2\\le C\\le8}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "The thermometer shows 37.4 °F. Is that allowed?",
+    "marks": 1,
+    "model_answer": "${C=\\tfrac59\\times5.4=3.}$ <mark>Yes</mark>, 3 °C lies in the range.",
+    "scheme": [
+     {
+      "step": "3 °C, yes",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the allowed range in °F.<br>**OR** With the lid closed the box warms by 0.5 °C an hour, starting at 3 °C. How long may the trip last?",
+    "marks": 2,
+    "model_answer": "$2\\le\\tfrac59(F-32)\\le8{,}$ so ${3.6\\le F-32\\le14.4}$ and <u>${35.6\\le F\\le46.4}$</u>.\n\n**OR** After $t$ hours: ${3+0.5t\\le8{,}}$ so ${0.5t\\le5}$ and ${t\\le10.}$ <u>At most 10 hours</u>.",
+    "scheme": [
+     {
+      "step": "${3.6\\le F-32\\le14.4}$ (or: ${3+0.5t\\le8}$)",
+      "marks": 1
+     },
+     {
+      "step": "35.6 °F to 46.4 °F (or: 10 hours)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** <mark>${2\\le C\\le8}$</mark>\n\n**(ii)** ${C=\\tfrac59\\times5.4=3.}$ <mark>Yes</mark>, 3 °C lies in the range.\n\n**(iii)** $2\\le\\tfrac59(F-32)\\le8{,}$ so ${3.6\\le F-32\\le14.4}$ and <u>${35.6\\le F\\le46.4}$</u>.\n\n**OR** After $t$ hours: ${3+0.5t\\le8{,}}$ so ${0.5t\\le5}$ and ${t\\le10.}$ <u>At most 10 hours</u>.\n\n:::tip Your answer must contain\n- ≤ on both sides, since 2 °C and 8 °C are allowed\n- units in every answer\n:::\n\n**Marks are lost for:** multiplying 2 and 8 by 9/5 and forgetting the 32.",
+  "hint": "Put the formula into the middle.",
+  "topic": "Temperature",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-05-q35",
+  "chapter": "ch-05",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**The data pack.** A pack holds 45 GB for 30 days. In the first 10 days Meera used 2.1 GB a day.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How much is left for the other 20 days?",
+    "marks": 1,
+    "model_answer": "${45-10\\times2.1=}$ <mark>24 GB</mark>",
+    "scheme": [
+     {
+      "step": "24 GB",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Let $x$ GB be her daily use from now on. Write an inequality and solve it.",
+    "marks": 1,
+    "model_answer": "${20x\\le24{,}}$ so <mark>${x\\le1.2}$ GB a day</mark>",
+    "scheme": [
+     {
+      "step": "${x\\le1.2}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Apart from videos she needs 0.3 GB a day. One hour of video takes 0.9 GB. How many hours of video a day can she afford?<br>**OR** For 5 of the 20 days she is on a school trip and uses only 0.3 GB a day. How much may she use on each of the other 15 days?",
+    "marks": 2,
+    "model_answer": "${0.3+0.9h\\le1.2{,}}$ so ${0.9h\\le0.9}$ and ${h\\le1.}$ <u>At most 1 hour a day</u>.\n\n**OR** ${5\\times0.3+15y\\le24{,}}$ so ${15y\\le22.5}$ and ${y\\le1.5.}$ <u>At most 1.5 GB a day</u>.",
+    "scheme": [
+     {
+      "step": "Inequality",
+      "marks": 1
+     },
+     {
+      "step": "1 hour (or: 1.5 GB a day)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\n**(i)** ${45-10\\times2.1=}$ <mark>24 GB</mark>\n\n**(ii)** ${20x\\le24{,}}$ so <mark>${x\\le1.2}$ GB a day</mark>\n\n**(iii)** ${0.3+0.9h\\le1.2{,}}$ so ${0.9h\\le0.9}$ and ${h\\le1.}$ <u>At most 1 hour a day</u>.\n\n**OR** ${5\\times0.3+15y\\le24{,}}$ so ${15y\\le22.5}$ and ${y\\le1.5.}$ <u>At most 1.5 GB a day</u>.\n\n:::tip Your answer must contain\n- the letter explained\n- ≤ for “holds” and “can afford”\n:::\n\n**Marks are lost for:** dividing 24 GB by 30 days instead of 20.",
+  "hint": "How much is left, and for how many days?",
+  "topic": "Words into signs",
+  "label": "NCERT-based"
+ }
+]

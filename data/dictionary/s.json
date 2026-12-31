@@ -3945,6 +3945,29 @@
    ]
   },
   {
+   "id": "solution-set",
+   "word": "solution set",
+   "kind": "term",
+   "pos": "noun",
+   "say": "suh-LOO-shuhn set",
+   "short": "the set of all numbers that make a statement true",
+   "senses": [
+    {
+     "meaning": "All solutions of an equation or inequality collected in one set. It may be a list, an interval or empty.",
+     "example": "The solution set of 2x < 7 is {1, 2, 3} for natural x and (−∞, 3.5) for real x.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "set",
+    "solution-of-an-equation",
+    "interval"
+   ]
+  },
+  {
    "id": "solvation",
    "word": "solvation",
    "kind": "term",
@@ -6403,6 +6426,28 @@
    "related": [
     "syllable-timed",
     "rhythm"
+   ]
+  },
+  {
+   "id": "strict-inequality",
+   "word": "strict inequality",
+   "kind": "term",
+   "pos": "noun",
+   "say": "strikt in-ee-KWOL-uh-tee",
+   "short": "an inequality with < or >, so the border is left out",
+   "senses": [
+    {
+     "meaning": "An inequality that does not allow both sides to be equal. With ≤ or ≥ it is called slack.",
+     "example": "x < 5 is strict: 4.999 is a solution, 5 is not.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin strictus 'drawn tight'.",
+   "related": [
+    "inequality"
    ]
   },
   {
@@ -10690,7 +10735,8 @@
      "example": "(5, 2) is a solution of 2x + 5y = 20, because 10 + 10 = 20.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
