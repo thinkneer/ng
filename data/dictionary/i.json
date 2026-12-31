@@ -526,6 +526,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
@@ -3564,6 +3565,29 @@
    ]
   },
   {
+   "id": "intersection",
+   "word": "intersection (of sets)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-ter-SEK-shun",
+   "short": "what two sets have in common, A ∩ B",
+   "senses": [
+    {
+     "meaning": "The set of all objects that belong to A and also to B.",
+     "example": "{1, 2} ∩ {2, 3} = {2}.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin inter, between + secare, to cut: where two things cut each other.",
+   "related": [
+    "union",
+    "disjoint-sets"
+   ]
+  },
+  {
    "id": "intertidal",
    "word": "intertidal",
    "kind": "term",
@@ -3598,6 +3622,7 @@
      "example": "tan⁻¹x takes values in the open interval (−π/2, π/2): the ends are never reached.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -5412,6 +5437,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }
@@ -6410,7 +6436,8 @@
      "example": "The diagonal of a square of side 1 m is √2 m, an irrational number.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

@@ -396,6 +396,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 17:42 UTC · Class 11 Maths ch-01 (first Class 11 Maths chapter)**
+- One yes-or-no question ("in or out?") carries the whole chapter: every sign is that question joined by or, and, not.
+- The same small sets (1 to 12) under every operation let a student check a law by eye before proving it.
+- "∈ looks at the thing, ⊂ takes off its braces" with one drawn bag inside a bag settles the hardest slip of the chapter.
+- Class 11 Maths PDFs do reflow: a recipe with `maths: true` links all numbered sections, though the box map fails. Try one for each chapter.
+- Signs outside `$…$` need no-break spaces round them, or "A ⊂ B" splits over two lines. A pin beside a small label needs its own free corner: look at each pinned figure on the phone.
+
 **2026-12-31 16:40 UTC · Class 11 Physics ch-14 (last Physics chapter)**
 - Two graphs side by side (a photograph over place, a film of one point over time) before v = νλ end the usual mix-up of wavelength and period.
 - "The source decides ν, the medium decides v, λ is what is left" as three short lines answers most reasoning questions of the chapter.

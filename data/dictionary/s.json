@@ -3,6 +3,29 @@
  "letter": "s",
  "entries": [
   {
+   "id": "set-element",
+   "word": "element (of a set)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "EL-uh-munt",
+   "short": "one of the things in a set; also called a member",
+   "senses": [
+    {
+     "meaning": "Any single object that belongs to a set, written a ∈ A.",
+     "example": "4 is an element of {1, 4, 7}; 5 is not.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin elementum, a first principle or basic part.",
+   "related": [
+    "set",
+    "subset"
+   ]
+  },
+  {
    "id": "sacred-grove",
    "word": "sacred grove",
    "kind": "term",
@@ -2175,6 +2198,28 @@
    ]
   },
   {
+   "id": "set-builder-form",
+   "word": "set-builder form",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SET BIL-der form",
+   "short": "a set written as a rule that its members obey",
+   "senses": [
+    {
+     "meaning": "Writing a set as {x : condition on x}, read “the set of all x such that …”.",
+     "example": "{x : x ∈ N, x < 4} is {1, 2, 3}.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "roster-form",
+    "set"
+   ]
+  },
+  {
    "id": "sewage",
    "word": "sewage",
    "kind": "term",
@@ -3034,6 +3079,28 @@
     "single-minded devotion"
    ],
    "origin": "Single + minded: having one mind, one aim."
+  },
+  {
+   "id": "singleton",
+   "word": "singleton set",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SING-gul-tun set",
+   "short": "a set with exactly one member",
+   "senses": [
+    {
+     "meaning": "A set that holds one object only, such as {a}.",
+     "example": "{0} is a singleton; the empty set is not.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "set",
+    "empty-set"
+   ]
   },
   {
    "id": "singular-matrix",
@@ -6937,6 +7004,32 @@
    "origin": "Latin super 'above' + natura 'nature'.",
    "related": [
     "romanticism"
+   ]
+  },
+  {
+   "id": "superset",
+   "word": "superset",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SOO-per-set",
+   "short": "a set that contains another set",
+   "senses": [
+    {
+     "meaning": "If A is a subset of B, then B is a superset of A.",
+     "example": "The integers are a superset of the natural numbers.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin super, over + set.",
+   "opposites": [
+    "subset"
+   ],
+   "related": [
+    "subset",
+    "proper-subset"
    ]
   },
   {
@@ -11692,6 +11785,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }

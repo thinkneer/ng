@@ -589,6 +589,36 @@
    "prompt": "What are the four moves in the proof that a square root is irrational?"
   },
   {
+   "id": "mn-braces",
+   "title": "∈ or ⊂?",
+   "trick": "**∈ looks at the thing. ⊂ takes off its braces first.**",
+   "meaning": [
+    "$\\{2,3\\}\\in A$: the bag $\\{2,3\\}$ is lying in $A$.",
+    "$\\{2,3\\}\\subset A$: 2 and 3 are lying in $A$."
+   ],
+   "prompt": "What is the first step when you check $\\{p,q\\}\\subset A$?"
+  },
+  {
+   "id": "mn-cup-cap",
+   "title": "Which is ∪, which is ∩?",
+   "trick": "**∪ is a cUp: it collects everything. ∩ is a cap: it covers only what is common.**",
+   "meaning": [
+    "∪ looks like the **U** of **U**nion: **or**.",
+    "∩ looks like the **n** of i**n**tersectio**n**: a**n**d."
+   ],
+   "prompt": "Which sign means \"in A and in B\"?"
+  },
+  {
+   "id": "mn-demorgan",
+   "title": "De Morgan's laws",
+   "trick": "**Break the bar, change the sign.**",
+   "meaning": [
+    "The dash over the bracket breaks into a dash on each letter.",
+    "At the same moment ∪ turns into ∩, and ∩ into ∪."
+   ],
+   "prompt": "What becomes of $(A\\cap B)'$ when the dash moves inside?"
+  },
+  {
    "id": "rst-self-swap-chain",
    "title": "The three properties of a relation",
    "trick": "**R S T** = **self, swap, chain**",
@@ -618,6 +648,15 @@
     "**Onto:** no element of the codomain is left without an arrow, so range = codomain."
    ],
    "prompt": "In an arrow diagram, how do you spot one-one and onto?"
+  },
+  {
+   "id": "cup-and-cap",
+   "title": "∪ or ∩?",
+   "trick": "∪ or ∩?",
+   "meaning": [
+    "∪ like the U of Union: in at least one. ∩ like the n of intersection: in both."
+   ],
+   "card": true
   }
  ],
  "maths/ch-05": [

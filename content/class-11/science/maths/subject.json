@@ -1,0 +1,140 @@
+{
+ "$schema": "../../../../schemas/subject.schema.json",
+ "id": "maths",
+ "name": "Mathematics",
+ "code": "041",
+ "class": "11",
+ "stream": "science",
+ "syllabus_year": "2026-27",
+ "theory_marks": 80,
+ "internal_marks": 20,
+ "internal_note": "Internal assessment 20: periodic tests 10 (best two of three), mathematics activities 10 (record, a year-end activity and viva). The school sets the dates.",
+ "duration_minutes": 180,
+ "colour": "1F5FAD",
+ "units": [
+  {
+   "id": "I",
+   "name": "Sets and Functions",
+   "colour": "1F5FAD",
+   "marks": 23,
+   "chapters": [
+    {
+     "id": "ch-01",
+     "number": 1,
+     "title": "Sets"
+    },
+    {
+     "id": "ch-02",
+     "number": 2,
+     "title": "Relations and Functions"
+    },
+    {
+     "id": "ch-03",
+     "number": 3,
+     "title": "Trigonometric Functions"
+    }
+   ]
+  },
+  {
+   "id": "II",
+   "name": "Algebra",
+   "colour": "0E8A7E",
+   "marks": 25,
+   "chapters": [
+    {
+     "id": "ch-04",
+     "number": 4,
+     "title": "Complex Numbers and Quadratic Equations"
+    },
+    {
+     "id": "ch-05",
+     "number": 5,
+     "title": "Linear Inequalities"
+    },
+    {
+     "id": "ch-06",
+     "number": 6,
+     "title": "Permutations and Combinations"
+    },
+    {
+     "id": "ch-07",
+     "number": 7,
+     "title": "Binomial Theorem"
+    },
+    {
+     "id": "ch-08",
+     "number": 8,
+     "title": "Sequences and Series"
+    }
+   ]
+  },
+  {
+   "id": "III",
+   "name": "Coordinate Geometry",
+   "colour": "C2571A",
+   "marks": 12,
+   "chapters": [
+    {
+     "id": "ch-09",
+     "number": 9,
+     "title": "Straight Lines"
+    },
+    {
+     "id": "ch-10",
+     "number": 10,
+     "title": "Conic Sections"
+    },
+    {
+     "id": "ch-11",
+     "number": 11,
+     "title": "Introduction to Three Dimensional Geometry"
+    }
+   ]
+  },
+  {
+   "id": "IV",
+   "name": "Calculus",
+   "colour": "6A3FA0",
+   "marks": 8,
+   "chapters": [
+    {
+     "id": "ch-12",
+     "number": 12,
+     "title": "Limits and Derivatives"
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Statistics and Probability",
+   "colour": "B0204F",
+   "marks": 12,
+   "chapters": [
+    {
+     "id": "ch-13",
+     "number": 13,
+     "title": "Statistics"
+    },
+    {
+     "id": "ch-14",
+     "number": 14,
+     "title": "Probability"
+    }
+   ]
+  }
+ ],
+ "not_in_syllabus": [
+  "Power set as a named topic (Ch 1)",
+  "Practical problems with n(A ∪ B) = n(A) + n(B) − n(A ∩ B): class work only, not in the annual paper (Ch 1)",
+  "General solutions of trigonometric equations: class work only (Ch 3)",
+  "Polar form of a complex number: class work only (Ch 4)",
+  "Principle of mathematical induction (the old Ch 4)",
+  "General and middle term of a binomial expansion: class work only (Ch 7)",
+  "Mathematical reasoning (the old Ch 14)"
+ ],
+ "links": {
+  "ncert": "https://ncert.nic.in/textbook.php?kemh1=0-14",
+  "syllabus": "https://cbseacademic.nic.in/",
+  "sample_paper": "https://cbseacademic.nic.in/"
+ }
+}
