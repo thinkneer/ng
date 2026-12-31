@@ -838,6 +838,29 @@
    ]
   },
   {
+   "id": "boltzmann-constant",
+   "word": "Boltzmann constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOLTS-mahn KON-stunt",
+   "short": "the gas constant for a single molecule, 1.38 × 10⁻²³ J K⁻¹",
+   "senses": [
+    {
+     "meaning": "The constant that ties the energy of a molecule to the temperature. It is the gas constant R divided by the Avogadro number: 1.38 × 10⁻²³ J K⁻¹.",
+     "example": "At 300 K the Boltzmann constant times T is about 4 × 10⁻²¹ J.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after the Austrian physicist Ludwig Boltzmann (1844–1906).",
+   "related": [
+    "avogadro-number",
+    "kinetic-theory"
+   ]
+  },
+  {
    "id": "bomb-calorimeter",
    "word": "bomb calorimeter",
    "kind": "term",
@@ -990,6 +1013,30 @@
    "related": [
     "lattice-enthalpy",
     "hess-law"
+   ]
+  },
+  {
+   "id": "boyles-law",
+   "word": "Boyle’s law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "BOYLZ law",
+   "short": "at constant temperature, pressure × volume stays constant",
+   "senses": [
+    {
+     "meaning": "At constant temperature the pressure of a fixed mass of gas is inversely proportional to its volume.",
+     "example": "By Boyle’s law a gas pressed to half its volume has twice the pressure.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Robert Boyle, who published it in the 1660s.",
+   "related": [
+    "charless-law",
+    "ideal-gas",
+    "isotherm"
    ]
   },
   {
@@ -3666,6 +3713,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The endless irregular motion of tiny grains in a liquid or gas, caused by uneven hits of the molecules.",
+     "example": "Brownian motion of smoke can be watched with a school microscope.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

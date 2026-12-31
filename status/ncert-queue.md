@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 physics ch-12 · 2026-12-31 14:43 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -304,7 +303,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics ch-09 Mechanical Properties of Fluids (keph202)
 - [x] physics ch-10 Thermal Properties of Matter (keph203) · 31 Dec 2026
 - [x] physics ch-11 Thermodynamics (keph204) · 31 Dec 2026
-- [ ] physics ch-12 Kinetic Theory (keph205)
+- [x] physics ch-12 Kinetic Theory (keph205) · 31 Dec 2026
 - [ ] physics ch-13 to ch-14, one per run in book order (keph206 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
@@ -654,3 +653,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 11:40 UTC · Class 11 · physics ch-09 Mechanical Properties of Fluids · new chapter: 42 sections on one question (what is the pressure here, and why is it different there?), six puzzles, 36 own drawings, 4 living graphs, 31 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 18 new dictionary terms (+6 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-10 Thermal Properties of Matter (keph203)
 - 2026-12-31 12:38 UTC · Class 11 · physics ch-10 Thermal Properties of Matter · new chapter: 41 sections on one question in three parts (how hot, how much heat, how fast?), six puzzles, 38 own drawings, 5 living graphs, 31 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 16 new dictionary terms (+12 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-11 Thermodynamics (keph204)
 - 2026-12-31 13:39 UTC · Class 11 · physics ch-11 Thermodynamics · new chapter: 36 sections on one question (what came in as heat, what went out as work, what stayed inside?), six puzzles, 32 own drawings, 2 living graphs, 32 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 15 new dictionary terms (+11 senses), 4 timeline events; no recipe (columns interleave); X: not searched; lessons condensed · next: Class 11 physics ch-12 Kinetic Theory (keph205)
+- 2026-12-31 14:43 UTC · Class 11 · physics ch-12 Kinetic Theory · new chapter: 41 sections on one question (how many molecules, and how fast?), six puzzles, 32 own drawings, 3 living graphs, 33 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 14 new dictionary terms (+9 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-13 Oscillations (keph206)

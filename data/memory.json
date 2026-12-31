@@ -4257,6 +4257,54 @@
    "card": true
   }
  ],
+ "physics/ch-12": [
+  {
+   "id": "mn-rms",
+   "title": "In which order?",
+   "trick": "**R**oot **M**ean **S**quare: read the name **backwards**.",
+   "meaning": [
+    "First **S**quare every speed, then take the **M**ean, last the **R**oot."
+   ],
+   "prompt": "In which order do you work out an rms value?"
+  },
+  {
+   "id": "mn-dof",
+   "title": "3, 5, 6",
+   "trick": "**Three** to fly, **two** to twirl a stick, **three** to tumble a stone.",
+   "meaning": [
+    "Every molecule flies in 3 directions. A straight one (stick) adds 2 turns: 5. A bent one (stone) adds 3: 6."
+   ],
+   "prompt": "How many degrees of freedom have He, N₂ and H₂O, without vibration?"
+  },
+  {
+   "id": "u-do-guna",
+   "title": "Kinetic, potential and total energy in an orbit",
+   "trick": "**\"K seedha, U do guna ulta\"** (K straight, U twice and reversed)",
+   "meaning": [
+    "$K=-E=+\\dfrac{13.6}{n^2}$ eV; $U=2E=-\\dfrac{27.2}{n^2}$ eV; $E=K+U$."
+   ],
+   "prompt": "How are the kinetic and potential energies related to the total energy in a Bohr orbit?"
+  },
+  {
+   "id": "lucknow-to-pune",
+   "title": "Lower level of each hydrogen series",
+   "trick": "**\"Lucknow, Bareilly, Patna, Bhopal, Pune\"** → Lyman 1, Balmer 2, Paschen 3, Brackett 4, Pfund 5",
+   "meaning": [
+    "The order of the cities gives $n_f$ = 1, 2, 3, 4, 5.",
+    "Only Lyman is UV and only Balmer is visible; the rest are infrared."
+   ],
+   "prompt": "Name the hydrogen series in order of their lower level $n_f$."
+  },
+  {
+   "id": "lucknow-pune-card",
+   "title": "Hydrogen series by lower level",
+   "trick": "Hydrogen series by lower level",
+   "meaning": [
+    "\"Lucknow, Bareilly, Patna, Bhopal, Pune\": Lyman 1, Balmer 2, Paschen 3, Brackett 4, Pfund 5."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6345,36 +6393,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-12": [
-  {
-   "id": "u-do-guna",
-   "title": "Kinetic, potential and total energy in an orbit",
-   "trick": "**\"K seedha, U do guna ulta\"** (K straight, U twice and reversed)",
-   "meaning": [
-    "$K=-E=+\\dfrac{13.6}{n^2}$ eV; $U=2E=-\\dfrac{27.2}{n^2}$ eV; $E=K+U$."
-   ],
-   "prompt": "How are the kinetic and potential energies related to the total energy in a Bohr orbit?"
-  },
-  {
-   "id": "lucknow-to-pune",
-   "title": "Lower level of each hydrogen series",
-   "trick": "**\"Lucknow, Bareilly, Patna, Bhopal, Pune\"** → Lyman 1, Balmer 2, Paschen 3, Brackett 4, Pfund 5",
-   "meaning": [
-    "The order of the cities gives $n_f$ = 1, 2, 3, 4, 5.",
-    "Only Lyman is UV and only Balmer is visible; the rest are infrared."
-   ],
-   "prompt": "Name the hydrogen series in order of their lower level $n_f$."
-  },
-  {
-   "id": "lucknow-pune-card",
-   "title": "Hydrogen series by lower level",
-   "trick": "Hydrogen series by lower level",
-   "meaning": [
-    "\"Lucknow, Bareilly, Patna, Bhopal, Pune\": Lyman 1, Balmer 2, Paschen 3, Brackett 4, Pfund 5."
-   ],
-   "card": true
   }
  ],
  "physics/ch-13": [
