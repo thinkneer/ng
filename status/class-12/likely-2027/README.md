@@ -101,4 +101,4 @@ _Long answers are **5** marks now (sample paper 2026-27: Q12 on Flamingo, Q13 on
 - [x] biology ch-10 Biotechnology and its Applications
 - [x] biology ch-11 Organisms and Populations
 - [x] biology ch-12 Ecosystem
-- [ ] biology ch-13 Biodiversity and Conservation
+- [x] biology ch-13 Biodiversity and Conservation

@@ -262,7 +262,7 @@
     "topic": "Conservation",
     "stem": "What are biodiversity hotspots? Name those that cover India. Distinguish between in situ and ex situ conservation with two examples of each.",
     "hint": "High species richness plus high endemism. One approach protects the whole habitat.",
-    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\n**Biodiversity hotspots** are regions with <mark>very high species richness and a high degree of endemism</mark> (species found nowhere else). There are 34 worldwide, covering less than 2% of the Earth's land area. Three cover India's rich regions: <u>Western Ghats and Sri Lanka, Indo-Burma, and Himalaya</u>.\n\n| In situ (on site) | Ex situ (off site) |\n|---|---|\n| species protected <mark>in their natural habitat</mark>; the whole ecosystem is conserved | threatened species are <mark>taken out of their natural habitat</mark> and protected in special settings |\n| e.g. biosphere reserves, national parks, wildlife sanctuaries, sacred groves, hotspots | e.g. zoological parks, botanical gardens, wildlife safari parks, seed banks, cryopreservation of gametes |\n\n:::tip Your answer must contain\n- definition with <u>endemism</u>\n- the <mark>three hotspots</mark> covering India\n- in situ vs ex situ, two examples each\n:::\n\n**Marks are lost for:** naming the Eastern Ghats as a hotspot; listing seed banks as in situ.",
+    "model_answer": "*How much to write: 6–8 lines · 5 minutes*\n\n**Biodiversity hotspots** are regions with <mark>very high species richness and a high degree of endemism</mark> (species found nowhere else), where <u>habitat is also being lost fast</u>. There are 34 in the world, on less than 2% of the land.\n\n**Three cover India:** <u>Western Ghats and Sri Lanka</u>, <u>Indo-Burma</u> and <u>Himalaya</u>.\n\n| In situ (on site) | Ex situ (off site) |\n|---|---|\n| species protected <mark>in their natural habitat</mark>; the whole ecosystem is conserved | threatened species are <mark>taken out of their natural habitat</mark> and protected in special settings |\n| e.g. biosphere reserves, national parks, wildlife sanctuaries, sacred groves, hotspots | e.g. zoological parks, botanical gardens, wildlife safari parks, seed banks, cryopreservation of gametes |\n\n:::tip Your answer must contain\n- definition with richness, <u>endemism</u> and habitat loss\n- the <mark>three hotspots</mark> covering India\n- in situ vs ex situ, two examples each\n:::\n\n**Marks are lost for:** leaving out endemism; naming the Eastern Ghats as a hotspot; listing seed banks as in situ.",
     "scheme": [
       {
         "step": "Hotspot defined; three Indian hotspots",
@@ -419,7 +419,7 @@
     "topic": "Species–area relationship",
     "stem": "(i) Show graphically the relationship between species richness and area on a log–log scale. (ii) Write the equation of this relationship on a logarithmic scale.",
     "hint": "A straight line; Z is its slope.",
-    "model_answer": "*How much to write: a labelled graph + one equation · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 300 170\" role=\"img\" aria-label=\"Species richness against area on log axes is a straight line\" fill=\"none\" stroke=\"currentColor\">\n<path stroke-width=\"1.4\" d=\"M44,14V140H286\"/>\n<path stroke=\"#2E8B3A\" stroke-width=\"2.4\" d=\"M52,128L270,36\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"10\"><text x=\"130\" y=\"160\">log Area</text><text x=\"4\" y=\"12\">log S</text><text x=\"150\" y=\"62\">slope = Z</text></g>\n</svg>\n<figcaption>On log axes the relationship is a straight line.</figcaption>\n</figure>\n\n$$\\log S=\\log C+Z\\log A$$\n\nS = species richness, A = area, <u>Z = slope</u> (regression coefficient), C = Y-intercept.\n\n:::tip Your answer must contain\n- straight line with <u>log S</u> and <u>log A</u> axes\n- equation with Z and C named\n:::\n\n**Marks are lost for:** drawing the rectangular hyperbola (that is the normal scale); unlabelled axes.",
+    "model_answer": "*How much to write: a labelled graph + one equation · 3 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 320 186\" role=\"img\" aria-label=\"Log of species richness against log of area: a rising straight line that meets the vertical axis at log C and has slope Z\" fill=\"none\" stroke=\"currentColor\" font-family=\"sans-serif\">\n<path stroke-width=\"1.4\" d=\"M58,14V152H306\"/>\n<path stroke=\"#2E8B3A\" stroke-width=\"2.4\" d=\"M58,120L292,42\"/>\n<path stroke-width=\"1.1\" stroke-dasharray=\"4 3\" d=\"M148,90H238V60\"/>\n<circle cx=\"58\" cy=\"120\" r=\"4\" fill=\"#E0B400\" stroke-width=\"1\"/>\n<g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"182\" y=\"174\" text-anchor=\"middle\">log A (area)</text><text x=\"16\" y=\"70\" text-anchor=\"middle\" transform=\"rotate(-90 16 70)\">log S (species)</text><text x=\"50\" y=\"124\" text-anchor=\"end\">log C</text><text x=\"244\" y=\"80\">slope = Z</text></g>\n</svg>\n<figcaption>On log axes: a straight line. It meets the vertical axis at log C.</figcaption>\n</figure>\n\n$$\\log S=\\log C+Z\\log A$$\n\nS = species richness, A = area, <u>Z = slope</u> of the line (regression coefficient), usually <mark>0.1 to 0.2</mark>; log C = the intercept on the vertical axis.\n\n:::tip Your answer must contain\n- straight line with <u>log S</u> and <u>log A</u> axes\n- the equation, with Z and C explained\n:::\n\n**Marks are lost for:** drawing the rectangular hyperbola (that is the normal scale); unlabelled axes.",
     "scheme": [
       {
         "step": "Straight-line graph on log–log axes, labelled",
@@ -1360,6 +1360,58 @@
       },
       {
         "step": "Both in situ",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q46",
+    "chapter": "ch-13",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Loss of biodiversity",
+    "stem": "Explain the four main causes of the loss of biodiversity (“The Evil Quartet”), with an example of each. For alien species, name the invader, the place and what it did to the native species.",
+    "hint": "One cause removes the home, one takes too many, one brings in a stranger, and one follows from another loss.",
+    "model_answer": "*How much to write: four numbered points of two lines each · 6 minutes*\n\n1. **Habitat loss and fragmentation** (<mark>the most important cause</mark>). The home itself is destroyed or cut into small pieces, so animals that <u>need large territories</u> or <u>migrate</u> decline. *Example:* tropical rain forests have shrunk from <u>14% to 6%</u> of the land surface.\n2. **Over-exploitation.** A species is taken <u>faster than it can breed</u>: need has turned to greed. *Example:* <u>Steller’s sea cow</u> and the <u>passenger pigeon</u> were lost this way.\n3. **Alien species invasions.** A species brought from elsewhere turns invasive, and native species decline or die out. *Example:* the <mark>Nile perch</mark>, put into <u>Lake Victoria</u> (East Africa), wiped out more than <u>200 species of cichlid fish</u>.\n4. **Co-extinctions.** When a species dies out, those tied to it <u>in an obligatory way</u> die out too. *Example:* a host fish and the parasites that live only on it.\n\n:::tip Your answer must contain\n- all four causes, <u>each with its own example</u>\n- habitat loss named as the most important\n- invader, place and victim: <mark>Nile perch, Lake Victoria, cichlids</mark>\n:::\n\n**Marks are lost for:** a bare list of four names; writing pollution as one of the four; an alien species without saying what it harmed.",
+    "scheme": [
+      {
+        "step": "Habitat loss and fragmentation explained, with example",
+        "marks": 1
+      },
+      {
+        "step": "Over-exploitation, with example",
+        "marks": 0.5
+      },
+      {
+        "step": "Alien species: invader, place and native species harmed",
+        "marks": 1
+      },
+      {
+        "step": "Co-extinction, with example",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-13-q47",
+    "chapter": "ch-13",
+    "type": "vsa2",
+    "marks": 2,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Why conserve",
+    "stem": "State the broadly utilitarian argument and the ethical argument for conserving biodiversity. Support the first with two examples.",
+    "hint": "One argument counts free services from nature. The other would hold even if nature gave us nothing.",
+    "model_answer": "*How much to write: 4–5 lines · 3 minutes*\n\n- **Broadly utilitarian:** biodiversity provides <mark>ecosystem services</mark> that we do not pay for. *Examples:* the Amazon forest is estimated to give <u>20% of the oxygen</u> in the atmosphere; bees, birds and bats <u>pollinate</u> the plants that give us fruits and seeds.\n- **Ethical:** every species has an <mark>intrinsic value</mark>, <u>even if it is of no economic use to us</u>. We have a <u>moral duty</u> to care for them and to pass on this biological legacy in good order to future generations.\n\n:::tip Your answer must contain\n- <u>ecosystem services</u>, with two examples\n- <mark>intrinsic value</mark> and moral duty\n:::\n\n**Marks are lost for:** giving food, timber or medicines here (direct products are the *narrowly* utilitarian argument); an ethical argument that speaks of benefit to us.",
+    "scheme": [
+      {
+        "step": "Broadly utilitarian: ecosystem services, with two examples",
+        "marks": 1
+      },
+      {
+        "step": "Ethical: intrinsic value; moral duty to future generations",
         "marks": 1
       }
     ]
