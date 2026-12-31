@@ -772,6 +772,32 @@
    ]
   },
   {
+   "id": "degree-of-freedom",
+   "word": "degree of freedom",
+   "kind": "term",
+   "pos": "noun",
+   "say": "di-GREE uv FREE-dum",
+   "short": "one independent way in which a body can move",
+   "senses": [
+    {
+     "meaning": "One of the independent ways in which a molecule can move and take up energy. An atom of a gas has three; a stiff molecule of two atoms has five.",
+     "example": "A bead on a wire has one degree of freedom.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "forms": [
+    "degrees of freedom"
+   ],
+   "related": [
+    "equipartition-of-energy",
+    "monatomic",
+    "diatomic"
+   ]
+  },
+  {
    "id": "degree-of-ionisation",
    "word": "degree of ionisation",
    "kind": "term",
@@ -2011,6 +2037,30 @@
    ],
    "related": [
     "plankton"
+   ]
+  },
+  {
+   "id": "diatomic",
+   "word": "diatomic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "dy-uh-TOM-ik",
+   "short": "made of two atoms",
+   "senses": [
+    {
+     "meaning": "Having two atoms in each molecule, as in O₂, N₂ or CO.",
+     "example": "Oxygen is a diatomic gas.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek di-, two, and atomos, atom.",
+   "related": [
+    "monatomic",
+    "molecule",
+    "degree-of-freedom"
    ]
   },
   {
@@ -5923,6 +5973,14 @@
      "meaning": "The movement of a gas or a solute from where its concentration or partial pressure is higher to where it is lower.",
      "example": "Oxygen enters the blood by diffusion.",
      "subject": "biology",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "The spreading of molecules by their random motion. Light molecules, being faster, diffuse faster: the rate goes as 1/√M.",
+     "example": "Hydrogen passes a porous plug by diffusion four times as fast as oxygen.",
+     "subject": "physics",
      "classes": [
       "11"
      ]

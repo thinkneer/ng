@@ -915,6 +915,27 @@
    ]
   },
   {
+   "id": "real-gas",
+   "word": "real gas",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REE-ul GAS",
+   "short": "any gas that exists, with forces between its molecules",
+   "senses": [
+    {
+     "meaning": "A gas as it really is: its molecules have a size and attract each other, so it obeys PV = μRT only approximately.",
+     "example": "A real gas can be turned liquid by cooling and pressing it.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "ideal-gas"
+   ]
+  },
+  {
    "id": "real-image",
    "word": "real image",
    "kind": "term",
@@ -3536,6 +3557,28 @@
    ]
   },
   {
+   "id": "rigid-rotator",
+   "word": "rigid rotator",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RIJ-id roh-TAY-ter",
+   "short": "a molecule that turns but does not vibrate",
+   "senses": [
+    {
+     "meaning": "A model of a molecule whose atoms keep a fixed distance: it can fly and turn, but not vibrate.",
+     "example": "Treated as a rigid rotator, N₂ has five degrees of freedom.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "diatomic",
+    "degree-of-freedom"
+   ]
+  },
+  {
    "id": "rill",
    "word": "rill",
    "kind": "word",
@@ -5471,6 +5514,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The square root of the mean of the squared speeds, √(3RT/M₀). It is the speed that belongs to the mean kinetic energy.",
+     "example": "The root mean square speed doubles when T becomes four times as large.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

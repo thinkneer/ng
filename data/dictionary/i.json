@@ -221,6 +221,32 @@
    "origin": "Floe, probably Norwegian flo, 'layer'."
   },
   {
+   "id": "ideal-gas",
+   "word": "ideal gas",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-DEE-ul GAS",
+   "short": "a model gas that obeys PV = μRT exactly",
+   "senses": [
+    {
+     "meaning": "A gas that obeys PV = μRT at every pressure and temperature. Its molecules are tiny and exert no forces except in collisions.",
+     "example": "Air at room temperature behaves almost like an ideal gas.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "perfect gas"
+   ],
+   "related": [
+    "real-gas",
+    "kinetic-theory",
+    "equation-of-state"
+   ]
+  },
+  {
    "id": "ideal-solution",
    "word": "ideal solution",
    "kind": "term",
@@ -4313,6 +4339,31 @@
    "related": [
     "isothermal",
     "equation-of-state"
+   ]
+  },
+  {
+   "id": "isotropic",
+   "word": "isotropic",
+   "kind": "term",
+   "pos": "adjective",
+   "say": "eye-suh-TROP-ik",
+   "short": "the same in all directions",
+   "senses": [
+    {
+     "meaning": "Having the same properties in every direction. In an isotropic gas no direction of motion is preferred.",
+     "example": "Because a gas is isotropic, it presses equally on all walls.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek isos, equal, and tropos, a turn or direction.",
+   "opposites": [
+    "anisotropic"
+   ],
+   "related": [
+    "kinetic-theory"
    ]
   },
   {

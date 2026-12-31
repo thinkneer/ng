@@ -395,3 +395,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+
+**2026-12-31 14:43 UTC · Class 11 Physics ch-12**
+- Every relation of kinetic theory became easy once it was read as "how many" times "how fast": let students tag n and v in each formula before they put numbers in.
+- One test gas (nitrogen at 300 K, 100 kPa) from first to last section lets a student check each new number against the one before.
+- N, n and μ (or k and R) are the real trap, not the algebra: give the moles-or-molecules tip before the first numerical.
+- Work out every `ng-numerical` once by hand: two of mine had a wrong factor that build-index cannot see.
+- Phone pictures at 390 px caught pins on labels and a capitalised symbol in a tip title that content-check passed.

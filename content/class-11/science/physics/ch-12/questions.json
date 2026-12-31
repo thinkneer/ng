@@ -1,0 +1,847 @@
+[
+ {
+  "id": "phy11-12-q01",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Meaning of temperature",
+  "stem": "The mean kinetic energy of flight of a gas molecule depends on",
+  "hint": "½m × mean v² = ³⁄₂k<sub>B</sub>T.",
+  "options": [
+   "the mass of the molecule",
+   "the temperature alone",
+   "the pressure alone",
+   "the volume of the vessel"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) the temperature alone.** It is ³⁄₂k<sub>B</sub>T for every gas."
+ },
+ {
+  "id": "phy11-12-q02",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Avogadro’s law",
+  "stem": "Two vessels of equal volume hold hydrogen and oxygen at the same temperature and pressure. Which quantity is equal in both?",
+  "hint": "PV = Nk<sub>B</sub>T.",
+  "options": [
+   "the mass of gas",
+   "the rms speed",
+   "the density",
+   "the number of molecules"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) the number of molecules.** P, V and T fix N, whatever the gas."
+ },
+ {
+  "id": "phy11-12-q03",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed and temperature",
+  "stem": "The rms speed of a gas at 27 °C is to be doubled. The gas must be heated to",
+  "hint": "Square of the factor, in kelvin.",
+  "options": [
+   "54 °C",
+   "327 °C",
+   "927 °C",
+   "1200 °C"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 927 °C.** Twice the speed needs 4T = 4 × 300 K = 1200 K, that is 927 °C."
+ },
+ {
+  "id": "phy11-12-q04",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mean free path",
+  "stem": "At constant temperature the pressure of a gas is doubled. Its mean free path becomes",
+  "hint": "l goes as 1/n, and n = P/(k<sub>B</sub>T).",
+  "options": [
+   "half",
+   "double",
+   "four times",
+   "unchanged"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) half.** n doubles, so l = 1/(√2nπd²) is halved."
+ },
+ {
+  "id": "phy11-12-q05",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Degrees of freedom",
+  "stem": "The ratio of the molar heats of a gas is 1.40. Its molecules most probably",
+  "hint": "γ = 1 + 2/f.",
+  "options": [
+   "are single atoms",
+   "have two atoms and do not vibrate",
+   "have two atoms and vibrate",
+   "are bent and have three atoms"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) have two atoms and do not vibrate.** 1.40 = 1 + 2/5, so f = 5: three flights and two turns."
+ },
+ {
+  "id": "phy11-12-q06",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Partial pressure",
+  "stem": "A vessel holds 8 g of oxygen (32 g mol⁻¹) and 7 g of nitrogen (28 g mol⁻¹). The ratio of the partial pressures of oxygen and nitrogen is",
+  "hint": "Moles, not grams.",
+  "options": [
+   "8 : 7",
+   "7 : 8",
+   "1 : 1",
+   "32 : 28"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 1 : 1.** Both are 0.25 mol, and at the same V and T pressures go as moles."
+ },
+ {
+  "id": "phy11-12-q07",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Real gases",
+  "stem": "A real gas comes nearest to an ideal gas at",
+  "hint": "Keep the molecules free of each other.",
+  "options": [
+   "low pressure and high temperature",
+   "high pressure and low temperature",
+   "low pressure and low temperature",
+   "high pressure and high temperature"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) low pressure and high temperature.** Far apart and fast, the molecules hardly feel each other."
+ },
+ {
+  "id": "phy11-12-q08",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Mixture of gases",
+  "stem": "Helium and argon are mixed in one flask. Compared with an argon atom, a helium atom has on the average",
+  "hint": "Which quantity is fixed by T?",
+  "options": [
+   "more energy and more speed",
+   "the same energy and the same speed",
+   "less energy and more speed",
+   "the same energy and more speed"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) the same energy and more speed.** Energy depends on T only. The lighter atom must be faster to have it."
+ },
+ {
+  "id": "phy11-12-q09",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Avogadro’s law",
+  "stem": "**Assertion (A):** At the same temperature and pressure one litre of helium and one litre of carbon dioxide contain equal numbers of molecules.<br>**Reason (R):** In both gases a molecule has the same mean kinetic energy of flight.",
+  "hint": "Try P = ⅔n × mean energy.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** P = ⅔n × (mean energy). Equal P and equal energy give equal n."
+ },
+ {
+  "id": "phy11-12-q10",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Specific heat",
+  "stem": "**Assertion (A):** The molar specific heat at constant volume is larger for nitrogen than for helium.<br>**Reason (R):** A nitrogen molecule is heavier than a helium atom.",
+  "hint": "Is the mass the reason?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(b).** Both are true. The reason for the larger C<sub>V</sub> is the two turns of nitrogen (f = 5 against 3), not its mass."
+ },
+ {
+  "id": "phy11-12-q11",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Mean free path",
+  "stem": "**Assertion (A):** The mean free path of a gas in a closed rigid vessel hardly changes when the gas is heated.<br>**Reason (R):** When a gas is heated in a closed rigid vessel, the number of molecules per unit volume grows.",
+  "hint": "What is n = N/V?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** N and V stay the same, so n and l stay the same. The reason is false."
+ },
+ {
+  "id": "phy11-12-q12",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mean kinetic energy",
+  "stem": "Find the mean kinetic energy of flight of a helium atom (a) at 27 °C, (b) on the surface of a star at 6000 K. (k<sub>B</sub> = 1.38 × 10⁻²³ J K⁻¹)",
+  "hint": "³⁄₂k<sub>B</sub>T; kelvin.",
+  "scheme": [
+   {
+    "step": "(a) 6.2 × 10⁻²¹ J",
+    "marks": 1
+   },
+   {
+    "step": "(b) 1.24 × 10⁻¹⁹ J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Formula:**\n\n$$E=\\tfrac32k_BT$$\n\n**(a)** T = 300 K:\n\n$$E=1.5\\times1.38\\times10^{-23}\\times300$$\n\n$$\\boxed{E=6.2\\times10^{-21}\\ \\text{J}}$$\n\n**(b)** <mark>T is 20 times as large, so E is too:</mark>\n\n$$\\boxed{E=1.24\\times10^{-19}\\ \\text{J}}$$\n\n:::tip Your answer must contain\n- the formula\n- 27 °C = 300 K\n- both values with unit\n:::\n\n**Marks are lost for:** 27 instead of 300 in (a)."
+ },
+ {
+  "id": "phy11-12-q13",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Assumptions",
+  "stem": "State four assumptions of the kinetic theory of an ideal gas.",
+  "hint": "Number, size, forces, collisions.",
+  "scheme": [
+   {
+    "step": "Two correct assumptions",
+    "marks": 1
+   },
+   {
+    "step": "Two more",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n1. A gas consists of a <u>very large number of identical molecules in random motion</u>.\n2. The <u>size</u> of the molecules is negligible compared with the distances between them.\n3. <mark>There are no forces between them except during collisions.</mark>\n4. All collisions are <u>elastic</u> and take very little time.\n\n:::tip Your answer must contain\n- random motion\n- negligible size\n- no forces between collisions\n- elastic collisions\n:::\n\n**Marks are lost for:** “the molecules do not collide”. They do, all the time."
+ },
+ {
+  "id": "phy11-12-q14",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Three vessels",
+  "stem": "Three equal vessels hold neon, chlorine and uranium hexafluoride at the same temperature and pressure. (a) Do they hold equal numbers of molecules? (b) In which one is the rms speed largest?",
+  "hint": "N = PV/(k<sub>B</sub>T); then the mass.",
+  "scheme": [
+   {
+    "step": "(a) Yes, with reason",
+    "marks": 1
+   },
+   {
+    "step": "(b) Neon, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**(a)** <u>Yes.</u> N = PV/(k<sub>B</sub>T), and P, V and T are the same. This is Avogadro’s law.\n\n**(b)** At the same T\n\n$$v_\\text{rms}=\\sqrt{\\frac{3RT}{M_0}}$$\n\nso <mark>the lightest molecule is the fastest: neon</mark> (20 against 71 and 352 g mol⁻¹).\n\n:::tip Your answer must contain\n- the law or PV = Nk<sub>B</sub>T\n- v goes as 1/√M₀\n:::\n\n**Marks are lost for:** “equal speeds, because T is equal”. Equal T means equal energy."
+ },
+ {
+  "id": "phy11-12-q15",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Equipartition",
+  "stem": "State the law of equipartition of energy. How much energy does one vibration of a diatomic molecule hold on the average, and why?",
+  "hint": "How many squares does a spring have?",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "k<sub>B</sub>T: kinetic and potential part",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Law:** in thermal equilibrium at temperature T the energy is shared equally among all degrees of freedom; <u>each squared term holds ½k<sub>B</sub>T</u> on the average.\n\n**Vibration:** it has <u>two</u> squared terms, the kinetic energy ½mv² and the potential energy ½ky². So it holds <mark>2 × ½k<sub>B</sub>T = k<sub>B</sub>T</mark>.\n\n:::tip Your answer must contain\n- “in thermal equilibrium”\n- ½k<sub>B</sub>T for each term\n- both parts of the vibration\n:::\n\n**Marks are lost for:** ½k<sub>B</sub>T for a vibration."
+ },
+ {
+  "id": "phy11-12-q16",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Pressure from inside",
+  "stem": "Explain with molecules why the pressure of a gas in a closed vessel rises when it is heated.",
+  "hint": "The speed counts twice.",
+  "scheme": [
+   {
+    "step": "Greater speed",
+    "marks": 1
+   },
+   {
+    "step": "Harder and more frequent hits",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nHeating raises the mean kinetic energy, so the molecules move <u>faster</u>.\n\nThen <mark>each hit on the wall gives more momentum, and the hits come more often</mark>. The force per unit area, the pressure, grows. For V fixed, P ∝ T.\n\n:::tip Your answer must contain\n- higher speed\n- both effects\n:::\n\n**Marks are lost for:** “the molecules expand”. They do not change."
+ },
+ {
+  "id": "phy11-12-q17",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Smell across a room",
+  "stem": "Molecules of air move at about 500 m s⁻¹. Why does the smell of a gas need a much longer time to cross a room?",
+  "hint": "What happens after a ten-thousandth of a millimetre?",
+  "scheme": [
+   {
+    "step": "Many collisions, short free path",
+    "marks": 1
+   },
+   {
+    "step": "Zigzag, small net distance",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 3 minutes*\n\nA molecule <u>collides about 10⁹ times a second</u>; its mean free path is only some 10⁻⁷ m.\n\nAfter each collision it flies in a new direction. <mark>Its path is a zigzag, so the net distance grows slowly.</mark>\n\n:::tip Your answer must contain\n- collisions\n- short mean free path\n- change of direction\n:::\n\n**Marks are lost for:** “the molecules are slow”."
+ },
+ {
+  "id": "phy11-12-q18",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Cylinder of oxygen",
+  "stem": "An oxygen cylinder of 10 litres shows a gauge pressure of 15 atm at 27 °C. After some use the gauge shows 8 atm and the temperature is 17 °C. How much oxygen was taken out? (1 atm = 1.01 × 10⁵ Pa, R = 8.31 J mol⁻¹ K⁻¹, M₀ = 32 g mol⁻¹)",
+  "hint": "Absolute pressure = gauge + 1 atm.",
+  "scheme": [
+   {
+    "step": "Absolute pressures 16 and 9 atm, kelvin",
+    "marks": 1
+   },
+   {
+    "step": "Moles before and after",
+    "marks": 1
+   },
+   {
+    "step": "Mass 87 g",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** V = 10⁻² m³; P₁ = 16 atm, T₁ = 300 K; P₂ = 9 atm, T₂ = 290 K\n\n**To find:** the mass taken out\n\n**Before:**\n\n$$\\mu_1=\\frac{P_1V}{RT_1}$$\n\n$$=\\frac{16\\times1.01\\times10^5\\times10^{-2}}{8.31\\times300}=6.48$$\n\n**After:**\n\n$$\\mu_2=\\frac{9\\times1.01\\times10^5\\times10^{-2}}{8.31\\times290}=3.77$$\n\n**Taken out:** 2.71 mol\n\n$$\\boxed{m=2.71\\times32=87\\ \\text{g}}$$\n\n:::tip Your answer must contain\n- <mark>gauge pressure + 1 atm</mark>\n- both temperatures in kelvin\n- the difference of the moles\n:::\n\n**Marks are lost for:** using 15 and 8 atm."
+ },
+ {
+  "id": "phy11-12-q19",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speeds of two gases",
+  "stem": "(a) Find the rms speed of oxygen molecules (32 g mol⁻¹) at 27 °C. (b) At what temperature do helium atoms (4 g mol⁻¹) have the same rms speed? (R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "Same speed: T/M₀ is the same.",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "483 m/s",
+    "marks": 1
+   },
+   {
+    "step": "37.5 K",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Formula:**\n\n$$v_\\text{rms}=\\sqrt{\\frac{3RT}{M_0}}$$\n\n**(a)** M₀ = 0.032 kg mol⁻¹, T = 300 K:\n\n$$v=\\sqrt{\\frac{3\\times8.31\\times300}{0.032}}$$\n\n$$\\boxed{v_\\text{rms}=483\\ \\text{m s}^{-1}}$$\n\n**(b)** Same speed, so <mark>T/M₀ must be equal</mark>:\n\n$$T=300\\times\\frac{4}{32}$$\n\n$$\\boxed{T=37.5\\ \\text{K}}$$\n\n:::tip Your answer must contain\n- M₀ in kg mol⁻¹\n- T in kelvin\n- T ∝ M₀ for equal speeds\n:::\n\n**Marks are lost for:** M₀ = 32 in the formula: the speed comes out 30 times too small."
+ },
+ {
+  "id": "phy11-12-q20",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Meaning of temperature",
+  "stem": "From the pressure of an ideal gas in kinetic theory, derive the relation between the mean kinetic energy of a molecule and the temperature. What does it say about 0 K?",
+  "hint": "Write PV twice.",
+  "scheme": [
+   {
+    "step": "PV = ⅔N × mean energy",
+    "marks": 1
+   },
+   {
+    "step": "Comparison with PV = Nk<sub>B</sub>T",
+    "marks": 1
+   },
+   {
+    "step": "Statement about 0 K",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Kinetic theory:**\n\n$$P=\\tfrac13\\,n\\,m\\,\\overline{v^2},\\quad n=\\frac NV$$\n\n$$PV=\\tfrac23N\\left(\\tfrac12m\\overline{v^2}\\right)$$\n\n**Gas law:**\n\n$$PV=Nk_BT$$\n\n**Compare:**\n\n$$\\boxed{\\tfrac12m\\overline{v^2}=\\tfrac32k_BT}$$\n\n<mark>The mean kinetic energy depends on T alone</mark>, not on P, V or the kind of gas. At 0 K it would be <u>zero</u>: the flight of the molecules of an ideal gas would stop.\n\n:::tip Your answer must contain\n- the ½ split off from ⅓\n- PV = Nk<sub>B</sub>T\n- “depends on T alone”\n:::\n\n**Marks are lost for:** PV = μRT with N left over: use k<sub>B</sub> with N."
+ },
+ {
+  "id": "phy11-12-q21",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Molar heats",
+  "stem": "Using the law of equipartition of energy, find C<sub>V</sub>, C<sub>P</sub> and γ for a gas of rigid diatomic molecules.",
+  "hint": "Count to five.",
+  "scheme": [
+   {
+    "step": "f = 5 and U = ⁵⁄₂RT",
+    "marks": 1
+   },
+   {
+    "step": "C<sub>V</sub> = ⁵⁄₂R, C<sub>P</sub> = ⁷⁄₂R",
+    "marks": 1
+   },
+   {
+    "step": "γ = 1.4",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Degrees of freedom:** 3 of translation and 2 of rotation, <u>f = 5</u>. Each holds ½k<sub>B</sub>T.\n\n**One mole:**\n\n$$U=\\tfrac52k_BT\\times N_A=\\tfrac52RT$$\n\n**Constant volume:**\n\n$$C_V=\\frac{dU}{dT}=\\tfrac52R$$\n\nThat is 20.8 J mol⁻¹ K⁻¹.\n\n**Constant pressure:**\n\n$$C_P=C_V+R=\\tfrac72R$$\n\nThat is 29.1 J mol⁻¹ K⁻¹.\n\n$$\\boxed{\\gamma=\\frac{C_P}{C_V}=\\frac75=1.4}$$\n\n:::tip Your answer must contain\n- 3 + 2 named\n- <mark>N<sub>A</sub>k<sub>B</sub> = R</mark>\n- C<sub>P</sub> − C<sub>V</sub> = R\n:::\n\n**Marks are lost for:** forgetting why the turn about the bond is not counted."
+ },
+ {
+  "id": "phy11-12-q22",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mean free path",
+  "stem": "Define mean free path. Estimate it for a gas at 27 °C and 3.0 × 10⁵ Pa, taking the diameter of a molecule as 2.0 Å. (k<sub>B</sub> = 1.38 × 10⁻²³ J K⁻¹)",
+  "hint": "n first.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "n = 7.2 × 10²⁵ m⁻³",
+    "marks": 1
+   },
+   {
+    "step": "l = 7.8 × 10⁻⁸ m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Definition:** the <u>average distance a molecule travels between two successive collisions</u>.\n\n**Number density:**\n\n$$n=\\frac{P}{k_BT}=\\frac{3.0\\times10^5}{1.38\\times10^{-23}\\times300}$$\n\n$$=7.2\\times10^{25}\\ \\text{m}^{-3}$$\n\n**Free path:**\n\n$$l=\\frac1{\\sqrt2\\,n\\pi d^2}$$\n\n$$=\\frac1{1.41\\times7.2\\times10^{25}\\times3.14\\times4\\times10^{-20}}$$\n\n$$\\boxed{l=7.8\\times10^{-8}\\ \\text{m}}$$\n\n<mark>That is about 400 diameters.</mark>\n\n:::tip Your answer must contain\n- “successive collisions”\n- n from P = nk<sub>B</sub>T\n- d², with d in metre\n:::\n\n**Marks are lost for:** using the radius for d."
+ },
+ {
+  "id": "phy11-12-q23",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Bubble in a lake",
+  "stem": "An air bubble of 2.0 cm³ leaves the bottom of a lake 30 m deep, where it is 7 °C. What is its volume at the surface, where it is 27 °C? (1 atm = 1.01 × 10⁵ Pa, g = 9.8 m s⁻², density of water 10³ kg m⁻³)",
+  "hint": "Pressure below = air + water.",
+  "scheme": [
+   {
+    "step": "P₁ = 3.95 × 10⁵ Pa",
+    "marks": 1
+   },
+   {
+    "step": "P₁V₁/T₁ = P₂V₂/T₂",
+    "marks": 1
+   },
+   {
+    "step": "8.4 cm³",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Pressure at the bottom:**\n\n$$P_1=P_0+\\rho gh$$\n\n$$=1.01\\times10^5+10^3\\times9.8\\times30$$\n\n$$=3.95\\times10^5\\ \\text{Pa}$$\n\n**The number of moles stays the same:**\n\n$$\\frac{P_1V_1}{T_1}=\\frac{P_2V_2}{T_2}$$\n\n$$V_2=2.0\\times\\frac{3.95}{1.01}\\times\\frac{300}{280}$$\n\n$$\\boxed{V_2=8.4\\ \\text{cm}^3}$$\n\n<mark>Mostly because of the pressure; the warmth adds only 7 %.</mark>\n\n:::tip Your answer must contain\n- the pressure of the air above the lake\n- 280 K and 300 K\n:::\n\n**Marks are lost for:** P₁ = ρgh alone."
+ },
+ {
+  "id": "phy11-12-q24",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Size and emptiness",
+  "stem": "The density of liquid nitrogen is 810 kg m⁻³; as a gas at 300 K and 10⁵ Pa it is 1.12 kg m⁻³. (a) Estimate the space one molecule takes up in the liquid. (b) What part of the gas is filled by its molecules? (M₀ = 28 g mol⁻¹, N<sub>A</sub> = 6.02 × 10²³)",
+  "hint": "In the liquid they touch.",
+  "scheme": [
+   {
+    "step": "Mass of a molecule 4.65 × 10⁻²⁶ kg",
+    "marks": 1
+   },
+   {
+    "step": "5.7 × 10⁻²⁹ m³",
+    "marks": 1
+   },
+   {
+    "step": "0.14 %",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a) One molecule:**\n\n$$m=\\frac{0.028}{6.02\\times10^{23}}=4.65\\times10^{-26}\\ \\text{kg}$$\n\nIn the liquid the molecules <u>nearly touch</u>, so each fills\n\n$$V=\\frac m\\rho=\\frac{4.65\\times10^{-26}}{810}$$\n\n$$\\boxed{V=5.7\\times10^{-29}\\ \\text{m}^3}$$\n\n**(b)** <mark>The same mass, the same molecules, more room:</mark>\n\n$$\\frac{1.12}{810}=1.4\\times10^{-3}$$\n\n$$\\boxed{\\text{about }0.14\\ \\%}$$\n\n:::tip Your answer must contain\n- “nearly touch in the liquid”\n- the ratio of the densities\n:::\n\n**Marks are lost for:** the cube root in (b): it is asked for volumes."
+ },
+ {
+  "id": "phy11-12-q25",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "PV/T against P",
+  "stem": "The figure shows PV/T against P for a fixed mass of a real gas at two temperatures. (a) What does the dashed line stand for? (b) Which curve is the hotter one, and why? (c) For 4.0 g of oxygen (32 g mol⁻¹), what is the value on the axis?\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 164\" role=\"img\" aria-label=\"PV over T against pressure: a dashed level line for the ideal gas and two curves that sag below it, the colder one more\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M44,140L44,14.8\" stroke-width=\"1.4\"/><path d=\"M44,10L40.7,16L47.3,16Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M44,140L325.2,140\" stroke-width=\"1.4\"/><path d=\"M330,140L324,136.7L324,143.3Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M44,75L318,75\" stroke-width=\"1.8\" stroke=\"#E0B400\" stroke-dasharray=\"6 4\"/><path d=\"M44,75L46.6,75.2L49.2,75.5L51.8,75.7L54.4,75.9L57,76.2L59.6,76.4L62.2,76.6L64.8,76.8L67.4,77L70,77.2L72.6,77.4L75.2,77.6L77.8,77.8L80.4,78L83,78.1L85.6,78.3L88.2,78.5L90.8,78.6L93.4,78.8L96,79L98.6,79.1L101.2,79.3L103.8,79.4L106.4,79.5L109,79.7L111.6,79.8L114.2,79.9L116.8,80.1L119.4,80.2L122,80.3L124.6,80.4L127.2,80.5L129.8,80.6L132.4,80.7L135,80.8L137.6,80.9L140.2,80.9L142.8,81L145.4,81.1L148,81.2L150.6,81.2L153.2,81.3L155.8,81.3L158.4,81.4L161,81.4L163.6,81.5L166.2,81.5L168.8,81.5L171.4,81.6L174,81.6L176.6,81.6L179.2,81.6L181.8,81.6L184.4,81.7L187,81.7L189.6,81.7L192.2,81.6L194.8,81.6L197.4,81.6L200,81.6L202.6,81.6L205.2,81.5L207.8,81.5L210.4,81.5L213,81.4L215.6,81.4L218.2,81.3L220.8,81.3L223.4,81.2L226,81.2L228.6,81.1L231.2,81L233.8,80.9L236.4,80.9L239,80.8L241.6,80.7L244.2,80.6L246.8,80.5L249.4,80.4L252,80.3L254.6,80.2L257.2,80.1L259.8,79.9L262.4,79.8L265,79.7L267.6,79.5L270.2,79.4L272.8,79.3L275.4,79.1L278,79L280.6,78.8L283.2,78.6L285.8,78.5L288.4,78.3L291,78.1L293.6,78L296.2,77.8L298.8,77.6L301.4,77.4L304,77.2\" stroke-width=\"2\"/><path d=\"M44,75L46.6,75.8L49.2,76.6L51.8,77.4L54.4,78.2L57,78.9L59.6,79.7L62.2,80.4L64.8,81.1L67.4,81.8L70,82.5L72.6,83.1L75.2,83.8L77.8,84.4L80.4,85L83,85.6L85.6,86.2L88.2,86.7L90.8,87.3L93.4,87.8L96,88.3L98.6,88.8L101.2,89.3L103.8,89.8L106.4,90.2L109,90.7L111.6,91.1L114.2,91.5L116.8,91.9L119.4,92.3L122,92.6L124.6,93L127.2,93.3L129.8,93.6L132.4,93.9L135,94.2L137.6,94.4L140.2,94.7L142.8,94.9L145.4,95.1L148,95.3L150.6,95.5L153.2,95.7L155.8,95.8L158.4,96L161,96.1L163.6,96.2L166.2,96.3L168.8,96.4L171.4,96.4L174,96.5L176.6,96.5L179.2,96.5L181.8,96.5L184.4,96.5L187,96.4L189.6,96.4L192.2,96.3L194.8,96.2L197.4,96.1L200,96L202.6,95.9L205.2,95.7L207.8,95.5L210.4,95.4L213,95.2L215.6,95L218.2,94.7L220.8,94.5L223.4,94.2L226,93.9L228.6,93.7L231.2,93.3L233.8,93L236.4,92.7L239,92.3L241.6,92L244.2,91.6L246.8,91.2L249.4,90.7L252,90.3L254.6,89.9L257.2,89.4L259.8,88.9L262.4,88.4L265,87.9L267.6,87.4L270.2,86.8L272.8,86.3L275.4,85.7L278,85.1L280.6,84.5L283.2,83.9L285.8,83.2L288.4,82.6L291,81.9L293.6,81.2L296.2,80.5L298.8,79.8L301.4,79.1L304,78.3\" stroke-width=\"2\"/><text x=\"50\" y=\"16\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">PV/T</text><text x=\"326\" y=\"156\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">pressure</text><text x=\"316\" y=\"68\" font-size=\"11\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">ideal gas: level</text><text x=\"180\" y=\"92.05\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"196\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"40\" y=\"79\" font-size=\"11\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">μR</text>\n</svg>\n</figure>\n\n",
+  "hint": "On the axis PV/T = μR.",
+  "scheme": [
+   {
+    "step": "(a) Ideal gas",
+    "marks": 1
+   },
+   {
+    "step": "(b) Curve 1, reason",
+    "marks": 1
+   },
+   {
+    "step": "(c) 1.04 J K⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\n**(a)** An <u>ideal gas</u>: PV/T = μR at every pressure.\n\n**(b)** Curve <u>1</u>. <mark>It lies nearer to the ideal line, and real gases are more ideal at higher temperature</mark>, because fast molecules hardly feel the forces between them.\n\n**(c)**\n\n$$\\mu R=\\frac{4.0}{32}\\times8.31$$\n\n$$\\boxed{1.04\\ \\text{J K}^{-1}}$$\n\n:::tip Your answer must contain\n- μR for the level line\n- “nearer to ideal means hotter”\n:::\n\n**Marks are lost for:** a unit left out in (c)."
+ },
+ {
+  "id": "phy11-12-q26",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Rate of diffusion",
+  "stem": "Through the same porous plug hydrogen (2.0 g mol⁻¹) diffuses at 28.7 cm³ s⁻¹ and another gas at 7.2 cm³ s⁻¹, at the same temperature and pressure. (a) Which molar mass has the other gas? (b) Explain with kinetic theory why the rates differ.",
+  "hint": "Rates go as 1/√M.",
+  "scheme": [
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "32 g mol⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Equal energy, smaller mass, greater speed",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** The rate goes with the speed of the molecules:\n\n$$\\frac{r_1}{r_2}=\\sqrt{\\frac{M_2}{M_1}}$$\n\n$$M_2=2.0\\times\\left(\\frac{28.7}{7.2}\\right)^2$$\n\n$$\\boxed{M_2=32\\ \\text{g mol}^{-1}}$$\n\nIt is probably oxygen.\n\n**(b)** At the same T <u>all molecules have the same mean kinetic energy</u>. <mark>So the lighter ones move faster</mark> and come to the pores more often.\n\n:::tip Your answer must contain\n- the square root\n- “same mean energy”\n:::\n\n**Marks are lost for:** the ratio of the masses upside down."
+ },
+ {
+  "id": "phy11-12-q27",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Heating two gases",
+  "stem": "A rigid cylinder holds 2 mol of helium, another one 2 mol of nitrogen (no vibration). Each gets 500 J of heat. By how much does the temperature of each rise? Explain the difference. (R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "Volume fixed: all heat into U.",
+  "scheme": [
+   {
+    "step": "Helium 20 K",
+    "marks": 1
+   },
+   {
+    "step": "Nitrogen 12 K",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**Volume fixed:** Q = μC<sub>V</sub>ΔT\n\n**Helium**, C<sub>V</sub> = ³⁄₂R = 12.5:\n\n$$\\Delta T=\\frac{500}{2\\times12.5}$$\n\n$$\\boxed{\\Delta T=20\\ \\text{K}}$$\n\n**Nitrogen**, C<sub>V</sub> = ⁵⁄₂R = 20.8:\n\n$$\\Delta T=\\frac{500}{2\\times20.8}$$\n\n$$\\boxed{\\Delta T=12\\ \\text{K}}$$\n\n**Reason:** nitrogen molecules also <u>rotate</u>. <mark>Only 3 of its 5 shares go into the flight, and only that part shows as temperature.</mark>\n\n:::tip Your answer must contain\n- C<sub>V</sub>, not C<sub>P</sub>\n- rotation as the reason\n:::\n\n**Marks are lost for:** “nitrogen is heavier”."
+ },
+ {
+  "id": "phy11-12-q28",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Breathing at a height",
+  "stem": "At sea level the pressure of the air is 100 kPa, at a high camp 50 kPa. In both places 21 % of the molecules are oxygen. A climber in the camp breathes from a mask that raises the share of oxygen. Take the temperature as 27 °C in both places. (k<sub>B</sub> = 1.38 × 10⁻²³ J K⁻¹)",
+  "hint": "Partial pressure = share × total pressure.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What is the partial pressure of oxygen in the camp?",
+    "model_answer": "$$0.21\\times50$$\n\n<mark>10.5 kPa</mark>, half the value at sea level.",
+    "scheme": [
+     {
+      "step": "10.5 kPa",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "How many oxygen molecules are in one litre of air in the camp?",
+    "model_answer": "$$n=\\frac{P}{k_BT}$$\n\n$$=\\frac{10.5\\times10^3}{1.38\\times10^{-23}\\times300}$$\n\n$$=2.5\\times10^{24}\\ \\text{m}^{-3}$$\n\nOne litre is 10⁻³ m³: <mark>2.5 × 10²¹ molecules</mark>.",
+    "scheme": [
+     {
+      "step": "P = nk<sub>B</sub>T with the partial pressure",
+      "marks": 1
+     },
+     {
+      "step": "2.5 × 10²¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Which share of oxygen must the mask give for the partial pressure of sea level?",
+    "model_answer": "Needed: 21 kPa of 50 kPa.\n\n$$\\frac{21}{50}=0.42$$\n\n<mark>42 %</mark>",
+    "scheme": [
+     {
+      "step": "42 %",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for (A), 5 for (B), 3 for (C) · 8 minutes*\n\n**(A)** $$0.21\\times50$$\n\n<mark>10.5 kPa</mark>, half the value at sea level.\n\n**(B)** $$n=\\frac{P}{k_BT}$$\n\n$$=\\frac{10.5\\times10^3}{1.38\\times10^{-23}\\times300}$$\n\n$$=2.5\\times10^{24}\\ \\text{m}^{-3}$$\n\nOne litre is 10⁻³ m³: <mark>2.5 × 10²¹ molecules</mark>.\n\n**(C)** Needed: 21 kPa of 50 kPa.\n\n$$\\frac{21}{50}=0.42$$\n\n<mark>42 %</mark>\n\n:::tip Your answer must contain\n- share × total pressure\n- n from the partial pressure\n- 1 L = 10⁻³ m³\n:::\n\n**Marks are lost for:** saying that the air up there has “a smaller percentage” of oxygen."
+ },
+ {
+  "id": "phy11-12-q29",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two gases in one flask",
+  "stem": "A closed flask of 10 litres holds 4.0 g of helium (4 g mol⁻¹) and 20 g of argon (40 g mol⁻¹) at 27 °C. (R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "Moles first.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "What is the ratio of the mean kinetic energies of a helium and an argon atom?",
+    "model_answer": "Both gases have the <u>same temperature</u>, so <mark>1 : 1</mark>.",
+    "scheme": [
+     {
+      "step": "1 : 1 with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the total pressure.",
+    "model_answer": "**Moles:** 1.0 mol + 0.50 mol = 1.5 mol\n\n$$P=\\frac{\\mu RT}V=\\frac{1.5\\times8.31\\times300}{10^{-2}}$$\n\n<mark>3.7 × 10⁵ Pa</mark>",
+    "scheme": [
+     {
+      "step": "1.5 mol",
+      "marks": 1
+     },
+     {
+      "step": "3.7 × 10⁵ Pa",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "How many times faster are the helium atoms (rms)?",
+    "model_answer": "$$\\sqrt{\\frac{40}{4}}=3.2$$\n\n<mark>3.2 times</mark>",
+    "scheme": [
+     {
+      "step": "√10 = 3.2",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for (A), 5 for (B), 3 for (C) · 8 minutes*\n\n**(A)** Both gases have the <u>same temperature</u>, so <mark>1 : 1</mark>.\n\n**(B)** **Moles:** 1.0 mol + 0.50 mol = 1.5 mol\n\n$$P=\\frac{\\mu RT}V=\\frac{1.5\\times8.31\\times300}{10^{-2}}$$\n\n<mark>3.7 × 10⁵ Pa</mark>\n\n**(C)** $$\\sqrt{\\frac{40}{4}}=3.2$$\n\n<mark>3.2 times</mark>\n\n:::tip Your answer must contain\n- same T, same energy\n- moles added, not grams\n- the square root of the ratio of the masses\n:::\n\n**Marks are lost for:** adding 4 g and 20 g."
+ },
+ {
+  "id": "phy11-12-q30",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pressure of an ideal gas",
+  "stem": "Derive the expression P = ⅓nm × (mean of v²) for the pressure of an ideal gas. Draw a labelled sketch of one collision with the wall.",
+  "hint": "One hit → hits in Δt → pressure → mean → three directions.",
+  "scheme": [
+   {
+    "step": "Sketch, momentum 2mvₓ",
+    "marks": 1
+   },
+   {
+    "step": "Hits in Δt: ½nAvₓΔt",
+    "marks": 1
+   },
+   {
+    "step": "P = nmvₓ²",
+    "marks": 1
+   },
+   {
+    "step": "Mean over all molecules",
+    "marks": 1
+   },
+   {
+    "step": "Isotropy, result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 156\" role=\"img\" aria-label=\"A molecule flies obliquely at a wall and leaves with the part towards the wall reversed\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"262\" y=\"14\" width=\"14\" height=\"126\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.5\" stroke=\"none\"/><rect x=\"262\" y=\"14\" width=\"14\" height=\"126\" rx=\"0\" stroke-width=\"1.5\"/><path d=\"M276,20L288,28\" stroke-width=\"0.8\"/><path d=\"M276,34L288,42\" stroke-width=\"0.8\"/><path d=\"M276,48L288,56\" stroke-width=\"0.8\"/><path d=\"M276,62L288,70\" stroke-width=\"0.8\"/><path d=\"M276,76L288,84\" stroke-width=\"0.8\"/><path d=\"M276,90L288,98\" stroke-width=\"0.8\"/><path d=\"M276,104L288,112\" stroke-width=\"0.8\"/><path d=\"M276,118L288,126\" stroke-width=\"0.8\"/><path d=\"M92,132L221.5,83.7\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M226,82L219.2,81L221.5,87.2Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M238,70L108.5,21.7\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M104,20L108.5,25.2L110.8,19Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M92,132L226,132\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><path d=\"M226,132L226,84\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><circle cx=\"250\" cy=\"76\" r=\"10\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"250\" cy=\"76\" r=\"10\" stroke-width=\"1.4\"/><circle cx=\"82\" cy=\"136\" r=\"10\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"82\" cy=\"136\" r=\"10\" stroke-width=\"1.4\"/><text x=\"158\" y=\"148\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">vₓ</text><text x=\"140\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">before</text><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">after</text>\n</svg>\n</figure>\n\n**1. One hit.** The collision is <u>elastic</u>: vₓ turns round, the other parts stay. The wall gets\n\n$$mv_x-(-mv_x)=2mv_x$$\n\n**2. Hits in the time Δt.** Only molecules within vₓΔt of the wall area A arrive, and on the average half of them move towards it:\n\n$$\\tfrac12\\,n\\,A\\,v_x\\,\\Delta t$$\n\n**3. Pressure** = momentum per time and area:\n\n$$P=\\frac{2mv_x\\cdot\\frac12nAv_x\\Delta t}{A\\,\\Delta t}$$\n\n$$=n\\,m\\,v_x^2$$\n\n**4. Many speeds.** For all molecules take the mean value:\n\n$$P=n\\,m\\,\\overline{v_x^2}$$\n\n**5. No direction is special** (the gas is isotropic):\n\n$$\\overline{v_x^2}=\\overline{v_y^2}=\\overline{v_z^2}=\\tfrac13\\,\\overline{v^2}$$\n\n<mark>So the pressure is</mark>\n\n$$\\boxed{P=\\tfrac13\\,n\\,m\\,\\overline{v^2}}$$\n\n:::tip Your answer must contain\n- a sketch with vₓ before and after\n- the factor ½ with its reason\n- the bar over v²\n- the word isotropic (or “no preferred direction”)\n:::\n\n**Marks are lost for:** mvₓ instead of 2mvₓ, and ⅓ written down without a reason."
+ },
+ {
+  "id": "phy11-12-q31",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Specific heats and freedom",
+  "stem": "(a) What are the degrees of freedom of a molecule? Give their number for He, N₂ and H₂O (no vibration), with a sketch. (b) Derive C<sub>V</sub> = ³⁄₂R for a monatomic gas. (c) Show that γ = 1 + 2/f. (d) Measured values of C<sub>V</sub> for chlorine are larger than ⁵⁄₂R. Why?",
+  "hint": "Each squared term holds ½k<sub>B</sub>T.",
+  "scheme": [
+   {
+    "step": "(a) Meaning and 3, 5, 6",
+    "marks": 1
+   },
+   {
+    "step": "(a) Sketch",
+    "marks": 1
+   },
+   {
+    "step": "(b) C<sub>V</sub> = ³⁄₂R",
+    "marks": 1
+   },
+   {
+    "step": "(c) γ = 1 + 2/f",
+    "marks": 1
+   },
+   {
+    "step": "(d) Vibration",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** The <u>independent ways in which a molecule can take up energy of motion</u>. He: 3. N₂: 3 + 2 = 5. H₂O: 3 + 3 = 6.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 144\" role=\"img\" aria-label=\"An atom has three ways to fly; a molecule of two atoms adds two turns; a bent molecule of three atoms adds three turns\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"56\" y=\"16\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">one atom</text><text x=\"168\" y=\"16\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">two atoms</text><text x=\"284\" y=\"16\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">three, bent</text><path d=\"M56,66L82,66\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M86,66L81,63.2L81,68.8Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M56,66L56,40\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M56,36L53.2,41L58.8,41Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M56,66L37.8,84.2\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M35,87L40.5,85.4L36.6,81.5Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"56\" cy=\"66\" r=\"10\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"56\" cy=\"66\" r=\"10\" stroke-width=\"1.4\"/><path d=\"M168,56L194,56\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M198,56L193,53.2L193,58.8Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M168,56L168,30\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M168,26L165.2,31L170.8,31Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M168,56L149.8,74.2\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M147,77L152.5,75.4L148.6,71.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M148,56L188,56\" stroke-width=\"3\"/><circle cx=\"148\" cy=\"56\" r=\"9\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"148\" cy=\"56\" r=\"9\" stroke-width=\"1.4\"/><circle cx=\"188\" cy=\"56\" r=\"9\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"188\" cy=\"56\" r=\"9\" stroke-width=\"1.4\"/><path d=\"M284,54L310,54\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M314,54L309,51.2L309,56.8Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M284,54L284,28\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M284,24L281.2,29L286.8,29Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M284,54L265.8,72.2\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M263,75L268.5,73.4L264.6,69.5Z\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M284,48L266,66\" stroke-width=\"3\"/><path d=\"M284,48L302,66\" stroke-width=\"3\"/><circle cx=\"284\" cy=\"48\" r=\"10\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"284\" cy=\"48\" r=\"10\" stroke-width=\"1.4\"/><circle cx=\"265\" cy=\"67\" r=\"6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><circle cx=\"265\" cy=\"67\" r=\"6\" stroke-width=\"1.4\"/><circle cx=\"303\" cy=\"67\" r=\"6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><circle cx=\"303\" cy=\"67\" r=\"6\" stroke-width=\"1.4\"/><path d=\"M139,102A11,4.95 0 1 0 161,102\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M157,98L161,102L165,97.5\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M177,102A11,4.95 0 1 0 199,102\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M195,98L199,102L203,97.5\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M247,102A11,4.95 0 1 0 269,102\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M265,98L269,102L273,97.5\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M273,102A11,4.95 0 1 0 295,102\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M291,98L295,102L299,97.5\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M299,102A11,4.95 0 1 0 321,102\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><path d=\"M317,98L321,102L325,97.5\" stroke-width=\"1.8\" stroke=\"#E0B400\"/><text x=\"56\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3 + 0 = 3</text><text x=\"168\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3 + 2 = 5</text><text x=\"284\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3 + 3 = 6</text>\n</svg>\n</figure>\n\n**(b)** Each of the 3 translations holds ½k<sub>B</sub>T. For one mole:\n\n$$U=\\tfrac32k_BT\\times N_A=\\tfrac32RT$$\n\n$$\\boxed{C_V=\\frac{dU}{dT}=\\tfrac32R}$$\n\n**(c)** In general C<sub>V</sub> = (f/2)R and C<sub>P</sub> = C<sub>V</sub> + R:\n\n$$\\gamma=\\frac{C_P}{C_V}=1+\\frac R{C_V}$$\n\n$$\\boxed{\\gamma=1+\\frac2f}$$\n\n**(d)** <mark>Chlorine molecules also vibrate at room temperature.</mark> The vibration takes up energy too (up to k<sub>B</sub>T for each molecule), so more heat is needed for each kelvin.\n\n:::tip Your answer must contain\n- the numbers 3, 5, 6\n- N<sub>A</sub>k<sub>B</sub> = R\n- C<sub>P</sub> − C<sub>V</sub> = R in (c)\n- vibration in (d)\n:::\n\n**Marks are lost for:** counting the turn about the line of the bond."
+ },
+ {
+  "id": "phy11-12-q32",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Mean free path of nitrogen",
+  "stem": "(a) Derive the mean free path l = 1/(nπd²) with a sketch, and say why the factor √2 is added. (b) Nitrogen (28 g mol⁻¹) is at 27 °C and 2.0 × 10⁵ Pa, d = 2.0 Å. Find l and the number of collisions per second, using the rms speed. (k<sub>B</sub> = 1.38 × 10⁻²³ J K⁻¹, R = 8.31 J mol⁻¹ K⁻¹)",
+  "hint": "Swept tube of radius d.",
+  "scheme": [
+   {
+    "step": "Sketch and swept volume",
+    "marks": 1
+   },
+   {
+    "step": "l = 1/(nπd²), reason for √2",
+    "marks": 1
+   },
+   {
+    "step": "n = 4.8 × 10²⁵ m⁻³",
+    "marks": 1
+   },
+   {
+    "step": "l = 1.2 × 10⁻⁷ m",
+    "marks": 1
+   },
+   {
+    "step": "4.4 × 10⁹ per second",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 166\" role=\"img\" aria-label=\"A molecule sweeps a cylinder of radius d; molecules whose centres lie inside are hit, one outside is missed\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M40,42H280M40,110H280\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><ellipse cx=\"280\" cy=\"76\" rx=\"12\" ry=\"34\" stroke-width=\"1.3\"/><path d=\"M40,42H280A12,34 0 0 1 280,110H40A12,34 0 0 1 40,42Z\" fill=\"#E0B400\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M40,42A12,34 0 0 0 40,110\" stroke-width=\"1.3\"/><circle cx=\"40\" cy=\"76\" r=\"17\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"none\"/><circle cx=\"40\" cy=\"76\" r=\"17\" stroke-width=\"1.4\"/><path d=\"M60,76L115.2,76\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M120,76L114,72.7L114,79.3Z\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"160\" cy=\"104\" r=\"17\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><circle cx=\"160\" cy=\"104\" r=\"17\" stroke-width=\"1.4\"/><circle cx=\"232\" cy=\"46\" r=\"17\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><circle cx=\"232\" cy=\"46\" r=\"17\" stroke-width=\"1.4\"/><circle cx=\"196\" cy=\"140\" r=\"17\" stroke-width=\"1.2\"/><path d=\"M280,76L280,42\" stroke-width=\"1.6\"/><text x=\"298\" y=\"64\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">d</text><path d=\"M160,24L47,24\" stroke-width=\"1.2\"/><path d=\"M43,24L48,26.8L48,21.2Z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M160,24L273,24\" stroke-width=\"1.2\"/><path d=\"M277,24L272,21.2L272,26.8Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160\" y=\"17\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v Δt</text>\n</svg>\n</figure>\n\n**(a)** A molecule hits every other one whose centre comes within d of its own. In Δt it sweeps a <u>cylinder of radius d</u> and length v̄Δt. It holds nπd²v̄Δt molecules: that many collisions.\n\n$$l=\\frac{\\bar v\\Delta t}{n\\pi d^2\\bar v\\Delta t}$$\n\n$$\\boxed{l=\\frac1{n\\pi d^2}}$$\n\nThe other molecules move too. <mark>The mean relative speed is √2 times larger</mark>, so there are √2 times as many collisions: l = 1/(√2nπd²).\n\n**(b) Number density:**\n\n$$n=\\frac{P}{k_BT}=\\frac{2.0\\times10^5}{1.38\\times10^{-23}\\times300}$$\n\n$$=4.8\\times10^{25}\\ \\text{m}^{-3}$$\n\n**Free path:**\n\n$$n\\pi d^2=4.8\\times10^{25}\\times3.14\\times4\\times10^{-20}$$\n\n$$=6.1\\times10^6\\ \\text{m}^{-1}$$\n\n$$l=\\frac1{1.41\\times6.1\\times10^6}$$\n\n$$\\boxed{l=1.2\\times10^{-7}\\ \\text{m}}$$\n\n**Speed:**\n\n$$v=\\sqrt{\\frac{3\\times8.31\\times300}{0.028}}=517\\ \\text{m s}^{-1}$$\n\n**Collisions per second:**\n\n$$\\frac vl=\\frac{517}{1.17\\times10^{-7}}$$\n\n$$\\boxed{4.4\\times10^9\\ \\text{s}^{-1}}$$\n\n:::tip Your answer must contain\n- radius d of the cylinder\n- the reason for √2\n- n from the pressure\n- units\n:::\n\n**Marks are lost for:** the radius d/2 in the cylinder: l comes out four times too large."
+ },
+ {
+  "id": "phy11-12-q33",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Gas laws from kinetic theory",
+  "stem": "Starting from P = ⅓nm × (mean of v²) and ½m × (mean of v²) = ³⁄₂k<sub>B</sub>T, obtain (a) Boyle’s law, (b) Charles’ law, (c) Avogadro’s law, (d) Dalton’s law of partial pressures. (e) Explain (a) in one sentence with molecules.",
+  "hint": "First show PV = Nk<sub>B</sub>T.",
+  "scheme": [
+   {
+    "step": "PV = Nk<sub>B</sub>T",
+    "marks": 1
+   },
+   {
+    "step": "Boyle and Charles",
+    "marks": 1
+   },
+   {
+    "step": "Avogadro",
+    "marks": 1
+   },
+   {
+    "step": "Dalton",
+    "marks": 1
+   },
+   {
+    "step": "Explanation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**First:** with n = N/V\n\n$$PV=\\tfrac13Nm\\overline{v^2}$$\n\n$$=\\tfrac23N\\cdot\\tfrac32k_BT=Nk_BT$$\n\n**(a) Boyle:** N and T fixed: <u>PV is constant</u>.\n\n**(b) Charles:** N and P fixed: V = (Nk<sub>B</sub>/P)·T, so <u>V ∝ T</u>.\n\n**(c) Avogadro:** two gases with the same P, V, T:\n\n$$N_1=\\frac{PV}{k_BT}=N_2$$\n\n**(d) Dalton:** in a mixture <mark>all kinds of molecules have the same mean energy ³⁄₂k<sub>B</sub>T</mark>. Their pushes add up:\n\n$$P=(n_1+n_2+\\dots)\\,k_BT$$\n\n$$\\boxed{P=P_1+P_2+\\dots}$$\n\n**(e)** In half the volume the molecules hit the walls twice as often, with the same speed, so the pressure doubles.\n\n:::tip Your answer must contain\n- PV = Nk<sub>B</sub>T derived, not quoted\n- what is held constant in each law\n- equal mean energy for (d)\n:::\n\n**Marks are lost for:** giving the laws without the steps."
+ }
+]
