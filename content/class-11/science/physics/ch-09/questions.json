@@ -1,0 +1,795 @@
+[
+ {
+  "id": "phy11-09-q01",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hydrostatic paradox",
+  "stem": "Three vessels of different shape have equal base areas and are filled with water to the same height. The pressure at the base is",
+  "hint": "Look for the area in hρg.",
+  "options": [
+   "greatest in the vessel that holds most water",
+   "greatest in the narrowest vessel",
+   "greatest in the vessel with slanting walls",
+   "the same in all three"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) the same in all three.** P = hρg contains neither the area nor the amount of water."
+ },
+ {
+  "id": "phy11-09-q02",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hydraulic lift",
+  "stem": "The pistons of a hydraulic lift have radii in the ratio 1 : 5. A force of 40 N on the small piston can hold on the large one a load of",
+  "hint": "Same pressure; areas go with r².",
+  "options": [
+   "200 N",
+   "400 N",
+   "1000 N",
+   "5000 N"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 1000 N.** The area ratio is 25, so F₂ = 25 × 40 N."
+ },
+ {
+  "id": "phy11-09-q03",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Equation of continuity",
+  "stem": "Water flows steadily through a pipe. At one place the radius is half as large as before. There the speed is",
+  "hint": "A₁v₁ = A₂v₂, and A goes with r².",
+  "options": [
+   "twice as large",
+   "four times as large",
+   "half as large",
+   "a quarter as large"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) four times as large.** Half the radius is a quarter of the area."
+ },
+ {
+  "id": "phy11-09-q04",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Bernoulli’s principle",
+  "stem": "Bernoulli’s equation is a statement of the conservation of",
+  "hint": "What do P, ½ρv² and ρgh have in common?",
+  "options": [
+   "energy",
+   "mass",
+   "linear momentum",
+   "angular momentum"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) energy.** Each term is an energy per unit volume. Mass conservation is the equation of continuity."
+ },
+ {
+  "id": "phy11-09-q05",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Terminal velocity",
+  "stem": "Two steel balls sink in the same oil. One has three times the radius of the other. Its terminal velocity is greater by a factor of",
+  "hint": "The radius enters as a square.",
+  "options": [
+   "√3",
+   "3",
+   "9",
+   "27"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 9.** v is proportional to a²."
+ },
+ {
+  "id": "phy11-09-q06",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Excess pressure",
+  "stem": "A water drop and a soap bubble have the same radius. If S were the same for both, the excess pressures would be in the ratio (drop : bubble)",
+  "hint": "Count the surfaces.",
+  "options": [
+   "1 : 1",
+   "1 : 2",
+   "2 : 1",
+   "1 : 4"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 1 : 2.** Drop 2S/r, soap bubble 4S/r."
+ },
+ {
+  "id": "phy11-09-q07",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Viscosity and temperature",
+  "stem": "When the temperature rises, the viscosity",
+  "hint": "Think of honey, and of fast gas molecules.",
+  "options": [
+   "falls for liquids and for gases",
+   "rises for liquids and for gases",
+   "rises for liquids and falls for gases",
+   "falls for liquids and rises for gases"
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Liquid molecules get loose more easily; gas molecules carry more momentum from layer to layer."
+ },
+ {
+  "id": "phy11-09-q08",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Capillary rise",
+  "stem": "Water rises 4 cm in a glass tube. In a tube of the same glass with twice the radius it rises",
+  "hint": "h × a stays the same.",
+  "options": [
+   "2 cm",
+   "4 cm",
+   "8 cm",
+   "16 cm"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 2 cm.** h = 2S cos θ/(aρg), so twice the radius gives half the height."
+ },
+ {
+  "id": "phy11-09-q09",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Blood pressure",
+  "stem": "**Assertion (A):** In a person standing up, the blood pressure is greater at the feet than at the brain.<br>**Reason (R):** The pressure in a liquid increases with depth.",
+  "hint": "Compare the two ends of one column.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** The blood forms one connected column; lower down it also has to carry the blood above, by hρg."
+ },
+ {
+  "id": "phy11-09-q10",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Streamlines",
+  "stem": "**Assertion (A):** Two streamlines of a steady flow never cross.<br>**Reason (R):** In a steady flow the speed is the same at all points.",
+  "hint": "Is “steady” about time or about place?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true: at a crossing a particle would have two directions of velocity. R is false: steady means that the velocity at a given point does not change with time; from point to point it may differ."
+ },
+ {
+  "id": "phy11-09-q11",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Hot and cold water",
+  "stem": "**Assertion (A):** Hot water is more viscous than cold water.<br>**Reason (R):** In a hot liquid the molecules get loose from their neighbours more easily.",
+  "hint": "Which one runs faster through a filter?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** R is true, and just because of it hot water is less viscous. So A is false."
+ },
+ {
+  "id": "phy11-09-q12",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pascal’s law",
+  "stem": "State Pascal’s law for the transmission of pressure. Name two devices that use it.",
+  "hint": "What happens to an extra pressure in a closed liquid?",
+  "scheme": [
+   {
+    "step": "Statement with “undiminished” and “every point”",
+    "marks": 1
+   },
+   {
+    "step": "Two devices",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nA change of pressure applied to an <u>enclosed fluid</u> is <mark>transmitted undiminished to every point of the fluid and to the walls of the vessel</mark>.\n\nUsed in the <u>hydraulic lift</u> and in <u>hydraulic brakes</u>.\n\n:::tip Your answer must contain\n- enclosed fluid\n- undiminished, to every point\n:::\n\n**Marks are lost for:** leaving out “undiminished”."
+ },
+ {
+  "id": "phy11-09-q13",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Barometer",
+  "stem": "Why is mercury used in a barometer and not water? Support the answer with a number.",
+  "hint": "How long would the tube have to be?",
+  "scheme": [
+   {
+    "step": "Height of a water column, about 10 m",
+    "marks": 1
+   },
+   {
+    "step": "Mercury: high density, 76 cm; hardly evaporates",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nThe column must balance the air: $P_a=h\\rho g$. For water\n\n$$h=\\frac{1.013\\times10^5}{1000\\times9.8}=10.3\\ \\text{m}$$\n\nMercury is <u>13.6 times as dense</u>, so <mark>76 cm are enough</mark>. Water also evaporates into the space above the column and lowers it.\n\n:::tip Your answer must contain\n- P<sub>a</sub> = hρg\n- 10.3 m against 0.76 m\n:::\n\n**Marks are lost for:** saying only “mercury is heavy” without a height."
+ },
+ {
+  "id": "phy11-09-q14",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Equation of continuity",
+  "stem": "You try to close a running tap with your fingers. Fast jets shoot out between them. Explain.",
+  "hint": "What happens to the area, and what stays the same?",
+  "scheme": [
+   {
+    "step": "Av = constant",
+    "marks": 1
+   },
+   {
+    "step": "Small area, so high speed",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nBy the <u>equation of continuity</u> $Av$ = constant for an incompressible liquid. The fingers leave only <u>very small openings</u>, so A is small and <mark>v must be large</mark>.\n\n:::tip Your answer must contain\n- Av = constant\n- small area, high speed\n:::\n\n**Marks are lost for:** “because the pressure is high” without continuity."
+ },
+ {
+  "id": "phy11-09-q15",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Pressure in a drop",
+  "stem": "Find the excess pressure inside a drop of mercury of radius 2.0 mm. (S = 0.465 N m⁻¹)",
+  "hint": "A drop has one surface.",
+  "scheme": [
+   {
+    "step": "ΔP = 2S/r",
+    "marks": 1
+   },
+   {
+    "step": "465 Pa",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\n**Given:** r = 2.0 × 10⁻³ m, S = 0.465 N m⁻¹<br>**To find:** ΔP\n\n$$\\Delta P=\\frac{2S}r=\\frac{2\\times0.465}{2.0\\times10^{-3}}$$\n\n$$\\boxed{\\Delta P=465\\ \\text{Pa}}$$\n\n:::tip Your answer must contain\n- 2S/r for a drop\n- r in metres\n:::\n\n**Marks are lost for:** using 4S/r, which belongs to a soap bubble."
+ },
+ {
+  "id": "phy11-09-q16",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two syringes",
+  "stem": "Two syringes with pistons 1.0 cm and 4.0 cm across are joined by a tube full of water. The small piston is pushed with 10 N through 8.0 cm. What force acts on the large piston, and how far does it move?",
+  "hint": "Force up with the area, distance down with the area.",
+  "scheme": [
+   {
+    "step": "F₂ = 160 N",
+    "marks": 1
+   },
+   {
+    "step": "L₂ = 0.50 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nArea ratio:\n\n$$\\left(\\frac{4.0}{1.0}\\right)^2=16$$\n\n<u>Same pressure</u>: $F_2=16\\times10$ N\n\n$$\\boxed{F_2=160\\ \\text{N}}$$\n\n<u>Same volume</u>: $L_2=8.0\\div16$\n\n$$\\boxed{L_2=0.50\\ \\text{cm}}$$\n\n:::tip Your answer must contain\n- ratio of the diameters squared\n- equal volumes for the distance\n:::\n\n**Marks are lost for:** multiplying by 4 instead of 16."
+ },
+ {
+  "id": "phy11-09-q17",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Shape of drops",
+  "stem": "Why are small drops of mercury round, while a large one lies flat on the table?",
+  "hint": "Two energies compete; one grows with r², the other faster.",
+  "scheme": [
+   {
+    "step": "Small drop: surface energy least for a sphere",
+    "marks": 1
+   },
+   {
+    "step": "Large drop: gravity flattens it",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\nA liquid takes the <u>shape of least energy</u>. For a small drop the <mark>surface energy decides, and a sphere has the least surface</mark> for its volume.\n\nIn a large drop the <u>weight</u> decides: surface grows with r², but the potential energy grows with r⁴. So the drop spreads and lowers its centre of gravity.\n\n:::tip Your answer must contain\n- least surface: sphere\n- gravity wins in a large drop\n:::\n\n**Marks are lost for:** explaining only the small drop."
+ },
+ {
+  "id": "phy11-09-q18",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Terminal velocity",
+  "stem": "A small ball of radius a and density ρ falls through a liquid of density σ and viscosity η. Derive its terminal velocity.",
+  "hint": "Three forces; at constant speed they balance.",
+  "scheme": [
+   {
+    "step": "Three forces named or drawn",
+    "marks": 1
+   },
+   {
+    "step": "Equation of balance",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: drawing and 7 lines · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 172\" role=\"img\" aria-label=\"Forces on a falling ball: only weight and a small upthrust at first, then drag grows with the speed until the forces balance\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"60\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">just let go</text><text x=\"170\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">faster</text><text x=\"280\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">steady</text><circle cx=\"60\" cy=\"86\" r=\"20\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M60,108L60,154\" stroke-width=\"2.8\" stroke=\"currentColor\"/><path d=\"M60,162L56.4,154L63.6,154Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"68\" y=\"160\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><path d=\"M52,64L52,60\" stroke-width=\"2\" stroke=\"currentColor\"/><path d=\"M52,52L55.6,60L48.4,60Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"86\" r=\"20\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M170,108L170,154\" stroke-width=\"2.8\" stroke=\"currentColor\"/><path d=\"M170,162L166.4,154L173.6,154Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"178\" y=\"160\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><path d=\"M162,64L162,60\" stroke-width=\"2\" stroke=\"currentColor\"/><path d=\"M162,52L165.6,60L158.4,60Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M178,64L178,52\" stroke-width=\"2.4\" stroke=\"currentColor\"/><path d=\"M178,44L181.6,52L174.4,52Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"184\" y=\"50\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6πηav</text><path d=\"M204,86L204,102\" stroke-width=\"1.6\" stroke=\"currentColor\"/><path d=\"M204,108L201.3,102L206.7,102Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"210\" y=\"100\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v</text><circle cx=\"280\" cy=\"86\" r=\"20\" stroke-width=\"1.6\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\"/><path d=\"M280,108L280,154\" stroke-width=\"2.8\" stroke=\"currentColor\"/><path d=\"M280,162L276.4,154L283.6,154Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"288\" y=\"160\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">mg</text><path d=\"M272,64L272,60\" stroke-width=\"2\" stroke=\"currentColor\"/><path d=\"M272,52L275.6,60L268.4,60Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M288,64L288,32\" stroke-width=\"2.4\" stroke=\"currentColor\"/><path d=\"M288,24L291.6,32L284.4,32Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"294\" y=\"30\" font-size=\"11\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">6πηav</text><path d=\"M314,86L314,114\" stroke-width=\"1.6\" stroke=\"currentColor\"/><path d=\"M314,120L311.3,114L316.7,114Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"320\" y=\"100\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"26\" y=\"52\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">upthrust</text>\n</svg>\n<figcaption>The drag grows until nothing is left over.</figcaption>\n</figure>\n\nAt the terminal velocity the <u>net force is zero</u>: drag + upthrust = weight.\n\n$$6\\pi\\eta av_t+\\tfrac43\\pi a^3\\sigma g=\\tfrac43\\pi a^3\\rho g$$\n\n$$6\\pi\\eta av_t=\\tfrac43\\pi a^3(\\rho-\\sigma)g$$\n\n$$\\boxed{v_t=\\frac{2a^2(\\rho-\\sigma)g}{9\\eta}}$$\n\n:::tip Your answer must contain\n- three named forces\n- “acceleration zero”\n- a² in the result\n:::\n\n**Marks are lost for:** forgetting the upthrust."
+ },
+ {
+  "id": "phy11-09-q19",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "U-tube",
+  "stem": "A U-tube holds water in one arm and oil in the other, separated by mercury. The mercury stands level when there are 12.0 cm of water and 15.0 cm of oil. (a) Find the relative density of the oil. (b) 10.0 cm of each liquid are added to their own arms. What is now the difference between the mercury levels? (Relative density of mercury 13.6)",
+  "hint": "Balance pressures at the lower mercury level.",
+  "scheme": [
+   {
+    "step": "0.80",
+    "marks": 1
+   },
+   {
+    "step": "Balance with mercury",
+    "marks": 1
+   },
+   {
+    "step": "0.15 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** Level mercury means <u>equal pressures</u>:\n\n$$12.0\\times1=15.0\\times d$$\n\n$$\\boxed{d=0.80}$$\n\n**(b)** Now 22.0 cm of water and 25.0 cm of oil, and x cm of mercury on the side of the oil:\n\n$$22.0\\times1=25.0\\times0.80+13.6\\,x$$\n\n$$x=\\frac{2.0}{13.6}$$\n\n$$\\boxed{x=0.15\\ \\text{cm}}$$\n\nThe mercury stands higher in the <u>arm with the oil</u>.\n\n:::tip Your answer must contain\n- equal pressures at one level of mercury\n- 25.0 × 0.80, not 25.0\n:::\n\n**Marks are lost for:** taking the difference of the heights, 3 cm, as if both were water."
+ },
+ {
+  "id": "phy11-09-q20",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Torricelli’s law",
+  "stem": "State Torricelli’s law and derive it from Bernoulli’s equation for a wide open tank. Why does the density of the liquid not matter?",
+  "hint": "Pressure is the same at the surface and at the hole.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Bernoulli with equal pressures, v = √(2gh)",
+    "marks": 1
+   },
+   {
+    "step": "Density cancels",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: drawing and 7 lines · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A tank with a hole at depth h below the surface; the jet leaves with the speed of a body that has fallen through h\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M36,16V176H130V16\" stroke-width=\"2\"/><rect x=\"37\" y=\"34\" width=\"92\" height=\"141\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/><path d=\"M36,34L130,34\" stroke-width=\"1.4\"/><path d=\"M131,104L134,104.1L137,104.3L140,104.8L143,105.3L146,106.1L149,107L152,108.1L155,109.4L158,110.8L161,112.4L164,114.1L167,116L170,118.1L173,120.4L176,122.8L179,125.4L182,128.2L185,131.1L188,134.2L191,137.4L194,140.9L197,144.5L200,148.2L203,152.2L206,156.3L209,160.5L212,165L215,169.6L218,174.3\" stroke-width=\"5\"/><path d=\"M131,104L134,104.1L137,104.3L140,104.8L143,105.3L146,106.1L149,107L152,108.1L155,109.4L158,110.8L161,112.4L164,114.1L167,116L170,118.1L173,120.4L176,122.8L179,125.4L182,128.2L185,131.1L188,134.2L191,137.4L194,140.9L197,144.5L200,148.2L203,152.2L206,156.3L209,160.5L212,165L215,169.6L218,174.3\" stroke-width=\"2.6\" stroke=\"var(--surface, #fff)\"/><rect x=\"127\" y=\"100\" width=\"6\" height=\"8\" fill=\"var(--surface, #fff)\" stroke=\"none\"/><path d=\"M82,34L82,104\" stroke-width=\"3.2\" stroke=\"#E0B400\"/><path d=\"M76,34L88,34\" stroke-width=\"1.4\"/><path d=\"M76,104L130,104\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"72\" y=\"74\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">h</text><path d=\"M140,96L168,96\" stroke-width=\"2.2\" stroke=\"currentColor\"/><path d=\"M176,96L168,99.6L168,92.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"180\" y=\"100\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v = √(2gh)</text><path d=\"M20,178L330,178\" stroke-width=\"1.8\"/><path d=\"M26,178L21,184\" stroke-width=\"1\"/><path d=\"M36,178L31,184\" stroke-width=\"1\"/><path d=\"M46,178L41,184\" stroke-width=\"1\"/><path d=\"M56,178L51,184\" stroke-width=\"1\"/><path d=\"M66,178L61,184\" stroke-width=\"1\"/><path d=\"M76,178L71,184\" stroke-width=\"1\"/><path d=\"M86,178L81,184\" stroke-width=\"1\"/><path d=\"M96,178L91,184\" stroke-width=\"1\"/><path d=\"M106,178L101,184\" stroke-width=\"1\"/><path d=\"M116,178L111,184\" stroke-width=\"1\"/><path d=\"M126,178L121,184\" stroke-width=\"1\"/><path d=\"M136,178L131,184\" stroke-width=\"1\"/><path d=\"M146,178L141,184\" stroke-width=\"1\"/><path d=\"M156,178L151,184\" stroke-width=\"1\"/><path d=\"M166,178L161,184\" stroke-width=\"1\"/><path d=\"M176,178L171,184\" stroke-width=\"1\"/><path d=\"M186,178L181,184\" stroke-width=\"1\"/><path d=\"M196,178L191,184\" stroke-width=\"1\"/><path d=\"M206,178L201,184\" stroke-width=\"1\"/><path d=\"M216,178L211,184\" stroke-width=\"1\"/><path d=\"M226,178L221,184\" stroke-width=\"1\"/><path d=\"M236,178L231,184\" stroke-width=\"1\"/><path d=\"M246,178L241,184\" stroke-width=\"1\"/><path d=\"M256,178L251,184\" stroke-width=\"1\"/><path d=\"M266,178L261,184\" stroke-width=\"1\"/><path d=\"M276,178L271,184\" stroke-width=\"1\"/><path d=\"M286,178L281,184\" stroke-width=\"1\"/><path d=\"M296,178L291,184\" stroke-width=\"1\"/><path d=\"M306,178L301,184\" stroke-width=\"1\"/><path d=\"M316,178L311,184\" stroke-width=\"1\"/><path d=\"M326,178L321,184\" stroke-width=\"1\"/><circle cx=\"262\" cy=\"40\" r=\"6\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\"/><path d=\"M262,48L262,96\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><path d=\"M262,100L262,112\" stroke-width=\"2.2\" stroke=\"currentColor\"/><path d=\"M262,120L258.4,112L265.6,112Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"272\" y=\"46\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">a ball that</text><text x=\"272\" y=\"60\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">falls h is</text><text x=\"272\" y=\"74\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">just as fast</text>\n</svg>\n<figcaption>As fast as a falling ball.</figcaption>\n</figure>\n\nThe speed of efflux equals the speed of a body that has <u>fallen freely through h</u>, the depth of the hole below the surface.\n\nAt the surface and at the hole the pressure is $P_a$. The tank is wide, so the surface is nearly at rest:\n\n$$P_a+\\rho gh=P_a+\\tfrac12\\rho v^2$$\n\n$$\\boxed{v=\\sqrt{2gh}}$$\n\n<mark>ρ stands in both terms and cancels</mark>: a denser liquid is pushed harder, but it is also harder to set moving.\n\n:::tip Your answer must contain\n- P<sub>a</sub> on both sides\n- surface speed ≈ 0\n:::\n\n**Marks are lost for:** measuring h from the ground."
+ },
+ {
+  "id": "phy11-09-q21",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Lift of an aircraft",
+  "stem": "An aircraft of 2.4 × 10⁵ kg flies level at 900 km h⁻¹. Its wings have an area of 400 m². Find (a) the pressure difference between the lower and the upper side, (b) by how many per cent the air above is faster than below. (Air 1.2 kg m⁻³, g = 9.8 m s⁻²)",
+  "hint": "(v₂² − v₁²) = (v₂ − v₁)(v₂ + v₁), and the sum is twice the mean.",
+  "scheme": [
+   {
+    "step": "5.9 × 10³ Pa",
+    "marks": 1
+   },
+   {
+    "step": "Bernoulli with the mean speed",
+    "marks": 1
+   },
+   {
+    "step": "About 8 %",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes*\n\n**(a)** In level flight <u>lift = weight</u>:\n\n$$\\Delta P=\\frac{mg}A=\\frac{2.4\\times10^5\\times9.8}{400}$$\n\n$$\\boxed{\\Delta P=5.9\\times10^3\\ \\text{Pa}}$$\n\n**(b)** Bernoulli, with the mean speed v = 250 m s⁻¹:\n\n$$\\Delta P=\\tfrac12\\rho(v_2^2-v_1^2)=\\rho v\\,(v_2-v_1)$$\n\n$$\\frac{v_2-v_1}v=\\frac{5880}{1.2\\times250^2}$$\n\n$$\\boxed{\\approx0.08=8\\,\\%}$$\n\n:::tip Your answer must contain\n- 900 km h⁻¹ = 250 m s⁻¹\n- v₂ + v₁ = 2v\n:::\n\n**Marks are lost for:** leaving the speed in km h⁻¹."
+ },
+ {
+  "id": "phy11-09-q22",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Spray pump",
+  "stem": "The cylinder of a spray pump has a cross-section of 6.0 cm². At its end are 30 fine holes, each 1.0 mm across. The liquid moves in the cylinder at 1.2 m min⁻¹. How fast does it leave the holes?",
+  "hint": "Add up the areas of all the holes.",
+  "scheme": [
+   {
+    "step": "Total area of the holes",
+    "marks": 1
+   },
+   {
+    "step": "A₁v₁ = A₂v₂ with SI units",
+    "marks": 1
+   },
+   {
+    "step": "0.51 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes*\n\n**Given:** A₁ = 6.0 × 10⁻⁴ m², v₁ = 1.2/60 = 0.020 m s⁻¹<br>**To find:** v₂\n\nArea of <u>all</u> the holes:\n\n$$A_2=30\\times\\pi(0.50\\times10^{-3})^2$$\n\n$$A_2=2.36\\times10^{-5}\\ \\text{m}^2$$\n\nContinuity:\n\n$$v_2=\\frac{A_1v_1}{A_2}=\\frac{6.0\\times10^{-4}\\times0.020}{2.36\\times10^{-5}}$$\n\n$$\\boxed{v_2=0.51\\ \\text{m s}^{-1}}$$\n\n:::tip Your answer must contain\n- radius 0.50 mm, not 1.0 mm\n- 30 holes together\n:::\n\n**Marks are lost for:** metres per minute left unchanged."
+ },
+ {
+  "id": "phy11-09-q23",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two kinds of bubble",
+  "stem": "A soap solution has S = 0.025 N m⁻¹ and a density of 1100 kg m⁻³. Find (a) the excess pressure in a soap bubble of radius 4.0 mm in air, (b) the pressure in an air bubble of the same radius 30 cm below the surface of the solution. (Pₐ = 1.010 × 10⁵ Pa, g = 9.8 m s⁻²)",
+  "hint": "How many surfaces has each one? In (b) add the depth.",
+  "scheme": [
+   {
+    "step": "25 Pa",
+    "marks": 1
+   },
+   {
+    "step": "Pressure outside: Pₐ + hρg",
+    "marks": 1
+   },
+   {
+    "step": "1.042 × 10⁵ Pa",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n**(a)** Two surfaces:\n\n$$\\Delta P=\\frac{4S}r=\\frac{4\\times0.025}{4.0\\times10^{-3}}$$\n\n$$\\boxed{\\Delta P=25\\ \\text{Pa}}$$\n\n**(b)** <u>One surface</u>, 2S/r = 12.5 Pa. The depth adds\n\n$$h\\rho g=0.30\\times1100\\times9.8=3234\\ \\text{Pa}$$\n\n$$P=101\\,000+3234+12.5$$\n\n$$\\boxed{P=1.042\\times10^5\\ \\text{Pa}}$$\n\n:::tip Your answer must contain\n- 4S/r in (a), 2S/r in (b)\n- P<sub>a</sub> + hρg outside the air bubble\n:::\n\n**Marks are lost for:** taking the air bubble for a soap bubble."
+ },
+ {
+  "id": "phy11-09-q24",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Glycerine in a tube",
+  "stem": "Glycerine flows steadily through a level tube 2.0 m long with a radius of 1.0 cm. In each second 5.0 × 10⁻³ kg leave it. Find the pressure difference between the ends. (Density 1.3 × 10³ kg m⁻³, η = 0.83 Pa s; Q = πΔP r⁴/8ηl)",
+  "hint": "First the volume each second.",
+  "scheme": [
+   {
+    "step": "Q = 3.85 × 10⁻⁶ m³ s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Formula solved for ΔP",
+    "marks": 1
+   },
+   {
+    "step": "1.6 × 10³ Pa",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes*\n\nVolume each second:\n\n$$Q=\\frac{5.0\\times10^{-3}}{1.3\\times10^3}$$\n\n$$Q=3.85\\times10^{-6}\\ \\text{m}^3\\,\\text{s}^{-1}$$\n\nPressure difference:\n\n$$\\Delta P=\\frac{8\\eta lQ}{\\pi r^4}$$\n\n$$\\Delta P=\\frac{8\\times0.83\\times2.0\\times3.85\\times10^{-6}}{\\pi\\times(10^{-2})^4}$$\n\n$$\\boxed{\\Delta P=1.6\\times10^3\\ \\text{Pa}}$$\n\n:::tip Your answer must contain\n- mass changed into volume\n- r⁴ = 10⁻⁸ m⁴\n:::\n\n**Marks are lost for:** using r² instead of r⁴."
+ },
+ {
+  "id": "phy11-09-q25",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Work to break a drop",
+  "stem": "A drop of mercury of radius 1.0 mm is broken into 8 equal droplets. Find the work needed. (S = 0.465 N m⁻¹)",
+  "hint": "The volume stays. What is the new radius?",
+  "scheme": [
+   {
+    "step": "r = R/2",
+    "marks": 1
+   },
+   {
+    "step": "Increase 4πR²",
+    "marks": 1
+   },
+   {
+    "step": "5.8 × 10⁻⁶ J",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes*\n\n<u>Volume unchanged</u>: $8r^3=R^3$, so r = R/2 = 0.50 mm.\n\nNew surface:\n\n$$8\\times4\\pi r^2=2\\times4\\pi R^2$$\n\nThe surface doubles. It grows by\n\n$$4\\pi R^2=1.26\\times10^{-5}\\ \\text{m}^2$$\n\nWork = S × new surface:\n\n$$W=0.465\\times1.26\\times10^{-5}$$\n\n$$\\boxed{W=5.8\\times10^{-6}\\ \\text{J}}$$\n\n:::tip Your answer must contain\n- r = R/2 from the volume\n- increase of the surface, not the whole surface\n:::\n\n**Marks are lost for:** taking r = R/8."
+ },
+ {
+  "id": "phy11-09-q26",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Measuring blood pressure",
+  "stem": "A doctor wraps a cuff round the upper arm of a sitting patient and reads 120 mm Hg at the beat of the heart. Blood has a density of 1060 kg m⁻³; 1 mm Hg = 133 Pa; the pressure of the air is 1.01 × 10⁵ Pa; g = 9.8 m s⁻².",
+  "hint": "Which level is the heart at? What does the gauge show when the cuff is empty?",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 2,
+    "stem": "Change the reading into pascal. Is it an absolute or a gauge pressure?",
+    "model_answer": "$$P_g=120\\times133\\ \\text{Pa}$$\n\n<mark>1.6 × 10⁴ Pa</mark>, above the pressure of the air: it is a <u>gauge pressure</u>. The absolute pressure is about 1.17 × 10⁵ Pa.",
+    "scheme": [
+     {
+      "step": "1.6 × 10⁴ Pa",
+      "marks": 1
+     },
+     {
+      "step": "Gauge pressure",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Why is the cuff put on the upper arm and not on the ankle?",
+    "model_answer": "The upper arm is at the <u>level of the heart</u>. Lower down, hρg of the blood would be added, higher up it would be missing.",
+    "scheme": [
+     {
+      "step": "Level of the heart; hρg otherwise",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "The brain of a giraffe is 2.0 m above its heart. Which pressure, in mm Hg, must the heart give at least to lift the blood there?",
+    "model_answer": "$$h\\rho g=2.0\\times1060\\times9.8$$\n\n$$=2.08\\times10^4\\ \\text{Pa}$$\n\n<mark>About 156 mm Hg</mark>",
+    "scheme": [
+     {
+      "step": "About 156 mm Hg",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for (A), 2 each for (B) and (C) · 7 minutes*\n\n**(A)** $$P_g=120\\times133\\ \\text{Pa}$$\n\n<mark>1.6 × 10⁴ Pa</mark>, above the pressure of the air: it is a <u>gauge pressure</u>. The absolute pressure is about 1.17 × 10⁵ Pa.\n\n**(B)** The upper arm is at the <u>level of the heart</u>. Lower down, hρg of the blood would be added, higher up it would be missing.\n\n**(C)** $$h\\rho g=2.0\\times1060\\times9.8$$\n\n$$=2.08\\times10^4\\ \\text{Pa}$$\n\n<mark>About 156 mm Hg</mark>\n\n:::tip Your answer must contain\n- “gauge”\n- level of the heart\n- hρg with the density of blood\n:::\n\n**Marks are lost for:** using the density of mercury in (C)."
+ },
+ {
+  "id": "phy11-09-q27",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A leaking tank",
+  "stem": "A wide open tank stands on the ground and is filled with water to a height of 1.8 m. A small hole opens in its side, 0.80 m above the ground. (g = 9.8 m s⁻²)",
+  "hint": "Two heights: one for the speed, one for the fall.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 2,
+    "stem": "How fast does the water leave the hole?",
+    "model_answer": "Depth of the hole below the surface: h = 1.8 − 0.80 = 1.0 m\n\n$$v=\\sqrt{2gh}=\\sqrt{2\\times9.8\\times1.0}$$\n\n<mark>4.4 m s⁻¹</mark>",
+    "scheme": [
+     {
+      "step": "h = 1.0 m",
+      "marks": 1
+     },
+     {
+      "step": "4.4 m s⁻¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How far from the tank does it hit the ground?",
+    "model_answer": "Fall through 0.80 m: $t=\\sqrt{2\\times0.80/9.8}=0.40$ s\n\n$$x=vt=4.43\\times0.404$$\n\n<mark>1.8 m</mark>",
+    "scheme": [
+     {
+      "step": "1.8 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "The tank is filled with oil instead. Does the jet leave faster, more slowly or equally fast?",
+    "model_answer": "<mark>The same speed</mark>: ρ cancels in ρgh = ½ρv².",
+    "scheme": [
+     {
+      "step": "Equally fast, with reason",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines each for (A) and (B), 1 for (C) · 7 minutes*\n\n**(A)** Depth of the hole below the surface: h = 1.8 − 0.80 = 1.0 m\n\n$$v=\\sqrt{2gh}=\\sqrt{2\\times9.8\\times1.0}$$\n\n<mark>4.4 m s⁻¹</mark>\n\n**(B)** Fall through 0.80 m: $t=\\sqrt{2\\times0.80/9.8}=0.40$ s\n\n$$x=vt=4.43\\times0.404$$\n\n<mark>1.8 m</mark>\n\n**(C)** <mark>The same speed</mark>: ρ cancels in ρgh = ½ρv².\n\n:::tip Your answer must contain\n- h from the surface in (A)\n- height above the ground in (B)\n:::\n\n**Marks are lost for:** using 0.80 m for the speed."
+ },
+ {
+  "id": "phy11-09-q28",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Bernoulli’s principle",
+  "stem": "(a) State Bernoulli’s principle and derive it for an ideal liquid flowing through a pipe of changing height and width. (b) Name two conditions under which it holds.",
+  "hint": "Work done by the two pressures = gain of kinetic + gain of potential energy.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Drawing and work (P₁ − P₂)ΔV",
+    "marks": 1
+   },
+   {
+    "step": "ΔK and ΔU",
+    "marks": 1
+   },
+   {
+    "step": "Final equation",
+    "marks": 1
+   },
+   {
+    "step": "Two conditions",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 10 minutes*\n\n**(a)** <mark>Along a streamline the sum of the pressure, the kinetic energy per unit volume and the potential energy per unit volume is constant.</mark>\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"A pipe that rises and gets narrower; the same small volume enters below and leaves above\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M20,150H110C150,150 160,66 200,66H320V36H190C150,36 140,104 100,104H20Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"/><path d=\"M20,104H100C140,104 150,36 190,36H320M20,150H110C150,150 160,66 200,66H320\" stroke-width=\"1.6\"/><path d=\"M20,184L320,184\" stroke-width=\"1.8\"/><path d=\"M26,184L21,190\" stroke-width=\"1\"/><path d=\"M36,184L31,190\" stroke-width=\"1\"/><path d=\"M46,184L41,190\" stroke-width=\"1\"/><path d=\"M56,184L51,190\" stroke-width=\"1\"/><path d=\"M66,184L61,190\" stroke-width=\"1\"/><path d=\"M76,184L71,190\" stroke-width=\"1\"/><path d=\"M86,184L81,190\" stroke-width=\"1\"/><path d=\"M96,184L91,190\" stroke-width=\"1\"/><path d=\"M106,184L101,190\" stroke-width=\"1\"/><path d=\"M116,184L111,190\" stroke-width=\"1\"/><path d=\"M126,184L121,190\" stroke-width=\"1\"/><path d=\"M136,184L131,190\" stroke-width=\"1\"/><path d=\"M146,184L141,190\" stroke-width=\"1\"/><path d=\"M156,184L151,190\" stroke-width=\"1\"/><path d=\"M166,184L161,190\" stroke-width=\"1\"/><path d=\"M176,184L171,190\" stroke-width=\"1\"/><path d=\"M186,184L181,190\" stroke-width=\"1\"/><path d=\"M196,184L191,190\" stroke-width=\"1\"/><path d=\"M206,184L201,190\" stroke-width=\"1\"/><path d=\"M216,184L211,190\" stroke-width=\"1\"/><path d=\"M226,184L221,190\" stroke-width=\"1\"/><path d=\"M236,184L231,190\" stroke-width=\"1\"/><path d=\"M246,184L241,190\" stroke-width=\"1\"/><path d=\"M256,184L251,190\" stroke-width=\"1\"/><path d=\"M266,184L261,190\" stroke-width=\"1\"/><path d=\"M276,184L271,190\" stroke-width=\"1\"/><path d=\"M286,184L281,190\" stroke-width=\"1\"/><path d=\"M296,184L291,190\" stroke-width=\"1\"/><path d=\"M306,184L301,190\" stroke-width=\"1\"/><path d=\"M316,184L311,190\" stroke-width=\"1\"/><path d=\"M66,127L66,184\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"72\" y=\"176\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">h<tspan dy=\"3\" font-size=\"9\">1</tspan></text><path d=\"M284,51L284,184\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"290\" y=\"130\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">h<tspan dy=\"3\" font-size=\"9\">2</tspan></text><rect x=\"36\" y=\"105\" width=\"18\" height=\"44\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"36\" y=\"105\" width=\"18\" height=\"44\" stroke-width=\"1\"/><rect x=\"270\" y=\"37\" width=\"28\" height=\"28\" fill=\"#E0B400\" stroke=\"none\"/><rect x=\"270\" y=\"37\" width=\"28\" height=\"28\" stroke-width=\"1\"/><path d=\"M4,127L24,127\" stroke-width=\"2.6\" stroke=\"currentColor\"/><path d=\"M32,127L24,130.6L24,123.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"20\" y=\"93\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P<tspan dy=\"3\" font-size=\"9\">1</tspan>, v<tspan dy=\"3\" font-size=\"9\">1</tspan></text><path d=\"M336,51L312,51\" stroke-width=\"2.6\" stroke=\"currentColor\"/><path d=\"M304,51L312,47.4L312,54.6Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"262\" y=\"25\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P<tspan dy=\"3\" font-size=\"9\">2</tspan>, v<tspan dy=\"3\" font-size=\"9\">2</tspan></text>\n</svg>\n<figcaption>Equal volumes, in below and out above.</figcaption>\n</figure>\n\nIn a short time the volume ΔV goes in at 1 and <u>the same ΔV</u> comes out at 2. Its mass is ρΔV.\n\n<u>Work done on the liquid:</u>\n\n$$W=P_1\\Delta V-P_2\\Delta V$$\n\n<u>Gain of kinetic energy:</u>\n\n$$\\Delta K=\\tfrac12\\rho\\,\\Delta V\\,(v_2^2-v_1^2)$$\n\n<u>Gain of potential energy:</u>\n\n$$\\Delta U=\\rho\\,\\Delta V\\,g\\,(h_2-h_1)$$\n\nWork–energy theorem: W = ΔK + ΔU. Divide by ΔV:\n\n$$\\boxed{\\begin{aligned}&P_1+\\tfrac12\\rho v_1^2+\\rho gh_1\\\\&=P_2+\\tfrac12\\rho v_2^2+\\rho gh_2\\end{aligned}}$$\n\n**(b)** The liquid is <u>incompressible</u> and <u>non-viscous</u> (and the flow is steady).\n\n:::tip Your answer must contain\n- a labelled pipe\n- minus sign for the work at 2\n- division by ΔV\n:::\n\n**Marks are lost for:** using the principle without saying “along a streamline”."
+ },
+ {
+  "id": "phy11-09-q29",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Viscosity and Stokes’ law",
+  "stem": "(a) Define the coefficient of viscosity and give its SI unit and dimensions. (b) State Stokes’ law. (c) A steel ball of radius 1.5 mm and density 7800 kg m⁻³ sinks steadily through glycerine (1260 kg m⁻³, η = 0.83 Pa s). Find its speed. (d) Why do cloud droplets hardly fall?",
+  "hint": "(a) Shearing stress over strain rate. (d) Look at a².",
+  "scheme": [
+   {
+    "step": "Definition of η",
+    "marks": 1
+   },
+   {
+    "step": "Unit and dimensions",
+    "marks": 1
+   },
+   {
+    "step": "Stokes’ law",
+    "marks": 1
+   },
+   {
+    "step": "3.9 × 10⁻² m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Droplets: a²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 10 minutes*\n\n**(a)** The coefficient of viscosity is the <mark>ratio of the shearing stress to the strain rate</mark>:\n\n$$\\eta=\\frac{F/A}{v/l}$$\n\nUnit: Pa s (= N s m⁻²). Dimensions: [ML⁻¹T⁻¹].\n\n**(b)** The viscous drag on a small sphere of radius a moving with speed v is <u>F = 6πηav</u>, against the motion.\n\n**(c)** Steady: drag + upthrust = weight, so\n\n$$v_t=\\frac{2a^2(\\rho-\\sigma)g}{9\\eta}$$\n\n$$=\\frac{2(1.5\\times10^{-3})^2\\times6540\\times9.8}{9\\times0.83}$$\n\n$$\\boxed{v_t=3.9\\times10^{-2}\\ \\text{m s}^{-1}}$$\n\n**(d)** v<sub>t</sub> goes with a². For a droplet of 0.01 mm it is only about 1 cm s⁻¹, <u>less than the usual rising air</u>.\n\n:::tip Your answer must contain\n- strain rate, not strain\n- ρ − σ = 6540 kg m⁻³\n- radius in metres\n:::\n\n**Marks are lost for:** the density of steel alone in (c)."
+ },
+ {
+  "id": "phy11-09-q30",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Excess pressure",
+  "stem": "(a) Derive the excess pressure inside a liquid drop. (b) Why is it twice as large in a soap bubble? (c) A small and a large soap bubble are joined by a tube. What happens? (d) Give one place in the body where this matters.",
+  "hint": "Let the radius grow a little: work of the pressure = energy of the new surface.",
+  "scheme": [
+   {
+    "step": "Energy of the new surface",
+    "marks": 1
+   },
+   {
+    "step": "Work and result 2S/r",
+    "marks": 1
+   },
+   {
+    "step": "Two surfaces: 4S/r",
+    "marks": 1
+   },
+   {
+    "step": "Small to large",
+    "marks": 1
+   },
+   {
+    "step": "Alveoli, surfactant",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 152\" role=\"img\" aria-label=\"A drop and an air bubble in water have one surface, a soap bubble has two\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<text x=\"60\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">drop</text><text x=\"164\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">air bubble in water</text><text x=\"290\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\"></text><circle cx=\"60\" cy=\"80\" r=\"34\" stroke-width=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"60\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">+ 2S/r</text><rect x=\"118\" y=\"34\" width=\"92\" height=\"92\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><circle cx=\"164\" cy=\"80\" r=\"34\" stroke-width=\"2\" fill=\"var(--surface, #fff)\"/><text x=\"164\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">+ 2S/r</text><text x=\"280\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">soap bubble</text><circle cx=\"280\" cy=\"80\" r=\"38\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"80\" r=\"33\" stroke-width=\"2\"/><text x=\"280\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">+ 4S/r</text><text x=\"60\" y=\"144\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">one surface</text><text x=\"164\" y=\"144\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">one surface</text><text x=\"280\" y=\"144\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">two surfaces</text>\n</svg>\n<figcaption>How much higher the pressure is inside.</figcaption>\n</figure>\n\nLet the radius grow from r to r + Δr. The surface grows by\n\n$$4\\pi(r+\\Delta r)^2-4\\pi r^2\\approx8\\pi r\\,\\Delta r$$\n\n<u>Energy needed</u>: $8\\pi r\\,\\Delta r\\,S$. <u>Work of the excess pressure</u>:\n\n$$\\Delta P\\times4\\pi r^2\\times\\Delta r$$\n\nIn equilibrium they are equal:\n\n$$\\boxed{\\Delta P=\\frac{2S}r}$$\n\n**(b)** A soap bubble has <mark>two surfaces</mark>, outside and inside, so the energy is doubled: ΔP = 4S/r.\n\n**(c)** ΔP is larger in the <u>small</u> bubble. Air flows from it into the large one: the small bubble shrinks, the large one grows.\n\n**(d)** In the <u>alveoli</u> of the lungs. A surfactant lowers S, so the small ones do not collapse.\n\n:::tip Your answer must contain\n- 8πrΔr with (Δr)² neglected\n- two surfaces in (b)\n- direction of the air in (c)\n:::\n\n**Marks are lost for:** letting the large bubble empty into the small one."
+ },
+ {
+  "id": "phy11-09-q31",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Capillary rise",
+  "stem": "(a) Define the angle of contact. (b) Derive the height to which a liquid rises in a capillary tube. (c) How high does water rise in a clean glass tube of radius 0.40 mm? (S = 0.073 N m⁻¹) (d) What happens if only 2 cm of the tube stand out of the water?",
+  "hint": "Pressure just below the hollow surface is lower by 2S/r.",
+  "scheme": [
+   {
+    "step": "Definition of the angle",
+    "marks": 1
+   },
+   {
+    "step": "Pressure lower by 2S cos θ/a",
+    "marks": 1
+   },
+   {
+    "step": "Formula for h",
+    "marks": 1
+   },
+   {
+    "step": "3.7 cm",
+    "marks": 1
+   },
+   {
+    "step": "No overflow",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 10 minutes*\n\n**(a)** The angle between the <u>tangent to the liquid surface</u> at the point of contact and the <u>solid surface, measured inside the liquid</u>.\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 198\" role=\"img\" aria-label=\"The curved surface in a narrow glass tube, with angle of contact and tube radius a\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M110,10V190M230,10V190\" stroke-width=\"2.2\"/><path d=\"M110,60Q170,136 230,60V190H110Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"none\"/><path d=\"M110,60Q170,136 230,60\" stroke-width=\"1.8\"/><path d=\"M110,60L146,104\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><path d=\"M110,88A28,28 0 0 0 127,82\" stroke-width=\"2.4\" stroke=\"#E0B400\"/><text x=\"124\" y=\"104\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"170\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P<tspan dy=\"3\" font-size=\"9\">a</tspan><tspan dy=\"-3\"> above</tspan></text><text x=\"170\" y=\"130\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">lower just below</text><text x=\"170\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">by 2S/r</text><path d=\"M110,176L230,176\" stroke-width=\"1.2\"/><path d=\"M170,170L170,182\" stroke-width=\"1.2\"/><text x=\"200\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">a</text><path d=\"M98,64L98,38\" stroke-width=\"2.4\" stroke=\"currentColor\"/><path d=\"M98,30L101.6,38L94.4,38Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"92\" y=\"46\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S</text><path d=\"M242,64L242,38\" stroke-width=\"2.4\" stroke=\"currentColor\"/><path d=\"M242,30L245.6,38L238.4,38Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"248\" y=\"46\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S</text>\n</svg>\n<figcaption>The surface hangs on the wall all round.</figcaption>\n</figure>\n\nThe surface is part of a sphere with the radius r = a/cos θ. Just below it the pressure is lower than $P_a$ by\n\n$$\\frac{2S}r=\\frac{2S\\cos\\theta}a$$\n\nThe outside air pushes liquid up until the column makes good this difference:\n\n$$h\\rho g=\\frac{2S\\cos\\theta}a$$\n\n$$\\boxed{h=\\frac{2S\\cos\\theta}{a\\rho g}}$$\n\n**(c)** cos θ = 1:\n\n$$h=\\frac{2\\times0.073}{4.0\\times10^{-4}\\times1000\\times9.8}$$\n\n$$\\boxed{h=3.7\\ \\text{cm}}$$\n\n**(d)** The water <mark>rises to the rim but does not overflow</mark>. Its surface becomes flatter until 2S/r fits the 2 cm.\n\n:::tip Your answer must contain\n- “inside the liquid” in (a)\n- r = a/cos θ\n- no overflow, larger r\n:::\n\n**Marks are lost for:** mixing up the radius of the tube and that of the surface."
+ }
+]

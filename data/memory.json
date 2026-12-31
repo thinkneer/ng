@@ -4084,6 +4084,64 @@
    "card": true
   }
  ],
+ "physics/ch-09": [
+  {
+   "id": "hot-honey",
+   "title": "Which way with heat?",
+   "trick": "Hot **h**oney **h**urries, hot **g**as is **g**lue",
+   "meaning": [
+    "Heat makes a liquid thinner and a gas thicker."
+   ],
+   "prompt": "What does heating do to the viscosity of a liquid and of a gas?"
+  },
+  {
+   "id": "six-pies",
+   "title": "The drag formula",
+   "trick": "**Six pies, eat a very** small one",
+   "meaning": [
+    "**6 π**, then **η** (say “eat-a”), **a**, **v**."
+   ],
+   "prompt": "Write Stokes’ law."
+  },
+  {
+   "id": "two-four",
+   "title": "Two or four?",
+   "trick": "One skin, **two** S. Two skins, **four** S.",
+   "meaning": [
+    "Drop or air bubble in water: 2S/r. Soap bubble in air: 4S/r."
+   ],
+   "prompt": "Excess pressure in a drop, and in a soap bubble?"
+  },
+  {
+   "id": "sign-convention",
+   "title": "Cartesian sign convention",
+   "trick": "**\"Roshni ki disha mein plus\"** (along the light, plus)",
+   "meaning": [
+    "Measure from the pole; along the incident light is **+**, against it is **−**; above the axis **+**.",
+    "So $u$ is always negative; concave mirror and concave lens have negative $f$."
+   ],
+   "prompt": "State the Cartesian sign convention for mirrors and lenses."
+  },
+  {
+   "id": "chhota-bada",
+   "title": "Focal lengths in microscope and telescope",
+   "trick": "**\"Microscope: chhota-chhota; Telescope: bada-chhota\"**",
+   "meaning": [
+    "Microscope: both focal lengths short ($f_o<f_e$).",
+    "Telescope: objective long ($f_o$ big), eyepiece short."
+   ],
+   "prompt": "Compare the focal lengths of the objective and eyepiece in a microscope and in a telescope."
+  },
+  {
+   "id": "chhota-bada-card",
+   "title": "Focal lengths: microscope vs telescope",
+   "trick": "Focal lengths: microscope vs telescope",
+   "meaning": [
+    "\"Microscope: chhota-chhota; Telescope: bada-chhota\": microscope f_o < f_e (both short); telescope f_o ≫ f_e."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6172,37 +6230,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-09": [
-  {
-   "id": "sign-convention",
-   "title": "Cartesian sign convention",
-   "trick": "**\"Roshni ki disha mein plus\"** (along the light, plus)",
-   "meaning": [
-    "Measure from the pole; along the incident light is **+**, against it is **−**; above the axis **+**.",
-    "So $u$ is always negative; concave mirror and concave lens have negative $f$."
-   ],
-   "prompt": "State the Cartesian sign convention for mirrors and lenses."
-  },
-  {
-   "id": "chhota-bada",
-   "title": "Focal lengths in microscope and telescope",
-   "trick": "**\"Microscope: chhota-chhota; Telescope: bada-chhota\"**",
-   "meaning": [
-    "Microscope: both focal lengths short ($f_o<f_e$).",
-    "Telescope: objective long ($f_o$ big), eyepiece short."
-   ],
-   "prompt": "Compare the focal lengths of the objective and eyepiece in a microscope and in a telescope."
-  },
-  {
-   "id": "chhota-bada-card",
-   "title": "Focal lengths: microscope vs telescope",
-   "trick": "Focal lengths: microscope vs telescope",
-   "meaning": [
-    "\"Microscope: chhota-chhota; Telescope: bada-chhota\": microscope f_o < f_e (both short); telescope f_o ≫ f_e."
-   ],
-   "card": true
   }
  ],
  "physics/ch-10": [
