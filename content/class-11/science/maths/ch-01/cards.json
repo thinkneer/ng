@@ -1,0 +1,143 @@
+[
+ {
+  "id": "in-or-out",
+  "kind": "figure",
+  "title": "What makes a set?",
+  "svg": "ref: notes#gate",
+  "back": "A clear yes or no for every object. “Good” and “famous” are opinions, so they make no set.",
+  "stars": 3,
+  "tags": [
+   "definition"
+  ]
+ },
+ {
+  "id": "read-a-rule",
+  "kind": "figure",
+  "title": "How is this rule read?",
+  "svg": "ref: notes#builder",
+  "back": "“The set of all x such that …”. First the home of x, then the condition. Here: {4, 5, 6, 7}.",
+  "stars": 3
+ },
+ {
+  "id": "three-boxes",
+  "kind": "figure",
+  "title": "φ, {0}, {φ}: which one is empty?",
+  "svg": "ref: notes#boxes",
+  "back": "Only φ. {0} holds the number 0, {φ} holds an empty box.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "inside-or-not",
+  "kind": "figure",
+  "title": "When is A a subset of B?",
+  "svg": "ref: notes#sub",
+  "back": "When every member of A is in B. One member outside is enough for ⊄.",
+  "stars": 3
+ },
+ {
+  "id": "bag-in-a-bag",
+  "kind": "figure",
+  "title": "Is {2, 3} a member of A or a subset?",
+  "svg": "ref: notes#bags",
+  "back": "A member. For ⊂ take off its braces: 2 is not lying in A.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "count-subsets",
+  "kind": "formula",
+  "title": "How many subsets?",
+  "tex": "2^n",
+  "legend": [
+   "n = number of members"
+  ],
+  "back": "One yes or no for each member. Proper subsets: $2^n-1$.",
+  "stars": 3
+ },
+ {
+  "id": "number-homes",
+  "kind": "figure",
+  "title": "Which number set lies in which?",
+  "svg": "ref: notes#number-sets",
+  "back": "N ⊂ Z ⊂ Q ⊂ R. The irrational numbers are R − Q.",
+  "stars": 2
+ },
+ {
+  "id": "brackets-and-dots",
+  "kind": "figure",
+  "title": "Which bracket for which dot?",
+  "svg": "ref: notes#intervals",
+  "back": "Filled dot, square bracket: the end is in. Ring, round bracket: out. ∞ is always out.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "four-places",
+  "kind": "figure",
+  "title": "Two circles: name the four regions",
+  "svg": "ref: notes#four-regions",
+  "back": "A only, both, B only, neither. Fill the middle first.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "cup-and-cap",
+  "kind": "mnemonic",
+  "title": "∪ or ∩?",
+  "tex": "\\begin{gathered}\\cup\\ \\text{ collects: or}\\\\ \\cap\\ \\text{ common: and}\\end{gathered}",
+  "back": "∪ like the U of Union: in at least one. ∩ like the n of intersection: in both.",
+  "stars": 3
+ },
+ {
+  "id": "minus-has-an-order",
+  "kind": "compare",
+  "title": "A − B and B − A",
+  "svg": "ref: notes#difference",
+  "back": "Take the first set, strike out what is in the second. A − B = A ∩ B′.",
+  "stars": 2
+ },
+ {
+  "id": "de-morgan-pair",
+  "kind": "figure",
+  "title": "De Morgan's two laws",
+  "svg": "ref: notes#demorgan",
+  "back": "Break the bar, change the sign. Not (or) = neither. Not (and) = not both.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "blood-as-sets",
+  "kind": "figure",
+  "title": "Which region is group O?",
+  "svg": "ref: notes#blood-groups",
+  "back": "Outside both circles: (A ∪ B)′. Group A is A − B, group AB is A ∩ B.",
+  "stars": 2
+ },
+ {
+  "id": "distribute",
+  "kind": "formula",
+  "title": "∩ goes into a union",
+  "tex": "\\begin{gathered}A\\cap(B\\cup C)\\\\=(A\\cap B)\\cup(A\\cap C)\\end{gathered}",
+  "back": "The law stays true when you swap ∪ and ∩.",
+  "stars": 3
+ },
+ {
+  "id": "equal-both-ways",
+  "kind": "process",
+  "title": "How to prove A = B",
+  "tex": "\\begin{gathered}x\\in A\\Rightarrow x\\in B\\\\ x\\in B\\Rightarrow x\\in A\\end{gathered}",
+  "back": "Two inclusions, each starting with “let x be in …”. A Venn diagram alone is no proof.",
+  "stars": 3
+ }
+]

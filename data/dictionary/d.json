@@ -3196,6 +3196,29 @@
    ]
   },
   {
+   "id": "disjoint-sets",
+   "word": "disjoint sets",
+   "kind": "term",
+   "pos": "noun",
+   "say": "dis-JOYNT sets",
+   "short": "sets with no common member",
+   "senses": [
+    {
+     "meaning": "Two sets A and B with A ∩ B = φ.",
+     "example": "The even and the odd numbers are disjoint.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin dis, apart + iungere, to join.",
+   "related": [
+    "intersection",
+    "partition"
+   ]
+  },
+  {
    "id": "dispersion",
    "word": "dispersion",
    "kind": "term",
@@ -6539,7 +6562,8 @@
      "example": "2/3 × (3/4 + 5/6) = 2/3 × 3/4 + 2/3 × 5/6 = 19/18.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],

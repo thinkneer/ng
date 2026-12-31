@@ -3813,6 +3813,7 @@
      "example": "[1, 5] includes 1 and 5; (1, 5) leaves both out.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -5050,7 +5051,7 @@
   },
   {
    "id": "complement",
-   "word": "complement (in grammar)",
+   "word": "complement",
    "kind": "grammar",
    "pos": "noun",
    "say": "KOM-pluh-munt",
@@ -5070,6 +5071,14 @@
      "subject": "english-elective",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "Of a set A: all members of the universal set U that are not in A, written A′.",
+     "example": "In {1, 2, 3, 4} the complement of {1, 4} is {2, 3}.",
+     "subject": "maths",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -11338,6 +11347,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }

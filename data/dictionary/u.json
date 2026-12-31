@@ -565,6 +565,30 @@
    "origin": "Latin uniformis, having one form."
   },
   {
+   "id": "union",
+   "word": "union (of sets)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "YOO-nyun",
+   "short": "everything that is in at least one of two sets, A ∪ B",
+   "senses": [
+    {
+     "meaning": "The set of all objects that belong to A or to B or to both, each written once.",
+     "example": "{1, 2} ∪ {2, 3} = {1, 2, 3}.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "“Or” includes both.",
+   "origin": "Latin unio, oneness, from unus, one.",
+   "related": [
+    "intersection",
+    "venn-diagram"
+   ]
+  },
+  {
    "id": "unique",
    "word": "unique",
    "kind": "word",
@@ -823,6 +847,29 @@
     "relation",
     "cartesian-product",
     "equivalence-relation"
+   ]
+  },
+  {
+   "id": "universal-set",
+   "word": "universal set",
+   "kind": "term",
+   "pos": "noun",
+   "say": "yoo-ni-VUR-sul set",
+   "short": "the set of everything under discussion in a problem, U",
+   "senses": [
+    {
+     "meaning": "The set chosen at the start, of which all other sets in the problem are subsets.",
+     "example": "For questions on a throw of a die, U = {1, 2, 3, 4, 5, 6} will do.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "tip": "It is a choice: change U and every complement changes.",
+   "related": [
+    "complement",
+    "venn-diagram"
    ]
   },
   {

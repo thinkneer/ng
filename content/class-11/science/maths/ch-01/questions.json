@@ -1,0 +1,843 @@
+[
+ {
+  "id": "mat11-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Which of these collections is a set?",
+  "options": [
+   "The tall students of a school",
+   "The months of the year with exactly 30 days",
+   "The most useful inventions",
+   "The interesting chapters of this book"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** April, June, September and November: everybody gets the same list. *Tall*, *most useful* and *interesting* depend on the person who judges.",
+  "hint": "Which rule leaves no room for opinion?",
+  "topic": "What is a set?"
+ },
+ {
+  "id": "mat11-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The number of members of $\\{x:x\\in\\mathbf Z,\\ x^2<10\\}$ is",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "7"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** $3^2=9<10$ but $4^2=16$. So the set is $\\{-3,-2,-1,0,1,2,3\\}$, with 7 members.",
+  "hint": "Integers can be negative, and 0 is one of them.",
+  "topic": "Roster and set-builder form"
+ },
+ {
+  "id": "mat11-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Which of these is the empty set?",
+  "options": [
+   "$\\{0\\}$",
+   "$\\{\\phi\\}$",
+   "$\\{x:x\\in\\mathbf N,\\ 2x+7=3\\}$",
+   "$\\{x:x\\in\\mathbf Z,\\ x^2=0\\}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $2x+7=3$ gives $x=-2$, which is not a natural number. The sets in A and D contain 0, and B contains $\\phi$.",
+  "hint": "Solve each condition, then check the home set.",
+  "topic": "Empty set"
+ },
+ {
+  "id": "mat11-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Let $A=\\{p,\\{q,r\\},s\\}$. Which statement is true?",
+  "options": [
+   "$q\\in A$",
+   "$\\{q,r\\}\\subset A$",
+   "$\\{q,r\\}\\in A$",
+   "$\\{p\\}\\in A$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $A$ has three members: $p$, $\\{q,r\\}$ and $s$. So $\\{q,r\\}$ is a member. It is no subset, because $q\\notin A$.",
+  "hint": "List the three things that lie in the bag A.",
+  "topic": "Member or subset"
+ },
+ {
+  "id": "mat11-01-q05",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "The number of subsets of the set of letters of the word LEVEL is",
+  "options": [
+   "6",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The set is $\\{L,E,V\\}$, with 3 members, so there are $2^3=8$ subsets.",
+  "hint": "Write the set without repeats first.",
+  "topic": "Number of subsets"
+ },
+ {
+  "id": "mat11-01-q06",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "$[-3,4)\\cap(0,6]$ is",
+  "options": [
+   "$(0,4)$",
+   "$[0,4]$",
+   "$[-3,6]$",
+   "$(0,4]$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** $0$ is out of $(0,6]$ and $4$ is out of $[-3,4)$, so both ends are out: $(0,4)$.",
+  "hint": "Test the two ends, 0 and 4, one by one.",
+  "topic": "Intervals"
+ },
+ {
+  "id": "mat11-01-q07",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "For subsets $A$ and $B$ of $U$, the set $(A'\\cup B)'$ equals",
+  "options": [
+   "$A\\cap B$",
+   "$A-B$",
+   "$B-A$",
+   "$A'\\cap B$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $(A'\\cup B)'=(A')'\\cap B'=A\\cap B'=A-B$.",
+  "hint": "Break the bar, change the sign.",
+  "topic": "Complement and difference"
+ },
+ {
+  "id": "mat11-01-q08",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $A\\subset B\\subset U$, which statement is always true?",
+  "options": [
+   "$A'\\subset B'$",
+   "$B'\\subset A'$",
+   "$A\\cup B=A$",
+   "$B-A=\\phi$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Whatever is out of $B$ is also out of $A$. So $B'\\subset A'$.",
+  "hint": "Draw A inside B and shade the outside of each.",
+  "topic": "Subsets"
+ },
+ {
+  "id": "mat11-01-q09",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "How many integers lie in the interval $(-2,5]$?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $-1,0,1,2,3,4,5$: seven. $-2$ is out, 5 is in.",
+  "hint": "Which end belongs?",
+  "topic": "Intervals"
+ },
+ {
+  "id": "mat11-01-q10",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "In a Venn diagram, the region outside both circles A and B stands for",
+  "options": [
+   "$A'\\cup B'$",
+   "$(A\\cap B)'$",
+   "$A'\\cap B'$",
+   "$U-(A\\cap B)$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Outside both means *not in A and not in B*: $A'\\cap B'=(A\\cup B)'$. The other three are the same set, everything except the middle.",
+  "hint": "Say it with “and” or “or” first.",
+  "topic": "Venn diagrams"
+ },
+ {
+  "id": "mat11-01-q11",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** $\\{3,8\\}=\\{8,3,3\\}$.<br>**Reason (R):** A set does not change when its members are written in another order or repeated.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Both are true. Order and repetition do not decide who is in, and that is why the two sets are equal.",
+  "hint": "What decides whether two sets are equal?",
+  "topic": "Equal sets"
+ },
+ {
+  "id": "mat11-01-q12",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** $\\phi$ is a subset of $\\{4,9\\}$.<br>**Reason (R):** $\\phi$ is a member of every set.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A is true: $\\phi$ is a subset of every set. R is false: $\\{4,9\\}$ has only the members 4 and 9.",
+  "hint": "Subset and member are different things.",
+  "topic": "Subsets"
+ },
+ {
+  "id": "mat11-01-q13",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Assertion (A):** $A-B=B-A$ for all sets $A$ and $B$.<br>**Reason (R):** $A-B=\\{x:x\\in A\\text{ and }x\\notin B\\}$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is false: for $A=\\{1,2\\}$, $B=\\{2,3\\}$ the differences are $\\{1\\}$ and $\\{3\\}$. R is the definition and is true.",
+  "hint": "Try two small sets.",
+  "topic": "Difference"
+ },
+ {
+  "id": "mat11-01-q14",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "(a) Write $\\{x:x=3n-1,\\ n\\in\\mathbf N,\\ n\\le5\\}$ in roster form.<br>(b) Write $\\left\\{\\frac13,\\frac19,\\frac1{27},\\frac1{81}\\right\\}$ in set-builder form.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes.*\n\n**(a)** $n=1,2,3,4,5$ gives\n\n$$\\boxed{\\{2,5,8,11,14\\}}$$\n\n**(b)** The members are <u>powers of $\\frac13$</u>, from the first to the fourth:\n\n$$\\boxed{\\left\\{x:x=\\tfrac1{3^n},\\ n\\in\\mathbf N,\\ n\\le4\\right\\}}$$\n\n:::tip Your answer must contain\n- all five members in (a)\n- the home of $n$ **and** its last value in (b)\n:::\n\n**Marks are lost for:** leaving out $n\\le4$: the list would then never end.",
+  "scheme": [
+   {
+    "step": "$\\{2,5,8,11,14\\}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\{x:x=\\frac1{3^n},\\ n\\in\\mathbf N,\\ n\\le4\\}$",
+    "marks": 1
+   }
+  ],
+  "hint": "Put n = 1, 2, 3 … into the rule. For (b), look at the denominators.",
+  "topic": "Roster and set-builder form"
+ },
+ {
+  "id": "mat11-01-q15",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Let $A$, $B$ and $C$ be the sets of letters of the words LISTEN, SILENT and NEST. Which two sets are equal? Is $C$ a proper subset of $A$? Give reasons.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**In roster form:**\n\n$$\\begin{aligned}A&=\\{L,I,S,T,E,N\\}\\\\B&=\\{S,I,L,E,N,T\\}\\\\C&=\\{N,E,S,T\\}\\end{aligned}$$\n\n$A$ and $B$ have <u>exactly the same members</u>; the order does not matter. So <mark>$A=B$</mark>.\n\nEvery member of $C$ is in $A$, but $L\\in A$ and $L\\notin C$. So $C\\subset A$ and $C\\ne A$: <u>a proper subset</u>.\n\n:::tip Your answer must contain\n- all three sets as lists\n- one member of $A$ that is missing in $C$\n:::\n\n**Marks are lost for:** answering only yes or no without the lists.",
+  "scheme": [
+   {
+    "step": "Roster forms, and $A=B$ because the members are the same",
+    "marks": 1
+   },
+   {
+    "step": "$C\\subset A$, and $L\\in A$ but $L\\notin C$, so $C$ is a proper subset",
+    "marks": 1
+   }
+  ],
+  "hint": "Write each word as a set first.",
+  "topic": "Equal sets and subsets"
+ },
+ {
+  "id": "mat11-01-q16",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "(a) Write $\\{x:x\\in\\mathbf R,\\ -5\\le x<2\\}$ as an interval and give its length.<br>(b) Write $(4,11]$ in set-builder form.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes.*\n\n**(a)** $-5$ is in, 2 is out:\n\n$$\\boxed{[-5,2)}$$\n\nLength $=2-(-5)=$ <u>7</u>.\n\n**(b)** 4 is out, 11 is in:\n\n$$\\boxed{\\{x:x\\in\\mathbf R,\\ 4<x\\le11\\}}$$\n\n:::tip Your answer must contain\n- the right bracket at each end\n- $x\\in\\mathbf R$ in part (b)\n:::\n\n**Marks are lost for:** leaving out $x\\in\\mathbf R$, or writing $2-5$ for the length.",
+  "scheme": [
+   {
+    "step": "$[-5,2)$, length 7",
+    "marks": 1
+   },
+   {
+    "step": "$\\{x:x\\in\\mathbf R,\\ 4<x\\le11\\}$",
+    "marks": 1
+   }
+  ],
+  "hint": "Square bracket: the end belongs.",
+  "topic": "Intervals"
+ },
+ {
+  "id": "mat11-01-q17",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Write all subsets of $\\{\\phi,1\\}$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nThe set has <u>2 members</u>, $\\phi$ and 1. So it has $2^2=4$ subsets.\n\n- with no member: $\\phi$\n- with one member: $\\{\\phi\\}$ and $\\{1\\}$\n- with two members: $\\{\\phi,1\\}$\n\n$$\\boxed{\\phi,\\ \\{\\phi\\},\\ \\{1\\},\\ \\{\\phi,1\\}}$$\n\n:::tip Your answer must contain\n- the count $2^2=4$ as a check\n- both $\\phi$ and $\\{\\phi\\}$\n:::\n\n**Marks are lost for:** leaving out $\\{\\phi\\}$. Here $\\phi$ is also a member.",
+  "scheme": [
+   {
+    "step": "$\\phi$ and $\\{\\phi,1\\}$",
+    "marks": 1
+   },
+   {
+    "step": "$\\{\\phi\\}$ and $\\{1\\}$",
+    "marks": 1
+   }
+  ],
+  "hint": "How many members does the set have? φ is one of them.",
+  "topic": "Subsets of a set"
+ },
+ {
+  "id": "mat11-01-q18",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Let $U=\\{1,2,3,\\dots,15\\}$ and $A=\\{x:x\\in U,\\ x\\text{ is prime}\\}$. Find $A'$ and $(A')'$.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**Primes in $U$:** $A=\\{2,3,5,7,11,13\\}$\n\n$A'$ is everything in $U$ that is <u>not in $A$</u>:\n\n$$\\boxed{A'=\\{1,4,6,8,9,10,12,14,15\\}}$$\n\nThe complement of $A'$ brings back $A$:\n\n$$(A')'=A=\\{2,3,5,7,11,13\\}$$\n\n:::tip Your answer must contain\n- $A$ as a list\n- 1 among the members of $A'$, since 1 is not prime\n- the check $6+9=15$\n:::\n\n**Marks are lost for:** counting 1 as a prime, or writing 0 in $A'$.",
+  "scheme": [
+   {
+    "step": "$A=\\{2,3,5,7,11,13\\}$ and $A'=\\{1,4,6,8,9,10,12,14,15\\}$",
+    "marks": 1.5
+   },
+   {
+    "step": "$(A')'=A$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Is 1 a prime number?",
+  "topic": "Complement"
+ },
+ {
+  "id": "mat11-01-q19",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "For subsets $A$ and $B$ of $U$, show that $A-B=A\\cap B'$.",
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nLet $x\\in A-B$. Then $x\\in A$ and <u>$x\\notin B$</u>, that is $x\\in A$ and $x\\in B'$. So $x\\in A\\cap B'$ and\n\n$$A-B\\subset A\\cap B'$$\n\nConversely let $x\\in A\\cap B'$. Then $x\\in A$ and $x\\notin B$, so $x\\in A-B$ and\n\n$$A\\cap B'\\subset A-B$$\n\nHence <mark>$A-B=A\\cap B'$</mark>.\n\n:::tip Your answer must contain\n- “let $x\\in$ …” at the start of each half\n- both inclusions\n- the conclusion\n:::\n\n**Marks are lost for:** giving only a Venn diagram when the question says *show*.",
+  "scheme": [
+   {
+    "step": "$x\\in A-B\\Rightarrow x\\in A$ and $x\\in B'$, so $A-B\\subset A\\cap B'$",
+    "marks": 1
+   },
+   {
+    "step": "Converse inclusion and conclusion",
+    "marks": 1
+   }
+  ],
+  "hint": "Follow one member x, first one way, then back.",
+  "topic": "Difference as an intersection"
+ },
+ {
+  "id": "mat11-01-q20",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Let $U=\\{11,12,\\dots,20\\}$, let $A$ be the multiples of 3 in $U$ and $B$ the even numbers in $U$. Verify that $(A\\cap B)'=A'\\cup B'$.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Given:** $A=\\{12,15,18\\}$, $B=\\{12,14,16,18,20\\}$\n\n**Left side.** $A\\cap B=\\{12,18\\}$, so\n\n$$\\begin{aligned}(A\\cap B)'=\\{&11,13,14,15,\\\\&16,17,19,20\\}\\end{aligned}$$\n\n**Right side.**\n\n$$\\begin{aligned}A'&=\\{11,13,14,16,17,19,20\\}\\\\B'&=\\{11,13,15,17,19\\}\\end{aligned}$$\n\n$$\\begin{aligned}A'\\cup B'=\\{&11,13,14,15,\\\\&16,17,19,20\\}\\end{aligned}$$\n\nBoth sides have <u>the same eight members</u>, so <mark>$(A\\cap B)'=A'\\cup B'$</mark>. Verified.\n\n:::tip Your answer must contain\n- $A$ and $B$ as lists\n- $A'$ and $B'$ written separately\n- both sides, then the sentence that they are equal\n:::\n\n**Marks are lost for:** writing the law down and calling it verified.",
+  "scheme": [
+   {
+    "step": "$A=\\{12,15,18\\}$, $B=\\{12,14,16,18,20\\}$, $A\\cap B=\\{12,18\\}$",
+    "marks": 1
+   },
+   {
+    "step": "$(A\\cap B)'=\\{11,13,14,15,16,17,19,20\\}$",
+    "marks": 0.5
+   },
+   {
+    "step": "$A'$ and $B'$ correct",
+    "marks": 1
+   },
+   {
+    "step": "$A'\\cup B'$ is the same set; conclusion",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Work out the two sides separately. Do not use the law.",
+  "topic": "De Morgan's laws"
+ },
+ {
+  "id": "mat11-01-q21",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "If $A=\\{2,3,5,7\\}$, $B=\\{1,3,5,9\\}$ and $C=\\{3,6,7,9\\}$, verify that $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Left side.**\n\n$$\\begin{aligned}B\\cup C&=\\{1,3,5,6,7,9\\}\\\\A\\cap(B\\cup C)&=\\{3,5,7\\}\\end{aligned}$$\n\n**Right side.**\n\n$$\\begin{aligned}A\\cap B&=\\{3,5\\}\\\\A\\cap C&=\\{3,7\\}\\end{aligned}$$\n\n$$(A\\cap B)\\cup(A\\cap C)=\\{3,5,7\\}$$\n\n<u>Both sides are $\\{3,5,7\\}$</u>, so the <mark>distributive law is verified</mark>.\n\n:::tip Your answer must contain\n- every step as its own set\n- 3 written once in the last union\n:::\n\n**Marks are lost for:** jumping to the answer without $B\\cup C$.",
+  "scheme": [
+   {
+    "step": "$B\\cup C=\\{1,3,5,6,7,9\\}$ and left side $\\{3,5,7\\}$",
+    "marks": 1.5
+   },
+   {
+    "step": "$A\\cap B=\\{3,5\\}$, $A\\cap C=\\{3,7\\}$",
+    "marks": 1
+   },
+   {
+    "step": "Union $\\{3,5,7\\}$, conclusion",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Brackets first, on each side.",
+  "topic": "Distributive law"
+ },
+ {
+  "id": "mat11-01-q22",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Prove that $A\\subset B$ if and only if $B'\\subset A'$.",
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**First part.** Let $A\\subset B$. Take any <u>$x\\in B'$</u>. Then $x\\notin B$.\n\nIf $x$ were in $A$, it would be in $B$, since $A\\subset B$. That is impossible. So $x\\notin A$, that is $x\\in A'$. Hence\n\n$$B'\\subset A'$$\n\n**Second part.** Let $B'\\subset A'$. By the first part, used for $B'$ and $A'$,\n\n$$(A')'\\subset(B')'$$\n\nSince <u>$(A')'=A$ and $(B')'=B$</u>, this says $A\\subset B$.\n\nHence <mark>$A\\subset B\\iff B'\\subset A'$</mark>.\n\n:::tip Your answer must contain\n- both directions, each announced\n- the law $(A')'=A$ or a second argument with $x$\n:::\n\n**Marks are lost for:** proving one direction only, although the question says *if and only if*.",
+  "scheme": [
+   {
+    "step": "$x\\in B'\\Rightarrow x\\notin B\\Rightarrow x\\notin A$, since $A\\subset B$",
+    "marks": 1
+   },
+   {
+    "step": "So $x\\in A'$ and $B'\\subset A'$",
+    "marks": 0.5
+   },
+   {
+    "step": "Converse: $B'\\subset A'\\Rightarrow(A')'\\subset(B')'$",
+    "marks": 1
+   },
+   {
+    "step": "$(A')'=A$, $(B')'=B$; conclusion",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Start with x in B′ and ask whether it could be in A.",
+  "topic": "Subsets and complements"
+ },
+ {
+  "id": "mat11-01-q23",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "True or false? Prove the true ones and give an example for the false ones.<br>(a) If $A\\cap B=\\phi$ and $B\\cap C=\\phi$, then $A\\cap C=\\phi$.<br>(b) If $A\\subset B$ and $B\\cap C=\\phi$, then $A\\cap C=\\phi$.<br>(c) If $A\\in B$ and $B\\subset C$, then $A\\in C$.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**(a) False.** Take $A=\\{1\\}$, $B=\\{2\\}$, $C=\\{1\\}$. Then $A\\cap B=\\phi$ and $B\\cap C=\\phi$, <u>but $A\\cap C=\\{1\\}$</u>.\n\n**(b) True.** Suppose $x\\in A\\cap C$. Then $x\\in A$, so $x\\in B$. Also $x\\in C$. So $x\\in B\\cap C$, <u>which is empty: impossible</u>. Hence $A\\cap C=\\phi$.\n\n**(c) True.** $A$ is a member of $B$, and <mark>every member of $B$ is a member of $C$</mark>. Hence $A\\in C$.\n\n:::tip Your answer must contain\n- a verdict for each part\n- actual sets for the false one\n- a general argument for the true ones\n:::\n\n**Marks are lost for:** “proving” a true statement with an example.",
+  "scheme": [
+   {
+    "step": "(a) false with an example such as $\\{1\\},\\{2\\},\\{1\\}$",
+    "marks": 1
+   },
+   {
+    "step": "(b) true: a common member of $A$ and $C$ would lie in $B\\cap C$",
+    "marks": 1
+   },
+   {
+    "step": "(c) true: members of $B$ are members of $C$",
+    "marks": 1
+   }
+  ],
+  "hint": "Try each claim with sets of one member.",
+  "topic": "True or false"
+ },
+ {
+  "id": "mat11-01-q24",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Let $A=[-4,3)$ and $B=(-1,6]$. Show them on a number line and find $A\\cup B$, $A\\cap B$, $A-B$ and $B-A$.",
+  "model_answer": "*How much to write: number line and 4 lines · 5 minutes.*\n\n<figure class=\"fig\"><svg viewBox=\"0 0 326 90\" role=\"img\" aria-label=\"A from minus 4, filled, to 3, ring. B from minus 1, ring, to 6, filled\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,22L316,22\" stroke-opacity=\"0.35\"/><path d=\"M50,22L218,22\" class=\"u\" stroke-width=\"6\" stroke-opacity=\"0.7\"/><circle cx=\"50\" cy=\"22\" r=\"5\" fill=\"currentColor\"/><circle cx=\"218\" cy=\"22\" r=\"5\" style=\"fill:var(--bg, #fff)\"/><text x=\"12\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">A</text><path d=\"M24,54L316,54\" stroke-opacity=\"0.35\"/><path d=\"M122,54L290,54\" class=\"u\" stroke-width=\"6\" stroke-opacity=\"0.7\"/><circle cx=\"122\" cy=\"54\" r=\"5\" style=\"fill:var(--bg, #fff)\"/><circle cx=\"290\" cy=\"54\" r=\"5\" fill=\"currentColor\"/><text x=\"12\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"50\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−4</text><text x=\"74\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−3</text><text x=\"98\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−2</text><text x=\"122\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−1</text><text x=\"146\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"170\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"194\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"218\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"242\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"266\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"290\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">6</text></svg><figcaption>Filled: in. Ring: out.</figcaption></figure>\n\nTest the ends: <u>$-1$ is in $A$ but not in $B$; 3 is in $B$ but not in $A$</u>.\n\n$$\\begin{aligned}A\\cup B&=[-4,6]\\\\A\\cap B&=(-1,3)\\\\A-B&=[-4,-1]\\\\B-A&=[3,6]\\end{aligned}$$\n\n:::tip Your answer must contain\n- filled dots and rings at the right ends\n- $-1$ in $A-B$ and 3 in $B-A$\n:::\n\n**Marks are lost for:** writing $[-4,-1)$ for $A-B$: then $-1$ would be lost.",
+  "scheme": [
+   {
+    "step": "Number line with correct ends",
+    "marks": 0.5
+   },
+   {
+    "step": "$A\\cup B=[-4,6]$",
+    "marks": 0.5
+   },
+   {
+    "step": "$A\\cap B=(-1,3)$",
+    "marks": 0.5
+   },
+   {
+    "step": "$A-B=[-4,-1]$",
+    "marks": 0.75
+   },
+   {
+    "step": "$B-A=[3,6]$",
+    "marks": 0.75
+   }
+  ],
+  "hint": "Draw one line below the other and test −1 and 3 separately.",
+  "topic": "Operations on intervals"
+ },
+ {
+  "id": "mat11-01-q25",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Using the laws of sets, show that $(A\\cup B)\\cap(A\\cup B')=A$.",
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n$$\\begin{aligned}&(A\\cup B)\\cap(A\\cup B')\\\\&=A\\cup(B\\cap B')\\\\&=A\\cup\\phi\\\\&=A\\end{aligned}$$\n\nReasons: line 2 is the <u>distributive law</u> read backwards; line 3 uses <mark>$B\\cap B'=\\phi$</mark>; line 4 is the <u>law of $\\phi$</u>.\n\n:::tip Your answer must contain\n- one law for each line, with its name\n- $B\\cap B'=\\phi$, not $U$\n:::\n\n**Marks are lost for:** leaving out the names of the laws.",
+  "scheme": [
+   {
+    "step": "$=A\\cup(B\\cap B')$, distributive law",
+    "marks": 1.5
+   },
+   {
+    "step": "$B\\cap B'=\\phi$",
+    "marks": 1
+   },
+   {
+    "step": "$A\\cup\\phi=A$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "What do the two brackets have in common?",
+  "topic": "Proof with the laws"
+ },
+ {
+  "id": "mat11-01-q26",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Prove that $(A\\cup B)'=A'\\cap B'$ for any two subsets $A$ and $B$ of a universal set $U$. Verify it for $U=\\{1,2,\\dots,8\\}$, $A=\\{1,2,5\\}$, $B=\\{2,3,5,7\\}$, and shade the set in a Venn diagram.",
+  "model_answer": "*How much to write: 12 lines and a diagram · 9 minutes.*\n\n**To prove:** $(A\\cup B)'=A'\\cap B'$\n\n**First half.** Let $x\\in(A\\cup B)'$. Then <u>$x\\notin A\\cup B$</u>, so $x\\notin A$ **and** $x\\notin B$. Hence $x\\in A'$ and $x\\in B'$, and\n\n$$(A\\cup B)'\\subset A'\\cap B'$$\n\n**Second half.** Let $x\\in A'\\cap B'$. Then $x\\notin A$ and $x\\notin B$, so <u>$x\\notin A\\cup B$</u>. Hence\n\n$$A'\\cap B'\\subset(A\\cup B)'$$\n\nFrom both halves, <mark>$(A\\cup B)'=A'\\cap B'$</mark>.\n\n**Verification.** $A\\cup B=\\{1,2,3,5,7\\}$, so $(A\\cup B)'=\\{4,6,8\\}$.\n\n$$\\begin{aligned}A'&=\\{3,4,6,7,8\\}\\\\B'&=\\{1,4,6,8\\}\\\\A'\\cap B'&=\\{4,6,8\\}\\end{aligned}$$\n\n<figure class=\"fig\"><svg viewBox=\"0 0 340 192\" role=\"img\" aria-label=\"1 in A only, 2 and 5 in both, 3 and 7 in B only, 4, 6 and 8 outside\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6.0,6.0L6.0,186.0L334.0,186.0L334.0,6.0ZM170.0,48.7L172.3,46.8L175.6,44.4L179.0,42.3L182.6,40.4L186.3,38.7L190.1,37.3L194.0,36.1L197.9,35.2L201.9,34.5L205.9,34.1L210.0,34.0L214.1,34.1L218.1,34.5L222.1,35.2L226.0,36.1L229.9,37.3L233.7,38.7L237.4,40.4L241.0,42.3L244.4,44.4L247.7,46.8L250.9,49.4L253.8,52.2L256.6,55.1L259.2,58.3L261.6,61.6L263.7,65.0L265.6,68.6L267.3,72.3L268.7,76.1L269.9,80.0L270.8,83.9L271.5,87.9L271.9,91.9L272.0,96.0L271.9,100.1L271.5,104.1L270.8,108.1L269.9,112.0L268.7,115.9L267.3,119.7L265.6,123.4L263.7,127.0L261.6,130.4L259.2,133.7L256.6,136.9L253.8,139.8L250.9,142.6L247.7,145.2L244.4,147.6L241.0,149.7L237.4,151.6L233.7,153.3L229.9,154.7L226.0,155.9L222.1,156.8L218.1,157.5L214.1,157.9L210.0,158.0L205.9,157.9L201.9,157.5L197.9,156.8L194.0,155.9L190.1,154.7L186.3,153.3L182.6,151.6L179.0,149.7L175.6,147.6L172.3,145.2L170.0,143.3L167.7,145.2L164.4,147.6L161.0,149.7L157.4,151.6L153.7,153.3L149.9,154.7L146.0,155.9L142.1,156.8L138.1,157.5L134.1,157.9L130.0,158.0L125.9,157.9L121.9,157.5L117.9,156.8L114.0,155.9L110.1,154.7L106.3,153.3L102.6,151.6L99.0,149.7L95.6,147.6L92.3,145.2L89.1,142.6L86.2,139.8L83.4,136.9L80.8,133.7L78.4,130.4L76.3,127.0L74.4,123.4L72.7,119.7L71.3,115.9L70.1,112.0L69.2,108.1L68.5,104.1L68.1,100.1L68.0,96.0L68.1,91.9L68.5,87.9L69.2,83.9L70.1,80.0L71.3,76.1L72.7,72.3L74.4,68.6L76.3,65.0L78.4,61.6L80.8,58.3L83.4,55.1L86.2,52.2L89.1,49.4L92.3,46.8L95.6,44.4L99.0,42.3L102.6,40.4L106.3,38.7L110.1,37.3L114.0,36.1L117.9,35.2L121.9,34.5L125.9,34.1L130.0,34.0L134.1,34.1L138.1,34.5L142.1,35.2L146.0,36.1L149.9,37.3L153.7,38.7L157.4,40.4L161.0,42.3L164.4,44.4L167.7,46.8Z\" fill-rule=\"evenodd\" fill=\"#E0B400\" fill-opacity=\"0.5\" stroke=\"none\"/><rect x=\"6\" y=\"6\" width=\"328\" height=\"180\" rx=\"6\"/><circle cx=\"130\" cy=\"96\" r=\"62\" class=\"u\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"96\" r=\"62\" class=\"u\" stroke-width=\"2\"/><text x=\"80\" y=\"38\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">A</text><text x=\"262\" y=\"38\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">B</text><text x=\"20\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">U</text><text x=\"100\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"170\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"170\" y=\"117\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"240\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"240\" y=\"117\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">7</text><text x=\"34\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"300\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"46\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">8</text></svg><figcaption>Shaded: outside both circles.</figcaption></figure>\n\n:::tip Your answer must contain\n- both inclusions, each starting with “let $x\\in$ …”\n- the word *and* in $x\\notin A$ and $x\\notin B$\n- both sides in the verification\n- the outside shaded\n:::\n\n**Marks are lost for:** using numbers in place of the proof, or shading only the inside of $U$ next to one circle.",
+  "scheme": [
+   {
+    "step": "$x\\in(A\\cup B)'\\Rightarrow x\\notin A$ and $x\\notin B$, so $(A\\cup B)'\\subset A'\\cap B'$",
+    "marks": 1.5
+   },
+   {
+    "step": "Converse and conclusion",
+    "marks": 1.5
+   },
+   {
+    "step": "Verification: both sides $\\{4,6,8\\}$",
+    "marks": 1
+   },
+   {
+    "step": "Venn diagram, outside shaded",
+    "marks": 1
+   }
+  ],
+  "hint": "“Not in the union” means “not in A and not in B”.",
+  "topic": "De Morgan's laws"
+ },
+ {
+  "id": "mat11-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "Show that these three statements are equivalent:<br>(i) $A\\subset B$   (ii) $A\\cup B=B$   (iii) $A\\cap B=A$",
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**Plan:** (i) ⇒ (ii) ⇒ (iii) ⇒ (i). Then each one gives the other two.\n\n**(i) ⇒ (ii).** Let $A\\subset B$. Clearly $B\\subset A\\cup B$. If $x\\in A\\cup B$, then $x\\in A$ or $x\\in B$; since $A\\subset B$, <u>in both cases $x\\in B$</u>. So $A\\cup B\\subset B$ and\n\n$$A\\cup B=B$$\n\n**(ii) ⇒ (iii).** Let $A\\cup B=B$. Clearly $A\\cap B\\subset A$. If $x\\in A$, then $x\\in A\\cup B=B$. <u>So $x$ is in both</u>, and $A\\subset A\\cap B$. Hence\n\n$$A\\cap B=A$$\n\n**(iii) ⇒ (i).** Let $A\\cap B=A$. If $x\\in A$, then $x\\in A\\cap B$, so $x\\in B$. Hence <mark>$A\\subset B$</mark>.\n\nThe circle is closed, so the three statements are equivalent.\n\n:::tip Your answer must contain\n- the plan of the circle\n- in each step, what is given and what is shown\n- a last line that closes the circle\n:::\n\n**Marks are lost for:** proving (i) ⇒ (ii) and (ii) ⇒ (i) and never coming to (iii).",
+  "scheme": [
+   {
+    "step": "(i) ⇒ (ii)",
+    "marks": 2
+   },
+   {
+    "step": "(ii) ⇒ (iii)",
+    "marks": 1.5
+   },
+   {
+    "step": "(iii) ⇒ (i)",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: the three are equivalent",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Go round in a circle: three short proofs are enough.",
+  "topic": "Four ways to say A ⊂ B"
+ },
+ {
+  "id": "mat11-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "Let $U=\\{1,2,\\dots,20\\}$ and let $A$, $B$ and $C$ be the multiples of 2, of 3 and of 5 in $U$.<br>(a) Place all the members of $U$ in a Venn diagram with three circles.<br>(b) Which region is empty, and why?<br>(c) Write $(A\\cup B\\cup C)'$ and $A-(B\\cup C)$.",
+  "model_answer": "*How much to write: diagram and 6 lines · 9 minutes.*\n\n**Sets.**\n\n$$\\begin{aligned}A&=\\{2,4,6,\\dots,20\\}\\\\B&=\\{3,6,9,12,15,18\\}\\\\C&=\\{5,10,15,20\\}\\end{aligned}$$\n\n**(a)** <u>Start from the middle.</u>\n\n<figure class=\"fig\"><svg viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"Three circles with the numbers 1 to 20 in their regions; the middle is empty\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6\" width=\"328\" height=\"222\" rx=\"6\"/><circle cx=\"130\" cy=\"88\" r=\"62\" class=\"u\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"88\" r=\"62\" class=\"u\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"152\" r=\"62\" class=\"u\" stroke-width=\"2\"/><text x=\"76\" y=\"42\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">A</text><text x=\"264\" y=\"42\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">B</text><text x=\"242\" y=\"200\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">C</text><text x=\"20\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">U</text><text x=\"84\" y=\"77\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"104\" y=\"63\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"80\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">8</text><text x=\"104\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">14</text><text x=\"98\" y=\"117\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">16</text><text x=\"170\" y=\"53\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">6</text><text x=\"160\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">12</text><text x=\"180\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">18</text><text x=\"246\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"246\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">9</text><text x=\"126\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"138\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">20</text><text x=\"208\" y=\"139\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">15</text><text x=\"170\" y=\"193\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><text x=\"26\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"26\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">7</text><text x=\"30\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">11</text><text x=\"312\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">13</text><text x=\"312\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">17</text><text x=\"308\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">19</text></svg><figcaption>Each number has exactly one place.</figcaption></figure>\n\n**(b)** $A\\cap B\\cap C$ is empty. A common member would be a <mark>multiple of 30</mark>, and $U$ ends at 20.\n\n**(c)**\n\n$$\\begin{aligned}(A\\cup B\\cup C)'&=\\{1,7,11,13,17,19\\}\\\\A-(B\\cup C)&=\\{2,4,8,14,16\\}\\end{aligned}$$\n\nCheck: $5+2+1+3+2+1+6=20$ members.\n\n:::tip Your answer must contain\n- the overlaps filled before the rest of each circle\n- a reason for the empty region\n- the count of 20 as a check\n:::\n\n**Marks are lost for:** writing 6 or 10 in two regions, or forgetting the six numbers outside.",
+  "scheme": [
+   {
+    "step": "$A$, $B$, $C$ listed",
+    "marks": 0.5
+   },
+   {
+    "step": "Diagram with all 20 numbers in the right regions",
+    "marks": 2
+   },
+   {
+    "step": "$A\\cap B\\cap C=\\phi$, since a common multiple would be at least 30",
+    "marks": 1
+   },
+   {
+    "step": "$(A\\cup B\\cup C)'=\\{1,7,11,13,17,19\\}$",
+    "marks": 0.75
+   },
+   {
+    "step": "$A-(B\\cup C)=\\{2,4,8,14,16\\}$",
+    "marks": 0.75
+   }
+  ],
+  "hint": "Multiples of 2 and 3 are multiples of 6. Do the overlaps first.",
+  "topic": "Three sets"
+ },
+ {
+  "id": "mat11-01-q29",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "(a) Give an example with $A\\cap B=A\\cap C$ but $B\\ne C$.<br>(b) Give an example with $A\\cup B=A\\cup C$ but $B\\ne C$.<br>(c) Prove: if $A\\cap B=A\\cap C$ **and** $A\\cup B=A\\cup C$, then $B=C$.",
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n**(a)** $A=\\{1,2\\}$, $B=\\{2,3\\}$, $C=\\{2,4\\}$. Both intersections are $\\{2\\}$, but $B\\ne C$.\n\n**(b)** $A=\\{1,2\\}$, $B=\\{1,3\\}$, $C=\\{2,3\\}$. Both unions are $\\{1,2,3\\}$, but $B\\ne C$.\n\n**(c)** Let $x\\in B$. There are <u>two cases</u>.\n\n*Case 1: $x\\in A$.* Then $x\\in A\\cap B=A\\cap C$, so $x\\in C$.\n\n*Case 2: $x\\notin A$.* Since $x\\in B$, we have $x\\in A\\cup B=A\\cup C$. As $x\\notin A$, it must be that $x\\in C$.\n\nIn both cases $x\\in C$, so <u>$B\\subset C$</u>. The given conditions stay the same when $B$ and $C$ change places, so in the same way $C\\subset B$. Hence\n\n$$\\boxed{B=C}$$\n\n:::tip Your answer must contain\n- two examples with the common set written out\n- both cases in (c)\n- where each of the two conditions is used\n- $C\\subset B$ as well\n:::\n\n**Marks are lost for:** proving (c) with an example.",
+  "scheme": [
+   {
+    "step": "(a) a correct example",
+    "marks": 1
+   },
+   {
+    "step": "(b) a correct example",
+    "marks": 1
+   },
+   {
+    "step": "(c) $x\\in A$: use the intersections",
+    "marks": 1
+   },
+   {
+    "step": "$x\\notin A$: use the unions",
+    "marks": 1
+   },
+   {
+    "step": "$B\\subset C$, likewise $C\\subset B$, so $B=C$",
+    "marks": 1
+   }
+  ],
+  "hint": "In (c), ask first whether x is in A.",
+  "topic": "What may not be cancelled"
+ },
+ {
+  "id": "mat11-01-q30",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "stem": "**Twelve donors.** At a blood donation camp, donors 1 to 12 are tested for marker A and marker B on their red cells. $A=\\{1,2,5,8,9,11\\}$ are the donors with marker A and $B=\\{2,3,5,7\\}$ those with marker B. Group AB has both markers, group O has neither, group A has marker A only.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the donors of group AB as a set operation and as a list.",
+    "marks": 1,
+    "model_answer": "Both markers: $A\\cap B=\\{2,5\\}$.",
+    "scheme": [
+     {
+      "step": "$A\\cap B=\\{2,5\\}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the donors of group A as a set operation and as a list.",
+    "marks": 1,
+    "model_answer": "Marker A but not B: <mark>$A-B=\\{1,8,9,11\\}$</mark>.",
+    "scheme": [
+     {
+      "step": "$A-B=\\{1,8,9,11\\}$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the donors of group O in two ways, and name the law that makes the two answers equal.<br>**OR** A thirteenth donor of group B arrives. Write the new sets $U$, $A$, $B$ and the new $B-A$.",
+    "marks": 2,
+    "model_answer": "$(A\\cup B)'$: the union is $\\{1,2,3,5,7,8,9,11\\}$, so $(A\\cup B)'=\\{4,6,10,12\\}$.<br>$A'\\cap B'$: $A'=\\{3,4,6,7,10,12\\}$ and $B'=\\{1,4,6,8,9,10,11,12\\}$ have $\\{4,6,10,12\\}$ in common.<br>Equal by <u>De Morgan's law</u>.\n\n**OR** $U=\\{1,2,\\dots,13\\}$, $A$ is unchanged, $B=\\{2,3,5,7,13\\}$, and $B-A=\\{3,7,13\\}$.",
+    "scheme": [
+     {
+      "step": "$(A\\cup B)'=\\{4,6,10,12\\}$ (or: the new $U$ and $B$, $A$ unchanged)",
+      "marks": 1
+     },
+     {
+      "step": "$A'\\cap B'$ gives the same; De Morgan's law (or: $B-A=\\{3,7,13\\}$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 7 minutes.*\n\n**(i)** Both markers: $A\\cap B=\\{2,5\\}$.\n\n**(ii)** Marker A but not B: <mark>$A-B=\\{1,8,9,11\\}$</mark>.\n\n**(iii)** $(A\\cup B)'$: the union is $\\{1,2,3,5,7,8,9,11\\}$, so $(A\\cup B)'=\\{4,6,10,12\\}$.<br>$A'\\cap B'$: $A'=\\{3,4,6,7,10,12\\}$ and $B'=\\{1,4,6,8,9,10,11,12\\}$ have $\\{4,6,10,12\\}$ in common.<br>Equal by <u>De Morgan's law</u>.\n\n**OR** $U=\\{1,2,\\dots,13\\}$, $A$ is unchanged, $B=\\{2,3,5,7,13\\}$, and $B-A=\\{3,7,13\\}$.\n\n:::tip Your answer must contain\n- a set sign for every group, not only the list\n- the name De Morgan in part (iii)\n:::\n\n**Marks are lost for:** calling all of $A$ “group A”: donors 2 and 5 are group AB.",
+  "hint": "Say each group with “and”, “but not”, “neither … nor”.",
+  "topic": "Venn diagrams"
+ },
+ {
+  "id": "mat11-01-q31",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**A sandwich counter.** A canteen offers five fillings: cheese, tomato, cucumber, onion and paneer. A customer may take any of them, all or none. The fillings chosen form a subset of $F=\\{c,t,u,o,p\\}$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many different choices are possible?",
+    "marks": 1,
+    "model_answer": "Each of the 5 fillings is taken or left: $2^5=$ <mark>32</mark>.",
+    "scheme": [
+     {
+      "step": "$2^5=32$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many of these choices contain cheese?",
+    "marks": 1,
+    "model_answer": "Cheese is fixed; <u>the other four are free</u>: $2^4=16$.",
+    "scheme": [
+     {
+      "step": "$2^4=16$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "List the choices with exactly two fillings and count them.<br>**OR** How many choices have at least one filling but not all five? Explain.",
+    "marks": 2,
+    "model_answer": "$ct,cu,co,cp,$ $tu,to,tp,$ $uo,up,$ $op$: that is $4+3+2+1=10$ choices (here $ct$ stands for $\\{c,t\\}$).\n\n**OR** From the 32 subsets leave out $\\phi$ (no filling) and $F$ itself (all five): $32-2=30$.",
+    "scheme": [
+     {
+      "step": "The ten pairs in an orderly list (or: leave out $\\phi$ and $F$)",
+      "marks": 1
+     },
+     {
+      "step": "$4+3+2+1=10$ (or: $32-2=30$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 6 minutes.*\n\n**(i)** Each of the 5 fillings is taken or left: $2^5=$ <mark>32</mark>.\n\n**(ii)** Cheese is fixed; <u>the other four are free</u>: $2^4=16$.\n\n**(iii)** $ct,cu,co,cp,$ $tu,to,tp,$ $uo,up,$ $op$: that is $4+3+2+1=10$ choices (here $ct$ stands for $\\{c,t\\}$).\n\n**OR** From the 32 subsets leave out $\\phi$ (no filling) and $F$ itself (all five): $32-2=30$.\n\n:::tip Your answer must contain\n- powers of 2 with a reason\n- an orderly list, letter by letter\n:::\n\n**Marks are lost for:** answering 5 or 25 in part (i), or listing both $ct$ and $tc$.",
+  "hint": "One yes or no for each filling.",
+  "topic": "Counting subsets"
+ },
+ {
+  "id": "mat11-01-q32",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "label": "NCERT-based",
+  "stem": "**Two boxes in a cold store.** Medicine P keeps its strength from 2 °C to 8 °C, both included. Medicine Q keeps from 5 °C up to, but not including, 25 °C. Let $P$ and $Q$ be the sets of safe temperatures (in °C), as subsets of $\\mathbf R$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write $P$ and $Q$ as intervals.",
+    "marks": 1,
+    "model_answer": "$P=[2,8]$ and $Q=[5,25)$.",
+    "scheme": [
+     {
+      "step": "$P=[2,8]$, $Q=[5,25)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Which temperatures are safe for both?",
+    "marks": 1,
+    "model_answer": "$P\\cap Q=$ <mark>$[5,8]$</mark>: from 5 °C to 8 °C, both included.",
+    "scheme": [
+     {
+      "step": "$P\\cap Q=[5,8]$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "At which temperatures is Q safe but P not? Write the set operation and the interval, and say why 8 is or is not in it.<br>**OR** The store can be set anywhere in $U=[0,30]$. Write $P'$ in $U$.",
+    "marks": 2,
+    "model_answer": "$Q-P=(8,25)$. <u>8 is in $P$</u>, so it is struck out: round bracket. 25 was never in $Q$.\n\n**OR** $P'=[0,2)\\cup(8,30]$. Both 2 and 8 are in $P$, so both are out of $P'$.",
+    "scheme": [
+     {
+      "step": "$Q-P$ (or: $P'=U-P$ in two pieces)",
+      "marks": 1
+     },
+     {
+      "step": "$(8,25)$, 8 is out because it is in $P$ (or: $[0,2)\\cup(8,30]$)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 6 minutes.*\n\n**(i)** $P=[2,8]$ and $Q=[5,25)$.\n\n**(ii)** $P\\cap Q=$ <mark>$[5,8]$</mark>: from 5 °C to 8 °C, both included.\n\n**(iii)** $Q-P=(8,25)$. <u>8 is in $P$</u>, so it is struck out: round bracket. 25 was never in $Q$.\n\n**OR** $P'=[0,2)\\cup(8,30]$. Both 2 and 8 are in $P$, so both are out of $P'$.\n\n:::tip Your answer must contain\n- the right bracket at every end\n- a reason for 8\n:::\n\n**Marks are lost for:** writing $[8,25)$: at 8 °C medicine P is still safe.",
+  "hint": "Draw P and Q on one number line.",
+  "topic": "Intervals"
+ }
+]
