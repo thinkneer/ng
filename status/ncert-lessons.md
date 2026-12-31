@@ -367,6 +367,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-02 Motion in a Straight Line:** *stairs* x → v → a, slope down and area up, turn graphs, the three equations and calculus into one drawing. Signs come before the equations: "is minus slowing down?" needs its own section.
+- A table of shrinking intervals (14, 12.2, 12.02, 12.002) next to one line of algebra (12 + 2h) teaches the limit faster than the definition.
+- Puzzles with a number everyone guesses wrong (70 and 100 km/h: 71, not 30; the banknote: 0.11 s against 0.2 s) come back as sheet, question and graph.
+- Table heads are set in capitals (Δt becomes ΔT, m becomes M): write symbols there as KaTeX. A cell that starts with "+ " turns into a bullet. `m s⁻¹` needs a non-breaking space.
+- Draw all figures first on one contact sheet: every label clash was found before the notes were built. `"columns": true` does not rescue the Physics Part I PDFs.
 - **31 Dec 2026, Class 11 Physics ch-01 Units and Measurements:** *compared with what, and how sure?* splits a list-like chapter into two ideas: the unit, and the doubtful digit. Dimensions then come as a map (one step right = times a length, one step down = divided by a time), so [M L² T⁻³] is a place, not a line to learn.
 - Dimensional analysis lands when it finds something: the mass drops out of the pendulum, then a graph lets the student slide k until it meets a real swing.
 - Pins cannot clear the words of a dense grid: turn such a figure into `ng-steps` that light one box at a time.

@@ -1,0 +1,747 @@
+[
+ {
+  "id": "phy11-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Area under a graph",
+  "stem": "The area under an acceleration–time graph between two instants gives",
+  "hint": "Multiply the units of the two axes.",
+  "options": [
+   "the displacement",
+   "the average velocity",
+   "the change of velocity",
+   "the final velocity"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) the change of velocity** a × t has the unit m s⁻². s = m s⁻¹. It is what was *added* to the velocity, not the final value."
+ },
+ {
+  "id": "phy11-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Average speed",
+  "stem": "A car covers the first half of the distance at 40 km/h and the second half at 60 km/h. Its average speed is",
+  "hint": "Equal distances, not equal times.",
+  "options": [
+   "45 km/h",
+   "48 km/h",
+   "50 km/h",
+   "52 km/h"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 48 km/h** 2 × 40 × 60 ÷ 100 = 48 km/h. The slower half takes more time."
+ },
+ {
+  "id": "phy11-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Highest point",
+  "stem": "A ball is thrown straight up. At the highest point",
+  "hint": "What would happen if both were zero?",
+  "options": [
+   "velocity and acceleration are both zero",
+   "velocity is zero, acceleration is upwards",
+   "velocity is downwards, acceleration is zero",
+   "velocity is zero, acceleration is downwards"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) velocity is zero, acceleration is downwards** v is zero for one instant, and a = g downwards during the whole flight."
+ },
+ {
+  "id": "phy11-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Velocity from position",
+  "stem": "The position of a body is x = 3t² − 12t + 5 (m, s). It is at rest for an instant at",
+  "hint": "At rest means dx/dt = 0.",
+  "options": [
+   "t = 2 s",
+   "t = 4 s",
+   "t = 0.5 s",
+   "t = 5 s"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) t = 2 s** v = dx/dt = 6t − 12 = 0 at t = 2 s."
+ },
+ {
+  "id": "phy11-02-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Signs of v and a",
+  "stem": "At some instant a body has v = −4 m s⁻¹ and a = −2 m s⁻². At that instant it is",
+  "hint": "Compare the two signs.",
+  "options": [
+   "slowing down",
+   "speeding up",
+   "at rest",
+   "moving at a steady speed"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) speeding up** v and a have the same sign, so the speed grows (backwards)."
+ },
+ {
+  "id": "phy11-02-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Law of odd numbers",
+  "stem": "A body falls freely from rest. The distance covered in the third second is what fraction of the total distance in the first three seconds?",
+  "hint": "1, 3, 5, …",
+  "options": [
+   "1/3",
+   "3/9",
+   "5/9",
+   "7/9"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 5/9** The parts are 1 : 3 : 5, the total is 9."
+ },
+ {
+  "id": "phy11-02-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Braking distance",
+  "stem": "A car moving at 20 m s⁻¹ can be stopped in 25 m. With the same brakes, from 40 m s⁻¹ it needs",
+  "hint": "How does d depend on v₀?",
+  "options": [
+   "25 m",
+   "50 m",
+   "75 m",
+   "100 m"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 100 m** d = v₀²/2b. Twice the speed gives four times the distance."
+ },
+ {
+  "id": "phy11-02-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Possible graphs",
+  "stem": "Which of these can be a graph of motion along a straight line?",
+  "hint": "One instant, one place.",
+  "options": [
+   "an x–t graph that is a horizontal straight line",
+   "an x–t graph that is a circle",
+   "a speed–time graph that goes below the time axis",
+   "a path length–time graph that comes down"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) an x–t graph that is a horizontal straight line** It is a body at rest. The others need two places at once, a negative speed or a shrinking path."
+ },
+ {
+  "id": "phy11-02-q09",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Zero velocity, not zero acceleration",
+  "stem": "**Assertion (A):** A body can have zero velocity and non-zero acceleration at the same instant.<br>**Reason (R):** Acceleration is the rate of change of velocity, and does not depend on its value at that instant.",
+  "hint": "Think of a ball at the top.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true, and R explains A. A ball at its highest point is an example: v = 0, a = g."
+ },
+ {
+  "id": "phy11-02-q10",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Back at the start",
+  "stem": "**Assertion (A):** The average velocity of a runner for one full trip from home and back is zero.<br>**Reason (R):** The average speed for the same trip is also zero.",
+  "hint": "Displacement or path length?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** The displacement is zero, so A is true. The path length is not zero, so the average speed is not zero: R is false."
+ },
+ {
+  "id": "phy11-02-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Negative acceleration",
+  "stem": "**Assertion (A):** A body with negative acceleration is always slowing down.<br>**Reason (R):** The speed decreases only while the velocity and the acceleration have opposite signs.",
+  "hint": "Try v = −5 and a = −2.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: with v < 0 and a < 0 the body speeds up. R is true."
+ },
+ {
+  "id": "phy11-02-q12",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "v and a from x(t)",
+  "stem": "The position of a particle is x = t³ − 6t² + 9t + 2 (m, s). Find its velocity at the instant when its acceleration is zero.",
+  "hint": "Differentiate twice, then go back.",
+  "scheme": [
+   {
+    "step": "v and a by differentiation",
+    "marks": 1
+   },
+   {
+    "step": "t = 2 s, v = −3 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**Given:** x = t³ − 6t² + 9t + 2<br>**To find:** v when a = 0\n\n**Solution:**\n\n<u>v = dx/dt</u> = 3t² − 12t + 9\n\n<u>a = dv/dt</u> = 6t − 12\n\na = 0 gives t = 2 s\n\nv = 3(4) − 12(2) + 9\n\n<mark>v = −3 m s⁻¹</mark>\n\nThe particle moves in the negative direction.\n\n:::tip Your answer must contain\n- both derivatives\n- t = 2 s\n- the minus sign and the unit\n:::\n\n**Marks are lost for:** leaving out the minus sign, or keeping the constant 2 after differentiating."
+ },
+ {
+  "id": "phy11-02-q13",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Reading two x–t lines",
+  "stem": "The graph shows two friends A and B on the straight road from school O to their homes P and Q.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 186\" role=\"img\" aria-label=\"Position–time lines of two friends A and B who leave school and reach home\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M36,154L312,154\" stroke-width=\"1.2\"/><path d=\"M307.5,156.2L312,154L307.5,151.8\" stroke-width=\"1.2\"/><path d=\"M36,154L36,18\" stroke-width=\"1.2\"/><path d=\"M38.2,22.5L36,18L33.8,22.5\" stroke-width=\"1.2\"/><text x=\"315\" y=\"158\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"36\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M36,154L256,82\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M106,154L226,34\" stroke-width=\"2.4\"/><text x=\"268\" y=\"84\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"232\" y=\"38\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B</text><path d=\"M32,82L40,82\" stroke-width=\"1.2\"/><text x=\"28\" y=\"86\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><path d=\"M32,34L40,34\" stroke-width=\"1.2\"/><text x=\"28\" y=\"38\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"28\" y=\"160\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text>\n</svg>\n<figcaption>Position against time.</figcaption>\n</figure>\n\nWho (a) lives closer to the school, (b) leaves earlier, (c) walks faster? (d) What happens where the lines cross?",
+  "hint": "Height is place, steepness is speed.",
+  "scheme": [
+   {
+    "step": "(a) and (b) with reasons",
+    "marks": 1
+   },
+   {
+    "step": "(c) and (d) with reasons",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n(a) <u>A</u>: P is lower on the x-axis than Q.\n\n(b) <u>A</u>: the line of A starts at t = 0, the line of B later.\n\n(c) <u>B</u>: the line is steeper, and <mark>slope = velocity</mark>.\n\n(d) Both are at the <u>same place at the same time</u>: B overtakes A.\n\n:::tip Your answer must contain\n- one reason with each answer\n- slope used for the speed\n:::\n\n**Marks are lost for:** calling the crossing point “equal speeds”. Equal speeds would be parallel lines."
+ },
+ {
+  "id": "phy11-02-q14",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Relative velocity",
+  "stem": "A rescue boat moves at 36 km/h and fires a rope line forwards at 40 m s⁻¹ relative to itself. A second boat ahead drifts away in the same direction at 54 km/h. With what velocity, relative to the second boat, does the line arrive? (Ignore air.)",
+  "hint": "First find the velocity of the line over the water.",
+  "scheme": [
+   {
+    "step": "50 m s⁻¹ over the water",
+    "marks": 1
+   },
+   {
+    "step": "35 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**Given:** boat 36 km/h = 10 m s⁻¹, second boat 54 km/h = 15 m s⁻¹\n\n**Line over the water:** 10 + 40 = 50 m s⁻¹\n\n**Formula:** <u>v(AB) = v(A) − v(B)</u>\n\n= 50 − 15\n\n<mark>35 m s⁻¹, forwards</mark>\n\n:::tip Your answer must contain\n- both speeds in m s⁻¹\n- 40 added to 10 first\n:::\n\n**Marks are lost for:** mixing km/h and m s⁻¹ in one sum."
+ },
+ {
+  "id": "phy11-02-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Reaction time",
+  "stem": "A falling ruler is caught after 15 cm. (a) Find the reaction time. (b) How far does a car at 72 km/h travel in this time? (g = 9.8 m s⁻²)",
+  "hint": "The ruler starts from rest and falls freely.",
+  "scheme": [
+   {
+    "step": "0.175 s",
+    "marks": 1
+   },
+   {
+    "step": "3.5 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n**Given:** d = 0.15 m, v₀ = 0<br>**Formula:** <u>d = ½gt²</u>\n\n(a) t² = 2 × 0.15 ÷ 9.8 = 0.0306\n\n<mark>t = 0.175 s</mark>\n\n(b) 72 km/h = 20 m s⁻¹\n\n20 × 0.175 = <mark>3.5 m</mark>\n\n:::tip Your answer must contain\n- d in metres\n- the car’s speed in m s⁻¹\n:::\n\n**Marks are lost for:** putting d = 15 into the formula."
+ },
+ {
+  "id": "phy11-02-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Speed and velocity",
+  "stem": "The average speed over a trip can be larger than the magnitude of the average velocity. Why can this never happen with the instantaneous speed?",
+  "hint": "How much turning back fits into an instant?",
+  "scheme": [
+   {
+    "step": "Why averages differ",
+    "marks": 1
+   },
+   {
+    "step": "Why they agree at an instant",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nAverage speed uses the <u>path length</u>, average velocity the <u>displacement</u>. If the body turns back, the path is longer than the displacement.\n\nIn an interval that <u>shrinks to zero</u> there is no time to turn back. The path length and the size of the displacement become equal, so\n\n<mark>instantaneous speed = |instantaneous velocity|</mark>\n\n:::tip Your answer must contain\n- path length against displacement\n- the shrinking interval\n:::\n\n**Marks are lost for:** saying only “because it is an instant” without the path and the displacement."
+ },
+ {
+  "id": "phy11-02-q17",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ball from a tower",
+  "stem": "A ball is thrown vertically upwards at 15 m s⁻¹ from the top of a tower 50 m high. (a) How high above the ground does it rise? (b) When does it hit the ground? (c) With what velocity? (g = 10 m s⁻²)",
+  "hint": "Origin on the ground, upward positive, one equation.",
+  "scheme": [
+   {
+    "step": "61.25 m",
+    "marks": 1
+   },
+   {
+    "step": "5 s from the quadratic",
+    "marks": 1
+   },
+   {
+    "step": "−35 m s⁻¹ with direction",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 6 minutes*\n\n**Axis:** origin on the ground, <u>upward positive</u><br>**Given:** y₀ = 50 m, v₀ = +15 m s⁻¹, a = −10 m s⁻²\n\n**(a)** At the top v = 0:\n\n0 = 15² − 20(y − 50)\n\ny − 50 = 11.25 m\n\n<mark>y = 61.25 m</mark>\n\n**(b)** On the ground y = 0:\n\n0 = 50 + 15t − 5t²\n\nt² − 3t − 10 = 0\n\n(t − 5)(t + 2) = 0, and t cannot be negative\n\n<mark>t = 5 s</mark>\n\n**(c)** v = 15 − 10 × 5\n\n<mark>v = −35 m s⁻¹</mark>, that is 35 m s⁻¹ downwards\n\n:::tip Your answer must contain\n- origin and positive direction\n- height from the ground, not from the roof\n- reason for dropping −2 s\n:::\n\n**Marks are lost for:** giving 11.25 m as the height above the ground, or changing the sign of g on the way down."
+ },
+ {
+  "id": "phy11-02-q18",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Velocity–time graph",
+  "stem": "The graph shows the velocity of a metro car on a short test run.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 350 176\" role=\"img\" aria-label=\"Velocity–time graph: rises to 12 metres per second in 4 seconds, stays till 10 seconds, falls to zero at 13 seconds\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M40,146L316,146\" stroke-width=\"1.2\"/><path d=\"M311.5,148.2L316,146L311.5,143.8\" stroke-width=\"1.2\"/><path d=\"M40,146L40,18\" stroke-width=\"1.2\"/><path d=\"M42.2,22.5L40,18L37.8,22.5\" stroke-width=\"1.2\"/><text x=\"319\" y=\"150\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t (s)</text><text x=\"40\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v (m s⁻¹)</text><path d=\"M40,146L116,38L230,38L287,146\" class=\"u\" stroke-width=\"2.4\"/><path d=\"M116,146L116,38\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><path d=\"M230,146L230,38\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><text x=\"116\" y=\"163\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"230\" y=\"163\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"287\" y=\"163\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">13</text><text x=\"33\" y=\"42\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">12</text><text x=\"33\" y=\"150\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">0</text>\n</svg>\n<figcaption>Velocity against time.</figcaption>\n</figure>\n\nFind (a) the acceleration in each part, (b) the total displacement, (c) the average velocity.",
+  "hint": "Slope for (a), area for (b).",
+  "scheme": [
+   {
+    "step": "Three accelerations",
+    "marks": 1
+   },
+   {
+    "step": "114 m",
+    "marks": 1
+   },
+   {
+    "step": "8.8 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 5 minutes*\n\n**(a)** <u>Acceleration = slope</u>\n\n0–4 s: 12 ÷ 4 = +3 m s⁻²\n\n4–10 s: 0\n\n10–13 s: −12 ÷ 3 = −4 m s⁻²\n\n**(b)** <u>Displacement = area</u>\n\n½ × 4 × 12 = 24 m\n\n6 × 12 = 72 m\n\n½ × 3 × 12 = 18 m\n\n<mark>Total 114 m</mark>\n\n**(c)** 114 ÷ 13 = <mark>8.8 m s⁻¹</mark>\n\n:::tip Your answer must contain\n- three slopes with signs\n- three areas added\n- total time 13 s\n:::\n\n**Marks are lost for:** leaving out the minus sign of the last slope, or taking the average as 12 ÷ 2."
+ },
+ {
+  "id": "phy11-02-q19",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Second equation from the graph",
+  "stem": "For a body with initial velocity v₀ and constant acceleration a, derive x = v₀t + ½at² from the velocity–time graph.",
+  "hint": "Cut the area into a rectangle and a triangle.",
+  "scheme": [
+   {
+    "step": "Labelled graph",
+    "marks": 1
+   },
+   {
+    "step": "Area as rectangle + triangle",
+    "marks": 1
+   },
+   {
+    "step": "v − v₀ = at and the result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines and a graph · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 206\" role=\"img\" aria-label=\"Velocity–time line from v0 to v: a rectangle under a triangle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M56,170L56,114L256,114L256,170Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M56,114L256,114L256,34Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M56,170L318,170\" stroke-width=\"1.2\"/><path d=\"M313.5,172.2L318,170L313.5,167.8\" stroke-width=\"1.2\"/><path d=\"M56,170L56,14\" stroke-width=\"1.2\"/><path d=\"M58.2,18.5L56,14L53.8,18.5\" stroke-width=\"1.2\"/><text x=\"321\" y=\"174\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"56\" y=\"9\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M56,114L256,34\" class=\"u\" stroke-width=\"2.6\"/><text x=\"47\" y=\"118\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v₀</text><text x=\"47\" y=\"38\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M56,34L256,34\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><text x=\"256\" y=\"187\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"48\" y=\"184\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"156\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v₀ t</text><text x=\"192\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">½ a t²</text><text x=\"264\" y=\"78\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">at</text><text x=\"42\" y=\"200\" font-size=\"1\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"64\" y=\"129\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"266\" y=\"28\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"266\" y=\"118\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"266\" y=\"164\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">D</text>\n</svg>\n<figcaption>AB is the velocity–time line.</figcaption>\n</figure>\n\nThe acceleration is constant, so the graph is a <u>straight line</u> AB.\n\n<u>Displacement = area under AB</u>\n\n= rectangle + triangle\n\n= v₀t + ½ × t × (v − v₀)\n\nThe slope of AB is a, so v − v₀ = at.\n\nx = v₀t + ½ × t × at\n\n$$\\boxed{x=v_0t+\\tfrac12at^2}$$\n\n:::tip Your answer must contain\n- labelled axes and points\n- area named as the displacement\n- v − v₀ = at with its reason\n:::\n\n**Marks are lost for:** a derivation without the graph, or a graph without labels."
+ },
+ {
+  "id": "phy11-02-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Car brought to rest",
+  "stem": "A car on a straight highway moving at 90 km/h is brought to rest in 125 m with uniform retardation. Find (a) the retardation, (b) the time taken, (c) the distance covered in the last second.",
+  "hint": "For (c), play the film backwards.",
+  "scheme": [
+   {
+    "step": "−2.5 m s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "10 s",
+    "marks": 1
+   },
+   {
+    "step": "1.25 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 5 minutes*\n\n**Given:** v₀ = 90 km/h = 25 m s⁻¹, v = 0, x = 125 m\n\n**(a)** <u>v² = v₀² + 2ax</u>\n\n0 = 625 + 250a\n\n<mark>a = −2.5 m s⁻²</mark>\n\n**(b)** v = v₀ + at\n\nt = 25 ÷ 2.5 = <mark>10 s</mark>\n\n**(c)** Backwards in time it starts <u>from rest</u> with 2.5 m s⁻²:\n\n½ × 2.5 × 1² = <mark>1.25 m</mark>\n\n:::tip Your answer must contain\n- 25 m s⁻¹\n- the minus sign or the word retardation\n- a reason in (c)\n:::\n\n**Marks are lost for:** using 90 in the equations."
+ },
+ {
+  "id": "phy11-02-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Average speed and velocity",
+  "stem": "Imran walks 1.2 km along a straight road to the library at 4.8 km/h. It is closed. He turns at once and walks home at 7.2 km/h. Find the magnitude of his average velocity and his average speed for (a) the first 15 min, (b) the first 25 min, (c) the first 20 min.",
+  "hint": "Where is he after 15 min, and after 25 min?",
+  "scheme": [
+   {
+    "step": "(a)",
+    "marks": 1
+   },
+   {
+    "step": "(b)",
+    "marks": 1
+   },
+   {
+    "step": "(c)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 6 minutes*\n\nGoing takes 1.2 ÷ 4.8 = ¼ h = <u>15 min</u>. Returning takes 1.2 ÷ 7.2 = ⅙ h = <u>10 min</u>.\n\n**(a) 15 min:** displacement = path = 1.2 km\n\nBoth are 1.2 ÷ ¼ = <mark>4.8 km/h</mark>\n\n**(b) 25 min:** displacement 0, path 2.4 km\n\nAverage velocity <mark>0</mark>\n\nAverage speed 2.4 ÷ (25/60) = <mark>5.76 km/h</mark>\n\n**(c) 20 min:** 5 min back is 7.2 × 5/60 = 0.6 km\n\nDisplacement 1.2 − 0.6 = 0.6 km, path 1.8 km\n\nAverage velocity 0.6 ÷ ⅓ = <mark>1.8 km/h</mark>\n\nAverage speed 1.8 ÷ ⅓ = <mark>5.4 km/h</mark>\n\n:::tip Your answer must contain\n- both times first\n- path and displacement kept apart\n- time in hours\n:::\n\n**Marks are lost for:** taking (4.8 + 7.2) ÷ 2 = 6 km/h as the average speed."
+ },
+ {
+  "id": "phy11-02-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Law of odd numbers",
+  "stem": "A body falls freely from rest. Show that the distances covered in successive equal intervals of time are in the ratio 1 : 3 : 5 : 7.",
+  "hint": "Subtract two totals.",
+  "scheme": [
+   {
+    "step": "Total after n intervals",
+    "marks": 1
+   },
+   {
+    "step": "Difference = 2n − 1",
+    "marks": 1
+   },
+   {
+    "step": "Ratio",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\nLet each interval be τ. From rest, the total fall after n intervals is\n\n<u>yₙ = ½g(nτ)²</u>\n\nThe fall in the nth interval alone is\n\nyₙ − yₙ₋₁ = ½gτ²[n² − (n − 1)²]\n\n= ½gτ²(2n − 1)\n\n½gτ² is the same for all. For n = 1, 2, 3, 4:\n\n<mark>1 : 3 : 5 : 7</mark>\n\n:::tip Your answer must contain\n- the total after n intervals\n- the difference of two totals\n- 2n − 1\n:::\n\n**Marks are lost for:** writing 1 : 4 : 9, which are the totals."
+ },
+ {
+  "id": "phy11-02-q23",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Two stones that meet",
+  "stem": "A stone is dropped from the top of a tower 100 m high. At the same moment another is thrown straight up from the foot at 25 m s⁻¹. When and where do they meet? (g = 10 m s⁻²)",
+  "hint": "What is the acceleration of one stone as seen from the other?",
+  "scheme": [
+   {
+    "step": "Relative velocity constant, with reason",
+    "marks": 1
+   },
+   {
+    "step": "4 s",
+    "marks": 1
+   },
+   {
+    "step": "20 m above the ground",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\nBoth stones have the <u>same acceleration g downwards</u>, so their relative acceleration is zero and their <u>relative velocity stays 25 m s⁻¹</u>.\n\nDistance to close: 100 m\n\nt = 100 ÷ 25 = <mark>4 s</mark>\n\nThe dropped stone has fallen ½ × 10 × 4² = 80 m.\n\nThey meet <mark>20 m above the ground</mark>.\n\n**Check:** the other stone is at 25 × 4 − 80 = 20 m.\n\n:::tip Your answer must contain\n- the same g for both\n- 4 s\n- height above the ground\n:::\n\n**Marks are lost for:** giving 80 m as the height."
+ },
+ {
+  "id": "phy11-02-q24",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A metro between two stations",
+  "stem": "A metro train leaves a station and speeds up at 1 m s⁻² for 20 s. It then runs at a steady velocity for 60 s and brakes evenly at 0.8 m s⁻² until it stands at the next station. The track is straight.",
+  "hint": "Sketch the velocity–time graph first.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the greatest velocity, in m s⁻¹ and km/h.",
+    "model_answer": "v = 1 × 20 = <mark>20 m s⁻¹ = 72 km/h</mark>",
+    "scheme": [
+     {
+      "step": "Both values",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "For how long does it brake?",
+    "model_answer": "t = v ÷ b = 20 ÷ 0.8 = <mark>25 s</mark>",
+    "scheme": [
+     {
+      "step": "25 s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Find the distance between the stations and the average velocity.",
+    "model_answer": "<u>Area under the v–t graph</u>\n\n½ × 20 × 20 = 200 m\n\n20 × 60 = 1200 m\n\n½ × 25 × 20 = 250 m\n\n<mark>Total 1650 m</mark>\n\nTime: 20 + 60 + 25 = 105 s\n\nAverage: 1650 ÷ 105 = <mark>15.7 m s⁻¹</mark>",
+    "scheme": [
+     {
+      "step": "1650 m",
+      "marks": 1
+     },
+     {
+      "step": "15.7 m s⁻¹",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 3 for (B), 5 for (C) · 7 minutes*\n\n**(A)** v = 1 × 20 = <mark>20 m s⁻¹ = 72 km/h</mark>\n\n**(B)** t = v ÷ b = 20 ÷ 0.8 = <mark>25 s</mark>\n\n**(C)** <u>Area under the v–t graph</u>\n\n½ × 20 × 20 = 200 m\n\n20 × 60 = 1200 m\n\n½ × 25 × 20 = 250 m\n\n<mark>Total 1650 m</mark>\n\nTime: 20 + 60 + 25 = 105 s\n\nAverage: 1650 ÷ 105 = <mark>15.7 m s⁻¹</mark>\n\n:::tip Your answer must contain\n- three separate areas\n- total time 105 s\n:::\n\n**Marks are lost for:** using one equation of motion for the whole trip, although the acceleration changes twice."
+ },
+ {
+  "id": "phy11-02-q25",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A longer stop is a softer stop",
+  "stem": "In a crash test a car hits a wall at 54 km/h. A test dummy without a belt goes on at this speed and is stopped by the dashboard within 3 cm. A second dummy is held by belt and airbag, which give way, and stops within 45 cm. Treat both stops as uniform.",
+  "hint": "No time is given: which equation leaves it out?",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the size of the acceleration of the first dummy.",
+    "model_answer": "v₀ = 15 m s⁻¹. <u>v² = v₀² + 2ax</u>\n\n|a| = 225 ÷ (2 × 0.03) = <mark>3750 m s⁻²</mark>",
+    "scheme": [
+     {
+      "step": "3750 m s⁻²",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How many times smaller is it for the second dummy? Give the reason without a new calculation.",
+    "model_answer": "For the same v₀, <u>|a| ∝ 1/x</u>. The distance is 15 times as long, so |a| is <mark>15 times smaller</mark> (250 m s⁻²).",
+    "scheme": [
+     {
+      "step": "15 times, with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "How long does each stop last?",
+    "model_answer": "<u>x = ½v₀t</u>, so t = 2x/v₀\n\nFirst: 0.06 ÷ 15 = <mark>0.004 s</mark>\n\nSecond: 0.90 ÷ 15 = <mark>0.060 s</mark>",
+    "scheme": [
+     {
+      "step": "0.004 s",
+      "marks": 1
+     },
+     {
+      "step": "0.060 s",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for (A), 3 for (B), 4 for (C) · 7 minutes*\n\n**(A)** v₀ = 15 m s⁻¹. <u>v² = v₀² + 2ax</u>\n\n|a| = 225 ÷ (2 × 0.03) = <mark>3750 m s⁻²</mark>\n\n**(B)** For the same v₀, <u>|a| ∝ 1/x</u>. The distance is 15 times as long, so |a| is <mark>15 times smaller</mark> (250 m s⁻²).\n\n**(C)** <u>x = ½v₀t</u>, so t = 2x/v₀\n\nFirst: 0.06 ÷ 15 = <mark>0.004 s</mark>\n\nSecond: 0.90 ÷ 15 = <mark>0.060 s</mark>\n\n:::tip Your answer must contain\n- 15 m s⁻¹\n- centimetres changed into metres\n- t from the mean velocity\n:::\n\n**Marks are lost for:** writing t = x/v₀, as if the dummy kept its full speed."
+ },
+ {
+  "id": "phy11-02-q26",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Three equations from the graph",
+  "stem": "(a) Draw the velocity–time graph of a body with initial velocity v₀ and constant acceleration a. (b) From it derive the three equations of motion. (c) When may they not be used?",
+  "hint": "Slope, area, then remove t.",
+  "scheme": [
+   {
+    "step": "Labelled graph",
+    "marks": 1
+   },
+   {
+    "step": "First equation",
+    "marks": 1
+   },
+   {
+    "step": "Second equation",
+    "marks": 1
+   },
+   {
+    "step": "Third equation",
+    "marks": 1
+   },
+   {
+    "step": "Condition",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a graph · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 206\" role=\"img\" aria-label=\"Velocity–time line from v0 to v: a rectangle under a triangle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M56,170L56,114L256,114L256,170Z\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.13\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M56,114L256,114L256,34Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M56,170L318,170\" stroke-width=\"1.2\"/><path d=\"M313.5,172.2L318,170L313.5,167.8\" stroke-width=\"1.2\"/><path d=\"M56,170L56,14\" stroke-width=\"1.2\"/><path d=\"M58.2,18.5L56,14L53.8,18.5\" stroke-width=\"1.2\"/><text x=\"321\" y=\"174\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"56\" y=\"9\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M56,114L256,34\" class=\"u\" stroke-width=\"2.6\"/><text x=\"47\" y=\"118\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v₀</text><text x=\"47\" y=\"38\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M56,34L256,34\" stroke-width=\"0.8\" stroke-dasharray=\"3 4\"/><text x=\"256\" y=\"187\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"48\" y=\"184\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">0</text><text x=\"156\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v₀ t</text><text x=\"192\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">½ a t²</text><text x=\"264\" y=\"78\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">at</text><text x=\"42\" y=\"200\" font-size=\"1\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"></text><text x=\"64\" y=\"129\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"266\" y=\"28\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"266\" y=\"118\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"266\" y=\"164\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">D</text>\n</svg>\n<figcaption>Slope of AB = a, area under AB = x.</figcaption>\n</figure>\n\n**(b) First equation:** <u>a = slope of AB</u>\n\na = (v − v₀)/t\n\n<mark>v = v₀ + at</mark> … (1)\n\n**Second equation:** <u>x = area under AB</u>\n\nx = v₀t + ½(v − v₀)t\n\nWith v − v₀ = at from (1):\n\n<mark>x = v₀t + ½at²</mark> … (2)\n\n**Third equation:** the same area as a trapezium\n\nx = ½(v + v₀)t, and t = (v − v₀)/a from (1)\n\nx = (v + v₀)(v − v₀)/2a\n\n<mark>v² = v₀² + 2ax</mark> … (3)\n\n**(c)** When the <u>acceleration is not constant</u>. Then slope, area and calculus must be used.\n\n:::tip Your answer must contain\n- labelled graph\n- slope and area named\n- t removed for the third equation\n:::\n\n**Marks are lost for:** starting from the equations to be proved, or a graph without labels."
+ },
+ {
+  "id": "phy11-02-q27",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Equations of motion by calculus",
+  "stem": "(a) Using calculus, derive the three equations of motion for constant acceleration. (b) A particle starts from rest at x = 0 with a = 6t (SI units). Find its velocity and position at t = 2 s, and show that x = ½at² with the final value of a gives a wrong answer.",
+  "hint": "For the third equation write a = v dv/dx.",
+  "scheme": [
+   {
+    "step": "First equation",
+    "marks": 1
+   },
+   {
+    "step": "Second equation",
+    "marks": 1
+   },
+   {
+    "step": "Third equation",
+    "marks": 1
+   },
+   {
+    "step": "12 m s⁻¹ and 8 m",
+    "marks": 1
+   },
+   {
+    "step": "Why 24 m is wrong",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 11 minutes*\n\n**(a)** <u>a = dv/dt</u>, so dv = a dt\n\n$$\\int_{v_0}^{v}dv=a\\int_0^t dt$$\n\n<mark>v = v₀ + at</mark>\n\n<u>v = dx/dt</u>, so dx = (v₀ + at) dt\n\n$$\\int_0^x dx=\\int_0^t(v_0+at)\\,dt$$\n\n<mark>x = v₀t + ½at²</mark>\n\n<u>a = (dv/dx)(dx/dt) = v dv/dx</u>, so v dv = a dx\n\n$$\\int_{v_0}^{v}v\\,dv=a\\int_0^x dx$$\n\n½(v² − v₀²) = ax\n\n<mark>v² = v₀² + 2ax</mark>\n\n**(b)** Here a changes, so integrate.\n\nv = ∫6t dt = 3t² = <mark>12 m s⁻¹</mark>\n\nx = ∫3t² dt = t³ = <mark>8 m</mark>\n\nWrong way: a = 12 at 2 s, ½ × 12 × 4 = 24 m. It takes the last acceleration as if it had acted <u>from the start</u>.\n\n:::tip Your answer must contain\n- limits on the integrals\n- a taken out because it is constant\n- a = v dv/dx\n- both values in (b)\n:::\n\n**Marks are lost for:** integrals without limits or without v₀."
+ },
+ {
+  "id": "phy11-02-q28",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ball thrown up",
+  "stem": "A ball is thrown straight up from the hand at 19.6 m s⁻¹. (a) What is the direction of its acceleration while it rises? (b) Give its velocity and acceleration at the highest point. (c) Take the highest point as x = 0 and downwards as positive. Give the signs of x, v and a during the rise and the fall. (d) How high does it rise, and when does it return? (e) Draw its v–t graph with upwards positive. (g = 9.8 m s⁻²)",
+  "hint": "In (c) the ball is always below the origin.",
+  "scheme": [
+   {
+    "step": "(a) and (b)",
+    "marks": 1
+   },
+   {
+    "step": "(c) all signs",
+    "marks": 1
+   },
+   {
+    "step": "19.6 m",
+    "marks": 1
+   },
+   {
+    "step": "4 s",
+    "marks": 1
+   },
+   {
+    "step": "Straight line through zero at 2 s",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a graph · 10 minutes*\n\n**(a)** <u>Vertically downwards</u>, during the whole flight.\n\n**(b)** <mark>v = 0, a = 9.8 m s⁻² downwards</mark>\n\n**(c)** Below the origin x is positive.\n\nRise: x +, v −, a +<br>Fall: x +, v +, a +\n\n**(d)** <u>v² = v₀² − 2gh</u> with v = 0\n\nh = 19.6² ÷ (2 × 9.8)\n\n<mark>h = 19.6 m</mark>\n\nUp: t = 19.6 ÷ 9.8 = 2 s. The way down takes as long.\n\n<mark>Back after 4 s</mark>\n\n**(e)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Velocity–time graph of a ball thrown up: a straight line from plus 19.6 through zero at 2 seconds to minus 19.6 at 4 seconds\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M50,96L316,96\" stroke-width=\"1.2\"/><path d=\"M311.5,98.2L316,96L311.5,93.8\" stroke-width=\"1.2\"/><path d=\"M50,180L50,14\" stroke-width=\"1.2\"/><path d=\"M52.2,18.5L50,14L47.8,18.5\" stroke-width=\"1.2\"/><text x=\"320\" y=\"100\" font-size=\"12\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">t</text><text x=\"42\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">v</text><path d=\"M50,30L290,162\" class=\"u\" stroke-width=\"2.4\"/><circle cx=\"170\" cy=\"96\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"176\" y=\"88\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">2 s: top</text><text x=\"44\" y=\"34\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">19.6</text><path d=\"M290,96L290,162\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"290\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4 s</text><text x=\"284\" y=\"176\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">−19.6</text>\n</svg>\n<figcaption>One straight line with the slope −9.8 m s⁻².</figcaption>\n</figure>\n\n:::tip Your answer must contain\n- a downwards all the time\n- all signs for both parts\n- one straight line in (e), not a V\n:::\n\n**Marks are lost for:** a graph with a corner at the top. A V-shaped graph shows speed, not velocity."
+ },
+ {
+  "id": "phy11-02-q29",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Stopping distance",
+  "stem": "(a) Derive an expression for the braking distance of a car. (b) A driver at 72 km/h sees a child on the road 40 m ahead. The reaction time is 0.6 s and the brakes give 6 m s⁻². Does the car stop in time? If not, how fast is it at the child? (c) What would have happened at 54 km/h?",
+  "hint": "Take away the reaction distance first.",
+  "scheme": [
+   {
+    "step": "Derivation",
+    "marks": 1
+   },
+   {
+    "step": "12 m and 33.3 m, not in time",
+    "marks": 1
+   },
+   {
+    "step": "28 m left for braking",
+    "marks": 1
+   },
+   {
+    "step": "8 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "27.8 m, stops in time",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 11 minutes*\n\n**(a)** With brakes on, v = 0 at the end and a = −b.\n\n<u>v² = v₀² + 2ax</u>\n\n0 = v₀² − 2bd\n\n$$\\boxed{d=\\frac{v_0^2}{2b}}$$\n\nIt grows with the <u>square</u> of the speed.\n\n**(b)** v₀ = 72 km/h = 20 m s⁻¹\n\nReaction: 20 × 0.6 = 12 m\n\nBraking: 400 ÷ 12 = 33.3 m\n\nTotal 45.3 m, more than 40 m: <mark>it does not stop in time</mark>\n\nBraking distance left: 40 − 12 = 28 m\n\nv² = 400 − 2 × 6 × 28 = 64\n\n<mark>v = 8 m s⁻¹, about 29 km/h</mark>\n\n**(c)** v₀ = 15 m s⁻¹\n\n15 × 0.6 + 225 ÷ 12 = 9 + 18.75 = 27.8 m\n\n<mark>It stops 12 m before the child</mark>\n\n:::tip Your answer must contain\n- reaction and braking added\n- 28 m, not 40 m, for the braking part\n- a clear answer in words\n:::\n\n**Marks are lost for:** forgetting the reaction distance, or using km/h in v²/2b."
+ }
+]

@@ -3724,6 +3724,55 @@
    "card": true
   }
  ],
+ "physics/ch-02": [
+  {
+   "id": "same-signs",
+   "title": "Faster or slower?",
+   "trick": "**S**ame **S**igns **S**peed up",
+   "meaning": [
+    "**S**ame **S**igns of v and a: **S**peed grows. Different signs: speed falls."
+   ],
+   "prompt": "v is negative and a is negative. Is the body speeding up or slowing down?"
+  },
+  {
+   "id": "stairs-trick",
+   "title": "Slope or area?",
+   "trick": "**S**lide **D**own by **S**lope, **A**scend by **A**rea",
+   "meaning": [
+    "Down the stairs x → v → a: slope. Up the stairs a → v → x: area."
+   ],
+   "prompt": "You have an a–t graph and want the change of velocity. Slope or area?"
+  },
+  {
+   "id": "capacitor-opposite-resistor",
+   "title": "Series and parallel for capacitors",
+   "trick": "**\"C is the ulta (opposite) of R\"**",
+   "meaning": [
+    "Capacitors in **series** add as reciprocals ($\\frac1C=\\frac1{C_1}+\\frac1{C_2}$); in **parallel** they simply add.",
+    "Resistors do exactly the reverse."
+   ],
+   "prompt": "How do capacitors combine in series and in parallel?"
+  },
+  {
+   "id": "jude-raho",
+   "title": "Battery connected or removed?",
+   "trick": "**\"Jude raho to V wahi, tod do to Q wahi\"** (stay connected: V same; cut off: Q same)",
+   "meaning": [
+    "Connected: $V$ fixed, so $C$, $Q$, $U$ all × K.",
+    "Disconnected: $Q$ fixed, so $C$ × K while $V$, $E$, $U$ ÷ K."
+   ],
+   "prompt": "When a dielectric is inserted with the battery disconnected, which quantity stays fixed?"
+  },
+  {
+   "id": "battery-connected-rule",
+   "title": "Dielectric inserted: battery on or off?",
+   "trick": "Dielectric inserted: battery on or off?",
+   "meaning": [
+    "\"Jude raho to V wahi, tod do to Q wahi\": connected keeps V fixed (C, Q, U × K); removed keeps Q fixed (V, E, U ÷ K)."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -5812,37 +5861,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-02": [
-  {
-   "id": "capacitor-opposite-resistor",
-   "title": "Series and parallel for capacitors",
-   "trick": "**\"C is the ulta (opposite) of R\"**",
-   "meaning": [
-    "Capacitors in **series** add as reciprocals ($\\frac1C=\\frac1{C_1}+\\frac1{C_2}$); in **parallel** they simply add.",
-    "Resistors do exactly the reverse."
-   ],
-   "prompt": "How do capacitors combine in series and in parallel?"
-  },
-  {
-   "id": "jude-raho",
-   "title": "Battery connected or removed?",
-   "trick": "**\"Jude raho to V wahi, tod do to Q wahi\"** (stay connected: V same; cut off: Q same)",
-   "meaning": [
-    "Connected: $V$ fixed, so $C$, $Q$, $U$ all × K.",
-    "Disconnected: $Q$ fixed, so $C$ × K while $V$, $E$, $U$ ÷ K."
-   ],
-   "prompt": "When a dielectric is inserted with the battery disconnected, which quantity stays fixed?"
-  },
-  {
-   "id": "battery-connected-rule",
-   "title": "Dielectric inserted: battery on or off?",
-   "trick": "Dielectric inserted: battery on or off?",
-   "meaning": [
-    "\"Jude raho to V wahi, tod do to Q wahi\": connected keeps V fixed (C, Q, U × K); removed keeps Q fixed (V, E, U ÷ K)."
-   ],
-   "card": true
   }
  ],
  "physics/ch-03": [
