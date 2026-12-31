@@ -146,16 +146,16 @@
     "stars": 3,
     "label": "PYQ-style",
     "topic": "PCR",
-    "stem": "Describe the three steps of PCR. Why is Taq polymerase used?",
+    "stem": "Describe the three steps of PCR, with the temperature idea of each. Why is Taq polymerase used?",
     "hint": "Heat, cool, extend.",
-    "model_answer": "*How much to write: 5–6 lines (a cycle sketch helps) · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Three steps of one PCR cycle\">\n<g font-size=\"10.5\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"><text x=\"55\" y=\"14\">1 Denaturation</text><text x=\"165\" y=\"14\">2 Annealing</text><text x=\"275\" y=\"14\">3 Extension</text></g>\n<g font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"26\">heat (about 94 °C)</text><text x=\"165\" y=\"26\">cool; primers bind</text><text x=\"275\" y=\"26\">Taq polymerase</text></g>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M10,66H40Q60,66,100,44M10,74H40Q60,74,100,96M120,50H210M120,94H210M230,50H320M230,94H320\"/>\n<path stroke=\"#E0B400\" stroke-width=\"4\" d=\"M190,58H210M120,86H140M300,58H320M230,86H250\"/>\n<path stroke=\"#1F5FAD\" fill=\"none\" stroke-width=\"2\" d=\"M298,58H246M252,86H304\"/>\n<path fill=\"#1F5FAD\" d=\"M244,58l6,-4v8zM306,86l-6,-4v8z\"/>\n<g font-size=\"9.5\" fill=\"currentColor\"><text x=\"12\" y=\"112\">strands separate</text><text x=\"146\" y=\"74\">primers (yellow)</text><text x=\"246\" y=\"74\">grow 5′→3′</text></g><g font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"165\" y=\"130\">Repeat about 30 cycles</text><text x=\"165\" y=\"144\">→ the target DNA is amplified about a billion times</text></g>\n</svg>\n<figcaption>One PCR cycle: denaturation, annealing, extension.</figcaption>\n</figure>\n\n**PCR (polymerase chain reaction)**, each cycle:\n1. **Denaturation:** the double-stranded DNA is <mark>heated to separate the two strands</mark>.\n2. **Annealing:** on cooling, <u>two primers</u> (small, chemically synthesised oligonucleotides complementary to the ends of the target region) bind to the strands.\n3. **Extension:** <u>DNA polymerase</u> extends the primers using the nucleotides provided and the genomic DNA as template.\n\nRepeated many times, the cycle amplifies the DNA segment to about <mark>a billion times</mark>.\n\n**Taq polymerase**, isolated from the bacterium <u>*Thermus aquaticus*</u>, is <mark>thermostable</mark>: it stays active during the high temperature used for denaturing double-stranded DNA.\n\n:::tip Your answer must contain\n- the three steps <u>in order</u>, each explained\n- repeated cycles → about a billion copies\n- Taq from <u>*Thermus aquaticus*</u>, <mark>thermostable</mark>\n:::\n\n**Marks are lost for:** saying Taq works at low temperature; leaving out primers.",
+    "model_answer": "*How much to write: 5–6 lines (a cycle sketch helps) · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 150\" role=\"img\" aria-label=\"Three steps of one PCR cycle\">\n<g font-size=\"10.5\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\"><text x=\"55\" y=\"14\">1 Denaturation</text><text x=\"165\" y=\"14\">2 Annealing</text><text x=\"275\" y=\"14\">3 Extension</text></g>\n<g font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"55\" y=\"26\">heat (about 94 °C)</text><text x=\"165\" y=\"26\">cool; primers bind</text><text x=\"275\" y=\"26\">Taq polymerase</text></g>\n<path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" d=\"M10,66H40Q60,66,100,44M10,74H40Q60,74,100,96M120,50H210M120,94H210M230,50H320M230,94H320\"/>\n<path stroke=\"#E0B400\" stroke-width=\"4\" d=\"M190,58H210M120,86H140M300,58H320M230,86H250\"/>\n<path stroke=\"#1F5FAD\" fill=\"none\" stroke-width=\"2\" d=\"M298,58H246M252,86H304\"/>\n<path fill=\"#1F5FAD\" d=\"M244,58l6,-4v8zM306,86l-6,-4v8z\"/>\n<g font-size=\"9.5\" fill=\"currentColor\"><text x=\"12\" y=\"112\">strands separate</text><text x=\"146\" y=\"74\">primers (yellow)</text><text x=\"246\" y=\"74\">grow 5′→3′</text></g><g font-size=\"9.5\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"165\" y=\"130\">Repeat about 30 cycles</text><text x=\"165\" y=\"144\">→ the target DNA is amplified about a billion times</text></g>\n</svg>\n<figcaption>One PCR cycle: denaturation, annealing, extension.</figcaption>\n</figure>\n\n**PCR (polymerase chain reaction)**, each cycle:\n1. **Denaturation:** the double-stranded DNA is <mark>heated (about 94 °C) to separate the two strands</mark>.\n2. **Annealing:** on <u>cooling</u> (to about 50–60 °C), <u>two primers</u> (small, chemically synthesised oligonucleotides complementary to the ends of the target region) bind to the strands.\n3. **Extension:** on <u>warming again</u> (to about 72 °C, where *Taq* works best), <u>DNA polymerase</u> extends the primers using the nucleotides provided and the genomic DNA as template.\n\nRepeated many times, the cycle amplifies the DNA segment to about <mark>a billion times</mark>.\n\n**Taq polymerase**, isolated from the bacterium <u>*Thermus aquaticus*</u>, is <mark>thermostable</mark>: it stays active during the high temperature used for denaturing double-stranded DNA.\n\n:::tip Your answer must contain\n- the three steps <u>in order</u>: hot, cool, warm\n- repeated cycles → about a billion copies\n- Taq from <u>*Thermus aquaticus*</u>, <mark>thermostable</mark>\n:::\n\n**Marks are lost for:** giving the steps without hot, cool and warm; leaving out the primers; saying Taq works only at low temperature.",
     "scheme": [
       {
-        "step": "Denaturation",
+        "step": "Denaturation, on heating",
         "marks": 0.5
       },
       {
-        "step": "Annealing of primers",
+        "step": "Annealing of primers, on cooling",
         "marks": 0.5
       },
       {
@@ -1158,6 +1158,130 @@
       {
         "step": "Downstream processing, trials, quality control",
         "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q32",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Restriction enzymes",
+    "stem": "(a) What is a palindromic nucleotide sequence? (b) With a sketch, show how EcoRI cuts DNA and makes sticky ends. (c) How did this enzyme get its name?",
+    "hint": "Read both strands 5′→3′. The name carries a genus, a species, a strain and an order.",
+    "model_answer": "*How much to write: 5–6 lines and the cut sequence · 5 minutes*\n\n**(a) Palindromic sequence:** a sequence of base pairs that <mark>reads the same on the two strands when both are read in the same direction</mark>, 5′→3′.\n\n**(b)** EcoRI recognises <u>5′-GAATTC-3′</u> and cuts <mark>between G and A on each strand</mark>, a little away from the centre of the site.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 216\" role=\"img\" aria-label=\"EcoRI recognition sequence GAATTC, cut between G and A on each strand, leaving two sticky ends\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"92\" y=\"22\" width=\"158\" height=\"62\" rx=\"8\" class=\"uf\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M119,12V54H223V94\" stroke-width=\"2\" class=\"u\" stroke-dasharray=\"5 4\"/><path d=\"M30,41H86M252,41H296M30,71H86M252,71H296\" stroke-width=\"3\" stroke-opacity=\"0.45\"/><path d=\"M171,102L171,122M173.9,116.7L171,122L168.1,116.7\" stroke-width=\"1.5\"/><path d=\"M30,149H60M30,179H60M284,149H314M284,179H314\" stroke-width=\"3\" stroke-opacity=\"0.45\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"106\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">G</text><text x=\"106\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">C</text><text x=\"132\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"132\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"158\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"158\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"184\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"184\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"210\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"210\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"236\" y=\"46\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">C</text><text x=\"236\" y=\"76\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">G</text><text x=\"14\" y=\"45\">5′</text><text x=\"304\" y=\"45\">3′</text><text x=\"14\" y=\"75\">3′</text><text x=\"304\" y=\"75\">5′</text><text x=\"74\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">G</text><text x=\"74\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">C</text><text x=\"94\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"114\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"134\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"154\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"190\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"210\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">A</text><text x=\"230\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"250\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">T</text><text x=\"270\" y=\"154\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">C</text><text x=\"270\" y=\"184\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\">G</text><text x=\"14\" y=\"153\">5′</text><text x=\"14\" y=\"183\">3′</text><text x=\"320\" y=\"153\">3′</text><text x=\"320\" y=\"183\">5′</text><text x=\"124\" y=\"208\" text-anchor=\"middle\">sticky end</text><text x=\"220\" y=\"134\" text-anchor=\"middle\">sticky end</text></g>\n</svg>\n<figcaption>EcoRI cuts between G and A on both strands. Each piece keeps a single-stranded AATT end.</figcaption>\n</figure>\n\nEach piece is left with a <u>single-stranded overhang</u>. It is called a <u>sticky end</u> because it forms <u>hydrogen bonds</u> with a complementary end cut by the same enzyme.\n\n**(c) Name:** <u>E</u> = genus *Escherichia*; <u>co</u> = species *coli*; <u>R</u> = strain RY13; <u>I</u> = the first enzyme isolated from this strain.\n\n:::tip Your answer must contain\n- same sequence on both strands, <u>read 5′→3′</u>\n- GAATTC on both strands, polarity marked\n- cut <mark>between G and A</mark>; overhangs labelled sticky ends\n- genus, species, strain, order of isolation\n:::\n\n**Marks are lost for:** leaving out 5′ and 3′; cutting straight through the middle (that gives blunt ends); writing that R stands for “restriction”.",
+    "scheme": [
+      {
+        "step": "Palindrome: same on both strands, both read 5′→3′",
+        "marks": 1
+      },
+      {
+        "step": "Sketch: GAATTC cut between G and A on each strand",
+        "marks": 0.5
+      },
+      {
+        "step": "Single-stranded overhangs, sticky, pair with complementary ends",
+        "marks": 0.5
+      },
+      {
+        "step": "Name: genus, species, strain RY13, first enzyme",
+        "marks": 1
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q33",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "pBR322",
+    "stem": "(a) Draw pBR322 and mark its ori, two selectable markers and one cloning site in each marker. (b) State the use of ori, a selectable marker and a cloning site. (c) A foreign gene is joined at the BamHI site. How are the recombinant colonies picked out?",
+    "hint": "BamHI cuts inside one of the two resistance genes. What can that cell no longer do?",
+    "model_answer": "*How much to write: the map and 6 lines · 6 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 214\" role=\"img\" aria-label=\"Map of plasmid pBR322 with ori, rop, the ampicillin and tetracycline resistance genes and eight restriction sites\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<circle cx=\"146\" cy=\"116\" r=\"62\" stroke-width=\"2\"/><path d=\"M153.7,54.5A62,62,0,0,1,205.8,132.4\" stroke-width=\"9\" class=\"u\"/><path d=\"M84.0,114.0A62,62,0,0,1,127.7,56.8\" stroke-width=\"9\" stroke-opacity=\"0.55\"/><path d=\"M169.1,173.5A62,62,0,0,1,152.6,177.6\" stroke-width=\"9\" stroke-opacity=\"0.25\"/><circle cx=\"115.77\" cy=\"170.131\" r=\"7\" fill=\"currentColor\"/><path d=\"M145.1,60.0L144.9,46.0L130,34\" stroke-width=\"1.2\"/><path d=\"M147.3,60.0L147.6,46.0L148,28\" stroke-width=\"1.2\"/><path d=\"M150.8,60.2L152.0,46.3L168,34\" stroke-width=\"1.2\"/><path d=\"M174.8,68.0L182.0,56.0L194,54\" stroke-width=\"1.2\"/><path d=\"M191.2,82.9L202.4,74.6L214,72\" stroke-width=\"1.2\"/><path d=\"M155.4,171.2L157.7,185.0L160,194\" stroke-width=\"1.2\"/><path d=\"M96.4,89.9L84.1,83.4L78,80\" stroke-width=\"1.2\"/><path d=\"M102.0,81.4L91.0,72.8L84,62\" stroke-width=\"1.2\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"12\"><text x=\"126\" y=\"34\" text-anchor=\"end\">EcoRI</text><text x=\"148\" y=\"22\" text-anchor=\"middle\">ClaI</text><text x=\"172\" y=\"34\">HindIII</text><text x=\"198\" y=\"56\">BamHI</text><text x=\"218\" y=\"76\">SalI</text><text x=\"162\" y=\"206\" text-anchor=\"middle\">PvuII</text><text x=\"74\" y=\"86\" text-anchor=\"end\">PstI</text><text x=\"80\" y=\"64\" text-anchor=\"end\">PvuI</text><text x=\"184\" y=\"104\" text-anchor=\"middle\" font-weight=\"700\">tetᴿ</text><text x=\"116\" y=\"104\" text-anchor=\"middle\" font-weight=\"700\">ampᴿ</text><text x=\"126\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\">ori</text><text x=\"163\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\">rop</text><text x=\"146\" y=\"132\" text-anchor=\"middle\">pBR322</text><text x=\"252\" y=\"112\">cut in tetᴿ:</text><text x=\"252\" y=\"127\">BamHI, SalI</text><text x=\"252\" y=\"152\">cut in ampᴿ:</text><text x=\"252\" y=\"167\">PstI, PvuI</text></g>\n</svg>\n<figcaption>pBR322. BamHI and SalI cut in tetᴿ; PstI and PvuI cut in ampᴿ.</figcaption>\n</figure>\n\n**(b)**\n- **ori:** <u>replication starts here</u>; it also controls the copy number of the linked DNA.\n- **Selectable marker** (ampᴿ, tetᴿ): picks out the cells that <u>took up the plasmid</u>; the others die on the antibiotic.\n- **Cloning site:** a <u>single recognition site</u> where one restriction enzyme opens the ring and foreign DNA is joined.\n\n**(c)** The BamHI site lies in tetᴿ, so the insert breaks that gene. This is <mark>insertional inactivation</mark>.\n\n| Cell has | Ampicillin | Tetracycline |\n|---|---|---|\n| no plasmid | dies | dies |\n| plain pBR322 | grows | grows |\n| recombinant | grows | **dies** |\n\nThe colonies on ampicillin are replica-plated on tetracycline. <mark>Those that grow on ampicillin but not on tetracycline are the recombinants</mark>; they are picked from the ampicillin plate.\n\n:::tip Your answer must contain\n- ring with <u>ori, ampᴿ, tetᴿ</u> and two sites in the right genes\n- one use each: ori, marker, cloning site\n- insert in <u>tetᴿ</u> → that resistance is lost\n- <mark>grows on ampicillin, not on tetracycline</mark>\n:::\n\n**Marks are lost for:** putting BamHI in ampᴿ; picking the colonies that grow on both plates; writing “marker” without saying what it selects.",
+    "scheme": [
+      {
+        "step": "Map with ori, ampᴿ, tetᴿ and a correct site in each gene",
+        "marks": 1
+      },
+      {
+        "step": "Use of ori, selectable marker and cloning site",
+        "marks": 1
+      },
+      {
+        "step": "Insert at BamHI inactivates tetᴿ",
+        "marks": 0.5
+      },
+      {
+        "step": "Recombinants grow on ampicillin, not on tetracycline",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q34",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 2,
+    "label": "PYQ-style",
+    "topic": "Gel electrophoresis",
+    "stem": "A restriction enzyme has cut a DNA sample into fragments of many lengths. (a) How does agarose gel electrophoresis separate them? Say which way they move and why. (b) How are the fragments made visible? (c) How is one fragment taken out of the gel?",
+    "hint": "Think of the charge on DNA, and of the gel as a sieve.",
+    "model_answer": "*How much to write: 6–7 lines and a labelled gel · 5 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 212\" role=\"img\" aria-label=\"Agarose gel: fragments leave the wells at the cathode end and separate by size on the way to the anode; one band is cut out\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"70\" y=\"36\" width=\"144\" height=\"142\" rx=\"4\" class=\"uf\" fill-opacity=\"0.12\"/><path d=\"M70,28H214M70,186H214\" stroke-width=\"3\"/><path d=\"M92,43H114V50H92ZM160,43H182V50H160Z\"/><path d=\"M92,72H114M92,94H114M92,128H114M92,162H114\" stroke-width=\"3\" stroke-opacity=\"0.5\"/><path d=\"M160,82H182M160,162H182\" stroke-width=\"4\"/><path d=\"M160,128H182\" stroke=\"#E0B400\" stroke-width=\"5\"/><rect x=\"154\" y=\"120\" width=\"34\" height=\"16\" stroke-dasharray=\"3 3\"/><path d=\"M182,46H226M186,82H226M190,128H226M186,162H226\" stroke-width=\"0.9\"/><path d=\"M54,56V160M49,153L54,160L59,153\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"222\" y=\"31\">cathode (−)</text><text x=\"222\" y=\"190\">anode (+)</text><text x=\"230\" y=\"50\">well</text><text x=\"230\" y=\"86\">large fragment</text><text x=\"230\" y=\"126\">band cut out</text><text x=\"230\" y=\"139\">(elution)</text><text x=\"230\" y=\"166\">small fragment</text><text x=\"46\" y=\"104\" text-anchor=\"end\">DNA</text><text x=\"46\" y=\"118\" text-anchor=\"end\">moves</text><text x=\"103\" y=\"205\" text-anchor=\"middle\">known sizes</text><text x=\"171\" y=\"205\" text-anchor=\"middle\">sample</text></g>\n</svg>\n<figcaption>The mixture starts in the well at the cathode end. The smallest fragment travels farthest.</figcaption>\n</figure>\n\n**(a) Separation**\n1. The fragments are loaded in <u>wells at the cathode end</u> of an agarose gel, and the current is switched on.\n2. DNA is <u>negatively charged</u>, so the fragments <mark>move towards the anode (+)</mark>.\n3. The gel acts as a <u>sieve</u>: <mark>the smaller the fragment, the farther it moves</mark>.\n\n**(b) Seeing them:** the gel is stained with <u>ethidium bromide</u> and exposed to <u>UV radiation</u>. The DNA shows as <u>bright orange bands</u>.\n\n**(c) Elution:** the wanted band is <u>cut out of the gel</u> and the DNA is extracted from that piece.\n\n:::tip Your answer must contain\n- negative DNA → <mark>anode</mark>\n- sieving: <u>smaller = farther</u>\n- <u>ethidium bromide + UV</u>, both named\n- elution: band cut out, DNA extracted\n:::\n\n**Marks are lost for:** saying that DNA bands can be seen in ordinary light without a stain; writing that large fragments move farthest; leaving out UV.",
+    "scheme": [
+      {
+        "step": "Negatively charged DNA moves from the cathode end to the anode",
+        "marks": 1
+      },
+      {
+        "step": "Sieving effect: smaller fragments move farther",
+        "marks": 0.5
+      },
+      {
+        "step": "Ethidium bromide and UV: bright orange bands",
+        "marks": 1
+      },
+      {
+        "step": "Elution: band cut out and DNA extracted",
+        "marks": 0.5
+      }
+    ]
+  },
+  {
+    "id": "bio-09-q35",
+    "chapter": "ch-09",
+    "type": "sa3",
+    "marks": 3,
+    "stars": 3,
+    "label": "PYQ-style",
+    "topic": "Bioreactors and downstream processing",
+    "stem": "(a) Draw a stirred-tank bioreactor and label any four parts. (b) What does the stirrer do? (c) What is downstream processing? Name its two main processes and one step that follows them for a medicine.",
+    "hint": "The drawing needs parts that mix, give air, and control conditions. “Downstream” means after the cells have made the product.",
+    "model_answer": "*How much to write: a labelled sketch and 5 lines · 6 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 344 222\" role=\"img\" aria-label=\"Stirred-tank bioreactor with motor, stirrer, foam breaker, sterile air pipe and sparger, pH probe, temperature jacket and sampling port\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M113,90V170Q113,203 146,203H190Q223,203 223,170V90Z\" class=\"uf\" fill-opacity=\"0.18\" stroke=\"none\"/><path d=\"M112,50V170Q112,204 146,204H190Q224,204 224,170V50M104,50H232\" stroke-width=\"2\"/><path d=\"M104,98V172Q104,213 146,213H190Q232,213 232,172V98\" stroke-dasharray=\"4 4\"/><rect x=\"152\" y=\"12\" width=\"32\" height=\"22\"/><path d=\"M168,34V176\"/><path d=\"M151,72H185\" stroke-width=\"3\"/><path d=\"M142,124H194M142,164H194\" stroke-width=\"5\" class=\"u\"/><path d=\"M128,28V190H194\" stroke-width=\"2\"/><g fill=\"#E0B400\" stroke=\"none\"><circle cx=\"146\" cy=\"181\" r=\"3\"/><circle cx=\"158\" cy=\"183\" r=\"3\"/><circle cx=\"180\" cy=\"182\" r=\"3\"/><circle cx=\"190\" cy=\"177\" r=\"3\"/><circle cx=\"150\" cy=\"146\" r=\"3\"/><circle cx=\"184\" cy=\"144\" r=\"3\"/><circle cx=\"156\" cy=\"106\" r=\"3\"/></g><path d=\"M246,96L206,108\" stroke-width=\"3\"/><path d=\"M185,72H254M194,124H254M224,150H254M194,190L254,200M84,114H119M84,152H104\" stroke-width=\"0.9\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"11\"><text x=\"190\" y=\"27\">motor</text><text x=\"258\" y=\"76\">foam breaker</text><text x=\"258\" y=\"100\">pH probe</text><text x=\"258\" y=\"128\">stirrer</text><text x=\"258\" y=\"154\">sampling port</text><text x=\"258\" y=\"204\">sparger</text><text x=\"122\" y=\"34\" text-anchor=\"end\">sterile air</text><text x=\"80\" y=\"118\" text-anchor=\"end\">culture</text><text x=\"80\" y=\"149\" text-anchor=\"end\">temperature</text><text x=\"80\" y=\"162\" text-anchor=\"end\">jacket</text></g>\n</svg>\n<figcaption>Stirred-tank bioreactor with a curved base. Any four correct labels are enough.</figcaption>\n</figure>\n\n**(b)** The stirrer gives <mark>even mixing and makes oxygen available throughout the vessel</mark>.\n\n**(c) Downstream processing** is the set of processes a product goes through <mark>after the biosynthetic stage, before it is ready to be sold</mark>.\n- Main processes: <u>separation</u> and <u>purification</u>.\n- Then the product is <u>formulated with suitable preservatives</u>. A drug must also pass <u>clinical trials</u>, and every product needs strict <u>quality control</u>.\n\n:::tip Your answer must contain\n- neat vessel with <u>four labels</u> on leader lines\n- stirrer: mixing <u>and</u> oxygen\n- after biosynthesis, before marketing\n- <u>separation, purification</u>, then one later step\n:::\n\n**Marks are lost for:** a drawing without labels; giving only “mixing” for the stirrer; describing the growth of the cells as downstream processing.",
+    "scheme": [
+      {
+        "step": "Sketch of the vessel with four correct labels",
+        "marks": 1
+      },
+      {
+        "step": "Stirrer: even mixing and oxygen availability",
+        "marks": 0.5
+      },
+      {
+        "step": "Downstream processing defined",
+        "marks": 0.5
+      },
+      {
+        "step": "Separation and purification",
+        "marks": 0.5
+      },
+      {
+        "step": "Formulation, clinical trials or quality control",
+        "marks": 0.5
       }
     ]
   }
