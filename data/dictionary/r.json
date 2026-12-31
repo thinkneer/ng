@@ -125,6 +125,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "The unit of angle in v = ωr; one full turn is 2π radians.",
+     "example": "A wheel that turns once a second has ω = 2π radians a second.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "From radius + -an; the name was first printed in 1873 (James Thomson).",
@@ -324,6 +332,28 @@
    "related": [
     "diameter",
     "circle"
+   ]
+  },
+  {
+   "id": "radius-of-gyration",
+   "word": "radius of gyration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RAY-dee-us uv jy-RAY-shun",
+   "short": "distance k from the axis with I = Mk²",
+   "senses": [
+    {
+     "meaning": "The distance from the axis at which a point with the body’s whole mass would have the same moment of inertia.",
+     "example": "The radius of gyration of a ring about its own axis is its radius.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Gyration comes from Greek gyros, “ring, circle”.",
+   "related": [
+    "moment-of-inertia"
    ]
   },
   {
@@ -3384,6 +3414,29 @@
    "related": [
     "magnetic-field",
     "solenoid"
+   ]
+  },
+  {
+   "id": "rigid-body",
+   "word": "rigid body",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RI-jid BOD-ee",
+   "short": "a body whose shape never changes",
+   "senses": [
+    {
+     "meaning": "A body in which the distance between any two particles stays the same, whatever forces act.",
+     "example": "For a door or a wheel we may use the idea of a rigid body.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin rigidus, “stiff”.",
+   "related": [
+    "centre-of-mass",
+    "axis-of-rotation"
    ]
   },
   {

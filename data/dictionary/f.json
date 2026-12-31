@@ -1768,6 +1768,27 @@
    ]
   },
   {
+   "id": "flywheel",
+   "word": "flywheel",
+   "kind": "term",
+   "pos": "noun",
+   "say": "FLY-weel",
+   "short": "a heavy wheel that keeps a machine turning evenly",
+   "senses": [
+    {
+     "meaning": "A wheel with a large moment of inertia, fixed to a shaft so that its speed changes only slowly.",
+     "example": "The flywheel carries the engine smoothly from one stroke to the next.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "moment-of-inertia"
+   ]
+  },
+  {
    "id": "focal-length",
    "word": "focal length",
    "kind": "term",
@@ -3648,6 +3669,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The point about which a lever turns. The force acting there has no arm, so it gives no torque.",
+     "example": "Take the torques about the fulcrum.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-06 Rotational Motion:** *how much, and how far out?* makes centre of mass, torque, inertia and angular momentum one idea: a quantity with a distance on it. Gold is only that distance.
+- Teach each turning law right after its straight twin and close with a swap table (x, m, F → θ, I, τ); then nine formulas cost one line.
+- One body part with real numbers (the forearm: 494 N to hold 5 kg) explains levers better than three classes of lever.
+- 41 short sections overshoot: the first draft had 4 058 words. Side notes and blocks are not counted, so cut prose, not checks.
+- A pin 16 units from a small label still covers it on the phone: put the label beside the pin, not under it.
 - **31 Dec 2026, Class 11 Physics ch-05 Work, Energy and Power:** *who gave energy, who took it, and where is it now?* turns the chapter into an account book. Say "by whom, on whom" before the sign of work; the sign then means giver or taker.
 - One picture type, two bars of the same total height (V and K), serves falling, springs and slides; equal totals need no words.
 - In a wide drawing a pin can land on a letter only on the phone: look at the 390 px read page, not only the contact sheet.
