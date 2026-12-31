@@ -1136,6 +1136,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "Describes the old model with the Earth at rest in the middle and Sun, Moon and planets moving round it.",
+     "example": "Ptolemy's geocentric model put planets on circles that ride on circles.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "opposites": [
@@ -2149,6 +2157,51 @@
    ]
   },
   {
+   "id": "gravitational-constant",
+   "word": "gravitational constant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "grav-i-TAY-shuh-nul KON-stunt",
+   "short": "G, the same number for every pull of mass on mass",
+   "senses": [
+    {
+     "meaning": "The constant G = 6.67 × 10⁻¹¹ N m² kg⁻² in Newton's law of gravitation. It has the same value for all bodies everywhere.",
+     "example": "Because the gravitational constant is so small, two people do not feel each other's pull.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "The letter G is modern: Newton worked with ratios, and Cavendish in 1798 reported the density of the Earth, not G.",
+   "related": [
+    "law-of-universal-gravitation",
+    "torsion-balance"
+   ]
+  },
+  {
+   "id": "gravitational-potential",
+   "word": "gravitational potential",
+   "kind": "term",
+   "pos": "noun",
+   "say": "grav-i-TAY-shuh-nul puh-TEN-shul",
+   "short": "potential energy per kilogram at a place, −GM/r",
+   "senses": [
+    {
+     "meaning": "The gravitational potential energy of a body of unit mass at a point, −GM/r near a mass M, with zero at infinity; a scalar in J kg⁻¹.",
+     "example": "The gravitational potential at the ground is about −63 MJ per kilogram.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "gravitational-potential-energy",
+    "potential-energy"
+   ]
+  },
+  {
    "id": "grazing-food-chain",
    "word": "grazing food chain",
    "kind": "term",
@@ -2864,6 +2917,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The energy −GMm/r of a body and a planet at the distance r, with zero at infinity; near the ground its change is mgh.",
+     "example": "The gravitational potential energy of a satellite is negative.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

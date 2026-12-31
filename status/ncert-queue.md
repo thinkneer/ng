@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 physics ch-07 · 2026-12-31 09:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -299,7 +298,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics ch-04 Laws of Motion (keph104)
 - [x] physics ch-05 Work, Energy and Power (keph105)
 - [x] physics ch-06 System of Particles and Rotational Motion (keph106)
-- [ ] physics ch-07 Gravitation (keph107)
+- [x] physics ch-07 Gravitation (keph107) · 31 Dec 2026
 - [ ] physics ch-08 to ch-14, one per run in book order (keph201 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
@@ -644,3 +643,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 06:40 UTC · Class 11 · physics ch-04 Laws of Motion · new chapter: 37 sections on one question (who pushes on it, and what is left over?), six puzzles, 33 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 10 new dictionary terms (+16 senses), 3 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-05 Work, Energy and Power (keph105)
 - 2026-12-31 07:34 UTC · Class 11 · physics ch-05 Work, Energy and Power · new chapter: 41 sections on one question (who gave energy, who took it, and where is it now?), six puzzles, 35 own drawings, 1 living graph, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 6 new dictionary terms (+16 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-06 System of Particles and Rotational Motion (keph106)
 - 2026-12-31 08:59 UTC · Class 11 · physics ch-06 System of Particles and Rotational Motion · new chapter: 41 sections on one question (how much, and how far out?), six puzzles, 32 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 8 new dictionary terms (+10 senses), 4 timeline events; no recipe (columns interleave); X: not searched · next: Class 11 physics ch-07 Gravitation (keph107)
+- 2026-12-31 09:34 UTC · Class 11 · physics ch-07 Gravitation · new chapter: 34 sections on one question (towards which centre, and how far from it?), six puzzles, 26 own drawings, 3 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 8 new dictionary terms (+13 senses), 3 timeline events; no recipe (columns interleave, some pages in a scrambled font); X: not searched · next: Class 11 physics ch-08 Mechanical Properties of Solids (keph201)

@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-07 Gravitation:** *towards which centre, and how far from it?* joins force, g, energy and orbits. Gold is only r, always drawn from the centre, so "h instead of R + h" is seen as wrong at once.
+- One drawing to scale (a station 400 km above a 6400 km radius) settles "no gravity in space" before any sentence does.
+- Energy as a well with zero at the rim: teach "below zero" first, the minus sign then needs no rule. K, V, E as bars +1, −2, −1.
+- `min(x, 1/x^2)` draws g inside and outside in one living graph.
+- keph107 has pages in a scrambled font: read those as pictures (`pdftoppm`). A one-letter dictionary link like `[[g|…]]` does not become a link: write the full term.
 - **31 Dec 2026, Class 11 Physics ch-06 Rotational Motion:** *how much, and how far out?* makes centre of mass, torque, inertia and angular momentum one idea: a quantity with a distance on it. Gold is only that distance.
 - Teach each turning law right after its straight twin and close with a swap table (x, m, F → θ, I, τ); then nine formulas cost one line.
 - One body part with real numbers (the forearm: 494 N to hold 5 kg) explains levers better than three classes of lever.
