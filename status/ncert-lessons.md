@@ -367,6 +367,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-01 Units and Measurements:** *compared with what, and how sure?* splits a list-like chapter into two ideas: the unit, and the doubtful digit. Dimensions then come as a map (one step right = times a length, one step down = divided by a time), so [M L² T⁻³] is a place, not a line to learn.
+- Dimensional analysis lands when it finds something: the mass drops out of the pendulum, then a graph lets the student slide k until it meets a real swing.
+- Pins cannot clear the words of a dense grid: turn such a figure into `ng-steps` that light one box at a time.
+- An equation inside a sentence may jump to its own line at 390 px and leave a comma behind: write short ones as plain text with non-breaking spaces.
+- keph101 interleaves its two columns in pdf.js: compare the first page of reflow with the page picture before spending time on a recipe.
 - **31 Dec 2026, Class 11 Chemistry ch-09 Hydrocarbons:** *which electrons can be reached?* sorts four families: held tight, open, open twice, shared. Markovnikov and the peroxide effect become one idea: whoever comes first joins the end carbon.
 - Preparations of alkanes as rows of beads (same, double, one less, less then double) replace four reactions to learn.
 - Write `R–R` and `R–H` with a word joiner after the dash (U+2060), or the last letter falls to the next line. Keep the space before % non-breaking.

@@ -1,0 +1,747 @@
+[
+ {
+  "id": "phy11-01-q01",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Base units",
+  "stem": "Which of these is **not** an SI base unit?",
+  "hint": "Which one is built from kg, m and s?",
+  "options": [
+   "ampere",
+   "candela",
+   "newton",
+   "mole"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) newton** It is a derived unit: 1 N = 1 kg m s⁻²."
+ },
+ {
+  "id": "phy11-01-q02",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Significant figures",
+  "stem": "The number of significant figures in 0.05020 m is",
+  "hint": "Front zeros are fakes; look at the end zero.",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 4** The digits 5, 0, 2, 0 count. The two zeros in front only place the point."
+ },
+ {
+  "id": "phy11-01-q03",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Adding with significant figures",
+  "stem": "The sum 25.3 g + 4.167 g + 0.85 g should be reported as",
+  "hint": "Which term has the fewest decimal places?",
+  "options": [
+   "30.317 g",
+   "30.32 g",
+   "30.3 g",
+   "30 g"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 30.3 g** The sum is 30.317 g. The first term is known to one decimal place only."
+ },
+ {
+  "id": "phy11-01-q04",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Least count",
+  "stem": "Which of these gives the most precise measurement of a length?",
+  "hint": "Find the least count of each.",
+  "options": [
+   "a metre scale with mm marks",
+   "vernier callipers with 20 divisions equal to 19 mm",
+   "a screw gauge of pitch 0.5 mm with 50 divisions",
+   "a method that counts wavelengths of light"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) a method that counts wavelengths of light** Least counts: 1 mm, 0.05 mm, 0.01 mm and about 0.0005 mm."
+ },
+ {
+  "id": "phy11-01-q05",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Dimensions",
+  "stem": "The dimensions of Planck’s constant h, from E = hν, are the same as those of",
+  "hint": "ν is a frequency, T⁻¹.",
+  "options": [
+   "energy",
+   "angular momentum",
+   "force",
+   "power"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) angular momentum** [h] = [M L² T⁻²] ÷ [T⁻¹] = [M L² T⁻¹], the same as mass × speed × distance."
+ },
+ {
+  "id": "phy11-01-q06",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Error in a power",
+  "stem": "The side of a cube is measured with an error of 2 %. The error in its volume is",
+  "hint": "V is the side to the third power.",
+  "options": [
+   "2 %",
+   "4 %",
+   "6 %",
+   "8 %"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 6 %** ΔV/V = 3 × 2 % = 6 %."
+ },
+ {
+  "id": "phy11-01-q07",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Homogeneity",
+  "stem": "A displacement is x = A + Bt + Ct³, with t in seconds and x in metres. The unit of C is",
+  "hint": "Ct³ must be a length.",
+  "options": [
+   "m s⁻¹",
+   "m s⁻²",
+   "m s⁻³",
+   "m s³"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) m s⁻³** [C] = [L] ÷ [T³], so m s⁻³."
+ },
+ {
+  "id": "phy11-01-q08",
+  "chapter": "ch-01",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Dimensionless quantities",
+  "stem": "Which pair has the same dimensions?",
+  "hint": "Write each one with M, L and T.",
+  "options": [
+   "work and power",
+   "pressure and surface tension",
+   "impulse and momentum",
+   "angle and frequency"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) impulse and momentum** Impulse = force × time = [M L T⁻¹], the same as mass × velocity."
+ },
+ {
+  "id": "phy11-01-q09",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Dimensionally correct",
+  "stem": "**Assertion (A):** The equation s = ut + at² is certainly correct because it is dimensionally correct.<br>**Reason (R):** A dimensional check cannot find a wrong number such as a missing ½.",
+  "hint": "Does passing the test prove an equation?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the true equation has ½at². R is true, and it is the reason why the check proves nothing here."
+ },
+ {
+  "id": "phy11-01-q10",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Averaging",
+  "stem": "**Assertion (A):** Taking the mean of many readings removes the zero error of a screw gauge.<br>**Reason (R):** Random errors are equally likely to be positive and negative.",
+  "hint": "Is a zero error random?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: a zero error shifts every reading the same way, so the mean keeps it. R is true."
+ },
+ {
+  "id": "phy11-01-q11",
+  "chapter": "ch-01",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Light year",
+  "stem": "**Assertion (A):** The light year is a unit of distance.<br>**Reason (R):** Light travels at the same speed in vacuum always, so a time fixes a distance.",
+  "hint": "Speed × time gives what?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true. Because c is constant, the distance covered in one year, 9.47 × 10¹⁵ m, can serve as a unit."
+ },
+ {
+  "id": "phy11-01-q12",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Constants of a gas equation",
+  "stem": "In the equation (P + a/V²)(V − b) = RT, P is pressure and V is volume. Find the dimensions of a and b.",
+  "hint": "Only like quantities can be added or subtracted.",
+  "scheme": [
+   {
+    "step": "[b] with reason",
+    "marks": 1
+   },
+   {
+    "step": "[a]",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nb is <u>subtracted from V</u>, so<br><mark>[b] = [L³]</mark>\n\na/V² is <u>added to P</u>, so [a] = [P][V²]\n\n[a] = [M L⁻¹ T⁻²][L⁶]\n\n<mark>[a] = [M L⁵ T⁻²]</mark>\n\n:::tip Your answer must contain\n- the principle of homogeneity, named\n- V² = L⁶\n:::\n\n**Marks are lost for:** writing [V²] as L², or giving [a] the dimensions of pressure."
+ },
+ {
+  "id": "phy11-01-q13",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Unit conversion",
+  "stem": "Convert a surface tension of 72 dyne cm⁻¹ into N m⁻¹. (1 N = 10⁵ dyne)",
+  "hint": "Change dyne and cm one after the other.",
+  "scheme": [
+   {
+    "step": "dyne to newton",
+    "marks": 1
+   },
+   {
+    "step": "cm to m and result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n72 dyne = 72 × 10⁻⁵ N<br>1 cm = 10⁻² m\n\n$\\dfrac{72\\times10^{-5}\\ \\text{N}}{10^{-2}\\ \\text{m}}$\n\n<mark>= 7.2 × 10⁻² N m⁻¹</mark>\n\n:::tip Your answer must contain\n- both conversions shown\n- the cm stands below the line, so its factor divides\n:::\n\n**Marks are lost for:** multiplying by 10⁻² instead of dividing."
+ },
+ {
+  "id": "phy11-01-q14",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Zero error",
+  "stem": "A screw gauge has a pitch of 0.5 mm and 50 divisions. Closed, it reads −0.03 mm. On a wire it reads 2.18 mm. Find the least count and the true diameter.",
+  "hint": "Subtract the zero error with its sign.",
+  "scheme": [
+   {
+    "step": "Least count",
+    "marks": 1
+   },
+   {
+    "step": "True diameter",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n**Least count** = <u>pitch ÷ divisions</u> = 0.5 mm ÷ 50 = <mark>0.01 mm</mark>\n\n**True diameter** = reading − zero error<br>= 2.18 − (−0.03)\n\n<mark>= 2.21 mm</mark>\n\n:::tip Your answer must contain\n- the formula for least count\n- the sign of the zero error\n:::\n\n**Marks are lost for:** writing 2.15 mm: minus minus is plus."
+ },
+ {
+  "id": "phy11-01-q15",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 1,
+  "label": "NCERT-based",
+  "topic": "Fair comparison",
+  "stem": "“A proton is heavy.” (a) Why is this statement meaningless as it stands? (b) Rewrite it twice, so that it becomes true once and false once. (m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)",
+  "hint": "Heavy compared with what?",
+  "scheme": [
+   {
+    "step": "Reason",
+    "marks": 1
+   },
+   {
+    "step": "Two comparisons",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n(a) Mass has a dimension. It is large or small only <u>compared with a standard</u>, and none is named.\n\n(b) True: <mark>a proton is about 1800 times as heavy as an electron.</mark><br>False: a proton is heavy compared with a grain of dust.\n\n:::tip Your answer must contain\n- the word “standard” or “compared with”\n- one true and one false sentence\n:::\n\n**Marks are lost for:** rewriting without any comparison."
+ },
+ {
+  "id": "phy11-01-q16",
+  "chapter": "ch-01",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Limitations",
+  "stem": "State any four limitations of dimensional analysis.",
+  "hint": "Numbers, sums, special functions, how many causes.",
+  "scheme": [
+   {
+    "step": "Any two points",
+    "marks": 1
+   },
+   {
+    "step": "Two more points",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n1. It cannot give <u>dimensionless constants</u> such as ½ or 2π.\n2. It fails if the formula is a <u>sum</u> of terms, such as s = ut + ½at².\n3. It cannot find formulas with <u>sin, log or exponential</u> functions.\n4. In mechanics it works for <u>at most three</u> independent quantities.\n\n<mark>It can prove an equation wrong, never right.</mark>\n\n:::tip Your answer must contain\n- four separate points\n- one example\n:::\n\n**Marks are lost for:** four versions of the same point."
+ },
+ {
+  "id": "phy11-01-q17",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Density with its error",
+  "stem": "A small block has mass 25.0 ± 0.1 g and volume 10.0 ± 0.1 cm³. (a) Find its density. (b) Find the per cent error and write the result with its error. (c) Which measurement should be improved first?",
+  "hint": "Relative errors add, also in a quotient.",
+  "scheme": [
+   {
+    "step": "Density",
+    "marks": 1
+   },
+   {
+    "step": "1.4 % and ± 0.04",
+    "marks": 1
+   },
+   {
+    "step": "Volume, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** m = 25.0 ± 0.1 g, V = 10.0 ± 0.1 cm³<br>**To find:** ρ and Δρ<br>**Formula:** ρ = m/V, Δρ/ρ = <u>Δm/m + ΔV/V</u>\n\n**Solution:**\n\n(a) ρ = 25.0 ÷ 10.0 = 2.50 g cm⁻³\n\n(b) Δm/m = 0.1/25.0 = 0.4 %<br>ΔV/V = 0.1/10.0 = 1.0 %<br>Total: 1.4 %\n\n1.4 % of 2.50 = 0.035, about 0.04\n\n<mark>ρ = 2.50 ± 0.04 g cm⁻³</mark>\n\n(c) The <u>volume</u>: it brings 1.0 % of the 1.4 %.\n\n:::tip Your answer must contain\n- errors added, not subtracted\n- final form value ± error with unit\n:::\n\n**Marks are lost for:** subtracting the two relative errors because the formula has a division."
+ },
+ {
+  "id": "phy11-01-q18",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Consistency of an equation",
+  "stem": "(a) State the principle of homogeneity of dimensions. (b) Use it to test v² = u² + 2as. (c) Does the test prove the equation?",
+  "hint": "Test every term by itself.",
+  "scheme": [
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Three terms",
+    "marks": 1
+   },
+   {
+    "step": "Limitation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a)** In a correct equation <u>every term has the same dimensions</u>.\n\n**(b)** [v²] = [L T⁻¹]² = [L² T⁻²]\n\n[u²] = [L² T⁻²]\n\n[2as] = [L T⁻²][L] = [L² T⁻²]\n\n<mark>All terms agree: dimensionally correct.</mark>\n\n**(c)** No. v² = u² + 5as would pass as well. <u>The number cannot be tested.</u>\n\n:::tip Your answer must contain\n- three terms, each worked out\n- the word “dimensionally”\n:::\n\n**Marks are lost for:** writing only “LHS = RHS” without the dimensions of each term."
+ },
+ {
+  "id": "phy11-01-q19",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Area and volume with significant figures",
+  "stem": "A metal sheet is 3.125 m long, 1.04 m wide and 1.52 cm thick. Find the area of one face and the volume to the correct significant figures.",
+  "hint": "Change cm to m first. Find the poorest factor.",
+  "scheme": [
+   {
+    "step": "Conversion",
+    "marks": 1
+   },
+   {
+    "step": "Area",
+    "marks": 1
+   },
+   {
+    "step": "Volume",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\n**Given:** l = 3.125 m (4 s.f.), b = 1.04 m (3 s.f.), t = 1.52 cm = 0.0152 m (3 s.f.)\n\n**Area** = l × b = 3.125 × 1.04 = 3.25 m²\n\n<mark>A = 3.25 m²</mark> (3 s.f.)\n\n**Volume** = l × b × t = 3.25 × 0.0152 = 0.0494 m³\n\n<mark>V = 4.94 × 10⁻² m³</mark> (3 s.f.)\n\nThe <u>factor with the fewest significant figures</u> decides: three.\n\n:::tip Your answer must contain\n- thickness in metre\n- the rule in words\n:::\n\n**Marks are lost for:** mixing metre and centimetre, or copying all calculator digits."
+ },
+ {
+  "id": "phy11-01-q20",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "One mole of nitrogen",
+  "stem": "Take a nitrogen molecule as a ball of radius 1.9 Å. (a) Find the volume of the molecules in one mole. (b) One mole of the gas fills 22.7 L at 0 °C and 1 bar. Find the ratio of the two volumes. (c) What does the ratio tell you? (N_A = 6.02 × 10²³)",
+  "hint": "Volume of one ball times Avogadro’s number.",
+  "scheme": [
+   {
+    "step": "Molecules",
+    "marks": 1
+   },
+   {
+    "step": "Ratio",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**(a)** One molecule: V = (4/3)πr³\n\n= (4/3) × 3.14 × (1.9 × 10⁻¹⁰)³ = 2.87 × 10⁻²⁹ m³\n\nOne mole: × 6.02 × 10²³ = <mark>1.7 × 10⁻⁵ m³</mark>\n\n**(b)** 22.7 × 10⁻³ ÷ 1.7 × 10⁻⁵ = <mark>about 1.3 × 10³</mark>\n\n**(c)** Only about <u>one part in 1300</u> of a gas is molecule. The rest is empty space, so gases are easy to compress.\n\n:::tip Your answer must contain\n- Å and litre changed to SI\n- the meaning of the ratio\n:::\n\n**Marks are lost for:** forgetting the cube of 10⁻¹⁰."
+ },
+ {
+  "id": "phy11-01-q21",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Force on a falling ball",
+  "stem": "The drag F on a small ball in a thick liquid depends on its radius r, its speed v and the viscosity η of the liquid, [M L⁻¹ T⁻¹]. Find the formula by dimensions.",
+  "hint": "Three unknown powers, three equations.",
+  "scheme": [
+   {
+    "step": "Product of powers",
+    "marks": 1
+   },
+   {
+    "step": "Three equations",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes*\n\nLet F = k ηˣ rʸ vᶻ, k a number.\n\n[M L T⁻²] = [M L⁻¹ T⁻¹]ˣ [L]ʸ [L T⁻¹]ᶻ\n\n<u>Compare the powers</u>\n\nM: 1 = x<br>L: 1 = −x + y + z<br>T: −2 = −x − z\n\nSo x = 1, z = 1, y = 1.\n\n<mark>F = k η r v</mark>\n\nExperiment and theory give k = 6π (Stokes).\n\n:::tip Your answer must contain\n- the product with k\n- three equations\n:::\n\n**Marks are lost for:** forgetting k, or claiming that 6π comes from the dimensions."
+ },
+ {
+  "id": "phy11-01-q22",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Density of a planet",
+  "stem": "Jupiter has mass 1.90 × 10²⁷ kg and radius 7.0 × 10⁷ m. (a) Before calculating, guess: is its density like a rock (about 3000 kg m⁻³), like water, or like air? (b) Calculate it. (c) What does the answer suggest?",
+  "hint": "Density is mass over volume.",
+  "scheme": [
+   {
+    "step": "Volume",
+    "marks": 1
+   },
+   {
+    "step": "Density",
+    "marks": 1
+   },
+   {
+    "step": "Meaning",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes*\n\n**(b)** V = (4/3)πr³ = (4/3) × 3.14 × (7.0 × 10⁷)³ = 1.44 × 10²⁴ m³\n\nρ = m/V = 1.90 × 10²⁷ ÷ 1.44 × 10²⁴\n\n<mark>ρ = 1.3 × 10³ kg m⁻³</mark>\n\n**(a), (c)** That is close to <u>water</u>, far below rock and a thousand times denser than air. Jupiter is made mostly of light gases, <u>pressed together by its own weight</u>.\n\n:::tip Your answer must contain\n- radius cubed, with its power of ten\n- 2 significant figures\n:::\n\n**Marks are lost for:** (7.0 × 10⁷)³ written as 7.0³ × 10⁷."
+ },
+ {
+  "id": "phy11-01-q23",
+  "chapter": "ch-01",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A new system of units",
+  "stem": "In a new system the unit of mass is 10 kg, of length 100 m and of time 1 minute. Find the value of 1 joule in this system.",
+  "hint": "Energy is M L² T⁻².",
+  "scheme": [
+   {
+    "step": "Dimensions of energy",
+    "marks": 1
+   },
+   {
+    "step": "Substitution",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** [energy] = [M L² T⁻²], so a = 1, b = 2, c = −2<br>**Formula:** n₂ = n₁(M₁/M₂)ᵃ(L₁/L₂)ᵇ(T₁/T₂)ᶜ\n\n$n_2=1\\times\\dfrac{1}{10}\\times\\left(\\dfrac{1}{100}\\right)^2\\times\\left(\\dfrac{1}{60}\\right)^{-2}$\n\n= 10⁻¹ × 10⁻⁴ × 3600\n\n<mark>n₂ = 3.6 × 10⁻²</mark>\n\nSo 1 J = <u>0.036 new units</u>.\n\n:::tip Your answer must contain\n- old unit over new unit\n- (1/60)⁻² = 3600\n:::\n\n**Marks are lost for:** turning the ratio M₁/M₂ upside down."
+ },
+ {
+  "id": "phy11-01-q24",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A narrowed artery",
+  "stem": "Doctors listen for blood rushing through a narrowed artery. The volume of blood that flows each second, Q, depends on the pressure drop in each metre, p (pressure ÷ length), on the radius r of the vessel and on the viscosity η of the blood, [M L⁻¹ T⁻¹]. With dimensions alone one can find how strongly the radius matters.",
+  "hint": "Q is a volume per time.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Write the dimensions of Q and of p.",
+    "model_answer": "[Q] = <mark>[L³ T⁻¹]</mark>\n\n[p] = [M L⁻¹ T⁻²] ÷ [L] = <mark>[M L⁻² T⁻²]</mark>",
+    "scheme": [
+     {
+      "step": "Both correct",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Why must the powers of p and η be equal and opposite?",
+    "model_answer": "Q contains <u>no mass</u>. p and η each have one power of M, so <mark>they can only cancel each other</mark>: Q depends on p/η.",
+    "scheme": [
+     {
+      "step": "No M in Q",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Find how Q depends on r. By what factor does the flow fall when the radius is halved and p stays the same?",
+    "model_answer": "Q = k (p/η) rⁿ and [p/η] = [L⁻¹ T⁻¹]\n\n[L³ T⁻¹] = [L⁻¹ T⁻¹][Lⁿ], so <u>n = 4</u>\n\nQ = k p r⁴/η\n\nHalf the radius: (½)⁴ = <mark>1/16 of the flow</mark>",
+    "scheme": [
+     {
+      "step": "n = 4",
+      "marks": 1
+     },
+     {
+      "step": "1/16",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one line for (A), 2 for (B), 6 for (C) · 7 minutes*\n\n**(A)** [Q] = <mark>[L³ T⁻¹]</mark>\n\n[p] = [M L⁻¹ T⁻²] ÷ [L] = <mark>[M L⁻² T⁻²]</mark>\n\n**(B)** Q contains <u>no mass</u>. p and η each have one power of M, so <mark>they can only cancel each other</mark>: Q depends on p/η.\n\n**(C)** Q = k (p/η) rⁿ and [p/η] = [L⁻¹ T⁻¹]\n\n[L³ T⁻¹] = [L⁻¹ T⁻¹][Lⁿ], so <u>n = 4</u>\n\nQ = k p r⁴/η\n\nHalf the radius: (½)⁴ = <mark>1/16 of the flow</mark>\n\n:::tip Your answer must contain\n- p as pressure per length\n- the fourth power\n- factor 1/16\n:::\n\n**Marks are lost for:** taking p as a plain pressure, which gives the third power."
+ },
+ {
+  "id": "phy11-01-q25",
+  "chapter": "ch-01",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Timing a swing",
+  "stem": "Asha wants the time of one swing of a pendulum. Her stopwatch shows steps of 0.1 s. Her thumb adds a doubt of 0.2 s to every timing, whether she times one swing or many. One swing of her pendulum takes about 2 s. Its length is 100.0 ± 0.1 cm.",
+  "hint": "The doubt of a timing is shared by all the swings in it.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the per cent doubt in the time if she times one swing only.",
+    "model_answer": "0.2 ÷ 2 = <mark>10 %</mark>",
+    "scheme": [
+     {
+      "step": "10 %",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "She times 50 swings: 100.4 s. Find the time of one swing and its doubt.",
+    "model_answer": "T = 100.4 ÷ 50 = <u>2.008 s</u>\n\nΔT = 0.2 ÷ 50 = <mark>0.004 s</mark>, that is 0.2 %",
+    "scheme": [
+     {
+      "step": "2.008 ± 0.004 s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "Calculate g = 4π²l/T² with its doubt. (π² = 9.87)",
+    "model_answer": "g = 4 × 9.87 × 1.000 ÷ 2.008² = <u>9.79 m s⁻²</u>\n\nΔg/g = 0.1 % + 2 × 0.2 % = 0.5 %\n\n0.5 % of 9.79 is 0.05\n\n<mark>g = 9.79 ± 0.05 m s⁻²</mark>",
+    "scheme": [
+     {
+      "step": "9.79",
+      "marks": 1
+     },
+     {
+      "step": "0.5 % and ± 0.05",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: one or two lines for (A) and (B), 5 for (C) · 7 minutes*\n\n**(A)** 0.2 ÷ 2 = <mark>10 %</mark>\n\n**(B)** T = 100.4 ÷ 50 = <u>2.008 s</u>\n\nΔT = 0.2 ÷ 50 = <mark>0.004 s</mark>, that is 0.2 %\n\n**(C)** g = 4 × 9.87 × 1.000 ÷ 2.008² = <u>9.79 m s⁻²</u>\n\nΔg/g = 0.1 % + 2 × 0.2 % = 0.5 %\n\n0.5 % of 9.79 is 0.05\n\n<mark>g = 9.79 ± 0.05 m s⁻²</mark>\n\n:::tip Your answer must contain\n- doubt divided by 50\n- T counted twice\n- value ± doubt with unit\n:::\n\n**Marks are lost for:** forgetting the factor 2 for T²."
+ },
+ {
+  "id": "phy11-01-q26",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Method of dimensions",
+  "stem": "(a) What is meant by the dimensions of a physical quantity? (b) The time period T of a simple pendulum may depend on its length l, the mass m of the bob and g. Derive the relation by the method of dimensions. (c) What can this method not tell us? (d) The length is made four times as large. What happens to T?",
+  "hint": "Write T as a product of powers.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Product and dimensions",
+    "marks": 1
+   },
+   {
+    "step": "Powers solved",
+    "marks": 1
+   },
+   {
+    "step": "Formula, k not known",
+    "marks": 1
+   },
+   {
+    "step": "T doubles",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** The <u>powers</u> to which the base quantities must be raised to represent it. Force, for example: [M L T⁻²].\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 184\" role=\"img\" aria-label=\"Two pendulums of one length with a small and a large bob\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M30,24L310,24\" stroke-width=\"3\" /><path d=\"M110,24L110,150\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><path d=\"M110,24L61.1,133.6\" stroke-width=\"1.6\" /><circle cx=\"61.1\" cy=\"133.6\" r=\"11\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"61.1\" cy=\"133.6\" r=\"11\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M240,24L240,150\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><path d=\"M240,24L191.1,133.6\" stroke-width=\"1.6\" /><circle cx=\"191.1\" cy=\"133.6\" r=\"17\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><circle cx=\"191.1\" cy=\"133.6\" r=\"17\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"66\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">l</text><text x=\"28\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">m</text><text x=\"150\" y=\"140\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">big m</text><path d=\"M300,60L300,108M302.6,102.6L300,108L297.4,102.6\" stroke-width=\"2\" stroke=\"#E0B400\"/><text x=\"300\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">g</text><text x=\"180\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">same length, same time for a swing</text>\n</svg>\n<figcaption>T may depend on l, m and g.</figcaption>\n</figure>\n\nLet T = k lˣ mʸ gᶻ, k a number without dimensions.\n\n[T] = [L]ˣ [M]ʸ [L T⁻²]ᶻ = [M]ʸ [L]ˣ⁺ᶻ [T]⁻²ᶻ\n\n<u>Compare the powers</u>\n\nM: y = 0<br>L: x + z = 0<br>T: −2z = 1\n\nSo z = −½, x = ½, y = 0.\n\n$$\\boxed{T=k\\sqrt{\\frac{l}{g}}}$$\n\nThe period <mark>does not depend on the mass</mark>.\n\n**(c)** The value of k. Experiment gives k = 2π.\n\n**(d)** T ∝ √l, so √4 = 2: <mark>T doubles</mark>.\n\n:::tip Your answer must contain\n- the product of powers with k\n- three equations\n- the result with k\n:::\n\n**Marks are lost for:** writing 2π as if dimensions had given it."
+ },
+ {
+  "id": "phy11-01-q27",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Combination of errors",
+  "stem": "(a) Show that the relative errors add when two measured quantities are multiplied. (b) The resistance of a wire gives its resistivity by ρ = πr²R/l. The errors are 1 % in r, 2 % in R and 0.5 % in l. Find the error in ρ. (c) Which quantity should be measured more carefully, and with which instrument?",
+  "hint": "Start with the largest possible product.",
+  "scheme": [
+   {
+    "step": "Largest value multiplied out",
+    "marks": 1
+   },
+   {
+    "step": "Small term left out",
+    "marks": 1
+   },
+   {
+    "step": "Final rule",
+    "marks": 1
+   },
+   {
+    "step": "4.5 %",
+    "marks": 1
+   },
+   {
+    "step": "Radius, screw gauge",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a sketch · 10 minutes*\n\n**(a)** Let A = l b, with errors Δl and Δb.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"A rectangle grows by a thin strip along each side when both sides are a little longer\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"60\" y=\"40\" width=\"190\" height=\"80\" rx=\"0\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"60\" y=\"40\" width=\"190\" height=\"80\" rx=\"0\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"24\" width=\"190\" height=\"16\" rx=\"0\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.9\"/><rect x=\"250\" y=\"40\" width=\"20\" height=\"80\" rx=\"0\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"0.9\"/><rect x=\"250\" y=\"24\" width=\"20\" height=\"16\" stroke-dasharray=\"3 2\" stroke-width=\"1\"/><path d=\"M60,136L250,136M245.5,133.8L250,136L245.5,138.2\" stroke-width=\"1.1\"/><path d=\"M250,136L60,136M64.5,138.2L60,136L64.5,133.8\" stroke-width=\"1.1\"/><text x=\"155\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">l</text><path d=\"M44,40L44,120M46.2,115.5L44,120L41.8,115.5\" stroke-width=\"1.1\"/><path d=\"M44,120L44,40M41.8,44.5L44,40L46.2,44.5\" stroke-width=\"1.1\"/><text x=\"30\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">b</text><text x=\"290\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Δl</text><path d=\"M282,128L262,112\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"30\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Δb</text><path d=\"M42,26L64,31\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"155\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">area l × b</text><text x=\"155\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">strip l × Δb</text><text x=\"312\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">strip</text><text x=\"312\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">b × Δl</text>\n</svg>\n<figcaption>The error in the area: two strips and a tiny corner.</figcaption>\n</figure>\n\nA + ΔA = (l + Δl)(b + Δb)<br>= lb + l Δb + b Δl + <u>Δl Δb</u>\n\nThe last term is a product of two small quantities and is left out.\n\nΔA = l Δb + b Δl\n\nDivide by A = lb:\n\n$$\\boxed{\\frac{\\Delta A}{A}=\\frac{\\Delta l}{l}+\\frac{\\Delta b}{b}}$$\n\n**(b)** π is exact.\n\nΔρ/ρ = <u>2</u>(Δr/r) + ΔR/R + Δl/l\n\n= 2 × 1 % + 2 % + 0.5 %\n\n<mark>= 4.5 %</mark>\n\n**(c)** The <u>radius</u>: its error counts twice, and the wire is thin. Use a <mark>screw gauge</mark>, at several places along the wire.\n\n:::tip Your answer must contain\n- the small product left out, with reason\n- factor 2 for r\n- error of l added\n:::\n\n**Marks are lost for:** subtracting the error of l because l is below the line."
+ },
+ {
+  "id": "phy11-01-q28",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Significant figures",
+  "stem": "(a) Define significant figures. (b) State the rules for zeros, with one example each. (c) Write 4700 mm, measured with a mm scale, so that nobody can mistake its significant figures. (d) Evaluate (3.42 × 2.1) and (3.42 + 2.1) to the correct figures. (e) Why does a change of units not change the number of significant figures?",
+  "hint": "Different rules for × and for +.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Rules for zeros",
+    "marks": 1
+   },
+   {
+    "step": "Scientific notation",
+    "marks": 1
+   },
+   {
+    "step": "7.2 and 5.5",
+    "marks": 1
+   },
+   {
+    "step": "Reason in (e)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** All digits known <u>with certainty plus the first uncertain digit</u>.\n\n**(b)**\n- Zeros between non-zero digits count: 2.05 has 3.\n- Zeros in front do not count: 0.0032 has 2.\n- End zeros after a decimal point count: 3.500 has 4.\n- End zeros without a decimal point do not count: 12300 has 3.\n\n**(c)** <mark>4.700 × 10³ mm</mark>: four significant figures.\n\n**(d)** 3.42 × 2.1 = 7.182 → <mark>7.2</mark> (fewest significant figures: 2)\n\n3.42 + 2.1 = 5.52 → <mark>5.5</mark> (fewest decimal places: 1)\n\n**(e)** The digits come from the <u>instrument</u>. A new unit only moves the decimal point; nothing new is measured.\n\n:::tip Your answer must contain\n- definition with “uncertain digit”\n- four rules, four examples\n- both rules in (d) named\n:::\n\n**Marks are lost for:** using the rule for products in a sum."
+ },
+ {
+  "id": "phy11-01-q29",
+  "chapter": "ch-01",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Vernier callipers",
+  "stem": "(a) Draw the scales of vernier callipers reading 2.46 cm. (b) Ten vernier divisions equal nine main divisions of 1 mm. Derive the least count. (c) With the jaws closed, vernier line 3 meets a main line and the vernier zero is to the right of the main zero. The callipers read 2.46 cm on a rod. Find its true diameter. (d) Why are 100 readings better than 5? What can they not repair?",
+  "hint": "Least count = main division − vernier division.",
+  "scheme": [
+   {
+    "step": "Diagram",
+    "marks": 1
+   },
+   {
+    "step": "Least count",
+    "marks": 1
+   },
+   {
+    "step": "Zero error +0.03 cm",
+    "marks": 1
+   },
+   {
+    "step": "2.43 cm",
+    "marks": 1
+   },
+   {
+    "step": "Random and systematic",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a diagram · 10 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Vernier scale: its zero stands past 2.4 cm and its sixth line meets a line of the main scale\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"12\" y=\"40\" width=\"316\" height=\"40\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"12\" y=\"40\" width=\"316\" height=\"40\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.06\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M20,80L20,70\" stroke-width=\"1.1\" /><path d=\"M42,80L42,70\" stroke-width=\"1.1\" /><path d=\"M64,80L64,65\" stroke-width=\"1.1\" /><path d=\"M86,80L86,70\" stroke-width=\"1.1\" /><path d=\"M108,80L108,70\" stroke-width=\"1.1\" /><path d=\"M130,80L130,70\" stroke-width=\"1.1\" /><path d=\"M152,80L152,70\" stroke-width=\"1.1\" /><path d=\"M174,80L174,60\" stroke-width=\"1.1\" /><path d=\"M196,80L196,70\" stroke-width=\"1.1\" /><path d=\"M218,80L218,70\" stroke-width=\"1.1\" /><path d=\"M240,80L240,70\" stroke-width=\"1.1\" /><path d=\"M262,80L262,70\" stroke-width=\"1.1\" /><path d=\"M284,80L284,65\" stroke-width=\"1.1\" /><path d=\"M306,80L306,70\" stroke-width=\"1.1\" /><text x=\"174\" y=\"55\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"297.2\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">cm</text><rect x=\"41.2\" y=\"80\" width=\"228\" height=\"44\" rx=\"2\" stroke=\"none\" fill=\"var(--surface, #fff)\"/><rect x=\"41.2\" y=\"80\" width=\"228\" height=\"44\" rx=\"2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M55.2,80L55.2,96\" stroke-width=\"1.1\" /><text x=\"55.2\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0</text><path d=\"M75,80L75,90\" stroke-width=\"1.1\" /><path d=\"M94.8,80L94.8,90\" stroke-width=\"1.1\" /><path d=\"M114.6,80L114.6,90\" stroke-width=\"1.1\" /><path d=\"M134.4,80L134.4,90\" stroke-width=\"1.1\" /><path d=\"M154.2,80L154.2,96\" stroke-width=\"1.1\" /><text x=\"154.2\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M174,80L174,90\" stroke-width=\"1.1\" /><path d=\"M193.8,80L193.8,90\" stroke-width=\"1.1\" /><path d=\"M213.6,80L213.6,90\" stroke-width=\"1.1\" /><path d=\"M233.4,80L233.4,90\" stroke-width=\"1.1\" /><path d=\"M253.2,80L253.2,96\" stroke-width=\"1.1\" /><text x=\"253.2\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">10</text><path d=\"M174,60L174,96\" stroke=\"#E0B400\" stroke-width=\"3\" /><text x=\"152\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\"></text><path d=\"M55.2,128L55.2,98\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"20\" y=\"144\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">zero is just past 2.4 cm</text><text x=\"328\" y=\"144\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">line 6 meets a line</text><path d=\"M184,132L176,99\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"12\" y=\"30\" font-size=\"11.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">main scale, 1 mm steps</text><text x=\"328\" y=\"30\" font-size=\"11.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">vernier below it, 0.9 mm steps</text>\n</svg>\n<figcaption>Main reading 2.4 cm; vernier line 6 meets a main line.</figcaption>\n</figure>\n\n**(b)** 10 VSD = 9 MSD, so 1 VSD = 0.9 mm\n\nLC = <u>1 MSD − 1 VSD</u> = 1 − 0.9\n\n<mark>LC = 0.1 mm = 0.01 cm</mark>\n\n**(c)** The zero is to the right: a <u>positive</u> zero error of 3 × 0.01 = +0.03 cm.\n\nTrue diameter = 2.46 − 0.03 = <mark>2.43 cm</mark>\n\n**(d)** <u>Random errors</u> are positive as often as negative, so in the mean of many readings they nearly cancel. A <u>systematic error</u>, such as the zero error, stays.\n\n:::tip Your answer must contain\n- main scale, vernier zero and meeting line in the diagram\n- LC with unit\n- sign of the zero error\n:::\n\n**Marks are lost for:** adding a positive zero error."
+ }
+]

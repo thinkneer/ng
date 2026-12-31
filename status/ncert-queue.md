@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 physics setup + ch-01 · 2026-12-31 03:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -293,7 +292,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] chemistry ch-07 Redox Reactions (kech201; no recipe, text partly garbled) · 31 Dec 2026
 - [x] chemistry ch-08 (kech202) · 31 Dec 2026
 - [x] chemistry ch-09 (kech203) · 31 Dec 2026
-- [ ] physics setup + ch-01 Units and Measurements (keph101)
+- [x] physics setup + ch-01 Units and Measurements (31 Dec 2026; keph101; no recipe, see *Ideas for the Site chat*)
 - [ ] physics ch-02 to ch-14, one per run in book order (keph102 to keph107, then keph201 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
@@ -386,6 +385,7 @@ _English Core texts: one text per run, recipe + gaps, never the text itself._
 - [hold] hindi-elective about-antral, then Antral 2 chapters (lhan1)
 
 ## Ideas for the Site chat
+- 31 Dec 2026: **keph101 (Class 11 Physics ch-01) reflows badly**: pdf.js returns its two columns line by line in turn on pages 3 to 9, with or without `columns`, so the chapter has no `book.json`. A column splitter that sorts by position would fix it. Test keph102 onwards before writing a recipe.
 - 30 Dec 2026: **kech104 (Class 11 Chemistry ch-04) reads garbled in pdf.js**: the font map of the 2026–27 reprint swaps letters for digits ("7he") and drops numbers, so the reflowed book is unreadable and the chapter has no `book.json`. Until a reader fix (or a new reprint), the student reads the printed pages. Check kech105 onwards for the same font before writing a recipe.
 - 25 Dec 2026, fixed: the unit colour of drawings (`svg .u`, `svg .uf`) now sits in `styles/components.css`, which every page loads, so shapes on Sheets and in model answers no longer come out black or vanish. A `class="uf"` shape needs no `fill` attribute.
 - 25 Dec 2026: in Read at 390 px, an inline formula that meets the end of a line is sometimes put on a line of its own, with the comma or colon after it alone on the next line (Physics ch-02: *Taking U = 0 at θ = 90°:*, *V = Ed = Qd/Aε₀,*). `.math-wide` in `app/markdown.js` seems to be set for formulas that would fit on a fresh line.
@@ -631,3 +631,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 00:38 UTC · Class 11 · chemistry ch-07 Redox Reactions · new chapter: 28 sections, 15 drawings, 1 living graph, 29 questions, 15 cards, Sheets page, 5 videos, 11 new dictionary terms, 3 timeline events; no recipe (kech201 partly garbled) · next: Class 11 chemistry ch-08
 - 2026-12-31 01:40 UTC · Class 11 · chemistry ch-08 Organic Chemistry: Some Basic Principles and Techniques · new chapter: about 40 sections on one question (who are you, molecule?), six puzzles, about 32 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 24 new dictionary terms, 4 timeline events; no recipe (kech202 garbled); X: not searched · next: Class 11 Chemistry ch-09 Hydrocarbons (kech203)
 - 2026-12-31 02:56 UTC · Class 11 · chemistry ch-09 Hydrocarbons · new chapter: 34 sections on one question (which electrons can be reached?), six puzzles, 23 own drawings, 1 living graph, 29 questions, 15 cards, Sheets page, 5 videos, 22 new dictionary terms, 4 timeline events; no recipe (scrambled font in kech203) · Class 11 Chemistry complete · next: Class 11 physics setup + ch-01 (keph101)
+- 2026-12-31 03:41 UTC · Class 11 · physics setup + ch-01 Units and Measurements · new subject (14 chapters listed, provisional pattern, timeline of 6 events) and new chapter: 37 sections on one question (compared with what, and how sure?), six puzzles, about 20 own drawings, 2 living graphs, 29 questions, 15 cards, Sheets page (1 derivation, 3 famous problems), 6 videos, 9 new dictionary terms (+3 senses); no recipe (columns interleave) · next: Class 11 physics ch-02 Motion in a Straight Line (keph102)

@@ -1,0 +1,180 @@
+[
+ {
+  "id": "two-questions",
+  "kind": "figure",
+  "title": "One desk, two units",
+  "svg": "ref: notes#spans",
+  "back": "Bigger unit, smaller number: n₁u₁ = n₂u₂. A result is always number × unit.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "angles",
+  "kind": "figure",
+  "title": "Two angles",
+  "svg": "ref: notes#angles",
+  "back": "θ = arc ÷ radius, in radian. Ω = area ÷ radius², in steradian. Both without dimensions.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cubed",
+  "kind": "figure",
+  "title": "Squares and cubes of units",
+  "svg": "ref: notes#cube",
+  "back": "1 cm² = 100 mm², 1 cm³ = 1000 mm³. Raise the whole conversion to the power.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "ladder",
+  "kind": "figure",
+  "title": "Atom to Earth",
+  "svg": "ref: notes#ladder",
+  "back": "Seventeen orders of magnitude: 10⁻¹⁰ m to 10⁷ m.",
+  "stars": 1,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "vernier",
+  "kind": "figure",
+  "title": "Read the vernier",
+  "svg": "ref: notes#vernier",
+  "back": "2.4 cm + 6 × 0.01 cm = 2.46 cm. Main line before zero, then the line that meets.",
+  "stars": 3,
+  "tags": [
+   "instrument"
+  ]
+ },
+ {
+  "id": "screw",
+  "kind": "figure",
+  "title": "Read the screw gauge",
+  "svg": "ref: notes#screw",
+  "back": "4 mm + 37 × 0.01 mm = 4.37 mm. Least count = pitch ÷ divisions. Subtract the zero error.",
+  "stars": 3,
+  "tags": [
+   "instrument"
+  ]
+ },
+ {
+  "id": "aim",
+  "kind": "figure",
+  "title": "Precise or accurate?",
+  "svg": "ref: notes#aim",
+  "back": "Top: a systematic error. Middle: random errors, use the mean. Bottom: both good.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "digits",
+  "kind": "figure",
+  "title": "Which digits count?",
+  "svg": "ref: notes#digits",
+  "back": "Certain digits plus the first doubtful one. Zeros in front only place the point.",
+  "stars": 3,
+  "tags": [
+   "figures"
+  ]
+ },
+ {
+  "id": "two-rules",
+  "kind": "formula",
+  "title": "Two rules for figures",
+  "tex": "\\begin{gathered}\\times\\ \\div:\\ \\text{fewest s.f.}\\\\ +\\ -:\\ \\text{fewest places}\\end{gathered}",
+  "legend": [
+   "s.f. = significant figures",
+   "places = decimal places"
+  ],
+  "back": "Products: the poorest factor. Sums: the poorest term.",
+  "stars": 3,
+  "tags": [
+   "figures"
+  ]
+ },
+ {
+  "id": "strips",
+  "kind": "figure",
+  "title": "Doubt in an area",
+  "svg": "ref: notes#strips",
+  "back": "ΔA = l Δb + b Δl. Divide by lb: the relative doubts add.",
+  "stars": 3,
+  "tags": [
+   "errors"
+  ]
+ },
+ {
+  "id": "power",
+  "kind": "formula",
+  "title": "Doubt in a power",
+  "tex": "\\frac{\\Delta Q}{Q}=p\\,\\frac{\\Delta a}{a}",
+  "legend": [
+   "Q = aᵖ",
+   "p = the power"
+  ],
+  "back": "The power multiplies the doubt, below the line too. A 1 % error in r is 3 % in a volume.",
+  "stars": 3,
+  "tags": [
+   "errors"
+  ]
+ },
+ {
+  "id": "map",
+  "kind": "figure",
+  "title": "The map of mechanics",
+  "svg": "ref: notes#map",
+  "back": "Times a length: one step right. Divided by a time: one step down.",
+  "stars": 3,
+  "tags": [
+   "dimensions"
+  ]
+ },
+ {
+  "id": "like",
+  "kind": "figure",
+  "title": "Only like adds to like",
+  "svg": "ref: notes#like",
+  "back": "Every term of a true equation has the same dimensions.",
+  "stars": 3,
+  "tags": [
+   "dimensions"
+  ]
+ },
+ {
+  "id": "pend",
+  "kind": "figure",
+  "title": "What sets the swing?",
+  "svg": "ref: notes#pend",
+  "back": "T = k√(l/g). The mass drops out: nothing can cancel [M]. Experiment gives k = 2π.",
+  "stars": 3,
+  "tags": [
+   "dimensions"
+  ]
+ },
+ {
+  "id": "g-dims",
+  "kind": "formula",
+  "title": "Dimensions of G",
+  "tex": "[G]=\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}",
+  "legend": [
+   "M = mass",
+   "L = length",
+   "T = time"
+  ],
+  "back": "From F = Gm₁m₂/r²: force × length² ÷ mass².",
+  "stars": 3,
+  "tags": [
+   "dimensions"
+  ]
+ }
+]
