@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 physics ch-03 · 2026-12-31 05:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -294,7 +295,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] chemistry ch-09 (kech203) · 31 Dec 2026
 - [x] physics setup + ch-01 Units and Measurements (31 Dec 2026; keph101; no recipe, see *Ideas for the Site chat*)
 - [x] physics ch-02 Motion in a Straight Line (31 Dec 2026; keph102; no recipe, columns interleave)
-- [ ] physics ch-03 to ch-14, one per run in book order (keph103 to keph107, then keph201 to keph207)
+- [ ] physics ch-03 Motion in a Plane (keph103)
+- [ ] physics ch-04 to ch-14, one per run in book order (keph104 to keph107, then keph201 to keph207)
 - [ ] maths setup + every chapter, one per run (kemh1, 14 chapters)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
