@@ -1,0 +1,747 @@
+[
+ {
+  "id": "phy11-06-q01",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Motion of the centre of mass",
+  "stem": "A child runs about on a long trolley that glides with speed V on a smooth level floor. The speed of the centre of mass of trolley and child",
+  "hint": "Is there any force from outside along the floor?",
+  "options": [
+   "rises when the child runs forwards",
+   "falls when the child runs forwards",
+   "stays V all the time",
+   "becomes zero when the child stops"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) stays V all the time** The forces between child and trolley are internal. No external force acts along the floor, so C keeps its velocity."
+ },
+ {
+  "id": "phy11-06-q02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Centre of mass outside the body",
+  "stem": "For which uniform body does the centre of mass lie outside the material?",
+  "hint": "Where is the centre of symmetry?",
+  "options": [
+   "a solid ball",
+   "a ring",
+   "a cube",
+   "a disc"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) a ring** Its centre of symmetry is in the empty middle."
+ },
+ {
+  "id": "phy11-06-q03",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Direction of the cross product",
+  "stem": "The value of ĵ × î is",
+  "hint": "Go round the circle i, j, k.",
+  "options": [
+   "k̂",
+   "−k̂",
+   "0",
+   "1"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) −k̂** î × ĵ = k̂, and changing the order changes the sign."
+ },
+ {
+  "id": "phy11-06-q04",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Points of a turning wheel",
+  "stem": "A wheel turns steadily about a fixed axis. Point P is at the rim, point Q half way to the axis. Then",
+  "hint": "What do all points share?",
+  "options": [
+   "both have the same v",
+   "both have the same ω, and v at P is double",
+   "ω at P is double",
+   "v at Q is double"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) both have the same ω, and v at P is double** All points share ω, and v = ωr."
+ },
+ {
+  "id": "phy11-06-q05",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Zero torque",
+  "stem": "A force of 50 N acts at the edge of a door, 0.9 m from the hinges, along the door towards the hinge line. Its torque about the hinges is",
+  "hint": "What is the arm?",
+  "options": [
+   "45 N m",
+   "22.5 N m",
+   "55 N m",
+   "zero"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) zero** The line of the force passes through the axis, so the arm is zero."
+ },
+ {
+  "id": "phy11-06-q06",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Moment of inertia",
+  "stem": "A ring and a disc have the same mass and radius. The ratio of their moments of inertia about their own axes (ring : disc) is",
+  "hint": "MR² and …",
+  "options": [
+   "1 : 1",
+   "1 : 2",
+   "2 : 1",
+   "4 : 1"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2 : 1** MR² : ½MR² = 2 : 1."
+ },
+ {
+  "id": "phy11-06-q07",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Conservation of angular momentum",
+  "stem": "A boy on a frictionless turntable folds his arms so that his moment of inertia falls to one half. His kinetic energy of rotation",
+  "hint": "Use K = L²/2I.",
+  "options": [
+   "is halved",
+   "stays the same",
+   "is doubled",
+   "becomes four times"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) is doubled** L is unchanged and K = L²/2I, so half the I gives double the K."
+ },
+ {
+  "id": "phy11-06-q08",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Couple",
+  "stem": "A couple acting on a free rigid body makes it",
+  "hint": "What is the net force?",
+  "options": [
+   "move in a straight line only",
+   "turn only",
+   "move and turn",
+   "stay at rest"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) turn only** The net force is zero, the net torque is not."
+ },
+ {
+  "id": "phy11-06-q09",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Exploding shell",
+  "stem": "**Assertion (A):** When a shell bursts in the air, its centre of mass keeps to the same parabola.<br>**Reason (R):** The forces of the explosion are internal forces.",
+  "hint": "Which force moves C?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Internal forces cancel in pairs. Only gravity is left, as before, so R explains A."
+ },
+ {
+  "id": "phy11-06-q10",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Particle on a straight line",
+  "stem": "**Assertion (A):** A particle that moves with constant velocity along a straight line can have angular momentum about a point.<br>**Reason (R):** A particle has angular momentum only when it moves in a circle.",
+  "hint": "l = mv × arm.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** l = mvd is not zero if the line passes the point at a distance d. So A is true and R is false."
+ },
+ {
+  "id": "phy11-06-q11",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Torque and work",
+  "stem": "**Assertion (A):** Torque and work are the same physical quantity.<br>**Reason (R):** Torque and work have the same dimensions.",
+  "hint": "Which one is a vector?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** Both are [ML²T⁻²], so R is true. But torque is a vector and work a scalar: A is false."
+ },
+ {
+  "id": "phy11-06-q12",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Centre of mass of a molecule",
+  "stem": "In a molecule of carbon monoxide the nuclei of carbon (12 u) and oxygen (16 u) are 0.113 nm apart. Where is the centre of mass?",
+  "hint": "Put the carbon atom at x = 0.",
+  "scheme": [
+   {
+    "step": "Formula with values",
+    "marks": 1
+   },
+   {
+    "step": "0.065 nm from carbon",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n**Given:** m₁ = 12 u (x₁ = 0), m₂ = 16 u (x₂ = 0.113 nm)<br>**To find:** X\n\n$$X=\\frac{m_1x_1+m_2x_2}{m_1+m_2}$$\n\n$$X=\\frac{0+16\\times0.113}{28}$$\n\n<mark>X = 0.065 nm from the carbon nucleus</mark>, on the line to the oxygen, <u>nearer to the heavier atom</u>.\n\n:::tip Your answer must contain\n- the choice of origin\n- the unit nm\n- “from the carbon nucleus”\n:::\n\n**Marks are lost for:** a number without saying from where it is measured."
+ },
+ {
+  "id": "phy11-06-q13",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Torque of a force",
+  "stem": "Find the torque about the origin of the force F = (4î + ĵ − 2k̂) N that acts at the point r = (î + 2ĵ − k̂) m.",
+  "hint": "Write the determinant with r in the second row and F in the third.",
+  "scheme": [
+   {
+    "step": "Determinant in the right order",
+    "marks": 1
+   },
+   {
+    "step": "Three components with unit",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n<u>τ = r × F</u>\n\n$$\\vec\\tau=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&2&-1\\\\4&1&-2\\end{vmatrix}$$\n\nî: (2)(−2) − (−1)(1) = −3\n\nĵ: −[(1)(−2) − (−1)(4)] = −2\n\nk̂: (1)(1) − (2)(4) = −7\n\n<mark>τ = (−3î − 2ĵ − 7k̂) N m</mark>\n\n:::tip Your answer must contain\n- r before F\n- the minus sign of the ĵ term\n- the unit N m\n:::\n\n**Marks are lost for:** F × r, which turns all signs round."
+ },
+ {
+  "id": "phy11-06-q14",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed of a point",
+  "stem": "A wheel of radius 0.4 m turns 150 times a minute. Find its angular velocity and the speed of a point on the rim.",
+  "hint": "One turn is 2π radians.",
+  "scheme": [
+   {
+    "step": "ω = 15.7 rad s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "v = 6.3 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\n<u>ω = 2πn/60</u> = 2π × 150/60 = 5π = <mark>15.7 rad s⁻¹</mark>\n\n<u>v = ωr</u> = 15.7 × 0.4 = <mark>6.3 m s⁻¹</mark>\n\n:::tip Your answer must contain\n- the change from turns a minute to rad s⁻¹\n- both units\n:::\n\n**Marks are lost for:** using 150 as ω."
+ },
+ {
+  "id": "phy11-06-q15",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Two conditions of equilibrium",
+  "stem": "State the two conditions for the equilibrium of a rigid body. Give one example in which only the first holds.",
+  "hint": "One is for moving, one for turning.",
+  "scheme": [
+   {
+    "step": "Both conditions",
+    "marks": 1
+   },
+   {
+    "step": "Example",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes*\n\n1. <u>The vector sum of all external forces is zero</u>: ΣF = 0 (translational equilibrium).\n2. <u>The sum of all external torques is zero</u>: Στ = 0 (rotational equilibrium).\n\n**Only the first:** <mark>a couple</mark>, for example the two forces of the fingers on a bottle cap. The forces add to zero, but the cap turns.\n\n:::tip Your answer must contain\n- the words “sum” and “external”\n- an example with two forces on different lines\n:::\n\n**Marks are lost for:** writing only “the forces balance”."
+ },
+ {
+  "id": "phy11-06-q16",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Radius of gyration",
+  "stem": "What is the radius of gyration of a body about an axis? Find it for a disc of radius 20 cm about the axis through its centre, at right angles to its plane.",
+  "hint": "I = Mk² and I = ½MR².",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "14 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n<u>The distance from the axis at which a point with the whole mass of the body would have the same moment of inertia as the body.</u>\n\n$$Mk^2=\\tfrac12MR^2$$\n\n$$k=\\frac{R}{\\sqrt2}=\\frac{20}{1.41}$$\n\n<mark>k = 14 cm</mark>\n\n:::tip Your answer must contain\n- “same moment of inertia”\n- the mass cancelled\n:::\n\n**Marks are lost for:** calling k the radius of the body."
+ },
+ {
+  "id": "phy11-06-q17",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Law of motion of the centre of mass",
+  "stem": "Show that the centre of mass of a system of particles moves as if the whole mass were concentrated there and all external forces acted there.",
+  "hint": "Start from MR = Σmr and differentiate twice.",
+  "scheme": [
+   {
+    "step": "MR = Σmᵢrᵢ differentiated twice",
+    "marks": 1
+   },
+   {
+    "step": "Newton’s second law for each particle",
+    "marks": 1
+   },
+   {
+    "step": "Internal forces cancel; result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\nFor n particles of total mass M:\n\n$$M\\vec R=m_1\\vec r_1+m_2\\vec r_2+\\dots+m_n\\vec r_n$$\n\nDifferentiated twice with respect to time (masses constant):\n\n$$M\\vec A=m_1\\vec a_1+m_2\\vec a_2+\\dots+m_n\\vec a_n$$\n\nBy the second law mᵢaᵢ = Fᵢ, the total force on the particle i:\n\n$$M\\vec A=\\vec F_1+\\vec F_2+\\dots+\\vec F_n$$\n\nEach Fᵢ contains external and internal forces. <u>By the third law the internal forces are equal and opposite in pairs, so their sum is zero.</u>\n\n$$\\boxed{M\\vec A=\\vec F_{\\text{ext}}}$$\n\n:::tip Your answer must contain\n- both differentiations\n- the third law, named\n- what A and F stand for\n:::\n\n**Marks are lost for:** not saying why the internal forces drop out."
+ },
+ {
+  "id": "phy11-06-q18",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Torque and angular momentum",
+  "stem": "Define angular momentum of a particle. Prove that its rate of change equals the torque on the particle.",
+  "hint": "Product rule on r × p.",
+  "scheme": [
+   {
+    "step": "Definition l = r × p",
+    "marks": 1
+   },
+   {
+    "step": "Product rule and v × mv = 0",
+    "marks": 1
+   },
+   {
+    "step": "Result dl/dt = τ",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n<u>Angular momentum about a point O is the cross product of the position vector from O and the linear momentum:</u> l = r × p.\n\n$$\\frac{d\\vec l}{dt}=\\frac{d\\vec r}{dt}\\times\\vec p+\\vec r\\times\\frac{d\\vec p}{dt}$$\n\nFirst term: dr/dt = v and p = mv are parallel, so v × mv = 0.\n\nSecond term: dp/dt = F (second law).\n\n$$\\frac{d\\vec l}{dt}=\\vec r\\times\\vec F$$\n\n$$\\boxed{\\frac{d\\vec l}{dt}=\\vec\\tau}$$\n\n:::tip Your answer must contain\n- vector signs\n- the reason why the first term is zero\n- the same origin for l and τ\n:::\n\n**Marks are lost for:** changing the order of r and p."
+ },
+ {
+  "id": "phy11-06-q19",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Three particles",
+  "stem": "Particles of 200 g, 300 g and 500 g sit at the corners A (0, 0), B (60 cm, 0) and C (30 cm, 40 cm) of a triangle. Find the centre of mass. Is it the centroid?",
+  "hint": "One sum for x, one for y.",
+  "scheme": [
+   {
+    "step": "X = 33 cm",
+    "marks": 1
+   },
+   {
+    "step": "Y = 20 cm",
+    "marks": 1
+   },
+   {
+    "step": "Compared with the centroid",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\n**Given:** total mass M = 1000 g\n\n$$X=\\frac{200(0)+300(60)+500(30)}{1000}$$\n\n<mark>X = 33 cm</mark>\n\n$$Y=\\frac{200(0)+300(0)+500(40)}{1000}$$\n\n<mark>Y = 20 cm</mark>\n\nThe centroid is at (30 cm, 13.3 cm). <u>The masses are not equal, so the centre of mass is not the centroid</u>: it lies nearer to the heaviest particle at C.\n\n:::tip Your answer must contain\n- both formulas with values\n- the unit\n- the reason in the last line\n:::\n\n**Marks are lost for:** dividing by 3 instead of the total mass."
+ },
+ {
+  "id": "phy11-06-q20",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Bar on two supports",
+  "stem": "A uniform bar, 2 m long and 60 N in weight, rests on supports at its two ends. A load of 90 N hangs 0.5 m from the left end. Find the forces of the supports. Draw the bar with its forces.",
+  "hint": "Take torques about the left end.",
+  "scheme": [
+   {
+    "step": "Sketch with four forces",
+    "marks": 1
+   },
+   {
+    "step": "R₂ = 52.5 N by torques",
+    "marks": 1
+   },
+   {
+    "step": "R₁ = 97.5 N by forces",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines and a sketch · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Bar with supports at both ends: R1 and R2 up, 90 N at half a metre, 60 N in the middle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<rect x=\"40\" y=\"66\" width=\"260\" height=\"9\" rx=\"2\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.4\"/><path d=\"M40,66L40,34\" stroke-width=\"2.4\"/><path d=\"M40,26L43.6,34L36.4,34Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M300,66L300,34\" stroke-width=\"2.4\"/><path d=\"M300,26L303.6,34L296.4,34Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M105,75L105,114\" stroke-width=\"2.6\"/><path d=\"M105,122L101.4,114L108.6,114Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M170,75L170,102\" stroke-width=\"2.2\"/><path d=\"M170,110L166.4,102L173.6,102Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"170\" cy=\"70.5\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"40\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R₁</text><text x=\"300\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R₂</text><text x=\"105\" y=\"140\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">90 N</text><text x=\"172\" y=\"128\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">60 N</text><text x=\"72\" y=\"96\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">0.5 m</text><text x=\"236\" y=\"96\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">1 m from the middle</text>\n</svg>\n<figcaption>Four forces.</figcaption>\n</figure>\n\n**Torques about the left end** (R₁ has no arm):\n\n$$2R_2=90\\times0.5+60\\times1$$\n\n$$2R_2=105$$\n\n<mark>R₂ = 52.5 N</mark>\n\n**Forces:** <u>R₁ + R₂ = 90 + 60 = 150 N</u>\n\n<mark>R₁ = 97.5 N</mark>\n\n**Check:** the left support is nearer to the load and carries more.\n\n:::tip Your answer must contain\n- the weight of the bar at its middle\n- the point about which you take the torques\n- both conditions of equilibrium\n:::\n\n**Marks are lost for:** forgetting the bar’s own weight."
+ },
+ {
+  "id": "phy11-06-q21",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Flywheel and cord",
+  "stem": "A cord is wound round a solid wheel of mass 8 kg and radius 25 cm, free to turn on a fixed axle. The cord is pulled with 20 N. Find (a) the angular acceleration, (b) the angular velocity after 3 s from rest, (c) the linear acceleration of the cord.",
+  "hint": "I = ½MR², τ = FR.",
+  "scheme": [
+   {
+    "step": "I and α = 20 rad s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "ω = 60 rad s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "a = 5 m s⁻²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\n**Given:** M = 8 kg, R = 0.25 m, F = 20 N\n\nI = ½MR² = ½ × 8 × 0.0625 = 0.25 kg m²\n\n<u>τ = FR</u> = 20 × 0.25 = 5 N m\n\n**(a)** <u>τ = Iα</u>:\n\n$$\\alpha=\\frac{5}{0.25}$$\n\n<mark>α = 20 rad s⁻²</mark>\n\n**(b)** ω = ω₀ + αt = 0 + 20 × 3 = <mark>60 rad s⁻¹</mark>\n\n**(c)** a = αR = 20 × 0.25 = <mark>5 m s⁻²</mark>\n\n:::tip Your answer must contain\n- the right formula for I (solid wheel)\n- cm changed to m\n- three different units\n:::\n\n**Marks are lost for:** I = MR², which is for a ring."
+ },
+ {
+  "id": "phy11-06-q22",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Hole in a disc",
+  "stem": "From a uniform disc of radius 12 cm a round piece of radius 6 cm is cut out, whose centre is 6 cm from the centre of the disc. Where is the centre of mass of the rest?",
+  "hint": "Treat what was cut out as a mass that must balance the rest.",
+  "scheme": [
+   {
+    "step": "Masses 1 : 3 by areas",
+    "marks": 1
+   },
+   {
+    "step": "Balance about O",
+    "marks": 1
+   },
+   {
+    "step": "2 cm on the other side",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nMass is proportional to area: whole disc π(12)², piece π(6)², that is <u>4 : 1</u>. So piece m, rest 3m.\n\nWith the piece in place, the centre of mass is at the centre O. So about O:\n\n$$3m\\times x=m\\times6$$\n\n<mark>x = 2 cm from O, on the side away from the hole</mark>\n\n:::tip Your answer must contain\n- the ratio of the areas\n- the balance about O\n- the side\n:::\n\n**Marks are lost for:** taking the masses as 2 : 1, the ratio of the radii."
+ },
+ {
+  "id": "phy11-06-q23",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Skater and energy",
+  "stem": "A child stands in the middle of a turntable with the arms stretched out and turns 40 times a minute. Folding the arms lowers the moment of inertia to 2/5 of its value. Find the new rate of turning. Show that the kinetic energy has grown, and say why.",
+  "hint": "No external torque: Iω stays.",
+  "scheme": [
+   {
+    "step": "100 turns a minute",
+    "marks": 1
+   },
+   {
+    "step": "K grows 2.5 times",
+    "marks": 1
+   },
+   {
+    "step": "Work of the child’s muscles",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes*\n\nNo external torque acts, so <u>angular momentum is conserved</u>:\n\n$$I_1\\omega_1=I_2\\omega_2$$\n\n$$\\omega_2=\\frac{I_1}{\\frac25I_1}\\times40$$\n\n<mark>100 turns a minute</mark>\n\nKinetic energy:\n\n$$\\frac{K_2}{K_1}=\\frac{\\frac12\\cdot\\frac25I_1\\,(2.5\\,\\omega_1)^2}{\\frac12I_1\\omega_1^2}$$\n\n$$\\frac{K_2}{K_1}=\\frac25\\times6.25=2.5$$\n\n<mark>The kinetic energy is 2.5 times as large.</mark> <u>The extra energy comes from the work of the muscles</u> that pull the arms inwards.\n\n:::tip Your answer must contain\n- the condition “no external torque”\n- the ratio of the energies\n- where the energy comes from\n:::\n\n**Marks are lost for:** conserving kinetic energy instead of angular momentum."
+ },
+ {
+  "id": "phy11-06-q24",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The forearm as a lever",
+  "stem": "A physiotherapist explains how the arm holds a bag. The forearm is level. The biceps is fixed 4 cm in front of the elbow joint and pulls straight up. The forearm weighs 16 N, and its centre of gravity is 16 cm from the joint. A bag of 40 N hangs from the hand, 34 cm from the joint.",
+  "hint": "Torques about the elbow joint.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Why is it best to take the torques about the elbow joint?",
+    "model_answer": "The unknown force of the upper arm bone acts there. <u>Its arm is zero</u>, so it drops out.",
+    "scheme": [
+     {
+      "step": "No arm, no torque",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 2,
+    "stem": "Find the force of the biceps.",
+    "model_answer": "Torques about the joint, in N cm:\n\n$$F\\times4=16\\times16+40\\times34$$\n\n$$4F=256+1360=1616$$\n\n<mark>F = 404 N</mark>",
+    "scheme": [
+     {
+      "step": "Equation of torques",
+      "marks": 1
+     },
+     {
+      "step": "404 N",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 1,
+    "stem": "Find the size and direction of the force of the bone on the forearm.",
+    "model_answer": "<u>Forces balance</u>: up 404 N, down 16 + 40 = 56 N. So the bone pushes <mark>downwards with 348 N</mark>.",
+    "scheme": [
+     {
+      "step": "348 N downwards",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 1 line for (A), 5 for (B), 2 for (C) · 6 minutes*\n\n**(A)** The unknown force of the upper arm bone acts there. <u>Its arm is zero</u>, so it drops out.\n\n**(B)** Torques about the joint, in N cm:\n\n$$F\\times4=16\\times16+40\\times34$$\n\n$$4F=256+1360=1616$$\n\n<mark>F = 404 N</mark>\n\n**(C)** <u>Forces balance</u>: up 404 N, down 16 + 40 = 56 N. So the bone pushes <mark>downwards with 348 N</mark>.\n\n:::tip Your answer must contain\n- one unit for all arms\n- the weight of the forearm\n- the direction in (C)\n:::\n\n**Marks are lost for:** forgetting the 16 N of the forearm."
+ },
+ {
+  "id": "phy11-06-q25",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A potter’s wheel",
+  "stem": "A potter’s wheel is a solid disc of 40 kg and radius 0.5 m. It turns freely at 2 turns a second. The potter puts a lump of clay of 5 kg, small in size, on the wheel at 0.4 m from the axis; it comes down vertically and sticks.",
+  "hint": "The clay brings no angular momentum about the axis.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the moment of inertia of the empty wheel.",
+    "model_answer": "I₁ = ½MR² = ½ × 40 × 0.25 = <mark>5 kg m²</mark>",
+    "scheme": [
+     {
+      "step": "5 kg m²",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Which quantity is conserved when the clay lands, and why?",
+    "model_answer": "<u>Angular momentum about the axis</u>: there is no external torque about it.",
+    "scheme": [
+     {
+      "step": "Angular momentum, with reason",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "How many turns a second does the wheel make now? What happens to the kinetic energy?",
+    "model_answer": "I₂ = 5 + 5 × 0.4² = 5.8 kg m²\n\n$$n_2=\\frac{I_1}{I_2}n_1=\\frac{5}{5.8}\\times2$$\n\n<mark>n₂ = 1.72 turns a second</mark>\n\n<u>The kinetic energy falls</u> to 5/5.8 = 86 %: the clay slides on the wheel until it moves with it, and friction makes heat.",
+    "scheme": [
+     {
+      "step": "1.72 turns a second",
+      "marks": 1
+     },
+     {
+      "step": "K falls, heat",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 1 for (B), 6 for (C) · 6 minutes*\n\n**(A)** I₁ = ½MR² = ½ × 40 × 0.25 = <mark>5 kg m²</mark>\n\n**(B)** <u>Angular momentum about the axis</u>: there is no external torque about it.\n\n**(C)** I₂ = 5 + 5 × 0.4² = 5.8 kg m²\n\n$$n_2=\\frac{I_1}{I_2}n_1=\\frac{5}{5.8}\\times2$$\n\n<mark>n₂ = 1.72 turns a second</mark>\n\n<u>The kinetic energy falls</u> to 5/5.8 = 86 %: the clay slides on the wheel until it moves with it, and friction makes heat.\n\n:::tip Your answer must contain\n- mr² added for the clay\n- the condition “no external torque”\n- the word heat or friction\n:::\n\n**Marks are lost for:** conserving kinetic energy: the clay sticks, as in an inelastic collision."
+ },
+ {
+  "id": "phy11-06-q26",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Ladder against a smooth wall",
+  "stem": "A ladder 5 m long and 240 N in weight leans on a frictionless wall. Its foot is on the floor, 3 m from the wall. (a) Draw all forces. (b) Find the forces of the wall and of the floor. (c) What is the least coefficient of friction at the floor?",
+  "hint": "Torques about the foot; the height of the top is 4 m.",
+  "scheme": [
+   {
+    "step": "Drawing with four forces",
+    "marks": 1
+   },
+   {
+    "step": "N = 240 N, F = F₁",
+    "marks": 1
+   },
+   {
+    "step": "F₁ = 90 N by torques",
+    "marks": 1
+   },
+   {
+    "step": "Force of the floor 256 N at 69°",
+    "marks": 1
+   },
+   {
+    "step": "μ = 0.375",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page with a drawing · 9 minutes*\n\n**(a)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 226\" role=\"img\" aria-label=\"A ladder leans on a smooth wall: weight in the middle, wall pushes sideways at the top, floor pushes up and friction acts towards the wall at the foot\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M250,14L250,196\" stroke-width=\"2\"/><path d=\"M250,26l7,-7M250,38l7,-7M250,50l7,-7M250,62l7,-7M250,74l7,-7M250,86l7,-7M250,98l7,-7M250,110l7,-7M250,122l7,-7M250,134l7,-7M250,146l7,-7M250,158l7,-7M250,170l7,-7M250,182l7,-7M250,194l7,-7\" stroke-width=\"0.7\"/><path d=\"M30,196L250,196\" stroke-width=\"1.6\"/><path d=\"M32,202L38,196M44,202L50,196M56,202L62,196M68,202L74,196M80,202L86,196M92,202L98,196M104,202L110,196M116,202L122,196M128,202L134,196M140,202L146,196M152,202L158,196M164,202L170,196M176,202L182,196M188,202L194,196M200,202L206,196M212,202L218,196M224,202L230,196M236,202L242,196\" stroke-width=\"0.7\"/><path d=\"M116,196L250,32\" stroke-width=\"5\" class=\"u\"/><path d=\"M250,32L204,32\" stroke-width=\"2.6\"/><path d=\"M196,32L204,28.4L204,35.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M183,114L183,160\" stroke-width=\"2.6\"/><path d=\"M183,168L179.4,160L186.6,160Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M116,196L116,142\" stroke-width=\"2.6\"/><path d=\"M116,134L119.6,142L112.4,142Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M116,196L156,196\" stroke-width=\"2.8\"/><path d=\"M164,196L156,199.6L156,192.4Z\" stroke=\"none\" fill=\"currentColor\"/><text x=\"190\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F₁</text><text x=\"198\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">W</text><text x=\"102\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"176\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><text x=\"100\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"264\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"272\" y=\"204\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C</text><path d=\"M116,216L250,216\" stroke-width=\"1\"/><path d=\"M116,212L116,220\" stroke-width=\"1\"/><path d=\"M250,212L250,220\" stroke-width=\"1\"/><text x=\"183\" y=\"213\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">3 m</text><path d=\"M276,32L276,190\" stroke-width=\"1\"/><path d=\"M272,32L280,32\" stroke-width=\"1\"/><path d=\"M272,190L280,190\" stroke-width=\"1\"/><text x=\"300\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">4 m</text><text x=\"66\" y=\"60\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">length 5 m</text>\n</svg>\n<figcaption>Four forces: W, N, F and F₁.</figcaption>\n</figure>\n\n**(b)** Height of the top: √(25 − 9) = 4 m\n\nUp and down: <u>N = W</u> = 240 N\n\nSideways: <u>F = F₁</u>\n\nTorques about the foot A. W acts at the middle, its arm is 1.5 m:\n\n$$F_1\\times4=240\\times1.5$$\n\n$$\\boxed{F_1=90\\ \\text{N}}$$\n\nSo F = 90 N, towards the wall. The whole force of the floor:\n\n$$F_2=\\sqrt{240^2+90^2}$$\n\n<mark>F₂ = 256 N</mark>, at an angle to the floor with tan α = 240/90, <mark>α = 69°</mark>\n\n**(c)** Friction may be at most μN:\n\n$$\\mu\\ge\\frac{90}{240}$$\n\n<mark>μ = 0.375 at least</mark>\n\n:::tip Your answer must contain\n- four forces in the drawing, none along the smooth wall\n- the point of the torques\n- both parts of the floor’s force\n:::\n\n**Marks are lost for:** using the length 3 m as the arm of the weight; it is half of it."
+ },
+ {
+  "id": "phy11-06-q27",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Dynamics of rotation",
+  "stem": "(a) Define the moment of inertia of a body and give its SI unit. (b) Show that the kinetic energy of a body turning about a fixed axis is ½Iω². (c) Hence, using work and power, derive τ = Iα.",
+  "hint": "v = ωr for each particle; then compare rates.",
+  "scheme": [
+   {
+    "step": "Definition and unit",
+    "marks": 1
+   },
+   {
+    "step": "K of one particle, ½mr²ω²",
+    "marks": 1
+   },
+   {
+    "step": "Sum K = ½Iω²",
+    "marks": 1
+   },
+   {
+    "step": "P = τω",
+    "marks": 1
+   },
+   {
+    "step": "τ = Iα",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** <u>I = Σmᵢrᵢ²: the sum of the products of each particle’s mass and the square of its distance from the axis.</u> Unit: kg m².\n\n**(b)** All particles have the same ω. A particle at rᵢ has the speed vᵢ = ωrᵢ:\n\n$$K_i=\\tfrac12m_iv_i^2=\\tfrac12m_ir_i^2\\omega^2$$\n\nSum over all particles:\n\n$$K=\\tfrac12\\Big(\\sum m_ir_i^2\\Big)\\omega^2$$\n\n$$\\boxed{K=\\tfrac12I\\omega^2}$$\n\n**(c)** A torque τ that turns the body by dθ does the work dW = τ dθ. Its power:\n\n$$P=\\frac{dW}{dt}=\\tau\\frac{d\\theta}{dt}=\\tau\\omega$$\n\nA rigid body has no inner motion, so <u>all work goes into kinetic energy</u>:\n\n$$\\tau\\omega=\\frac{d}{dt}\\left(\\tfrac12I\\omega^2\\right)=I\\omega\\alpha$$\n\n$$\\boxed{\\tau=I\\alpha}$$\n\n<mark>This is Newton’s second law for rotation about a fixed axis.</mark>\n\n:::tip Your answer must contain\n- “same ω for all particles”\n- I constant, stated\n- the comparison of the two rates\n:::\n\n**Marks are lost for:** writing τ = Iα as given, without the energy step."
+ },
+ {
+  "id": "phy11-06-q28",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Torque on a system, conservation of L",
+  "stem": "(a) Show that the rate of change of the total angular momentum of a system of particles equals the total external torque. Say where the third law is used. (b) State the law of conservation of angular momentum. (c) Use it to explain how a diver turns faster in the air.",
+  "hint": "Internal forces act along the line that joins the two particles.",
+  "scheme": [
+   {
+    "step": "dL/dt = Στᵢ",
+    "marks": 1
+   },
+   {
+    "step": "Split into external and internal",
+    "marks": 1
+   },
+   {
+    "step": "Internal torques cancel, reason",
+    "marks": 1
+   },
+   {
+    "step": "Statement",
+    "marks": 1
+   },
+   {
+    "step": "Diver",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**(a)** For each particle dlᵢ/dt = τᵢ. Sum over all:\n\n$$\\frac{d\\vec L}{dt}=\\sum\\vec r_i\\times\\vec F_i$$\n\nEach force is external or internal:\n\n$$\\frac{d\\vec L}{dt}=\\vec\\tau_{\\text{ext}}+\\vec\\tau_{\\text{int}}$$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Two particles push each other along the line that joins them; both forces have the same arm from O and turn opposite ways\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M30,58L320,58\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"120\" cy=\"58\" r=\"11\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\"/><circle cx=\"230\" cy=\"58\" r=\"11\" stroke-width=\"1.2\" class=\"uf\" fill=\"currentColor\" fill-opacity=\"0.6\"/><path d=\"M133,58L156,58\" stroke-width=\"2.6\"/><path d=\"M164,58L156,61.6L156,54.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M217,58L194,58\" stroke-width=\"2.6\"/><path d=\"M186,58L194,54.4L194,61.6Z\" stroke=\"none\" fill=\"currentColor\"/><circle cx=\"175\" cy=\"126\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M175,126L175,60\" stroke-width=\"4\" stroke=\"#E0B400\"/><text x=\"190\" y=\"136\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"142\" y=\"44\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">F</text><text x=\"206\" y=\"44\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">−F</text><text x=\"262\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">same arm,</text><text x=\"262\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">opposite turn</text>\n</svg>\n<figcaption>Same line, same arm.</figcaption>\n</figure>\n\n<u>By the third law two particles push each other with equal and opposite forces. These act along the line that joins them, so both have the same arm. Their torques cancel</u>, and the sum of all internal torques is zero.\n\n$$\\boxed{\\frac{d\\vec L}{dt}=\\vec\\tau_{\\text{ext}}}$$\n\n**(b)** <mark>If the total external torque on a system is zero, its total angular momentum stays constant.</mark>\n\n**(c)** In the air only the weight acts. It acts at the centre of mass, so its torque about this point is zero, and <u>Iω is constant</u>. The diver pulls in arms and legs: I falls, so ω grows. Stretching out before the water makes I large and the turning slow.\n\n:::tip Your answer must contain\n- “external” in both statements\n- forces along the joining line\n- why the weight has no torque about the centre of mass\n:::\n\n**Marks are lost for:** saying only “because of the third law”, without the common line."
+ },
+ {
+  "id": "phy11-06-q29",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Motor wheel",
+  "stem": "A solid wheel of mass 20 kg and radius 0.3 m is brought from rest to 600 turns a minute in 5 s by a constant torque. Find (a) the angular acceleration, (b) the number of turns, (c) the torque, (d) the kinetic energy at the end, and check it with the work of the torque.",
+  "hint": "First change 600 turns a minute into rad s⁻¹.",
+  "scheme": [
+   {
+    "step": "ω = 62.8 rad s⁻¹ and α = 12.6 rad s⁻²",
+    "marks": 1
+   },
+   {
+    "step": "25 turns",
+    "marks": 1
+   },
+   {
+    "step": "I = 0.9 kg m² and τ = 11.3 N m",
+    "marks": 1
+   },
+   {
+    "step": "K = 1.78 kJ",
+    "marks": 1
+   },
+   {
+    "step": "W = τθ agrees",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 9 minutes*\n\n**Given:** M = 20 kg, R = 0.3 m, ω₀ = 0, t = 5 s\n\nω = 2π × 600/60 = 20π = 62.8 rad s⁻¹\n\n**(a)** <u>α = (ω − ω₀)/t</u> = 20π/5 = 4π\n\n<mark>α = 12.6 rad s⁻²</mark>\n\n**(b)** θ = ½αt² = ½ × 4π × 25 = 50π rad\n\n$$n=\\frac{50\\pi}{2\\pi}$$\n\n<mark>25 turns</mark>\n\n**(c)** I = ½MR² = ½ × 20 × 0.09 = 0.9 kg m²\n\n<u>τ = Iα</u> = 0.9 × 12.6\n\n<mark>τ = 11.3 N m</mark>\n\n**(d)** <u>K = ½Iω²</u> = ½ × 0.9 × 62.8²\n\n<mark>K = 1.78 × 10³ J</mark>\n\n**Check:** W = τθ = 11.3 × 157 = 1.78 × 10³ J. The work of the torque is the kinetic energy.\n\n:::tip Your answer must contain\n- turns a minute changed to rad s⁻¹\n- I for a solid wheel\n- work compared with energy\n:::\n\n**Marks are lost for:** leaving θ in radians when the number of turns is asked."
+ }
+]

@@ -2114,6 +2114,28 @@
    ]
   },
   {
+   "id": "centre-of-gravity",
+   "word": "centre of gravity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-tur uv GRAV-i-tee",
+   "short": "the point where a body balances",
+   "senses": [
+    {
+     "meaning": "The point about which the torques of gravity on all parts of a body add up to zero.",
+     "example": "A tall bus tips over easily because its centre of gravity is high.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "centre-of-mass",
+    "torque"
+   ]
+  },
+  {
    "id": "centre-of-mass",
    "word": "centre of mass",
    "kind": "term",
@@ -2127,6 +2149,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The point with position Σmr/M. It moves as if the whole mass and all external forces were there.",
+     "example": "When a shell bursts, its centre of mass stays on the old path.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -2306,6 +2336,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The meeting point of the medians; also the centre of mass of a uniform triangular plate.",
+     "example": "Three equal masses at the corners have their centre of mass at the centroid.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -7392,6 +7430,7 @@
      "example": "A magnet in a uniform field feels a couple that lines it up with the field.",
      "subject": "physics",
      "classes": [
+      "11",
       "12"
      ]
     }

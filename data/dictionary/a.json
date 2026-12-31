@@ -2623,6 +2623,7 @@
      "example": "Rutherford fired alpha particles at thin gold foil.",
      "subject": "physics",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -3715,6 +3716,28 @@
    ]
   },
   {
+   "id": "angular-acceleration",
+   "word": "angular acceleration",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ANG-gyoo-lur uk-sel-uh-RAY-shun",
+   "short": "change of angular velocity in one second",
+   "senses": [
+    {
+     "meaning": "The rate of change of angular velocity, α = dω/dt, in rad s⁻².",
+     "example": "A larger torque gives the wheel a larger angular acceleration.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "angular-velocity",
+    "torque"
+   ]
+  },
+  {
    "id": "angular-frequency",
    "word": "angular frequency",
    "kind": "term",
@@ -3735,6 +3758,28 @@
    "related": [
     "frequency",
     "hertz"
+   ]
+  },
+  {
+   "id": "angular-velocity",
+   "word": "angular velocity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ANG-gyoo-lur vuh-LOS-i-tee",
+   "short": "angle turned in one second, ω = dθ/dt",
+   "senses": [
+    {
+     "meaning": "The rate at which the angle of a turning body changes, in rad s⁻¹. As a vector it lies along the axis, by the right-hand rule.",
+     "example": "All points of a fan blade have the same angular velocity.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "axis-of-rotation",
+    "angular-acceleration"
    ]
   },
   {
@@ -6389,6 +6434,28 @@
    ]
   },
   {
+   "id": "axis-of-rotation",
+   "word": "axis of rotation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AK-sis uv roh-TAY-shun",
+   "short": "the line about which a body turns",
+   "senses": [
+    {
+     "meaning": "The line about which a body turns; points on it stay at rest and all others move in circles round it.",
+     "example": "The hinges of a door lie on its axis of rotation.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "angular-velocity",
+    "rigid-body"
+   ]
+  },
+  {
    "id": "axoneme",
    "word": "axoneme",
    "kind": "term",
@@ -7969,6 +8036,14 @@
      "subject": "physics",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "The moment of momentum, r × p for a particle and Iω for a body turning about a fixed axis. It stays constant when no external torque acts.",
+     "example": "A diver who tucks in keeps the same angular momentum and turns faster.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

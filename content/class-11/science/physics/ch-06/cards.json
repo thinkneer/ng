@@ -1,0 +1,173 @@
+[
+ {
+  "id": "kinds",
+  "kind": "figure",
+  "title": "Slide, turn, roll",
+  "svg": "ref: notes#kinds",
+  "back": "Slide: one velocity. Turn: one ω. Roll: both, at rest below.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "two",
+  "kind": "figure",
+  "title": "Where do they balance?",
+  "svg": "ref: notes#two",
+  "back": "Nearer to the heavy one: m₁r₁ = m₂r₂.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "shell",
+  "kind": "figure",
+  "title": "A shell bursts",
+  "svg": "ref: notes#shell",
+  "back": "Inside forces cannot move C. It keeps to the old parabola.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "boat",
+  "kind": "figure",
+  "title": "A walk in a boat",
+  "svg": "ref: notes#boat",
+  "back": "No outside push: C stays, so the boat slides back.",
+  "stars": 2,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "cross",
+  "kind": "figure",
+  "title": "Which way does it point?",
+  "svg": "ref: notes#cross",
+  "back": "Fingers from a to b, thumb = a × b. Size ab sin θ.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "speeds",
+  "kind": "figure",
+  "title": "One bar, three speeds",
+  "svg": "ref: notes#speeds",
+  "back": "The same ω everywhere, but v = ωr grows outwards.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "door",
+  "kind": "figure",
+  "title": "Which push opens it?",
+  "svg": "ref: notes#door",
+  "back": "Force × arm. No arm at the hinge, none along the door.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "torque",
+  "kind": "figure",
+  "title": "What is the arm?",
+  "svg": "ref: notes#torque",
+  "back": "The shortest way from O to the line of F: r sin θ. τ = r × F.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "second",
+  "kind": "formula",
+  "title": "Newton’s law for turning",
+  "tex": "\\begin{gathered}\\frac{d\\vec L}{dt}=\\vec\\tau_{\\text{ext}}\\\\ \\tau=I\\alpha\\end{gathered}",
+  "legend": [
+   "L = Iω"
+  ],
+  "back": "No torque from outside: L stays constant.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "elbow",
+  "kind": "figure",
+  "title": "How hard does the muscle pull?",
+  "svg": "ref: notes#elbow",
+  "back": "About ten times the load: its arm is only 4 cm.",
+  "stars": 2,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "ladder",
+  "kind": "figure",
+  "title": "Four forces on a ladder",
+  "svg": "ref: notes#ladder",
+  "back": "N = W, F = F₁, and torques about the foot.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "inertia",
+  "kind": "figure",
+  "title": "Same masses, other I",
+  "svg": "ref: notes#inertia",
+  "back": "I = Σmr². Three times as far: nine times as hard to turn.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "shapes",
+  "kind": "figure",
+  "title": "Eight moments of inertia",
+  "svg": "ref: notes#shapes",
+  "back": "Ring MR², disc ½MR², rod ML²/12, ball 2MR²/5.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "skater",
+  "kind": "figure",
+  "title": "Arms in",
+  "svg": "ref: notes#skater",
+  "back": "Iω stays. I falls, ω grows, and the muscles pay the extra K.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "energy",
+  "kind": "formula",
+  "title": "Work, power, energy",
+  "tex": "\\begin{gathered}K=\\tfrac12I\\omega^2\\\\ W=\\tau\\theta\\\\ P=\\tau\\omega\\end{gathered}",
+  "legend": [
+   "θ = angle turned"
+  ],
+  "back": "The straight-line formulas with I for m, ω for v, τ for F.",
+  "stars": 2,
+  "tags": [
+   "formula"
+  ]
+ }
+]

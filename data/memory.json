@@ -3929,6 +3929,55 @@
    "card": true
   }
  ],
+ "physics/ch-06": [
+  {
+   "id": "curl-thumb",
+   "title": "Direction of a cross product",
+   "trick": "**Fingers** follow the turn, the **thumb** tells the arrow",
+   "meaning": [
+    "Curl the right hand from the first vector to the second; the thumb is the product."
+   ],
+   "prompt": "Which hand, and how, gives the direction of a × b?"
+  },
+  {
+   "id": "shell-solid",
+   "title": "Ring or disc?",
+   "trick": "**R**ing: **r**eally all out there, MR². **D**isc: **d**ivide by two.",
+   "meaning": [
+    "Ring and pipe have all the mass at R. Disc and solid cylinder have half: ½MR²."
+   ],
+   "prompt": "Moments of inertia of a ring and of a disc about their own axes?"
+  },
+  {
+   "id": "lenz-ladne-wala",
+   "title": "What does Lenz's law say?",
+   "trick": "**\"Lenz = ladne wala\"**: the induced current always fights the change",
+   "meaning": [
+    "N pole comes in → near face becomes **N** (repels). N pole goes away → near face becomes **S** (attracts back).",
+    "It opposes the **change**, not the field; that is energy conservation."
+   ],
+   "prompt": "State Lenz's law and the face polarity when a north pole approaches a coil."
+  },
+  {
+   "id": "right-for-generator",
+   "title": "Fleming's right hand or left hand?",
+   "trick": "**\"Right hand for geneRator, Left hand for motor (Left = Lagao force)\"**",
+   "meaning": [
+    "Right-hand rule gives the direction of the **induced current** in a moving conductor.",
+    "Left-hand rule (FBI) gives the **force** on a current."
+   ],
+   "prompt": "Which of Fleming's rules gives the direction of an induced current?"
+  },
+  {
+   "id": "lenz-card",
+   "title": "Lenz’s law in one line",
+   "trick": "Lenz’s law in one line",
+   "meaning": [
+    "\"Lenz = ladne wala\": the induced current always fights the change in flux. N comes in → near face N; N goes away → near face S."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6017,37 +6066,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-06": [
-  {
-   "id": "lenz-ladne-wala",
-   "title": "What does Lenz's law say?",
-   "trick": "**\"Lenz = ladne wala\"**: the induced current always fights the change",
-   "meaning": [
-    "N pole comes in → near face becomes **N** (repels). N pole goes away → near face becomes **S** (attracts back).",
-    "It opposes the **change**, not the field; that is energy conservation."
-   ],
-   "prompt": "State Lenz's law and the face polarity when a north pole approaches a coil."
-  },
-  {
-   "id": "right-for-generator",
-   "title": "Fleming's right hand or left hand?",
-   "trick": "**\"Right hand for geneRator, Left hand for motor (Left = Lagao force)\"**",
-   "meaning": [
-    "Right-hand rule gives the direction of the **induced current** in a moving conductor.",
-    "Left-hand rule (FBI) gives the **force** on a current."
-   ],
-   "prompt": "Which of Fleming's rules gives the direction of an induced current?"
-  },
-  {
-   "id": "lenz-card",
-   "title": "Lenz’s law in one line",
-   "trick": "Lenz’s law in one line",
-   "meaning": [
-    "\"Lenz = ladne wala\": the induced current always fights the change in flux. N comes in → near face N; N goes away → near face S."
-   ],
-   "card": true
   }
  ],
  "physics/ch-07": [
