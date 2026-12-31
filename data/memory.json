@@ -4073,6 +4073,71 @@
    "prompt": "Which reaction makes salicylaldehyde?"
   }
  ],
+ "chemistry/ch-08": [
+  {
+   "id": "stems",
+   "title": "The first four stems",
+   "trick": "**M**onkeys **E**at **P**eeled **B**ananas",
+   "meaning": [
+    "**M**eth 1, **E**th 2, **P**rop 3, **B**ut 4. From five on, think of a pentagon, a hexagon, an octopus."
+   ],
+   "prompt": "Which stem means three carbons, which one four?"
+  },
+  {
+   "id": "seniority",
+   "title": "Who is senior?",
+   "trick": "**A**ll **S**tudents **E**at **C**hapatis; **A**unty **N**ever **A**dds **K**etchup **O**r **A**chaar",
+   "meaning": [
+    "**A**cid, **S**ulphonic acid, **E**ster, acid **C**hloride, **A**mide, **N**itrile, **A**ldehyde, **K**etone, alcoh**O**l, **A**mine; then C=C and C≡C."
+   ],
+   "prompt": "Which is senior in a name, –OH or C=O?"
+  },
+  {
+   "id": "nu-el",
+   "title": "Which one gives?",
+   "trick": "**N**ucleophile = **N**egative or **N**on-bonded pair; **E**lectrophile = **E**mpty place",
+   "meaning": [
+    "The one with a spare pair gives. The one with room takes."
+   ],
+   "prompt": "Is NH₃ a nucleophile or an electrophile?"
+  },
+  {
+   "id": "rosenmund-stephen",
+   "title": "Rosenmund or Stephen?",
+   "trick": "**Ro**senmund **R**educes acid chlo**R**ides; **St**ephen **St**arts from a nitrile with **S**n",
+   "meaning": [
+    "Rosenmund: $\\ce{RCOCl}$ + $\\ce{H2}$ over poisoned Pd. Stephen: $\\ce{RCN}$ + $\\ce{SnCl2}$/HCl, then water."
+   ],
+   "prompt": "Which reaction turns a nitrile into an aldehyde?"
+  },
+  {
+   "id": "iodoform-methyl",
+   "title": "Who gives the iodoform test?",
+   "trick": "**Methyl next door to the carbonyl says hello in yellow**",
+   "meaning": [
+    "$\\ce{CH3CO\\bond{-}}$ compounds (and $\\ce{CH3CH(OH)\\bond{-}}$, which oxidise to them) give yellow iodoform. Ethanal and ethanol are the only aldehyde and primary alcohol that do."
+   ],
+   "prompt": "Which group must a compound have to give the iodoform test?"
+  },
+  {
+   "id": "no-alpha-cannizzaro",
+   "title": "Aldol or Cannizzaro?",
+   "trick": "**No α-H? No Aldol: Cannizzaro Comes**",
+   "meaning": [
+    "With α-hydrogen and dilute alkali: aldol. Without α-hydrogen and with concentrated alkali: Cannizzaro (alcohol + acid salt)."
+   ],
+   "prompt": "Benzaldehyde with concentrated NaOH: aldol or Cannizzaro?"
+  },
+  {
+   "id": "dicarboxylic-order",
+   "title": "The first five dicarboxylic acids",
+   "trick": "**O**h **M**y, **S**uch **G**ood **A**pples",
+   "meaning": [
+    "**O**xalic (2 C), **M**alonic (3), **S**uccinic (4), **G**lutaric (5), **A**dipic (6)."
+   ],
+   "prompt": "How many carbon atoms has succinic acid?"
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6440,44 +6505,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-08": [
-  {
-   "id": "rosenmund-stephen",
-   "title": "Rosenmund or Stephen?",
-   "trick": "**Ro**senmund **R**educes acid chlo**R**ides; **St**ephen **St**arts from a nitrile with **S**n",
-   "meaning": [
-    "Rosenmund: $\\ce{RCOCl}$ + $\\ce{H2}$ over poisoned Pd. Stephen: $\\ce{RCN}$ + $\\ce{SnCl2}$/HCl, then water."
-   ],
-   "prompt": "Which reaction turns a nitrile into an aldehyde?"
-  },
-  {
-   "id": "iodoform-methyl",
-   "title": "Who gives the iodoform test?",
-   "trick": "**Methyl next door to the carbonyl says hello in yellow**",
-   "meaning": [
-    "$\\ce{CH3CO\\bond{-}}$ compounds (and $\\ce{CH3CH(OH)\\bond{-}}$, which oxidise to them) give yellow iodoform. Ethanal and ethanol are the only aldehyde and primary alcohol that do."
-   ],
-   "prompt": "Which group must a compound have to give the iodoform test?"
-  },
-  {
-   "id": "no-alpha-cannizzaro",
-   "title": "Aldol or Cannizzaro?",
-   "trick": "**No α-H? No Aldol: Cannizzaro Comes**",
-   "meaning": [
-    "With α-hydrogen and dilute alkali: aldol. Without α-hydrogen and with concentrated alkali: Cannizzaro (alcohol + acid salt)."
-   ],
-   "prompt": "Benzaldehyde with concentrated NaOH: aldol or Cannizzaro?"
-  },
-  {
-   "id": "dicarboxylic-order",
-   "title": "The first five dicarboxylic acids",
-   "trick": "**O**h **M**y, **S**uch **G**ood **A**pples",
-   "meaning": [
-    "**O**xalic (2 C), **M**alonic (3), **S**uccinic (4), **G**lutaric (5), **A**dipic (6)."
-   ],
-   "prompt": "How many carbon atoms has succinic acid?"
   }
  ],
  "chemistry/ch-09": [

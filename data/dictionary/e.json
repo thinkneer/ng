@@ -1186,6 +1186,28 @@
    ]
   },
   {
+   "id": "electromeric-effect",
+   "word": "electromeric effect",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ih-lek-truh-MEH-rik ih-FEKT",
+   "short": "a π pair moving over completely while a reagent is near",
+   "senses": [
+    {
+     "meaning": "The temporary, complete shift of a π pair to one atom of a multiple bond when a reagent comes near.",
+     "example": "The electromeric effect ends when the reagent is taken away.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "inductive-effect",
+    "electrophile"
+   ]
+  },
+  {
    "id": "electron-gain-enthalpy",
    "word": "electron gain enthalpy",
    "kind": "term",
@@ -1289,6 +1311,7 @@
      "example": "The nitronium ion is the electrophile in the nitration of chlorobenzene.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -1419,6 +1442,29 @@
    "related": [
     "molecularity",
     "reaction-mechanism"
+   ]
+  },
+  {
+   "id": "elimination-reaction",
+   "word": "elimination reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ih-lim-ih-NAY-shun ree-AK-shun",
+   "short": "a small molecule leaves and a multiple bond forms",
+   "senses": [
+    {
+     "meaning": "A reaction in which two atoms or groups leave neighbouring carbons and a double or triple bond appears.",
+     "example": "Losing HBr, bromoethane gives ethene in an elimination reaction.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin eliminare, to put out of the door.",
+   "related": [
+    "addition-reaction",
+    "beta-elimination"
    ]
   },
   {
