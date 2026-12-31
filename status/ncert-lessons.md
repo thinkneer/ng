@@ -367,6 +367,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Chemistry ch-09 Hydrocarbons:** *which electrons can be reached?* sorts four families: held tight, open, open twice, shared. Markovnikov and the peroxide effect become one idea: whoever comes first joins the end carbon.
+- Preparations of alkanes as rows of beads (same, double, one less, less then double) replace four reactions to learn.
+- Write `R–R` and `R–H` with a word joiner after the dash (U+2060), or the last letter falls to the next line. Keep the space before % non-breaking.
+- To see a long Read page in one picture, open it at 390 × 12000 and delete the sections above; scrolling the reader (`#rd-stage`) in a script jumps back to the top.
 - **31 Dec 2026, Class 11 Chemistry ch-08 Organic Basics:** *who are you, molecule?* (draw, name, electrons, purify, prove) joins two halves the book keeps apart, naming and laboratory. The melamine milk shows why a test must be asked what it really counts.
 - Draw molecules by script: a small helper with atoms, bonds and arrows as lists gave about 30 figures in one style; then look at them all on one contact sheet.
 - Garbled PDF text (kech202): read the page images, four to a sheet, and skip the recipe.

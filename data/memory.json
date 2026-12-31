@@ -4138,6 +4138,72 @@
    "prompt": "How many carbon atoms has succinic acid?"
   }
  ],
+ "chemistry/ch-09": [
+  {
+   "id": "carbon-count",
+   "title": "What happens to the number of carbons?",
+   "trick": "**W**urtz **w**eds two, soda lime **s**nips one, **K**olbe snips, then weds",
+   "meaning": [
+    "Wurtz: R–R, doubled. Soda lime: one C leaves as carbonate. Kolbe: each acid loses CO₂, then two R join."
+   ],
+   "prompt": "Which method gives an alkane with one carbon less than the acid?"
+  },
+  {
+   "id": "lindlar",
+   "title": "Lindlar or sodium?",
+   "trick": "Lind**l**ar = **l**ocked on one side = cis; **s**odium = **s**eparate **s**ides = trans",
+   "meaning": [
+    "On Lindlar's catalyst both H come from one surface. Sodium in ammonia adds them one after the other, on opposite sides."
+   ],
+   "prompt": "Which reagent turns but-2-yne into trans-but-2-ene?"
+  },
+  {
+   "id": "rich",
+   "title": "Markovnikov in one line",
+   "trick": "*The rich get richer*",
+   "meaning": [
+    "The carbon that already has more H gets the new H. X goes to the other one."
+   ],
+   "prompt": "In HBr + propene, which carbon gets the H?"
+  },
+  {
+   "id": "swaps",
+   "title": "Five swaps",
+   "trick": "**N**ice **H**ot **S**amosas **A**nd **A**loo",
+   "meaning": [
+    "**N**itration, **H**alogenation, **S**ulphonation, **A**lkylation, **A**cylation."
+   ],
+   "prompt": "Name the five electrophilic substitutions of benzene."
+  },
+  {
+   "id": "hoffmann-hacks",
+   "title": "Hoffmann bromamide degradation",
+   "trick": "**Hoffmann hacks off a carbon**",
+   "meaning": [
+    "Amide + $\\ce{Br2}$ + 4 NaOH gives a primary amine with **one carbon fewer** (the C=O carbon leaves as carbonate)."
+   ],
+   "prompt": "Does the Hoffmann reaction add or remove a carbon?"
+  },
+  {
+   "id": "do-ek-teen",
+   "title": "Basicity orders in water",
+   "trick": "**Methyl: Do–Ek–Teen; Ethyl: Do–Teen–Ek**",
+   "meaning": [
+    "Methylamines: 2° > 1° > 3° > $\\ce{NH3}$ (do, ek, teen).",
+    "Ethylamines: 2° > 3° > 1° > $\\ce{NH3}$ (do, teen, ek). The secondary amine is always strongest."
+   ],
+   "prompt": "Order the ethylamines by basicity in water."
+  },
+  {
+   "id": "hinsberg-sells",
+   "title": "Hinsberg's results",
+   "trick": "**One Sells (soluble), Two Sinks (insoluble), Three Sleeps (no reaction)**",
+   "meaning": [
+    "Primary amine: product dissolves in alkali. Secondary: insoluble product. Tertiary: does not react."
+   ],
+   "prompt": "What does a secondary amine give in Hinsberg's test?"
+  }
+ ],
  "biology/ch-01": [
   {
    "id": "caps-small",
@@ -6505,36 +6571,6 @@
     "Change one thing at a time and let one graph answer."
    ],
    "card": true
-  }
- ],
- "chemistry/ch-09": [
-  {
-   "id": "hoffmann-hacks",
-   "title": "Hoffmann bromamide degradation",
-   "trick": "**Hoffmann hacks off a carbon**",
-   "meaning": [
-    "Amide + $\\ce{Br2}$ + 4 NaOH gives a primary amine with **one carbon fewer** (the C=O carbon leaves as carbonate)."
-   ],
-   "prompt": "Does the Hoffmann reaction add or remove a carbon?"
-  },
-  {
-   "id": "do-ek-teen",
-   "title": "Basicity orders in water",
-   "trick": "**Methyl: Do–Ek–Teen; Ethyl: Do–Teen–Ek**",
-   "meaning": [
-    "Methylamines: 2° > 1° > 3° > $\\ce{NH3}$ (do, ek, teen).",
-    "Ethylamines: 2° > 3° > 1° > $\\ce{NH3}$ (do, teen, ek). The secondary amine is always strongest."
-   ],
-   "prompt": "Order the ethylamines by basicity in water."
-  },
-  {
-   "id": "hinsberg-sells",
-   "title": "Hinsberg's results",
-   "trick": "**One Sells (soluble), Two Sinks (insoluble), Three Sleeps (no reaction)**",
-   "meaning": [
-    "Primary amine: product dissolves in alkali. Secondary: insoluble product. Tertiary: does not react."
-   ],
-   "prompt": "What does a secondary amine give in Hinsberg's test?"
   }
  ],
  "chemistry/ch-10": [
