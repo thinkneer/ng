@@ -1,0 +1,887 @@
+[
+ {
+  "id": "mat11-02-q01",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If $(x-2,\\ 3y)=(5,\\ 12)$, then $(x,y)$ is",
+  "options": [
+   "$(3,4)$",
+   "$(7,4)$",
+   "$(7,36)$",
+   "$(3,9)$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** First places: $x-2=5$, so $x=7$. Second places: $3y=12$, so $y=4$.",
+  "hint": "Compare place by place.",
+  "topic": "Ordered pairs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q02",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$n(A)=4$ and $A\\times B$ has 20 members. How many members does $B$ have?",
+  "options": [
+   "4",
+   "5",
+   "16",
+   "24"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $n(A\\times B)=n(A)\\,n(B)$, so $20=4\\,n(B)$ and $n(B)=5$.",
+  "hint": "The sizes are multiplied.",
+  "topic": "Cartesian product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q03",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The number of relations from $\\{a,b\\}$ to $\\{1,2,3\\}$ is",
+  "options": [
+   "6",
+   "12",
+   "32",
+   "64"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** There are $2\\times3=6$ pairs, each kept or left: $2^6=64$. The answer 6 counts the pairs, not the relations.",
+  "hint": "A relation is any subset of the set of pairs.",
+  "topic": "Number of relations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q04",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$R=\\{(1,4),(2,4),(3,7)\\}$ is a relation from $\\{1,2,3\\}$ to $\\{4,5,6,7\\}$. Its range is",
+  "options": [
+   "$\\{1,2,3\\}$",
+   "$\\{4,5,6,7\\}$",
+   "$\\{4,7\\}$",
+   "$\\{5,6\\}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The range holds only the second members that occur: 4 and 7. $\\{4,5,6,7\\}$ is the codomain.",
+  "hint": "Who is reached by an arrow?",
+  "topic": "Domain and range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q05",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Which of these relations on $\\{1,2,3\\}$ is a function from $\\{1,2,3\\}$ to $\\{1,2,3\\}$?",
+  "options": [
+   "$\\{(1,1),(2,1),(3,1)\\}$",
+   "$\\{(1,2),(2,3)\\}$",
+   "$\\{(1,1),(1,2),(2,3),(3,1)\\}$",
+   "$\\{(2,1),(3,2),(3,3)\\}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Each of 1, 2, 3 occurs exactly once as a first member. In (B) 3 has no image, in (C) 1 has two, in (D) 1 has none and 3 has two.",
+  "hint": "Count the first members.",
+  "topic": "Functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q06",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The domain of $f(x)=\\dfrac{x+1}{x^2-9}$ is",
+  "options": [
+   "$\\mathbf R-\\{-1\\}$",
+   "$\\mathbf R-\\{3\\}$",
+   "$\\mathbf R-\\{-3,3\\}$",
+   "$\\mathbf R-\\{-3,-1,3\\}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Only the denominator counts: $x^2-9=0$ for $x=\\pm3$. At $x=-1$ the value is simply 0.",
+  "hint": "Which x makes the denominator 0?",
+  "topic": "Domain",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q07",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The value of $[-3.2]+[3.2]$, where $[x]$ is the greatest integer function, is",
+  "options": [
+   "0",
+   "−1",
+   "1",
+   "−6.4"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $[-3.2]=-4$ and $[3.2]=3$, so the sum is $-1$.",
+  "hint": "For a negative number go to the left.",
+  "topic": "Greatest integer function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q08",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The range of $f(x)=-|x|+2$, $x\\in\\mathbf R$, is",
+  "options": [
+   "$[2,\\infty)$",
+   "$(-\\infty,2]$",
+   "$[0,\\infty)$",
+   "$\\mathbf R$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** $|x|\\ge0$, so $-|x|\\le0$ and $f(x)\\le2$. Every value up to 2 occurs.",
+  "hint": "Start from |x| ≥ 0 and build up.",
+  "topic": "Range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q09",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Which of these is a polynomial function?",
+  "options": [
+   "$x^2+\\sqrt x$",
+   "$\\dfrac{x^2+1}{x}$",
+   "$\\sqrt3\\,x^2-x+\\dfrac12$",
+   "$x^{-2}+4$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Only here are all powers of $x$ whole numbers. $\\sqrt3$ and $\\frac12$ are coefficients, and any real number may be one.",
+  "hint": "Look at the powers, not at the coefficients.",
+  "topic": "Polynomial functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q10",
+  "chapter": "ch-02",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "$f=\\{(0,-3),(1,1),(2,5),(3,9)\\}$ is part of a linear function. Then $f(x)=$",
+  "options": [
+   "$x-3$",
+   "$3x-3$",
+   "$4x-3$",
+   "$4x+1$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** $f(0)=-3$ gives $c=-3$. Each step of 1 raises $f$ by 4, so $m=4$. Check: $4\\cdot3-3=9$.",
+  "hint": "The value at 0 and the step give the rule.",
+  "topic": "Linear function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q11",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** $\\{1,2\\}\\times\\{5,6\\}=\\{5,6\\}\\times\\{1,2\\}$.<br>**Reason (R):** $n(A\\times B)=n(B\\times A)$ for finite sets $A$ and $B$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The pair $(1,5)$ is in the first product, but not in the second, which holds $(5,1)$. So A is false. R is true: both have 4 members. Same number does not mean same set.",
+  "hint": "Look for one pair that is only in one of the products.",
+  "topic": "Cartesian product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q12",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The relation $\\{(4,2),(4,-2),(9,3)\\}$ is not a function.<br>**Reason (R):** In a function no first member has two different images.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** 4 has the images 2 and −2. That is exactly what R forbids.",
+  "hint": "Which first member comes twice?",
+  "topic": "Functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q13",
+  "chapter": "ch-02",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The range of the signum function is $\\{-1,0,1\\}$.<br>**Reason (R):** The domain of the signum function is $\\mathbf R$.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But many functions with domain $\\mathbf R$ have another range. The range follows from the three values in the definition.",
+  "hint": "Does the domain tell you the values?",
+  "topic": "Signum function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q14",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "If $\\left(\\dfrac x2-1,\\ y+\\dfrac13\\right)=\\left(3,\\ \\dfrac73\\right)$, find $x$ and $y$.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\nEqual ordered pairs have <u>equal first and equal second members</u>.\n\n$\\dfrac x2-1=3$ gives $\\dfrac x2=4$, so $\\boxed{x=8}$\n\n$y+\\dfrac13=\\dfrac73$ gives $\\boxed{y=2}$\n\n:::tip Your answer must contain\n- one equation for each place\n- both values\n:::\n\n**Marks are lost for:** mixing the first place of one pair with the second place of the other.",
+  "scheme": [
+   {
+    "step": "$x=8$",
+    "marks": 1
+   },
+   {
+    "step": "$y=2$",
+    "marks": 1
+   }
+  ],
+  "hint": "Two separate equations.",
+  "topic": "Ordered pairs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q15",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "$A\\times A$ has 9 members, among them $(-2,0)$ and $(0,5)$. Find $A$ and write any two of the remaining members.",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$n(A)\\times n(A)=9$, so <u>$n(A)=3$</u>.\n\nBoth places belong to $A$: $-2$, 0 and 5 are in $A$. These are three members, so\n\n$$\\boxed{A=\\{-2,0,5\\}}$$\n\nTwo of the remaining members: $(5,-2)$ and $(0,0)$.\n\n:::tip Your answer must contain\n- $n(A)=3$ with its reason\n- two correct pairs that were not given\n:::\n\n**Marks are lost for:** stopping at −2 and 0 and forgetting 5.",
+  "scheme": [
+   {
+    "step": "$n(A)=3$ and $A=\\{-2,0,5\\}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Two further members, for example $(5,-2)$ and $(0,0)$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "How many members must A have?",
+  "topic": "Cartesian product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q16",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Is $f=\\{(x,y):y^2=x,\\ x\\in\\{1,4\\},\\ y\\in\\mathbf Z\\}$ a function? Write it in roster form and give the reason.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes.*\n\n$$f=\\{(1,1),(1,-1),(4,2),(4,-2)\\}$$\n\n<mark>Not a function</mark>: 1 has <u>two images</u>, 1 and $-1$. (4 has two as well.)\n\n:::tip Your answer must contain\n- all four pairs\n- one x with two images\n:::\n\n**Marks are lost for:** giving only the positive roots: then the list looks like a function.",
+  "scheme": [
+   {
+    "step": "All four pairs",
+    "marks": 1
+   },
+   {
+    "step": "Not a function, with the two images of 1 or 4",
+    "marks": 1
+   }
+  ],
+  "hint": "Which integers have the square 1? The square 4?",
+  "topic": "Functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q17",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the domain and the range of $f(x)=\\sqrt{x-6}$.",
+  "model_answer": "*How much to write: 3 lines · 3 minutes.*\n\n**Domain.** Under the root: $x-6\\ge0$, so $x\\ge6$. Domain $\\boxed{[6,\\infty)}$\n\n**Range.** A square root is <u>never negative</u>, and every $y\\ge0$ occurs, at $x=y^2+6$. Range $\\boxed{[0,\\infty)}$\n\n:::tip Your answer must contain\n- the condition under the root\n- both answers as intervals\n:::\n\n**Marks are lost for:** writing $(6,\\infty)$: at $x=6$ the value is 0, so 6 is in.",
+  "scheme": [
+   {
+    "step": "$x-6\\ge0$, domain $[6,\\infty)$",
+    "marks": 1
+   },
+   {
+    "step": "Range $[0,\\infty)$",
+    "marks": 1
+   }
+  ],
+  "hint": "What may stand under a root?",
+  "topic": "Domain and range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q18",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "$f(x)=x^2$. Find $\\dfrac{f(1.3)-f(1)}{1.3-1}$.",
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n$f(1.3)=1.69$ and $f(1)=1$\n\n$$\\frac{1.69-1}{0.3}=\\frac{0.69}{0.3}=\\boxed{2.3}$$\n\nCheck: $\\dfrac{b^2-a^2}{b-a}=a+b=1+1.3$.\n\n:::tip Your answer must contain\n- both values of f\n- the difference in the denominator\n:::\n\n**Marks are lost for:** computing $f(1.3-1)$ in place of $f(1.3)-f(1)$.",
+  "scheme": [
+   {
+    "step": "$f(1.3)=1.69$, $f(1)=1$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac{0.69}{0.3}=2.3$",
+    "marks": 1
+   }
+  ],
+  "hint": "Two values first, then the fraction.",
+  "topic": "Values of a function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q19",
+  "chapter": "ch-02",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For which $x$ is (a) $[x]=-2$, (b) $|x-3|=5$?",
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n**(a)** $[x]=-2$ means $-2\\le x<-1$: $\\boxed{[-2,-1)}$\n\n**(b)** The <u>distance</u> of $x$ from 3 is 5: $x=3+5$ or $x=3-5$\n\n$$\\boxed{x=8\\ \\text{ or }\\ x=-2}$$\n\n:::tip Your answer must contain\n- the right brackets in (a)\n- both solutions in (b)\n:::\n\n**Marks are lost for:** writing $[-3,-2)$ in (a): there the value is $-3$.",
+  "scheme": [
+   {
+    "step": "$-2\\le x<-1$",
+    "marks": 1
+   },
+   {
+    "step": "$x=8$ or $x=-2$",
+    "marks": 1
+   }
+  ],
+  "hint": "In (a) go left to reach −2. In (b) think of a distance.",
+  "topic": "Greatest integer and modulus",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q20",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Let $A=\\{1,2,3,4,5\\}$ and $R=\\{(x,y):x,y\\in A,\\ 2x+y=7\\}$. Write $R$ in roster form, draw its arrow diagram and give the domain, codomain and range.",
+  "model_answer": "*How much to write: 6 lines and a diagram · 6 minutes.*\n\n**Formula:** $y=7-2x$\n\n$x=1$: $y=5$. $\\ x=2$: $y=3$. $\\ x=3$: $y=1$. For $x=4$, $y=-1\\notin A$; for $x=5$, $y=-3\\notin A$.\n\n$$\\boxed{R=\\{(1,5),(2,3),(3,1)\\}}$$\n\n<figure class=\"fig\"><svg viewBox=\"0 0 320 182\" role=\"img\" aria-label=\"Arrows from 1 to 5, from 2 to 3 and from 3 to 1; nothing leaves 4 or 5\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"80\" cy=\"96\" rx=\"36\" ry=\"78\" class=\"u\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"96\" rx=\"40\" ry=\"80\" stroke-width=\"2\"/><text x=\"80\" y=\"12\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">A</text><text x=\"250\" y=\"12\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\" font-weight=\"600\">A</text><text x=\"70\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><circle cx=\"86\" cy=\"38\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"238\" cy=\"38\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"256\" y=\"43\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"70\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><circle cx=\"86\" cy=\"67\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"238\" cy=\"67\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"256\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"70\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><circle cx=\"86\" cy=\"96\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"238\" cy=\"96\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"256\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><text x=\"70\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><circle cx=\"86\" cy=\"125\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"238\" cy=\"125\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"256\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text><text x=\"70\" y=\"159\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><circle cx=\"86\" cy=\"154\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"238\" cy=\"154\" r=\"3.4\" fill=\"#E0B400\" stroke=\"none\"/><text x=\"256\" y=\"159\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">5</text><path d=\"M92.0,38.0L231.0,154.0M228.1,147.6L231.0,154.0L224.2,152.3\"/><path d=\"M92.0,67.0L231.0,96.0M225.5,91.7L231.0,96.0L224.2,97.7\"/><path d=\"M92.0,96.0L231.0,38.0M224.0,37.6L231.0,38.0L226.4,43.2\"/></svg><figcaption>2x + y = 7 on A.</figcaption></figure>\n\nDomain <u>$\\{1,2,3\\}$</u>, range <u>$\\{1,3,5\\}$</u>, codomain <mark>$A=\\{1,2,3,4,5\\}$</mark>.\n\n:::tip Your answer must contain\n- three pairs and why 4 and 5 drop out\n- an arrow diagram with all members of A on both sides\n- three named sets\n:::\n\n**Marks are lost for:** giving A as the domain, or the range as the codomain.",
+  "scheme": [
+   {
+    "step": "$R=\\{(1,5),(2,3),(3,1)\\}$",
+    "marks": 1
+   },
+   {
+    "step": "Arrow diagram",
+    "marks": 1
+   },
+   {
+    "step": "Domain, range, codomain",
+    "marks": 1
+   }
+  ],
+  "hint": "Try every x of A and see whether y is in A.",
+  "topic": "Relations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q21",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Let $A=\\{0,1\\}$, $B=\\{1,2,4\\}$, $C=\\{2,4,5\\}$. Verify that $A\\times(B\\cap C)=(A\\times B)\\cap(A\\times C)$.",
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n**Left side.** $B\\cap C=\\{2,4\\}$\n\n$$\\begin{aligned}&A\\times(B\\cap C)\\\\&=\\{(0,2),(0,4),(1,2),(1,4)\\}\\end{aligned}$$\n\n**Right side.**\n\n$$\\begin{aligned}A\\times B=\\{&(0,1),(0,2),(0,4),\\\\&(1,1),(1,2),(1,4)\\}\\\\A\\times C=\\{&(0,2),(0,4),(0,5),\\\\&(1,2),(1,4),(1,5)\\}\\end{aligned}$$\n\nThe <u>common pairs</u> are $(0,2),(0,4),(1,2),(1,4)$. Both sides are <mark>the same four pairs</mark>. Verified.\n\n:::tip Your answer must contain\n- $B\\cap C$ as a set\n- both products written out\n- a closing sentence\n:::\n\n**Marks are lost for:** taking the common numbers in place of the common pairs.",
+  "scheme": [
+   {
+    "step": "$B\\cap C=\\{2,4\\}$ and the left side",
+    "marks": 1
+   },
+   {
+    "step": "$A\\times B$ and $A\\times C$",
+    "marks": 1
+   },
+   {
+    "step": "Intersection; both sides equal",
+    "marks": 1
+   }
+  ],
+  "hint": "Work out the two sides separately.",
+  "topic": "Cartesian product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q22",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Let $f(x)=x^2-4$ and $g(x)=x+2$ be real functions. Find $f+g$, $fg$ and $\\dfrac fg$, and state the domain of $\\dfrac fg$.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n$$\\begin{aligned}(f+g)(x)&=x^2-4+x+2\\\\&=x^2+x-2\\end{aligned}$$\n\n$$\\begin{aligned}(fg)(x)&=(x^2-4)(x+2)\\\\&=x^3+2x^2-4x-8\\end{aligned}$$\n\n$g(x)=0$ at $x=-2$. So for <u>$x\\ne-2$</u>\n\n$$\\left(\\frac fg\\right)(x)=\\frac{(x-2)(x+2)}{x+2}=x-2$$\n\nDomain of $\\dfrac fg$: <mark>$\\mathbf R-\\{-2\\}$</mark>.\n\n:::tip Your answer must contain\n- all three results simplified\n- $x\\ne-2$ although the result is $x-2$\n:::\n\n**Marks are lost for:** calling the domain of $\\frac fg$ all of $\\mathbf R$ after cancelling.",
+  "scheme": [
+   {
+    "step": "$f+g=x^2+x-2$",
+    "marks": 0.5
+   },
+   {
+    "step": "$fg=x^3+2x^2-4x-8$",
+    "marks": 1
+   },
+   {
+    "step": "$\\frac fg=x-2$",
+    "marks": 0.5
+   },
+   {
+    "step": "Domain $\\mathbf R-\\{-2\\}$",
+    "marks": 1
+   }
+  ],
+  "hint": "Where is g(x) = 0?",
+  "topic": "Algebra of functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q23",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the domain and the range of $f(x)=\\sqrt{25-x^2}$.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**Domain.** $25-x^2\\ge0$, so $x^2\\le25$, that is <u>$-5\\le x\\le5$</u>:\n\n$$\\boxed{\\text{Domain}=[-5,5]}$$\n\n**Range.** Let $y=\\sqrt{25-x^2}$. Then $y\\ge0$. Since $x^2\\ge0$, $25-x^2\\le25$ and <u>$y\\le5$</u>. Every $y$ from 0 to 5 occurs, at $x=\\sqrt{25-y^2}$:\n\n$$\\boxed{\\text{Range}=[0,5]}$$\n\n(The graph is the upper half of the circle $x^2+y^2=25$.)\n\n:::tip Your answer must contain\n- the condition under the root\n- both bounds of y with a reason\n- square brackets\n:::\n\n**Marks are lost for:** giving $[-5,5]$ as the range: a root is never negative.",
+  "scheme": [
+   {
+    "step": "$25-x^2\\ge0$, domain $[-5,5]$",
+    "marks": 1.5
+   },
+   {
+    "step": "$0\\le y\\le5$ with reason, range $[0,5]$",
+    "marks": 1.5
+   }
+  ],
+  "hint": "First the root, then ask how large and how small it can be.",
+  "topic": "Domain and range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q24",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "$f$ is a linear function with $f(-1)=7$ and $f(3)=-5$. Find $f(x)$ and the $x$ with $f(x)=0$.",
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Let** $f(x)=mx+c$.\n\n$$\\begin{aligned}-m+c&=7\\\\3m+c&=-5\\end{aligned}$$\n\nSubtract: $4m=-12$, so <u>$m=-3$</u>, and $c=7+m=4$.\n\n$$\\boxed{f(x)=4-3x}$$\n\n$f(x)=0$ gives $3x=4$, so <mark>$x=\\dfrac43$</mark>. Check: $f(3)=4-9=-5$.\n\n:::tip Your answer must contain\n- the form $mx+c$\n- both equations\n- the zero of f\n:::\n\n**Marks are lost for:** a sign slip while subtracting; the check shows it.",
+  "scheme": [
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "$m=-3$, $c=4$",
+    "marks": 1
+   },
+   {
+    "step": "$f(x)=4-3x$ and $x=\\frac43$",
+    "marks": 1
+   }
+  ],
+  "hint": "Two values give two equations for m and c.",
+  "topic": "Linear function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q25",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Let $R=\\{(a,b):a,b\\in\\mathbf Z,\\ a-b\\text{ is a multiple of }5\\}$. Show that (i) $(a,a)\\in R$ for all $a$, (ii) $(a,b)\\in R$ implies $(b,a)\\in R$, (iii) $(a,b),(b,c)\\in R$ implies $(a,c)\\in R$.",
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**(i)** $a-a=0=5\\cdot0$, a multiple of 5. So $(a,a)\\in R$.\n\n**(ii)** Let $a-b=5k$, $k\\in\\mathbf Z$. Then <u>$b-a=5(-k)$</u>, so $(b,a)\\in R$.\n\n**(iii)** Let $a-b=5k$ and $b-c=5m$. Add:\n\n$$\\begin{aligned}a-c&=(a-b)+(b-c)\\\\&=5(k+m)\\end{aligned}$$\n\n<mark>$a-c$ is a multiple of 5</mark>, so $(a,c)\\in R$.\n\n:::tip Your answer must contain\n- $5k$ and $5m$ with two different letters\n- the sum $(a-b)+(b-c)$\n:::\n\n**Marks are lost for:** showing the claims with numbers only: examples prove nothing for all integers.",
+  "scheme": [
+   {
+    "step": "(i)",
+    "marks": 0.5
+   },
+   {
+    "step": "(ii)",
+    "marks": 1
+   },
+   {
+    "step": "(iii)",
+    "marks": 1.5
+   }
+  ],
+  "hint": "Write a − b as 5k.",
+  "topic": "Relations on Z",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q26",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Draw the graph of $f(x)=\\begin{cases}3-x,&x\\le0\\\\x+1,&x>0\\end{cases}$. Give its domain and range, and say why $f$ is a function.",
+  "model_answer": "*How much to write: a table, a graph and 4 lines · 9 minutes.*\n\n**Table**\n\n$3-x$: $\\ f(-3)=6,\\ f(-1)=4,\\ f(0)=3$\n\n$x+1$: $\\ f(1)=2,\\ f(3)=4$; near 0 the values come close to 1\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 168\" role=\"img\" aria-label=\"Two rays: 3 minus x falling to a filled dot at height 3, and x plus 1 rising from a ring at height 1\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32.0,128.0L230.0,128.0M224.6,125.4L230.0,128.0L224.6,130.6\"/><path d=\"M120.0,135.8L120.0,16.2M117.4,21.6L120.0,16.2L122.6,21.6\"/><text x=\"231\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">x</text><text x=\"129\" y=\"22.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">y</text><path d=\"M54,125L54,131\"/><text x=\"54\" y=\"143\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−3</text><path d=\"M186,125L186,131\"/><text x=\"186\" y=\"143\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M117,115L123,115\"/><text x=\"113\" y=\"119\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M117,89L123,89\"/><text x=\"113\" y=\"93\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M32.0,37.0L33.5,37.9L34.9,38.7L36.4,39.6L37.9,40.5L39.3,41.3L40.8,42.2L42.3,43.1L43.7,43.9L45.2,44.8L46.7,45.7L48.1,46.5L49.6,47.4L51.1,48.3L52.5,49.1L54.0,50.0L55.5,50.9L56.9,51.7L58.4,52.6L59.9,53.5L61.3,54.3L62.8,55.2L64.3,56.1L65.7,56.9L67.2,57.8L68.7,58.7L70.1,59.5L71.6,60.4L73.1,61.3L74.5,62.1L76.0,63.0L77.5,63.9L78.9,64.7L80.4,65.6L81.9,66.5L83.3,67.3L84.8,68.2L86.3,69.1L87.7,69.9L89.2,70.8L90.7,71.7L92.1,72.5L93.6,73.4L95.1,74.3L96.5,75.1L98.0,76.0L99.5,76.9L100.9,77.7L102.4,78.6L103.9,79.5L105.3,80.3L106.8,81.2L108.3,82.1L109.7,82.9L111.2,83.8L112.7,84.7L114.1,85.5L115.6,86.4L117.1,87.3L118.5,88.1L120.0,89.0\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><path d=\"M120.0,115.0L121.6,114.0L123.2,113.1L124.8,112.1L126.5,111.2L128.1,110.2L129.7,109.3L131.3,108.3L132.9,107.4L134.5,106.4L136.1,105.5L137.7,104.5L139.4,103.6L141.0,102.6L142.6,101.7L144.2,100.7L145.8,99.7L147.4,98.8L149.0,97.8L150.7,96.9L152.3,95.9L153.9,95.0L155.5,94.0L157.1,93.1L158.7,92.1L160.3,91.2L161.9,90.2L163.6,89.3L165.2,88.3L166.8,87.4L168.4,86.4L170.0,85.4L171.6,84.5L173.2,83.5L174.9,82.6L176.5,81.6L178.1,80.7L179.7,79.7L181.3,78.8L182.9,77.8L184.5,76.9L186.1,75.9L187.8,75.0L189.4,74.0L191.0,73.1L192.6,72.1L194.2,71.1L195.8,70.2L197.4,69.2L199.1,68.3L200.7,67.3L202.3,66.4L203.9,65.4L205.5,64.5L207.1,63.5L208.7,62.6L210.3,61.6L212.0,60.7L213.6,59.7L215.2,58.8L216.8,57.8\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><circle cx=\"120\" cy=\"89\" r=\"4.2\" fill=\"#E0B400\" stroke=\"none\"/><circle cx=\"120\" cy=\"115\" r=\"4.4\" fill=\"var(--surface, #fff)\" stroke=\"#E0B400\" stroke-width=\"2\"/></svg><figcaption>Filled dot at (0, 3), ring at (0, 1).</figcaption></figure>\n\n**Function:** every real $x$ falls under <u>exactly one</u> of the two rules, also $x=0$ (the first). So each $x$ has one image.\n\n**Domain:** $\\mathbf R$\n\n**Range:** the left piece gives $[3,\\infty)$, the right piece $(1,\\infty)$. Together\n\n$$\\boxed{\\text{Range}=(1,\\infty)}$$\n\n:::tip Your answer must contain\n- values for both rules\n- filled dot at (0, 3) and ring at (0, 1)\n- range with a round bracket at 1\n:::\n\n**Marks are lost for:** joining the two pieces, or drawing two filled dots above x = 0.",
+  "scheme": [
+   {
+    "step": "Table for both rules",
+    "marks": 1
+   },
+   {
+    "step": "Two rays drawn correctly",
+    "marks": 1.5
+   },
+   {
+    "step": "Filled dot and ring at $x=0$",
+    "marks": 0.5
+   },
+   {
+    "step": "Reason for being a function",
+    "marks": 1
+   },
+   {
+    "step": "Domain $\\mathbf R$ and range $(1,\\infty)$",
+    "marks": 1
+   }
+  ],
+  "hint": "One table for each rule. Which rule owns x = 0?",
+  "topic": "Graph with two rules",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q27",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Sketch $y=|x-1|+2$. From the sketch or by cases find its domain and range, and solve $|x-1|+2=5$.",
+  "model_answer": "*How much to write: a sketch and 7 lines · 9 minutes.*\n\n**By cases:**\n\n$$y=\\begin{cases}x+1,&x\\ge1\\\\3-x,&x<1\\end{cases}$$\n\nPoints: $(1,2)$, $(3,4)$, $(-2,5)$, $(0,3)$\n\n<figure class=\"fig\"><svg viewBox=\"0 0 300 170\" role=\"img\" aria-label=\"A V with its corner at (1, 2), passing through (0, 3)\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M46.0,140.0L264.4,140.0M259.0,137.4L264.4,140.0L259.0,142.6\"/><path d=\"M150.0,151.0L150.0,16.8M147.4,22.2L150.0,16.8L152.6,22.2\"/><text x=\"265.4\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">x</text><text x=\"159\" y=\"22.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-style=\"italic\">y</text><path d=\"M98,137L98,143\"/><text x=\"98\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">−2</text><path d=\"M176,137L176,143\"/><text x=\"176\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><path d=\"M228,137L228,143\"/><text x=\"228\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M147,96L153,96\"/><text x=\"143\" y=\"100\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">2</text><text x=\"159\" y=\"71\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">3</text><path d=\"M92.8,25.6L95.6,27.9L98.3,30.3L101.1,32.6L103.9,35.0L106.7,37.3L109.4,39.7L112.2,42.0L115.0,44.4L117.8,46.7L120.5,49.1L123.3,51.4L126.1,53.8L128.9,56.1L131.6,58.5L134.4,60.8L137.2,63.1L139.9,65.5L142.7,67.8L145.5,70.2L148.3,72.5L151.0,74.9L153.8,77.2L156.6,79.6L159.4,81.9L162.1,84.3L164.9,86.6L167.7,89.0L170.5,91.3L173.2,93.7L176.0,96.0L178.8,93.7L181.5,91.3L184.3,89.0L187.1,86.6L189.9,84.3L192.6,81.9L195.4,79.6L198.2,77.2L201.0,74.9L203.7,72.5L206.5,70.2L209.3,67.8L212.1,65.5L214.8,63.1L217.6,60.8L220.4,58.5L223.1,56.1L225.9,53.8L228.7,51.4L231.5,49.1L234.2,46.7L237.0,44.4L239.8,42.0L242.6,39.7L245.3,37.3L248.1,35.0L250.9,32.6L253.7,30.3L256.4,27.9L259.2,25.6\" stroke=\"#E0B400\" stroke-width=\"2.8\"/><circle cx=\"176\" cy=\"96\" r=\"4.2\" fill=\"#E0B400\" stroke=\"none\"/><path d=\"M176,140L176,96\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.6\"/></svg><figcaption>The V of |x| moved 1 to the right and 2 up.</figcaption></figure>\n\n**Domain:** $\\mathbf R$. **Range:** $|x-1|\\ge0$, so <u>$y\\ge2$</u>: $\\boxed{[2,\\infty)}$\n\n**Equation:** $|x-1|=3$, so $x-1=3$ or $x-1=-3$:\n\n$$\\boxed{x=4\\ \\text{ or }\\ x=-2}$$\n\n:::tip Your answer must contain\n- both cases\n- the corner (1, 2) marked\n- two solutions\n:::\n\n**Marks are lost for:** moving the V to the left: the corner is where x − 1 = 0.",
+  "scheme": [
+   {
+    "step": "Two cases",
+    "marks": 1
+   },
+   {
+    "step": "Sketch with corner $(1,2)$",
+    "marks": 1.5
+   },
+   {
+    "step": "Domain and range",
+    "marks": 1
+   },
+   {
+    "step": "$x=4$ and $x=-2$",
+    "marks": 1.5
+   }
+  ],
+  "hint": "Where is x − 1 equal to 0?",
+  "topic": "Modulus function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q28",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the domain and the range of $f(x)=\\dfrac{x^2}{x^2+9}$. Is 1 in the range? Is there an $x$ with $f(x)=\\dfrac12$?",
+  "model_answer": "*How much to write: 11 lines · 9 minutes.*\n\n**Domain.** $x^2+9\\ge9$, <u>never 0</u>. Domain $\\boxed{\\mathbf R}$\n\n**Range.** Let $y=\\dfrac{x^2}{x^2+9}$. Then\n\n$$\\begin{aligned}yx^2+9y&=x^2\\\\x^2(1-y)&=9y\\\\x^2&=\\frac{9y}{1-y},\\quad y\\ne1\\end{aligned}$$\n\nA real $x$ exists exactly when <u>$\\dfrac{9y}{1-y}\\ge0$</u>, that is for $0\\le y<1$:\n\n$$\\boxed{\\text{Range}=[0,1)}$$\n\n**1 is not in the range:** $x^2=x^2+9$ would give $0=9$.\n\n**$f(x)=\\frac12$:** $x^2=\\dfrac{4.5}{0.5}=9$, so <mark>$x=3$ or $x=-3$</mark>. Check: $\\dfrac9{18}=\\dfrac12$.\n\n:::tip Your answer must contain\n- why the denominator is never 0\n- $x^2$ alone on one side\n- square bracket at 0, round bracket at 1\n- both x\n:::\n\n**Marks are lost for:** writing $[0,1]$, or leaving out $x=-3$.",
+  "scheme": [
+   {
+    "step": "Domain $\\mathbf R$ with reason",
+    "marks": 1
+   },
+   {
+    "step": "$x^2=\\frac{9y}{1-y}$",
+    "marks": 1
+   },
+   {
+    "step": "Range $[0,1)$",
+    "marks": 1.5
+   },
+   {
+    "step": "1 not in the range",
+    "marks": 0.5
+   },
+   {
+    "step": "$x=\\pm3$",
+    "marks": 1
+   }
+  ],
+  "hint": "Solve for x² and ask when it is not negative.",
+  "topic": "Range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q29",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Let $f(x)=\\sqrt{x-1}$ and $g(x)=x-3$. (a) Find the domains of $f$ and $g$. (b) Find $f-g$, $fg$ and $\\dfrac fg$, each with its domain. (c) Evaluate all three at $x=5$.",
+  "model_answer": "*How much to write: 11 lines · 9 minutes.*\n\n**(a)** $x-1\\ge0$: domain of $f$ is $[1,\\infty)$. Domain of $g$ is $\\mathbf R$.\n\n**(b)** Both exist for <u>$x\\in[1,\\infty)$</u>. There\n\n$$\\begin{aligned}(f-g)(x)&=\\sqrt{x-1}-x+3\\\\(fg)(x)&=(x-3)\\sqrt{x-1}\\end{aligned}$$\n\n$g(x)=0$ at $x=3$, so\n\n$$\\left(\\frac fg\\right)(x)=\\frac{\\sqrt{x-1}}{x-3}$$\n\non <mark>$[1,\\infty)-\\{3\\}$</mark>.\n\n**(c)** $f(5)=2$, $g(5)=2$:\n\n$$\\boxed{\\begin{aligned}(f-g)(5)&=2-2=0\\\\(fg)(5)&=2\\cdot2=4\\\\\\left(\\tfrac fg\\right)(5)&=\\tfrac22=1\\end{aligned}}$$\n\n:::tip Your answer must contain\n- the common domain\n- $g$ in brackets when subtracting\n- 3 taken out for the quotient\n:::\n\n**Marks are lost for:** giving $\\mathbf R-\\{3\\}$ as the domain: the root still needs $x\\ge1$.",
+  "scheme": [
+   {
+    "step": "Domains of $f$ and $g$",
+    "marks": 1
+   },
+   {
+    "step": "$f-g$ and $fg$ on $[1,\\infty)$",
+    "marks": 1.5
+   },
+   {
+    "step": "$\\frac fg$ on $[1,\\infty)-\\{3\\}$",
+    "marks": 1.5
+   },
+   {
+    "step": "Values 0, 4, 1",
+    "marks": 1
+   }
+  ],
+  "hint": "Both functions must exist, and g must not be 0.",
+  "topic": "Algebra of functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q30",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A parking meter.** A car park charges ₹30 for entry and ₹20 for every **completed** hour. After $x$ hours ($x\\ge0$) the charge in rupees is $c(x)=30+20[x]$, where $[x]$ is the greatest integer function.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the charge after 45 minutes and after 2 hours 50 minutes.",
+    "marks": 1,
+    "model_answer": "$[0.75]=0$: ₹30. $\\ 2$ h $50$ min $=2.83$ h and $[2.83\\ldots]=2$: ₹70.",
+    "scheme": [
+     {
+      "step": "₹30 and ₹70",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "A driver pays ₹110. How long was the car there? Answer with an interval.",
+    "marks": 1,
+    "model_answer": "$20[x]=80$, so $[x]=4$ and <mark>$4\\le x<5$</mark> hours.",
+    "scheme": [
+     {
+      "step": "$[4,5)$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Write the range of $c$ for $0\\le x<4$ and describe its graph.<br>**OR** A second car park charges $d(x)=20+20x$ rupees. For $x=2.25$ and $x=2.75$, which is cheaper?",
+    "marks": 2,
+    "model_answer": "$[x]$ takes the values 0, 1, 2, 3, so the range is $\\{30,50,70,90\\}$. The graph has four level steps, each with a <u>filled dot on the left and a ring on the right</u>.\n\n**OR** $c=70$ at both times. $d(2.25)=65$: the second is cheaper. $d(2.75)=75$: the first is cheaper.",
+    "scheme": [
+     {
+      "step": "Range $\\{30,50,70,90\\}$ (or: $c=70$, $d(2.25)=65$)",
+      "marks": 1
+     },
+     {
+      "step": "Four steps, left end filled, right end a ring (or: $d(2.75)=75$; second cheaper, then first)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 7 minutes.*\n\n**(i)** $[0.75]=0$: ₹30. $\\ 2$ h $50$ min $=2.83$ h and $[2.83\\ldots]=2$: ₹70.\n\n**(ii)** $20[x]=80$, so $[x]=4$ and <mark>$4\\le x<5$</mark> hours.\n\n**(iii)** $[x]$ takes the values 0, 1, 2, 3, so the range is $\\{30,50,70,90\\}$. The graph has four level steps, each with a <u>filled dot on the left and a ring on the right</u>.\n\n**OR** $c=70$ at both times. $d(2.25)=65$: the second is cheaper. $d(2.75)=75$: the first is cheaper.\n\n:::tip Your answer must contain\n- times in hours before $[\\ ]$ is used\n- a half-open interval in (ii)\n:::\n\n**Marks are lost for:** rounding 2.83 up to 3, or closing the interval at 5.",
+  "hint": "Only completed hours count.",
+  "topic": "Greatest integer function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q31",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Pulse and age.** A common rule of thumb says that the highest pulse rate of a healthy adult of age $x$ years is about $h(x)=220-x$ beats a minute. A trainer recommends exercise at $e(x)=0.7\\,h(x)$. Take the domain $[20,60]$ for both.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "What kind of function is $h$? Find $h(20)$ and $h(60)$.",
+    "marks": 1,
+    "model_answer": "A <u>linear function</u> with slope $-1$. $h(20)=200$, $h(60)=160$.",
+    "scheme": [
+     {
+      "step": "Linear; 200 and 160",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the range of $h$.",
+    "marks": 1,
+    "model_answer": "$h$ falls steadily from 200 to 160, so the range is <mark>$[160,200]$</mark>.",
+    "scheme": [
+     {
+      "step": "$[160,200]$",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Write $e(x)$ as a formula and find the age for which $e(x)=126$.<br>**OR** Find $(h-e)(x)$ and its value at $x=40$.",
+    "marks": 2,
+    "model_answer": "$e(x)=0.7(220-x)=154-0.7x$. From $154-0.7x=126$: $0.7x=28$, so $x=40$ years.\n\n**OR** $(h-e)(x)=0.3(220-x)=66-0.3x$, and $(h-e)(40)=66-12=54$ beats a minute.",
+    "scheme": [
+     {
+      "step": "$e(x)=154-0.7x$ (or: $(h-e)(x)=66-0.3x$)",
+      "marks": 1
+     },
+     {
+      "step": "$x=40$ (or: 54)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 7 minutes.*\n\n**(i)** A <u>linear function</u> with slope $-1$. $h(20)=200$, $h(60)=160$.\n\n**(ii)** $h$ falls steadily from 200 to 160, so the range is <mark>$[160,200]$</mark>.\n\n**(iii)** $e(x)=0.7(220-x)=154-0.7x$. From $154-0.7x=126$: $0.7x=28$, so $x=40$ years.\n\n**OR** $(h-e)(x)=0.3(220-x)=66-0.3x$, and $(h-e)(40)=66-12=54$ beats a minute.\n\n:::tip Your answer must contain\n- the word linear\n- the range with the smaller number first\n:::\n\n**Marks are lost for:** writing the range as $[200,160]$: an interval begins with its smaller end.",
+  "hint": "Put in the two ends of the domain.",
+  "topic": "Linear function",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q32",
+  "chapter": "ch-02",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**Seats in a hall.** Rows are named by $A=\\{P,Q,R,S\\}$, seats in a row by $B=\\{1,2,3,4,5\\}$. A ticket is an ordered pair such as $(Q,3)$. Tonight's bookings form a relation $T$ from $A$ to $B$: $T=\\{(P,1),(P,2),(Q,3),(S,5)\\}$.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many different tickets are possible? Which set are they?",
+    "marks": 1,
+    "model_answer": "All of <u>$A\\times B$</u>: $4\\times5=20$ tickets.",
+    "scheme": [
+     {
+      "step": "$A\\times B$, 20",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the domain and the range of $T$.",
+    "marks": 1,
+    "model_answer": "Domain $\\{P,Q,S\\}$, range $\\{1,2,3,5\\}$.",
+    "scheme": [
+     {
+      "step": "Both sets",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Is $T$ a function from $A$ to $B$? Give every reason. Which single booking has to be cancelled and which kind added to make it one?<br>**OR** How many different relations from $A$ to $B$ are possible? How many of them have exactly one pair?",
+    "marks": 2,
+    "model_answer": "No, for two reasons: <mark>$P$ has two images</mark> (1 and 2), and <mark>$R$ has none</mark>. Cancel $(P,1)$ or $(P,2)$ and add one booking in row $R$.\n\n**OR** $2^{20}=1\\,048\\,576$ relations. Exactly one pair: 20 of them.",
+    "scheme": [
+     {
+      "step": "No: $P$ has two images, $R$ none (or: $2^{20}$)",
+      "marks": 1
+     },
+     {
+      "step": "One $P$ pair out, one $R$ pair in (or: 20)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\n**(i)** All of <u>$A\\times B$</u>: $4\\times5=20$ tickets.\n\n**(ii)** Domain $\\{P,Q,S\\}$, range $\\{1,2,3,5\\}$.\n\n**(iii)** No, for two reasons: <mark>$P$ has two images</mark> (1 and 2), and <mark>$R$ has none</mark>. Cancel $(P,1)$ or $(P,2)$ and add one booking in row $R$.\n\n**OR** $2^{20}=1\\,048\\,576$ relations. Exactly one pair: 20 of them.\n\n:::tip Your answer must contain\n- the name $A\\times B$\n- both reasons in (iii)\n:::\n\n**Marks are lost for:** finding one reason and stopping, or listing R in the domain.",
+  "hint": "Go through the rows one by one: how many bookings in each?",
+  "topic": "Relations and functions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q33",
+  "chapter": "ch-02",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "(a) Prove that $A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)$ for any sets $A$, $B$, $C$. (b) Let $n(A)=3$, $n(B)=4$, $n(C)=5$ and $n(B\\cap C)=2$. Find $n(A\\times(B\\cup C))$ in two ways.",
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n**(a) First half.** Let $(x,y)\\in A\\times(B\\cup C)$. Then $x\\in A$, and <u>$y\\in B$ or $y\\in C$</u>.\n\nIf $y\\in B$, then $(x,y)\\in A\\times B$. If $y\\in C$, then $(x,y)\\in A\\times C$. So $(x,y)$ is in the union.\n\n**Second half.** Let $(x,y)\\in(A\\times B)\\cup(A\\times C)$. In both cases $x\\in A$, and $y\\in B$ or $y\\in C$. So $y\\in B\\cup C$ and $(x,y)\\in A\\times(B\\cup C)$.\n\nEach side is a subset of the other, so <mark>they are equal</mark>.\n\n**(b) First way.** $n(B\\cup C)=4+5-2=7$, so\n\n$$n=3\\times7=\\boxed{21}$$\n\n**Second way.** $A\\times B$ has 12 pairs, $A\\times C$ has 15. The pairs of $A\\times(B\\cap C)$, $3\\times2=6$, are counted twice: $12+15-6=21$.\n\n:::tip Your answer must contain\n- a general **pair** $(x,y)$\n- both inclusions\n- the common pairs taken away once in (b)\n:::\n\n**Marks are lost for:** starting with “let $x\\in A\\times\\dots$”: the members of a product are pairs.",
+  "scheme": [
+   {
+    "step": "First inclusion",
+    "marks": 1.5
+   },
+   {
+    "step": "Second inclusion and conclusion",
+    "marks": 1.5
+   },
+   {
+    "step": "$n(B\\cup C)=7$, $21$ pairs",
+    "marks": 1
+   },
+   {
+    "step": "$12+15-6=21$",
+    "marks": 1
+   }
+  ],
+  "hint": "Follow one pair (x, y). For (b): which pairs are counted twice?",
+  "topic": "Cartesian product",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-02-q34",
+  "chapter": "ch-02",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Is $f=\\left\\{\\left(ab,\\ a-b\\right):a,b\\in\\mathbf N\\right\\}$ a function? And $g=\\{(n,\\ \\text{number of factors of }n):n\\in\\mathbf N\\}$? Justify, and find $g(12)$.",
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n**$f$ is not a function.** $12=12\\cdot1$ gives the image $11$, and <u>$12=4\\cdot3$</u> gives the image $1$. So 12 has <mark>two images</mark>.\n\n**$g$ is a function.** Every natural number $n$ has a definite set of factors, so exactly <u>one</u> number of factors.\n\nFactors of 12: 1, 2, 3, 4, 6, 12, so $\\boxed{g(12)=6}$\n\n:::tip Your answer must contain\n- one number with two images\n- the reason for g in words\n:::\n\n**Marks are lost for:** saying only “not unique” without a number that shows it.",
+  "scheme": [
+   {
+    "step": "$f$: one $x$ with two images",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion: $f$ not a function",
+    "marks": 0.5
+   },
+   {
+    "step": "$g$ is a function, with reason",
+    "marks": 1
+   },
+   {
+    "step": "$g(12)=6$",
+    "marks": 0.5
+   }
+  ],
+  "hint": "Write 12 as a product in two ways.",
+  "topic": "Functions",
+  "label": "NCERT-based"
+ }
+]

@@ -396,6 +396,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-11 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 18:40 UTC · Class 11 Maths ch-02**
+- Two small sets with one member left over on each side (5 has no partner, 7 is not reached) show domain, codomain, range and both ways to fail as a function in one picture.
+- "Two gates" (no 0 below, no negative under a root) and "three ways to the range" turn the most feared question into a checklist.
+- Read the CBSE line beside the book: exponential and logarithmic graphs are in the syllabus and not in the chapter.
+- `|` inside `ng-graph` labels and `[[ ]]` as part of a cell break blocks silently: write "the V", hide whole cells only.
+- Pins on a staircase hide its dots and rings: put them beside the end they name. ncert.nic.in reset every connection; Drive had the PDF.
+
 **2026-12-31 17:42 UTC · Class 11 Maths ch-01 (first Class 11 Maths chapter)**
 - One yes-or-no question ("in or out?") carries the whole chapter: every sign is that question joined by or, and, not.
 - The same small sets (1 to 12) under every operation let a student check a law by eye before proving it.

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "same-numbers-two-points",
+  "kind": "figure",
+  "title": "Is (2, 5) the same as (5, 2)?",
+  "svg": "ref: notes#swap",
+  "back": "No. First place along, second place up. Equal pairs agree place by place.",
+  "stars": 3,
+  "tags": [
+   "definition"
+  ]
+ },
+ {
+  "id": "full-grid",
+  "kind": "figure",
+  "title": "What is A × B?",
+  "svg": "ref: notes#product",
+  "back": "Every pair with first member from A and second from B. Here 3 × 4 = 12 pairs.",
+  "stars": 3
+ },
+ {
+  "id": "some-pairs",
+  "kind": "figure",
+  "title": "What is a relation?",
+  "svg": "ref: notes#relation",
+  "back": "Any subset of A × B. Here the test is: x divides y.",
+  "stars": 3,
+  "tags": [
+   "definition"
+  ]
+ },
+ {
+  "id": "arrows-name-three",
+  "kind": "figure",
+  "title": "Point to domain, codomain, range",
+  "svg": "ref: notes#arrows",
+  "back": "Domain {2, 3}: arrows start. Range {4, 6, 9}: arrows land. Codomain: all of B.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "one-arrow-each",
+  "kind": "figure",
+  "title": "Which of these is a function?",
+  "svg": "ref: notes#tests",
+  "back": "Only the first: exactly one arrow leaves every x. Two arrows may meet at one y.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "line-test",
+  "kind": "figure",
+  "title": "Which curve is a graph of a function?",
+  "svg": "ref: notes#vline",
+  "back": "The parabola. A vertical line may meet the graph only once.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "two-shadows",
+  "kind": "figure",
+  "title": "Where do you see domain and range?",
+  "svg": "ref: notes#shadow",
+  "back": "Shadow on the x-axis: domain. Shadow on the y-axis: range.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "two-gates",
+  "kind": "formula",
+  "title": "Two gates for the domain",
+  "tex": "\\begin{gathered}\\text{below a bar: }\\ne0\\\\ \\text{under a root: }\\ge0\\end{gathered}",
+  "back": "A root in the denominator must be greater than 0. All other x may enter.",
+  "stars": 3
+ },
+ {
+  "id": "the-v",
+  "kind": "figure",
+  "title": "Domain and range of |x|",
+  "svg": "ref: notes#modulus",
+  "back": "Domain R, range [0, ∞). |x − a| is the distance from a: corner at a.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "only-the-sign",
+  "kind": "figure",
+  "title": "Which function has the range {−1, 0, 1}?",
+  "svg": "ref: notes#signum",
+  "back": "Signum: it keeps only the sign of x. Rings at the jump, a dot at (0, 0).",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "staircase",
+  "kind": "figure",
+  "title": "Which end of each step is filled?",
+  "svg": "ref: notes#stairs",
+  "back": "The left one. [x] is the greatest integer not above x: [−2.5] = −3.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "one-over-x",
+  "kind": "figure",
+  "title": "Which number does 1/x never give?",
+  "svg": "ref: notes#recip",
+  "back": "0. Domain and range are both R − {0}.",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "two-rules",
+  "kind": "figure",
+  "title": "When do two rules make one function?",
+  "svg": "ref: notes#join",
+  "back": "When they give the same y where they overlap. Here x² and 2x agree at 2, x² and 3x do not.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "count-relations",
+  "kind": "formula",
+  "title": "How many relations from A to B?",
+  "tex": "2^{pq}",
+  "legend": [
+   "p = members of A",
+   "q = members of B"
+  ],
+  "back": "One yes or no for each of the pq pairs. The empty relation counts.",
+  "stars": 2
+ },
+ {
+  "id": "name-all-eight",
+  "kind": "figure",
+  "title": "Name A to H",
+  "svg": "ref: notes#gallery",
+  "back": "x, x², x³, 1/x, |x|, sgn x, [x], constant. Say domain and range of each.",
+  "stars": 3,
+  "tags": [
+   "graph",
+   "5-mark"
+  ]
+ }
+]

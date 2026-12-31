@@ -363,6 +363,29 @@
    ]
   },
   {
+   "id": "identity-function",
+   "word": "identity function",
+   "kind": "term",
+   "pos": "noun",
+   "say": "eye-DEN-ti-tee FUNK-shun",
+   "short": "the function f(x) = x, which gives back what goes in",
+   "senses": [
+    {
+     "meaning": "The function that sends every number to itself; its graph is the straight line y = x.",
+     "example": "Under the identity function on R, −4 goes to −4.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Late Latin identitas, 'sameness', from idem, 'the same'.",
+   "related": [
+    "function",
+    "linear-function"
+   ]
+  },
+  {
    "id": "identity-matrix",
    "word": "identity matrix",
    "kind": "term",
@@ -597,6 +620,30 @@
     "suffer ignominy"
    ],
    "origin": "Latin in 'not' + nomen 'name' (noun, nominate): losing your good name."
+  },
+  {
+   "id": "image",
+   "word": "image",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IM-ij",
+   "short": "the member y that x is sent to, written f(x)",
+   "senses": [
+    {
+     "meaning": "If the pair (x, y) belongs to a function or relation, then y is an image of x; in a function each x has exactly one image.",
+     "example": "For f(x) = x² the image of −3 is 9.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin imago, 'likeness, picture'.",
+   "related": [
+    "pre-image",
+    "function",
+    "range"
+   ]
   },
   {
    "id": "image-of-a-point",

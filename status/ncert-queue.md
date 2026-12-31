@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 maths ch-02 · 2026-12-31 18:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -308,7 +307,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] physics ch-13 Oscillations (keph206) · 31 Dec 2026
 - [x] physics ch-14 Waves (keph207) · 31 Dec 2026
 - [x] maths setup + ch-01 Sets (kemh101) · 31 Dec 2026
-- [ ] maths ch-02 Relations and Functions (kemh102)
+- [x] maths ch-02 Relations and Functions (kemh102) · 31 Dec 2026
 - [ ] maths ch-03 to ch-14, one per run (kemh103 to kemh114)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
@@ -661,3 +660,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 15:36 UTC · Class 11 · physics ch-13 Oscillations · new chapter: 36 sections on one question (how far from home, and how hard is it pulled back?), six puzzles, 32 own drawings, 2 living graphs, 33 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 6 videos, 10 new dictionary terms (+7 senses), 4 timeline events · no recipe · next: Class 11 physics ch-14 Waves (keph207)
 - 2026-12-31 16:36 UTC · Class 11 · physics ch-14 Waves · new chapter, the last of Class 11 Physics: 36 sections on one question (what moves on, and what only swings?), six puzzles, 26 own drawings, 3 living graphs, 34 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 11 new dictionary terms (+16 senses), 4 timeline events; no recipe; X: not searched · next: Class 11 maths setup + ch-01 (kemh1)
 - 2026-12-31 17:42 UTC · Class 11 · maths setup + ch-01 Sets · subject live (unit marks, provisional pattern, timeline), new chapter: 33 sections on one question (is it in or out?), six puzzles, about 25 own drawings, 2 living graphs, 32 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 13 new dictionary terms, 4 timeline events; recipe kemh101 (14 sections linked, no box map); X: not searched · next: Class 11 maths ch-02 Relations and Functions (kemh102)
+- 2026-12-31 18:40 UTC · Class 11 · maths ch-02 Relations and Functions · new chapter: 32 sections on one question (does every x have exactly one y?), six puzzles, 28 own drawings, 2 living graphs, 34 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 10 new dictionary terms (+16 classes), 4 timeline events; recipe kemh102 (6 sections linked, no box map); X: not searched · next: Class 11 maths ch-03 Trigonometric Functions (kemh103)
