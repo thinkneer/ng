@@ -1,0 +1,925 @@
+[
+ {
+  "id": "mat11-06-q01",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "How many three-digit numbers have three different digits?",
+  "options": [
+   "720",
+   "648",
+   "900",
+   "504"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Hundreds: 9 choices (no 0). Tens: 9 (0 is allowed now, one digit is used). Units: 8. ${9\\times9\\times8=648}.$",
+  "hint": "Which box has a rule? Fill it first.",
+  "topic": "Numbers from digits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q02",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The letters of ATTAIN can be arranged in",
+  "options": [
+   "720 ways",
+   "360 ways",
+   "180 ways",
+   "90 ways"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A comes twice and T comes twice: ${\\dfrac{6!}{2!\\,2!}=180}.$",
+  "hint": "Two groups of equal letters.",
+  "topic": "Equal letters",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q03",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Everybody at a party shook hands once with everybody else. There were 78 handshakes. How many people were there?",
+  "options": [
+   "12",
+   "13",
+   "39",
+   "78"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\dfrac{n(n-1)}2=78}$ gives ${n(n-1)=156=13\\cdot12}.$",
+  "hint": "Which two neighbouring numbers have the product 156?",
+  "topic": "Pairs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q04",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${{}^{9}P_{4}\\div{}^{9}C_{4}}$ is equal to",
+  "options": [
+   "4",
+   "9",
+   "24",
+   "126"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${{}^{n}P_{r}={}^{n}C_{r}\\cdot r!}{,}$ so the quotient is ${4!=24}.$",
+  "hint": "You need neither of the two values.",
+  "topic": "P and C",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q05",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If ${{}^{n}C_{12}={}^{n}C_{8}}{,}$ then ${{}^{n}C_{19}}$ is",
+  "options": [
+   "1",
+   "19",
+   "20",
+   "190"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${n=12+8=20}$ and ${{}^{20}C_{19}={}^{20}C_{1}=20}.$",
+  "hint": "The two lower numbers add up to n.",
+  "topic": "Symmetry",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q06",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "In how many ways can 5 different letters be put into 3 letter boxes?",
+  "options": [
+   "15",
+   "60",
+   "125",
+   "243"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Every letter chooses one of 3 boxes: ${3^5=243}.$",
+  "hint": "Who makes the choice, the letter or the box?",
+  "topic": "Repetition",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q07",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Eight points lie on a circle. How many triangles have their corners at these points?",
+  "options": [
+   "24",
+   "56",
+   "168",
+   "336"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Three points without order: ${{}^{8}C_{3}=\\dfrac{8\\cdot7\\cdot6}{6}=56}.$",
+  "hint": "Has a triangle a first corner?",
+  "topic": "Pairs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q08",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Five friends stand in a row. Asha and Bala want to stand next to each other. The number of ways is",
+  "options": [
+   "24",
+   "48",
+   "60",
+   "120"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Parcel (Asha, Bala) and 3 others: ${4!=24}.$ Two orders inside: ${24\\times2=48}.$",
+  "hint": "Tie a parcel, then open it.",
+  "topic": "Together",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q09",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A team of 5 is chosen from 9 players. Two certain players must be in it. The number of teams is",
+  "options": [
+   "21",
+   "35",
+   "126",
+   "42"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Two are seated. Choose 3 from the other 7: ${{}^{7}C_{3}=35}.$",
+  "hint": "How many are still to be chosen, and from how many?",
+  "topic": "Conditions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q10",
+  "chapter": "ch-06",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${\\dfrac{10!}{8!\\,2!}}$ is equal to",
+  "options": [
+   "${\\dfrac58}$",
+   "45",
+   "90",
+   "20"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\dfrac{10\\cdot9\\cdot8!}{8!\\cdot2}=45}.$",
+  "hint": "Open 10! until 8! appears.",
+  "topic": "Factorials",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q11",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** Choosing 2 of 10 people is possible in as many ways as choosing 8 of 10.<br>**Reason (R):** ${{}^{n}C_{r}={}^{n}C_{n-r}}$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Both are 45. Whoever chooses 2 leaves 8, and that is what R says.",
+  "hint": "Put n = 10 and r = 2 into R.",
+  "topic": "Symmetry",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q12",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** ${2!+3!=5!}$<br>**Reason (R):** ${n!=n\\cdot(n-1)!}$ for every natural number ${n}$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** ${2!+3!=8}{,}$ but ${5!=120}.$ So A is false. R is true.",
+  "hint": "Work out both sides of A.",
+  "topic": "Factorials",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q13",
+  "chapter": "ch-06",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The letters of LOOP can be arranged in 12 different ways.<br>**Reason (R):** Four different things can be arranged in a row in ${4!=24}$ ways.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But LOOP does not have four different letters: the 24 has to be divided by ${2!}$ for the two O. R alone does not explain the 12.",
+  "hint": "Would R alone give 12?",
+  "topic": "Equal letters",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q14",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "How many three-digit even numbers with different digits can be formed from 2, 3, 5, 6, 8, 9?",
+  "scheme": [
+   {
+    "step": "Units box: 3 choices",
+    "marks": 1
+   },
+   {
+    "step": "Product 60",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nThe number is even, so <u>fill the units box first</u>: 2, 6 or 8, that is 3 choices.\n\nThen 5 digits are left for the hundreds and 4 for the tens.\n\n$$3\\times5\\times4=\\boxed{60}$$\n\n:::tip Your answer must contain\n- the units box first, with its reason\n- three factors\n:::\n\n**Marks are lost for:** starting with the hundreds and writing 6 × 5 × 3.",
+  "hint": "Which box has a rule?",
+  "topic": "Numbers from digits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q15",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "In how many ways can the letters of COMMITTEE be arranged?",
+  "scheme": [
+   {
+    "step": "Letters counted and the fraction",
+    "marks": 1
+   },
+   {
+    "step": "45 360",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n9 letters: <u>M twice, T twice, E twice</u>, C, O and I once.\n\n$$\\frac{9!}{2!\\,2!\\,2!}=\\frac{362880}8$$\n\n$$=\\boxed{45360}$$\n\n:::tip Your answer must contain\n- which letter how often\n- one factorial below for each group\n:::\n\n**Marks are lost for:** ${\\dfrac{9!}{6!}}{:}$ the factorials are multiplied, the letters are not added.",
+  "hint": "Count each letter. The numbers must add up to 9.",
+  "topic": "Equal letters",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q16",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "If ${{}^{n}C_{9}={}^{n}C_{4}}{,}$ find ${{}^{n}C_{2}}.$",
+  "scheme": [
+   {
+    "step": "${n=13}$ with the rule",
+    "marks": 1
+   },
+   {
+    "step": "78",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nFrom ${{}^{n}C_{a}={}^{n}C_{b}}$ with ${a\\ne b}$ follows <u>${a+b=n}$</u>. So ${n=9+4=13}.$\n\n$${}^{13}C_{2}=\\frac{13\\cdot12}2=\\boxed{78}$$\n\n:::tip Your answer must contain\n- the rule ${a+b=n}$\n- n = 13 before the second step\n:::\n\n**Marks are lost for:** stopping at ${n=13}.$",
+  "hint": "9 and 4 are different. What do they add up to?",
+  "topic": "Symmetry",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q17",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Find ${x}$ if ${\\dfrac1{7!}+\\dfrac1{8!}=\\dfrac x{9!}}.$",
+  "scheme": [
+   {
+    "step": "Times 9!, or 8! = 8 · 7!",
+    "marks": 1
+   },
+   {
+    "step": "${x=81}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\nMultiply both sides by ${9!}{:}$\n\n$$x=\\frac{9!}{7!}+\\frac{9!}{8!}$$\n\n$$x=9\\cdot8+9$$\n\n$$\\boxed{x=81}$$\n\n:::tip Your answer must contain\n- the step “times 9!”\n- both quotients cancelled\n:::\n\n**Marks are lost for:** adding the denominators to ${15!}.$",
+  "hint": "Multiply everything by the largest factorial.",
+  "topic": "Factorials",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q18",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "From 6 boys and 4 girls a group of 3 boys and 2 girls is chosen. In how many ways?",
+  "scheme": [
+   {
+    "step": "${{}^{6}C_{3}\\times{}^{4}C_{2}}$",
+    "marks": 1
+   },
+   {
+    "step": "120",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n<u>Order does not count</u>, so use combinations for each part and multiply.\n\n$${}^{6}C_{3}\\times{}^{4}C_{2}=20\\times6$$\n\n$$=\\boxed{120}$$\n\n:::tip Your answer must contain\n- two combinations\n- the sign ×\n:::\n\n**Marks are lost for:** adding 20 and 6. The two choices follow each other.",
+  "hint": "Two choices, one after the other.",
+  "topic": "Conditions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q19",
+  "chapter": "ch-06",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A polygon has 44 diagonals. How many sides has it?",
+  "scheme": [
+   {
+    "step": "Equation ${n(n-3)=88}$",
+    "marks": 1
+   },
+   {
+    "step": "${n=11}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nWith ${n}$ corners there are ${{}^{n}C_{2}}$ segments, <u>${n}$ of them are sides</u>:\n\n$$\\frac{n(n-1)}2-n=44$$\n\n$$n(n-3)=88=11\\cdot8$$\n\n$$\\boxed{n=11}$$\n\n:::tip Your answer must contain\n- segments minus sides\n- the negative root −8 left out\n:::\n\n**Marks are lost for:** forgetting to subtract the sides.",
+  "hint": "All segments between corners, minus the sides.",
+  "topic": "Pairs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q20",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Consider all arrangements of the letters of PEPPER.<br>(i) How many are there?<br>(ii) In how many do the three P stand together?<br>(iii) How many begin with P and end with R?",
+  "scheme": [
+   {
+    "step": "(i) 60",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 12",
+    "marks": 1
+   },
+   {
+    "step": "(iii) 6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n6 letters: <u>P three times, E twice</u>, R once.\n\n**(i)** $$\\frac{6!}{3!\\,2!}=\\boxed{60}$$\n\n**(ii)** Tie PPP into one parcel. Objects: (PPP), E, E, R, so 4 objects, E twice. Inside the parcel all letters are equal: only one order.\n\n$$\\frac{4!}{2!}=\\boxed{12}$$\n\n**(iii)** P and R are seated. Left are P, P, E, E.\n\n$$\\frac{4!}{2!\\,2!}=\\boxed{6}$$\n\n:::tip Your answer must contain\n- how often each letter comes\n- the list of objects in (ii)\n- the letters left over in (iii)\n:::\n\n**Marks are lost for:** multiplying (ii) by 3!, although the three P look alike.",
+  "hint": "Make a new list of letters for each part.",
+  "topic": "Equal letters",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q21",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "In how many arrangements of the letters of EDUCATION (i) are all vowels together, (ii) are the vowels not all together?",
+  "scheme": [
+   {
+    "step": "5 objects: 5!",
+    "marks": 0.5
+   },
+   {
+    "step": "Inside: 5!, product 14 400",
+    "marks": 1
+   },
+   {
+    "step": "All: 9!",
+    "marks": 0.5
+   },
+   {
+    "step": "Difference 348 480",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n9 different letters. Vowels: E, U, A, I, O (5). Consonants: D, C, T, N (4).\n\n**(i)** <u>One parcel of vowels</u> and 4 consonants are 5 objects: ${5!}$ orders. Inside the parcel: ${5!}$ orders.\n\n$$5!\\times5!=120\\times120=\\boxed{14400}$$\n\n**(ii)** <mark>All arrangements minus those of (i)</mark>:\n\n$$9!-14400=362880-14400$$\n\n$$=\\boxed{348480}$$\n\n:::tip Your answer must contain\n- number of objects with the parcel\n- order inside the parcel\n- all − together\n:::\n\n**Marks are lost for:** answering (ii) with gaps. “Not all together” is not “no two together”.",
+  "hint": "For (ii) you need only the total and (i).",
+  "topic": "Together",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q22",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A question paper has two parts with 6 questions each. A student answers 7 questions, at least 3 from each part. In how many ways can the questions be chosen?",
+  "scheme": [
+   {
+    "step": "The two cases",
+    "marks": 1
+   },
+   {
+    "step": "Each 300",
+    "marks": 1
+   },
+   {
+    "step": "Sum 600",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nAt least 3 from each part and 7 in all: <u>3 + 4 or 4 + 3</u>. There is no other way.\n\n**3 from Part I, 4 from Part II:**\n$${}^{6}C_{3}\\times{}^{6}C_{4}=20\\times15=300$$\n\n**4 from Part I, 3 from Part II:**\n$${}^{6}C_{4}\\times{}^{6}C_{3}=15\\times20=300$$\n\nThe cases do not overlap, so add:\n\n$$300+300=\\boxed{600}$$\n\n:::tip Your answer must contain\n- both cases named\n- × inside a case, + between cases\n:::\n\n**Marks are lost for:** taking 3 + 3 first and then “any one of the rest”. That counts choices several times.",
+  "hint": "Which pairs of numbers from 3 upwards add up to 7?",
+  "topic": "Conditions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q23",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Prove that ${{}^{n}C_{r}+{}^{n}C_{r-1}={}^{n+1}C_{r}}$ for ${1\\le r\\le n}.$",
+  "scheme": [
+   {
+    "step": "Factorial form and common factor",
+    "marks": 1
+   },
+   {
+    "step": "Sum of the two fractions",
+    "marks": 1
+   },
+   {
+    "step": "Final form",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\nLeft side with factorials, using <u>${r!=r\\,(r-1)!}$</u> and ${(n-r+1)!=(n-r+1)(n-r)!}{:}$\n\n$$\\begin{aligned}&\\frac{n!}{r!\\,(n-r)!}+\\frac{n!}{(r-1)!\\,(n-r+1)!}\\\\&=\\frac{n!}{(r-1)!\\,(n-r)!}\\left[\\frac1r+\\frac1{n-r+1}\\right]\\end{aligned}$$\n\nThe bracket:\n\n$$\\frac{(n-r+1)+r}{r(n-r+1)}=\\frac{n+1}{r(n-r+1)}$$\n\nTogether:\n\n$$\\frac{(n+1)!}{r!\\,(n+1-r)!}=\\boxed{{}^{n+1}C_{r}}$$\n\n:::tip Your answer must contain\n- the common factor taken out\n- n + 1 in the numerator\n- the last line in the form of a combination\n:::\n\n**Marks are lost for:** checking with numbers only. An example is no proof.",
+  "hint": "Take out everything the two fractions share.",
+  "topic": "Pascal’s rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q24",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Find ${r}$ if ${{}^{10}P_{r}=2\\cdot{}^{9}P_{r}}.$",
+  "scheme": [
+   {
+    "step": "Factorial form",
+    "marks": 1
+   },
+   {
+    "step": "${\\dfrac{10}{10-r}=2}$",
+    "marks": 1
+   },
+   {
+    "step": "${r=5}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nWith factorials:\n\n$$\\frac{10!}{(10-r)!}=\\frac{2\\cdot9!}{(9-r)!}$$\n\nUse <u>${10!=10\\cdot9!}$ and ${(10-r)!=(10-r)(9-r)!}$</u>, then cancel:\n\n$$\\frac{10}{10-r}=2$$\n\n$$10=20-2r$$\n\n$$\\boxed{r=5}$$\n\nCheck: ${r=5}$ is not larger than 9, so both sides have a meaning.\n\n:::tip Your answer must contain\n- both sides as factorials\n- the larger factorials opened\n- a check of the condition\n:::\n\n**Marks are lost for:** cancelling 10! against 9! to leave 1.",
+  "hint": "Write (10 − r)! with (9 − r)! in it.",
+  "topic": "Equations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q25",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "How many six-digit numbers can be formed with the digits 0, 2, 2, 5, 5, 8, each used as often as it is given?",
+  "scheme": [
+   {
+    "step": "180",
+    "marks": 1
+   },
+   {
+    "step": "30",
+    "marks": 1
+   },
+   {
+    "step": "150",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n**All arrangements** of the six digits, 2 twice and 5 twice:\n\n$$\\frac{6!}{2!\\,2!}=180$$\n\n**Those with 0 in front** are no six-digit numbers. <u>Fix 0</u>, arrange 2, 2, 5, 5, 8:\n\n$$\\frac{5!}{2!\\,2!}=30$$\n\n$$180-30=\\boxed{150}$$\n\n:::tip Your answer must contain\n- division for the equal digits, both times\n- the case with 0 in front\n:::\n\n**Marks are lost for:** leaving out the case with 0 in front.",
+  "hint": "First ignore the zero problem, then repair it.",
+  "topic": "Numbers from digits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q26",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Six men and four women stand in a row for a photo. No two women stand next to each other. In how many ways is that possible?",
+  "scheme": [
+   {
+    "step": "Men: 6!",
+    "marks": 1
+   },
+   {
+    "step": "7 gaps, ${{}^{7}P_{4}=840}$",
+    "marks": 1
+   },
+   {
+    "step": "604 800",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nFirst the men, who have no condition: ${6!=720}$ ways.\n\nSix men make <u>7 gaps</u>, both ends included.\n\nEach gap takes at most one woman: ${{}^{7}P_{4}=7\\cdot6\\cdot5\\cdot4=840}$ ways.\n\n$$720\\times840=\\boxed{604800}$$\n\n:::tip Your answer must contain\n- a sketch _ M _ M _ M _ M _ M _ M _\n- 7 gaps, not 6 or 5\n- ⁿPᵣ, because the women are different people\n:::\n\n**Marks are lost for:** using ${{}^{7}C_{4}}$ and forgetting the order of the women, or subtracting the case “all women together”.",
+  "hint": "Seat those without a condition first.",
+  "topic": "Apart",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q27",
+  "chapter": "ch-06",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Five cards are chosen from a pack of 52. In how many ways can they be (i) all hearts, (ii) with exactly two aces, (iii) with all four cards of one value, such as four kings?",
+  "scheme": [
+   {
+    "step": "(i) 1287",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 103 776",
+    "marks": 1
+   },
+   {
+    "step": "(iii) 624",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nA hand has no order: combinations.\n\n**(i)** 5 of 13 hearts: ${{}^{13}C_{5}=\\boxed{1287}}$\n\n**(ii)** 2 of 4 aces, and <u>3 of the 48 cards that are no aces</u>:\n\n$${}^{4}C_{2}\\times{}^{48}C_{3}=6\\times17296$$\n\n$$=\\boxed{103776}$$\n\n**(iii)** Choose the value: 13 ways. Its four cards: 1 way. The fifth card: 48 ways.\n\n$$13\\times48=\\boxed{624}$$\n\n:::tip Your answer must contain\n- 48, not 50, in (ii)\n- the choice of the value in (iii)\n:::\n\n**Marks are lost for:** taking the other three cards in (ii) from all 50 left. Then there could be more than two aces.",
+  "hint": "“Exactly” means the rest comes from the others.",
+  "topic": "Cards",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q28",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "A committee of 5 is chosen from 6 boys and 4 girls. In how many ways can it have (i) exactly 2 girls, (ii) at least 2 girls, (iii) at most 1 girl? Check your answers with the number of all committees.",
+  "scheme": [
+   {
+    "step": "(i) 120",
+    "marks": 1
+   },
+   {
+    "step": "(ii) cases 3 and 4 girls",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 186",
+    "marks": 1
+   },
+   {
+    "step": "(iii) 66",
+    "marks": 1
+   },
+   {
+    "step": "Check with 252",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\nOrder does not count, so use combinations. ${k}$ girls come with ${5-k}$ boys.\n\n**(i) Exactly 2 girls:**\n$${}^{4}C_{2}\\times{}^{6}C_{3}=6\\times20=\\boxed{120}$$\n\n**(ii) At least 2 girls** means <u>2 or 3 or 4 girls</u>.\n\n3 girls: ${{}^{4}C_{3}\\times{}^{6}C_{2}=4\\times15=60}$\n\n4 girls: ${{}^{4}C_{4}\\times{}^{6}C_{1}=1\\times6=6}$\n\n$$120+60+6=\\boxed{186}$$\n\n**(iii) At most 1 girl** means 0 or 1 girl.\n\n0 girls: ${{}^{6}C_{5}=6}$\n\n1 girl: ${{}^{4}C_{1}\\times{}^{6}C_{4}=4\\times15=60}$\n\n$$6+60=\\boxed{66}$$\n\n**Check:** (ii) and (iii) together are all committees: <mark>${186+66=252={}^{10}C_{5}}$</mark>\n\n:::tip Your answer must contain\n- the cases in words\n- a product for each case\n- the sums\n- the check with 252\n:::\n\n**Marks are lost for:** “2 girls first, then any 3 of the other 8”: ${6\\times56=336}$ is more than there are committees.",
+  "hint": "Make a line for each number of girls from 0 to 4.",
+  "topic": "At least",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q29",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the number of arrangements of the letters of ENGINEERING. In how many of them (i) are the three E together, (ii) are all vowels together, (iii) is N the first and R the last letter?",
+  "scheme": [
+   {
+    "step": "Total 277 200",
+    "marks": 1
+   },
+   {
+    "step": "(i) 15 120",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 420 and inside 10",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 4200",
+    "marks": 1
+   },
+   {
+    "step": "(iii) 7560",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 10 minutes.*\n\n11 letters: <u>E 3, N 3, G 2, I 2, R 1</u>.\n\n$$\\frac{11!}{3!\\,3!\\,2!\\,2!}=\\frac{39916800}{144}$$\n\n$$=\\boxed{277200}$$\n\n**(i)** Parcel (EEE) and N, N, N, G, G, I, I, R: 9 objects. Inside there is only one order.\n\n$$\\frac{9!}{3!\\,2!\\,2!}=\\boxed{15120}$$\n\n**(ii)** Parcel (E, E, E, I, I) and N, N, N, G, G, R: 7 objects.\n\n$$\\frac{7!}{3!\\,2!}=420$$\n\nInside the parcel: ${\\dfrac{5!}{3!\\,2!}=10}$ orders.\n\n$$420\\times10=\\boxed{4200}$$\n\n**(iii)** N and R are fixed. Left: E 3, <u>N 2</u>, G 2, I 2, that is 9 letters.\n\n$$\\frac{9!}{3!\\,2!\\,2!\\,2!}=\\boxed{7560}$$\n\n:::tip Your answer must contain\n- the table of letters, sum 11\n- objects listed for each parcel\n- the orders inside the vowel parcel\n- one N less in (iii)\n:::\n\n**Marks are lost for:** keeping 3! for N in (iii), or forgetting the factor 10 in (ii).",
+  "hint": "Write a new table of letters for each part.",
+  "topic": "Equal letters",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q30",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Show that ${{}^{n}P_{r}={}^{n}C_{r}\\times r!}$ and derive the formula for ${{}^{n}C_{r}}$ from it. Then find ${n}$ and ${r}$ if ${{}^{n}P_{r}=336}$ and ${{}^{n}C_{r}=56}.$",
+  "scheme": [
+   {
+    "step": "Choose, then arrange, with reason",
+    "marks": 1.5
+   },
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "${r=3}$",
+    "marks": 1
+   },
+   {
+    "step": "${n(n-1)(n-2)=336}$",
+    "marks": 0.5
+   },
+   {
+    "step": "${n=8}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n**The link.** To arrange ${r}$ of ${n}$ different things, we can go in two steps: first <u>choose</u> ${r}$ things, in ${{}^{n}C_{r}}$ ways, then <u>arrange</u> these ${r}$ things in a row, in ${r!}$ ways. Each arrangement arises exactly once. By the multiplication principle\n\n$$\\boxed{{}^{n}P_{r}={}^{n}C_{r}\\times r!}$$\n\n**The formula.** With ${{}^{n}P_{r}=\\dfrac{n!}{(n-r)!}}$ we get\n\n$$\\boxed{{}^{n}C_{r}=\\frac{n!}{r!\\,(n-r)!}}$$\n\n**The numbers.** Divide:\n\n$$r!=\\frac{336}{56}=6$$\n\nso ${r=3}.$ Then\n\n$$n(n-1)(n-2)=336=8\\cdot7\\cdot6$$\n\n$$\\boxed{n=8,\\ r=3}$$\n\n:::tip Your answer must contain\n- two steps, choose and arrange\n- the multiplication principle by name\n- r from the quotient first\n:::\n\n**Marks are lost for:** giving the formula without the reason for r!.",
+  "hint": "The quotient of the two numbers is r!.",
+  "topic": "P and C",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q31",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Four-digit numbers with different digits are formed from 0, 1, 2, 3, 4, 5, 6. How many are there (i) in all, (ii) that are even, (iii) that are greater than 4000?",
+  "scheme": [
+   {
+    "step": "(i) 720",
+    "marks": 1
+   },
+   {
+    "step": "(ii) last digit 0: 120",
+    "marks": 1
+   },
+   {
+    "step": "(ii) other case: 300",
+    "marks": 1
+   },
+   {
+    "step": "(ii) 420",
+    "marks": 0.5
+   },
+   {
+    "step": "(iii) 360 with reason",
+    "marks": 1.5
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n**(i)** <u>First box: no 0</u>, 6 choices. Second box: 6 (0 is allowed now). Then 5 and 4.\n\n$$6\\cdot6\\cdot5\\cdot4=\\boxed{720}$$\n\n**(ii)** The last digit is 0, 2, 4 or 6. The first box depends on it, so <u>two cases</u>.\n\nLast digit 0: ${6\\cdot5\\cdot4=120}$\n\nLast digit 2, 4 or 6 (3 choices): first box 5 choices (not 0, not the last digit), then 5 and 4:\n$$3\\cdot5\\cdot5\\cdot4=300$$\n\n$$120+300=\\boxed{420}$$\n\n**(iii)** First digit 4, 5 or 6: 3 choices. The other boxes: 6, 5, 4. The smallest such number, 4012, is already greater than 4000.\n\n$$3\\cdot6\\cdot5\\cdot4=\\boxed{360}$$\n\n:::tip Your answer must contain\n- the reason for 6 in the first box\n- the two cases in (ii)\n- the sentence about 4000\n:::\n\n**Marks are lost for:** treating all four last digits alike in (ii).",
+  "hint": "In (ii) the digit 0 at the end helps the first box.",
+  "topic": "Numbers from digits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q32",
+  "chapter": "ch-06",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "All arrangements of the letters of SMART are listed as in a dictionary.<br>(i) How many words are in the list?<br>(ii) Which place has SMART?<br>(iii) Which word stands at place 100?",
+  "scheme": [
+   {
+    "step": "(i) 120",
+    "marks": 0.5
+   },
+   {
+    "step": "72 and 6 words before",
+    "marks": 1.5
+   },
+   {
+    "step": "Place 79",
+    "marks": 1
+   },
+   {
+    "step": "96 words before T",
+    "marks": 1
+   },
+   {
+    "step": "TARSM",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\nLetters in order: <u>A, M, R, S, T</u>.\n\n**(i)** ${5!=\\boxed{120}}$\n\n**(ii)** Words that come before SMART:\n\nbeginning with A, M or R: ${3\\times4!=72}$\n\nbeginning with SA: ${3!=6}$\n\nNext come the words with SM, left are A, R, T. The first is SMART itself.\n\n$$72+6+1=\\boxed{79}$$\n\n**(iii)** A, M, R and S take ${4\\times24=96}$ places. So place 97 is the first word with T.\n\nLeft are A, M, R, S:\n\n97 TAMRS · 98 TAMSR · 99 TARMS · 100 <mark>TARSM</mark>\n\n:::tip Your answer must contain\n- the letters in alphabetical order\n- whole blocks with their sizes\n- the last few words written out\n:::\n\n**Marks are lost for:** giving 78, the number of words *before* SMART.",
+  "hint": "Count whole blocks by the first letter, then by the second.",
+  "topic": "Dictionary",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q33",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The locker.** A locker opens with a code of 4 digits. Each digit is one of 0 to 9, and a code may begin with 0.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many codes are there?",
+    "marks": 1,
+    "model_answer": "Each place has 10 choices: <mark>${10^4=10000}$</mark>",
+    "scheme": [
+     {
+      "step": "10 000",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many codes have four different digits?",
+    "marks": 1,
+    "model_answer": "${10\\cdot9\\cdot8\\cdot7=}$ <mark>5040</mark>",
+    "scheme": [
+     {
+      "step": "5040",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "In how many codes does at least one digit come more than once?<br>**OR** How many codes have four different digits and begin with an even digit?",
+    "marks": 2,
+    "model_answer": "All codes minus those with four different digits: ${10000-5040=}$ <u>4960</u>.\n\n**OR** First place: 0, 2, 4, 6, 8, so 5 choices. Then ${9\\cdot8\\cdot7}.$ Together ${5\\cdot504=}$ <u>2520</u>.",
+    "scheme": [
+     {
+      "step": "All minus all different (or: 5 choices first)",
+      "marks": 1
+     },
+     {
+      "step": "4960 (or: 2520)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** Each place has 10 choices: <mark>${10^4=10000}$</mark>\n\n**(ii)** ${10\\cdot9\\cdot8\\cdot7=}$ <mark>5040</mark>\n\n**(iii)** All codes minus those with four different digits: ${10000-5040=}$ <u>4960</u>.\n\n**OR** First place: 0, 2, 4, 6, 8, so 5 choices. Then ${9\\cdot8\\cdot7}.$ Together ${5\\cdot504=}$ <u>2520</u>.\n\n:::tip Your answer must contain\n- 10⁴, not 9 · 10³: a code may begin with 0\n- the opposite of “at least one repeated”\n:::\n\n**Marks are lost for:** treating the code like a number and forbidding the 0 in front.",
+  "hint": "Is a code a number? May it begin with 0?",
+  "topic": "Repetition",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q34",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Reading with the fingers.** A Braille sign is made of 6 dot places, two columns of three. Each place is either raised or flat.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many patterns are possible, the empty one included?",
+    "marks": 1,
+    "model_answer": "Each of the 6 places: raised or flat, 2 choices. <mark>${2^6=64}$</mark>",
+    "scheme": [
+     {
+      "step": "64",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many patterns have exactly 3 raised dots?",
+    "marks": 1,
+    "model_answer": "Choose the 3 raised places: <mark>${{}^{6}C_{3}=20}$</mark>",
+    "scheme": [
+     {
+      "step": "20",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How many patterns have one or two raised dots?<br>**OR** Computer Braille uses 8 dot places. How many times as many patterns does that give?",
+    "marks": 2,
+    "model_answer": "${{}^{6}C_{1}+{}^{6}C_{2}=6+15=}$ <u>21 patterns</u>.\n\n**OR** ${2^8=256}$ patterns, and ${256\\div64=}$ <u>4 times as many</u>.",
+    "scheme": [
+     {
+      "step": "6 and 15 (or: 256)",
+      "marks": 1
+     },
+     {
+      "step": "21 (or: 4 times)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\n**(i)** Each of the 6 places: raised or flat, 2 choices. <mark>${2^6=64}$</mark>\n\n**(ii)** Choose the 3 raised places: <mark>${{}^{6}C_{3}=20}$</mark>\n\n**(iii)** ${{}^{6}C_{1}+{}^{6}C_{2}=6+15=}$ <u>21 patterns</u>.\n\n**OR** ${2^8=256}$ patterns, and ${256\\div64=}$ <u>4 times as many</u>.\n\n:::tip Your answer must contain\n- two choices for each place\n- ⁿCᵣ, because the raised dots look alike\n:::\n\n**Marks are lost for:** writing ${6^2}$ for the first part. The places go into the exponent.",
+  "hint": "Ask each dot place: raised or flat?",
+  "topic": "Selections",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-06-q35",
+  "chapter": "ch-06",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The eleven.** A squad of 15 has 8 batters, 5 bowlers and 2 wicketkeepers. An eleven is chosen.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In how many ways can 11 of the 15 be chosen if there is no condition?",
+    "marks": 1,
+    "model_answer": "${{}^{15}C_{11}={}^{15}C_{4}=}$ <mark>1365</mark>",
+    "scheme": [
+     {
+      "step": "1365",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "In how many ways, if there must be exactly 1 wicketkeeper and exactly 4 bowlers?",
+    "marks": 1,
+    "model_answer": "Then 6 batters: ${{}^{2}C_{1}\\cdot{}^{5}C_{4}\\cdot{}^{8}C_{6}=2\\cdot5\\cdot28=}$ <mark>280</mark>",
+    "scheme": [
+     {
+      "step": "280",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "In how many ways, if there must be exactly 1 wicketkeeper and at least 4 bowlers?<br>**OR** The eleven is chosen. In how many ways can it get a captain and a vice-captain?",
+    "marks": 2,
+    "model_answer": "4 bowlers: 280. With 5 bowlers there are 5 batters: ${}^{2}C_{1}\\cdot{}^{5}C_{5}\\cdot{}^{8}C_{5}=2\\cdot1\\cdot56=112.$ Together <u>392</u>.\n\n**OR** Two different offices, so order counts: ${{}^{11}P_{2}=11\\cdot10=}$ <u>110</u>.",
+    "scheme": [
+     {
+      "step": "Case with 5 bowlers: 112 (or: order counts)",
+      "marks": 1
+     },
+     {
+      "step": "392 (or: 110)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** ${{}^{15}C_{11}={}^{15}C_{4}=}$ <mark>1365</mark>\n\n**(ii)** Then 6 batters: ${{}^{2}C_{1}\\cdot{}^{5}C_{4}\\cdot{}^{8}C_{6}=2\\cdot5\\cdot28=}$ <mark>280</mark>\n\n**(iii)** 4 bowlers: 280. With 5 bowlers there are 5 batters: ${}^{2}C_{1}\\cdot{}^{5}C_{5}\\cdot{}^{8}C_{5}=2\\cdot1\\cdot56=112.$ Together <u>392</u>.\n\n**OR** Two different offices, so order counts: ${{}^{11}P_{2}=11\\cdot10=}$ <u>110</u>.\n\n:::tip Your answer must contain\n- the lower numbers add up to 11\n- both cases for “at least 4”\n:::\n\n**Marks are lost for:** forgetting that with 5 bowlers only 5 batters are needed.",
+  "hint": "How many batters are left in each case?",
+  "topic": "Conditions",
+  "label": "NCERT-based"
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "id": "tree-card",
+  "kind": "figure",
+  "title": "Why 3 × 2 meals?",
+  "svg": "ref: notes#tree",
+  "back": "Behind each of the 3 dosas stand the same 2 drinks. One step after the other: multiply.",
+  "stars": 3,
+  "tags": [
+   "principle"
+  ]
+ },
+ {
+  "id": "podium-card",
+  "kind": "figure",
+  "title": "Five runners, three medals?",
+  "svg": "ref: notes#podium",
+  "back": "One box per medal: 5, then 4, then 3 choices. 60 ways.",
+  "stars": 3,
+  "tags": [
+   "permutation"
+  ]
+ },
+ {
+  "id": "rep-card",
+  "kind": "figure",
+  "title": "What does “all different” change?",
+  "svg": "ref: notes#rep",
+  "back": "Repeating allowed: same number in each box. All different: one less each time.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "strict-card",
+  "kind": "figure",
+  "title": "Even number: which box first?",
+  "svg": "ref: notes#strict",
+  "back": "The box with the rule. Units: 2 or 4. Then the others with what is left.",
+  "stars": 3,
+  "tags": [
+   "digits"
+  ]
+ },
+ {
+  "id": "andor-card",
+  "kind": "figure",
+  "title": "When multiply, when add?",
+  "svg": "ref: notes#andor",
+  "back": "“And then” multiplies. “Or else” adds, if the cases do not overlap.",
+  "stars": 3,
+  "tags": [
+   "principle"
+  ]
+ },
+ {
+  "id": "chain-card",
+  "kind": "figure",
+  "title": "Why is 0! equal to 1?",
+  "svg": "ref: notes#chain",
+  "back": "Divide down: 24, 6, 2, 1 and again 1. There is one way to arrange nothing.",
+  "stars": 2,
+  "tags": [
+   "factorial"
+  ]
+ },
+ {
+  "id": "cancel-card",
+  "kind": "figure",
+  "title": "What stays of 7! ÷ 4!?",
+  "svg": "ref: notes#cancel",
+  "back": "7 · 6 · 5: the three boxes. So ⁿPᵣ = n! ÷ (n − r)!.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "see-card",
+  "kind": "figure",
+  "title": "Words from SEE?",
+  "svg": "ref: notes#see",
+  "back": "3! orders with marks, each word counted 2! times. 6 ÷ 2 = 3.",
+  "stars": 3,
+  "tags": [
+   "equal-letters"
+  ]
+ },
+ {
+  "id": "glue-card",
+  "kind": "figure",
+  "title": "Three vowels always together?",
+  "svg": "ref: notes#glue",
+  "back": "Tie a parcel: 5 objects, 5! orders. Then open it: times 3!.",
+  "stars": 3,
+  "tags": [
+   "together"
+  ]
+ },
+ {
+  "id": "gaps-card",
+  "kind": "figure",
+  "title": "No two vowels together?",
+  "svg": "ref: notes#gaps",
+  "back": "Arrange the consonants first. Then put the vowels into different gaps.",
+  "stars": 3,
+  "tags": [
+   "apart"
+  ]
+ },
+ {
+  "id": "fold-card",
+  "kind": "figure",
+  "title": "What does choosing do to the grid?",
+  "svg": "ref: notes#fold",
+  "back": "AB and BA become one. Half of 12 is left: 6 pairs.",
+  "stars": 2,
+  "tags": [
+   "combination"
+  ]
+ },
+ {
+  "id": "sixone-card",
+  "kind": "figure",
+  "title": "Why divide by r!?",
+  "svg": "ref: notes#sixone",
+  "back": "One team of 3 has 3! line-ups. So ⁿCᵣ = ⁿPᵣ ÷ r!.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "triangle-card",
+  "kind": "figure",
+  "title": "Which rule builds the triangle?",
+  "svg": "ref: notes#triangle",
+  "back": "Two neighbours add up to the number below: one person is out or in.",
+  "stars": 2,
+  "tags": [
+   "pascal"
+  ]
+ },
+ {
+  "id": "least-card",
+  "kind": "figure",
+  "title": "At least 2 girls: how?",
+  "svg": "ref: notes#least",
+  "back": "Add the cases 2, 3 and 4 girls. Never use safe seats: they count teams twice.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "tool-card",
+  "kind": "figure",
+  "title": "Which tool do you take?",
+  "svg": "ref: notes#tool",
+  "back": "Order? Then repetition? No order: ⁿCᵣ. Order: nʳ or ⁿPᵣ. Equal things: divide.",
+  "stars": 3,
+  "tags": [
+   "method"
+  ]
+ }
+]
