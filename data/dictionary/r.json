@@ -1271,6 +1271,51 @@
    ]
   },
   {
+   "id": "redox-couple",
+   "word": "redox couple",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REE-doks KUP-ul",
+   "short": "the oxidised and the reduced form of one substance, taken together",
+   "senses": [
+    {
+     "meaning": "The two forms of a substance that change into each other in a half-reaction, written with the oxidised form first.",
+     "example": "Cu²⁺/Cu is the redox couple at the cathode of a Daniell cell.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "half-reaction",
+    "electrode-potential"
+   ]
+  },
+  {
+   "id": "redox-reaction",
+   "word": "redox reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "REE-doks ree-AK-shun",
+   "short": "a reaction in which electrons pass from one partner to another",
+   "senses": [
+    {
+     "meaning": "A reaction in which one substance is oxidised and another is reduced at the same time; at least one oxidation number rises and one falls.",
+     "example": "Burning, rusting and breathing are all redox reactions.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Made by joining the first letters of reduction and oxidation.",
+   "related": [
+    "oxidation",
+    "reduction"
+   ]
+  },
+  {
    "id": "reducing-agent",
    "word": "reducing agent",
    "kind": "term",
@@ -1282,6 +1327,7 @@
      "example": "Sulphur dioxide is the reducing agent that turns orange dichromate green.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -1330,6 +1376,7 @@
      "example": "Cu²⁺ + 2e⁻ → Cu is a reduction.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }

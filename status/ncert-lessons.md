@@ -367,6 +367,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Chemistry ch-07 Redox Reactions:** *who gives, who takes, how many?* runs from the nail to the titration, the cell and the body. Call them giver and taker first, the word *agent* second: the usual mix-up disappears.
+- Oxidation numbers: an ordered list (F, metals, H, then O) where an earlier rule wins settles OF₂, H₂O₂ and NaH without exceptions to learn.
+- Check every equation by script (atoms and charge, read from the text): 132 equations in a minute, and only the deliberate skeletons fail.
+- ncert.nic.in timed out for 5 minutes; Drive had the same file (same SHA-256). Try Drive first for files under 10 MB.
+- kech201 looks clean in pdftotext but pdf.js garbles words and mixes columns: read `items.txt` around tables and equations before trusting "21 sections linked".
 - **31 Dec 2026, Class 11 Chemistry ch-06 Equilibrium:** *Q against K* carries the whole chapter: gases, acids, buffers and precipitates are one comparison, so Le Chatelier becomes a short cut and not a second theory.
 - The blood buffer looks poor on paper (pKₐ 6.1) until one store is opened to the air: closed 6.20, open 7.17, faster breathing 7.34. Three sums teach more than the word "homeostasis".
 - Start–change–end tables as Markdown are too wide at 360 px: write them as a KaTeX `array` in display maths. `**bold**` stays raw inside `<figcaption>`.

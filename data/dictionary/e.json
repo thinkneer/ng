@@ -1046,6 +1046,28 @@
    ]
   },
   {
+   "id": "electrode-potential",
+   "word": "electrode potential",
+   "kind": "term",
+   "pos": "noun",
+   "say": "i-LEK-trohd puh-TEN-shul",
+   "short": "how strongly a redox couple pulls electrons, in volts",
+   "senses": [
+    {
+     "meaning": "The voltage of a half-cell measured against the standard hydrogen electrode, whose value is taken as zero.",
+     "example": "The electrode potential of Zn²⁺/Zn is −0.76 V.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "redox-couple",
+    "standard-hydrogen-electrode"
+   ]
+  },
+  {
    "id": "electrolysis",
    "word": "electrolysis",
    "kind": "term",
@@ -1058,6 +1080,7 @@
      "example": "Aluminium is made by electrolysis of molten alumina.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2877,6 +2900,7 @@
      "example": "A good end point lies within a drop of the equivalence point.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
