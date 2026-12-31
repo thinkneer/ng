@@ -1291,6 +1291,29 @@
    ]
   },
   {
+   "id": "seconds-pendulum",
+   "word": "seconds pendulum",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEK-undz PEN-dyoo-lum",
+   "short": "a pendulum with a period of 2 s",
+   "senses": [
+    {
+     "meaning": "A pendulum that needs one second for each way, so 2 s for a full swing. On the Earth it is about 99 cm long.",
+     "example": "Tall floor clocks have a seconds pendulum.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "It ticks once a second.",
+   "related": [
+    "pendulum",
+    "period"
+   ]
+  },
+  {
    "id": "secretin",
    "word": "secretin",
    "kind": "term",
@@ -2841,6 +2864,14 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "Motion in which the force, and so the acceleration, is proportional to the displacement from the mean position and always directed towards it: a = −ω²x.",
+     "example": "A block on a spring moves in simple harmonic motion.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Harmonic from Greek harmonia, a fitting together, music: the swing of a string that makes a pure tone.",
@@ -3490,6 +3521,29 @@
    ],
    "related": [
     "biogas"
+   ]
+  },
+  {
+   "id": "small-angle-approximation",
+   "word": "small angle approximation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "smawl ANG-gul uh-prok-sih-MAY-shun",
+   "short": "sin θ ≈ θ for small θ in radians",
+   "senses": [
+    {
+     "meaning": "For small angles in radians the sine is nearly equal to the angle itself. Up to about 20° the error stays near 2 %.",
+     "example": "With the small angle approximation a pendulum becomes simple harmonic.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Approximation, Latin proximus, nearest.",
+   "related": [
+    "radian",
+    "pendulum"
    ]
   },
   {

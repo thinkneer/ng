@@ -1,0 +1,167 @@
+[
+ {
+  "id": "trip4",
+  "kind": "figure",
+  "title": "Which way does the force point?",
+  "svg": "ref: notes#force",
+  "back": "Always home. Twice as far, twice the pull: F = −kx.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "curve",
+  "kind": "figure",
+  "title": "Read A and T from the curve",
+  "svg": "ref: notes#curve",
+  "back": "A from the middle to the top, T from peak to peak. x = A cos ωt.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "phase",
+  "kind": "compare",
+  "title": "Same A, same T: what differs?",
+  "svg": "ref: notes#phase",
+  "back": "The phase constant. The dashed swing is a quarter period late.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "wheel",
+  "kind": "figure",
+  "title": "What does the shadow of the peg do?",
+  "svg": "ref: notes#wheel",
+  "back": "SHM. Radius = amplitude, angle = phase.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "half",
+  "kind": "figure",
+  "title": "How long for the first half of the way out?",
+  "svg": "ref: notes#half",
+  "back": "T/12, only 30° of the circle. The second half takes T/6.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "speed",
+  "kind": "figure",
+  "title": "How fast at 0.6 A?",
+  "svg": "ref: notes#speed",
+  "back": "v = ω√(A² − x²): still 80 % of the top speed.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "acc",
+  "kind": "figure",
+  "title": "What is the signature of SHM?",
+  "svg": "ref: notes#acc",
+  "back": "a = −ω²x: a straight line through home, falling.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "three",
+  "kind": "figure",
+  "title": "x, v and a: who is ahead?",
+  "svg": "ref: notes#three",
+  "back": "v is T/4 ahead of x. a is upside down to x.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "test",
+  "kind": "compare",
+  "title": "Which force gives SHM?",
+  "svg": "ref: notes#test",
+  "back": "Only A: minus sign and first power of x.",
+  "stars": 3,
+  "tags": [
+   "test"
+  ]
+ },
+ {
+  "id": "same",
+  "kind": "compare",
+  "title": "Large swing, small swing: which is longer?",
+  "svg": "ref: notes#same",
+  "back": "Neither. T = 2π√(m/k) has no A in it.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "hang",
+  "kind": "figure",
+  "title": "What does gravity change for a hanging spring?",
+  "svg": "ref: notes#hang",
+  "back": "Only home moves, by d = mg/k. T stays the same.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "combo",
+  "kind": "compare",
+  "title": "Two springs: stiffer or softer?",
+  "svg": "ref: notes#combo",
+  "back": "Side by side k₁ + k₂, stiffer. End to end softer.",
+  "stars": 2,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "energy",
+  "kind": "figure",
+  "title": "Where are K and U equal?",
+  "svg": "ref: notes#energy",
+  "back": "At x = A/√2. The sum ½kA² never changes.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "pend",
+  "kind": "figure",
+  "title": "What pulls the bob home?",
+  "svg": "ref: notes#pend",
+  "back": "mg sin θ. For small angles SHM with T = 2π√(L/g).",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "cork",
+  "kind": "figure",
+  "title": "Why does a cork bob up and down?",
+  "svg": "ref: notes#cork",
+  "back": "Extra upthrust in step with x. T = 2π√(d/g), d = depth at rest.",
+  "stars": 2,
+  "tags": [
+   "derivation"
+  ]
+ }
+]

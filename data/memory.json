@@ -4305,6 +4305,84 @@
    "card": true
   }
  ],
+ "physics/ch-13": [
+  {
+   "id": "mn-ends",
+   "title": "Where is what largest?",
+   "trick": "**Speed lives at home, force lives at the ends.**",
+   "meaning": [
+    "At home x = 0, so F and a are zero and v is largest. At the ends v is zero, and F and a are largest."
+   ],
+   "prompt": "Where in an SHM is the speed largest, and where the acceleration?"
+  },
+  {
+   "id": "mn-spring-swing",
+   "title": "Does the mass matter?",
+   "trick": "**Spring: weigh it. Swing: measure it.**",
+   "meaning": [
+    "T of a spring needs the mass, not g. T of a pendulum needs the length and g, not the mass."
+   ],
+   "prompt": "Which period depends on the mass, that of a spring or that of a pendulum?"
+  },
+  {
+   "id": "mn-four",
+   "title": "Four steps to every SHM proof",
+   "trick": "**Home, Push, Pull, Match**",
+   "meaning": [
+    "**Home:** where do the forces balance? **Push:** move it by x. **Pull:** which force is left over? **Match:** compare with −kx, then ω² = k/m."
+   ],
+   "prompt": "What are the four steps to show that a motion is simple harmonic?"
+  },
+  {
+   "id": "iso-letters",
+   "title": "Isotope, isobar or isotone?",
+   "trick": "Look at the letter: iso-to-**P**-e, iso-b-**A**-r, iso-to-**N**-e",
+   "meaning": [
+    "**P** = same number of protons.",
+    "**A** = same mass number A.",
+    "**N** = same number of neutrons."
+   ],
+   "prompt": "Which word means the same number of neutrons?"
+  },
+  {
+   "id": "one-u-931",
+   "title": "Mass–energy conversion",
+   "trick": "**\"Ek u = 931.5 MeV: nau-teen-ek point paanch\"**",
+   "meaning": [
+    "Multiply a mass defect in u by 931.5 to get the binding energy in MeV.",
+    "1 MeV $=1.6\\times10^{-13}$ J."
+   ],
+   "prompt": "How much energy, in MeV, is equivalent to 1 u?"
+  },
+  {
+   "id": "nuclear-force-properties",
+   "title": "Properties of the nuclear force",
+   "trick": "**\"S-S-C-S: Strongest, Short-range, Charge-independent, Saturating\"**",
+   "meaning": [
+    "Strongest of all forces; acts only over a few fm; same for n–n, p–p, n–p; each nucleon binds only its neighbours.",
+    "Repulsive below about 0.8 fm."
+   ],
+   "prompt": "State four properties of the nuclear force."
+  },
+  {
+   "id": "sscs-card",
+   "title": "Nuclear force in four words",
+   "trick": "Nuclear force in four words",
+   "meaning": [
+    "\"S-S-C-S\": strongest, short-range, charge-independent, saturating; repulsive below 0.8 fm."
+   ],
+   "card": true
+  },
+  {
+   "id": "iso-card",
+   "title": "Isotopes, isobars, isotones",
+   "trick": "Isotopes, isobars, isotones",
+   "meaning": [
+    "Same P: isotoPes. Same A: isobArs. Same N: isotoNes."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6393,57 +6471,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-13": [
-  {
-   "id": "iso-letters",
-   "title": "Isotope, isobar or isotone?",
-   "trick": "Look at the letter: iso-to-**P**-e, iso-b-**A**-r, iso-to-**N**-e",
-   "meaning": [
-    "**P** = same number of protons.",
-    "**A** = same mass number A.",
-    "**N** = same number of neutrons."
-   ],
-   "prompt": "Which word means the same number of neutrons?"
-  },
-  {
-   "id": "one-u-931",
-   "title": "Mass–energy conversion",
-   "trick": "**\"Ek u = 931.5 MeV: nau-teen-ek point paanch\"**",
-   "meaning": [
-    "Multiply a mass defect in u by 931.5 to get the binding energy in MeV.",
-    "1 MeV $=1.6\\times10^{-13}$ J."
-   ],
-   "prompt": "How much energy, in MeV, is equivalent to 1 u?"
-  },
-  {
-   "id": "nuclear-force-properties",
-   "title": "Properties of the nuclear force",
-   "trick": "**\"S-S-C-S: Strongest, Short-range, Charge-independent, Saturating\"**",
-   "meaning": [
-    "Strongest of all forces; acts only over a few fm; same for n–n, p–p, n–p; each nucleon binds only its neighbours.",
-    "Repulsive below about 0.8 fm."
-   ],
-   "prompt": "State four properties of the nuclear force."
-  },
-  {
-   "id": "sscs-card",
-   "title": "Nuclear force in four words",
-   "trick": "Nuclear force in four words",
-   "meaning": [
-    "\"S-S-C-S\": strongest, short-range, charge-independent, saturating; repulsive below 0.8 fm."
-   ],
-   "card": true
-  },
-  {
-   "id": "iso-card",
-   "title": "Isotopes, isobars, isotones",
-   "trick": "Isotopes, isobars, isotones",
-   "meaning": [
-    "Same P: isotoPes. Same A: isobArs. Same N: isotoNes."
-   ],
-   "card": true
   }
  ],
  "physics/ch-14": [
