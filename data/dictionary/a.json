@@ -528,6 +528,28 @@
    ]
   },
   {
+   "id": "acceleration-due-to-gravity",
+   "word": "acceleration due to gravity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ak-sel-uh-RAY-shun DYOO tuh GRAV-i-tee",
+   "short": "the acceleration of a freely falling body, about 9.8 m/s²",
+   "senses": [
+    {
+     "meaning": "The acceleration, written g, that gravity gives to every freely falling body near the Earth's surface: about 9.8 m/s² downwards, whatever the mass.",
+     "example": "At the top of its flight a ball still has the acceleration due to gravity.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "free-fall",
+    "acceleration"
+   ]
+  },
+  {
    "id": "accent",
    "word": "accent",
    "kind": "word",
@@ -6246,11 +6268,42 @@
      "classes": [
       "feynman"
      ]
+    },
+    {
+     "meaning": "Total path length divided by the total time; never less than the size of the average velocity.",
+     "example": "60 km at 30 km/h and 60 km at 60 km/h give an average speed of 40 km/h.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Average, from Arabic awar 'damage': sea traders shared out the cost of damaged cargo evenly, an 'average'.",
    "related": [
     "instantaneous-speed"
+   ]
+  },
+  {
+   "id": "average-velocity",
+   "word": "average velocity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AV-rij vuh-LOS-i-tee",
+   "short": "displacement divided by the time taken",
+   "senses": [
+    {
+     "meaning": "The displacement in an interval divided by the time it lasts, with its sign; the slope of the chord on a position–time graph.",
+     "example": "A runner who returns to the start has an average velocity of zero.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "velocity",
+    "average-speed",
+    "displacement"
    ]
   },
   {
@@ -6731,6 +6784,14 @@
      "subject": "maths",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "The rate of change of velocity with time, dv/dt: the slope of the velocity–time graph. Its sign shows its direction, not whether the body slows down.",
+     "example": "A falling ball has a constant acceleration of 9.8 m/s² downwards.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

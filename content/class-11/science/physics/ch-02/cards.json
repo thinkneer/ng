@@ -1,0 +1,171 @@
+[
+ {
+  "id": "stairs",
+  "kind": "figure",
+  "title": "The three steps",
+  "svg": "ref: notes#stairs",
+  "back": "Slope: x → v → a. Area: a → v → x. Going up, add the starting value.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "path",
+  "kind": "figure",
+  "title": "Path or displacement?",
+  "svg": "ref: notes#path",
+  "back": "Path length 800 m. Displacement x₂ − x₁ = −200 m. Equal sizes only without turning back.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "mean",
+  "kind": "figure",
+  "title": "Out at 30, back at 60",
+  "svg": "ref: notes#mean",
+  "back": "2v₁v₂ ÷ (v₁ + v₂) = 40. The slow half lasts longer.",
+  "stars": 2,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "chord",
+  "kind": "figure",
+  "title": "Average velocity",
+  "svg": "ref: notes#chord",
+  "back": "Δx ÷ Δt: the slope of the chord. What happens in between does not matter.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "zoom",
+  "kind": "figure",
+  "title": "Velocity at an instant",
+  "svg": "ref: notes#zoom",
+  "back": "Shrink Δt: the chord becomes the tangent. v = dx/dt is its slope.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "signs",
+  "kind": "figure",
+  "title": "Faster or slower?",
+  "svg": "ref: notes#signs",
+  "back": "v and a the same way: faster. Opposite ways: slower. Minus alone decides nothing.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "top",
+  "kind": "figure",
+  "title": "At the highest point",
+  "svg": "ref: notes#top",
+  "back": "v = 0 for an instant, a = g all the time.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "bends",
+  "kind": "figure",
+  "title": "The bend of an x–t curve",
+  "svg": "ref: notes#bends",
+  "back": "Bends up: a positive. Straight: a = 0. Bends down: a negative.",
+  "stars": 2,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "vtfour",
+  "kind": "figure",
+  "title": "Four v–t graphs",
+  "svg": "ref: notes#vtfour",
+  "back": "Above or below the axis: direction. Slope: acceleration. (d) is a ball thrown up.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "vtline",
+  "kind": "figure",
+  "title": "Three equations, one line",
+  "svg": "ref: notes#vtline",
+  "back": "Slope: v = v₀ + at. Area: x = v₀t + ½at². Remove t: v² = v₀² + 2ax.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "eqs",
+  "kind": "formula",
+  "title": "Which one is missing?",
+  "tex": "\\begin{gathered}v=v_0+at\\\\ x=v_0t+\\tfrac12at^2\\\\ v^2=v_0^2+2ax\\end{gathered}",
+  "legend": [
+   "a = constant",
+   "x = displacement"
+  ],
+  "back": "They leave out x, v and t in this order.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "fall",
+  "kind": "figure",
+  "title": "Free fall in three graphs",
+  "svg": "ref: notes#fallgraphs",
+  "back": "Upward positive: a = −g, v = −gt, y = −½gt².",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "odd",
+  "kind": "figure",
+  "title": "Galileo’s odd numbers",
+  "svg": "ref: notes#odd",
+  "back": "Equal times from rest: 1 : 3 : 5 : 7. Totals: 1 : 4 : 9 : 16.",
+  "stars": 3,
+  "tags": [
+   "law"
+  ]
+ },
+ {
+  "id": "stop",
+  "kind": "figure",
+  "title": "Stopping a car",
+  "svg": "ref: notes#stop",
+  "back": "Reaction part grows with v, braking part with v². d = v₀²/2b.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "rel",
+  "kind": "figure",
+  "title": "Seen from train B",
+  "svg": "ref: notes#rel",
+  "back": "v(AB) = v(A) − v(B), with signs. Opposite directions: the speeds add.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ }
+]
