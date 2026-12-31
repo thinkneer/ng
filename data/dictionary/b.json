@@ -677,6 +677,31 @@
    ]
   },
   {
+   "id": "binomial-theorem",
+   "word": "binomial theorem",
+   "kind": "term",
+   "pos": "noun",
+   "say": "by-NOH-mee-uhl THEER-um",
+   "short": "the rule that opens (a + b)ⁿ without multiplying it out",
+   "senses": [
+    {
+     "meaning": "For every natural number n, (a + b)ⁿ is the sum of all terms ⁿCᵣ · aⁿ⁻ʳ · bʳ with r from 0 to n.",
+     "example": "The binomial theorem gives (1 + x)⁴ = 1 + 4x + 6x² + 4x³ + x⁴ in one line.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin bi, two, and nomen, name: a sum of two parts. Theorem is Greek theorema, something looked at and proved.",
+   "tip": "The formula has n + 1 terms, not n, because r starts at 0.",
+   "related": [
+    "binomial-coefficient",
+    "pascals-triangle",
+    "expansion"
+   ]
+  },
+  {
    "id": "bioinformatics",
    "word": "bioinformatics",
    "kind": "term",
@@ -3207,7 +3232,10 @@
     },
     {
      "meaning": "In Maths, an expression with two terms, such as x + 3.",
-     "subject": "maths"
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Latin bi 'two' + nomen 'name': two words in a fixed order, like bread and butter, never butter and bread.",

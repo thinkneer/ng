@@ -1,0 +1,895 @@
+[
+ {
+  "id": "mat11-07-q01",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The number of terms in the expansion of ${(2x-3y)^9}$ is",
+  "options": [
+   "9",
+   "10",
+   "18",
+   "27"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** One more than the power: ${9+1=10}.$ The minus sign and the numbers 2 and 3 change nothing.",
+  "hint": "The power of 3y starts at 0.",
+  "topic": "Number of terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q02",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The coefficient of ${x^3}$ in ${(1+2x)^5}$ is",
+  "options": [
+   "10",
+   "20",
+   "40",
+   "80"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Three brackets give 2x: ${{}^{5}C_{3}\\cdot2^3=10\\cdot8=80}.$",
+  "hint": "The 2 also has the power 3.",
+  "topic": "One coefficient",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q03",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "${{}^{8}C_{0}+{}^{8}C_{1}+{}^{8}C_{2}+\\cdots+{}^{8}C_{8}}$ is equal to",
+  "options": [
+   "64",
+   "128",
+   "256",
+   "512"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Put ${x=1}$ into ${(1+x)^8}{:}$ ${2^8=256}.$",
+  "hint": "Which value of x makes all powers equal to 1?",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q04",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The row of Pascal’s triangle after 1, 5, 10, 10, 5, 1 is",
+  "options": [
+   "1, 6, 15, 15, 6, 1",
+   "1, 6, 15, 20, 15, 6, 1",
+   "1, 6, 10, 20, 10, 6, 1",
+   "1, 7, 21, 35, 21, 7, 1"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Add neighbours: ${1+5,\\ 5+10,\\ 10+10,}$ … and put 1 at both ends.",
+  "hint": "Add neighbours. The new row is longer by one.",
+  "topic": "Pascal’s triangle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q05",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "${(\\sqrt3+1)^4+(\\sqrt3-1)^4}$ is equal to",
+  "options": [
+   "56",
+   "28",
+   "${32\\sqrt3}$",
+   "${56+32\\sqrt3}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${2(a^4+6a^2b^2+b^4)}$ ${=2(9+18+1)=56}.$ The terms with ${\\sqrt3}$ cancel.",
+  "hint": "Which powers of 1 cancel?",
+  "topic": "Two powers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q06",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The remainder when ${13^{20}}$ is divided by 12 is",
+  "options": [
+   "0",
+   "8",
+   "11",
+   "1"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** ${13^{20}=(12+1)^{20}}.$ Every term except the last contains 12. The last one is 1.",
+  "hint": "13 = 12 + 1",
+  "topic": "Remainders",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q07",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "${{}^{5}C_{0}+2\\cdot{}^{5}C_{1}+2^2\\cdot{}^{5}C_{2}+\\cdots+2^5\\cdot{}^{5}C_{5}}$ is equal to",
+  "options": [
+   "32",
+   "64",
+   "243",
+   "1024"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** This is ${(1+x)^5}$ with ${x=2}{:}$ ${3^5=243}.$",
+  "hint": "Compare with (1 + x)⁵.",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q08",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The sum of all coefficients in the expansion of ${(3x-2y)^7}$ is",
+  "options": [
+   "1",
+   "−1",
+   "128",
+   "${5^7}$"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Put ${x=y=1}{:}$ ${(3-2)^7=1}.$",
+  "hint": "Which numbers make all letters disappear?",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q09",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${{}^{9}C_{1}+{}^{9}C_{3}+{}^{9}C_{5}+{}^{9}C_{7}+{}^{9}C_{9}}$ is equal to",
+  "options": [
+   "128",
+   "511",
+   "256",
+   "512"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The odd places hold half of the row: ${2^9\\div2=2^8=256}.$",
+  "hint": "Half of the whole row.",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q10",
+  "chapter": "ch-07",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "With the first three terms, ${(1.03)^6}$ is approximately",
+  "options": [
+   "1.1800",
+   "1.1809",
+   "1.1935",
+   "1.2700"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${1+6\\cdot0.03+15\\cdot0.0009}$ ${=1+0.18+0.0135=1.1935}$",
+  "hint": "The third number in row 6 is 15.",
+  "topic": "Approximation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q11",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The expansion of ${(a+b)^6}$ has 7 terms.<br>**Reason (R):** In the expansion of ${(a+b)^6}$ the power of b takes each value from 0 to 6 exactly once.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Both are true. The values 0, 1, …, 6 are seven values, one for each term.",
+  "hint": "Count from 0 to 6.",
+  "topic": "Number of terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q12",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The coefficients in the expansion of ${(x+1)^7}$ add up to 128.<br>**Reason (R):** The coefficients of ${(x+1)^7}$ read the same from both ends.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But the sum 128 comes from ${x=1}{:}$ ${2^7=128}{,}$ not from the symmetry.",
+  "hint": "Where does the 128 come from?",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q13",
+  "chapter": "ch-07",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** ${11^5=15101051}$<br>**Reason (R):** ${11^5=(10+1)^5}{,}$ and the row for the power 5 is 1, 5, 10, 10, 5, 1.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true. In A the numbers 10 were written as two digits. They must be carried: 161051.",
+  "hint": "A number just above 100000 · 1.6?",
+  "topic": "Pascal’s triangle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q14",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Expand ${(3x-2y)^4}.$",
+  "scheme": [
+   {
+    "step": "Theorem with brackets and signs",
+    "marks": 1
+   },
+   {
+    "step": "All five terms correct",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nWith <u>a = 3x and b = −2y</u>, row 4 is 1, 4, 6, 4, 1:\n\n$$\\begin{aligned}&(3x)^4-4(3x)^3(2y)+6(3x)^2(2y)^2\\\\&\\quad-4(3x)(2y)^3+(2y)^4\\end{aligned}$$\n\n$$\\boxed{\\begin{aligned}&81x^4-216x^3y+216x^2y^2\\\\&\\quad-96xy^3+16y^4\\end{aligned}}$$\n\nTest with ${x=y=1}{:}$ ${1^4=1}$ and ${81-216+216-96+16=1}.$\n\n:::tip Your answer must contain\n- brackets round 3x and 2y\n- signs that alternate\n:::\n\n**Marks are lost for:** ${3x^4}$ in place of ${81x^4}.$ The 3 has the power too.",
+  "hint": "Three rows: numbers, powers of 3x, powers of 2y.",
+  "topic": "Expand",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q15",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Work out ${97^3}$ with the binomial theorem.",
+  "scheme": [
+   {
+    "step": "(100 − 3)³ expanded",
+    "marks": 1
+   },
+   {
+    "step": "912 673",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\n<u>97 = 100 − 3</u>\n\n$$\\begin{aligned}&100^3-3\\cdot100^2\\cdot3\\\\&\\quad+3\\cdot100\\cdot3^2-3^3\\end{aligned}$$\n\n$$=1000000-90000+2700-27$$\n\n$$\\boxed{97^3=912673}$$\n\n:::tip Your answer must contain\n- the split 100 − 3\n- four terms with changing signs\n:::\n\n**Marks are lost for:** plus in front of the 27. The third power of −3 is negative.",
+  "hint": "A round number minus 3.",
+  "topic": "Powers without a calculator",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q16",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the remainder when ${5^{50}}$ is divided by 24.",
+  "scheme": [
+   {
+    "step": "5⁵⁰ = (24 + 1)²⁵",
+    "marks": 1
+   },
+   {
+    "step": "All terms but the last contain 24; remainder 1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n<mark>${5^{50}=25^{25}=(24+1)^{25}}$</mark>\n\nIn the expansion <u>every term except the last contains the factor 24</u>. The last term is ${1^{25}=1}.$ So\n\n$$5^{50}=24k+1$$\n\nwith a whole number ${k}.$\n\n$$\\boxed{\\text{remainder }1}$$\n\n:::tip Your answer must contain\n- 5² = 25 = 24 + 1\n- the reason with the factor 24\n- k is a whole number\n:::\n\n**Marks are lost for:** a result without the sentence about the other terms.",
+  "hint": "Which power of 5 lies next to 24?",
+  "topic": "Remainders",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q17",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Prove that ${\\displaystyle\\sum_{r=0}^{n}2^r\\,{}^{n}C_{r}=3^n}.$",
+  "scheme": [
+   {
+    "step": "(1 + x)ⁿ written as a sum",
+    "marks": 1
+   },
+   {
+    "step": "x = 2 put in",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nFor every ${x}$ the <u>binomial theorem</u> gives\n\n$$(1+x)^n=\\sum_{r=0}^{n}{}^{n}C_{r}\\,x^r$$\n\nPut <mark>${x=2}$</mark>${:}$\n\n$$\\boxed{3^n=\\sum_{r=0}^{n}2^r\\,{}^{n}C_{r}}$$\n\n:::tip Your answer must contain\n- the general formula first\n- the value of x\n:::\n\n**Marks are lost for:** checking only n = 1 and n = 2. Examples are not a proof.",
+  "hint": "Compare with (1 + x)ⁿ.",
+  "topic": "Sums of a row",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q18",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "In the expansion of ${(1+x)^n}$ the coefficient of ${x^2}$ is 45. Find ${n}.$",
+  "scheme": [
+   {
+    "step": "n(n − 1)/2 = 45",
+    "marks": 1
+   },
+   {
+    "step": "n = 10, −9 rejected",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\nThe coefficient of ${x^2}$ is ${{}^{n}C_{2}}{:}$\n\n$$\\frac{n(n-1)}2=45$$\n\n$$n^2-n-90=0$$\n\n$$(n-10)(n+9)=0$$\n\nA power counts brackets, so <u>n = −9 is not possible</u>.\n\n$$\\boxed{n=10}$$\n\n:::tip Your answer must contain\n- ⁿC₂ as a fraction\n- why −9 is rejected\n:::\n\n**Marks are lost for:** both roots given as the answer.",
+  "hint": "Which ⁿCᵣ stands with x²?",
+  "topic": "One coefficient",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q19",
+  "chapter": "ch-07",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Which is larger, ${(1.2)^{2000}}$ or 400? Give a reason.",
+  "scheme": [
+   {
+    "step": "First two terms 1 + 2000 · 0.2",
+    "marks": 1
+   },
+   {
+    "step": "Other terms positive, so larger than 401",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n$$\\begin{aligned}(1+0.2)^{2000}={}&1+2000\\cdot0.2\\\\&+\\text{other terms}\\end{aligned}$$\n\n<u>All other terms are positive.</u> So\n\n$$(1.2)^{2000}>1+400=401>400$$\n\n$$\\boxed{(1.2)^{2000}\\text{ is larger}}$$\n\n:::tip Your answer must contain\n- the split 1 + 0.2\n- “all other terms are positive”\n:::\n\n**Marks are lost for:** a value from a calculator without a reason.",
+  "hint": "Write only the first two terms.",
+  "topic": "Which is larger",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q20",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Expand ${\\left(\\dfrac x2-\\dfrac2x\\right)^4}{,}$ ${x\\ne0}.$",
+  "scheme": [
+   {
+    "step": "Theorem with a = x/2, b = −2/x",
+    "marks": 1
+   },
+   {
+    "step": "Powers of x correct: 4, 2, 0, −2, −4",
+    "marks": 1
+   },
+   {
+    "step": "Final expansion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>a = x/2, b = −2/x</u>, row 4 is 1, 4, 6, 4, 1:\n\n$$\\begin{aligned}&\\frac{x^4}{16}-4\\cdot\\frac{x^3}8\\cdot\\frac2x+6\\cdot\\frac{x^2}4\\cdot\\frac4{x^2}\\\\&\\quad-4\\cdot\\frac x2\\cdot\\frac8{x^3}+\\frac{16}{x^4}\\end{aligned}$$\n\nSimplify each term:\n\n$$\\boxed{\\frac{x^4}{16}-x^2+6-\\frac{16}{x^2}+\\frac{16}{x^4}}$$\n\nTest with ${x=2}{:}$ left ${(1-1)^4=0}{,}$ right ${1-4+6-4+1=0}.$\n\n:::tip Your answer must contain\n- both parts in brackets\n- alternating signs\n- the constant term 6\n:::\n\n**Marks are lost for:** leaving ${\\dfrac{x^3}8\\cdot\\dfrac2x}$ as it is. It is ${\\dfrac{x^2}4}.$",
+  "hint": "Work out the powers of x first: each step takes away 2.",
+  "topic": "Expand",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q21",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Show that ${4^n-3n-1}$ is divisible by 9 for every natural number ${n}.$",
+  "scheme": [
+   {
+    "step": "4ⁿ = (1 + 3)ⁿ expanded",
+    "marks": 1
+   },
+   {
+    "step": "Factor 9 taken out",
+    "marks": 1
+   },
+   {
+    "step": "k whole, n = 1 looked at, conclusion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n$$\\begin{aligned}4^n&=(1+3)^n\\\\&=1+3n+{}^{n}C_{2}\\,3^2+\\cdots+3^n\\end{aligned}$$\n\n<u>From the third term on every term contains 3² = 9.</u>\n\n$$4^n-3n-1=9k$$\n\nwith ${k={}^{n}C_{2}+{}^{n}C_{3}\\cdot3+\\cdots+3^{n-2}}{,}$ <mark>a whole number</mark>.\n\nFor ${n=1}{:}$ ${4-3-1=0=9\\cdot0}.$\n\n$$\\boxed{9\\text{ divides }4^n-3n-1}$$\n\n:::tip Your answer must contain\n- 4 = 1 + 3\n- the first two terms taken to the left\n- k is a whole number\n:::\n\n**Marks are lost for:** testing a few values of n only.",
+  "hint": "The first two terms of (1 + 3)ⁿ are 1 and 3n.",
+  "topic": "Remainders",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q22",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Evaluate ${(\\sqrt3+1)^5-(\\sqrt3-1)^5}.$",
+  "scheme": [
+   {
+    "step": "Even powers of 1 cancel; 2(5a⁴ + 10a² + 1)",
+    "marks": 1
+   },
+   {
+    "step": "a² = 3, a⁴ = 9",
+    "marks": 1
+   },
+   {
+    "step": "152",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nLet ${a=\\sqrt3}{,}$ ${b=1}.$ In the difference <u>only the terms with odd powers of b remain</u>, each twice:\n\n$$2\\left({}^{5}C_{1}a^4b+{}^{5}C_{3}a^2b^3+{}^{5}C_{5}b^5\\right)$$\n\n$$=2(5a^4+10a^2+1)$$\n\nWith <mark>${a^2=3,\\ a^4=9}$</mark>${:}$\n\n$$=2(45+30+1)$$\n\n$$\\boxed{152}$$\n\n:::tip Your answer must contain\n- which terms cancel\n- the numbers 5, 10 and 1\n- a whole number as result\n:::\n\n**Marks are lost for:** working out both powers with roots in full. It is possible, but long and full of slips.",
+  "hint": "Subtract the two expansions before you put in √3.",
+  "topic": "Two powers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q23",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "${(1+ax)^n=1+12x+60x^2+\\cdots}$ Find ${a}$ and ${n}.$",
+  "scheme": [
+   {
+    "step": "na = 12 and n(n − 1)a²/2 = 60",
+    "marks": 1
+   },
+   {
+    "step": "na² = 24",
+    "marks": 1
+   },
+   {
+    "step": "a = 2, n = 6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nCompare the first terms:\n\n$$na=12,\\qquad\\frac{n(n-1)}2a^2=60$$\n\nThe second gives ${n^2a^2-na^2=120}.$ From the first <u>n²a² = 144</u>, so\n\n$$na^2=144-120=24$$\n\nDivide by ${na=12}{:}$\n\n$$\\boxed{a=2,\\quad n=6}$$\n\nTest: ${{}^{6}C_{2}\\cdot2^2=15\\cdot4=60}.$\n\n:::tip Your answer must contain\n- both comparisons\n- a test at the end\n:::\n\n**Marks are lost for:** writing the coefficient of ${x^2}$ as ${\\dfrac{n(n-1)}2a}.$ The a is squared as well.",
+  "hint": "Two equations for two unknowns.",
+  "topic": "One coefficient",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q24",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Work out ${102^4}$ with the binomial theorem.",
+  "scheme": [
+   {
+    "step": "(100 + 2)⁴ with row 4",
+    "marks": 1
+   },
+   {
+    "step": "The five parts",
+    "marks": 1
+   },
+   {
+    "step": "108 243 216",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n<u>102 = 100 + 2</u>, row 4 is 1, 4, 6, 4, 1:\n\n$$\\begin{aligned}&100^4+4\\cdot100^3\\cdot2+6\\cdot100^2\\cdot4\\\\&\\quad+4\\cdot100\\cdot8+16\\end{aligned}$$\n\n$$\\begin{aligned}&=100000000+8000000\\\\&\\quad+240000+3200+16\\end{aligned}$$\n\n$$\\boxed{102^4=108243216}$$\n\n:::tip Your answer must contain\n- the split 100 + 2\n- all five parts one below the other\n:::\n\n**Marks are lost for:** a wrong number of zeros. Write the parts under each other.",
+  "hint": "Three rows, then add.",
+  "topic": "Powers without a calculator",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q25",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Expand ${(2x^2-x+1)^3}.$",
+  "scheme": [
+   {
+    "step": "Grouping, for example a = 2x², b = 1 − x",
+    "marks": 1
+   },
+   {
+    "step": "Smaller powers expanded",
+    "marks": 1
+   },
+   {
+    "step": "Like terms collected",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\nTie two terms together: <u>a = 2x², b = 1 − x</u>.\n\n$$a^3+3a^2b+3ab^2+b^3$$\n\n- ${a^3=8x^6}$\n- ${3a^2b=12x^4(1-x)=12x^4-12x^5}$\n- ${3ab^2=6x^2(1-2x+x^2)}$ ${=6x^2-12x^3+6x^4}$\n- ${b^3=1-3x+3x^2-x^3}$\n\nCollect equal powers:\n\n$$\\boxed{\\begin{aligned}&8x^6-12x^5+18x^4-13x^3\\\\&\\quad+9x^2-3x+1\\end{aligned}}$$\n\nTest with ${x=1}{:}$ ${2^3=8}$ and ${8-12+18-13+9-3+1=8}.$\n\n:::tip Your answer must contain\n- what you took as a and b\n- one line for each part\n- the test with x = 1\n:::\n\n**Marks are lost for:** signs in ${(1-x)^3}.$",
+  "hint": "Which two of the three terms do you tie together?",
+  "topic": "Three terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q26",
+  "chapter": "ch-07",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Find an approximate value of ${(0.98)^6}$ with the first three terms. How large is the fourth term?",
+  "scheme": [
+   {
+    "step": "(1 − 0.02)⁶ and three terms",
+    "marks": 1
+   },
+   {
+    "step": "0.886",
+    "marks": 1
+   },
+   {
+    "step": "Fourth term −0.00016",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 4 minutes.*\n\n$$\\begin{aligned}(1-0.02)^6\\approx{}&1-6\\cdot0.02\\\\&+15\\cdot0.0004\\end{aligned}$$\n\n$$=1-0.12+0.006=\\boxed{0.886}$$\n\nFourth term: ${-{}^{6}C_{3}\\,(0.02)^3=-20\\cdot0.000008}$\n\n$$=\\boxed{-0.00016}$$\n\nSo the approximation is <mark>right in the first three decimals</mark>, a little too large.\n\n:::tip Your answer must contain\n- the split 1 − 0.02\n- signs plus, minus, plus, minus\n- 15 and 20 from row 6\n:::\n\n**Marks are lost for:** a plus sign in front of the second term.",
+  "hint": "Row 6 begins 1, 6, 15, 20.",
+  "topic": "Approximation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q27",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "State the binomial theorem for a natural number ${n}$ and prove it. You may use counting or induction.",
+  "scheme": [
+   {
+    "step": "Theorem stated",
+    "marks": 1
+   },
+   {
+    "step": "One letter from each bracket (or: case n = 1)",
+    "marks": 1
+   },
+   {
+    "step": "r brackets give b, product aⁿ⁻ʳbʳ (or: P(k) assumed, multiplied by a + b)",
+    "marks": 1
+   },
+   {
+    "step": "ⁿCᵣ ways (or: Pascal’s rule for the coefficients)",
+    "marks": 1
+   },
+   {
+    "step": "Sum over all r (or: conclusion for every n)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 9 minutes.*\n\n**Theorem.** For every natural number ${n}{:}$\n\n$$(a+b)^n=\\sum_{r=0}^{n}{}^{n}C_{r}\\,a^{n-r}b^{r}$$\n\n**Proof by counting.**\n\n1. ${(a+b)^n}$ is a product of ${n}$ equal brackets. By the distributive law <u>every product takes one letter from each bracket</u>.\n2. If ${r}$ brackets give b, the other ${n-r}$ give a. The product is ${a^{n-r}b^{r}}.$\n3. <mark>The ${r}$ brackets can be chosen in ${{}^{n}C_{r}}$ ways.</mark> So this product occurs ${{}^{n}C_{r}}$ times, and the like terms add up to ${{}^{n}C_{r}\\,a^{n-r}b^{r}}.$\n4. ${r}$ takes the values 0, 1, …, ${n}.$ The sum of all these terms is\n\n$$\\boxed{\\sum_{r=0}^{n}{}^{n}C_{r}\\,a^{n-r}b^{r}}$$\n\n**By induction** (also accepted): true for ${n=1}{;}$ from ${n=k}$ multiply by ${a+b}$ and use ${{}^{k}C_{r}+{}^{k}C_{r-1}={}^{k+1}C_{r}}{;}$ so it holds for ${k+1}$ and for all ${n}.$\n\n:::tip Your answer must contain\n- the statement with ⁿCᵣ\n- the reason for the power n − r\n- the reason for ⁿCᵣ\n- a closing sentence\n:::\n\n**Marks are lost for:** an example such as n = 3 in place of the general case.",
+  "hint": "From how many brackets do you take the b?",
+  "topic": "Proof",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q28",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Expand ${\\left(x^2+\\dfrac2x\\right)^6}{,}$ ${x\\ne0}.$ Give (i) the constant term, (ii) the coefficient of ${x^3}.$ (iii) Test your expansion with ${x=1}.$",
+  "scheme": [
+   {
+    "step": "Theorem with row 6",
+    "marks": 1
+   },
+   {
+    "step": "Powers of x: 12, 9, 6, 3, 0, −3, −6",
+    "marks": 1
+   },
+   {
+    "step": "Coefficients 1, 12, 60, 160, 240, 192, 64",
+    "marks": 1
+   },
+   {
+    "step": "240 and 160",
+    "marks": 1
+   },
+   {
+    "step": "Test 3⁶ = 729",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\nRow 6 is 1, 6, 15, 20, 15, 6, 1. <u>From term to term the power of x falls by 3</u>, because ${x^2}$ is replaced by ${\\dfrac1x}.$\n\n$$\\begin{aligned}&x^{12}+6x^{10}\\cdot\\frac2x+15x^8\\cdot\\frac4{x^2}\\\\&\\quad+20x^6\\cdot\\frac8{x^3}+15x^4\\cdot\\frac{16}{x^4}\\\\&\\quad+6x^2\\cdot\\frac{32}{x^5}+\\frac{64}{x^6}\\end{aligned}$$\n\n$$\\boxed{\\begin{aligned}&x^{12}+12x^9+60x^6+160x^3\\\\&\\quad+240+\\frac{192}{x^3}+\\frac{64}{x^6}\\end{aligned}}$$\n\n**(i)** Constant term: <mark>240</mark>\n\n**(ii)** Coefficient of ${x^3}{:}$ <mark>160</mark>\n\n**(iii)** Left: ${(1+2)^6=729}.$ Right: ${1+12+60+160+240}$ ${{}+192+64=729}.$\n\n:::tip Your answer must contain\n- seven terms\n- the powers of 2\n- both sides of the test\n:::\n\n**Marks are lost for:** forgetting the powers of 2: they turn 15 into 60 and 240.",
+  "hint": "Write the powers of x first.",
+  "topic": "Expand",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q29",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "(i) Show that ${(a+b)^5+(a-b)^5}$ ${=2(a^5+10a^3b^2+5ab^4)}.$ (ii) Evaluate ${(2+\\sqrt3)^5+(2-\\sqrt3)^5}.$ (iii) What is the largest whole number below ${(2+\\sqrt3)^5}$?",
+  "scheme": [
+   {
+    "step": "Both expansions",
+    "marks": 1
+   },
+   {
+    "step": "Odd powers of b cancel, formula",
+    "marks": 1
+   },
+   {
+    "step": "a = 2, b² = 3, b⁴ = 9 put in",
+    "marks": 1
+   },
+   {
+    "step": "724",
+    "marks": 1
+   },
+   {
+    "step": "0 < (2 − √3)⁵ < 1, so 723",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 9 minutes.*\n\n**(i)** Row 5 is 1, 5, 10, 10, 5, 1.\n\n$$\\begin{aligned}(a+b)^5={}&a^5+5a^4b+10a^3b^2\\\\&+10a^2b^3+5ab^4+b^5\\end{aligned}$$\n\nIn ${(a-b)^5}$ the <u>terms with b, b³ and b⁵ are negative</u>. They cancel in the sum:\n\n$$\\boxed{2(a^5+10a^3b^2+5ab^4)}$$\n\n**(ii)** ${a=2,\\ b^2=3,\\ b^4=9}{:}$\n\n$$2(32+10\\cdot8\\cdot3+5\\cdot2\\cdot9)$$\n\n$$=2(32+240+90)=\\boxed{724}$$\n\n**(iii)** ${2-\\sqrt3}$ is about 0.268. Its fifth power is <mark>between 0 and 1</mark>. So ${(2+\\sqrt3)^5}$ is 724 minus something between 0 and 1.\n\n$$\\boxed{723}$$\n\n:::tip Your answer must contain\n- which powers of b cancel\n- the result 724 without a root\n- the size of (2 − √3)⁵\n:::\n\n**Marks are lost for:** rounding to 724 in (iii). The number is just below 724.",
+  "hint": "In (iii): how large is the second power?",
+  "topic": "Two powers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q30",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "(i) If ${a}$ and ${b}$ are different integers, prove that ${a-b}$ divides ${a^n-b^n}$ for every natural number ${n}.$ (ii) Hence show that ${8^n-3^n}$ is always a multiple of 5. (iii) Is ${8^n-3^n}$ ever a multiple of 10?",
+  "scheme": [
+   {
+    "step": "a = (a − b) + b, expanded",
+    "marks": 1
+   },
+   {
+    "step": "Factor a − b in all terms but the last",
+    "marks": 1
+   },
+   {
+    "step": "k is an integer, conclusion",
+    "marks": 1
+   },
+   {
+    "step": "(ii) a − b = 5",
+    "marks": 1
+   },
+   {
+    "step": "(iii) odd, so never",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 9 minutes.*\n\n**(i)** <mark>Write ${a=(a-b)+b}$</mark>${:}$\n\n$$\\begin{aligned}a^n&=[(a-b)+b]^n\\\\&=(a-b)^n+{}^{n}C_{1}(a-b)^{n-1}b\\\\&\\quad+\\cdots+{}^{n}C_{n-1}(a-b)\\,b^{n-1}+b^n\\end{aligned}$$\n\n<u>Every term except the last contains the factor a − b.</u> So\n\n$$a^n-b^n=(a-b)\\cdot k$$\n\nand ${k}$ is an integer, because a, b and all ${{}^{n}C_{r}}$ are integers. $\\boxed{\\text{proved}}$\n\n**(ii)** With ${a=8,\\ b=3}{:}$ ${a-b=5}.$ So 5 divides ${8^n-3^n}.$\n\n**(iii)** ${8^n}$ is even and ${3^n}$ is odd. The difference of an even and an odd number is <u>odd</u>. A multiple of 10 is even.\n\n$$\\boxed{\\text{never}}$$\n\n:::tip Your answer must contain\n- a written as (a − b) + b\n- “every term except the last”\n- k is an integer\n- even minus odd in (iii)\n:::\n\n**Marks are lost for:** leaving out why k is an integer.",
+  "hint": "Put (a − b) + b in place of a.",
+  "topic": "Remainders",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q31",
+  "chapter": "ch-07",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "(i) Prove that ${16^n-15n-1}$ is divisible by 225 for every natural number ${n}.$ (ii) Find the remainder when ${16^{10}}$ is divided by 225.",
+  "scheme": [
+   {
+    "step": "16ⁿ = (1 + 15)ⁿ expanded",
+    "marks": 1
+   },
+   {
+    "step": "15² = 225 in all terms from the third",
+    "marks": 1
+   },
+   {
+    "step": "k whole and conclusion",
+    "marks": 1
+   },
+   {
+    "step": "16¹⁰ = 225k + 151",
+    "marks": 1
+   },
+   {
+    "step": "Remainder 151, less than 225",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 11 lines · 8 minutes.*\n\n**(i)**\n\n$$\\begin{aligned}16^n&=(1+15)^n\\\\&=1+15n+{}^{n}C_{2}\\,15^2+\\cdots+15^n\\end{aligned}$$\n\n<u>From the third term on every term contains 15² = 225.</u>\n\n$$16^n-15n-1=225k$$\n\nwith ${k={}^{n}C_{2}+{}^{n}C_{3}\\cdot15+\\cdots+15^{n-2}}{,}$ <mark>a whole number</mark>. For ${n=1}$ the value is 0, and 225 divides 0.\n\n$$\\boxed{225\\text{ divides }16^n-15n-1}$$\n\n**(ii)** With ${n=10}{:}$\n\n$$16^{10}=225k+150+1$$\n\n151 is smaller than 225, so it is the remainder.\n\n$$\\boxed{151}$$\n\n:::tip Your answer must contain\n- 16 = 1 + 15\n- 15² = 225\n- k is a whole number\n- why 151 is already the remainder\n:::\n\n**Marks are lost for:** the answer 1 in (ii). The term 15n = 150 does not contain 225.",
+  "hint": "In (ii) use the result of (i) with n = 10.",
+  "topic": "Remainders",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q32",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Copying a thread of DNA.** A laboratory machine copies DNA in cycles. At best the number doubles each time, but often not every thread is copied. If a tenth of the threads is copied in a cycle, the number grows by the factor 1.1. After ${n}$ cycles it is ${(1+0.1)^n}$ times the start.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the factor after 3 cycles with the binomial theorem.",
+    "marks": 1,
+    "model_answer": "${1+3\\cdot0.1+3\\cdot0.01+0.001=}$ <mark>1.331</mark>",
+    "scheme": [
+     {
+      "step": "1.331",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Someone says: 10 % in each cycle, so 30 % after 3 cycles. Which terms did they forget?",
+    "marks": 1,
+    "model_answer": "The terms ${3x^2+x^3=0.03+0.001=}$ <mark>0.031</mark>. They stand for <u>copies of copies</u>.",
+    "scheme": [
+     {
+      "step": "3x² and x³, 0.031",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Show without a calculator that after 100 cycles there is more than 11 times the start.<br>**OR** Find the factor after 5 cycles with the first three terms, and say if the true value is larger or smaller.",
+    "marks": 2,
+    "model_answer": "${(1+0.1)^{100}=1+100\\cdot0.1}$ + positive terms. So it is <u>more than 1 + 10 = 11</u>.\n\n**OR** ${1+5\\cdot0.1+10\\cdot0.01=}$ <u>1.6</u>. The terms left out are positive, so the true value is <u>larger</u> (1.61051).",
+    "scheme": [
+     {
+      "step": "First two terms (or: 1.6)",
+      "marks": 1
+     },
+     {
+      "step": "Other terms positive, conclusion (or: larger, with reason)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** ${1+3\\cdot0.1+3\\cdot0.01+0.001=}$ <mark>1.331</mark>\n\n**(ii)** The terms ${3x^2+x^3=0.03+0.001=}$ <mark>0.031</mark>. They stand for <u>copies of copies</u>.\n\n**(iii)** ${(1+0.1)^{100}=1+100\\cdot0.1}$ + positive terms. So it is <u>more than 1 + 10 = 11</u>.\n\n**OR** ${1+5\\cdot0.1+10\\cdot0.01=}$ <u>1.6</u>. The terms left out are positive, so the true value is <u>larger</u> (1.61051).\n\n:::tip Your answer must contain\n- the numbers of rows 3 and 5\n- the reason “all terms are positive”\n:::\n\n**Marks are lost for:** adding percentages. Growth acts on what is already there.",
+  "hint": "x = 0.1. Which row do you need?",
+  "topic": "Growth",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q33",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Six tosses.** A coin is tossed 6 times. Think of ${(H+T)^6}{:}$ each bracket is one toss and gives H (head) or T (tail). All results are equally likely.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many results are there in all?",
+    "marks": 1,
+    "model_answer": "Put ${H=T=1}{:}$ <mark>${2^6=64}$</mark>",
+    "scheme": [
+     {
+      "step": "64",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many results have exactly 2 heads?",
+    "marks": 1,
+    "model_answer": "Choose the 2 tosses with a head: <mark>${{}^{6}C_{2}=15}$</mark>",
+    "scheme": [
+     {
+      "step": "15",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "What is the probability of at least 4 heads?<br>**OR** Which is more likely: as many heads as tails, or not? Give both numbers.",
+    "marks": 2,
+    "model_answer": "${{}^{6}C_{4}+{}^{6}C_{5}+{}^{6}C_{6}=15+6+1=22}{.}$ Probability ${\\dfrac{22}{64}=}$ <u>11/32</u>.\n\n**OR** 3 heads and 3 tails: ${{}^{6}C_{3}=20}$ results. Not equal: ${64-20=44}.$ <u>“Not equal” is more likely</u>, 44 against 20.",
+    "scheme": [
+     {
+      "step": "15, 6 and 1 (or: 20)",
+      "marks": 1
+     },
+     {
+      "step": "11/32 (or: 44, not equal)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** Put ${H=T=1}{:}$ <mark>${2^6=64}$</mark>\n\n**(ii)** Choose the 2 tosses with a head: <mark>${{}^{6}C_{2}=15}$</mark>\n\n**(iii)** ${{}^{6}C_{4}+{}^{6}C_{5}+{}^{6}C_{6}=15+6+1=22}{.}$ Probability ${\\dfrac{22}{64}=}$ <u>11/32</u>.\n\n**OR** 3 heads and 3 tails: ${{}^{6}C_{3}=20}$ results. Not equal: ${64-20=44}.$ <u>“Not equal” is more likely</u>, 44 against 20.\n\n:::tip Your answer must contain\n- row 6: 1, 6, 15, 20, 15, 6, 1\n- the total 64\n:::\n\n**Marks are lost for:** only ⁶C₄ for “at least 4”.",
+  "hint": "Write row 6 first.",
+  "topic": "Coins",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-07-q34",
+  "chapter": "ch-07",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A cube cut into blocks.** A wooden cube has the side ${a+b}$ with ${a=4}$ cm and ${b=1}$ cm. Each side is cut once, so that the pieces a and b arise. The cube falls into 8 blocks.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many blocks have the volume ${a^2b}$?",
+    "marks": 1,
+    "model_answer": "Choose the one direction that gives b: <mark>${{}^{3}C_{1}=3}$ blocks</mark>",
+    "scheme": [
+     {
+      "step": "3",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the volumes of all blocks and show that they add up to the cube.",
+    "marks": 1,
+    "model_answer": "${64+3\\cdot16+3\\cdot4+1=}$ <mark>125 cm³</mark> ${=5^3}$",
+    "scheme": [
+     {
+      "step": "64 + 48 + 12 + 1 = 125",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Nobody can cut a cube with four directions, but ${(a+b)^4}$ can be expanded. How many products arise before like terms are collected, and how many have exactly two b?<br>**OR** Expand ${(a+b)^4}$ and check it with ${a=4,\\ b=1}.$",
+    "marks": 2,
+    "model_answer": "Four brackets with two choices: ${2^4=}$ <u>16 products</u>. Exactly two b: ${{}^{4}C_{2}=}$ <u>6</u>.\n\n**OR** ${a^4+4a^3b+6a^2b^2+4ab^3+b^4}{:}$ ${256+256+96+16+1=}$ <u>625</u> ${=5^4}.$",
+    "scheme": [
+     {
+      "step": "16 (or: expansion)",
+      "marks": 1
+     },
+     {
+      "step": "6 (or: 625 = 5⁴)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** Choose the one direction that gives b: <mark>${{}^{3}C_{1}=3}$ blocks</mark>\n\n**(ii)** ${64+3\\cdot16+3\\cdot4+1=}$ <mark>125 cm³</mark> ${=5^3}$\n\n**(iii)** Four brackets with two choices: ${2^4=}$ <u>16 products</u>. Exactly two b: ${{}^{4}C_{2}=}$ <u>6</u>.\n\n**OR** ${a^4+4a^3b+6a^2b^2+4ab^3+b^4}{:}$ ${256+256+96+16+1=}$ <u>625</u> ${=5^4}.$\n\n:::tip Your answer must contain\n- ⁿCᵣ as a choice of directions or brackets\n- the sum of the volumes\n:::\n\n**Marks are lost for:** counting the block a²b only once.",
+  "hint": "A block takes a or b in each direction.",
+  "topic": "Meaning of the coefficients",
+  "label": "NCERT-based"
+ }
+]

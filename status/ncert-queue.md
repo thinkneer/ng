@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 maths ch-07 · 2026-12-31 23:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -313,7 +312,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-04 Complex Numbers and Quadratic Equations (kemh104) · 31 Dec 2026
 - [x] maths ch-05 Linear Inequalities (kemh105) · 31 Dec 2026
 - [x] maths ch-06 Permutations and Combinations (kemh106) · 1 Jan 2027
-- [ ] maths ch-07 Binomial Theorem (kemh107)
+- [x] maths ch-07 Binomial Theorem (kemh107) · 1 Jan 2027
 - [ ] maths ch-08 to ch-14, one per run (kemh108 to kemh114)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
@@ -671,3 +670,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 20:53 UTC · Class 11 · maths ch-04 Complex Numbers and Quadratic Equations · new chapter: 29 sections on one question (where is the arrow now?), six puzzles, about 20 own drawings, 2 living graphs, 35 questions, 15 cards, Sheets page (2 derivations, 3 famous problems), 5 videos, 8 new dictionary terms, 4 timeline events; recipe kemh104 (11 sections linked, no box map); lessons condensed; X: not searched · next: Class 11 maths ch-05 Linear Inequalities (kemh105)
 - 2026-12-31 21:34 UTC · Class 11 · maths ch-05 Linear Inequalities · new chapter: 29 sections on two questions (which side, and does the border count?), six puzzles, 17 own drawings, 2 living graphs, 35 questions, 14 cards, Sheets page (2 derivations, 3 famous problems), 4 videos, 4 new dictionary terms (+7 classes), 4 timeline events; recipe kemh105 (12 sections linked, no box map); X: not searched · next: Class 11 maths ch-06 Permutations and Combinations (kemh106)
 - 2026-12-31 22:34 UTC · Class 11 · maths ch-06 Permutations and Combinations · new chapter: 34 sections, 20 drawings, 35 questions, 15 cards, Sheets page, 6 videos, 7 dictionary entries, 4 timeline events, recipe kemh106 (21 sections, no box map) · next: Class 11 maths ch-07 Binomial Theorem
+- 2026-12-31 23:33 UTC · Class 11 · maths ch-07 Binomial Theorem · new chapter: 26 sections, 16 drawings, 2 living graphs, 34 questions, 15 cards, Sheets page, 5 videos, 7 new dictionary entries, 4 timeline events, recipe kemh107 (12 sections, no box map); X: not searched · next: Class 11 maths ch-08 Sequences and Series (kemh108)

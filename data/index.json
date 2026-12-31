@@ -1557,7 +1557,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-10",
@@ -8302,7 +8302,7 @@
                         ]
                       },
                       "cards": 11,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     }
                   ]
                 },
@@ -11709,12 +11709,106 @@
                       "number": 7,
                       "title": "Binomial Theorem",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 10
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II (Chapters 4 to 8) = 25 marks (CBSE 2025–26 scheme)",
+                      "summary": "Open any power of a sum without multiplying it out. One letter from each bracket, Pascal's triangle, the theorem with two proofs, signs, sums of a row, powers in the head, approximation, comparing giants and remainders.",
+                      "questions": 34,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 7,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 18,
+                        "figure": 3,
+                        "steps": 1,
+                        "mnemonic": 2,
+                        "draw": 2,
+                        "video": 5,
+                        "fill": 4,
+                        "numerical": 5,
+                        "derive": 1,
+                        "graph": 2
+                      },
+                      "words": 3468,
+                      "read_minutes": 13,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh107",
+                        "pages": [
+                          1,
+                          9
+                        ],
+                        "start_at": "7.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "7.1 Introduction",
+                            "notes": "Six puzzles to settle"
+                          },
+                          {
+                            "at": "7.2 Binomial Theorem",
+                            "notes": "One letter from each"
+                          },
+                          {
+                            "at": "We now arrange",
+                            "notes": "Pascal's triangle"
+                          },
+                          {
+                            "at": "Expansions for the higher",
+                            "notes": "Expand with three rows"
+                          },
+                          {
+                            "at": "7.2.1 Binomial theorem",
+                            "notes": "The binomial theorem"
+                          },
+                          {
+                            "at": "Proof The proof",
+                            "notes": "Proof two"
+                          },
+                          {
+                            "at": "7.2.2 Some special",
+                            "notes": "A minus sign"
+                          },
+                          {
+                            "at": "In particular, for",
+                            "notes": "Put a number in"
+                          },
+                          {
+                            "at": "Example 1 Expand",
+                            "notes": "When x is also below"
+                          },
+                          {
+                            "at": "Example 2 Compute",
+                            "notes": "Powers without a calculator"
+                          },
+                          {
+                            "at": "Example 3 Which",
+                            "notes": "Which is larger"
+                          },
+                          {
+                            "at": "Example 4 Using",
+                            "notes": "Remainders of giants"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-08",
@@ -11853,10 +11947,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 6,
-                "mustknow": 6,
-                "formulas": 6,
-                "questions": 6,
+                "notes": 7,
+                "mustknow": 7,
+                "formulas": 7,
+                "questions": 7,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -20598,7 +20692,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-08",
