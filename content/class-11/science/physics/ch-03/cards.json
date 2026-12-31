@@ -1,0 +1,173 @@
+[
+ {
+  "id": "triangle",
+  "kind": "figure",
+  "title": "Add two arrows",
+  "svg": "ref: notes#triangle",
+  "back": "Tail on head. The sum runs from the first tail to the last head. The order does not matter.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "minus",
+  "kind": "figure",
+  "title": "A minus B",
+  "svg": "ref: notes#minus",
+  "back": "Add the flipped B, or draw from the head of B to the head of A.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cosine",
+  "kind": "figure",
+  "title": "Any angle between them",
+  "svg": "ref: notes#cosine",
+  "back": "R² = A² + B² + 2AB cos θ. tan α = B sin θ ÷ (A + B cos θ).",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "comp",
+  "kind": "figure",
+  "title": "Split an arrow",
+  "svg": "ref: notes#comp",
+  "back": "Next to the angle: A cos θ. Opposite it: A sin θ.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "umbrella",
+  "kind": "figure",
+  "title": "Rain and wind",
+  "svg": "ref: notes#umbrella",
+  "back": "Two velocities of one drop add: √(8² + 6²) = 10, slanting by 37°.",
+  "stars": 2,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "river",
+  "kind": "figure",
+  "title": "Two ways across",
+  "svg": "ref: notes#river",
+  "back": "Least time: straight across. Least path: upstream with sin θ = river ÷ swimmer.",
+  "stars": 2,
+  "tags": [
+   "problem"
+  ]
+ },
+ {
+  "id": "clock",
+  "kind": "figure",
+  "title": "Dropped or thrown?",
+  "svg": "ref: notes#clock",
+  "back": "Same height at every moment, so they land together.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "flight",
+  "kind": "figure",
+  "title": "One flight, two motions",
+  "svg": "ref: notes#flight",
+  "back": "Across: steady v₀ cos θ. Up: v₀ sin θ − gt. At the top only the across part is left.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "drop",
+  "kind": "figure",
+  "title": "Aim and fall",
+  "svg": "ref: notes#drop",
+  "back": "Every moment it is ½gt² below the line of aim, like a dropped stone.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "ranges",
+  "kind": "figure",
+  "title": "Same range, two angles",
+  "svg": "ref: notes#ranges",
+  "back": "θ and 90° − θ land together. 45° goes farthest: v₀² ÷ g.",
+  "stars": 3,
+  "tags": [
+   "graph"
+  ]
+ },
+ {
+  "id": "proj",
+  "kind": "formula",
+  "title": "Time, height, range",
+  "tex": "\\begin{gathered}T_f=\\frac{2v_0\\sin\\theta}{g}\\\\ h_m=\\frac{v_0^2\\sin^2\\theta}{2g}\\\\ R=\\frac{v_0^2\\sin2\\theta}{g}\\end{gathered}",
+  "legend": [
+   "θ = angle with the ground"
+  ],
+  "back": "Time and height need only the upward part of the speed.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "circle",
+  "kind": "figure",
+  "title": "Steady speed on a circle",
+  "svg": "ref: notes#circle",
+  "back": "v along the tangent, a to the centre, always at right angles.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "simtri",
+  "kind": "figure",
+  "title": "Why v² ÷ R?",
+  "svg": "ref: notes#simtri",
+  "back": "Similar triangles: Δv ÷ v = Δr ÷ R. Divide by Δt: a = v² ÷ R.",
+  "stars": 3,
+  "tags": [
+   "derivation"
+  ]
+ },
+ {
+  "id": "omega",
+  "kind": "figure",
+  "title": "Inner and outer point",
+  "svg": "ref: notes#omega",
+  "back": "Same ω. Twice as far out: twice the v and twice the a.",
+  "stars": 2,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "ac",
+  "kind": "formula",
+  "title": "Centripetal acceleration",
+  "tex": "\\begin{gathered}a_c=\\frac{v^2}{R}\\\\ a_c=\\omega^2R\\end{gathered}",
+  "legend": [
+   "ω = 2π ÷ T"
+  ],
+  "back": "Towards the centre. Its size is constant, its direction is not.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ }
+]

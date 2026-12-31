@@ -3,6 +3,29 @@
  "letter": "v",
  "entries": [
   {
+   "id": "vector-resolution",
+   "word": "resolution (of a vector)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "rez-uh-LOO-shun",
+   "short": "splitting one vector into parts along chosen directions",
+   "senses": [
+    {
+     "meaning": "Replacing a vector by two or more component vectors, usually along perpendicular axes, that together give the same vector.",
+     "example": "Resolution of a 10 N force at 60° gives 5 N along the axis and 8.7 N across it.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin resolvere, to loosen or untie.",
+   "related": [
+    "component",
+    "vector"
+   ]
+  },
+  {
    "id": "vaccine",
    "word": "vaccine",
    "kind": "term",
@@ -1859,6 +1882,14 @@
      "subject": "biology",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "A quantity with size and direction that adds by the triangle law, such as displacement, velocity or force.",
+     "example": "Two velocities of a boat add as vectors, head to tail.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],

@@ -4553,6 +4553,28 @@
    "tip": "An instant is one reading; an interval is the gap between two."
   },
   {
+   "id": "time-of-flight",
+   "word": "time of flight",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TYM uv FLYT",
+   "short": "how long a projectile is in the air",
+   "senses": [
+    {
+     "meaning": "The time from the throw until the body is back at the starting level: 2v₀ sin θ / g for a projectile on level ground.",
+     "example": "Thrown at 20 m/s and 30°, a ball has a time of flight of about 2 s.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "projectile",
+    "horizontal-range"
+   ]
+  },
+  {
    "id": "time-period",
    "word": "time period",
    "kind": "term",
@@ -4566,6 +4588,14 @@
      "subject": "science",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "The time T of one full turn in circular motion, or of one full repeat of any motion.",
+     "example": "A wheel that turns 5 times a second has a time period of 0.2 s.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -4939,6 +4969,29 @@
    "origin": "A blaze is a mark cut in tree bark to show a path; the first to cut them blazed the trail."
   },
   {
+   "id": "trajectory",
+   "word": "trajectory",
+   "kind": "term",
+   "pos": "noun",
+   "say": "truh-JEK-tuh-ree",
+   "short": "the path a moving body follows through space",
+   "senses": [
+    {
+     "meaning": "The line traced by a moving body, such as the parabola of a thrown ball.",
+     "example": "The trajectory of a level throw is half a parabola.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin trajicere, to throw across.",
+   "related": [
+    "projectile",
+    "parabola"
+   ]
+  },
+  {
    "id": "transform-boundary",
    "word": "transform boundary",
    "kind": "term",
@@ -5266,6 +5319,29 @@
    "origin": "Anglo-French trial, from trier, to try, test.",
    "related": [
     "probability"
+   ]
+  },
+  {
+   "id": "triangle-law",
+   "word": "triangle law",
+   "kind": "term",
+   "pos": "noun",
+   "say": "TRY-ang-gul LAW",
+   "short": "add vectors tail to head; the third side is the sum",
+   "senses": [
+    {
+     "meaning": "A rule for adding two vectors: place the tail of the second on the head of the first; the sum runs from the first tail to the last head.",
+     "example": "By the triangle law, 4 km east and 3 km north make 5 km.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "vector",
+    "resultant",
+    "parallelogram-law"
    ]
   },
   {

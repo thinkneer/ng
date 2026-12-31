@@ -1,0 +1,747 @@
+[
+ {
+  "id": "phy11-03-q01",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Scalars and vectors",
+  "stem": "In which pair are **both** quantities vectors?",
+  "hint": "Ask of each: does a direction belong to it?",
+  "options": [
+   "speed and acceleration",
+   "displacement and force",
+   "work and velocity",
+   "mass and momentum"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) displacement and force** Speed, work and mass are scalars."
+ },
+ {
+  "id": "phy11-03-q02",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Limits of a resultant",
+  "stem": "Two forces of 5 N and 8 N act at one point. Their resultant **cannot** be",
+  "hint": "Find the smallest and the largest value first.",
+  "options": [
+   "3 N",
+   "9 N",
+   "13 N",
+   "2 N"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 2 N** The resultant lies between 8 − 5 = 3 N and 8 + 5 = 13 N."
+ },
+ {
+  "id": "phy11-03-q03",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Components",
+  "stem": "A force of 10 N makes 60° with the x-axis. Its x-component is",
+  "hint": "The side next to the angle.",
+  "options": [
+   "5 N",
+   "8.7 N",
+   "10 N",
+   "20 N"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) 5 N** 10 cos 60° = 5 N. The y-component is 8.7 N."
+ },
+ {
+  "id": "phy11-03-q04",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Projectile at the top",
+  "stem": "At the highest point of a projectile thrown at 40° to the ground, its velocity and acceleration are",
+  "hint": "Which part of the velocity is left?",
+  "options": [
+   "both zero",
+   "parallel to each other",
+   "at right angles to each other",
+   "opposite to each other"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) at right angles to each other** The velocity is horizontal (v₀ cos 40°), the acceleration g is vertical."
+ },
+ {
+  "id": "phy11-03-q05",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Complementary angles",
+  "stem": "A ball thrown at 35° has the range R. With the same speed it has the same range at",
+  "hint": "The two angles have a fixed sum.",
+  "options": [
+   "45°",
+   "55°",
+   "65°",
+   "70°"
+  ],
+  "answer": "B",
+  "model_answer": "**(b) 55°** sin 70° = sin 110°, so 35° and 90° − 35° = 55° give the same range."
+ },
+ {
+  "id": "phy11-03-q06",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Dropped and thrown",
+  "stem": "A stone is dropped from a window. At the same moment another is thrown horizontally from it at 10 m s⁻¹. Without air resistance",
+  "hint": "Treat the vertical motion by itself.",
+  "options": [
+   "both reach the ground together",
+   "the dropped one lands first",
+   "the thrown one lands first",
+   "they hit the ground at the same speed"
+  ],
+  "answer": "A",
+  "model_answer": "**(a) both reach the ground together** Both fall h = ½gt² with no vertical velocity at the start. The thrown one hits the ground faster, since it also has 10 m s⁻¹ across."
+ },
+ {
+  "id": "phy11-03-q07",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Centripetal acceleration",
+  "stem": "A body moves uniformly on a circle. If its speed is doubled and the radius halved, its acceleration becomes",
+  "hint": "Put both changes into v²/R.",
+  "options": [
+   "2 times",
+   "4 times",
+   "6 times",
+   "8 times"
+  ],
+  "answer": "D",
+  "model_answer": "**(d) 8 times** (2v)²/(R/2) = 8 v²/R."
+ },
+ {
+  "id": "phy11-03-q08",
+  "chapter": "ch-03",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Change of velocity on a circle",
+  "stem": "A body goes round a circle at a constant speed v. The size of the change of its velocity in **half a turn** is",
+  "hint": "Draw both velocities from one point.",
+  "options": [
+   "zero",
+   "v",
+   "2v",
+   "√2 v"
+  ],
+  "answer": "C",
+  "model_answer": "**(c) 2v** After half a turn the velocity is −v. New minus old: −v − v = −2v, of size 2v."
+ },
+ {
+  "id": "phy11-03-q09",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Current is a scalar",
+  "stem": "**Assertion (A):** Electric current is a scalar, although it has a direction.<br>**Reason (R):** A quantity is a vector only if it also adds by the triangle law.",
+  "hint": "How do two currents add at a junction?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(a).** Both are true, and R explains A. Currents at a junction add like numbers, whatever the angle of the wires."
+ },
+ {
+  "id": "phy11-03-q10",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Speed at the top",
+  "stem": "**Assertion (A):** A projectile thrown at an angle of 50° is at rest for an instant at its highest point.<br>**Reason (R):** The vertical component of its velocity is zero at the highest point.",
+  "hint": "What does gravity do to the horizontal part?",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(d).** A is false: the horizontal component v₀ cos 50° never changes. R is true."
+ },
+ {
+  "id": "phy11-03-q11",
+  "chapter": "ch-03",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Acceleration at steady speed",
+  "stem": "**Assertion (A):** A body in uniform circular motion is accelerated.<br>**Reason (R):** In uniform circular motion the acceleration is a constant vector.",
+  "hint": "Look at the size and at the direction, one after the other.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(c).** A is true, since the direction of the velocity changes. R is false: the size v²/R is constant, but the direction turns with the body."
+ },
+ {
+  "id": "phy11-03-q12",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two equal vectors",
+  "stem": "Two forces of equal size F have a resultant of the same size F. Find the angle between them.",
+  "hint": "Put A = B = R = F into the law of cosines.",
+  "scheme": [
+   {
+    "step": "Law of cosines with F",
+    "marks": 1
+   },
+   {
+    "step": "θ = 120°",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\n**Given:** A = B = F, R = F<br>**To find:** θ\n\n<u>R² = A² + B² + 2AB cos θ</u>\n\nF² = F² + F² + 2F² cos θ\n\ncos θ = −1/2\n\n<mark>θ = 120°</mark>\n\n:::tip Your answer must contain\n- the law of cosines\n- cos θ = −1/2 with its sign\n:::\n\n**Marks are lost for:** dropping the minus sign, which gives 60°."
+ },
+ {
+  "id": "phy11-03-q13",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Velocity from position",
+  "stem": "The position of a particle is r = 4t i − 1.5t² j (m, s). Find the size and direction of its velocity at t = 1 s.",
+  "hint": "Differentiate each part alone.",
+  "scheme": [
+   {
+    "step": "v = 4i − 3j",
+    "marks": 1
+   },
+   {
+    "step": "5 m s⁻¹, 37° below x",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes*\n\n<u>v = dr/dt</u> = 4 i − 3t j\n\nAt t = 1 s: v = 4 i − 3 j\n\nv = √(16 + 9)\n\n<mark>v = 5 m s⁻¹</mark>\n\ntan θ = −3/4\n\n<mark>37° below the positive x-axis</mark>\n\n:::tip Your answer must contain\n- the derivative of each part\n- size and direction\n:::\n\n**Marks are lost for:** giving 37° without saying below the axis."
+ },
+ {
+  "id": "phy11-03-q14",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Unit vector",
+  "stem": "Find a unit vector in the direction of A + B, where A = 2i + 5j and B = 4i + 3j.",
+  "hint": "Add first, then divide by the length.",
+  "scheme": [
+   {
+    "step": "A + B = 6i + 8j",
+    "marks": 1
+   },
+   {
+    "step": "0.6i + 0.8j",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes*\n\nA + B = 6 i + 8 j\n\n|A + B| = √(36 + 64) = 10\n\n<u>Unit vector = vector ÷ its size</u>\n\n<mark>n = 0.6 i + 0.8 j</mark>\n\n:::tip Your answer must contain\n- the sum by components\n- division by 10\n:::\n\n**Marks are lost for:** writing 6i + 8j as the unit vector, or giving it a unit."
+ },
+ {
+  "id": "phy11-03-q15",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Not a constant vector",
+  "stem": "In uniform circular motion the centripetal acceleration has a constant size. Is it a constant vector? May v = v₀ + at be used here?",
+  "hint": "A vector is constant only if two things are constant.",
+  "scheme": [
+   {
+    "step": "No: its direction changes",
+    "marks": 1
+   },
+   {
+    "step": "Equation not allowed, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes*\n\nNo. It always points <u>towards the centre</u>, so <mark>its direction changes from point to point</mark>.\n\nv = v₀ + at holds only when a is constant in <u>size and direction</u>. So it may not be used for circular motion.\n\n:::tip Your answer must contain\n- direction changes\n- condition of the equation\n:::\n\n**Marks are lost for:** saying “yes, because v²/R is constant”."
+ },
+ {
+  "id": "phy11-03-q16",
+  "chapter": "ch-03",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Longest throw and highest throw",
+  "stem": "A fielder can throw a ball at most 90 m along level ground. How high can the same ball be thrown with the same speed?",
+  "hint": "At which angle is the 90 m reached?",
+  "scheme": [
+   {
+    "step": "v₀² = 90 g",
+    "marks": 1
+   },
+   {
+    "step": "h = 45 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes*\n\nGreatest range at 45°: <u>R = v₀²/g</u> = 90 m\n\nso v₀² = 90 g\n\nStraight up: <u>h = v₀²/2g</u>\n\nh = 90 g ÷ 2g\n\n<mark>h = 45 m</mark>\n\n:::tip Your answer must contain\n- 45° for the range\n- height half of the greatest range\n:::\n\n**Marks are lost for:** using sin² 45° for the height; the highest throw is vertical."
+ },
+ {
+  "id": "phy11-03-q17",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Resultant of two vectors",
+  "stem": "Two vectors A and B are inclined at an angle θ. Using a labelled parallelogram, find the size of the resultant and its direction.",
+  "hint": "Drop a perpendicular on the line of A.",
+  "scheme": [
+   {
+    "step": "Labelled figure with ON and SN",
+    "marks": 1
+   },
+   {
+    "step": "Size",
+    "marks": 1
+   },
+   {
+    "step": "Direction",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: half a page and a figure · 6 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Parallelogram OPSQ with the perpendicular SN to the line OP extended\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M160,160L240,160L240,50Z\" stroke-width=\"0.8\" fill=\"#E0B400\" fill-opacity=\"0.22\"/><path d=\"M30,160L154.6,160\" stroke-width=\"2.2\" class=\"u\"/><path d=\"M160,160L151,164.1L151,155.9Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M30,160L106.8,54.4\" stroke-width=\"2.2\"/><path d=\"M110,50L108,59.7L101.4,54.9Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M30,160L234.2,54\" stroke-width=\"3\" stroke=\"#E0B400\"/><path d=\"M239,51.5L232.9,59.2L229.1,52.1Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M160,160L240,50\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M110,50L240,50\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><path d=\"M160,160L262,160\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\"/><path d=\"M240,50L240,160\" stroke-width=\"1.4\"/><path d=\"M231,160L231,151L240,151\" stroke-width=\"1\"/><path d=\"M54,160A24,24 0 0 0 44.1,140.6\" stroke-width=\"1.2\"/><path d=\"M182,160A22,22 0 0 0 172.9,142.2\" stroke-width=\"1.2\"/><text x=\"64\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"192\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">θ</text><text x=\"20\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">O</text><text x=\"158\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"246\" y=\"46\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">S</text><text x=\"104\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Q</text><text x=\"244\" y=\"178\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">N</text><text x=\"90\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">A</text><text x=\"54\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B</text><text x=\"136\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"248\" y=\"110\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B sin θ</text><text x=\"202\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">B cos θ</text>\n</svg>\n<figcaption>OS is the resultant R.</figcaption>\n</figure>\n\nIn triangle PNS: PN = B cos θ, SN = B sin θ.\n\nIn triangle ONS, <u>by Pythagoras</u>:\n\nR² = (A + B cos θ)² + (B sin θ)²\n\nSince cos² θ + sin² θ = 1:\n\n<mark>R = √(A² + B² + 2AB cos θ)</mark>\n\nIf R makes the angle α with A:\n\n<mark>tan α = B sin θ ÷ (A + B cos θ)</mark>\n\n:::tip Your answer must contain\n- A extended and the perpendicular SN\n- both squares\n- tan α with the angle named\n:::\n\n**Marks are lost for:** using − 2AB cos θ, the triangle form with the inner angle."
+ },
+ {
+  "id": "phy11-03-q18",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Rain and a cyclist",
+  "stem": "Rain falls vertically at 8.7 m s⁻¹. A woman cycles east at 5 m s⁻¹. (a) With what speed do the drops reach her? (b) In which direction should she hold her umbrella? Draw the vector diagram.",
+  "hint": "Take away her velocity from that of the rain.",
+  "scheme": [
+   {
+    "step": "Diagram with −v of the cyclist",
+    "marks": 1
+   },
+   {
+    "step": "10 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "30° from the vertical, towards the east",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines and a diagram · 5 minutes*\n\n<u>v(rain, seen by her) = v(rain) − v(cyclist)</u>\n\nDown: 8.7 m s⁻¹. Backwards (west): 5 m s⁻¹.\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 176\" role=\"img\" aria-label=\"Vector triangle: rain 8.7 down, minus cyclist 5 to the west, sum 10 slanting\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M200,20L200,135.6\" stroke-width=\"2.6\" class=\"u\"/><path d=\"M200,141L195.9,132L204.1,132Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M200,141L137.4,141\" stroke-width=\"2.2\"/><path d=\"M132,141L141,136.9L141,145.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M200,20L135.6,134.3\" stroke-width=\"3\" stroke=\"#E0B400\"/><path d=\"M133,139L133.9,129.2L140.9,133.1Z\" stroke=\"none\" fill=\"#E0B400\"/><text x=\"210\" y=\"86\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">8.7 down</text><text x=\"166\" y=\"160\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">5 west</text><text x=\"150\" y=\"78\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">10</text><text x=\"260\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">east →</text><text x=\"188\" y=\"66\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">30°</text>\n</svg>\n<figcaption>The rain seems to come from the front, from the east.</figcaption>\n</figure>\n\n**(a)** v = √(8.7² + 5²) = <mark>10 m s⁻¹</mark>\n\n**(b)** tan θ = 5 ÷ 8.7 = 0.575\n\n<mark>θ = 30° from the vertical, leaning towards the east</mark>, the way she rides.\n\n:::tip Your answer must contain\n- the minus sign for her velocity\n- angle from the vertical and the side\n:::\n\n**Marks are lost for:** tilting the umbrella backwards, or giving 30° without “from the vertical”."
+ },
+ {
+  "id": "phy11-03-q19",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Path of a projectile",
+  "stem": "A body is thrown from the ground at speed v₀ and angle θ. Show that its path is a parabola.",
+  "hint": "Write x and y, then remove t.",
+  "scheme": [
+   {
+    "step": "x and y as functions of t",
+    "marks": 1
+   },
+   {
+    "step": "t removed",
+    "marks": 1
+   },
+   {
+    "step": "Equation and form ax − bx²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes*\n\nOrigin at the start, y upwards. <u>a = 0 across, a = −g up</u>.\n\nx = (v₀ cos θ) t\n\ny = (v₀ sin θ) t − ½gt²\n\nFrom x: t = x ÷ (v₀ cos θ). Put into y:\n\n$$\\boxed{y=x\\tan\\theta-\\frac{gx^2}{2v_0^2\\cos^2\\theta}}$$\n\nθ, v₀ and g are constant, so <mark>y = ax − bx², the equation of a parabola</mark>.\n\n:::tip Your answer must contain\n- acceleration in each direction\n- elimination of t\n- the final form named\n:::\n\n**Marks are lost for:** stopping at the equation without saying why it is a parabola."
+ },
+ {
+  "id": "phy11-03-q20",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A throw at 30°",
+  "stem": "A ball is thrown at 20 m s⁻¹, 30° above the ground. Find (a) the greatest height, (b) the time of flight, (c) the range. (g = 10 m s⁻²)",
+  "hint": "Split the velocity first: 10 up, 17.3 across.",
+  "scheme": [
+   {
+    "step": "5 m",
+    "marks": 1
+   },
+   {
+    "step": "2 s",
+    "marks": 1
+   },
+   {
+    "step": "34.6 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 5 minutes*\n\n**Given:** v₀ = 20 m s⁻¹, θ = 30°, g = 10 m s⁻²\n\nv₀ sin θ = 10 m s⁻¹, v₀ cos θ = 17.3 m s⁻¹\n\n**(a)** <u>h = (v₀ sin θ)² ÷ 2g</u> = 100 ÷ 20\n\n<mark>h = 5 m</mark>\n\n**(b)** <u>T = 2v₀ sin θ ÷ g</u> = 20 ÷ 10\n\n<mark>T = 2 s</mark>\n\n**(c)** <u>R = v₀ cos θ × T</u> = 17.3 × 2\n\n<mark>R = 34.6 m</mark>\n\n:::tip Your answer must contain\n- both components\n- a formula before each number\n- units\n:::\n\n**Marks are lost for:** using 20 m s⁻¹ instead of the component 10 m s⁻¹ in (a) and (b)."
+ },
+ {
+  "id": "phy11-03-q21",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A packet from an aircraft",
+  "stem": "An aircraft flies level at 180 km/h, 500 m above flat ground. It lets go of a relief packet. (a) How long does the packet fall? (b) How far before the target must it be released? (c) With what speed does it land? (g = 10 m s⁻²)",
+  "hint": "The packet starts with the velocity of the aircraft.",
+  "scheme": [
+   {
+    "step": "10 s",
+    "marks": 1
+   },
+   {
+    "step": "500 m",
+    "marks": 1
+   },
+   {
+    "step": "112 m s⁻¹",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes*\n\n180 km/h = <u>50 m s⁻¹</u>, horizontal\n\n**(a)** Down, from rest: h = ½gt²\n\n500 = 5t²\n\n<mark>t = 10 s</mark>\n\n**(b)** Across, steady: x = 50 × 10\n\n<mark>x = 500 m before the target</mark>\n\n**(c)** $v_x$ = 50 m s⁻¹, $v_y$ = gt = 100 m s⁻¹\n\nv = √(50² + 100²)\n\n<mark>v = 112 m s⁻¹</mark>, 63° below the horizontal\n\n:::tip Your answer must contain\n- conversion to m s⁻¹\n- no vertical velocity at the start\n- both components in (c)\n:::\n\n**Marks are lost for:** letting the packet fall straight down from the aircraft."
+ },
+ {
+  "id": "phy11-03-q22",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "label": "NCERT-based",
+  "topic": "Two angles, one range",
+  "stem": "(a) Show that a projectile has the same range at θ and at 90° − θ. (b) Show that the product of the two times of flight is 2R/g.",
+  "hint": "sin(180° − x) = sin x",
+  "scheme": [
+   {
+    "step": "Equal ranges",
+    "marks": 1
+   },
+   {
+    "step": "Both times",
+    "marks": 1
+   },
+   {
+    "step": "Product = 2R/g",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes*\n\n**(a)** R = v₀² sin 2θ ÷ g\n\nAt 90° − θ: sin(180° − 2θ) = <u>sin 2θ</u>\n\n<mark>The two ranges are equal.</mark>\n\n**(b)** T₁ = 2v₀ sin θ ÷ g\n\nT₂ = 2v₀ sin(90° − θ) ÷ g = <u>2v₀ cos θ ÷ g</u>\n\nT₁T₂ = 4v₀² sin θ cos θ ÷ g²\n\nWith 2 sin θ cos θ = sin 2θ:\n\nT₁T₂ = (2/g)(v₀² sin 2θ ÷ g)\n\n<mark>T₁T₂ = 2R/g</mark>\n\n:::tip Your answer must contain\n- the sine rule used\n- sin(90° − θ) = cos θ\n:::\n\n**Marks are lost for:** checking with one pair of numbers instead of a proof."
+ },
+ {
+  "id": "phy11-03-q23",
+  "chapter": "ch-03",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "The tip of a fan",
+  "stem": "A ceiling fan makes 300 turns a minute. The tip of a blade is 50 cm from the centre. Find (a) its angular speed, (b) its speed, (c) its centripetal acceleration and the direction.",
+  "hint": "First turns per second.",
+  "scheme": [
+   {
+    "step": "31.4 rad s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "15.7 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "493 m s⁻², to the centre",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 4 minutes*\n\nν = 300 ÷ 60 = 5 Hz, R = 0.50 m\n\n**(a)** <u>ω = 2πν</u> = 2π × 5\n\n<mark>ω = 31.4 rad s⁻¹</mark>\n\n**(b)** <u>v = Rω</u> = 0.50 × 31.4\n\n<mark>v = 15.7 m s⁻¹</mark>\n\n**(c)** <u>a = ω²R</u> = 31.4² × 0.50\n\n<mark>a = 493 m s⁻², towards the centre of the fan</mark>\n\n:::tip Your answer must contain\n- turns per second\n- radius in metres\n- the direction\n:::\n\n**Marks are lost for:** using 300 as the frequency, or leaving out the direction."
+ },
+ {
+  "id": "phy11-03-q24",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Crossing a river",
+  "stem": "Meera wants to swim across a straight river 90 m wide. The water flows at 0.9 m s⁻¹ everywhere. In still water she swims at 1.5 m s⁻¹.",
+  "hint": "Keep the motion across apart from the motion along the bank.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "In which direction must she aim to cross in the least time, and what is this time?",
+    "model_answer": "<u>Straight across</u>, at right angles to the current.\n\nt = 90 ÷ 1.5 = <mark>60 s</mark>",
+    "scheme": [
+     {
+      "step": "Direction and 60 s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "How far downstream does she land then?",
+    "model_answer": "Along the bank: 0.9 × 60 = <mark>54 m</mark>",
+    "scheme": [
+     {
+      "step": "54 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "On the next day she wants to land exactly opposite. In which direction must she aim, and how long does it take?",
+    "model_answer": "Her upstream part must cancel the river:\n\n<u>1.5 sin θ = 0.9</u>, sin θ = 0.6\n\n<mark>θ = 37° upstream of straight across</mark>\n\nLeft for crossing: 1.5 cos θ = 1.2 m s⁻¹\n\nt = 90 ÷ 1.2 = <mark>75 s</mark>",
+    "scheme": [
+     {
+      "step": "37° upstream",
+      "marks": 1
+     },
+     {
+      "step": "1.2 m s⁻¹ and 75 s",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 2 lines for (A), 1 for (B), 5 for (C) · 7 minutes*\n\n**(A)** <u>Straight across</u>, at right angles to the current.\n\nt = 90 ÷ 1.5 = <mark>60 s</mark>\n\n**(B)** Along the bank: 0.9 × 60 = <mark>54 m</mark>\n\n**(C)** Her upstream part must cancel the river:\n\n<u>1.5 sin θ = 0.9</u>, sin θ = 0.6\n\n<mark>θ = 37° upstream of straight across</mark>\n\nLeft for crossing: 1.5 cos θ = 1.2 m s⁻¹\n\nt = 90 ÷ 1.2 = <mark>75 s</mark>\n\n:::tip Your answer must contain\n- the word upstream\n- 1.2 m s⁻¹, not 1.5, in (C)\n:::\n\n**Marks are lost for:** adding 0.9 and 1.5 as numbers, although they are at right angles."
+ },
+ {
+  "id": "phy11-03-q25",
+  "chapter": "ch-03",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A blood centrifuge",
+  "stem": "In a laboratory a centrifuge spins small tubes of blood at 3000 turns a minute. The top of the blood is 6 cm from the axis, the bottom 10 cm. The heavier red cells collect at the bottom within minutes; in a tube left standing it takes hours.",
+  "hint": "All points of a tube share one ω.",
+  "parts": [
+   {
+    "id": "A",
+    "marks": 1,
+    "stem": "Find the angular speed.",
+    "model_answer": "ν = 3000 ÷ 60 = 50 Hz\n\n<u>ω = 2πν</u> = <mark>314 rad s⁻¹</mark>",
+    "scheme": [
+     {
+      "step": "314 rad s⁻¹",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "marks": 1,
+    "stem": "Find the centripetal acceleration at the bottom of the tube, as a multiple of g = 9.8 m s⁻².",
+    "model_answer": "<u>a = ω²R</u> = 314² × 0.10 = 9860 m s⁻²\n\n<mark>About 1000 g</mark>",
+    "scheme": [
+     {
+      "step": "9860 m s⁻², about 1000 g",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "C",
+    "marks": 2,
+    "stem": "What fraction of this is the acceleration at the top of the blood? What happens to both values if the centrifuge runs at half the speed?",
+    "model_answer": "Same ω, so a grows with R:\n\n6 ÷ 10 = <mark>0.6 of it</mark>, about 600 g\n\n<u>a ∝ ω²</u>: at half the turns both become <mark>one quarter</mark>",
+    "scheme": [
+     {
+      "step": "0.6, with the reason",
+      "marks": 1
+     },
+     {
+      "step": "One quarter",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines for each part · 7 minutes*\n\n**(A)** ν = 3000 ÷ 60 = 50 Hz\n\n<u>ω = 2πν</u> = <mark>314 rad s⁻¹</mark>\n\n**(B)** <u>a = ω²R</u> = 314² × 0.10 = 9860 m s⁻²\n\n<mark>About 1000 g</mark>\n\n**(C)** Same ω, so a grows with R:\n\n6 ÷ 10 = <mark>0.6 of it</mark>, about 600 g\n\n<u>a ∝ ω²</u>: at half the turns both become <mark>one quarter</mark>\n\n:::tip Your answer must contain\n- the same ω for both ends\n- a proportional to R and to ω²\n:::\n\n**Marks are lost for:** using v²/R to say that a is larger nearer the axis; the speeds are not equal here."
+ },
+ {
+  "id": "phy11-03-q26",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Projectile: time, height, range",
+  "stem": "A projectile is thrown at speed v₀ and angle θ to the horizontal. (a) Derive its time of flight. (b) Derive its greatest height. (c) Derive its horizontal range. (d) At what angle is the range greatest, and how much is it?",
+  "hint": "One condition for each: y = 0, $v_y$ = 0, x at the time T.",
+  "scheme": [
+   {
+    "step": "Figure with components",
+    "marks": 1
+   },
+   {
+    "step": "Time of flight",
+    "marks": 1
+   },
+   {
+    "step": "Greatest height",
+    "marks": 1
+   },
+   {
+    "step": "Range",
+    "marks": 1
+   },
+   {
+    "step": "45° and v₀²/g",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and a figure · 10 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"A projectile at five moments: the horizontal velocity stays, the vertical one shrinks, vanishes and grows downwards\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M16,166L328,166\" stroke-width=\"1.2\"/><path d=\"M34,166L40.5,155.1L47,144.7L53.5,134.9L60,125.7L66.5,117L73,108.9L79.5,101.3L86,94.3L92.5,87.9L99,82L105.5,76.7L112,71.9L118.5,67.7L125,64.1L131.5,61L138,58.5L144.5,56.5L151,55.1L157.5,54.3L164,54L170.5,54.3L177,55.1L183.5,56.5L190,58.5L196.5,61L203,64.1L209.5,67.7L216,71.9L222.5,76.7L229,82L235.5,87.9L242,94.3L248.5,101.3L255,108.9L261.5,117L268,125.7L274.5,134.9L281,144.7L287.5,155.1L294,166\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><path d=\"M34,166L62.6,166\" stroke-width=\"1.8\" class=\"u\"/><path d=\"M68,166L59,170.1L59,161.9Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M34,166L34,112.8\" stroke-width=\"1.8\"/><path d=\"M34,107.4L38,116.4L29.9,116.4Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M34,166L65.3,112.1\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M68,107.4L67,117.2L60,113.2Z\" stroke=\"none\" fill=\"#E0B400\"/><circle cx=\"34\" cy=\"166\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M99,82L127.6,82\" stroke-width=\"1.8\" class=\"u\"/><path d=\"M133,82L124,86L124,78Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M99,82L99,58.1\" stroke-width=\"1.8\"/><path d=\"M99,52.7L103,61.7L95,61.7Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M99,82L128.9,56.2\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M133,52.7L128.8,61.7L123.5,55.5Z\" stroke=\"none\" fill=\"#E0B400\"/><circle cx=\"99\" cy=\"82\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M164,54L192.6,54\" stroke-width=\"1.8\" class=\"u\"/><path d=\"M198,54L189,58L189,50Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><circle cx=\"164\" cy=\"54\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M229,82L257.6,82\" stroke-width=\"1.8\" class=\"u\"/><path d=\"M263,82L254,86L254,78Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M229,82L229,105.9\" stroke-width=\"1.8\"/><path d=\"M229,111.3L224.9,102.3L233.1,102.3Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M229,82L258.9,107.8\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M263,111.3L253.5,108.5L258.8,102.3Z\" stroke=\"none\" fill=\"#E0B400\"/><circle cx=\"229\" cy=\"82\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M294,166L322.6,166\" stroke-width=\"1.8\" class=\"u\"/><path d=\"M328,166L319,170.1L319,161.9Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M294,166L294,219.2\" stroke-width=\"1.8\"/><path d=\"M294,224.6L289.9,215.6L298.1,215.6Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M294,166L325.3,219.9\" stroke-width=\"2.6\" stroke=\"#E0B400\"/><path d=\"M328,224.6L320,218.8L327,214.8Z\" stroke=\"none\" fill=\"#E0B400\"/><circle cx=\"294\" cy=\"166\" r=\"3.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"170\" y=\"212\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">range R</text><path d=\"M140,208L43.4,208\" stroke-width=\"1.2\"/><path d=\"M38,208L47,203.9L47,212.1Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M200,208L278.6,208\" stroke-width=\"1.2\"/><path d=\"M284,208L275,212.1L275,203.9Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M164,166L164,62\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><text x=\"172\" y=\"120\" font-size=\"13\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">hₘ</text><text x=\"206\" y=\"42\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">only vₓ</text>\n</svg>\n<figcaption>Horizontal part constant, vertical part changing.</figcaption>\n</figure>\n\nComponents: v₀ cos θ across, v₀ sin θ up. <u>a = 0 across, −g up</u>.\n\n**(a)** On the ground again y = 0:\n\n0 = (v₀ sin θ) t − ½gt²\n\n$$\\boxed{T=\\frac{2v_0\\sin\\theta}{g}}$$\n\n**(b)** At the top <u>$v_y$ = 0</u>:\n\n0 = (v₀ sin θ)² − 2gh\n\n$$\\boxed{h=\\frac{v_0^2\\sin^2\\theta}{2g}}$$\n\n**(c)** R = (v₀ cos θ) T, and <u>2 sin θ cos θ = sin 2θ</u>:\n\n$$\\boxed{R=\\frac{v_0^2\\sin2\\theta}{g}}$$\n\n**(d)** Greatest when sin 2θ = 1, 2θ = 90°\n\n<mark>θ = 45°, R = v₀²/g</mark>\n\n:::tip Your answer must contain\n- the two components on the figure\n- the condition written before each step\n- the step 2 sin θ cos θ = sin 2θ\n:::\n\n**Marks are lost for:** writing the formulas without the conditions they come from."
+ },
+ {
+  "id": "phy11-03-q27",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Centripetal acceleration",
+  "stem": "(a) Derive an expression for the acceleration of a body in uniform circular motion. (b) What is its direction, and why? (c) Express it by the angular speed. (d) An aircraft flies a level circle of radius 2 km at 720 km/h. Compare its acceleration with g = 9.8 m s⁻².",
+  "hint": "Two similar triangles.",
+  "scheme": [
+   {
+    "step": "Both figures",
+    "marks": 1
+   },
+   {
+    "step": "Similar triangles and ratio",
+    "marks": 1
+   },
+   {
+    "step": "Limit, v²/R",
+    "marks": 1
+   },
+   {
+    "step": "Direction and ω²R",
+    "marks": 1
+   },
+   {
+    "step": "20 m s⁻², about 2 g",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page and two figures · 11 minutes*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 196\" role=\"img\" aria-label=\"Two similar triangles: radii with the displacement, velocities with the change of velocity\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"sans-serif\">\n<path d=\"M135.7,142.2A112,112 0 0 0 54.9,42.3\" stroke-width=\"1.2\"/><path d=\"M24,150L125.4,117.1\" stroke-width=\"2.2\"/><path d=\"M130.5,115.4L123.2,122L120.7,114.3Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M24,150L80.5,59.6\" stroke-width=\"2.2\"/><path d=\"M83.4,55L82,64.8L75.1,60.5Z\" stroke=\"none\" fill=\"currentColor\"/><path d=\"M130.5,115.4L86.7,59.3\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M83.4,55L92.1,59.6L85.7,64.6Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"150\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M48.7,142A26,26 0 0 0 37.8,128\" stroke-width=\"1.2\"/><text x=\"60\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Δθ</text><text x=\"76\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"42\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">R</text><text x=\"126\" y=\"84\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Δr</text><text x=\"16\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">C</text><text x=\"138.5\" y=\"129.4\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P</text><text x=\"81.4\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">P′</text><path d=\"M300,160L269.5,66.2\" stroke-width=\"2.2\" class=\"u\"/><path d=\"M267.9,61.1L274.5,68.4L266.8,70.9Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M300,160L216.4,107.7\" stroke-width=\"2.2\" class=\"u\"/><path d=\"M211.8,104.9L221.6,106.2L217.3,113.1Z\" stroke=\"none\" class=\"uf\" fill=\"currentColor\"/><path d=\"M267.9,61.1L216.1,101.6\" stroke-width=\"3\" stroke=\"#E0B400\"/><path d=\"M211.8,104.9L216.4,96.2L221.4,102.5Z\" stroke=\"none\" fill=\"#E0B400\"/><path d=\"M292,135.3A26,26 0 0 0 278,146.2\" stroke-width=\"1.2\"/><text x=\"276\" y=\"128\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Δθ</text><text x=\"292\" y=\"100\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"250\" y=\"140\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">v′</text><text x=\"232\" y=\"74\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"currentColor\" stroke=\"none\">Δv</text><text x=\"80\" y=\"190\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">positions</text><text x=\"270\" y=\"190\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">velocities</text>\n</svg>\n<figcaption>Positions and velocities at two moments Δt apart.</figcaption>\n</figure>\n\n**(a)** <u>v is perpendicular to r</u> at every point. So when r turns by Δθ, v turns by Δθ too, and the two triangles are <u>similar</u>:\n\nΔv/v = Δr/R\n\nΔv/Δt = (v/R)(Δr/Δt)\n\nAs Δt → 0, Δr/Δt → v:\n\n$$\\boxed{a=\\frac{v^2}{R}}$$\n\n**(b)** As Δθ → 0, Δv is perpendicular to v and points <mark>towards the centre</mark>. It has no part along v, since the speed does not change.\n\n**(c)** v = Rω, so <mark>a = ω²R</mark>\n\n**(d)** v = 720 ÷ 3.6 = 200 m s⁻¹\n\na = 200² ÷ 2000 = 20 m s⁻²\n\n20 ÷ 9.8 = <mark>2.0 times g</mark>\n\n:::tip Your answer must contain\n- the reason for the equal angles\n- the word similar\n- the limit\n- m s⁻¹ and metres in (d)\n:::\n\n**Marks are lost for:** quoting v²/R without the figures, or using 720 in the formula."
+ },
+ {
+  "id": "phy11-03-q28",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "Two motions, one clock",
+  "stem": "A particle starts from the origin with v₀ = 3 j m s⁻¹ and has the constant acceleration a = 4 i + 2 j m s⁻². (a) Write x and y as functions of time. (b) When is x = 32 m, and what is y then? (c) Find its velocity and speed at that time. (d) Why may the two directions be treated separately?",
+  "hint": "Find t from x, then use it in y.",
+  "scheme": [
+   {
+    "step": "x = 2t², y = 3t + t²",
+    "marks": 1
+   },
+   {
+    "step": "t = 4 s",
+    "marks": 1
+   },
+   {
+    "step": "y = 28 m",
+    "marks": 1
+   },
+   {
+    "step": "16i + 11j, 19.4 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "Reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: three quarters of a page · 9 minutes*\n\n**(a)** <u>r = v₀t + ½at²</u>, part by part:\n\nx = ½ × 4t² = 2t²\n\ny = 3t + ½ × 2t² = 3t + t²\n\n**(b)** 32 = 2t², so <mark>t = 4 s</mark>\n\ny = 12 + 16 = <mark>28 m</mark>\n\n**(c)** $v_x$ = 4t = 16 m s⁻¹\n\n$v_y$ = 3 + 2t = 11 m s⁻¹\n\n<mark>v = 16 i + 11 j</mark>\n\nSpeed = √(256 + 121) = <mark>19.4 m s⁻¹</mark>\n\n**(d)** a_x changes only $v_x$, and a_y changes only $v_y$. The two motions <u>do not influence each other</u>; they share only the time.\n\n:::tip Your answer must contain\n- both functions\n- the time used in both directions\n- speed by Pythagoras\n:::\n\n**Marks are lost for:** using the full size of a, √20, in one of the equations."
+ },
+ {
+  "id": "phy11-03-q29",
+  "chapter": "ch-03",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "label": "NCERT-based",
+  "topic": "A ball over a wall",
+  "stem": "A ball leaves the ground at 25 m s⁻¹. Its direction makes an angle θ with the ground, with sin θ = 0.8 and cos θ = 0.6. (g = 10 m s⁻²) (a) Find its components. (b) When is it 45 m from the start, measured along the ground? (c) Does it clear a wall 14 m high standing there? (d) Is it rising or falling at the wall? (e) Where does it land?",
+  "hint": "The time to the wall comes from the horizontal motion.",
+  "scheme": [
+   {
+    "step": "15 and 20 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "3 s",
+    "marks": 1
+   },
+   {
+    "step": "15 m, clears by 1 m",
+    "marks": 1
+   },
+   {
+    "step": "Falling, $v_y$ = −10 m s⁻¹",
+    "marks": 1
+   },
+   {
+    "step": "60 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: one page · 10 minutes*\n\n**(a)** Across: 25 × 0.6 = <mark>15 m s⁻¹</mark><br>Up: 25 × 0.8 = <mark>20 m s⁻¹</mark>\n\n**(b)** <u>x = 15t</u>: 45 = 15t\n\n<mark>t = 3 s</mark>\n\n**(c)** <u>y = 20t − 5t²</u> = 60 − 45 = 15 m\n\n<mark>It clears the wall by 1 m.</mark>\n\n**(d)** $v_y$ = 20 − 10 × 3 = −10 m s⁻¹\n\n<mark>Falling</mark>: it was at the top after 2 s.\n\n**(e)** T = 2 × 20 ÷ 10 = 4 s\n\nR = 15 × 4 = <mark>60 m from the start</mark>\n\n:::tip Your answer must contain\n- the time from the horizontal motion\n- y compared with 14 m\n- the sign of $v_y$\n:::\n\n**Marks are lost for:** comparing the greatest height, 20 m, with the wall. The ball is lower there."
+ }
+]

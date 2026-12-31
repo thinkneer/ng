@@ -361,47 +361,26 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Recipes (Chemistry):** `columns` and `maths` true, `checked` set, sections in the order of `/tmp/bookmap/<code>/items.txt` (a right column can come first).
 - **Length and time:** 33–37 sections of about 90–100 words; `:::skeleton` examples count. content-check in four parallel `--only=` parts.
 
+### Class 11 Chemistry ch-04 to ch-09 and Physics ch-01 to ch-03, new chapters (condensed 31 Dec 2026)
+- **One question joins what the book keeps apart:** *where is the pair of electrons?*, *Q against K*, *who gives, who takes?*, *which electrons can be reached?*, *compared with what, and how sure?*, *how much this way, and how much that way?* Use the plain word first (giver), the term second (reducing agent).
+- **Six puzzles open and close a chapter.** The best have a number everyone guesses wrong (70 and 100 km/h: 71, not 30); they return as sheet, question and graph.
+- **Settle the usual mix-up before the formula:** signs before the equations of motion, the energy sum before the octet, the system's side before ΔU = q + w, tail and head before the triangle law.
+- **One case, several ways** beats several cases: one gas in one, three and endless steps; O₂ with four charges; one throw read across and read down.
+- **A limit** is taught by a table of shrinking intervals beside one line of algebra. **Dimensional analysis** lands when it finds something (the mass drops out of the pendulum).
+- **Test the book's data** (K, ΔG°, rain speeds, section numbers) before using it; script-check every equation for atoms and charge.
+- **Figures:** a small drawing helper and one contact sheet before the notes; look for labels touching lines there, and rebuild the sheet after a fix before judging it. Dense grids become `ng-steps`, not pins. Pins go beside bonds, not on them. Name colours "coloured", not "green": the unit colour changes.
+- **Text slips at 390 px:** no Greek or lower-case symbols in box titles and table heads (shown in capitals; use KaTeX in heads); a cell starting with `+ ` or `>` turns into a bullet or quote; `**bold**` stays raw in `<figcaption>`; `R–H` needs a word joiner; number + unit needs a non-breaking space (one post-processing script for all files, run last).
+- **Blocks:** `atan` does not exist in `ng-` expressions: ask for the speed, not the angle. `\vec r^{\,\prime}`, not `\vec r'`. Start–change–end tables as a KaTeX `array`.
+- **PDFs:** try Drive first below 10 MB (ncert.nic.in sometimes hangs). kech104, 202 and 203 have scrambled fonts, Physics Part I interleaves its columns: check page 1 of the reflow, then skip the recipe.
+- **Length:** write to 85 words a section from the start; 550 words of cutting at the end costs more than it gives.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Chemistry ch-03 were folded into Lessons on 30 Dec 2026. Next condense after 8 more runs or 40 lines._
-- **31 Dec 2026, Class 11 Physics ch-02 Motion in a Straight Line:** *stairs* x → v → a, slope down and area up, turn graphs, the three equations and calculus into one drawing. Signs come before the equations: "is minus slowing down?" needs its own section.
-- A table of shrinking intervals (14, 12.2, 12.02, 12.002) next to one line of algebra (12 + 2h) teaches the limit faster than the definition.
-- Puzzles with a number everyone guesses wrong (70 and 100 km/h: 71, not 30; the banknote: 0.11 s against 0.2 s) come back as sheet, question and graph.
-- Table heads are set in capitals (Δt becomes ΔT, m becomes M): write symbols there as KaTeX. A cell that starts with "+ " turns into a bullet. `m s⁻¹` needs a non-breaking space.
-- Draw all figures first on one contact sheet: every label clash was found before the notes were built. `"columns": true` does not rescue the Physics Part I PDFs.
-- **31 Dec 2026, Class 11 Physics ch-01 Units and Measurements:** *compared with what, and how sure?* splits a list-like chapter into two ideas: the unit, and the doubtful digit. Dimensions then come as a map (one step right = times a length, one step down = divided by a time), so [M L² T⁻³] is a place, not a line to learn.
-- Dimensional analysis lands when it finds something: the mass drops out of the pendulum, then a graph lets the student slide k until it meets a real swing.
-- Pins cannot clear the words of a dense grid: turn such a figure into `ng-steps` that light one box at a time.
-- An equation inside a sentence may jump to its own line at 390 px and leave a comma behind: write short ones as plain text with non-breaking spaces.
-- keph101 interleaves its two columns in pdf.js: compare the first page of reflow with the page picture before spending time on a recipe.
-- **31 Dec 2026, Class 11 Chemistry ch-09 Hydrocarbons:** *which electrons can be reached?* sorts four families: held tight, open, open twice, shared. Markovnikov and the peroxide effect become one idea: whoever comes first joins the end carbon.
-- Preparations of alkanes as rows of beads (same, double, one less, less then double) replace four reactions to learn.
-- Write `R–R` and `R–H` with a word joiner after the dash (U+2060), or the last letter falls to the next line. Keep the space before % non-breaking.
-- To see a long Read page in one picture, open it at 390 × 12000 and delete the sections above; scrolling the reader (`#rd-stage`) in a script jumps back to the top.
-- **31 Dec 2026, Class 11 Chemistry ch-08 Organic Basics:** *who are you, molecule?* (draw, name, electrons, purify, prove) joins two halves the book keeps apart, naming and laboratory. The melamine milk shows why a test must be asked what it really counts.
-- Draw molecules by script: a small helper with atoms, bonds and arrows as lists gave about 30 figures in one style; then look at them all on one contact sheet.
-- Garbled PDF text (kech202): read the page images, four to a sheet, and skip the recipe.
-- A table cell that starts with `>` turns into a quote ("C=O", never ">C=O"); `R_f` in a box title or a question stays raw, write *retardation factor*.
-- Pins on a drawing of three bonds go beside the bonds, not on them, or the wedge disappears.
-- **31 Dec 2026, Class 11 Chemistry ch-07 Redox Reactions:** *who gives, who takes, how many?* runs from the nail to the titration, the cell and the body. Call them giver and taker first, the word *agent* second: the usual mix-up disappears.
-- Oxidation numbers: an ordered list (F, metals, H, then O) where an earlier rule wins settles OF₂, H₂O₂ and NaH without exceptions to learn.
-- Check every equation by script (atoms and charge, read from the text): 132 equations in a minute, and only the deliberate skeletons fail.
-- ncert.nic.in timed out for 5 minutes; Drive had the same file (same SHA-256). Try Drive first for files under 10 MB.
-- kech201 looks clean in pdftotext but pdf.js garbles words and mixes columns: read `items.txt` around tables and equations before trusting "21 sections linked".
-- **31 Dec 2026, Class 11 Chemistry ch-06 Equilibrium:** *Q against K* carries the whole chapter: gases, acids, buffers and precipitates are one comparison, so Le Chatelier becomes a short cut and not a second theory.
-- The blood buffer looks poor on paper (pKₐ 6.1) until one store is opened to the air: closed 6.20, open 7.17, faster breathing 7.34. Three sums teach more than the word "homeostasis".
-- Start–change–end tables as Markdown are too wide at 360 px: write them as a KaTeX `array` in display maths. `**bold**` stays raw inside `<figcaption>`.
-- Test the book's data against thermodynamics before copying (CO₂ over lime, K of ammonia): two of its values belong to another temperature.
-- **31 Dec 2026, Class 11 Chemistry ch-05 Thermodynamics:** two questions split the chapter cleanly: *how much crosses the wall?* (q, w, ΔU, ΔH) and *which way by itself?* (S, G). Decide the sign from the system's side before any formula.
-- One gas, one journey (1 mol, 300 K, 5 L to 20 L) done in one step, three steps and reversibly makes the areas and the three numbers (1.87, 2.70, 3.46 kJ) explain "maximum work" without words.
-- Spontaneous endothermic examples must really have ΔG < 0 (melting ice, ammonium nitrate, sweat): check ΔG° before copying the book's list.
-- kech105 reads cleanly, unlike kech104: test the font first, then decide on a recipe. Its bookmap check fails (two columns), so reflow only.
-- With 38 sections, 90 words each is the ceiling; write to 85 from the start instead of cutting 550 words at the end.
-- **30 Dec 2026, Class 11 Chemistry ch-04 Chemical Bonding:** *where is the pair of electrons?* joins ionic, covalent, VSEPR, hybridisation, molecular orbitals and hydrogen bonds: handed over, shared, off centre, spread out, lone, or lent. Every theory starts from what the one before cannot explain (methane's angles, the magnet and oxygen).
-- Do the energy sum before the octet: 496 − 349 is a loss, so the lattice has to pay. It removes the commonest wrong idea of the chapter.
-- One data table (O₂⁺, O₂, O₂⁻, O₂²⁻ with lengths) carries bond order, magnetism, a derivation and a Sheets problem.
-- The PDF kech104 has a scrambled font: pdftotext drops numbers and turns letters into digits. Read tables from page pictures (`pdftoppm`), and test the reflow before writing a recipe: here none is better than a broken one.
-- Greek letters in the title of a `:::formula` box turn into capitals (σ and π became Σ and Π): write sigma and pi. Two rows of four small drawings beat one row of eight at 390 px.
+_Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-03 Motion in a Plane:** *how much this way, and how much that way?* makes vectors, projectiles and rivers one idea: split, treat each part alone, put together. Teach the split before the unit vectors.
+- Circular motion comes last because it breaks the habit: speed constant, no part constant, and still accelerating. The velocity arrows drawn from one point show it at once.
+- Rain, river and wind need one line first: same body with two causes, add; one body seen from another, subtract.
+- "Falling fruit" (everything falls ½gt² below the line of aim) explains projectiles better than the parabola formula.

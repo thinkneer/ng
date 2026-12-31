@@ -2167,6 +2167,29 @@
    ]
   },
   {
+   "id": "centrifuge",
+   "word": "centrifuge",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-trih-fyooj",
+   "short": "a machine that separates by spinning fast",
+   "senses": [
+    {
+     "meaning": "A machine that spins tubes so fast that the acceleration in them is hundreds or thousands of times g, so that heavier parts of a mixture settle quickly.",
+     "example": "A centrifuge separates red cells from plasma in a few minutes.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin centrum, centre + fugere, to flee.",
+   "related": [
+    "centripetal-acceleration",
+    "angular-speed"
+   ]
+  },
+  {
    "id": "centriole",
    "word": "centriole",
    "kind": "term",
@@ -2203,6 +2226,14 @@
      "subject": "feynman-1",
      "classes": [
       "feynman"
+     ]
+    },
+    {
+     "meaning": "The acceleration v²/R = ω²R of a body on a circle, always towards the centre and at right angles to the velocity.",
+     "example": "A car at 10 m/s on a bend of 50 m radius has a centripetal acceleration of 2 m/s².",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
@@ -5009,6 +5040,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "The part of a vector along a chosen axis: A cos θ next to the angle, A sin θ opposite it. It is a number with a sign.",
+     "example": "The horizontal component of a projectile’s velocity never changes.",
+     "subject": "physics",
+     "classes": [
+      "11"
+     ]
     }
    ],
    "origin": "Latin componere, 'to put together'.",
@@ -7616,6 +7655,14 @@
      "subject": "maths",
      "classes": [
       "12"
+     ]
+    },
+    {
+     "meaning": "The vector product, of size AB sin θ, at right angles to both vectors, with its direction given by the right hand.",
+     "example": "The cross product of two parallel vectors is zero.",
+     "subject": "physics",
+     "classes": [
+      "11"
      ]
     }
    ],
