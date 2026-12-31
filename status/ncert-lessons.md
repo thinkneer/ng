@@ -406,6 +406,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2026-12-31 22:34 UTC · Class 11 Maths ch-06**
+- Counting is taught by boxes first; a formula is then only the short way to write them. The same grid of pairs, folded, turns P into C without a new idea.
+- Pick numbers that expose the wrong way: “2 girls first, then any 2” gives 126, as many as there are teams at all.
+- Check counting answers by listing: `itertools` over all words, numbers and teams takes a second and settles every “how many”.
+- “3! = 6 · 4! = 24” reads as a product: never separate equations with a middle dot in Maths.
+- Pins on a number triangle cover the numbers: put them at the margin with a dotted line to the row. A log₁₀ axis is “power of ten”, not “number of digits”.
+- ncert.nic.in reset every connection again: go to Drive after the first refusal.
+
 **2026-12-31 22:00 UTC · Class 11 Maths ch-05**
 - Three moves of the number line (slide, stretch, mirror) explain all rules for inequalities; the turned sign is then seen before it is proved.
 - A short chapter grows well sideways: the same answer on a graph, a test with two numbers, the cases where nothing or everything works.

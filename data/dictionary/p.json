@@ -1045,6 +1045,29 @@
    ]
   },
   {
+   "id": "pascals-triangle",
+   "word": "Pascal’s triangle",
+   "kind": "term",
+   "pos": "noun",
+   "say": "pas-KALZ TRY-ang-gul",
+   "short": "rows of numbers in which two neighbours add up to the one below",
+   "senses": [
+    {
+     "meaning": "A triangle of numbers with 1 at both ends of each row; every other number is the sum of the two above it. Row n holds the numbers of ways to choose 0, 1, 2, … of n things.",
+     "example": "Row 4 is 1, 4, 6, 4, 1, so there are 6 ways to choose 2 of 4 things.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Named after Blaise Pascal, who wrote a treatise on it in 1654. It was known in India, Persia and China centuries earlier.",
+   "related": [
+    "combination",
+    "binomial-coefficient"
+   ]
+  },
+  {
    "id": "passive-transport",
    "word": "passive transport",
    "kind": "term",
@@ -2043,6 +2066,35 @@
    "related": [
     "obligation",
     "modal-auxiliary"
+   ]
+  },
+  {
+   "id": "permutation",
+   "word": "permutation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "per-myoo-TAY-shuhn",
+   "short": "an arrangement of things in a definite order",
+   "senses": [
+    {
+     "meaning": "An arrangement of some or all of a number of things in a definite order. A different order is a different permutation.",
+     "example": "AB and BA are two permutations of the letters A and B.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "arrangement"
+   ],
+   "origin": "Latin permutare, to change thoroughly or exchange.",
+   "forms": [
+    "permutations"
+   ],
+   "related": [
+    "combination",
+    "factorial"
    ]
   },
   {

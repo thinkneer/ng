@@ -1314,7 +1314,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     },
                     {
                       "id": "ch-14",
@@ -8386,7 +8386,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     },
                     {
                       "id": "ch-10",
@@ -11567,12 +11567,142 @@
                       "number": 6,
                       "title": "Permutations and Combinations",
                       "unit": "II",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 9
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit II (Chapters 4 to 8) = 25 marks (CBSE 2025–26 scheme)",
+                      "summary": "Counting without a list. How many choices at each step, and does the order matter? Boxes, factorials, permutations, equal letters, parcels and gaps, combinations, Pascal's rule, teams with conditions, cards and dictionary places.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 23,
+                        "figure": 3,
+                        "draw": 3,
+                        "numerical": 7,
+                        "fill": 5,
+                        "mnemonic": 2,
+                        "steps": 1,
+                        "video": 6,
+                        "derive": 2,
+                        "graph": 2
+                      },
+                      "words": 4426,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh106",
+                        "pages": [
+                          1,
+                          24
+                        ],
+                        "start_at": "6.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "6.1 Introduction",
+                            "notes": "Six questions to settle"
+                          },
+                          {
+                            "at": "6.2 Fundamental Principle",
+                            "notes": "Step after step"
+                          },
+                          {
+                            "at": "Example 1 Find",
+                            "notes": "Boxes instead of trees"
+                          },
+                          {
+                            "at": "Example 3 How",
+                            "notes": "The strictest box first"
+                          },
+                          {
+                            "at": "Example 4 Find",
+                            "notes": "Either or"
+                          },
+                          {
+                            "at": "6.3 Permutations",
+                            "notes": "When order counts"
+                          },
+                          {
+                            "at": "6.3.1 Permutations when",
+                            "notes": "The formula for arrangements"
+                          },
+                          {
+                            "at": "6.3.2 Factorial notation",
+                            "notes": "Factorial"
+                          },
+                          {
+                            "at": "Example 5 Evaluate",
+                            "notes": "Calculate without"
+                          },
+                          {
+                            "at": "6.3.3 Derivation",
+                            "notes": "Why 0! is 1"
+                          },
+                          {
+                            "at": "6.3.4 Permutations when",
+                            "notes": "When some look alike"
+                          },
+                          {
+                            "at": "Example 9 Find",
+                            "notes": "Several groups of twins"
+                          },
+                          {
+                            "at": "Example 11 How",
+                            "notes": "The troublesome zero"
+                          },
+                          {
+                            "at": "Example 12 Find",
+                            "notes": "Equations with"
+                          },
+                          {
+                            "at": "Example 14 Find",
+                            "notes": "Always together"
+                          },
+                          {
+                            "at": "6.4 Combinations",
+                            "notes": "When order does not count"
+                          },
+                          {
+                            "at": "Example 18 A",
+                            "notes": "Teams with conditions"
+                          },
+                          {
+                            "at": "Example 19 What",
+                            "notes": "A pack of cards"
+                          },
+                          {
+                            "at": "Example 20 How",
+                            "notes": "First choose, then arrange"
+                          },
+                          {
+                            "at": "Example 21 A",
+                            "notes": "At least, at most"
+                          },
+                          {
+                            "at": "Example 22 Find",
+                            "notes": "Which place in the dictionary"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 11
                     },
                     {
                       "id": "ch-07",
@@ -11723,10 +11853,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 5,
-                "mustknow": 5,
-                "formulas": 5,
-                "questions": 5,
+                "notes": 6,
+                "mustknow": 6,
+                "formulas": 6,
+                "questions": 6,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -20308,7 +20438,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     },
                     {
                       "id": "ch-07",
