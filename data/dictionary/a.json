@@ -1163,6 +1163,7 @@
      "example": "Acylation of aniline with acetic anhydride gives acetanilide.",
      "subject": "chemistry",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -2277,6 +2278,52 @@
    ]
   },
   {
+   "id": "alkane",
+   "word": "alkane",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-kayn",
+   "short": "a hydrocarbon with only single C–C bonds",
+   "senses": [
+    {
+     "meaning": "An open-chain hydrocarbon with only single bonds between its carbon atoms, CₙH₂ₙ₊₂. Its old name is paraffin.",
+     "example": "Butane in a gas lighter is an alkane with four carbon atoms.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From alkyl, with the ending -ane that chemists use for single bonds.",
+   "related": [
+    "alkene",
+    "hydrocarbon"
+   ]
+  },
+  {
+   "id": "alkene",
+   "word": "alkene",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-keen",
+   "short": "a hydrocarbon with a C=C double bond",
+   "senses": [
+    {
+     "meaning": "A hydrocarbon with a double bond between two carbon atoms, CₙH₂ₙ with one double bond and no ring.",
+     "example": "Ethene, the simplest alkene, helps a banana to ripen.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From alkyl, with the ending -ene for a double bond.",
+   "related": [
+    "alkane",
+    "alkyne"
+   ]
+  },
+  {
    "id": "alkoxide",
    "word": "alkoxide",
    "kind": "term",
@@ -2319,6 +2366,29 @@
    "related": [
     "iupac",
     "inductive-effect"
+   ]
+  },
+  {
+   "id": "alkyne",
+   "word": "alkyne",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AL-kyn",
+   "short": "a hydrocarbon with a C≡C triple bond",
+   "senses": [
+    {
+     "meaning": "A hydrocarbon with a triple bond between two carbon atoms, CₙH₂ₙ₋₂ with one triple bond and no ring.",
+     "example": "Ethyne is the alkyne that burns in a welding torch.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From alkyl, with the ending -yne for a triple bond.",
+   "related": [
+    "alkene",
+    "hydrocarbon"
    ]
   },
   {
@@ -5022,6 +5092,28 @@
    ]
   },
   {
+   "id": "arenium-ion",
+   "word": "arenium ion",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-REE-nee-um EYE-on",
+   "short": "the positive middle stage of a swap on benzene",
+   "senses": [
+    {
+     "meaning": "The positive ion formed when an electrophile joins an aromatic ring. One ring carbon is sp³. Also called the σ complex.",
+     "example": "The arenium ion loses H⁺ and the ring is aromatic again.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From arene, a name for aromatic hydrocarbons.",
+   "related": [
+    "electrophilic-substitution"
+   ]
+  },
+  {
    "id": "armature",
    "word": "armature",
    "kind": "term",
@@ -5065,6 +5157,29 @@
    "related": [
     "aliphatic",
     "resonance-hybrid"
+   ]
+  },
+  {
+   "id": "aromaticity",
+   "word": "aromaticity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-ROH-muh-TIS-ih-tee",
+   "short": "extra stability of flat rings with 4n + 2 π electrons",
+   "senses": [
+    {
+     "meaning": "The special stability of a flat, fully conjugated ring that holds 4n + 2 π electrons.",
+     "example": "Naphthalene, with ten π electrons, shows aromaticity.",
+     "subject": "chemistry",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek aroma, spice: the first such compounds smelt pleasant.",
+   "related": [
+    "aromatic",
+    "delocalisation"
    ]
   },
   {
