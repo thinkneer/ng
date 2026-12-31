@@ -4142,6 +4142,64 @@
    "card": true
   }
  ],
+ "physics/ch-10": [
+  {
+   "id": "mn-one-two-three",
+   "title": "How many alphas?",
+   "trick": "**Count the directions:** a line has 1, a sheet has 2, a cube has 3.",
+   "meaning": [
+    "length α · area 2α · volume 3α"
+   ],
+   "prompt": "How many times α for length, area and volume?"
+  },
+  {
+   "id": "mn-tea",
+   "title": "Heat to warm something",
+   "trick": "**M**ummy **S**erves **T**ea",
+   "meaning": [
+    "Q = **m** × **s** × Δ**T**. When the temperature stands still there is no T left: **m**ake **L**emonade, Q = **mL**."
+   ],
+   "prompt": "Which three factors make up the heat that warms a body?"
+  },
+  {
+   "id": "mn-book",
+   "title": "A book for the back row",
+   "trick": "**Pass it along, walk with it, or throw it.**",
+   "meaning": [
+    "Passed from hand to hand, nobody moves: conduction. Someone carries it: convection. Thrown across the empty room: radiation."
+   ],
+   "prompt": "Passing, walking, throwing a book: which way of heat is each?"
+  },
+  {
+   "id": "beta-lambda-d",
+   "title": "Fringe width in YDSE",
+   "trick": "**\"β = λD/d: λ aur D upar, chhota d neeche\"** (λ and D on top, small d below)",
+   "meaning": [
+    "Longer wavelength or farther screen → wider fringes; slits farther apart → narrower fringes.",
+    "In a medium of index $n$: $\\beta'=\\beta/n$."
+   ],
+   "prompt": "Write the fringe width in YDSE and say how it changes with $\\lambda$, $D$ and $d$."
+  },
+  {
+   "id": "inter-vs-di",
+   "title": "Interference or diffraction?",
+   "trick": "**\"Inter = do (two) sources ke beech; Di-ffraction = ek (one) slit ka mudna\"**",
+   "meaning": [
+    "Interference: waves from **two** coherent sources.",
+    "Diffraction: wavelets from **one** wavefront bending round an edge."
+   ],
+   "prompt": "What is the basic difference between interference and diffraction?"
+  },
+  {
+   "id": "inter-vs-di-card",
+   "title": "Interference or diffraction?",
+   "trick": "Interference or diffraction?",
+   "meaning": [
+    "Interference: two coherent sources. Diffraction: one wavefront bending round a slit."
+   ],
+   "card": true
+  }
+ ],
  "chemistry/ch-01": [
   {
    "id": "seven-units",
@@ -6230,37 +6288,6 @@
     "Signed practical record and project file, pen, pencil (diagrams), eraser and ruler; a sharpener helps."
    ],
    "prompt": "What must you carry to the practical exam?"
-  }
- ],
- "physics/ch-10": [
-  {
-   "id": "beta-lambda-d",
-   "title": "Fringe width in YDSE",
-   "trick": "**\"β = λD/d: λ aur D upar, chhota d neeche\"** (λ and D on top, small d below)",
-   "meaning": [
-    "Longer wavelength or farther screen → wider fringes; slits farther apart → narrower fringes.",
-    "In a medium of index $n$: $\\beta'=\\beta/n$."
-   ],
-   "prompt": "Write the fringe width in YDSE and say how it changes with $\\lambda$, $D$ and $d$."
-  },
-  {
-   "id": "inter-vs-di",
-   "title": "Interference or diffraction?",
-   "trick": "**\"Inter = do (two) sources ke beech; Di-ffraction = ek (one) slit ka mudna\"**",
-   "meaning": [
-    "Interference: waves from **two** coherent sources.",
-    "Diffraction: wavelets from **one** wavefront bending round an edge."
-   ],
-   "prompt": "What is the basic difference between interference and diffraction?"
-  },
-  {
-   "id": "inter-vs-di-card",
-   "title": "Interference or diffraction?",
-   "trick": "Interference or diffraction?",
-   "meaning": [
-    "Interference: two coherent sources. Diffraction: one wavefront bending round a slit."
-   ],
-   "card": true
   }
  ],
  "physics/ch-11": [

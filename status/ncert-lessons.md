@@ -380,6 +380,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Physics ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+- **31 Dec 2026, Class 11 Physics ch-10 Thermal Properties of Matter:** *how hot, how much heat, how fast?* splits a chapter that mixes three quantities. Every formula then belongs to one of the three; close with a fill table “the question says … you write …”.
+- Draw amounts as areas: mass × s wide, ΔT tall. “Lost = gained” is then two equal rectangles, and latent heat to scale (335, 419, 2260 kJ) surprises more than the usual curve.
+- Ice in warm water: teach the check (msΔT against mL) as its own section before any balance; 100 g ice with 100 g water at 80 °C ends at 0 °C and makes the point.
+- Plain-text questions in blocks show `α_l` and `T_s` raw: grep for underscores outside `$…$`. A graph axis whose range is under 5 with large numbers repeats its tick labels: plot the difference instead.
+- Full read page for checking: set the scroll containers to `overflow: visible` first, else the full-page picture is one screen high.
 - **31 Dec 2026, Class 11 Physics ch-09 Mechanical Properties of Fluids:** *what is the pressure here, and why is it different there?* joins rest, flow, friction and skin: four reasons for one difference (depth, speed, friction, curved surface). Close with a fill table of the four.
 - "Fast, so low pressure" is learnt backwards. Say first that the liquid was speeded up on the way in, so the pressure behind must be higher; then write Bernoulli.
 - Suction is never a pull: name the outside air as the pusher (straw, strip of paper, thin tube) and keep "sucks" out of every sentence.

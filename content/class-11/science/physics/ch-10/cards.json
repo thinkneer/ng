@@ -1,0 +1,172 @@
+[
+ {
+  "id": "hotmuch",
+  "kind": "compare",
+  "title": "Hotter, or more heat?",
+  "svg": "ref: notes#hotmuch",
+  "back": "Temperature decides the direction. Heat in joule is what flows.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "abszero",
+  "kind": "figure",
+  "title": "Where do all gas lines meet?",
+  "svg": "ref: notes#abszero",
+  "back": "At −273.15 °C: absolute zero, 0 K.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "hole",
+  "kind": "figure",
+  "title": "Does the hole shrink?",
+  "svg": "ref: notes#hole",
+  "back": "No. It grows like everything drawn on the plate.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "area",
+  "kind": "figure",
+  "title": "Why 2α for an area?",
+  "svg": "ref: notes#area",
+  "back": "Two strips are added. A cube gets three slabs: 3α.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "lake",
+  "kind": "figure",
+  "title": "Why does ice lie on top?",
+  "svg": "ref: notes#lake",
+  "back": "Water is densest at 4 °C. Colder water stays above and freezes.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "stress",
+  "kind": "figure",
+  "title": "What if it may not expand?",
+  "svg": "ref: notes#stress",
+  "back": "Stress YαΔT. The length does not matter.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "curve",
+  "kind": "process",
+  "title": "When does the temperature wait?",
+  "svg": "ref: notes#curve",
+  "back": "While the state changes: Q = mL. Else Q = msΔT.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "icecheck",
+  "kind": "compare",
+  "title": "Does all the ice melt?",
+  "svg": "ref: notes#icecheck",
+  "back": "Compare msΔT with mL before you write a balance.",
+  "stars": 3,
+  "tags": [
+   "trap"
+  ]
+ },
+ {
+  "id": "phase",
+  "kind": "figure",
+  "title": "Where are all three together?",
+  "svg": "ref: notes#phase",
+  "back": "At the triple point: 273.16 K, 611 Pa.",
+  "stars": 2,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "bar",
+  "kind": "figure",
+  "title": "What sets the heat current?",
+  "svg": "ref: notes#bar",
+  "back": "H = KAΔT/L: wide and short is fast, long and thin is slow.",
+  "stars": 3,
+  "tags": [
+   "diagram"
+  ]
+ },
+ {
+  "id": "feel",
+  "kind": "compare",
+  "title": "Which one is colder?",
+  "svg": "ref: notes#feel",
+  "back": "Neither. Steel takes the heat of the hand faster.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "series",
+  "kind": "figure",
+  "title": "Where is the big drop?",
+  "svg": "ref: notes#series",
+  "back": "In the poor conductor. H is the same in both.",
+  "stars": 3,
+  "tags": [
+   "5-mark"
+  ]
+ },
+ {
+  "id": "sixteen",
+  "kind": "compare",
+  "title": "Twice as hot in kelvin?",
+  "svg": "ref: notes#sixteen",
+  "back": "Sixteen times the radiation: H = eσAT⁴.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ },
+ {
+  "id": "wien",
+  "kind": "figure",
+  "title": "What does the colour tell?",
+  "svg": "ref: notes#wien",
+  "back": "Hotter: peak at shorter waves. λT = 2.9 × 10⁻³ m K.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "cooling-law",
+  "kind": "formula",
+  "title": "Newton’s law of cooling",
+  "tex": "\\begin{gathered}\\dfrac{dT}{dt}=-k(T-T_s)\\\\T=T_s+Ce^{-kt}\\end{gathered}",
+  "legend": [
+   "Tₛ = the room",
+   "C = start − room",
+   "k = k′/ms"
+  ],
+  "back": "The larger the difference, the faster it shrinks. For small differences only.",
+  "stars": 3,
+  "tags": [
+   "formula"
+  ]
+ }
+]
