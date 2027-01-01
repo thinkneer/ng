@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English hornbill-03 Discovering Tut**
+- I can now carry a science feature on *what does each look find, and what does it cost?*: one outline drawn three times (cut, shadow, slices) is the figure, the best card and the six-mark plan.
+- When an exercise asks for "results" that the text never gives, say so plainly, list what is there, and keep later research in a part marked *beyond the book*.
+- A text that jumps in time becomes a graph: order of telling across, years down; each drop answers a question.
+- Look at the picture, not its Commons title: a file called "opens the shrine" showed the resin and the tools of the key scene.
+- `fig scene` images take no width or height (they stretch on a phone); pins on emblems hide them, put them on the rim.
+
 **1 Jan 2027, Class 11 English hornbill-02 We're Not Afraid to Die…**
 - I can now turn an adventure into a *line of hope*: ten points, with the children's words in gold, show why each rise comes; one picture serves the plot, the optimism answer and the draw task.
 - The book's numbers can be tested: 65 km against a real 10 km, "kilometres" used for an area. Give the text's figure in answers, the true one in a side note.
