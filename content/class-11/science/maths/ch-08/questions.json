@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-08-q01",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The common ratio of the G.P. 18, −12, 8, … is",
+  "options": [
+   "${-\\dfrac32}$",
+   "${-\\dfrac23}$",
+   "${\\dfrac23}$",
+   "−30"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** This term over the one before: ${\\dfrac{-12}{18}=-\\dfrac23}.$ Check: ${\\dfrac8{-12}=-\\dfrac23}.$",
+  "hint": "Divide the second term by the first, not the other way round.",
+  "topic": "Common ratio",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q02",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The 9th term of the G.P. 2, 6, 18, … is",
+  "options": [
+   "54",
+   "4374",
+   "13122",
+   "39366"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Nine terms, eight steps: ${2\\cdot3^8=2\\cdot6561=13122}.$",
+  "hint": "How many steps lead to the ninth term?",
+  "topic": "General term",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q03",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "If ${a_n=n^2-3n}{,}$ then ${a_5}$ is",
+  "options": [
+   "−10",
+   "10",
+   "22",
+   "40"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${a_5=25-15=10}.$",
+  "hint": "Put n = 5 in both places.",
+  "topic": "Sequences",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q04",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Which list is a G.P.?",
+  "options": [
+   "2, 4, 6, 8",
+   "1, 4, 9, 16",
+   "1, 2, 6, 24",
+   "5, −5, 5, −5"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Each term is −1 times the one before, so ${r=-1}.$ In the other lists the ratio changes.",
+  "hint": "Test two ratios in each list.",
+  "topic": "Common ratio",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q05",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The geometric mean of 3 and 27 is",
+  "options": [
+   "9",
+   "15",
+   "30",
+   "81"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${\\sqrt{3\\cdot27}=\\sqrt{81}=9}.$ 15 is the arithmetic mean.",
+  "hint": "Multiply, then take the root.",
+  "topic": "Geometric mean",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q06",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The sum of the infinite G.P. 9, 3, 1, … is",
+  "options": [
+   "13",
+   "${\\dfrac{27}2}$",
+   "18",
+   "${\\dfrac{27}4}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${r=\\dfrac13}{,}$ so ${S=\\dfrac9{1-\\frac13}=9\\cdot\\dfrac32=\\dfrac{27}2}.$",
+  "hint": "First find r, then a over 1 − r.",
+  "topic": "Infinite G.P.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q07",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${\\displaystyle\\sum_{k=1}^{4}(3^k-1)}$ equals",
+  "options": [
+   "80",
+   "116",
+   "119",
+   "120"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${3+9+27+81=120}{,}$ and four ones are taken away: 116.",
+  "hint": "The 1 is subtracted four times.",
+  "topic": "Sigma notation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q08",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The A.M. of two positive numbers is 10 and their G.M. is 6. The numbers are",
+  "options": [
+   "4 and 16",
+   "6 and 14",
+   "2 and 18",
+   "5 and 15"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The sum is 20 and the product 36: ${2+18=20}$ and ${2\\cdot18=36}.$",
+  "hint": "Sum 20, product 36.",
+  "topic": "A.M. and G.M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q09",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The third term of a G.P. is 4. The product of its first five terms is",
+  "options": [
+   "20",
+   "256",
+   "1024",
+   "4096"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Write ${\\dfrac a{r^2},\\ \\dfrac ar,\\ a,\\ ar,\\ ar^2}.$ The product is ${a^5=4^5=1024}.$",
+  "hint": "Put the third term in the middle and call it a.",
+  "topic": "Three or five terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q10",
+  "chapter": "ch-08",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 1,
+  "stem": "If ${x,\\ 2x+2,\\ 3x+3}$ are the first three terms of a G.P., then x is",
+  "options": [
+   "−1",
+   "−4",
+   "−1 or −4",
+   "4"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${(2x+2)^2=x(3x+3)}$ gives ${x^2+5x+4=0}{,}$ so ${x=-1}$ or $-4.$ With −1 the second term is 0, which a G.P. never has. With −4: −4, −6, −9.",
+  "hint": "Square of the middle = product of the outer ones. Then look at the terms.",
+  "topic": "Three or five terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q11",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** ${\\frac12+\\frac14+\\frac18+\\cdots}$ has the sum 1, although it never ends.<br>**Reason (R):** For ${|r|<1}$ the sum of an infinite G.P. is ${\\dfrac a{1-r}}.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Both are true, and with ${a=r=\\frac12}$ the formula gives exactly ${\\dfrac{\\frac12}{\\frac12}=1}.$",
+  "hint": "Put a and r into the formula.",
+  "topic": "Infinite G.P.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q12",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** 4, 0, 0, 0, … is a G.P. with common ratio 0.<br>**Reason (R):** No term of a G.P. is 0.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is part of the definition, because you must be able to divide by every term. So the list in A is no G.P.",
+  "hint": "Could you divide the third term by the second?",
+  "topic": "Common ratio",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q13",
+  "chapter": "ch-08",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The arithmetic mean and the geometric mean of 5 and 5 are equal.<br>**Reason (R):** For all positive a and b, ${\\dfrac{a+b}2\\ge\\sqrt{ab}}.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But R only says “not smaller”. The equality comes from ${a=b}.$",
+  "hint": "Does R tell you when the two are equal?",
+  "topic": "A.M. and G.M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q14",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "The 3rd term of a G.P. is 18 and the 6th term is 486. Find the G.P.",
+  "scheme": [
+   {
+    "step": "Two equations divided, r = 3",
+    "marks": 1
+   },
+   {
+    "step": "a = 2 and the G.P.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n$$ar^2=18,\\qquad ar^5=486$$\n\n<u>Divide the second by the first:</u>\n\n$$r^3=27,\\quad r=3$$\n\nThen ${9a=18}{,}$ so ${a=2}.$\n\n$$\\boxed{2,\\ 6,\\ 18,\\ 54,\\ …}$$\n\n:::tip Your answer must contain\n- both equations\n- the division\n- the G.P. itself, not only a and r\n:::\n\n**Marks are lost for:** using ${r^3}$ and ${r^6}$ in place of ${r^2}$ and ${r^5}.$",
+  "hint": "Three steps lie between the two terms.",
+  "topic": "General term",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q15",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the sum of the first six terms of the G.P. 5, 15, 45, …",
+  "scheme": [
+   {
+    "step": "a = 5, r = 3, n = 6 in the formula",
+    "marks": 1
+   },
+   {
+    "step": "1820",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\n<u>a = 5, r = 3, n = 6</u>\n\n$$S_6=\\frac{a(r^n-1)}{r-1}=\\frac{5(3^6-1)}{3-1}$$\n\n$$=\\frac{5\\cdot728}2$$\n\n$$\\boxed{S_6=1820}$$\n\n:::tip Your answer must contain\n- the values of a, r and n\n- the formula\n- the power 3⁶ = 729\n:::\n\n**Marks are lost for:** ${3^5}$ in the sum. The exponent is n, not n − 1.",
+  "hint": "3⁶ = 729.",
+  "topic": "Sum of n terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q16",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Which term of the G.P. ${\\sqrt3,\\ 3,\\ 3\\sqrt3,\\ …}$ is 243?",
+  "scheme": [
+   {
+    "step": "aₙ as a power of 3: 3 to the power n/2",
+    "marks": 1
+   },
+   {
+    "step": "n = 10",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n${a=\\sqrt3}$ and ${r=\\dfrac3{\\sqrt3}=\\sqrt3}.$\n\n$$a_n=\\sqrt3\\cdot(\\sqrt3)^{\\,n-1}=(\\sqrt3)^n=3^{\\frac n2}$$\n\n<u>243 = 3⁵</u>, so ${\\dfrac n2=5}.$\n\n$$\\boxed{n=10}$$\n\n243 is the 10th term.\n\n:::tip Your answer must contain\n- r = √3\n- both sides as powers of 3\n- the sentence with the place\n:::\n\n**Marks are lost for:** reading ${(\\sqrt3)^n}$ as ${3^n}.$ That gives the wrong place 5.",
+  "hint": "Write √3 as 3 to the power one half.",
+  "topic": "General term",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q17",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Write 0.454545… as a fraction in lowest terms, using an infinite G.P.",
+  "scheme": [
+   {
+    "step": "G.P. with a = 45/100 and r = 1/100",
+    "marks": 1
+   },
+   {
+    "step": "45/99 = 5/11",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$$0.4545…=\\frac{45}{100}+\\frac{45}{100^2}+\\cdots$$\n\n<u>a = 45/100, r = 1/100, and |r| is below 1.</u>\n\n$$S=\\frac{\\frac{45}{100}}{1-\\frac1{100}}=\\frac{45}{99}$$\n\n$$\\boxed{\\frac5{11}}$$\n\n:::tip Your answer must contain\n- first term and ratio\n- the condition for r\n- the fraction in lowest terms\n:::\n\n**Marks are lost for:** the denominator 100. Dividing by ${1-\\frac1{100}}$ makes it 99.",
+  "hint": "Cut the decimal into blocks of two digits.",
+  "topic": "Infinite G.P.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q18",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Insert two numbers between 4 and 108 so that the four numbers form a G.P.",
+  "scheme": [
+   {
+    "step": "r³ = 27, r = 3",
+    "marks": 1
+   },
+   {
+    "step": "12 and 36",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 2 minutes.*\n\nTwo numbers in between, so <u>108 is the fourth term</u>:\n\n$$4r^3=108,\\quad r^3=27,\\quad r=3$$\n\n$$\\boxed{12\\text{ and }36}$$\n\nCheck: 4, 12, 36, 108.\n\n:::tip Your answer must contain\n- the exponent 3\n- r = 3\n- both numbers\n:::\n\n**Marks are lost for:** ${4r^2=108}.$ Two numbers in between make three steps.",
+  "hint": "How many steps lead from 4 to 108?",
+  "topic": "Geometric mean",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q19",
+  "chapter": "ch-08",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For ${x>0}$ show that ${x+\\dfrac{25}x\\ge10}.$ When are both sides equal?",
+  "scheme": [
+   {
+    "step": "A.M. ≥ G.M. for x and 25/x",
+    "marks": 1
+   },
+   {
+    "step": "10, equality for x = 5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\n<u>x and 25/x are positive</u>, so their A.M. is at least their G.M.:\n\n$$\\frac{x+\\frac{25}x}2\\ge\\sqrt{x\\cdot\\frac{25}x}=5$$\n\n$$\\boxed{x+\\frac{25}x\\ge10}$$\n\nEqual only if ${x=\\dfrac{25}x}{,}$ that is ${x^2=25}$ and ${x=5}.$\n\n:::tip Your answer must contain\n- “both positive”\n- the product 25 under the root\n- x = 5\n:::\n\n**Marks are lost for:** testing a few values of x. Examples prove nothing for all x.",
+  "hint": "Their product does not depend on x.",
+  "topic": "A.M. and G.M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q20",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "How many terms of the G.P. 4, 12, 36, … are needed to give the sum 4372?",
+  "scheme": [
+   {
+    "step": "Formula with a = 4, r = 3",
+    "marks": 1
+   },
+   {
+    "step": "3ⁿ = 2187",
+    "marks": 1
+   },
+   {
+    "step": "n = 7",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n<u>a = 4, r = 3, Sₙ = 4372</u>\n\n$$\\frac{4(3^n-1)}{3-1}=4372$$\n\n$$3^n-1=2186$$\n\n$$3^n=2187=3^7$$\n\n$$\\boxed{n=7}$$\n\nSeven terms are needed.\n\n:::tip Your answer must contain\n- the formula with the values\n- 3ⁿ alone on one side\n- 2187 as a power of 3\n:::\n\n**Marks are lost for:** forgetting the $-1{,}$ or writing ${3^{n-1}}$ in the sum.",
+  "hint": "Get 3ⁿ alone first.",
+  "topic": "Sum of n terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q21",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The sum of three numbers in G.P. is 21 and their product is 216. Find the numbers.",
+  "scheme": [
+   {
+    "step": "a/r, a, ar and a = 6",
+    "marks": 1
+   },
+   {
+    "step": "Quadratic 2r² − 5r + 2 = 0",
+    "marks": 1
+   },
+   {
+    "step": "r = 2 or ½, numbers 3, 6, 12",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nLet the numbers be <u>a/r, a, ar</u>.\n\n$$\\frac ar\\cdot a\\cdot ar=a^3=216,\\quad a=6$$\n\n$$\\frac6r+6+6r=21$$\n\nMultiply by r and divide by 3:\n\n$$2r^2-5r+2=0$$\n\n$$(2r-1)(r-2)=0$$\n\nSo ${r=2}$ or ${r=\\dfrac12}.$\n\n$$\\boxed{3,\\,6,\\,12\\ \\text{ or }\\ 12,\\,6,\\,3}$$\n\nCheck: ${3+6+12=21}$ and ${3\\cdot6\\cdot12=216}.$\n\n:::tip Your answer must contain\n- the middle number called a\n- the quadratic\n- both values of r\n:::\n\n**Marks are lost for:** starting with ${a,\\ ar,\\ ar^2}{:}$ correct, but the product is then ${a^3r^3}$ and the work doubles.",
+  "hint": "Choose the terms so that r cancels in the product.",
+  "topic": "Three or five terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q22",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the sum of n terms of 6 + 66 + 666 + …",
+  "scheme": [
+   {
+    "step": "Factor 6/9 and nines as 10ᵏ − 1",
+    "marks": 1
+   },
+   {
+    "step": "G.P. of tens summed, n ones taken away",
+    "marks": 1
+   },
+   {
+    "step": "Final sum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n<u>Turn the sixes into nines:</u>\n\n$$\\begin{aligned}S_n&=\\frac69(9+99+999+\\cdots)\\\\&=\\frac23\\left[(10-1)+(10^2-1)+\\cdots\\right]\\end{aligned}$$\n\nThe tens are a G.P. with ${a=r=10}{,}$ and 1 is taken away n times:\n\n$$S_n=\\frac23\\left[\\frac{10(10^n-1)}9-n\\right]$$\n\n$$\\boxed{S_n=\\frac{20(10^n-1)}{27}-\\frac{2n}3}$$\n\nTest with ${n=2}{:}$ ${\\dfrac{20\\cdot99}{27}-\\dfrac43=72=6+66}.$\n\n:::tip Your answer must contain\n- 99 = 10² − 1\n- the sum of the G.P. of tens\n- n subtracted, not 1\n:::\n\n**Marks are lost for:** writing −1 in place of −n in the bracket.",
+  "hint": "9 = 10 − 1, 99 = 10² − 1.",
+  "topic": "Almost a G.P.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q23",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The 4th, 7th and 10th terms of a G.P. are p, q and s. Show that ${q^2=ps}.$",
+  "scheme": [
+   {
+    "step": "p = ar³, q = ar⁶, s = ar⁹",
+    "marks": 1
+   },
+   {
+    "step": "q² = a²r¹²",
+    "marks": 1
+   },
+   {
+    "step": "ps = a²r¹², conclusion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nLet the first term be a and the common ratio r.\n\n$$p=ar^3,\\quad q=ar^6,\\quad s=ar^9$$\n\nLeft side: ${q^2=(ar^6)^2=a^2r^{12}}$\n\nRight side: ${ps=ar^3\\cdot ar^9=a^2r^{12}}$\n\n<mark>Both sides are equal.</mark>\n\n$$\\boxed{q^2=ps}$$\n\n:::tip Your answer must contain\n- all three terms with a and r\n- both sides worked out separately\n- a closing line\n:::\n\n**Marks are lost for:** the exponents 4, 7, 10. Term n has ${r^{n-1}}.$",
+  "hint": "Write every term with a and r.",
+  "topic": "Proofs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q24",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The sum of two positive numbers is 4 times their geometric mean. Show that the numbers are in the ratio ${(2+\\sqrt3):(2-\\sqrt3)}.$",
+  "scheme": [
+   {
+    "step": "a + b = 4√(ab), squared",
+    "marks": 1
+   },
+   {
+    "step": "(a − b)² = 12ab, a − b = 2√3·√(ab)",
+    "marks": 1
+   },
+   {
+    "step": "a and b, ratio",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 6 minutes.*\n\nLet ${a>b>0}$ and ${G=\\sqrt{ab}}.$ Given: <u>a + b = 4G</u>.\n\n$$\\begin{aligned}(a-b)^2&=(a+b)^2-4ab\\\\&=16G^2-4G^2=12G^2\\end{aligned}$$\n\nSo ${a-b=2\\sqrt3\\,G}.$ Add and subtract:\n\n$$2a=(4+2\\sqrt3)\\,G$$\n\n$$2b=(4-2\\sqrt3)\\,G$$\n\nDivide:\n\n$$\\boxed{\\frac ab=\\frac{2+\\sqrt3}{2-\\sqrt3}}$$\n\n:::tip Your answer must contain\n- the identity for (a − b)²\n- the sum and the difference with G\n- the division, in which G cancels\n:::\n\n**Marks are lost for:** choosing numbers for a and b. The statement is about all such pairs.",
+  "hint": "From the sum and the product you get the difference.",
+  "topic": "A.M. and G.M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q25",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The sum of the first three terms of a G.P. is 14 and the sum of the next three is 112. Find the first term, the common ratio and the sum of n terms.",
+  "scheme": [
+   {
+    "step": "Both sums written with a and r",
+    "marks": 1
+   },
+   {
+    "step": "r³ = 8, r = 2",
+    "marks": 1
+   },
+   {
+    "step": "a = 2, Sₙ = 2(2ⁿ − 1)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n$$a+ar+ar^2=14$$\n\n$$ar^3+ar^4+ar^5=112$$\n\n<u>The second sum is r³ times the first:</u>\n\n$$r^3=\\frac{112}{14}=8,\\quad r=2$$\n\nThen ${a(1+2+4)=14}{,}$ so ${a=2}.$\n\n$$S_n=\\frac{2(2^n-1)}{2-1}$$\n\n$$\\boxed{a=2,\\ r=2,\\ S_n=2(2^n-1)}$$\n\nCheck: 2 + 4 + 8 = 14 and 16 + 32 + 64 = 112.\n\n:::tip Your answer must contain\n- r³ as a common factor\n- a and r\n- the sum of n terms\n:::\n\n**Marks are lost for:** taking 112 as the sum of the first *six* terms. It is the sum of the *next three*.",
+  "hint": "Take r³ out of the second sum.",
+  "topic": "Sum of n terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q26",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A ball is dropped from a height of 20 m. After each bounce it rises to three quarters of the height before. (i) How high does it rise after the third bounce? (ii) Find the whole distance it travels until it lies still.",
+  "scheme": [
+   {
+    "step": "20 · (3/4)³ = 8.4375 m",
+    "marks": 1
+   },
+   {
+    "step": "20 + 2 · (15 + 11.25 + …)",
+    "marks": 1
+   },
+   {
+    "step": "140 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**(i)** Three bounces, <u>three factors</u>:\n\n$$20\\cdot\\left(\\frac34\\right)^3=20\\cdot\\frac{27}{64}=8.4375\\text{ m}$$\n\n**(ii)** The first fall is travelled once, every later height twice:\n\n$$20+2(15+11.25+\\cdots)$$\n\n${a=15}{,}$ ${r=\\dfrac34}{,}$ and ${|r|<1}{:}$\n\n$$20+2\\cdot\\frac{15}{1-\\frac34}=20+120$$\n\n$$\\boxed{140\\text{ m}}$$\n\n:::tip Your answer must contain\n- three factors in (i)\n- 20 m counted once\n- the infinite sum with r below 1\n:::\n\n**Marks are lost for:** doubling the first 20 m. That gives 160 m.",
+  "hint": "Sketch the path. Which heights are travelled twice?",
+  "topic": "Infinite G.P.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q27",
+  "chapter": "ch-08",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "₹10 000 are put into a bank for 4 years. Compare the amounts at 6 % compound interest and at 6 % simple interest. Which of the two is an A.P., which a G.P.?",
+  "scheme": [
+   {
+    "step": "Compound: 10000 · 1.06⁴ = 12624.77",
+    "marks": 1
+   },
+   {
+    "step": "Simple: 12400, difference 224.77",
+    "marks": 1
+   },
+   {
+    "step": "A.P. and G.P. named with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n**Compound:** <u>four factors 1.06</u>\n\n$$10000\\cdot1.06^4=10000\\cdot1.262477$$\n\n$$=12624.77\\text{ rupees}$$\n\n**Simple:** 600 rupees are added each year\n\n$$10000+4\\cdot600=12400\\text{ rupees}$$\n\n$$\\boxed{\\text{difference }224.77\\text{ rupees}}$$\n\nThe simple amounts 10000, 10600, 11200, … form an **A.P.** (always + 600). The compound amounts form a **G.P.** (always × 1.06).\n\n:::tip Your answer must contain\n- the exponent 4\n- both amounts with the unit\n- a reason for A.P. and G.P.\n:::\n\n**Marks are lost for:** the exponent 3. After 4 years there are four factors.",
+  "hint": "Adding the same or multiplying by the same?",
+  "topic": "Growth and decay",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q28",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Derive the formula for the sum of the first n terms of a G.P. with first term a and common ratio r. Use it to find the sum of the first eight terms of 2 + 6 + 18 + …",
+  "scheme": [
+   {
+    "step": "Sₙ written out",
+    "marks": 1
+   },
+   {
+    "step": "rSₙ written out",
+    "marks": 1
+   },
+   {
+    "step": "Subtraction and formula, r ≠ 1",
+    "marks": 1
+   },
+   {
+    "step": "Case r = 1: Sₙ = na",
+    "marks": 1
+   },
+   {
+    "step": "6560",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\nLet\n\n$$S_n=a+ar+ar^2+\\cdots+ar^{n-1}\\quad(1)$$\n\n<u>Multiply by r:</u>\n\n$$rS_n=ar+ar^2+\\cdots+ar^n\\quad(2)$$\n\nSubtract (1) from (2). <mark>All terms from ar to arⁿ⁻¹ cancel:</mark>\n\n$$rS_n-S_n=ar^n-a$$\n\n$$(r-1)S_n=a(r^n-1)$$\n\nFor ${r\\ne1}$ we may divide by ${r-1}{:}$\n\n$$\\boxed{S_n=\\frac{a(r^n-1)}{r-1}}$$\n\nFor ${r=1}$ all terms are a, so ${S_n=na}.$\n\n**Use:** ${a=2}{,}$ ${r=3}{,}$ ${n=8}{:}$\n\n$$S_8=\\frac{2(3^8-1)}{3-1}=6561-1$$\n\n$$\\boxed{S_8=6560}$$\n\n:::tip Your answer must contain\n- both lines, one below the other\n- the word “subtract” and what cancels\n- the condition r ≠ 1 and the case r = 1\n- the value 6560\n:::\n\n**Marks are lost for:** dividing by ${r-1}$ without saying that r is not 1.",
+  "hint": "Write the sum twice, the second time multiplied by r.",
+  "topic": "Sum of n terms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q29",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "(i) Prove that the A.M. of two positive numbers a and b is never less than their G.M. (ii) Show that the numbers are ${A\\pm\\sqrt{A^2-G^2}}.$ (iii) Find the numbers if ${A=17}$ and ${G=8}.$",
+  "scheme": [
+   {
+    "step": "A − G written with one denominator",
+    "marks": 1
+   },
+   {
+    "step": "Perfect square ≥ 0, equality for a = b",
+    "marks": 1
+   },
+   {
+    "step": "Sum 2A, product G², quadratic",
+    "marks": 1
+   },
+   {
+    "step": "Roots A ± √(A² − G²)",
+    "marks": 1
+   },
+   {
+    "step": "32 and 2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n**(i)**\n\n$$\\begin{aligned}A-G&=\\frac{a+b}2-\\sqrt{ab}\\\\&=\\frac{a+b-2\\sqrt{ab}}2\\\\&=\\frac{(\\sqrt a-\\sqrt b)^2}2\\end{aligned}$$\n\n<mark>A square is never negative</mark>, so ${A-G\\ge0}.$\n\n$$\\boxed{A\\ge G}$$\n\nThey are equal only if ${a=b}.$\n\n**(ii)** <u>a + b = 2A and ab = G²</u>. So a and b are the roots of\n\n$$x^2-2Ax+G^2=0$$\n\n$$x=\\frac{2A\\pm\\sqrt{4A^2-4G^2}}2$$\n\n$$\\boxed{x=A\\pm\\sqrt{A^2-G^2}}$$\n\nBy (i) the root exists.\n\n**(iii)**\n\n$$17\\pm\\sqrt{289-64}=17\\pm15$$\n\n$$\\boxed{32\\text{ and }2}$$\n\nCheck: ${\\dfrac{32+2}2=17}$ and ${\\sqrt{32\\cdot2}=8}.$\n\n:::tip Your answer must contain\n- the perfect square\n- the reason “never negative”\n- sum and product of the roots\n- both numbers with a check\n:::\n\n**Marks are lost for:** starting the proof from ${A\\ge G}$ itself. Begin with ${A-G}.$",
+  "hint": "a and b are roots of one quadratic.",
+  "topic": "A.M. and G.M.",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q30",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Let S be the sum, P the product and R the sum of the reciprocals of n terms of a G.P. with ${r\\ne1}.$ Prove that ${P^2R^n=S^n}.$ Test it with 1, 2, 4.",
+  "scheme": [
+   {
+    "step": "S with a and r",
+    "marks": 1
+   },
+   {
+    "step": "P = aⁿ · r to the power n(n − 1)/2",
+    "marks": 1
+   },
+   {
+    "step": "R = (rⁿ − 1)/(a rⁿ⁻¹(r − 1))",
+    "marks": 1
+   },
+   {
+    "step": "S/R = a²rⁿ⁻¹, conclusion",
+    "marks": 1
+   },
+   {
+    "step": "Test with 1, 2, 4",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 10 minutes.*\n\nTerms: ${a,\\ ar,\\ …,\\ ar^{n-1}}.$\n\n$$S=\\frac{a(r^n-1)}{r-1}$$\n\n**Product.** The exponents of r add up to ${0+1+\\cdots+(n-1)=\\dfrac{n(n-1)}2}{:}$\n\n$$P=a^n\\,r^{\\frac{n(n-1)}2}$$\n\n$$P^2=a^{2n}\\,r^{n(n-1)}=(a^2r^{n-1})^n$$\n\n**Reciprocals.** <u>They form a G.P. with first term 1/a and ratio 1/r.</u> Written from the last term, the first term is ${\\dfrac1{ar^{n-1}}}$ and the ratio r:\n\n$$R=\\frac{r^n-1}{ar^{n-1}(r-1)}$$\n\n**Divide:**\n\n$$\\frac SR=a\\cdot ar^{n-1}=a^2r^{n-1}$$\n\n<mark>So P² is the nth power of S/R:</mark>\n\n$$P^2=\\left(\\frac SR\\right)^n$$\n\n$$\\boxed{P^2R^n=S^n}$$\n\n**Test:** for 1, 2, 4 we have ${S=7}{,}$ ${P=8}{,}$ ${R=1+\\frac12+\\frac14=\\frac74}.$\n\n$$64\\cdot\\frac{343}{64}=343=7^3$$\n\n:::tip Your answer must contain\n- the sum of the exponents\n- the reciprocals as a G.P.\n- S/R\n- the numbers of the test\n:::\n\n**Marks are lost for:** writing ${P=a^n r^n}.$ The exponents of r differ from term to term.",
+  "hint": "What is S divided by R?",
+  "topic": "Proofs",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q31",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Three numbers in G.P. have the sum 28. If 1 is added to the first and to the second and 3 is taken from the third, they form an A.P. Find the numbers.",
+  "scheme": [
+   {
+    "step": "a(1 + r + r²) = 28",
+    "marks": 1
+   },
+   {
+    "step": "A.P. condition: 2(ar + 1) = (a + 1) + (ar² − 3)",
+    "marks": 1
+   },
+   {
+    "step": "a(r − 1)² = 4",
+    "marks": 1
+   },
+   {
+    "step": "6r² − 15r + 6 = 0, r = 2 or ½",
+    "marks": 1
+   },
+   {
+    "step": "4, 8, 16 or 16, 8, 4",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\nLet the numbers be ${a,\\ ar,\\ ar^2}.$\n\n$$a(1+r+r^2)=28\\quad(1)$$\n\n${a+1,\\ ar+1,\\ ar^2-3}$ are in A.P., so <u>twice the middle one is the sum of the outer ones</u>:\n\n$$2(ar+1)=(a+1)+(ar^2-3)$$\n\n$$a(r^2-2r+1)=4\\quad(2)$$\n\nDivide (1) by (2):\n\n$$\\frac{1+r+r^2}{(r-1)^2}=7$$\n\n$$1+r+r^2=7r^2-14r+7$$\n\n$$6r^2-15r+6=0$$\n\n$$(2r-1)(r-2)=0$$\n\n${r=2}{:}$ from (2) ${a=4}.$ ${r=\\dfrac12}{:}$ ${a=16}.$\n\n$$\\boxed{4,\\,8,\\,16\\ \\text{ or }\\ 16,\\,8,\\,4}$$\n\nCheck: 5, 9, 13 and 17, 9, 1 are A.P.s.\n\n:::tip Your answer must contain\n- the sum with a and r\n- the condition for an A.P.\n- the division that removes a\n- both answers and a check\n:::\n\n**Marks are lost for:** giving only ${r=2}.$ Both values fit.",
+  "hint": "Two equations with a as a factor: divide them.",
+  "topic": "G.P. and A.P. together",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q32",
+  "chapter": "ch-08",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "a, b are the roots of ${x^2-4x+p=0}$ and c, d the roots of ${x^2-36x+q=0}.$ The numbers a, b, c, d form an increasing G.P. Find p and q, and show that ${(q+p):(q-p)=41:40}.$",
+  "scheme": [
+   {
+    "step": "Sums 4 and 36 with a and r",
+    "marks": 1
+   },
+   {
+    "step": "r² = 9, r = 3 with reason",
+    "marks": 1
+   },
+   {
+    "step": "a = 1: numbers 1, 3, 9, 27",
+    "marks": 1
+   },
+   {
+    "step": "p = 3, q = 243",
+    "marks": 1
+   },
+   {
+    "step": "Ratio 41 : 40",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 8 minutes.*\n\nWrite the numbers as ${a,\\ ar,\\ ar^2,\\ ar^3}.$ <u>The sum of the roots is the number in front of x with the sign changed:</u>\n\n$$a+ar=a(1+r)=4$$\n\n$$ar^2+ar^3=ar^2(1+r)=36$$\n\nDivide:\n\n$$r^2=9$$\n\nThe G.P. is increasing. ${r=-3}$ would change the sign at each step, so ${r=3}.$\n\nThen ${4a=4}{,}$ ${a=1}.$ The numbers are <mark>1, 3, 9, 27</mark>.\n\n**Products of the roots:**\n\n$$p=ab=3,\\qquad q=cd=243$$\n\n$$\\frac{q+p}{q-p}=\\frac{246}{240}$$\n\n$$\\boxed{(q+p):(q-p)=41:40}$$\n\n:::tip Your answer must contain\n- both sums of roots\n- why r is not −3\n- all four numbers\n- p and q as products\n:::\n\n**Marks are lost for:** mixing up sum and product of the roots.",
+  "hint": "Sum of roots 4 and 36. Divide.",
+  "topic": "G.P. and quadratics",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q33",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A colony of bacteria.** A dish holds 500 bacteria. Under good conditions their number doubles every 20 minutes. (Invented numbers.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many are there after one hour?",
+    "marks": 1,
+    "model_answer": "One hour holds 3 steps of 20 minutes: ${500\\cdot2^3=}$ <mark>4000</mark>",
+    "scheme": [
+     {
+      "step": "4000",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the number after n steps of 20 minutes.",
+    "marks": 1,
+    "model_answer": "<mark>${500\\cdot2^n}$</mark>, because the start counts as step 0.",
+    "scheme": [
+     {
+      "step": "500 · 2ⁿ",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "After how many minutes are there more than 10 lakh (1 000 000) for the first time, counted in full steps?<br>**OR** An antibiotic leaves only one tenth alive each hour. There were 40 lakh (4 000 000). After how many full hours is the calculated number below 1?",
+    "marks": 2,
+    "model_answer": "${500\\cdot2^n>1000000}$ gives <u>${2^n>2000}$</u>. ${2^{10}=1024}$ is too small, ${2^{11}=2048}$ is enough. 11 steps are <mark>220 minutes</mark>.\n\n**OR** After n hours: ${\\dfrac{4000000}{10^n}<1}{,}$ so <u>${10^n>4000000}$</u>. ${10^6}$ is too small, ${10^7}$ is enough: <mark>7 hours</mark>.",
+    "scheme": [
+     {
+      "step": "Inequality 2ⁿ > 2000 (or: 10ⁿ > 4 000 000)",
+      "marks": 1
+     },
+     {
+      "step": "220 minutes (or: 7 hours)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** One hour holds 3 steps of 20 minutes: ${500\\cdot2^3=}$ <mark>4000</mark>\n\n**(ii)** <mark>${500\\cdot2^n}$</mark>, because the start counts as step 0.\n\n**(iii)** ${500\\cdot2^n>1000000}$ gives <u>${2^n>2000}$</u>. ${2^{10}=1024}$ is too small, ${2^{11}=2048}$ is enough. 11 steps are <mark>220 minutes</mark>.\n\n**OR** After n hours: ${\\dfrac{4000000}{10^n}<1}{,}$ so <u>${10^n>4000000}$</u>. ${10^6}$ is too small, ${10^7}$ is enough: <mark>7 hours</mark>.\n\n:::tip Your answer must contain\n- the number of steps\n- the formula with n\n- powers of 2 on both sides of 2000\n:::\n\n**Marks are lost for:** ${500\\cdot2^{n-1}}{:}$ after n steps there are n factors.",
+  "hint": "How many steps of 20 minutes are in an hour?",
+  "topic": "Growth and decay",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q34",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Paying back a loan.** A motorcycle costs ₹50 000. The buyer pays ₹10 000 at once. The remaining ₹40 000 are paid back in yearly instalments of ₹5000, plus 9 % interest on the amount still unpaid.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How much interest is paid with the first instalment?",
+    "marks": 1,
+    "model_answer": "9 % of 40000: <mark>3600 rupees</mark>",
+    "scheme": [
+     {
+      "step": "3600",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "By how much does the interest fall from year to year? Which kind of progression is that?",
+    "marks": 1,
+    "model_answer": "The unpaid part falls by 5000, so the interest falls by 9 % of 5000, <u>450 rupees</u>. Always the same difference: <mark>an A.P.</mark>",
+    "scheme": [
+     {
+      "step": "450, A.P.",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the total cost of the motorcycle.<br>**OR** Nothing is paid back, and the ₹40 000 grow at 9 % compound interest. What is owed after 2 years, and which kind of progression do the yearly amounts form?",
+    "marks": 2,
+    "model_answer": "8 instalments: 3600, 3150, …, 450. <u>${\\dfrac82(3600+450)=16200}$</u> rupees of interest. Total: ${50000+16200=}$ <mark>66200 rupees</mark>.\n\n**OR** <u>${40000\\cdot1.09^2=47524}$</u> rupees. The factor is always 1.09: <mark>a G.P.</mark>",
+    "scheme": [
+     {
+      "step": "Interest 16 200 (or: 47 524)",
+      "marks": 1
+     },
+     {
+      "step": "66 200 (or: G.P. with reason)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** 9 % of 40000: <mark>3600 rupees</mark>\n\n**(ii)** The unpaid part falls by 5000, so the interest falls by 9 % of 5000, <u>450 rupees</u>. Always the same difference: <mark>an A.P.</mark>\n\n**(iii)** 8 instalments: 3600, 3150, …, 450. <u>${\\dfrac82(3600+450)=16200}$</u> rupees of interest. Total: ${50000+16200=}$ <mark>66200 rupees</mark>.\n\n**OR** <u>${40000\\cdot1.09^2=47524}$</u> rupees. The factor is always 1.09: <mark>a G.P.</mark>\n\n:::tip Your answer must contain\n- the number of instalments, 8\n- the sum of the A.P.\n- the price itself in the total\n:::\n\n**Marks are lost for:** taking 9 % of 40000 every year. Interest is due only on what is unpaid.",
+  "hint": "What stays equal from year to year: a difference or a factor?",
+  "topic": "Interest on what is left",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-08-q35",
+  "chapter": "ch-08",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**One tablet a day.** A patient takes a tablet of 200 mg every morning. After 24 hours one fifth of the medicine in the body is still there. We look at the amount just after each tablet. (Invented numbers.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How much is it just after the second tablet?",
+    "marks": 1,
+    "model_answer": "${200+\\frac15\\cdot200=}$ <mark>240 mg</mark>",
+    "scheme": [
+     {
+      "step": "240 mg",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the amount just after the nth tablet as the sum of a G.P.",
+    "marks": 1,
+    "model_answer": "First term 200, ratio ${\\frac15}{:}$ <mark>${S_n=\\dfrac{200\\left(1-\\frac1{5^n}\\right)}{1-\\frac15}}$</mark>",
+    "scheme": [
+     {
+      "step": "Sum with a = 200, r = 1/5",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Show that it never goes above 250 mg.<br>**OR** The amount should settle at 300 mg just after the tablet. Which dose is needed?",
+    "marks": 2,
+    "model_answer": "${S_n=250\\left(1-\\dfrac1{5^n}\\right)}.$ <u>The bracket is always less than 1</u>, so <mark>${S_n<250}$</mark> for every n.\n\n**OR** With the dose a: <u>${\\dfrac a{1-\\frac15}=300}$</u>, so ${a=300\\cdot\\dfrac45=}$ <mark>240 mg</mark>.",
+    "scheme": [
+     {
+      "step": "Sₙ = 250(1 − 1/5ⁿ) (or: equation)",
+      "marks": 1
+     },
+     {
+      "step": "Bracket below 1, conclusion (or: 240 mg)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** ${200+\\frac15\\cdot200=}$ <mark>240 mg</mark>\n\n**(ii)** First term 200, ratio ${\\frac15}{:}$ <mark>${S_n=\\dfrac{200\\left(1-\\frac1{5^n}\\right)}{1-\\frac15}}$</mark>\n\n**(iii)** ${S_n=250\\left(1-\\dfrac1{5^n}\\right)}.$ <u>The bracket is always less than 1</u>, so <mark>${S_n<250}$</mark> for every n.\n\n**OR** With the dose a: <u>${\\dfrac a{1-\\frac15}=300}$</u>, so ${a=300\\cdot\\dfrac45=}$ <mark>240 mg</mark>.\n\n:::tip Your answer must contain\n- 200 as first term, not 40\n- the ratio 1/5\n- a reason that holds for every n\n:::\n\n**Marks are lost for:** “it gets close to 250” without a reason. The bracket below 1 is the reason.",
+  "hint": "Each tablet adds 200, and a fifth of the old amount is left.",
+  "topic": "Infinite G.P.",
+  "label": "NCERT-based"
+ }
+]

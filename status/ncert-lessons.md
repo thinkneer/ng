@@ -406,6 +406,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
 
+**2027-01-01 00:35 UTC · Class 11 Maths ch-08**
+- “Posts and gaps” settles half of a progression chapter: n terms, n − 1 steps, and n numbers put in between make n + 1 steps.
+- The sum formula is a picture first: two rows of boxes, the second moved one place, four pairs crossed out. The algebra is then the same drawing in letters.
+- Read CBSE's line before the book: the infinite G.P. is examined but gone from the reprint; sums of squares are the other way round.
+- One growing, one shrinking and one level example (doubling, a ball, a daily dose) show what r does better than three formulas.
+- Choose the numbers so that the answer is round (175, 1820, 40 m) and give each sum a test with n = 2.
+- One builder script that puts `${…}$` braces, full stops inside the formula and no-break spaces into all files saves the last round; `|r|` cannot stand in an `ng-fill` cell.
+
 **2026-12-31 23:33 UTC · Class 11 Maths ch-07**
 - “One letter from each bracket” carries the whole Binomial chapter: the words sorted by b explain the coefficient, the shape and the proof before any formula.
 - A split square does four jobs: (a + b)², the tiny corner in an approximation, 8² = 7 · 7 + 7 + 7 + 1 for remainders, and the first look at a slope.

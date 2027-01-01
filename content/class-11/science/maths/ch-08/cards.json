@@ -1,0 +1,175 @@
+[
+ {
+  "id": "places-card",
+  "kind": "figure",
+  "title": "Place or term?",
+  "svg": "ref: notes#places",
+  "back": "The place n goes in, one term aₙ comes out: a₄ = 24.",
+  "stars": 2,
+  "tags": [
+   "sequence"
+  ]
+ },
+ {
+  "id": "twosteps-card",
+  "kind": "figure",
+  "title": "A.P. or G.P.?",
+  "svg": "ref: notes#twosteps",
+  "back": "A.P.: always add the same. G.P.: always multiply by the same.",
+  "stars": 3,
+  "tags": [
+   "idea"
+  ]
+ },
+ {
+  "id": "faces-card",
+  "kind": "figure",
+  "title": "What does the ratio decide?",
+  "svg": "ref: notes#faces",
+  "back": "Its size: grow or shrink. Its sign: steady or swinging.",
+  "stars": 3,
+  "tags": [
+   "ratio"
+  ]
+ },
+ {
+  "id": "jumps-card",
+  "kind": "figure",
+  "title": "Fifth term: how many factors r?",
+  "svg": "ref: notes#jumps",
+  "back": "Four. Term n has n − 1 factors: aₙ = arⁿ⁻¹.",
+  "stars": 3,
+  "tags": [
+   "term"
+  ]
+ },
+ {
+  "id": "shift-card",
+  "kind": "figure",
+  "title": "How do you add a G.P.?",
+  "svg": "ref: notes#shift",
+  "back": "Multiply by r, move one place, subtract. Only the two ends are left.",
+  "stars": 3,
+  "tags": [
+   "sum"
+  ]
+ },
+ {
+  "id": "sum-card",
+  "kind": "formula",
+  "title": "Sum of n terms of a G.P.",
+  "tex": "S_n=\\frac{a(r^n-1)}{r-1}",
+  "legend": [
+   "a = first term",
+   "r = ratio, not 1"
+  ],
+  "back": "The exponent is n. For r = 1 the sum is na.",
+  "stars": 3,
+  "tags": [
+   "sum"
+  ]
+ },
+ {
+  "id": "before-card",
+  "kind": "figure",
+  "title": "Doubling: last term or all before?",
+  "svg": "ref: notes#before",
+  "back": "The last one is larger, by exactly 1: 16 against 1 + 2 + 4 + 8 = 15.",
+  "stars": 2,
+  "tags": [
+   "growth"
+  ]
+ },
+ {
+  "id": "halves-card",
+  "kind": "figure",
+  "title": "½ + ¼ + ⅛ + … = ?",
+  "svg": "ref: notes#halves",
+  "back": "It fills the square: 1. The missing corner halves at every step.",
+  "stars": 3,
+  "tags": [
+   "infinite"
+  ]
+ },
+ {
+  "id": "inf-card",
+  "kind": "formula",
+  "title": "Sum of an infinite G.P.",
+  "tex": "S=\\frac a{1-r}",
+  "legend": [
+   "a = first term",
+   "r = ratio"
+  ],
+  "back": "Only if r lies between −1 and 1. Say so before you use it.",
+  "stars": 3,
+  "tags": [
+   "infinite"
+  ]
+ },
+ {
+  "id": "ball-card",
+  "kind": "figure",
+  "title": "How far does the ball travel?",
+  "svg": "ref: notes#ball",
+  "back": "10 once, then every height twice: 10 + 2 · 6/(1 − 0.6) = 40 m.",
+  "stars": 2,
+  "tags": [
+   "infinite"
+  ]
+ },
+ {
+  "id": "dose-card",
+  "kind": "figure",
+  "title": "Does the tablet pile up?",
+  "svg": "ref: notes#dose",
+  "back": "A quarter is left each day. The level closes in on 100/(1 − ¼) = 133⅓ mg.",
+  "stars": 2,
+  "tags": [
+   "infinite"
+  ]
+ },
+ {
+  "id": "gm-card",
+  "kind": "figure",
+  "title": "What is the geometric mean?",
+  "svg": "ref: notes#gm",
+  "back": "The side of the square with the same area: √(9 · 4) = 6.",
+  "stars": 3,
+  "tags": [
+   "mean"
+  ]
+ },
+ {
+  "id": "insert-card",
+  "kind": "figure",
+  "title": "Three numbers in between: how many steps?",
+  "svg": "ref: notes#insert",
+  "back": "Four: r⁴ = 256, so r = 4 (or −4).",
+  "stars": 2,
+  "tags": [
+   "mean"
+  ]
+ },
+ {
+  "id": "semi-card",
+  "kind": "figure",
+  "title": "Why is A never below G?",
+  "svg": "ref: notes#semi",
+  "back": "A is the radius, G a height in the semicircle. They meet only if a = b.",
+  "stars": 3,
+  "tags": [
+   "mean"
+  ]
+ },
+ {
+  "id": "instal-card",
+  "kind": "figure",
+  "title": "Interest on the unpaid part: A.P. or G.P.?",
+  "svg": "ref: notes#instal",
+  "back": "A.P.: the debt falls by the same amount, so the interest does too.",
+  "stars": 2,
+  "tags": [
+   "money"
+  ]
+ }
+]
