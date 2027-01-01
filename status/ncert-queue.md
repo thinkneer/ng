@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core snapshots-02 · 01 Jan 2027, 20:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -334,7 +333,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core poem-05 Father to Son (kehb106) · 1 Jan 2027 (**Hornbill is done**)
 - [x] english-core about-snapshots (kesp1ps)
 - [x] english-core snapshots-01 The Summer of the Beautiful White Horse (kesp101) · 1 Jan 2027
-- [ ] english-core snapshots-02 The Address (kesp102)
+- [x] english-core snapshots-02 The Address (kesp102) · 1 Jan 2027
 - [ ] english-core snapshots-03 Mother's Day (kesp103)
 - [ ] english-core snapshots-04 Birth (kesp104)
 - [ ] english-core snapshots-05 The Tale of Melon City (kesp105)
@@ -722,3 +721,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 17:45 UTC · Class 11 · english-core poem-05 Father to Son · new chapter (in copyright, notes only), the last of Hornbill: 17 sections on one question (what does the father reach out with, and what stops his hand?), 9 own drawings in Read and Rembrandt's Prodigal Son (c. 1668, detail), 25 questions, 12 cards, 1 checked video, 13 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core about-snapshots (kesp1ps)
 - 2027-01-01 18:40 UTC · Class 11 · english-core about-snapshots · book-name page: one moment with edges, the hunter's word, why the name suits the book, the five texts as an album (horse, spoon, cups, basins, melon); own drawings, 8 cards, 10 questions, 1 new dictionary entry, 3 timeline events; no recipe or videos needed; X: not searched · next: english-core snapshots-01 The Summer of the Beautiful White Horse (kesp101)
 - 2027-01-01 19:33 UTC · Class 11 · english-core snapshots-01 The Summer of the Beautiful White Horse · new chapter (in copyright, notes only), the first Snapshots text: 17 sections on one question (what do the eyes say, and what does the heart say?), 8 own drawings in Read with a rearing horse to draw in four stages, 25 questions (extracts of 4 marks), 12 cards, 3 checked videos, 14 new dictionary entries, 4 timeline events (no picture: Wikimedia refused), recipe + layout map; X: not searched · next: english-core snapshots-02 The Address (kesp102)
+- 2027-01-01 20:32 UTC · Class 11 · english-core snapshots-02 The Address · new chapter (in copyright, notes only): 19 sections on one question (what is still here, and what is missing?), 6 own drawings in Read and 8 on cards, 25 questions (extracts of 4 marks), 12 cards, 3 checked videos, 17 new dictionary entries, 4 timeline events (no picture), recipe + layout map; X: not searched · next: english-core snapshots-03 Mother's Day (kesp103)
