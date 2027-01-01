@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 maths ch-10 · 2027-01-01 02:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -316,7 +315,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-07 Binomial Theorem (kemh107) · 1 Jan 2027
 - [x] maths ch-08 Sequences and Series (kemh108) · 1 Jan 2027
 - [x] maths ch-09 Straight Lines (kemh109) · 1 Jan 2027
-- [ ] maths ch-10 (kemh110)
+- [x] maths ch-10 Conic Sections (kemh110) · 1 Jan 2027
 - [ ] maths ch-11 to ch-14, one per run (kemh111 to kemh114)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
@@ -677,3 +676,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2026-12-31 23:33 UTC · Class 11 · maths ch-07 Binomial Theorem · new chapter: 26 sections, 16 drawings, 2 living graphs, 34 questions, 15 cards, Sheets page, 5 videos, 7 new dictionary entries, 4 timeline events, recipe kemh107 (12 sections, no box map); X: not searched · next: Class 11 maths ch-08 Sequences and Series (kemh108)
 - 2027-01-01 00:35 UTC · Class 11 · maths ch-08 Sequences and Series · new chapter: 30 sections, 17 drawings, 2 living graphs, 35 questions, 15 cards, Sheets page, 4 videos, 4 new dictionary entries, 4 timeline events, recipe kemh108 (19 sections, no box map); X: not searched · next: Class 11 maths ch-09 Straight Lines (kemh109)
 - 2027-01-01 01:40 UTC · Class 11 · maths ch-09 Straight Lines · new chapter: 31 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 5 videos, 5 new dictionary entries, 3 timeline events, recipe kemh109 (21 sections, no box map); X: not searched · next: Class 11 maths ch-10 Conic Sections (kemh110)
+- 2027-01-01 02:36 UTC · Class 11 · maths ch-10 Conic Sections · new chapter: 35 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 6 videos, 8 new dictionary entries, 4 timeline events, recipe kemh110 (25 sections, no box map); X: not searched · next: Class 11 maths ch-11 Introduction to Three Dimensional Geometry (kemh111)

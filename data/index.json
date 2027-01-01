@@ -1660,7 +1660,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 8
+                      "mnemonics": 12
                     }
                   ]
                 }
@@ -8458,7 +8458,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 8
+                      "mnemonics": 12
                     }
                   ]
                 },
@@ -12100,12 +12100,158 @@
                       "number": 10,
                       "title": "Conic Sections",
                       "unit": "III",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 8
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III (Chapters 9 to 11) = 12 marks (CBSE 2025–26 scheme)",
+                      "summary": "How far from where? One cone gives circle, ellipse, parabola and hyperbola, and each has its own rule of distances. Equations, foci, eccentricity, latus rectum, dishes, arches, kidney stones and a cat on a ladder.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 29,
+                        "fill": 4,
+                        "video": 6,
+                        "mnemonic": 4,
+                        "numerical": 2,
+                        "steps": 1,
+                        "draw": 3,
+                        "figure": 3,
+                        "derive": 2,
+                        "graph": 2
+                      },
+                      "words": 4506,
+                      "read_minutes": 18,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh110",
+                        "pages": [
+                          1,
+                          31
+                        ],
+                        "start_at": "10.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "10.1 Introduction",
+                            "notes": "Six puzzles to settle"
+                          },
+                          {
+                            "at": "10.2 Sections",
+                            "notes": "One cone, four cuts"
+                          },
+                          {
+                            "at": "10.2.2",
+                            "notes": "Cuts through the tip"
+                          },
+                          {
+                            "at": "10.3 Circle",
+                            "notes": "Circle: always r away"
+                          },
+                          {
+                            "at": "Example 3 Find",
+                            "notes": "Reading a circle backwards"
+                          },
+                          {
+                            "at": "Example 4 Find",
+                            "notes": "A circle from three facts"
+                          },
+                          {
+                            "at": "10.4 Parabola",
+                            "notes": "Parabola: point against line"
+                          },
+                          {
+                            "at": "10.4.1",
+                            "notes": "The equation y² = 4ax"
+                          },
+                          {
+                            "at": "From the standard equations",
+                            "notes": "Four ways to open"
+                          },
+                          {
+                            "at": "10.4.2",
+                            "notes": "The width at the focus"
+                          },
+                          {
+                            "at": "Example 6 Find",
+                            "notes": "Find the parabola"
+                          },
+                          {
+                            "at": "10. 5",
+                            "notes": "Ellipse: two pins, one string"
+                          },
+                          {
+                            "at": "10.5.1",
+                            "notes": "Three lengths, one triangle"
+                          },
+                          {
+                            "at": "10.5.2",
+                            "notes": "How flat is it?"
+                          },
+                          {
+                            "at": "10.5.3",
+                            "notes": "The equation of the ellipse"
+                          },
+                          {
+                            "at": "10.5.4",
+                            "notes": "Across the focus of an ellipse"
+                          },
+                          {
+                            "at": "Example 10 Find",
+                            "notes": "Wide or tall?"
+                          },
+                          {
+                            "at": "Example 11 Find",
+                            "notes": "Find the ellipse"
+                          },
+                          {
+                            "at": "10.6 Hyperbola",
+                            "notes": "Hyperbola: a fixed difference"
+                          },
+                          {
+                            "at": "10.6.2",
+                            "notes": "The equation of the hyperbola"
+                          },
+                          {
+                            "at": "Example 14 Find",
+                            "notes": "Sideways or up?"
+                          },
+                          {
+                            "at": "Example 15 Find",
+                            "notes": "Find the hyperbola"
+                          },
+                          {
+                            "at": "Example 17 The",
+                            "notes": "Why a dish collects"
+                          },
+                          {
+                            "at": "Example 18 A",
+                            "notes": "Arches, beams and cables"
+                          },
+                          {
+                            "at": "Example 19 A",
+                            "notes": "The cat on the ladder"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-11",
@@ -12201,10 +12347,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 9,
-                "mustknow": 9,
-                "formulas": 9,
-                "questions": 9,
+                "notes": 10,
+                "mustknow": 10,
+                "formulas": 10,
+                "questions": 10,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -21317,7 +21463,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 8
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-11",

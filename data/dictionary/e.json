@@ -212,6 +212,29 @@
    ]
   },
   {
+   "id": "eccentricity",
+   "word": "eccentricity",
+   "kind": "term",
+   "pos": "noun",
+   "say": "ek-sen-TRIS-i-tee",
+   "short": "c/a: how far the foci have moved from the centre",
+   "senses": [
+    {
+     "meaning": "The ratio e = c/a of a conic: 0 for a circle, between 0 and 1 for an ellipse, 1 for a parabola, greater than 1 for a hyperbola.",
+     "example": "An ellipse of eccentricity 0.5 still looks almost round.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek ek, out of, and kentron, centre.",
+   "related": [
+    "ellipse",
+    "hyperbola"
+   ]
+  },
+  {
    "id": "echo",
    "word": "echo",
    "kind": "term",
@@ -5084,6 +5107,14 @@
      "meaning": "The closed curve on which the sum of the distances from two fixed points, the foci, is the same everywhere; the shape of a planet's orbit.",
      "example": "A loop of string round two pins draws an ellipse.",
      "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "The set of all points of a plane whose distances from two fixed points, the foci, have the same sum 2a. In standard form: x²/a² + y²/b² = 1.",
+     "example": "x²/25 + y²/16 = 1 is an ellipse with the foci (±3, 0).",
+     "subject": "maths",
      "classes": [
       "11"
      ]
