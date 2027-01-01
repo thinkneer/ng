@@ -1223,6 +1223,32 @@
    ]
   },
   {
+   "id": "mean-deviation",
+   "word": "mean deviation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MEEN dee-vee-AY-shun",
+   "short": "the average distance of the values from the mean or the median",
+   "senses": [
+    {
+     "meaning": "The mean of the absolute values of the deviations from a centre, mostly the mean or the median.",
+     "example": "For 2, 4, 9 the mean is 5, the distances are 3, 1, 4, and the mean deviation is 8/3.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "mean absolute deviation"
+   ],
+   "tip": "Leave out the minus signs, or the sum is 0.",
+   "related": [
+    "deviation",
+    "standard-deviation"
+   ]
+  },
+  {
    "id": "mean-position",
    "word": "mean position",
    "kind": "term",
@@ -1266,6 +1292,30 @@
    "related": [
     "derivative",
     "chord"
+   ]
+  },
+  {
+   "id": "median",
+   "word": "median",
+   "kind": "term",
+   "pos": "noun",
+   "say": "MEE-dee-un",
+   "short": "the middle value of data arranged in order",
+   "senses": [
+    {
+     "meaning": "The value with as many observations below it as above it, once the data are in order. For an even number of values it is the mean of the two middle ones.",
+     "example": "The median of 3, 4, 5, 7, 21 is 5; the large 21 does not move it.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin medius, 'middle'.",
+   "tip": "Put the values in order first.",
+   "related": [
+    "arithmetic-mean",
+    "outlier"
    ]
   },
   {

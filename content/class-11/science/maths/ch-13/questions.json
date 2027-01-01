@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-13-q01",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The range of 12, 7, 19, 3, 15 is",
+  "options": [
+   "3",
+   "8",
+   "16",
+   "19"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Largest minus smallest: 19 − 3 = 16. The order of the list does not matter.",
+  "hint": "Only two of the values count.",
+  "topic": "Range",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q02",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The mean deviation about the mean of 2, 4, 6, 8, 10 is",
+  "options": [
+   "0",
+   "2.4",
+   "6",
+   "12"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Mean 6, distances 4, 2, 0, 2, 4, together 12, and 12 ÷ 5 = 2.4.",
+  "hint": "Distances carry no sign.",
+  "topic": "Mean deviation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q03",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The variance of some observations is 6. Each observation is increased by 4. The new variance is",
+  "options": [
+   "6",
+   "10",
+   "22",
+   "24"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Adding a number moves the mean too. All deviations stay the same.",
+  "hint": "Does a walk to the right change the distances?",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q04",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The standard deviation of some observations is 3. Each observation is multiplied by −2. The new standard deviation is",
+  "options": [
+   "−6",
+   "6",
+   "12",
+   "1"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** σ is multiplied by |−2| = 2. A standard deviation is never negative.",
+  "hint": "Zoom by 2, and think about the sign of a root.",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q05",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "For every set of data, the sum of the deviations from the mean is",
+  "options": [
+   "n",
+   "the variance",
+   "0",
+   "the mean"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The mean is the balance point: what lies above it is as much as what lies below.",
+  "hint": "Try 1, 2, 6.",
+  "topic": "Deviations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q06",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "For 10 observations ${\\sum x_i=60}$ and ${\\sum x_i^2=400}.$ The standard deviation is",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "40"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Variance = 400/10 − 6² = 40 − 36 = 4, so σ = 2. Option B is the variance.",
+  "hint": "Mean of the squares minus square of the mean. Then one more step.",
+  "topic": "Short formula",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q07",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The variance of the first 10 natural numbers is",
+  "options": [
+   "5.5",
+   "8.25",
+   "9",
+   "99"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** (n² − 1)/12 = 99/12 = 8.25. The mean is 5.5.",
+  "hint": "n² − 1 over 12.",
+  "topic": "First n natural numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q08",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Heights are measured in cm. The unit of their variance is",
+  "options": [
+   "cm",
+   "no unit",
+   "√cm",
+   "cm²"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The deviations are squared, and so is their unit. The standard deviation is in cm again.",
+  "hint": "What happens to the unit when a distance is squared?",
+  "topic": "Variance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q09",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The standard deviation of 8 observations is 0. Then",
+  "options": [
+   "all are 0",
+   "all are equal",
+   "their mean is 0",
+   "half are negative"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** A sum of squares is 0 only if each square is 0, so every value equals the mean.",
+  "hint": "When is a sum of squares zero?",
+  "topic": "Variance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q10",
+  "chapter": "ch-13",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The sum of distances ${|x_i-a|}$ of the values 3, 4, 8, 9, 21 is smallest for",
+  "options": [
+   "a = 3",
+   "a = 8",
+   "a = 9",
+   "a = 12"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** It is smallest at the median, 8. The mean is 9: there the sum is 24, at 8 it is 23.",
+  "hint": "Distances are shortest from one of the two centres. Which?",
+  "topic": "Mean deviation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q11",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The standard deviation of 3, 5, 7 is the same as that of 103, 105, 107.<br>**Reason (R):** Adding the same number to every observation does not change the deviations from the mean.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Each value grows by 100, and so does the mean. The deviations −2, 0, 2 stay.",
+  "hint": "Write the three deviations for both lists.",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q12",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** Two sets of data with the same mean and the same range have the same standard deviation.<br>**Reason (R):** The standard deviation uses every observation.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** 0, 5, 5, 10 and 0, 0, 10, 10 have the mean 5 and the range 10, but σ² is 12.5 and 25. A is false. R is true and shows why.",
+  "hint": "Keep the two ends and move the values between them.",
+  "topic": "Variance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q13",
+  "chapter": "ch-13",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** In the mean deviation we take absolute values of the deviations.<br>**Reason (R):** Without absolute values, the sum of the deviations from the mean would always be positive.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** A is true. R is false: that sum is always 0, and this is the reason for the absolute values.",
+  "hint": "What is the sum with the signs left in?",
+  "topic": "Deviations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q14",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the mean deviation about the mean for 5, 8, 9, 12, 16.",
+  "scheme": [
+   {
+    "step": "Mean 10",
+    "marks": 1
+   },
+   {
+    "step": "Distances and 3.2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\bar x=\\frac{5+8+9+12+16}5=\\frac{50}5=10$$\n\n<u>Distances from the mean:</u> 5, 2, 1, 2, 6\n\n$$\\text{M.D.}(\\bar x)=\\frac{16}5=\\boxed{3.2}$$\n\n:::tip Your answer must contain\n- the mean\n- all five distances without a sign\n- division by 5\n:::\n\n**Marks are lost for:** a minus sign left in the distances: then the sum is 0.",
+  "hint": "First the mean, then five distances.",
+  "topic": "Mean deviation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q15",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the mean deviation about the median for 11, 6, 18, 3, 15, 10, 7.",
+  "scheme": [
+   {
+    "step": "Ordered list, median 10",
+    "marks": 1
+   },
+   {
+    "step": "Distances and 4",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>In ascending order:</u> 3, 6, 7, 10, 11, 15, 18\n\nThere are 7 values, so the median is the 4th: **M = 10**.\n\nDistances: 7, 4, 3, 0, 1, 5, 8, together 28\n\n$$\\text{M.D.}(M)=\\frac{28}7=\\boxed{4}$$\n\n:::tip Your answer must contain\n- the ordered list\n- the median with its place\n- the sum of the distances\n:::\n\n**Marks are lost for:** taking the middle of the unordered list (here it would be 3).",
+  "hint": "Sort first.",
+  "topic": "Mean deviation",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q16",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the variance and the standard deviation of 5, 7, 9, 11, 13.",
+  "scheme": [
+   {
+    "step": "Variance 8",
+    "marks": 1
+   },
+   {
+    "step": "σ = 2√2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\bar x=\\frac{45}5=9$$\n\n<u>Squares of the deviations:</u> 16, 4, 0, 4, 16, together 40\n\n$$\\sigma^2=\\frac{40}5=\\boxed{8}$$\n\n$$\\sigma=\\sqrt8=\\boxed{2\\sqrt2\\approx2.83}$$\n\n:::tip Your answer must contain\n- mean\n- squares of all deviations\n- both results, clearly named\n:::\n\n**Marks are lost for:** giving 8 as the standard deviation.",
+  "hint": "Mean, deviations, squares, average, root.",
+  "topic": "Variance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q17",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Twenty observations have the mean 30 and the standard deviation 4. Each observation x is replaced by 2x + 5. Find the new mean and the new standard deviation.",
+  "scheme": [
+   {
+    "step": "Mean 65",
+    "marks": 1
+   },
+   {
+    "step": "σ = 8",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\n<u>The mean follows the rule:</u>\n\n$$\\bar y=2\\cdot30+5=\\boxed{65}$$\n\n<u>The standard deviation feels only the factor:</u>\n\n$$\\sigma_y=2\\cdot4=\\boxed{8}$$\n\n:::tip Your answer must contain\n- the mean with 2 and 5\n- σ with 2 only\n:::\n\n**Marks are lost for:** adding 5 to the standard deviation as well.",
+  "hint": "Adding moves, multiplying stretches.",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q18",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For 10 observations ${\\sum(x_i-5)=20}$ and ${\\sum(x_i-5)^2=130}.$ Find the mean and the standard deviation of the observations.",
+  "scheme": [
+   {
+    "step": "Mean 7",
+    "marks": 1
+   },
+   {
+    "step": "σ = 3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nPut ${y_i=x_i-5}.$ Then ${\\bar y=\\dfrac{20}{10}=2}{,}$ so\n\n$$\\bar x=5+2=\\boxed{7}$$\n\n<u>A shift does not change the variance:</u>\n\n$$\\sigma^2=\\frac{130}{10}-2^2=9$$\n\n$$\\boxed{\\sigma=3}$$\n\n:::tip Your answer must contain\n- the new variable y\n- the mean moved back by 5\n- the reason why σ is the same\n:::\n\n**Marks are lost for:** taking 130/10 = 13 as the variance: 5 is not the mean.",
+  "hint": "Call x − 5 a new variable.",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q19",
+  "chapter": "ch-13",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A water bath is kept at exactly 37.0 °C. Thermometer A reads 36.8, 36.9, 37.0, 37.1, 37.2. Thermometer B reads 37.4, 37.5, 37.5, 37.5, 37.6. Find both means and variances. Which thermometer is more consistent, and which is right on average?",
+  "scheme": [
+   {
+    "step": "Means 37.0 and 37.5, variances 0.02 and 0.004",
+    "marks": 1
+   },
+   {
+    "step": "B consistent, A right on average",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\n**A:** mean 37.0, squares 0.04, 0.01, 0, 0.01, 0.04\n\n$$\\sigma_A^2=\\frac{0.10}5=0.02$$\n\n**B:** mean 37.5, squares 0.01, 0, 0, 0, 0.01\n\n$$\\sigma_B^2=\\frac{0.02}5=0.004$$\n\n<mark>B is more consistent</mark> (smaller variance). <mark>A is right on average.</mark> B shows 0.5 °C too much every time.\n\n:::tip Your answer must contain\n- two means\n- two variances\n- one sentence for each question\n:::\n\n**Marks are lost for:** calling B the better one only because its variance is smaller. A small scatter does not make a value true.",
+  "hint": "Mean: is it right? Variance: is it steady?",
+  "topic": "Comparing data",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q20",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the mean deviation about the mean.\n\n| x | f |\n|---|---|\n| 2 | 2 |\n| 4 | 8 |\n| 6 | 11 |\n| 8 | 6 |\n| 10 | 3 |\n\n",
+  "scheme": [
+   {
+    "step": "Products fx and mean 6",
+    "marks": 1
+   },
+   {
+    "step": "Distances times f",
+    "marks": 1
+   },
+   {
+    "step": "1.6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 4 lines · 5 minutes.*\n\n| x × f | f · x | f × distance |\n|---|---|---|\n| 2 × 2 | 4 | 8 |\n| 4 × 8 | 32 | 16 |\n| 6 × 11 | 66 | 0 |\n| 8 × 6 | 48 | 12 |\n| 10 × 3 | 30 | 12 |\n| N = 30 | 180 | 48 |\n\n$$\\bar x=\\frac{\\sum f_ix_i}N=\\frac{180}{30}=\\boxed{6}$$\n\n<u>Distances from 6:</u> 4, 2, 0, 2, 4\n\n$$\\text{M.D.}(\\bar x)=\\frac{\\sum f_i|x_i-\\bar x|}N=\\frac{48}{30}=\\boxed{1.6}$$\n\n:::tip Your answer must contain\n- N = 30\n- the mean before the third column\n- both sums below the table\n:::\n\n**Marks are lost for:** dividing by 5, the number of rows.",
+  "hint": "N is the sum of the frequencies.",
+  "topic": "Mean deviation of a table",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q21",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the mean deviation about the median.\n\n| x | f |\n|---|---|\n| 10 | 4 |\n| 12 | 7 |\n| 15 | 9 |\n| 20 | 6 |\n| 24 | 4 |\n\n",
+  "scheme": [
+   {
+    "step": "Cumulative frequencies",
+    "marks": 1
+   },
+   {
+    "step": "Median 15",
+    "marks": 1
+   },
+   {
+    "step": "107/30 ≈ 3.57",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 4 lines · 5 minutes.*\n\n| x × f | c.f. | f × distance |\n|---|---|---|\n| 10 × 4 | 4 | 20 |\n| 12 × 7 | 11 | 21 |\n| 15 × 9 | 20 | 0 |\n| 20 × 6 | 26 | 30 |\n| 24 × 4 | 30 | 36 |\n| N = 30 |  | 107 |\n\nN = 30 is even. <u>The values number 15 and 16</u> both lie in the row with c.f. 20, so\n\n$$M=\\frac{15+15}2=\\boxed{15}$$\n\n$$\\text{M.D.}(M)=\\frac{107}{30}\\approx\\boxed{3.57}$$\n\n:::tip Your answer must contain\n- the column c.f.\n- which values are in the middle\n- the median as a value of x\n:::\n\n**Marks are lost for:** giving 20 or 9 as the median instead of the value in the first column.",
+  "hint": "Run down the c.f. column until you pass 15.",
+  "topic": "Mean deviation of a table",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q22",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the variance and the standard deviation.\n\n| x | f |\n|---|---|\n| 5 | 3 |\n| 10 | 7 |\n| 15 | 9 |\n| 20 | 13 |\n| 25 | 8 |\n\n",
+  "scheme": [
+   {
+    "step": "∑fx = 680 and mean 17",
+    "marks": 1
+   },
+   {
+    "step": "∑fx² = 13000 and variance 36",
+    "marks": 1
+   },
+   {
+    "step": "σ = 6",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 5 lines · 5 minutes.*\n\n| x × f | f · x | f · x² |\n|---|---|---|\n| 5 × 3 | 15 | 75 |\n| 10 × 7 | 70 | 700 |\n| 15 × 9 | 135 | 2025 |\n| 20 × 13 | 260 | 5200 |\n| 25 × 8 | 200 | 5000 |\n| N = 40 | 680 | 13000 |\n\n$$\\bar x=\\frac{680}{40}=17$$\n\n<u>Mean of the squares minus square of the mean:</u>\n\n$$\\sigma^2=\\frac{13000}{40}-17^2=325-289=\\boxed{36}$$\n\n$$\\sigma=\\boxed{6}$$\n\n:::tip Your answer must contain\n- both columns with their sums\n- the short formula in words or signs\n- the positive root\n:::\n\n**Marks are lost for:** squaring f as well in the last column.",
+  "hint": "Only x is squared, f is not.",
+  "topic": "Variance of a table",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q23",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Prove that the sum of the deviations from the mean is 0 for any n observations. Use it: four of five deviations are −4, 1, 3 and 5. Find the fifth observation if the mean is 20.",
+  "scheme": [
+   {
+    "step": "Sum split",
+    "marks": 1
+   },
+   {
+    "step": "n times the mean put in: 0",
+    "marks": 1
+   },
+   {
+    "step": "Fifth observation 15",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$$\\begin{aligned}\\sum_{i=1}^n(x_i-\\bar x)&=\\sum_{i=1}^nx_i-n\\bar x\\\\&=n\\bar x-n\\bar x=0\\end{aligned}$$\n\nbecause <u>the mean is the sum divided by n</u>, so the sum is ${n\\bar x}.$\n\n**Application:** the four deviations add up to ${-4+1+3+5=5}.$ The fifth one is therefore −5:\n\n$$20-5=\\boxed{15}$$\n\n:::tip Your answer must contain\n- the sum split into two parts\n- the reason for ${\\sum x_i=n\\bar x}$\n- the fifth deviation, then the observation\n:::\n\n**Marks are lost for:** stopping at −5. That is the deviation, not the observation.",
+  "hint": "The mean is the same number in all n brackets.",
+  "topic": "Deviations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q24",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The mean of n observations ${x_1,\\dots,x_n}$ is ${\\bar x}$ and their variance is ${\\sigma^2}.$ Prove that the observations ${ax_i+b}$ have the mean ${a\\bar x+b}$ and the variance ${a^2\\sigma^2}.$",
+  "scheme": [
+   {
+    "step": "New mean",
+    "marks": 1
+   },
+   {
+    "step": "Deviation: b cancels",
+    "marks": 1
+   },
+   {
+    "step": "Variance a²σ²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nLet ${y_i=ax_i+b}.$\n\n<u>Mean:</u>\n\n$$\\begin{aligned}\\bar y&=\\frac1n\\sum(ax_i+b)\\\\&=\\frac an\\sum x_i+\\frac{nb}n=\\boxed{a\\bar x+b}\\end{aligned}$$\n\n<u>Deviations:</u> b cancels.\n\n$$y_i-\\bar y=ax_i+b-a\\bar x-b=a(x_i-\\bar x)$$\n\n<u>Variance:</u>\n\n$$\\sigma_y^2=\\frac1n\\sum a^2(x_i-\\bar x)^2=\\boxed{a^2\\sigma^2}$$\n\n:::tip Your answer must contain\n- the sum of b taken n times\n- the line where b disappears\n- a² in front of the sum\n:::\n\n**Marks are lost for:** writing b instead of nb for the sum of n equal terms.",
+  "hint": "Write the new deviation first.",
+  "topic": "Shift and stretch",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q25",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Find the mean and the variance of the first 11 multiples of 3. You may use that the squares of the first 11 natural numbers add up to 506.",
+  "scheme": [
+   {
+    "step": "Mean 18",
+    "marks": 1
+   },
+   {
+    "step": "Variance of 1 to 11: 10",
+    "marks": 1
+   },
+   {
+    "step": "Variance 90",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nThe multiples are 3 times the numbers 1, 2, …, 11.\n\nFor 1 to 11: ${\\text{mean}=\\dfrac{66}{11}=6}$ and\n\n$$\\sigma^2=\\frac{506}{11}-6^2=46-36=10$$\n\n<u>Multiplying by 3</u> gives\n\n$$\\text{mean}=3\\cdot6=\\boxed{18}$$\n\n$$\\text{variance}=3^2\\cdot10=\\boxed{90}$$\n\n:::tip Your answer must contain\n- the link to 1, 2, …, 11\n- the short formula\n- the factor 9 for the variance\n:::\n\n**Marks are lost for:** multiplying the variance by 3 instead of by 9.",
+  "hint": "Each multiple is 3 times a natural number.",
+  "topic": "First n natural numbers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q26",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The ages of 40 nurses are given. Find the median age and the mean deviation about the median.\n\n| Age (years) | Nurses |\n|---|---|\n| 20–24 | 5 |\n| 25–29 | 7 |\n| 30–34 | 20 |\n| 35–39 | 6 |\n| 40–44 | 2 |\n\n",
+  "scheme": [
+   {
+    "step": "Classes made continuous, c.f.",
+    "marks": 1
+   },
+   {
+    "step": "Median 31.5",
+    "marks": 1
+   },
+   {
+    "step": "≈ 3.58",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 6 lines · 6 minutes.*\n\n| Class | Mid × f (c.f.) | f × distance |\n|---|---|---|\n| 19.5–24.5 | 22 × 5 (5) | 47.5 |\n| 24.5–29.5 | 27 × 7 (12) | 31.5 |\n| 29.5–34.5 | 32 × 20 (32) | 10 |\n| 34.5–39.5 | 37 × 6 (38) | 33 |\n| 39.5–44.5 | 42 × 2 (40) | 21 |\n| N = 40 |  | 143 |\n\nHalf of 40 is 20, so the <u>median class is 29.5–34.5</u>.\n\n$$M=29.5+\\frac{20-12}{20}\\cdot5=\\boxed{31.5}$$\n\nDistances from 31.5: 9.5, 4.5, 0.5, 5.5, 10.5\n\n$$\\text{M.D.}(M)=\\frac{143}{40}\\approx\\boxed{3.58\\text{ years}}$$\n\n:::tip Your answer must contain\n- continuous classes with width 5\n- l = 29.5 and C = 12\n- the sum 143\n:::\n\n**Marks are lost for:** using l = 30 and h = 4.",
+  "hint": "Close the gaps by half a year first.",
+  "topic": "Median of classes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q27",
+  "chapter": "ch-13",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The mean and the standard deviation of 25 observations are 20 and 3. Later the observation 32 is found to be wrong and is left out. Find the mean and the variance of the other 24.",
+  "scheme": [
+   {
+    "step": "Both old sums",
+    "marks": 1
+   },
+   {
+    "step": "Mean 19.5",
+    "marks": 1
+   },
+   {
+    "step": "Variance 3.125",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n<u>Back to the two sums:</u>\n\n$$\\sum x=25\\cdot20=500$$\n\n$$\\sum x^2=25\\,(3^2+20^2)=10225$$\n\n<u>Take out 32:</u> ${500-32=468}$ and ${10225-1024=9201}$\n\n$$\\bar x=\\frac{468}{24}=\\boxed{19.5}$$\n\n$$\\begin{aligned}\\sigma^2&=\\frac{9201}{24}-19.5^2\\\\&=383.375-380.25=\\boxed{3.125}\\end{aligned}$$\n\n:::tip Your answer must contain\n- ${\\sum x}$ and ${\\sum x^2}$ from the given values\n- 32 and 32² subtracted\n- division by 24\n:::\n\n**Marks are lost for:** dividing by 25 after one observation has gone.",
+  "hint": "Mean gives the sum, σ gives the sum of squares.",
+  "topic": "Correcting data",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q28",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "The table shows how many minutes 40 students need to walk to school. Find the mean by the step-deviation method, then the mean deviation about the mean.\n\n| Minutes | Students |\n|---|---|\n| 0–10 | 6 |\n| 10–20 | 13 |\n| 20–30 | 9 |\n| 30–40 | 7 |\n| 40–50 | 5 |\n\n",
+  "scheme": [
+   {
+    "step": "Mid-points and y",
+    "marks": 1
+   },
+   {
+    "step": "∑fy = −8",
+    "marks": 1
+   },
+   {
+    "step": "Mean 23",
+    "marks": 1
+   },
+   {
+    "step": "Distances times f: 424",
+    "marks": 1
+   },
+   {
+    "step": "10.6 minutes",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 6 lines · 9 minutes.*\n\nLet A = 25, h = 10 and ${y=\\dfrac{x-25}{10}}.$\n\n| Mid × f | f · y | f × distance |\n|---|---|---|\n| 5 × 6 | −12 | 108 |\n| 15 × 13 | −13 | 104 |\n| 25 × 9 | 0 | 18 |\n| 35 × 7 | 7 | 84 |\n| 45 × 5 | 10 | 110 |\n| N = 40 | −8 | 424 |\n\n<u>Mean:</u>\n\n$$\\begin{aligned}\\bar x&=A+h\\cdot\\frac{\\sum f_iy_i}N\\\\&=25+10\\cdot\\frac{-8}{40}=\\boxed{23}\\end{aligned}$$\n\n<u>Distances from 23</u> (not from 25): 18, 8, 2, 12, 22\n\n$$\\text{M.D.}(\\bar x)=\\frac{424}{40}=\\boxed{10.6\\text{ minutes}}$$\n\nOn average a student's walk differs from 23 minutes by about 10½ minutes.\n\n:::tip Your answer must contain\n- A, h and the rule for y\n- both sums\n- distances from the true mean\n- the unit\n:::\n\n**Marks are lost for:** taking the distances from the assumed mean 25.",
+  "hint": "The assumed mean helps only to find the true one.",
+  "topic": "Mean deviation of classes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q29",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the mean, the variance and the standard deviation by the shortcut method.\n\n| Class | f |\n|---|---|\n| 0–10 | 5 |\n| 10–20 | 7 |\n| 20–30 | 10 |\n| 30–40 | 9 |\n| 40–50 | 7 |\n| 50–60 | 2 |\n\n",
+  "scheme": [
+   {
+    "step": "Mid-points and y",
+    "marks": 1
+   },
+   {
+    "step": "∑fy = 12 and ∑fy² = 82",
+    "marks": 1
+   },
+   {
+    "step": "Mean 28",
+    "marks": 1
+   },
+   {
+    "step": "Variance 196",
+    "marks": 1
+   },
+   {
+    "step": "σ = 14",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: table and 7 lines · 9 minutes.*\n\nLet A = 25, h = 10 and ${y=\\dfrac{x-25}{10}}.$\n\n| y × f | f · y | f · y² |\n|---|---|---|\n| −2 × 5 | −10 | 20 |\n| −1 × 7 | −7 | 7 |\n| 0 × 10 | 0 | 0 |\n| 1 × 9 | 9 | 9 |\n| 2 × 7 | 14 | 28 |\n| 3 × 2 | 6 | 18 |\n| N = 40 | 12 | 82 |\n\n$$\\bar x=25+10\\cdot\\frac{12}{40}=\\boxed{28}$$\n\n$$\\begin{aligned}\\sigma^2&=h^2\\left[\\frac{\\sum f_iy_i^2}N-\\left(\\frac{\\sum f_iy_i}N\\right)^2\\right]\\\\&=100\\left[\\frac{82}{40}-\\left(\\frac{12}{40}\\right)^2\\right]\\\\&=100\\,(2.05-0.09)=\\boxed{196}\\end{aligned}$$\n\n$$\\sigma=\\sqrt{196}=\\boxed{14}$$\n\n:::tip Your answer must contain\n- A, h and y written down\n- three columns with sums\n- h² in front of the bracket\n- the root\n:::\n\n**Marks are lost for:** forgetting h², or using h instead of h².",
+  "hint": "y goes from −2 to 3.",
+  "topic": "Variance of classes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q30",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "The mean and the variance of 7 observations are 10 and 36. Five of them are 3, 6, 9, 12 and 15. Find the other two observations.",
+  "scheme": [
+   {
+    "step": "x + y = 25",
+    "marks": 1
+   },
+   {
+    "step": "∑x² = 952",
+    "marks": 1
+   },
+   {
+    "step": "x² + y² = 457",
+    "marks": 1
+   },
+   {
+    "step": "Product or difference",
+    "marks": 1
+   },
+   {
+    "step": "4 and 21",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 8 minutes.*\n\nLet the two observations be x and y.\n\n<u>From the mean:</u> ${3+6+9+12+15+x+y=70}{,}$ so\n\n$$x+y=25$$\n\n<u>From the variance:</u>\n\n$$\\frac{\\sum x_i^2}7-10^2=36$$\n\n$$\\sum x_i^2=7\\cdot136=952$$\n\nThe five known squares add up to 9 + 36 + 81 + 144 + 225 = 495, so\n\n$$x^2+y^2=952-495=457$$\n\n<u>Product:</u>\n\n$$2xy=25^2-457=168$$\n\nso ${xy=84}{,}$ and x, y solve ${t^2-25t+84=0}{:}$\n\n$$(t-4)(t-21)=0$$\n\n$$\\boxed{4\\text{ and }21}$$\n\n**Check:** 45 + 4 + 21 = 70, and 70 ÷ 7 = 10.\n\n:::tip Your answer must contain\n- the equation from the mean\n- the equation from the variance\n- the way from two equations to the numbers\n- a check\n:::\n\n**Marks are lost for:** writing the variance as the mean of the squares and forgetting −10².",
+  "hint": "Two facts, two equations: the sum and the sum of squares.",
+  "topic": "Missing observations",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q31",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Derive the formula “variance = mean of the squares − square of the mean”. Use it for 1, 2, 5, 6, 9, 13.",
+  "scheme": [
+   {
+    "step": "Definition",
+    "marks": 1
+   },
+   {
+    "step": "Square opened, sums split",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   },
+   {
+    "step": "Sums 36 and 316",
+    "marks": 1
+   },
+   {
+    "step": "Variance 50/3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n<u>Definition:</u>\n\n$$\\sigma^2=\\frac1n\\sum(x_i-\\bar x)^2$$\n\n<u>Open the square:</u>\n\n$$\\sigma^2=\\frac1n\\left(\\sum x_i^2-2\\bar x\\sum x_i+n\\bar x^2\\right)$$\n\n<u>Put in</u> ${\\sum x_i=n\\bar x}{:}$\n\n$$\\begin{aligned}\\sigma^2&=\\frac1n\\left(\\sum x_i^2-2n\\bar x^2+n\\bar x^2\\right)\\\\&=\\boxed{\\frac{\\sum x_i^2}n-\\bar x^2}\\end{aligned}$$\n\n**Application:** ${\\sum x_i=36}{,}$ so ${\\bar x=6}.$ The squares 1, 4, 25, 36, 81, 169 add up to 316.\n\n$$\\sigma^2=\\frac{316}6-36=\\frac{100}6=\\boxed{\\frac{50}3\\approx16.67}$$\n\n:::tip Your answer must contain\n- the definition as first line\n- three separate sums\n- the replacement of the sum by n times the mean\n- both sums in the example\n:::\n\n**Marks are lost for:** rounding 316/6 too early: 52.7 − 36 is not exact.",
+  "hint": "The mean is a constant: it can stand in front of a sum.",
+  "topic": "Short formula",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q32",
+  "chapter": "ch-13",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "For 10 observations a student found the mean 30 and the standard deviation 5. One observation had been written as 39 instead of 29. Find the correct mean and standard deviation (a) if 39 is replaced by 29, (b) if this observation is left out.",
+  "scheme": [
+   {
+    "step": "Old sums 300 and 9250",
+    "marks": 1
+   },
+   {
+    "step": "(a) mean 29",
+    "marks": 1
+   },
+   {
+    "step": "(a) σ = 4",
+    "marks": 1
+   },
+   {
+    "step": "(b) mean 29",
+    "marks": 1
+   },
+   {
+    "step": "(b) σ ≈ 4.22",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n<u>Old sums:</u>\n\n$$\\sum x=10\\cdot30=300$$\n\n$$\\sum x^2=10\\,(25+900)=9250$$\n\n**(a)** New sums: ${300-39+29=290}$ and ${9250-1521+841=8570}$\n\n$$\\bar x=\\frac{290}{10}=\\boxed{29}$$\n\n$$\\sigma=\\sqrt{857-841}=\\sqrt{16}=\\boxed{4}$$\n\n**(b)** Nine observations: ${300-39=261}$ and ${9250-1521=7729}$\n\n$$\\bar x=\\frac{261}9=\\boxed{29}$$\n\n$$\\sigma=\\sqrt{\\frac{7729}9-841}=\\sqrt{\\frac{160}9}\\approx\\boxed{4.22}$$\n\nThe mean is the same in (a) and (b), because the right value 29 **is** the mean. But without it the other nine have a little more scatter on average.\n\n:::tip Your answer must contain\n- both old sums\n- subtract the wrong and add the right value, in both sums\n- n = 9 in (b)\n:::\n\n**Marks are lost for:** correcting the sum but not the sum of squares.",
+  "hint": "Two sums, each repaired for itself.",
+  "topic": "Correcting data",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q33",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**Two filling machines.** Two machines fill bags with 500 mL of saline drip. Five bags of each are checked (volume in mL).<br>**Machine P:** 498, 499, 500, 501, 502<br>**Machine Q:** 494, 497, 500, 503, 506",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the mean of both machines.",
+    "marks": 1,
+    "model_answer": "P: 2500 ÷ 5 = <mark>500 mL</mark>. Q: 2500 ÷ 5 = <mark>500 mL</mark>.",
+    "scheme": [
+     {
+      "step": "500 for both",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the range of both.",
+    "marks": 1,
+    "model_answer": "P: 502 − 498 = <mark>4 mL</mark>. Q: 506 − 494 = <mark>12 mL</mark>.",
+    "scheme": [
+     {
+      "step": "4 and 12",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find both variances and say which machine you would keep.<br>**OR** Show that the values of Q are made from those of P by y = 3x − 1000, and use this to find the variance of Q from that of P.",
+    "marks": 2,
+    "model_answer": "P: (4 + 1 + 0 + 1 + 4)/5 = <mark>2</mark>. Q: (36 + 9 + 0 + 9 + 36)/5 = <mark>18</mark>. Keep <mark>P</mark>: the same mean, but less scatter.\n\n**OR** 3 · 498 − 1000 = 494, 3 · 499 − 1000 = 497, and so on up to 3 · 502 − 1000 = 506. The −1000 changes nothing, the factor 3 gives 3² = 9 times the variance: ${9\\cdot2=}$ <mark>18</mark>.",
+    "scheme": [
+     {
+      "step": "Variance of P: 2 (or: the rule checked)",
+      "marks": 1
+     },
+     {
+      "step": "Variance of Q: 18, keep P (or: 9 · 2 = 18)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** P: 2500 ÷ 5 = <mark>500 mL</mark>. Q: 2500 ÷ 5 = <mark>500 mL</mark>.\n\n**(ii)** P: 502 − 498 = <mark>4 mL</mark>. Q: 506 − 494 = <mark>12 mL</mark>.\n\n**(iii)** P: (4 + 1 + 0 + 1 + 4)/5 = <mark>2</mark>. Q: (36 + 9 + 0 + 9 + 36)/5 = <mark>18</mark>. Keep <mark>P</mark>: the same mean, but less scatter.\n\n**OR** 3 · 498 − 1000 = 494, 3 · 499 − 1000 = 497, and so on up to 3 · 502 − 1000 = 506. The −1000 changes nothing, the factor 3 gives 3² = 9 times the variance: ${9\\cdot2=}$ <mark>18</mark>.\n\n:::tip Your answer must contain\n- the unit mL for mean and range\n- squares of all five deviations\n- a reason for the choice\n:::\n\n**Marks are lost for:** choosing a machine by the mean, which is the same.",
+  "hint": "Both machines are right on average. What is left to compare?",
+  "topic": "Comparing data",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q34",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**Blood sugar before breakfast.** 80 people are tested. The values are in mg per dL.\n\n| Value | People |\n|---|---|\n| 60–70 | 3 |\n| 70–80 | 24 |\n| 80–90 | 30 |\n| 90–100 | 16 |\n| 100–110 | 7 |",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Write the mid-points and find the value of ∑fy for A = 85, h = 10.",
+    "marks": 1,
+    "model_answer": "65, 75, 85, 95, 105 and y = −2, −1, 0, 1, 2. So ∑fy = −6 − 24 + 0 + 16 + 14 = <mark>0</mark>.",
+    "scheme": [
+     {
+      "step": "Mid-points and 0",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What is the mean?",
+    "marks": 1,
+    "model_answer": "The assumed mean was already right: ${\\bar x=85+10\\cdot0=}$ <mark>85 mg/dL</mark>.",
+    "scheme": [
+     {
+      "step": "85 mg/dL",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the standard deviation.<br>**OR** Find the mean deviation about the mean.",
+    "marks": 2,
+    "model_answer": "∑fy² = 12 + 24 + 0 + 16 + 28 = 80, so\n\n$$\\sigma^2=100\\left(\\frac{80}{80}-0\\right)=100$$\n\nand <mark>σ = 10 mg/dL</mark>.\n\n**OR** The distances are 20, 10, 0, 10, 20. Times f: 60 + 240 + 0 + 160 + 140 = 600, and 600 ÷ 80 = <mark>7.5 mg/dL</mark>.",
+    "scheme": [
+     {
+      "step": "Sum 80 (or: 600)",
+      "marks": 1
+     },
+     {
+      "step": "σ = 10 mg/dL (or: 7.5 mg/dL)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** 65, 75, 85, 95, 105 and y = −2, −1, 0, 1, 2. So ∑fy = −6 − 24 + 0 + 16 + 14 = <mark>0</mark>.\n\n**(ii)** The assumed mean was already right: ${\\bar x=85+10\\cdot0=}$ <mark>85 mg/dL</mark>.\n\n**(iii)** ∑fy² = 12 + 24 + 0 + 16 + 28 = 80, so\n\n$$\\sigma^2=100\\left(\\frac{80}{80}-0\\right)=100$$\n\nand <mark>σ = 10 mg/dL</mark>.\n\n**OR** The distances are 20, 10, 0, 10, 20. Times f: 60 + 240 + 0 + 160 + 140 = 600, and 600 ÷ 80 = <mark>7.5 mg/dL</mark>.\n\n:::tip Your answer must contain\n- the five values of y\n- h² = 100 in the variance\n- the unit\n:::\n\n**Marks are lost for:** stopping at σ² = 100.",
+  "hint": "A sum ∑fy of 0 tells you something about A.",
+  "topic": "Variance of classes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-13-q35",
+  "chapter": "ch-13",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Three tests, one student.** Meera scored 68 in Biology (class mean 60, σ = 8), 75 in Chemistry (class mean 72, σ = 6) and 66 in Maths (class mean 50, σ = 8).",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In which subject are her marks the highest, and in which are they the furthest above the class mean?",
+    "marks": 1,
+    "model_answer": "Highest marks: <mark>Chemistry</mark>, 75. Furthest above the mean: <mark>Maths</mark>, 16 marks.",
+    "scheme": [
+     {
+      "step": "Chemistry; Maths",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How many standard deviations above the mean is she in each subject?",
+    "marks": 1,
+    "model_answer": "Biology 8/8 = <mark>1</mark>, Chemistry 3/6 = <mark>0.5</mark>, Maths 16/8 = <mark>2</mark>.",
+    "scheme": [
+     {
+      "step": "1, 0.5, 2",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "The Maths teacher multiplies all marks by 1.2. Find the new class mean and σ. Does Meera’s place, counted in σ, change?<br>**OR** The Chemistry teacher adds 5 marks for everybody. Find the new mean and σ, and say what changes for Meera.",
+    "marks": 2,
+    "model_answer": "Mean 60, σ = <mark>9.6</mark>, Meera 79.2. Then 19.2/9.6 = <mark>2</mark>, as before: her distance and σ are stretched by the same factor.\n\n**OR** Mean <mark>77</mark>, σ = <mark>6</mark> as before, Meera 80. She is still 3 marks, or 0.5 σ, above the mean: <mark>her place does not change</mark>.",
+    "scheme": [
+     {
+      "step": "New mean and σ",
+      "marks": 1
+     },
+     {
+      "step": "Place in the class unchanged, with reason",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** Highest marks: <mark>Chemistry</mark>, 75. Furthest above the mean: <mark>Maths</mark>, 16 marks.\n\n**(ii)** Biology 8/8 = <mark>1</mark>, Chemistry 3/6 = <mark>0.5</mark>, Maths 16/8 = <mark>2</mark>.\n\n**(iii)** Mean 60, σ = <mark>9.6</mark>, Meera 79.2. Then 19.2/9.6 = <mark>2</mark>, as before: her distance and σ are stretched by the same factor.\n\n**OR** Mean <mark>77</mark>, σ = <mark>6</mark> as before, Meera 80. She is still 3 marks, or 0.5 σ, above the mean: <mark>her place does not change</mark>.\n\n:::tip Your answer must contain\n- the distance divided by σ\n- the effect of × and + on mean and σ\n- one sentence on her place\n:::\n\n**Marks are lost for:** judging by the marks alone.",
+  "hint": "Distance from the mean, measured in σ.",
+  "topic": "Comparing data",
+  "label": "NCERT-based"
+ }
+]

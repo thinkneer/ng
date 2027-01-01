@@ -271,6 +271,30 @@
    ]
   },
   {
+   "id": "variance",
+   "word": "variance",
+   "kind": "term",
+   "pos": "noun",
+   "say": "VAIR-ee-unss",
+   "short": "the mean of the squared distances from the mean",
+   "senses": [
+    {
+     "meaning": "The mean of the squares of the deviations from the mean, written σ². Its unit is the square of the unit of the data.",
+     "example": "2, 4, 6, 8, 10 has the mean 6 and the variance (16 + 4 + 0 + 4 + 16)/5 = 8.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "R. A. Fisher introduced the term in 1918, from Latin variare, 'to change'.",
+   "tip": "Take the positive root to get the standard deviation.",
+   "related": [
+    "standard-deviation",
+    "deviation"
+   ]
+  },
+  {
    "id": "variation",
    "word": "variation",
    "kind": "term",

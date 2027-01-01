@@ -2170,6 +2170,32 @@
    ]
   },
   {
+   "id": "central-tendency",
+   "word": "central tendency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEN-trul TEN-dun-see",
+   "short": "where the middle of a set of data lies",
+   "senses": [
+    {
+     "meaning": "The way data gather around a middle. Mean, median and mode are its three measures: each gives one value for the centre.",
+     "example": "The mean is a measure of central tendency; it says nothing about the scatter.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "goes_with": [
+    "measure of central tendency"
+   ],
+   "related": [
+    "arithmetic-mean",
+    "median",
+    "dispersion"
+   ]
+  },
+  {
    "id": "centre-of-curvature",
    "word": "centre of curvature",
    "kind": "term",
@@ -3492,6 +3518,30 @@
    "origin": "Latin clamare 'to shout' (claim, exclaim, proclaim).",
    "forms": [
     "clamour (noun)"
+   ]
+  },
+  {
+   "id": "class-mark",
+   "word": "class mark",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KLAHSS mark",
+   "short": "the mid-point of a class: half the sum of its two limits",
+   "senses": [
+    {
+     "meaning": "The middle value of a class interval. In calculations it stands for every value in the class.",
+     "example": "The class mark of 50–60 is 55.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "mid-point of a class"
+   ],
+   "related": [
+    "frequency-distribution"
    ]
   },
   {
@@ -8351,6 +8401,30 @@
    ],
    "origin": "French, literally 'bottom of the bag'. A street closed like the bottom of a sack.",
    "tip": "French for 'bottom of the sack'."
+  },
+  {
+   "id": "cumulative-frequency",
+   "word": "cumulative frequency",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KYOO-myuh-luh-tiv FREE-kwun-see",
+   "short": "the running total of the frequencies up to a value or class",
+   "senses": [
+    {
+     "meaning": "The sum of the frequencies of a value (or class) and all those before it. The median lies where it reaches half of the total.",
+     "example": "Frequencies 3, 6, 7 have the cumulative frequencies 3, 9, 16.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "From Latin cumulus, 'a heap': each row adds to the heap.",
+   "tip": "The last cumulative frequency must be equal to the total number of values.",
+   "related": [
+    "frequency",
+    "median"
+   ]
   },
   {
    "id": "curdy",
