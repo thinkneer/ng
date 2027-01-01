@@ -441,6 +441,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English poem-05 Father to Son**
+- A poem about a feeling needs a verb. "What does he reach out with, and what stops his hand?" turns helplessness into four attempts, one a stanza, and each six-mark answer plans itself.
+- Draw the gap, not the people: the same two dots on a globe, on the land and in the house show that the gap grows as you come closer.
+- An old painting can answer a poem: Rembrandt's father has both hands full, this father's are empty. Crop to the hands and say "detail".
+- Test the book's "consistent rhyme scheme?" word by word: the order never breaks, but half the pairs are only half rhymes. Both halves make the answer.
+- Look up the origin of a poem's key word: *anger* comes from a word that meant *grief*, which is the poem's own line.
+- Wikimedia gave the picture (1280 px) and the raw file page to one slow curl with a plain User-Agent; the first page request failed and the second worked.
+
 **1 Jan 2027 · Class 11 English hornbill-05 Silk Road**
 - A travelogue wants its own measure: here the writer's watch gives heights, so the whole journey became one line of heights with five stops. It is the figure, the draw and the cover card.
 - "What holds him up, what carries him on" turns a string of small troubles into an argument, and it gives the gold: every helper, however small.
