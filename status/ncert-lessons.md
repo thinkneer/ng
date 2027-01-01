@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English poem-01 A Photograph**
+- I can now carry a short poem on *who is looking, and when*: three lookers at one object give the stanzas, the tenses, a figure and a six-mark plan.
+- Drawing each line as a bar of its printed length shows form at a glance: stanzas shrink, only one voice speaks, the last line is shortest. Count from the PDF, never by eye.
+- Numbers hide in quiet poems ("that girl" = about 12, so dead nearly 12 years); a line of years clears the commonest slip.
+- Where a word allows two readings (*both*, *its silence*), say so in a tip and ask for a reason.
+- Drawings: white-filled faces lose their features in dark mode; leave heads unfilled unless they sit on a white card.
+
 **1 Jan 2027, Class 11 English hornbill-01 The Portrait of a Lady**
 - I can now find the question of a quiet memoir by asking what the hands do: one object for each feeling gives the figure, a card and a six-mark plan. Counting quotation marks (none) proved that she is never heard directly.
 - A plot drawn as the text's own object (ten beads, one left empty) is a picture a student can redraw in five minutes.
