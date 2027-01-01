@@ -16156,11 +16156,103 @@
                       "number": 4,
                       "title": "The Adventure",
                       "unit": "C1",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Prose extract (3) · short answers (3) · a long answer (6): estimates, the school sets the paper",
+                      "summary": "Jayant Narlikar · a train that crosses a border · the Company still in Bombay · five volumes and one page · a sesame seed at Panipat, 1761 · the empty chair · a torn page · catastrophe theory and many worlds",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 7,
+                        "ar": 2,
+                        "case": 5,
+                        "sa3": 7,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 4,
+                        "draw": 1,
+                        "explain": 11,
+                        "fill": 8,
+                        "steps": 1,
+                        "compare": 1,
+                        "numerical": 1,
+                        "mnemonic": 2,
+                        "graph": 1,
+                        "video": 2
+                      },
+                      "words": 4441,
+                      "read_minutes": 18,
+                      "book": {
+                        "file": "kehb105",
+                        "pages": [
+                          1,
+                          10
+                        ],
+                        "start_at": "The Jijamata Express sped along",
+                        "end_before": "Understanding the text",
+                        "drop": [
+                          "Hornbill",
+                          "The Adventure"
+                        ],
+                        "sections": [
+                          {
+                            "at": "The Jijamata Express sped along",
+                            "notes": "The train that crosses"
+                          },
+                          {
+                            "at": "As he emerged from the station",
+                            "notes": "A Bombay where the Company"
+                          },
+                          {
+                            "at": "He turned right along Home Street",
+                            "notes": "Nobody of that name"
+                          },
+                          {
+                            "at": "Yes, to his relief, the Town",
+                            "notes": "Five volumes, one page"
+                          },
+                          {
+                            "at": "Their victory in the battle was",
+                            "notes": "The India that won"
+                          },
+                          {
+                            "at": "He went through the books and",
+                            "notes": "The width of a sesame"
+                          },
+                          {
+                            "at": "He found a guest house to",
+                            "notes": "The empty chair"
+                          },
+                          {
+                            "at": "“That is all I have to",
+                            "notes": "A torn page"
+                          },
+                          {
+                            "at": "Rajendra motioned him to silence and",
+                            "notes": "One marble on a ridge"
+                          },
+                          {
+                            "at": "“That reality may not be unique",
+                            "notes": "Many worlds, one traveller"
+                          },
+                          {
+                            "at": "As Rajendra concluded, Gangadharpant asked the",
+                            "notes": "Why did he cross"
+                          }
+                        ],
+                        "map": true
+                      },
+                      "cards": 12,
+                      "type_marks": {
+                        "la5": 6
+                      },
+                      "mnemonics": 4
                     },
                     {
                       "id": "hornbill-05",
@@ -16654,10 +16746,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 8,
-                "mustknow": 8,
-                "formulas": 8,
-                "questions": 8,
+                "notes": 9,
+                "mustknow": 9,
+                "formulas": 9,
+                "questions": 9,
                 "chapters": 26
               },
               "exam_mode": null
