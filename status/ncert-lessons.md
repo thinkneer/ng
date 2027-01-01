@@ -454,6 +454,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English snapshots-04 Birth**
+- A rescue story is a graph. One line for each life on a shared clock shows the collapse, the order of the rescue and the change in the hero at once; it is the draw, the card and the six-mark plan.
+- Add up the times in a suspense text (an hour, fifteen minutes, half an hour). The small mismatch makes a good side note, and the sum gives the student the order of events.
+- When an old treatment is described, say in a tip that it is history and what is done today. A later tool (the Apgar score) can reread the page sign by sign.
+- List what the comparisons stand for: three similes make the child a thing, and they stop when he cries.
+- Snapshots recipe: a small-caps opening reads as "T hough"; anchor sections on paragraph starts, since an anchor inside a paragraph makes two boxes overlap. Delete the page-head strips from the box map.
+
 **1 Jan 2027 · Class 11 English snapshots-03 Mother's Day**
 - A play about an exchange is a tracking problem. One coloured thread for each mind, two columns for the bodies, and every scene becomes readable; the same picture is the card, the `ng-draw` and the trap box.
 - In a play count the brackets. *Coolly* belongs to one name before the spell and to the other after it, and that is the proof an examiner wants.
