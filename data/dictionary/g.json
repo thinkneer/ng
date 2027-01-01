@@ -1225,6 +1225,29 @@
    ]
   },
   {
+   "id": "geometric-mean",
+   "word": "geometric mean",
+   "kind": "term",
+   "pos": "noun",
+   "say": "jee-uh-MET-rik MEEN",
+   "short": "the square root of the product of two positive numbers",
+   "senses": [
+    {
+     "meaning": "For two positive numbers a and b, the number √(ab). It stands between them in a geometric progression.",
+     "example": "The geometric mean of 4 and 9 is √36 = 6, and 4, 6, 9 is a G.P.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek geometria, 'earth measuring': it is the side of a square with the area of a given rectangle.",
+   "related": [
+    "arithmetic-mean",
+    "geometric-progression"
+   ]
+  },
+  {
    "id": "geometric-progression",
    "word": "geometric progression",
    "kind": "term",
@@ -1237,7 +1260,8 @@
      "example": "3, 6, 12, 24, … is a GP with common ratio 2.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
