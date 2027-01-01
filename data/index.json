@@ -15710,9 +15710,398 @@
               "id": "english-core",
               "name": "English Core",
               "short": "English",
-              "status": "coming-soon",
-              "path": null,
-              "units": []
+              "code": "301",
+              "status": "live",
+              "path": "content/class-11/science/english-core",
+              "units": [
+                {
+                  "id": "A",
+                  "name": "Reading Skills",
+                  "colour": "1F5FAD",
+                  "marks": 26,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "reading-unseen",
+                      "number": 1,
+                      "title": "Unseen passage: method and question types",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 8
+                    },
+                    {
+                      "id": "reading-case",
+                      "number": 2,
+                      "title": "Case-based / factual passage with charts",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 8
+                    },
+                    {
+                      "id": "note-making",
+                      "number": 3,
+                      "title": "Note-making and summary",
+                      "unit": "A",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "B",
+                  "name": "Grammar and Creative Writing",
+                  "colour": "C2571A",
+                  "marks": 23,
+                  "marks_group": null,
+                  "chapters": [
+                    {
+                      "id": "grammar-gaps",
+                      "number": 1,
+                      "title": "Grammar: gap filling (tenses and clauses)",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "grammar-sentences",
+                      "number": 2,
+                      "title": "Grammar: reordering and transformation of sentences",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "writing-ad",
+                      "number": 3,
+                      "title": "Classified advertisements",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "writing-poster",
+                      "number": 4,
+                      "title": "Posters",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "writing-speech",
+                      "number": 5,
+                      "title": "Speech",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "writing-debate",
+                      "number": 6,
+                      "title": "Debate",
+                      "unit": "B",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C1",
+                  "name": "Literature: Hornbill (prose)",
+                  "colour": "1F6B4A",
+                  "marks": 31,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "about-hornbill",
+                      "number": 0,
+                      "title": "About the book: Hornbill",
+                      "unit": "C1",
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Not asked on its own; helps theme answers and speech openings (estimate)",
+                      "summary": "A bird that feeds its family through a slit and plants the forest as it flies · the word: horn + bill · why the name suits ten texts · nest 4, casque 3, seed 3: one line-up to remember the whole book · using the title in answers",
+                      "questions": 10,
+                      "question_types": {
+                        "mcq": 3,
+                        "ar": 1,
+                        "sa3": 4,
+                        "la5": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "draw": 1,
+                        "explain": 3,
+                        "steps": 1,
+                        "fill": 2,
+                        "mnemonic": 1
+                      },
+                      "words": 1670,
+                      "read_minutes": 6,
+                      "cards": 8,
+                      "type_marks": {
+                        "la5": 6
+                      },
+                      "mnemonics": 1
+                    },
+                    {
+                      "id": "hornbill-01",
+                      "number": 1,
+                      "title": "The Portrait of a Lady",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "hornbill-02",
+                      "number": 2,
+                      "title": "We're Not Afraid to Die… if We Can All Be Together",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "hornbill-03",
+                      "number": 3,
+                      "title": "Discovering Tut: the Saga Continues",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "hornbill-04",
+                      "number": 4,
+                      "title": "The Adventure",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "hornbill-05",
+                      "number": 5,
+                      "title": "Silk Road",
+                      "unit": "C1",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "C2",
+                  "name": "Literature: Hornbill (poetry)",
+                  "colour": "B0204F",
+                  "marks": 31,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "poem-01",
+                      "number": 1,
+                      "title": "A Photograph",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "poem-02",
+                      "number": 2,
+                      "title": "The Laburnum Top",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 6
+                    },
+                    {
+                      "id": "poem-03",
+                      "number": 3,
+                      "title": "The Voice of the Rain",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 3
+                    },
+                    {
+                      "id": "poem-04",
+                      "number": 4,
+                      "title": "Childhood",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    },
+                    {
+                      "id": "poem-05",
+                      "number": 5,
+                      "title": "Father to Son",
+                      "unit": "C2",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {},
+                      "mnemonics": 5
+                    }
+                  ]
+                },
+                {
+                  "id": "C3",
+                  "name": "Literature: Snapshots",
+                  "colour": "6A3FA0",
+                  "marks": 31,
+                  "marks_group": "C",
+                  "chapters": [
+                    {
+                      "id": "about-snapshots",
+                      "number": 0,
+                      "title": "About the book: Snapshots",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "snapshots-01",
+                      "number": 1,
+                      "title": "The Summer of the Beautiful White Horse",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "snapshots-02",
+                      "number": 2,
+                      "title": "The Address",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "snapshots-03",
+                      "number": 3,
+                      "title": "Mother's Day",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "snapshots-04",
+                      "number": 4,
+                      "title": "Birth",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    },
+                    {
+                      "id": "snapshots-05",
+                      "number": 5,
+                      "title": "The Tale of Melon City",
+                      "unit": "C3",
+                      "items": {},
+                      "marks_hint": null,
+                      "summary": null,
+                      "questions": 0,
+                      "question_types": {}
+                    }
+                  ]
+                }
+              ],
+              "colour": "1F6B4A",
+              "theory_marks": 80,
+              "internal_marks": 20,
+              "duration_minutes": 180,
+              "exam_date": null,
+              "syllabus_year": "2026-27",
+              "not_in_syllabus": [
+                "Landscape of the Soul and The Browning Version (removed from the current Hornbill)",
+                "The Ailing Planet: the Green Movement's Role (still printed in Hornbill, not in CBSE's list for the year)",
+                "Ranga's Marriage, Albert Einstein at School and The Ghat of the Only World (removed from the current Snapshots)"
+              ],
+              "links": {},
+              "papers": [],
+              "timeline": true,
+              "counts": {
+                "notes": 1,
+                "mustknow": 1,
+                "formulas": 1,
+                "questions": 1,
+                "chapters": 26
+              },
+              "exam_mode": null
             }
           ]
         },
@@ -37215,6 +37604,7 @@
     "10/maths": "data/patterns/class-10/maths.json",
     "11/biology": "data/patterns/class-11/biology.json",
     "11/chemistry": "data/patterns/class-11/chemistry.json",
+    "11/english-core": "data/patterns/class-11/english-core.json",
     "11/maths": "data/patterns/class-11/maths.json",
     "11/physics": "data/patterns/class-11/physics.json",
     "12/biology": "data/patterns/class-12/biology.json",

@@ -1,0 +1,194 @@
+{
+ "$schema": "../../../../schemas/subject.schema.json",
+ "id": "english-core",
+ "name": "English Core",
+ "code": "301",
+ "class": "11",
+ "stream": "science",
+ "syllabus_year": "2026-27",
+ "theory_marks": 80,
+ "internal_marks": 20,
+ "internal_note": "Internal assessment 20: listening 5, speaking 5, project 10 (report, script or essay 5, viva 5).",
+ "duration_minutes": 180,
+ "colour": "1F6B4A",
+ "units": [
+  {
+   "id": "A",
+   "name": "Reading Skills",
+   "colour": "1F5FAD",
+   "marks": 26,
+   "chapters": [
+    {
+     "id": "reading-unseen",
+     "number": 1,
+     "title": "Unseen passage: method and question types"
+    },
+    {
+     "id": "reading-case",
+     "number": 2,
+     "title": "Case-based / factual passage with charts"
+    },
+    {
+     "id": "note-making",
+     "number": 3,
+     "title": "Note-making and summary"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Grammar and Creative Writing",
+   "colour": "C2571A",
+   "marks": 23,
+   "chapters": [
+    {
+     "id": "grammar-gaps",
+     "number": 4,
+     "title": "Grammar: gap filling (tenses and clauses)"
+    },
+    {
+     "id": "grammar-sentences",
+     "number": 5,
+     "title": "Grammar: reordering and transformation of sentences"
+    },
+    {
+     "id": "writing-ad",
+     "number": 6,
+     "title": "Classified advertisements"
+    },
+    {
+     "id": "writing-poster",
+     "number": 7,
+     "title": "Posters"
+    },
+    {
+     "id": "writing-speech",
+     "number": 8,
+     "title": "Speech"
+    },
+    {
+     "id": "writing-debate",
+     "number": 9,
+     "title": "Debate"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "name": "Literature: Hornbill (prose)",
+   "colour": "1F6B4A",
+   "marks": 31,
+   "marks_group": "C",
+   "chapters": [
+    {
+     "id": "about-hornbill",
+     "number": 0,
+     "title": "About the book: Hornbill"
+    },
+    {
+     "id": "hornbill-01",
+     "number": 10,
+     "title": "The Portrait of a Lady"
+    },
+    {
+     "id": "hornbill-02",
+     "number": 11,
+     "title": "We're Not Afraid to Die… if We Can All Be Together"
+    },
+    {
+     "id": "hornbill-03",
+     "number": 12,
+     "title": "Discovering Tut: the Saga Continues"
+    },
+    {
+     "id": "hornbill-04",
+     "number": 13,
+     "title": "The Adventure"
+    },
+    {
+     "id": "hornbill-05",
+     "number": 14,
+     "title": "Silk Road"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "name": "Literature: Hornbill (poetry)",
+   "colour": "B0204F",
+   "marks": 31,
+   "marks_group": "C",
+   "chapters": [
+    {
+     "id": "poem-01",
+     "number": 15,
+     "title": "A Photograph"
+    },
+    {
+     "id": "poem-02",
+     "number": 16,
+     "title": "The Laburnum Top"
+    },
+    {
+     "id": "poem-03",
+     "number": 17,
+     "title": "The Voice of the Rain"
+    },
+    {
+     "id": "poem-04",
+     "number": 18,
+     "title": "Childhood"
+    },
+    {
+     "id": "poem-05",
+     "number": 19,
+     "title": "Father to Son"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "name": "Literature: Snapshots",
+   "colour": "6A3FA0",
+   "marks": 31,
+   "marks_group": "C",
+   "chapters": [
+    {
+     "id": "about-snapshots",
+     "number": 0,
+     "title": "About the book: Snapshots"
+    },
+    {
+     "id": "snapshots-01",
+     "number": 20,
+     "title": "The Summer of the Beautiful White Horse"
+    },
+    {
+     "id": "snapshots-02",
+     "number": 21,
+     "title": "The Address"
+    },
+    {
+     "id": "snapshots-03",
+     "number": 22,
+     "title": "Mother's Day"
+    },
+    {
+     "id": "snapshots-04",
+     "number": 23,
+     "title": "Birth"
+    },
+    {
+     "id": "snapshots-05",
+     "number": 24,
+     "title": "The Tale of Melon City"
+    }
+   ]
+  }
+ ],
+ "not_in_syllabus": [
+  "Landscape of the Soul and The Browning Version (removed from the current Hornbill)",
+  "The Ailing Planet: the Green Movement's Role (still printed in Hornbill, not in CBSE's list for the year)",
+  "Ranga's Marriage, Albert Einstein at School and The Ghat of the Only World (removed from the current Snapshots)"
+ ]
+}
