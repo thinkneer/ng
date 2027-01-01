@@ -15883,11 +15883,87 @@
                       "number": 1,
                       "title": "The Portrait of a Lady",
                       "unit": "C1",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Prose extract (3) · short answers (3) · a long answer (6): estimates, the school sets the paper",
+                      "summary": "Khushwant Singh · a grandmother drawn by her grandson · village, city, university: three phases · slate, sparrows, wheel, rosary · the silent kiss · the drum evening without prayer · thousands of silent sparrows",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 6,
+                        "ar": 2,
+                        "case": 5,
+                        "sa3": 8,
+                        "la5": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 9,
+                        "explain": 10,
+                        "mnemonic": 2,
+                        "steps": 2,
+                        "draw": 2,
+                        "figure": 1,
+                        "video": 1
+                      },
+                      "words": 4089,
+                      "read_minutes": 17,
+                      "book": {
+                        "file": "kehb101",
+                        "pages": [
+                          3,
+                          6
+                        ],
+                        "start_at": "M y grandmother, like everybody’s",
+                        "end_before": "Understanding the text",
+                        "drop": [
+                          "Hornbill"
+                        ],
+                        "sections": [
+                          {
+                            "at": "M y grandmother, like everybody’s",
+                            "notes": "A face like a winter"
+                          },
+                          {
+                            "at": "My grandmother and I were",
+                            "notes": "The village: bread"
+                          },
+                          {
+                            "at": "When my parents were comfortably",
+                            "notes": "The city: one room"
+                          },
+                          {
+                            "at": "When I went up to",
+                            "notes": "University: the link"
+                          },
+                          {
+                            "at": "When I decided to go",
+                            "notes": "The station: a goodbye"
+                          },
+                          {
+                            "at": "But that was not so.",
+                            "notes": "The homecoming"
+                          },
+                          {
+                            "at": "The next morning she was",
+                            "notes": "She knew before"
+                          },
+                          {
+                            "at": "We lifted her off the",
+                            "notes": "Thousands of sparrows"
+                          }
+                        ],
+                        "map": true
+                      },
+                      "cards": 12,
+                      "type_marks": {
+                        "la5": 6
+                      },
+                      "mnemonics": 3
                     },
                     {
                       "id": "hornbill-02",
@@ -16095,10 +16171,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 26
               },
               "exam_mode": null

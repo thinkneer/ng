@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English hornbill-01 The Portrait of a Lady**
+- I can now find the question of a quiet memoir by asking what the hands do: one object for each feeling gives the figure, a card and a six-mark plan. Counting quotation marks (none) proved that she is never heard directly.
+- A plot drawn as the text's own object (ten beads, one left empty) is a picture a student can redraw in five minutes.
+- One outline used twice (mountain, shawl) explains a simile faster than a paragraph.
+- Write *suggest* for what the writer only reports: silent sparrows, an untouched crumb.
+- Hornbill recipes: the drop capital splits off, so the first anchor is "M y grandmother…"; drop "Hornbill"; delete the page-border strips from the box map.
+
 **1 Jan 2027, Class 11 English set-up + About the book: Hornbill**
 - I can now build a book-name page on one true habit of the bird (food through a slit) and let the texts hang on it; three pictures (nest, casque, seed) hold ten texts better than ten reasons.
 - A count students already know (ten outfield players, 4-3-3) is a stronger hook than a made-up sentence.
