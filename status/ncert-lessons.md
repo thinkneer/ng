@@ -417,6 +417,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2027-01-01 05:35 UTC · Class 11 Maths ch-13**
+- One list of eight small numbers can carry a whole chapter when mean, median, mean deviation, variance and σ all come out clean (10, 8, 4.5, 25, 5): search for it by script before writing.
+- Statistics is the distance from the middle: draw the distances as bars, then as squares, and σ is the side of the average square. Formulas come after the picture.
+- Show why the first idea fails (deviations add up to 0); then modulus and squaring are two cures, not two recipes.
+- Box titles print in capitals: σ turns into Σ and y = ax + b into Y = AX + B. Write box titles in words and put data on the first line of the box.
+- A sum of eight terms inside a sentence tears the justified line on a phone: say the total, or use a display line.
+
 **2027-01-01 04:38 UTC · Class 11 Maths ch-12**
 - "Where is it heading?" joins both halves of the chapter: the limit asks it of a value, the derivative asks it of a slope. Compute one table (the trolley), then meet the same numbers as the hole of (x² − 1)/(x − 1).
 - Value and limit are two questions: a parking fee shows a value without a limit, a hole a limit without a value.

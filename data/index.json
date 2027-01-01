@@ -716,7 +716,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 8
+                      "mnemonics": 10
                     }
                   ]
                 },
@@ -8849,7 +8849,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 8
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-14",
@@ -12522,12 +12522,130 @@
                       "number": 13,
                       "title": "Statistics",
                       "unit": "V",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 8
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit V (with Probability) = 12 marks (CBSE 2025–26 scheme)",
+                      "summary": "How far from the middle? Range, mean deviation about mean and median, variance and standard deviation for lists, tables and classes, the shortcut method, shift and stretch, missing and wrong values.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 21,
+                        "figure": 3,
+                        "numerical": 5,
+                        "fill": 6,
+                        "video": 5,
+                        "draw": 1,
+                        "graph": 2,
+                        "derive": 1,
+                        "steps": 1,
+                        "mnemonic": 2
+                      },
+                      "words": 3956,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh113",
+                        "pages": [
+                          1,
+                          32
+                        ],
+                        "start_at": "13.1 Introduction",
+                        "end_before": "Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "13.1 Introduction",
+                            "notes": "Two lists with one average"
+                          },
+                          {
+                            "at": "13.3 Range",
+                            "notes": "The quickest measure: the range"
+                          },
+                          {
+                            "at": "13.4 Mean Deviation",
+                            "notes": "Plus and minus kill each other"
+                          },
+                          {
+                            "at": "13.4.1 Mean deviation",
+                            "notes": "First cure: drop the sign"
+                          },
+                          {
+                            "at": "Example 3 Find",
+                            "notes": "The same about the median"
+                          },
+                          {
+                            "at": "13.4.2 Mean deviation",
+                            "notes": "When values repeat"
+                          },
+                          {
+                            "at": "Example 5 Find",
+                            "notes": "Count up to the middle"
+                          },
+                          {
+                            "at": "Example 6 Find",
+                            "notes": "A class is represented by its middle"
+                          },
+                          {
+                            "at": "Shortcut method for",
+                            "notes": "Make the numbers small"
+                          },
+                          {
+                            "at": "Example 7 Calculate",
+                            "notes": "Where in the class is the median?"
+                          },
+                          {
+                            "at": "13.4.3 Limitations",
+                            "notes": "Second cure: square it"
+                          },
+                          {
+                            "at": "13.5.1 Standard",
+                            "notes": "Back to minutes"
+                          },
+                          {
+                            "at": "13.5.2 Standard",
+                            "notes": "Variance from a table"
+                          },
+                          {
+                            "at": "Another formula for",
+                            "notes": "A shorter way to the variance"
+                          },
+                          {
+                            "at": "13.5.4",
+                            "notes": "The shortcut for classes"
+                          },
+                          {
+                            "at": "Example 13 The",
+                            "notes": "Move and stretch"
+                          },
+                          {
+                            "at": "Example14 The",
+                            "notes": "Two numbers are missing"
+                          },
+                          {
+                            "at": "Example 16 The",
+                            "notes": "A wrong number in the list"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-14",
@@ -12570,10 +12688,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 12,
-                "mustknow": 12,
-                "formulas": 12,
-                "questions": 12,
+                "notes": 13,
+                "mustknow": 13,
+                "formulas": 13,
+                "questions": 13,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -22050,7 +22168,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 8
+                      "mnemonics": 10
                     }
                   ]
                 },
