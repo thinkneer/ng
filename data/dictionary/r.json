@@ -3624,6 +3624,30 @@
    ]
   },
   {
+   "id": "right-hand-limit",
+   "word": "right-hand limit",
+   "kind": "term",
+   "pos": "noun",
+   "say": "RITE-hand LIM-it",
+   "short": "the value a function approaches as x comes in from the right",
+   "senses": [
+    {
+     "meaning": "The number that f(x) heads for as x gets close to a point through larger values only.",
+     "example": "For [x] the right-hand limit at 3 is 3, the left-hand limit is 2.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "On a number line larger numbers lie to the right.",
+   "tip": "Written with a small plus: x → a⁺. It has nothing to do with positive numbers.",
+   "related": [
+    "left-hand-limit",
+    "limit"
+   ]
+  },
+  {
    "id": "right-hand-thumb-rule",
    "word": "right-hand thumb rule",
    "kind": "term",
@@ -4364,6 +4388,7 @@
      "example": "If the radius of a circle grows at 2 cm/s, its area's rate of change at r = 5 cm is 20π cm²/s.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }

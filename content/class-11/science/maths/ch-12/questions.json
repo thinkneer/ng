@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-12-q01",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "${\\lim\\limits_{x\\to2}\\dfrac{x^4-16}{x-2}}$ is",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "64"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Power quotient with n = 4 and a = 2: ${4\\cdot2^3=32}$",
+  "hint": "16 is a power of 2.",
+  "topic": "Limits of powers",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q02",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "${\\lim\\limits_{x\\to0}\\dfrac{\\tan3x}{\\sin5x}}$ is",
+  "options": [
+   "1",
+   "${\\dfrac35}$",
+   "${\\dfrac53}$",
+   "0"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Near 0, tan 3x behaves like 3x and sin 5x like 5x.",
+  "hint": "Make the angles match.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q03",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Let ${f(x)=x+1}$ for ${x<1}{,}$ ${f(1)=5}$ and ${f(x)=3-x}$ for ${x>1}.$ Then the limit of f at 1 is",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "not existing"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Left: 1 + 1 = 2. Right: 3 − 1 = 2. The value 5 plays no part.",
+  "hint": "Look left and right, not at the point.",
+  "topic": "One-sided limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q04",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The derivative of ${\\sqrt x}$ at ${x=4}$ is",
+  "options": [
+   "${\\dfrac12}$",
+   "${\\dfrac14}$",
+   "2",
+   "${\\dfrac18}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\dfrac1{2\\sqrt x}=\\dfrac1{2\\cdot2}=\\dfrac14}$",
+  "hint": "Write the root as a power.",
+  "topic": "Power rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q05",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If f(x) = x cos x, then f′(0) is",
+  "options": [
+   "0",
+   "−1",
+   "π",
+   "1"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** f′(x) = cos x − x sin x, and at 0 this is 1 − 0 = 1.",
+  "hint": "Product rule first, then put 0 in.",
+  "topic": "Product rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q06",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${\\lim\\limits_{x\\to0}\\dfrac{1-\\cos x}x}$ is",
+  "options": [
+   "0",
+   "1",
+   "${\\dfrac12}$",
+   "not existing"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${\\dfrac{2\\sin^2\\frac x2}x=\\dfrac{\\sin\\frac x2}{\\frac x2}\\cdot\\sin\\frac x2\\to1\\cdot0=0}$",
+  "hint": "Use the half angle.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q07",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "${\\lim\\limits_{x\\to3}\\dfrac{|x-3|}{x-3}}$",
+  "options": [
+   "is 1",
+   "is −1",
+   "is 0",
+   "does not exist"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Right of 3 the fraction is 1, left of 3 it is −1.",
+  "hint": "Write |x − 3| without bars on each side.",
+  "topic": "One-sided limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q08",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A body moves with ${s=t^3}$ (s in metres, t in seconds). Its speed at ${t=2}$ s is",
+  "options": [
+   "4 m/s",
+   "8 m/s",
+   "12 m/s",
+   "6 m/s"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The derivative is 3t², and ${3\\cdot4=12}.$ The value 4 is only the average over the first 2 seconds.",
+  "hint": "Speed at a moment is a derivative.",
+  "topic": "Derivative as a rate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q09",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The derivative of sec x at ${x=\\dfrac\\pi4}$ is",
+  "options": [
+   "1",
+   "${\\sqrt2}$",
+   "2",
+   "${-\\sqrt2}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\sec x\\tan x=\\sqrt2\\cdot1}$",
+  "hint": "sec x tan x.",
+  "topic": "Trigonometric derivatives",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q10",
+  "chapter": "ch-12",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The tangent to ${y=x^2-4x+1}$ is horizontal at",
+  "options": [
+   "x = 2",
+   "x = 0",
+   "x = 4",
+   "x = −2"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Horizontal means slope 0: 2x − 4 = 0.",
+  "hint": "Which slope has a horizontal line?",
+  "topic": "Slope of a tangent",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q11",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** ${\\lim\\limits_{x\\to1}\\dfrac{x^2-1}{x-1}}$ exists, although the fraction has no value at 1.<br>**Reason (R):** The limit at a depends only on values of f near a, not on f(a).",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** The limit is 2. R says exactly why the missing value does no harm.",
+  "hint": "Which points does a limit ask?",
+  "topic": "Idea of a limit",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q12",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The derivative of sin 2x is cos 2x.<br>**Reason (R):** The derivative of sin x is cos x.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** sin 2x = 2 sin x cos x has the derivative 2 cos²x − 2 sin²x = 2 cos 2x. So A is false. R is true.",
+  "hint": "Write sin 2x as a product.",
+  "topic": "Trigonometric derivatives",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q13",
+  "chapter": "ch-12",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The greatest integer function [x] has no limit at 2.<br>**Reason (R):** A function has no limit at a point where it has no value.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Left limit 1, right limit 2, so A is true. R is false: (x² − 1)/(x − 1) has no value at 1 and still the limit 2.",
+  "hint": "Test R with the line that has a hole.",
+  "topic": "One-sided limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q14",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to3}\\dfrac{x^3-27}{x^2-9}}.$",
+  "scheme": [
+   {
+    "step": "Factorised",
+    "marks": 1
+   },
+   {
+    "step": "9/2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nPutting 3 in gives <u>the form 0/0</u>. Factorise:\n\n$$\\begin{aligned}&\\lim_{x\\to3}\\frac{(x-3)(x^2+3x+9)}{(x-3)(x+3)}\\\\&=\\lim_{x\\to3}\\frac{x^2+3x+9}{x+3}=\\frac{27}6\\end{aligned}$$\n\n$$\\boxed{\\frac92}$$\n\n:::tip Your answer must contain\n- the remark 0/0\n- both factorisations\n- “lim” until the number is put in\n:::\n\n**Marks are lost for:** cancelling without writing lim, or a wrong middle term in x² + 3x + 9.",
+  "hint": "x = 3 makes both parts 0. Which factor is guilty?",
+  "topic": "Limits by factorising",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q15",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to0}\\dfrac{\\sqrt{1+3x}-1}x}.$",
+  "scheme": [
+   {
+    "step": "Conjugate used",
+    "marks": 1
+   },
+   {
+    "step": "3/2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Multiply above and below by the conjugate:</u>\n\n$$\\begin{aligned}&\\lim_{x\\to0}\\frac{(1+3x)-1}{x\\,(\\sqrt{1+3x}+1)}\\\\&=\\lim_{x\\to0}\\frac3{\\sqrt{1+3x}+1}\\end{aligned}$$\n\n$$\\boxed{\\frac32}$$\n\n:::tip Your answer must contain\n- the conjugate above and below\n- x cancelled\n- the value 3/2\n:::\n\n**Marks are lost for:** multiplying only the upper part by the conjugate.",
+  "hint": "Get rid of the root in the upper part.",
+  "topic": "Limits with roots",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q16",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to0}\\dfrac{1-\\cos4x}{x\\tan x}}.$",
+  "scheme": [
+   {
+    "step": "2 sin² 2x and matched angles",
+    "marks": 1
+   },
+   {
+    "step": "8",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>${1-\\cos4x=2\\sin^22x}$</u>\n\n$$\\begin{aligned}&\\frac{2\\sin^22x}{x\\tan x}\\\\&=2\\cdot4\\left(\\frac{\\sin2x}{2x}\\right)^2\\cdot\\frac x{\\tan x}\\end{aligned}$$\n\nEach bracket tends to 1:\n\n$$\\boxed{8}$$\n\n:::tip Your answer must contain\n- the half-angle formula\n- matched angles\n- the factor 4 from (2x)²\n:::\n\n**Marks are lost for:** forgetting to square the 2 in 2x.",
+  "hint": "Half of 4x is 2x.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q17",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find f′(3) for ${f(x)=x^2-4x}$ from the definition.",
+  "scheme": [
+   {
+    "step": "Quotient 2 + h",
+    "marks": 1
+   },
+   {
+    "step": "Limit 2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\begin{aligned}f(3+h)&=(3+h)^2-4(3+h)\\\\&=-3+2h+h^2\\end{aligned}$$\n\nWith ${f(3)=-3}{:}$\n\n$$\\frac{f(3+h)-f(3)}h=2+h$$\n\n$$\\boxed{f'(3)=\\lim_{h\\to0}(2+h)=2}$$\n\n:::tip Your answer must contain\n- f(3 + h) worked out\n- the quotient\n- the limit\n:::\n\n**Marks are lost for:** using the power rule when the definition is asked for.",
+  "hint": "Four steps: a + h, minus, divide, let h go to 0.",
+  "topic": "First principle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q18",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Differentiate ${\\dfrac{2x+5}{x-3}}.$",
+  "scheme": [
+   {
+    "step": "Rule applied",
+    "marks": 1
+   },
+   {
+    "step": "Simplified",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n<u>Quotient rule</u> with ${u=2x+5}$ and ${v=x-3}{:}$\n\n$$\\frac{2(x-3)-(2x+5)\\cdot1}{(x-3)^2}$$\n\n$$\\boxed{-\\frac{11}{(x-3)^2}}$$\n\n:::tip Your answer must contain\n- the rule with the numbers in it\n- a bracket after the minus\n:::\n\n**Marks are lost for:** −6 + 5 in place of −6 − 5.",
+  "hint": "Low d-high minus high d-low.",
+  "topic": "Quotient rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q19",
+  "chapter": "ch-12",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to\\pi}\\dfrac{\\sin x}{\\pi-x}}.$",
+  "scheme": [
+   {
+    "step": "Substitution",
+    "marks": 1
+   },
+   {
+    "step": "1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nPut <u>${y=\\pi-x}$</u>. Then ${x\\to\\pi}$ means ${y\\to0}{,}$ and\n\n$$\\sin x=\\sin(\\pi-y)=\\sin y$$\n\n$$\\lim_{y\\to0}\\frac{\\sin y}y=\\boxed{1}$$\n\n:::tip Your answer must contain\n- the new letter and where it goes\n- sin(π − y) = sin y\n:::\n\n**Marks are lost for:** using the sine limit although x does not tend to 0.",
+  "hint": "Move the point π to 0.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q20",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the derivative of ${\\dfrac1{x+2}}$ from first principle.",
+  "scheme": [
+   {
+    "step": "Definition written for this f",
+    "marks": 1
+   },
+   {
+    "step": "One fraction, h cancelled",
+    "marks": 1
+   },
+   {
+    "step": "Result",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n<u>Definition:</u>\n\n$$f'(x)=\\lim_{h\\to0}\\frac1h\\left(\\frac1{x+h+2}-\\frac1{x+2}\\right)$$\n\nOne fraction bar:\n\n$$=\\lim_{h\\to0}\\frac1h\\cdot\\frac{(x+2)-(x+h+2)}{(x+h+2)(x+2)}$$\n\n$$=\\lim_{h\\to0}\\frac{-1}{(x+h+2)(x+2)}$$\n\n$$\\boxed{f'(x)=-\\frac1{(x+2)^2}}$$\n\nfor ${x\\ne-2}.$\n\n:::tip Your answer must contain\n- the definition with f put in\n- the step where h cancels\n- the limit\n:::\n\n**Marks are lost for:** losing the minus sign when the bracket x + h + 2 is subtracted.",
+  "hint": "Bring the two fractions over one bar.",
+  "topic": "First principle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q21",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A function has three rules: ${f(x)=2x+a}$ for ${x<0}{,}$ ${f(0)=b}$ and ${f(x)=x^2+3}$ for ${x>0}.$<br>(a) For which a does the limit at 0 exist? (b) Does b matter for (a)? (c) For which b is the limit equal to f(0)?",
+  "scheme": [
+   {
+    "step": "Both one-sided limits",
+    "marks": 1
+   },
+   {
+    "step": "a = 3",
+    "marks": 1
+   },
+   {
+    "step": "b does not matter; b = 3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n**Left:** ${\\lim\\limits_{x\\to0^-}(2x+a)=a}$\n\n**Right:** ${\\lim\\limits_{x\\to0^+}(x^2+3)=3}$\n\n**(a)** The limit exists if both agree: <mark>a = 3</mark>.\n\n**(b)** <u>No.</u> A limit never asks for the value at the point itself.\n\n**(c)** The limit is 3, so <mark>b = 3</mark>.\n\n:::tip Your answer must contain\n- both one-sided limits, each with its own rule\n- the reason in (b)\n:::\n\n**Marks are lost for:** putting b into the equation for the limit.",
+  "hint": "Each side has its own rule.",
+  "topic": "One-sided limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q22",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the derivative of cos x from first principle.",
+  "scheme": [
+   {
+    "step": "Definition and formula",
+    "marks": 1
+   },
+   {
+    "step": "sin(h/2) over h/2",
+    "marks": 1
+   },
+   {
+    "step": "−sin x",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n$$f'(x)=\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}h$$\n\n<u>${\\cos A-\\cos B=-2\\sin\\frac{A+B}2\\sin\\frac{A-B}2}$</u>\n\n$$=\\lim_{h\\to0}\\frac{-2\\sin\\left(x+\\frac h2\\right)\\sin\\frac h2}h$$\n\n$$=\\lim_{h\\to0}-\\sin\\left(x+\\tfrac h2\\right)\\cdot\\frac{\\sin\\frac h2}{\\frac h2}$$\n\nThe last factor tends to 1:\n\n$$\\boxed{f'(x)=-\\sin x}$$\n\n:::tip Your answer must contain\n- the definition\n- the formula for cos A − cos B with its minus\n- the sine limit named\n:::\n\n**Marks are lost for:** a missing minus sign in the formula.",
+  "hint": "A difference of two cosines becomes a product.",
+  "topic": "First principle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q23",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to0}\\dfrac{3x+\\sin2x}{2x+\\sin3x}}.$",
+  "scheme": [
+   {
+    "step": "Divided by x",
+    "marks": 1
+   },
+   {
+    "step": "Limits 2 and 3",
+    "marks": 1
+   },
+   {
+    "step": "1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nThe form is 0/0. <u>Divide above and below by x:</u>\n\n$$\\lim_{x\\to0}\\frac{3+\\frac{\\sin2x}x}{2+\\frac{\\sin3x}x}$$\n\nNow ${\\dfrac{\\sin2x}x\\to2}$ and ${\\dfrac{\\sin3x}x\\to3}{,}$ so\n\n$$\\frac{3+2}{2+3}=\\boxed{1}$$\n\n:::tip Your answer must contain\n- the division by x\n- both sine limits with matched angles\n:::\n\n**Marks are lost for:** cancelling 3x against sin 3x.",
+  "hint": "Every term is about a number times x.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q24",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Differentiate ${\\dfrac{1-\\cos x}{1+\\cos x}}.$",
+  "scheme": [
+   {
+    "step": "u′ and v′",
+    "marks": 1
+   },
+   {
+    "step": "Rule applied",
+    "marks": 1
+   },
+   {
+    "step": "Simplified",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n${u=1-\\cos x}{,}$ ${u'=\\sin x}$<br>${v=1+\\cos x}{,}$ ${v'=-\\sin x}$\n\n<u>Quotient rule:</u>\n\n$$\\frac{\\sin x(1+\\cos x)+\\sin x(1-\\cos x)}{(1+\\cos x)^2}$$\n\nThe products with cos x cancel:\n\n$$\\boxed{\\frac{2\\sin x}{(1+\\cos x)^2}}$$\n\n:::tip Your answer must contain\n- u′ and v′ with the right signs\n- the line with the rule\n- the simplified result\n:::\n\n**Marks are lost for:** v′ = sin x in place of −sin x.",
+  "hint": "Two minus signs meet. What happens?",
+  "topic": "Quotient rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q25",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The curve ${y=x^3-3x^2-9x+5}$ is given.<br>(a) Find the slope at ${x=0}.$ (b) Where is the tangent horizontal? (c) Is the curve rising or falling at ${x=1}$?",
+  "scheme": [
+   {
+    "step": "Derivative and slope −9",
+    "marks": 1
+   },
+   {
+    "step": "x = 3 and x = −1",
+    "marks": 1
+   },
+   {
+    "step": "Falling, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n$$y'=3x^2-6x-9=3(x-3)(x+1)$$\n\n**(a)** At ${x=0}{:}$ <mark>slope −9</mark>\n\n**(b)** <u>Horizontal means slope 0:</u>\n\n$$\\boxed{x=3\\ \\text{ or }\\ x=-1}$$\n\n**(c)** At ${x=1}{:}$ ${3-6-9=-12<0}{,}$ so it is <mark>falling</mark>.\n\n:::tip Your answer must contain\n- the derivative, factorised\n- slope 0 for “horizontal”\n- the sign with its meaning\n:::\n\n**Marks are lost for:** putting x into y in place of y′.",
+  "hint": "All three parts need y′.",
+  "topic": "Slope of a tangent",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q26",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Evaluate ${\\lim\\limits_{x\\to0}\\dfrac{e^{4x}-1}{\\sin2x}}.$",
+  "scheme": [
+   {
+    "step": "Both parts matched",
+    "marks": 1
+   },
+   {
+    "step": "Standard limits named",
+    "marks": 1
+   },
+   {
+    "step": "2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n<u>Match both parts:</u>\n\n$$\\frac{e^{4x}-1}{4x}\\cdot\\frac{2x}{\\sin2x}\\cdot\\frac{4x}{2x}$$\n\nAs ${x\\to0}{,}$ also ${4x\\to0}$ and ${2x\\to0}.$ The first two factors tend to 1:\n\n$$1\\cdot1\\cdot2=\\boxed{2}$$\n\n:::tip Your answer must contain\n- 4x below the exponential part\n- 2x matched with the sine\n- the left-over factor 2\n:::\n\n**Marks are lost for:** the answer 1, without the left-over factor.",
+  "hint": "Two standard limits in one fraction.",
+  "topic": "Exponential limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q27",
+  "chapter": "ch-12",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Differentiate ${(x-1)(x+2)^2}$ with the product rule and factorise the result.",
+  "scheme": [
+   {
+    "step": "v′ = 2x + 4",
+    "marks": 1
+   },
+   {
+    "step": "Product rule",
+    "marks": 1
+   },
+   {
+    "step": "3x(x + 2)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n${u=x-1}{,}$ ${u'=1}$\n\n${v=(x+2)^2=x^2+4x+4}{,}$ ${v'=2x+4}$\n\n$$\\begin{aligned}&(x+2)^2+(x-1)\\cdot2(x+2)\\\\&=(x+2)\\,(x+2+2x-2)\\end{aligned}$$\n\n$$\\boxed{3x\\,(x+2)}$$\n\n**Check:** multiplied out the function is ${x^3+3x^2-4}{,}$ with the derivative ${3x^2+6x}.$ ✓\n\n:::tip Your answer must contain\n- (x + 2)² multiplied out before differentiating\n- the common factor x + 2\n:::\n\n**Marks are lost for:** the derivative of (x + 2)² taken as 2 without the bracket.",
+  "hint": "Open the square first.",
+  "topic": "Product rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q28",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Prove that ${\\dfrac{\\sin x}x}$ tends to 1 as x tends to 0, x in radians. Use it to find ${\\lim\\limits_{x\\to0}\\dfrac{\\sin5x}{\\tan2x}}.$",
+  "scheme": [
+   {
+    "step": "Labelled figure",
+    "marks": 1
+   },
+   {
+    "step": "Three areas",
+    "marks": 1
+   },
+   {
+    "step": "Double inequality",
+    "marks": 1
+   },
+   {
+    "step": "Sandwich theorem, result",
+    "marks": 1
+   },
+   {
+    "step": "5/2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 10 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"Unit circle with a small triangle, a sector and a big triangle\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,206 L240,206 L240,49.7 Z\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"none\"/><path d=\"M40,206 L240,206 L240,201.6 L239.8,197.2 L239.6,192.7 L239.2,188.3 L238.8,183.9 L238.2,179.5 L237.6,175.2 L236.9,170.8 L236.1,166.5 L235.1,162.1 L234.1,157.8 L233,153.6 L231.8,149.3 L230.5,145.1 L229.1,140.9 L227.6,136.7 L226,132.6 L224.4,128.5 L222.6,124.4 L220.8,120.4 L218.8,116.4 L216.8,112.5 L214.7,108.6 L212.5,104.8 L210.2,101 L207.9,97.3 L205.4,93.6 L202.9,90 L200.3,86.4 L197.6,82.9 Z\" class=\"uf\" fill-opacity=\"0.22\" stroke=\"none\"/><path d=\"M40,206 L240,206 L197.6,82.9 Z\" fill=\"#E0B400\" fill-opacity=\"0.35\" stroke=\"none\"/><path d=\"M40,206 L240,206 L240,49.7 Z\" stroke-width=\"1.8\"/><path d=\"M240,206 L240,201.6 L239.8,197.2 L239.6,192.7 L239.2,188.3 L238.8,183.9 L238.2,179.5 L237.6,175.2 L236.9,170.8 L236.1,166.5 L235.1,162.1 L234.1,157.8 L233,153.6 L231.8,149.3 L230.5,145.1 L229.1,140.9 L227.6,136.7 L226,132.6 L224.4,128.5 L222.6,124.4 L220.8,120.4 L218.8,116.4 L216.8,112.5 L214.7,108.6 L212.5,104.8 L210.2,101 L207.9,97.3 L205.4,93.6 L202.9,90 L200.3,86.4 L197.6,82.9\" class=\"u\" stroke-width=\"3\"/><path d=\"M240,206 L197.6,82.9\" stroke=\"#E0B400\" stroke-width=\"2.4\"/><path d=\"M197.6,82.9 L197.6,206\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><path d=\"M231,206 L231,197 L240,197\" stroke-width=\"1.1\"/><path d=\"M74,206 L73.9,204.1 L73.8,202.2 L73.5,200.4 L73.2,198.5 L72.7,196.7 L72.1,194.9 L71.5,193.2 L70.7,191.5 L69.9,189.8 L68.9,188.2 L67.9,186.6 L66.8,185.1\" stroke-width=\"1.4\"/><text x=\"28\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">O</text><text x=\"244\" y=\"223\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">A</text><text x=\"244\" y=\"42.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"188.6\" y=\"73.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">C</text><text x=\"197.6\" y=\"223\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">D</text><text x=\"88\" y=\"197\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">x</text><text x=\"134\" y=\"223\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text><text x=\"250\" y=\"117.9\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">tan x</text><text x=\"189.6\" y=\"164.4\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">sin x</text></svg>\n<figcaption>Unit circle with triangle OAC, sector OAC and triangle OAB.</figcaption>\n</figure>\n\nLet ${0<x<\\frac\\pi2}.$ In the unit circle <u>CD = sin x and AB = tan x</u>. Compare the areas:\n\n$$\\tfrac12\\sin x<\\tfrac12x<\\tfrac12\\tan x$$\n\nDivide by ${\\frac12\\sin x>0}$ and turn over:\n\n$$\\cos x<\\frac{\\sin x}x<1$$\n\nFor negative x all three terms stay the same. As ${x\\to0}{,}$ ${\\cos x\\to1}.$ <mark>By the sandwich theorem</mark>\n\n$$\\boxed{\\lim_{x\\to0}\\frac{\\sin x}x=1}$$\n\n**Application:**\n\n$$\\frac{\\sin5x}{5x}\\cdot\\frac{2x}{\\tan2x}\\cdot\\frac{5x}{2x}\\to\\boxed{\\frac52}$$\n\n:::tip Your answer must contain\n- the labelled figure\n- three areas in the right order\n- the name of the theorem\n- matched angles in the second part\n:::\n\n**Marks are lost for:** a proof without the figure, or a sign that is not turned when the fractions are turned over.",
+  "hint": "A small triangle, a sector, a big triangle.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q29",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the derivative of tan x from first principle. Then find the derivative of x tan x at ${x=\\dfrac\\pi4}.$",
+  "scheme": [
+   {
+    "step": "Definition, sine over cosine",
+    "marks": 1
+   },
+   {
+    "step": "sin h in the upper part",
+    "marks": 1
+   },
+   {
+    "step": "sec² x",
+    "marks": 1
+   },
+   {
+    "step": "Product rule",
+    "marks": 1
+   },
+   {
+    "step": "1 + π/2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 10 minutes.*\n\n$$\\frac{\\tan(x+h)-\\tan x}h$$\n\n<u>Write both as sine over cosine and use one bar:</u>\n\n$$\\begin{aligned}&\\frac{\\sin(x+h)\\cos x-\\cos(x+h)\\sin x}{h\\,\\cos(x+h)\\cos x}\\\\&=\\frac{\\sin h}h\\cdot\\frac1{\\cos(x+h)\\cos x}\\end{aligned}$$\n\nbecause the upper part is ${\\sin(x+h-x)}.$ Let ${h\\to0}{:}$\n\n$$1\\cdot\\frac1{\\cos^2x}$$\n\n$$\\boxed{(\\tan x)'=\\sec^2x}$$\n\n**Second part,** product rule:\n\n$$(x\\tan x)'=\\tan x+x\\sec^2x$$\n\nAt ${\\frac\\pi4}{:}$ ${\\tan\\frac\\pi4=1}$ and ${\\sec^2\\frac\\pi4=2}.$\n\n$$\\boxed{1+\\frac\\pi2\\approx2.57}$$\n\n:::tip Your answer must contain\n- the definition\n- sin(A − B) recognised\n- the sine limit named\n- product rule before putting in\n:::\n\n**Marks are lost for:** differentiating x tan x as 1 · sec² x.",
+  "hint": "The upper part is a sin(A − B).",
+  "topic": "First principle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q30",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "(a) Prove the product rule ${(uv)'=u'v+uv'}$ from the definition. (b) Explain it with a rectangle. (c) Use it to get the derivative of x³ from those of x and x².",
+  "scheme": [
+   {
+    "step": "Term put in and taken out",
+    "marks": 1
+   },
+   {
+    "step": "Two quotients",
+    "marks": 1
+   },
+   {
+    "step": "Limit, rule",
+    "marks": 1
+   },
+   {
+    "step": "Rectangle explained",
+    "marks": 1
+   },
+   {
+    "step": "3x²",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 10 minutes.*\n\n**(a)** Write u, v for the values at x and U, V for those at x + h. <u>Put in and take out u V:</u>\n\n$$\\begin{aligned}\\frac{UV-uv}h&=\\frac{UV-uV+uV-uv}h\\\\&=\\frac{U-u}h\\,V+u\\,\\frac{V-v}h\\end{aligned}$$\n\nAs ${h\\to0}{:}$ the quotients tend to u′ and v′, and V tends to v.\n\n$$\\boxed{(uv)'=u'v+uv'}$$\n\n**(b)**\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"A rectangle u by v that grows on two sides\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M70,52 L240,52 L240,156 L70,156 Z\" class=\"uf\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M70,52 L240,52 L240,156 L70,156 Z\" class=\"u\" stroke-width=\"2\"/><path d=\"M70,30 L240,30 L240,52 L70,52 Z\" fill=\"#E0B400\" fill-opacity=\"0.55\" stroke=\"none\"/><path d=\"M70,30 L240,30 L240,52 L70,52 Z\" stroke-width=\"1.3\"/><path d=\"M240,52 L270,52 L270,156 L240,156 Z\" fill=\"#E0B400\" fill-opacity=\"0.55\" stroke=\"none\"/><path d=\"M240,52 L270,52 L270,156 L240,156 Z\" stroke-width=\"1.3\"/><path d=\"M240,30 L270,30 L270,52 L240,52 Z\" stroke-width=\"1.3\"/><text x=\"155\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">u · v</text><text x=\"155\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">u · Δv</text><text transform=\"translate(250.5,104.0) rotate(90)\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">v · Δu</text><text x=\"155\" y=\"173\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">u</text><text x=\"255\" y=\"173\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Δu</text><text x=\"58\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">v</text><text x=\"56\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Δv</text><text x=\"276\" y=\"45\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">tiny</text></svg>\n<figcaption>A rectangle u by v whose sides grow.</figcaption>\n</figure>\n\nThe new area is <mark>two strips</mark>, v · Δu and u · Δv. The tiny corner has two small factors and fades away.\n\n**(c)** With ${u=x}$ and ${v=x^2}{:}$\n\n$$1\\cdot x^2+x\\cdot2x=\\boxed{3x^2}$$\n\n:::tip Your answer must contain\n- the term that is put in and taken out\n- a word on V → v\n- the two strips in the sketch\n:::\n\n**Marks are lost for:** starting with the rule that has to be proved.",
+  "hint": "Change one factor at a time.",
+  "topic": "Product rule",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q31",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "The function has three rules: ${f(x)=ax+b}$ for ${x\\le-1}{,}$ ${f(x)=x^2}$ for ${-1<x<2}$ and ${f(x)=bx-a}$ for ${x\\ge2}.$ Find a and b so that the limits at −1 and at 2 both exist. Write these limits and the final rules.",
+  "scheme": [
+   {
+    "step": "Equation at −1",
+    "marks": 1
+   },
+   {
+    "step": "Equation at 2",
+    "marks": 1
+   },
+   {
+    "step": "a and b",
+    "marks": 1
+   },
+   {
+    "step": "Both limits",
+    "marks": 1
+   },
+   {
+    "step": "Final rules, checked",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n**At −1:**\n\nleft: ${-a+b}{,}$ right: ${(-1)^2=1}$\n\n$$-a+b=1\\quad(1)$$\n\n**At 2:**\n\nleft: ${2^2=4}{,}$ right: ${2b-a}$\n\n$$2b-a=4\\quad(2)$$\n\n<u>(2) − (1):</u> ${b=3}{,}$ and then ${a=2}.$\n\n$$\\boxed{a=2,\\ b=3}$$\n\n**Limits:** <mark>1 at −1 and 4 at 2</mark>.\n\n**Rules:** ${2x+3}{,}$ then ${x^2}{,}$ then ${3x-2}.$ Check: ${2(-1)+3=1}$ and ${3\\cdot2-2=4}.$ ✓\n\n:::tip Your answer must contain\n- four one-sided limits\n- two equations\n- the check with the final rules\n:::\n\n**Marks are lost for:** using x² on the wrong side of −1 or 2.",
+  "hint": "Two joints, two equations.",
+  "topic": "One-sided limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q32",
+  "chapter": "ch-12",
+  "type": "la5",
+  "marks": 5,
+  "stars": 1,
+  "stem": "(a) Evaluate ${\\lim\\limits_{x\\to0}\\dfrac{\\tan x-\\sin x}{x^3}}.$ (b) Ravi says: near 0, tan x and sin x are both about x, so the limit is 0. Where is the mistake?",
+  "scheme": [
+   {
+    "step": "sin x taken out",
+    "marks": 1
+   },
+   {
+    "step": "Three factors",
+    "marks": 1
+   },
+   {
+    "step": "½",
+    "marks": 1
+   },
+   {
+    "step": "Mistake named",
+    "marks": 1
+   },
+   {
+    "step": "Test or second reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 9 minutes.*\n\n**(a)** <u>Take out sin x:</u>\n\n$$\\tan x-\\sin x=\\frac{\\sin x\\,(1-\\cos x)}{\\cos x}$$\n\nSo the fraction is\n\n$$\\frac{\\sin x}x\\cdot\\frac{1-\\cos x}{x^2}\\cdot\\frac1{\\cos x}$$\n\nThe factors tend to 1, ½ and 1:\n\n$$\\boxed{\\frac12}$$\n\n**(b)** “About x” hides a small error in each of the two. In the difference the x cancels, and <mark>only the errors are left</mark>. They are of the size of x³, exactly what stands below. So they decide the limit.\n\n**Test:** for ${x=0.1}{:}$ tan x − sin x = 0.000501, divided by 0.001 gives 0.501.\n\n:::tip Your answer must contain\n- three factors with known limits\n- why a difference is dangerous\n- a test with a number\n:::\n\n**Marks are lost for:** replacing sin x by x inside a sum or difference.",
+  "hint": "Get a product before you use known limits.",
+  "topic": "Trigonometric limits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q33",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A medicine in the blood.** After a tablet the amount of a medicine in the blood is modelled by ${C(t)=\\dfrac{4t}{t^2+1}}{,}$ with C in mg per litre and t in hours.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find C(1) and C(2).",
+    "marks": 1,
+    "model_answer": "${C(1)=}$ <mark>2 mg/L</mark>, ${C(2)=\\dfrac85=}$ <mark>1.6 mg/L</mark>",
+    "scheme": [
+     {
+      "step": "Both values",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What does C′(t) describe, and what is its unit?",
+    "marks": 1,
+    "model_answer": "How fast the amount is changing at that moment, in <mark>mg per litre per hour</mark>.",
+    "scheme": [
+     {
+      "step": "Meaning and unit",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find C′(t) and the time when the amount is highest.<br>**OR** Find C′(2) and say in words what it tells.",
+    "marks": 2,
+    "model_answer": "$$C'(t)=\\frac{4(t^2+1)-4t\\cdot2t}{(t^2+1)^2}=\\frac{4(1-t^2)}{(t^2+1)^2}$$\n\nZero at <mark>t = 1 hour</mark>: before it C rises, after it C falls.\n\n**OR** ${C'(2)=\\dfrac{4(1-4)}{25}=}$ <mark>−0.48</mark>: two hours after the tablet the amount is falling by about 0.48 mg per litre each hour.",
+    "scheme": [
+     {
+      "step": "Derivative by the quotient rule",
+      "marks": 1
+     },
+     {
+      "step": "t = 1 (or: −0.48 with its meaning)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** ${C(1)=}$ <mark>2 mg/L</mark>, ${C(2)=\\dfrac85=}$ <mark>1.6 mg/L</mark>\n\n**(ii)** How fast the amount is changing at that moment, in <mark>mg per litre per hour</mark>.\n\n**(iii)** $$C'(t)=\\frac{4(t^2+1)-4t\\cdot2t}{(t^2+1)^2}=\\frac{4(1-t^2)}{(t^2+1)^2}$$\n\nZero at <mark>t = 1 hour</mark>: before it C rises, after it C falls.\n\n**OR** ${C'(2)=\\dfrac{4(1-4)}{25}=}$ <mark>−0.48</mark>: two hours after the tablet the amount is falling by about 0.48 mg per litre each hour.\n\n:::tip Your answer must contain\n- the quotient rule in full\n- units\n- the meaning of the sign\n:::\n\n**Marks are lost for:** leaving out the unit, or reading −0.48 as an amount.",
+  "hint": "Highest point: the slope is zero.",
+  "topic": "Derivative as a rate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q34",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A ball in the air.** A ball is thrown straight up. Its height after t seconds is ${h(t)=20t-5t^2}$ metres.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the average velocity between t = 1 and t = 1.1.",
+    "marks": 1,
+    "model_answer": "${h(1)=15}$ and ${h(1.1)=15.95}{:}$ ${\\dfrac{0.95}{0.1}=}$ <mark>9.5 m/s</mark>",
+    "scheme": [
+     {
+      "step": "9.5 m/s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the velocity at t = 1 with the derivative.",
+    "marks": 1,
+    "model_answer": "${h'(t)=20-10t}{,}$ so ${h'(1)=}$ <mark>10 m/s</mark>",
+    "scheme": [
+     {
+      "step": "10 m/s",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "When is the ball at its highest point, and how high is it?<br>**OR** With which velocity does it come back to the ground?",
+    "marks": 2,
+    "model_answer": "${20-10t=0}$ gives <mark>t = 2 s</mark>, and ${h(2)=40-20=}$ <mark>20 m</mark>\n\n**OR** ${h=0}$ at ${t=4}$ s, and ${h'(4)=20-40=}$ <mark>−20 m/s</mark>, that is 20 m/s downwards.",
+    "scheme": [
+     {
+      "step": "t = 2 s (or: t = 4 s)",
+      "marks": 1
+     },
+     {
+      "step": "20 m (or: −20 m/s)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** ${h(1)=15}$ and ${h(1.1)=15.95}{:}$ ${\\dfrac{0.95}{0.1}=}$ <mark>9.5 m/s</mark>\n\n**(ii)** ${h'(t)=20-10t}{,}$ so ${h'(1)=}$ <mark>10 m/s</mark>\n\n**(iii)** ${20-10t=0}$ gives <mark>t = 2 s</mark>, and ${h(2)=40-20=}$ <mark>20 m</mark>\n\n**OR** ${h=0}$ at ${t=4}$ s, and ${h'(4)=20-40=}$ <mark>−20 m/s</mark>, that is 20 m/s downwards.\n\n:::tip Your answer must contain\n- the difference quotient in (i)\n- h′(t) written down once\n- the sign explained\n:::\n\n**Marks are lost for:** h(2)/2 as the velocity at 2 seconds.",
+  "hint": "At the top the velocity is zero for a moment.",
+  "topic": "Derivative as a rate",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-12-q35",
+  "chapter": "ch-12",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A ramp without a bump.** A skate ramp has the side view ${y=\\dfrac{x^2}4}$ for ${0\\le x\\le2}.$ For ${x>2}$ it goes on as a straight line ${y=mx+c}$ (metres).",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the limit of y at 2 from the left.",
+    "marks": 1,
+    "model_answer": "${\\dfrac{2^2}4=}$ <mark>1</mark>",
+    "scheme": [
+     {
+      "step": "1",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Which condition makes sure that there is no step at x = 2?",
+    "marks": 1,
+    "model_answer": "Both one-sided limits agree: <mark>2m + c = 1</mark>",
+    "scheme": [
+     {
+      "step": "2m + c = 1",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find m and c so that there is no kink either.<br>**OR** A builder takes y = 2x − 3. Is there a step at x = 2? Is there a kink?",
+    "marks": 2,
+    "model_answer": "Equal slopes: ${\\left(\\dfrac{x^2}4\\right)'=\\dfrac x2}$ is 1 at 2, so <mark>m = 1</mark> and ${c=1-2=}$ <mark>−1</mark>\n\n**OR** ${2\\cdot2-3=1}{:}$ <mark>no step</mark>. The slopes are 1 and 2: <mark>a kink</mark>, so there is no derivative at 2.",
+    "scheme": [
+     {
+      "step": "Slopes compared",
+      "marks": 1
+     },
+     {
+      "step": "m = 1, c = −1 (or: no step, but a kink)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** ${\\dfrac{2^2}4=}$ <mark>1</mark>\n\n**(ii)** Both one-sided limits agree: <mark>2m + c = 1</mark>\n\n**(iii)** Equal slopes: ${\\left(\\dfrac{x^2}4\\right)'=\\dfrac x2}$ is 1 at 2, so <mark>m = 1</mark> and ${c=1-2=}$ <mark>−1</mark>\n\n**OR** ${2\\cdot2-3=1}{:}$ <mark>no step</mark>. The slopes are 1 and 2: <mark>a kink</mark>, so there is no derivative at 2.\n\n:::tip Your answer must contain\n- the one-sided limits\n- the two slopes\n- both conditions kept apart\n:::\n\n**Marks are lost for:** taking “no step” and “no kink” for the same thing.",
+  "hint": "A step is about heights, a kink is about slopes.",
+  "topic": "Limits and derivatives",
+  "label": "NCERT-based"
+ }
+]

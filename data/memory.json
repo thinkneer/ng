@@ -1082,6 +1082,33 @@
    "prompt": "A question asks how much water a vessel holds. Surface area or volume?"
   },
   {
+   "id": "mn-friends",
+   "title": "When does a limit exist?",
+   "trick": "**Two friends, one meeting point.**",
+   "meaning": [
+    "One comes from the **left**, one from the **right**. Only if they reach the **same height** there is a limit. Whether somebody is **at home** there, f(a), does not matter."
+   ],
+   "prompt": "Which two numbers must agree for a limit to exist, and which number does not matter?"
+  },
+  {
+   "id": "mn-quotient",
+   "title": "The order in the quotient rule",
+   "trick": "**Low d-high minus high d-low, square the low and away we go.**",
+   "meaning": [
+    "**Low** is the part below, **high** the part above, **d** means “derivative of”. Low · d(high) − high · d(low), all over low²."
+   ],
+   "prompt": "Say the quotient rule as a rhyme. What comes first, and what stands below?"
+  },
+  {
+   "id": "mn-co",
+   "title": "Which derivatives get a minus?",
+   "trick": "Every **co-** brings a **minus**.",
+   "meaning": [
+    "**co**s, **co**t and **co**sec have a minus sign. sin, tan and sec have none. And the partner gets a co- too: tan → sec², cot → −cosec²."
+   ],
+   "prompt": "Three of the six trigonometric functions have a derivative with a minus sign. Which ones?"
+  },
+  {
    "id": "origin-test",
    "title": "Which side to shade?",
    "trick": "**Ask the origin**: put $(0,0)$ in the inequality",

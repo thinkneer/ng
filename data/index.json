@@ -1184,7 +1184,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 11
+                      "mnemonics": 14
                     }
                   ]
                 },
@@ -8763,7 +8763,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 11
+                      "mnemonics": 14
                     }
                   ]
                 },
@@ -12379,12 +12379,134 @@
                       "number": 12,
                       "title": "Limits and Derivatives",
                       "unit": "IV",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 11
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit IV (this chapter alone) = 8 marks (CBSE 2025–26 scheme)",
+                      "summary": "Where is it heading? Limits from both sides, zero over zero, the sandwich and the sine limit, then the derivative as speed and as slope, first principle, the power, product and quotient rules and the derivatives of all six trigonometric functions.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 19,
+                        "fill": 7,
+                        "numerical": 4,
+                        "steps": 1,
+                        "graph": 3,
+                        "video": 6,
+                        "figure": 4,
+                        "mnemonic": 3,
+                        "derive": 2,
+                        "draw": 2
+                      },
+                      "words": 4017,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh112",
+                        "pages": [
+                          1,
+                          40
+                        ],
+                        "start_at": "12.1 Introduction",
+                        "end_before": "ÆThe expected value of the",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "12.2 Intuitive",
+                            "notes": "How fast right now?"
+                          },
+                          {
+                            "at": "12.3 Limits",
+                            "notes": "Where is it heading?"
+                          },
+                          {
+                            "at": "12.3.1 Algebra",
+                            "notes": "Limits add and multiply"
+                          },
+                          {
+                            "at": "12.3.2 Limits",
+                            "notes": "First of all, put it in"
+                          },
+                          {
+                            "at": "Example 2 Find",
+                            "notes": "Zero over zero is a question"
+                          },
+                          {
+                            "at": "Theorem 2 For",
+                            "notes": "One limit for all powers"
+                          },
+                          {
+                            "at": "12.4 Limits",
+                            "notes": "Caught between two"
+                          },
+                          {
+                            "at": "Theorem 5 The",
+                            "notes": "The angle and its sine become twins"
+                          },
+                          {
+                            "at": "Example 4 Evaluate",
+                            "notes": "Make the angles match"
+                          },
+                          {
+                            "at": "12.5 Derivatives",
+                            "notes": "The derivative at a point"
+                          },
+                          {
+                            "at": "We now present",
+                            "notes": "The slope of the tangent"
+                          },
+                          {
+                            "at": "Definition 2 Suppose",
+                            "notes": "Every point gets a slope"
+                          },
+                          {
+                            "at": "12.5.1 Algebra",
+                            "notes": "The product rule"
+                          },
+                          {
+                            "at": "Theorem 6 Derivative",
+                            "notes": "The power rule"
+                          },
+                          {
+                            "at": "12.5.2 Derivative",
+                            "notes": "Sums go term by term"
+                          },
+                          {
+                            "at": "Example 15 Find",
+                            "notes": "The quotient rule"
+                          },
+                          {
+                            "at": "Example 16 Compute",
+                            "notes": "The slope of a wave"
+                          },
+                          {
+                            "at": "Example 17 Compute",
+                            "notes": "The other four"
+                          },
+                          {
+                            "at": "Miscellaneous Examples",
+                            "notes": "All rules together"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 14
                     }
                   ]
                 },
@@ -12437,6 +12559,7 @@
                 "General and middle term of a binomial expansion: class work only (Ch 7)",
                 "Sums of k, k² and k³ up to n: class work only (Ch 8)",
                 "Normal form of a line: class work only (Ch 9)",
+                "Chain rule (derivative of a function inside a function): class work only (Ch 12)",
                 "Mathematical reasoning (the old Ch 14)"
               ],
               "links": {
@@ -12447,10 +12570,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 11,
-                "mustknow": 11,
-                "formulas": 11,
-                "questions": 11,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -21789,7 +21912,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 11
+                      "mnemonics": 14
                     }
                   ]
                 },
