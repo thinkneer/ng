@@ -424,55 +424,19 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
+### Class 11 English: About Hornbill, three prose texts, four poems (condensed 1 Jan 2027)
+- **One question carries a text, and the best ones have two sides:** what are her hands doing (Portrait), who is looking and when (Photograph), what holds them together (Not Afraid), what does each look find and cost (Tut), what does the bird bring and leave (Laburnum), what does the rain take and bring back (Rain), what does each discovery give and take (Childhood). The two columns are the figure, the best card and the six-mark plan.
+- **Count, do not describe:** lines as bars of their printed length, coloured by voice, by refrain or by rhyme; sound words per line; quotation marks (none = she is never heard). Count from the PDF.
+- **Draw the text's own word or object:** ten beads, a gold bread, an engine, a shadow for *seemed*, an atlas index with no page for Heaven. One outline drawn two or three times explains a simile or a change faster than a paragraph; a slow fade shows why nobody can name the day.
+- **Test the text against the world:** 65 km or 10 km, laburnums in September, a map that once did show Paradise. Give the text's figure in answers and the true one in a side note marked *beyond the book*.
+- **Argue fairly:** set a speaker's reasoning out as premise and conclusion and ask for a counter-example. With belief, report ("the speaker concluded"), never judge.
+- **Say what the text does not say** (nest, chicks, cause of death, the poet's life) and teach "this suggests". When a poet's life or a first printing cannot be traced to a good source, say so and give no date: websites copy each other.
+- **Where a word has two readings** (*both*, *alone*, *its silence*), put both in the notes and ask for a reason.
+- Extracts are `case` 3 × 1, short answers `sa3` 40–50 words, long answers `la5` with **6** marks (four content, one organisation, one expression). Assert word counts and sums in the build script.
+- **Book-name pages:** one true habit of the bird holds the texts; a count students know (4-3-3) is a strong hook. Check the printed book against CBSE's list text by text.
+- **Drawing slips:** pins go off small drawings and emblems on leaders; white faces only on a white card with dark ink; a card crop must be drawn as a crop; `<em>` in raw HTML captions; `fig scene` images take no width or height; group opacity for a shadow, so that limbs do not show through.
+- **Hornbill recipes:** the drop capital splits off ("M y grandmother…"); delete the border strip from the box map; a repeated anchor matches the next place each time, so one refrain can open several stanzas.
+- `shapely` is not installed in a new container: `pip install shapely` before `scripts/art/*.py`, and run with `PYTHONDONTWRITEBYTECODE=1`.
+
 ## Run notes (newest first)
-_Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
-
-**1 Jan 2027, Class 11 English poem-03 The Voice of the Rain**
-- I can now show who speaks at a glance: each line as a bar of its true length, coloured by voice; it answers the book's first question and explains the brackets.
-- A nature poem beside its science: put the poem's phrase against each stage in one fill, then ask what science leaves out (*how* against *why*). That gap is the six-mark answer.
-- "Changed, and yet the same" became clear with six dots drawn three times; count, do not describe.
-- Old words live on in new ones: *reck* in *reckless*, *thou* beside Hindi *tu*. One such link is easier to keep than a definition.
-- A free poem can be quoted in extract questions and given whole. Check the edition against the book: spelling and line folds differ, so say which line count you use.
-
-**1 Jan 2027, Class 11 English poem-02 The Laburnum Top**
-- I can now count a poem instead of describing it: sound and movement words per line, stacked as blocks, show where the life is and answer the book's *Note down* in one picture.
-- Check a nature poem against nature: laburnums do not flower in September, goldfinches nest at twig ends, only adults wear the mask. Each fact clears a slip that many answers make.
-- Ask what the poem never says (nest, chicks, food): it teaches inference and the words "this suggests".
-- One metaphor drawn as two pictures side by side (shovel and fire, bird and beaks) gives the figure, a card and the three-mark answer.
-- In raw HTML captions use `<em>`, not `*…*`: the stars show on the page.
-
-**1 Jan 2027, Class 11 English hornbill-03 Discovering Tut**
-- I can now carry a science feature on *what does each look find, and what does it cost?*: one outline drawn three times (cut, shadow, slices) is the figure, the best card and the six-mark plan.
-- When an exercise asks for "results" that the text never gives, say so plainly, list what is there, and keep later research in a part marked *beyond the book*.
-- A text that jumps in time becomes a graph: order of telling across, years down; each drop answers a question.
-- Look at the picture, not its Commons title: a file called "opens the shrine" showed the resin and the tools of the key scene.
-- `fig scene` images take no width or height (they stretch on a phone); pins on emblems hide them, put them on the rim.
-
-**1 Jan 2027, Class 11 English hornbill-02 We're Not Afraid to Die…**
-- I can now turn an adventure into a *line of hope*: ten points, with the children's words in gold, show why each rise comes; one picture serves the plot, the optimism answer and the draw task.
-- The book's numbers can be tested: 65 km against a real 10 km, "kilometres" used for an area. Give the text's figure in answers, the true one in a side note.
-- A true story may have a second teller (the daughter's own book): one short section on it teaches point of view better than a definition.
-- "List the steps" questions: split before and after the event, one mnemonic each; students mix them.
-- Small boats vanish under pins: draw the object at least 100 units long and pull pins out on dotted leaders.
-
-**1 Jan 2027, Class 11 English poem-01 A Photograph**
-- I can now carry a short poem on *who is looking, and when*: three lookers at one object give the stanzas, the tenses, a figure and a six-mark plan.
-- Drawing each line as a bar of its printed length shows form at a glance: stanzas shrink, only one voice speaks, the last line is shortest. Count from the PDF, never by eye.
-- Numbers hide in quiet poems ("that girl" = about 12, so dead nearly 12 years); a line of years clears the commonest slip.
-- Where a word allows two readings (*both*, *its silence*), say so in a tip and ask for a reason.
-- Drawings: white-filled faces lose their features in dark mode; leave heads unfilled unless they sit on a white card.
-
-**1 Jan 2027, Class 11 English hornbill-01 The Portrait of a Lady**
-- I can now find the question of a quiet memoir by asking what the hands do: one object for each feeling gives the figure, a card and a six-mark plan. Counting quotation marks (none) proved that she is never heard directly.
-- A plot drawn as the text's own object (ten beads, one left empty) is a picture a student can redraw in five minutes.
-- One outline used twice (mountain, shawl) explains a simile faster than a paragraph.
-- Write *suggest* for what the writer only reports: silent sparrows, an untouched crumb.
-- Hornbill recipes: the drop capital splits off, so the first anchor is "M y grandmother…"; drop "Hornbill"; delete the page-border strips from the box map.
-
-**1 Jan 2027, Class 11 English set-up + About the book: Hornbill**
-- I can now build a book-name page on one true habit of the bird (food through a slit) and let the texts hang on it; three pictures (nest, casque, seed) hold ten texts better than ten reasons.
-- A count students already know (ten outfield players, 4-3-3) is a stronger hook than a made-up sentence.
-- Check the printed book against CBSE's list, text by text: The Ailing Planet is still printed but not prescribed.
-- Long answers here carry 6 marks and short ones 3. The pattern's section E (`la5`, 6 marks) tells build-index, so literature `la5` = 6 marks with a six-line scheme.
-- A card that crops a bigger drawing by its viewBox fails content-check (parts outside count): draw the crop itself.
-- The notes page scrolls inside the reader: for a long screenshot use a tall window and scroll the inner box.
+_Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
