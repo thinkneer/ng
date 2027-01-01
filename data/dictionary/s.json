@@ -326,6 +326,31 @@
    "origin": "Latin sanctus, 'holy' (saint, sanctuary)."
   },
   {
+   "id": "sandwich-theorem",
+   "word": "sandwich theorem",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SAN-wich THEER-um",
+   "short": "two curves with one limit force the curve between them",
+   "senses": [
+    {
+     "meaning": "If one function lies between two others near a point, and these two have the same limit there, then the function in between has that limit too.",
+     "example": "x² sin(1/x) lies between −x² and x², so by the sandwich theorem it tends to 0.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "squeeze theorem"
+   ],
+   "origin": "Named after the food: the function in the middle is the filling.",
+   "related": [
+    "limit"
+   ]
+  },
+  {
    "id": "sane",
    "word": "sane",
    "kind": "word",
@@ -1064,6 +1089,30 @@
    "related": [
     "cosine",
     "tangent"
+   ]
+  },
+  {
+   "id": "secant-line",
+   "word": "secant",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SEE-kunt",
+   "short": "a line through two points of a curve",
+   "senses": [
+    {
+     "meaning": "A straight line that cuts a curve in two points. Its slope is the average rate of change between them.",
+     "example": "The secant of y = x² through (1, 1) and (3, 9) has the slope 4.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin secare, 'to cut'.",
+   "tip": "sec x, the function, is a different thing with the same name.",
+   "related": [
+    "tangent-line",
+    "average-rate-of-change"
    ]
   },
   {

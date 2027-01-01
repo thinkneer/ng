@@ -417,6 +417,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2027-01-01 04:38 UTC · Class 11 Maths ch-12**
+- "Where is it heading?" joins both halves of the chapter: the limit asks it of a value, the derivative asks it of a slope. Compute one table (the trolley), then meet the same numbers as the hole of (x² − 1)/(x − 1).
+- Value and limit are two questions: a parking fee shows a value without a limit, a hole a limit without a value.
+- Growing shapes carry the rules: a square gives 2x, a rectangle the product rule; the tiny corner is the part that dies. The same strips answer an estimate (10 m field, 1 cm).
+- CBSE's line and the reprint differ (e and ln in, chain rule class work only): read the line first, then the book.
+- "Summary" can also head a box early in the chapter: anchor `end_before` on a line of the summary itself.
+- In a numbered answer list never start with a number ("2. 2."): begin with a word.
+
 **2027-01-01 03:33 UTC · Class 11 Maths ch-11**
 - "Along, across, up" turns every space question into three small steps; one point, (2, 3, 6) with distance 7, serves box, octants, axes, distance and even the three stations of a phone.
 - A nine-page chapter grows sideways through uses that need nothing but the distance formula: voxels of a scan, the angle in methane, a crawl on an unfolded box, satellites.
