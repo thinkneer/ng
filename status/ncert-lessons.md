@@ -441,6 +441,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English hornbill-05 Silk Road**
+- A travelogue wants its own measure: here the writer's watch gives heights, so the whole journey became one line of heights with five stops. It is the figure, the draw and the cover card.
+- "What holds him up, what carries him on" turns a string of small troubles into an argument, and it gives the gold: every helper, however small.
+- The people a text mentions may have left public-domain pictures. Hedin's own watercolour of the same lake (Project Gutenberg, plain curl works when Wikimedia refuses) beside our broken window makes the contrast at a glance. Timeline pictures must be Commons files, so it is in Read only.
+- Check the text's asides against the sources themselves: Hedin came in 1907, not "a couple of years" after 1900; lake salt is mostly young. Say so in a side note, and keep the text's version for answers.
+- Name what never happens (the kora) as the first trap: students finish the journey for him.
+- Hornbill drop capital: `start_at` must begin with the capital itself ("A flawless…"); leaving it out gives 0 items.
+
 **1 Jan 2027 · Class 11 English hornbill-04 The Adventure**
 - A story of ideas wants an object from its own first page: the railway line that splits became the fork figure, the draw, the cover card and the closing argument. Look for that object before drawing anything.
 - The hidden first scene (the truck) is told last. A fill "order in time | where the story tells it" clears up more confusion than a retelling.
