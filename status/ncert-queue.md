@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core hornbill-02 · 2027-01-01 10:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -324,7 +323,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core setup + about-hornbill (kehb1ps) · 1 Jan 2027
 - [x] english-core hornbill-01 The Portrait of a Lady (kehb101) · 1 Jan 2027
 - [x] english-core poem-01 A Photograph (kehb101) · 1 Jan 2027
-- [ ] english-core hornbill-02 We're Not Afraid to Die… (kehb102)
+- [x] english-core hornbill-02 We're Not Afraid to Die… (kehb102) · 1 Jan 2027
 - [ ] english-core hornbill-03 Discovering Tut (kehb103)
 - [ ] english-core poem-02 The Laburnum Top (kehb103)
 - [ ] english-core poem-03 The Voice of the Rain (kehb103)
@@ -712,3 +711,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 08:20 UTC · Class 11 · english-core set-up + about-hornbill (kehb1ps, CBSE syllabus 301) · subject live with 26 chapters listed, provisional pattern, timeline (5 events, Mansur's hornbill); book-name page on nest 4, casque 3, seed 3; 10 questions, 8 cards, 2 new dictionary words. Lane split into single texts; reading, grammar, writing and internal lines added (49 + 20 marks the lane had missed) · next: hornbill-01 The Portrait of a Lady (kehb101)
 - 2027-01-01 09:20 UTC · Class 11 · english-core hornbill-01 The Portrait of a Lady · new chapter: 16 sections, 5 figures (one plate), 25 questions, 12 cards, 1 video, 21 new dictionary entries, 3 timeline events, recipe and box map kehb101 (8 sections); X: not searched · next: poem-01 A Photograph (kehb101, pages 10–11)
 - 2027-01-01 09:29 UTC · Class 11 · english-core poem-01 A Photograph · new chapter (in copyright, notes only): 12 sections on one question (who is looking at the picture now?), 5 own drawings in Read, 25 questions, 11 cards, 2 checked videos, 9 new dictionary entries, 3 timeline events, recipe + layout map · next: english-core hornbill-02 We're Not Afraid to Die…
+- 2027-01-01 10:32 UTC · Class 11 · english-core hornbill-02 We're Not Afraid to Die… · new chapter (in copyright, notes only): 16 sections on one question (what is holding them together?), 7 own drawings in Read, 25 questions, 11 cards, 2 checked videos, 18 new dictionary entries, 4 timeline events, recipe + layout map · next: english-core hornbill-03 Discovering Tut
