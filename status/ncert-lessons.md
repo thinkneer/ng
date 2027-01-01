@@ -417,6 +417,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2027-01-01 02:36 UTC · Class 11 Maths ch-10**
+- "How far from where?" joins four curves that the book teaches one after the other: equal to a point, equal to a line, a fixed sum, a fixed difference.
+- One triangle, 3-4-5, sits in every curve, so a, b, c and e stay friendly and the two relations (a longest in the ellipse, c in the hyperbola) can be seen.
+- Students mix up "size" and "sign": settle which axis holds the foci before any formula list.
+- Box titles print in capitals, so an equation in a title turns x² into X²: words in the title, the equation on the first line.
+- Check that a drawing ends inside its viewBox: a ball ran over the caption and no check named it. Look at every Sheets figure too, with the solutions open; the page scrolls in an inner box, so free its height before the picture.
+
 **2027-01-01 01:40 UTC · Class 11 Maths ch-09**
 - "How steep, and through which point?" is enough for every form of a line: each form is only another way of being told these two things.
 - One line with friendly numbers (3x + 4y = 24: intercepts 8 and 6, root 5) and one point, (7, 7), give whole numbers for distance, foot and mirror point, so each new tool is tested on the last one.

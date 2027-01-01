@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-10-q01",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The centre and the radius of ${x^2+y^2-6x+4y-12=0}$ are",
+  "options": [
+   "(3, −2) and 5",
+   "(−3, 2) and 5",
+   "(3, −2) and 25",
+   "(6, −4) and √12"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${(x-3)^2+(y+2)^2=12+9+4=25}.$ So the centre is (3, −2) and ${r=5}.$",
+  "hint": "Halve, square, add on both sides.",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q02",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The directrix of the parabola ${y^2=-20x}$ is",
+  "options": [
+   "${x=-5}$",
+   "${y=5}$",
+   "${x=5}$",
+   "${x=20}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${4a=20}{,}$ ${a=5}.$ It opens to the left, focus (−5, 0). The directrix lies on the other side: ${x=5}.$",
+  "hint": "Focus and directrix lie on opposite sides of O.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q03",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The focus of ${x^2=10y}$ is",
+  "options": [
+   "${\\left(\\dfrac52,0\\right)}$",
+   "${(0,10)}$",
+   "${(10,0)}$",
+   "${\\left(0,\\dfrac52\\right)}$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The single letter is y, so the focus lies on the y-axis. ${4a=10}$ gives ${a=\\dfrac52}.$",
+  "hint": "Which letter is single?",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q04",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The eccentricity of ${\\dfrac{x^2}{169}+\\dfrac{y^2}{144}=1}$ is",
+  "options": [
+   "${\\dfrac{12}{13}}$",
+   "${\\dfrac5{13}}$",
+   "${\\dfrac5{12}}$",
+   "${\\dfrac{13}5}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${a=13,\\ b=12}{,}$ so ${c=\\sqrt{169-144}=5}$ and ${e=\\dfrac5{13}}.$",
+  "hint": "Find c first.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q05",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The length of the latus rectum of ${\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1}$ is",
+  "options": [
+   "6",
+   "3",
+   "8",
+   "24"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${\\dfrac{2b^2}a=\\dfrac{2\\cdot12}4=6}.$",
+  "hint": "Twice b squared over a; here b² is 12.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q06",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The foci of ${\\dfrac{x^2}{16}-\\dfrac{y^2}9=1}$ are",
+  "options": [
+   "(0, ±5)",
+   "(±√7, 0)",
+   "(±5, 0)",
+   "(±4, 0)"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${c^2=16+9=25}{,}$ and the positive square is ${x^2}{:}$ (±5, 0). The pair (±√7, 0) belongs to the ellipse.",
+  "hint": "In a hyperbola c is the longest.",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q07",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A plane is parallel to one side line of a cone and does not pass through its vertex. The section is",
+  "options": [
+   "a circle",
+   "an ellipse",
+   "a hyperbola",
+   "a parabola"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** ${\\beta=\\alpha}$ gives a parabola. Through the vertex it would be a single line.",
+  "hint": "Compare the angles α and β.",
+  "topic": "Sections of a cone",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q08",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Two pegs stand 10 m apart. The sum of the distances of a point from both pegs is always 10 m. The point moves on",
+  "options": [
+   "an ellipse",
+   "the segment between the pegs",
+   "a circle of radius 5 m",
+   "a hyperbola"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The direct way from peg to peg is already 10 m. Any point beside it makes the sum larger, so only the **segment** is left.",
+  "hint": "Is there any string left over?",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q09",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The length of the transverse axis of ${\\dfrac{y^2}{25}-\\dfrac{x^2}{144}=1}$ is",
+  "options": [
+   "24",
+   "13",
+   "10",
+   "26"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** The positive square is ${y^2}{,}$ so ${a^2=25}$ and ${2a=10}.$ The larger number plays no part.",
+  "hint": "Look at the sign, not at the size.",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q10",
+  "chapter": "ch-10",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A circle with centre (−3, 4) touches the y-axis. Its radius is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Touching the y-axis means: the distance from the centre to the y-axis is the radius, |−3| = 3.",
+  "hint": "How far is the centre from that axis?",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q11",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The point (2, 3) lies inside the circle ${x^2+y^2=16}.$<br>**Reason (R):** A point lies inside a circle if its distance from the centre is less than the radius.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${4+9=13}{,}$ less than 16: inside. R is the reason.",
+  "hint": "Put the point in.",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q12",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The parabola ${y^2=4ax}{,}$ ${a>0}{,}$ has no point to the left of the y-axis.<br>**Reason (R):** The parabola ${y^2=4ax}$ is symmetric about the x-axis.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true. But A holds because ${y^2}$ cannot be negative, not because of the symmetry.",
+  "hint": "Why can x not be negative?",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q13",
+  "chapter": "ch-10",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The foci of ${\\dfrac{x^2}9-\\dfrac{y^2}{16}=1}$ lie on the y-axis.<br>**Reason (R):** In this equation the number under ${y^2}$ is larger than the number under ${x^2}.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true, since ${16>9}.$ But in a hyperbola the **sign** decides: ${x^2}$ is positive, so the foci are (±5, 0) on the x-axis. A is false.",
+  "hint": "Size or sign?",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q14",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the equation of the circle with centre (2, −3) that passes through (5, 1).",
+  "scheme": [
+   {
+    "step": "r² = 25",
+    "marks": 1
+   },
+   {
+    "step": "(x − 2)² + (y + 3)² = 25",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Radius</u> = distance of the two points:\n\n$$r^2=(5-2)^2+(1+3)^2=25$$\n\n$$\\boxed{(x-2)^2+(y+3)^2=25}$$\n\n:::tip Your answer must contain\n- the radius by the distance formula\n- both signs inside the brackets\n:::\n\n**Marks are lost for:** ${(y-3)^2}{,}$ or 5 in place of 25.",
+  "hint": "The radius is a distance you can work out.",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q15",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the equation of the parabola with vertex (0, 0) and focus (−3.5, 0). Write its directrix.",
+  "scheme": [
+   {
+    "step": "y² = −14x",
+    "marks": 1
+   },
+   {
+    "step": "x = 3.5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nThe focus lies to the left of the vertex, so the <u>parabola opens to the left</u>:\n\n$$y^2=-4ax,\\quad a=3.5$$\n\n$$\\boxed{y^2=-14x}$$\n\nDirectrix: <mark>${x=3.5}$</mark>\n\n:::tip Your answer must contain\n- the form with a reason\n- the value of a\n- the directrix on the other side\n:::\n\n**Marks are lost for:** the sign, or writing ${x^2}.$",
+  "hint": "Sketch the focus first.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q16",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the equation of the ellipse with vertices (±10, 0) and foci (±8, 0).",
+  "scheme": [
+   {
+    "step": "b² = 36",
+    "marks": 1
+   },
+   {
+    "step": "Equation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Foci on the x-axis:</u> ${a=10,\\ c=8}$\n\n$$b^2=a^2-c^2=100-64=36$$\n\n$$\\boxed{\\frac{x^2}{100}+\\frac{y^2}{36}=1}$$\n\n:::tip Your answer must contain\n- a and c read from the points\n- b² = a² − c²\n:::\n\n**Marks are lost for:** ${b^2=a^2+c^2}{,}$ or 10 and 6 as denominators.",
+  "hint": "Vertex gives a, focus gives c.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q17",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the equation of the hyperbola with foci (0, ±13) and vertices (0, ±5).",
+  "scheme": [
+   {
+    "step": "b² = 144",
+    "marks": 1
+   },
+   {
+    "step": "Equation with y² positive",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Foci on the y-axis</u>, so ${y^2}$ is positive: ${a=5,\\ c=13}$\n\n$$b^2=c^2-a^2=169-25=144$$\n\n$$\\boxed{\\frac{y^2}{25}-\\frac{x^2}{144}=1}$$\n\n:::tip Your answer must contain\n- which square is positive, with a reason\n- b² = c² − a²\n:::\n\n**Marks are lost for:** writing ${x^2}$ first.",
+  "hint": "In which direction do the foci lie?",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q18",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Does the point (−2, 5) lie inside, on or outside the circle ${(x-1)^2+(y-2)^2=20}{?}$ Give a reason.",
+  "scheme": [
+   {
+    "step": "18",
+    "marks": 1
+   },
+   {
+    "step": "18 < 20, inside",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\nSquare of the distance from the centre (1, 2):\n\n$$(-2-1)^2+(5-2)^2=9+9=18$$\n\n<mark>${18<20}{,}$ so the point lies inside.</mark>\n\n:::tip Your answer must contain\n- the point put into the left side\n- the comparison with r²\n- the word\n:::\n\n**Marks are lost for:** an answer without the comparison.",
+  "hint": "Compare with r², no root needed.",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q19",
+  "chapter": "ch-10",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Find the ends and the length of the latus rectum of ${y^2=18x}.$",
+  "scheme": [
+   {
+    "step": "Ends (4.5, ±9)",
+    "marks": 1
+   },
+   {
+    "step": "Length 18",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n${4a=18}{,}$ so ${a=4.5}{,}$ focus (4.5, 0)\n\nAt ${x=4.5}{:}$\n\n$$y^2=81,\\quad y=\\pm9$$\n\nEnds <mark>(4.5, 9) and (4.5, −9)</mark>, length <mark>18</mark>\n\n:::tip Your answer must contain\n- the focus\n- both ends\n- the length 4a\n:::\n\n**Marks are lost for:** giving 9 as the whole length.",
+  "hint": "Go to the focus and look up and down.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q20",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the equation of the circle that passes through (7, 3) and (8, 2) and has its centre on the line ${x+2y=2}.$",
+  "scheme": [
+   {
+    "step": "h − k = 5",
+    "marks": 1
+   },
+   {
+    "step": "h = 4, k = −1",
+    "marks": 1
+   },
+   {
+    "step": "r² = 25 and equation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nCentre (h, k). <u>Equal distances from both points:</u>\n\n$$\\begin{aligned}(7-h)^2&+(3-k)^2\\\\=(8-h)^2&+(2-k)^2\\end{aligned}$$\n\n$$h-k=5$$\n\nCentre on the line: ${h+2k=2}$\n\nSubtract: ${3k=-3}{,}$ so <mark>${k=-1,\\ h=4}$</mark>\n\n$$r^2=(7-4)^2+(3+1)^2=25$$\n\n$$\\boxed{(x-4)^2+(y+1)^2=25}$$\n\n:::tip Your answer must contain\n- the condition of equal distances\n- both equations for h and k\n- r² from one of the points\n:::\n\n**Marks are lost for:** slips in squaring; test the second point: ${16+9=25}.$",
+  "hint": "Both points are equally far from the centre.",
+  "topic": "Circle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q21",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A reflector in the shape of a parabola is 24 cm wide and 8 cm deep. How far from its deepest point must the bulb be fixed?",
+  "scheme": [
+   {
+    "step": "y² = 4ax with the vertex at O",
+    "marks": 1
+   },
+   {
+    "step": "Rim point (8, 12)",
+    "marks": 1
+   },
+   {
+    "step": "a = 4.5 cm",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nVertex at O, axis along the x-axis: <u>${y^2=4ax}$</u>\n\nThe rim point is (8, 12), because **half** the width is 12 cm.\n\n$$144=4a\\cdot8$$\n\n$$\\boxed{a=4.5\\text{ cm}}$$\n\n<mark>The bulb sits at the focus, 4.5 cm from the deepest point.</mark>\n\n:::tip Your answer must contain\n- the choice of axes\n- the rim point with half the width\n- a sentence with the unit\n:::\n\n**Marks are lost for:** ${y=24}$ at the rim; this gives 18 cm.",
+  "hint": "Parallel light means: bulb at the focus.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q22",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the foci, the vertices, the eccentricity and the latus rectum of ${16x^2+9y^2=144}.$",
+  "scheme": [
+   {
+    "step": "Standard form",
+    "marks": 1
+   },
+   {
+    "step": "a = 4, b = 3, c = √7, major axis on y",
+    "marks": 1
+   },
+   {
+    "step": "Foci, vertices, e, latus rectum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nDivide by 144:\n\n$$\\frac{x^2}9+\\frac{y^2}{16}=1$$\n\n<u>The larger number stands under ${y^2}$</u>, so the major axis lies on the y-axis: ${a=4,\\ b=3}$\n\n$$c=\\sqrt{16-9}=\\sqrt7$$\n\nFoci <mark>(0, ±√7)</mark>, vertices <mark>(0, ±4)</mark>\n\n${e=\\dfrac{\\sqrt7}4}{,}$ latus rectum ${\\dfrac{2\\cdot9}4=4.5}$\n\n:::tip Your answer must contain\n- the right side made 1\n- the direction of the major axis with a reason\n- all four results\n:::\n\n**Marks are lost for:** foci on the x-axis, or a = 16.",
+  "hint": "Make the right side 1, then compare the numbers.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q23",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the foci, the eccentricity and the latus rectum of the hyperbola ${9x^2-4y^2=36}.$",
+  "scheme": [
+   {
+    "step": "Standard form, a = 2, b = 3",
+    "marks": 1
+   },
+   {
+    "step": "c = √13 and foci",
+    "marks": 1
+   },
+   {
+    "step": "e and latus rectum",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\nDivide by 36:\n\n$$\\frac{x^2}4-\\frac{y^2}9=1$$\n\n<u>${x^2}$ is positive</u>: foci on the x-axis, ${a=2,\\ b=3}$\n\n$$c=\\sqrt{4+9}=\\sqrt{13}$$\n\nFoci <mark>(±√13, 0)</mark>\n\n${e=\\dfrac{\\sqrt{13}}2}{,}$ latus rectum ${\\dfrac{2\\cdot9}2=9}$\n\n:::tip Your answer must contain\n- the right side made 1\n- c² = a² + b²\n- e greater than 1 as a test\n:::\n\n**Marks are lost for:** ${c^2=9-4}{,}$ the formula of the ellipse.",
+  "hint": "The sign names the axis.",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q24",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the equation of the ellipse with its centre at the origin and its major axis on the x-axis that passes through (6, 1) and (2, 3).",
+  "scheme": [
+   {
+    "step": "Two equations in u and v",
+    "marks": 1
+   },
+   {
+    "step": "u = 1/40, v = 1/10",
+    "marks": 1
+   },
+   {
+    "step": "Equation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nLet ${\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1}$ and <u>${u=\\dfrac1{a^2},\\ v=\\dfrac1{b^2}}$</u>\n\n$$\\begin{aligned}36u+v&=1\\\\4u+9v&=1\\end{aligned}$$\n\nNine times the first minus the second: ${320u=8}$\n\n<mark>${u=\\dfrac1{40},\\quad v=\\dfrac1{10}}$</mark>\n\n$$\\boxed{\\frac{x^2}{40}+\\frac{y^2}{10}=1}$$\n\nTest: ${\\dfrac4{40}+\\dfrac9{10}=1}$\n\n:::tip Your answer must contain\n- both points put in\n- the two equations solved\n- the larger number under x²\n:::\n\n**Marks are lost for:** forgetting to turn u and v upside down.",
+  "hint": "Use 1/a² and 1/b² as the unknowns.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q25",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the equation of the hyperbola with foci (±8, 0) and latus rectum 24.",
+  "scheme": [
+   {
+    "step": "b² = 12a",
+    "marks": 1
+   },
+   {
+    "step": "a = 4, b² = 48",
+    "marks": 1
+   },
+   {
+    "step": "Equation",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>Latus rectum:</u> ${\\dfrac{2b^2}a=24}{,}$ so ${b^2=12a}$\n\nWith ${c=8}$ and ${c^2=a^2+b^2}{:}$\n\n$$\\begin{aligned}a^2+12a-64&=0\\\\(a+16)(a-4)&=0\\end{aligned}$$\n\n<mark>${a=4}{,}$ because a length is positive</mark>, and ${b^2=48}$\n\n$$\\boxed{\\frac{x^2}{16}-\\frac{y^2}{48}=1}$$\n\n:::tip Your answer must contain\n- b² in terms of a\n- the quadratic equation\n- the reason for dropping −16\n:::\n\n**Marks are lost for:** using ${c^2=a^2-b^2}.$",
+  "hint": "Two facts, two equations for a and b².",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q26",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The cable of a suspension bridge hangs as a parabola between two towers 80 m apart. Its lowest point is 5 m above the road, and at the towers it is 25 m above the road. Find the length of the vertical hanger 20 m from the middle.",
+  "scheme": [
+   {
+    "step": "x² = 4ay, origin at the lowest point",
+    "marks": 1
+   },
+   {
+    "step": "4a = 80",
+    "marks": 1
+   },
+   {
+    "step": "10 m",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nOrigin at the <u>lowest point</u>, y-axis upwards: ${x^2=4ay}$\n\nAt a tower: ${x=40}{,}$ ${y=25-5=20}$\n\n$$1600=4a\\cdot20,\\quad 4a=80$$\n\nAt ${x=20}{:}$ ${y=\\dfrac{400}{80}=5}$\n\n$$\\boxed{\\text{hanger}=5+5=10\\text{ m}}$$\n\n:::tip Your answer must contain\n- the origin and the form of the equation\n- the height above the lowest point, not above the road\n- the 5 m added at the end\n:::\n\n**Marks are lost for:** ${y=25}$ at the tower, or stopping at 5 m.",
+  "hint": "Measure y from the lowest point of the cable.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q27",
+  "chapter": "ch-10",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A rod of length 10 cm slides with its ends on the two coordinate axes. P is the point of the rod 4 cm from the end on the x-axis. Show that P moves on an ellipse and find its equation.",
+  "scheme": [
+   {
+    "step": "x = 6 cos θ",
+    "marks": 1
+   },
+   {
+    "step": "y = 4 sin θ",
+    "marks": 1
+   },
+   {
+    "step": "Equation and the word ellipse",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nLet the rod make the angle ${\\theta}$ with the x-axis. The parts of the rod are 4 cm (to the x-axis) and 6 cm (to the y-axis).\n\n$$x=6\\cos\\theta,\\qquad y=4\\sin\\theta$$\n\n<u>${\\cos^2\\theta+\\sin^2\\theta=1}$</u>, so\n\n$$\\boxed{\\frac{x^2}{36}+\\frac{y^2}{16}=1}$$\n\n<mark>This is an ellipse with a = 6 and b = 4.</mark>\n\n:::tip Your answer must contain\n- a sketch with the angle θ\n- x with the upper part, y with the lower part\n- the identity\n:::\n\n**Marks are lost for:** changing the two parts: x belongs to the part that reaches the y-axis.",
+  "hint": "Two right triangles with the same angle.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q28",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Derive the equation ${y^2=4ax}$ of the parabola with focus (a, 0) and directrix ${x=-a}{,}$ ${a>0}.$ Use it to write the equation and the latus rectum of the parabola with focus (2.5, 0) and directrix ${x=-2.5}.$",
+  "scheme": [
+   {
+    "step": "Sketch",
+    "marks": 1
+   },
+   {
+    "step": "PF = PB with the distance formula",
+    "marks": 1
+   },
+   {
+    "step": "Squared, y² = 4ax",
+    "marks": 1
+   },
+   {
+    "step": "The way back",
+    "marks": 1
+   },
+   {
+    "step": "y² = 10x, latus rectum 10",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 312\" role=\"img\" aria-label=\"The parabola y squared equals 4x with focus F (1, 0), directrix x = −1, vertex O and the latus rectum\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6,156 L324,156\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M318.9,152.9 L324,156 L318.9,159.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M90,306 L90,6\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M86.9,11.1 L90,6 L93.1,11.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"322\" y=\"149\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"83\" y=\"16\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M60,303 L60,9\" stroke-width=\"2.2\"/><path d=\"M270.1,303 L258.3,298.1 L246.9,293.2 L235.9,288.3 L225.3,283.4 L215.1,278.5 L205.2,273.6 L195.8,268.7 L186.8,263.8 L178.2,258.9 L170,254 L162.2,249.1 L154.8,244.2 L147.8,239.3 L141.2,234.4 L135,229.5 L129.2,224.6 L123.8,219.7 L118.8,214.8 L114.2,209.9 L110,205 L106.2,200.1 L102.8,195.2 L99.8,190.3 L97.2,185.4 L95,180.5 L93.2,175.6 L91.8,170.7 L90.8,165.8 L90.2,160.9 L90,156 L90.2,151.1 L90.8,146.2 L91.8,141.3 L93.2,136.4 L95,131.5 L97.2,126.6 L99.8,121.7 L102.8,116.8 L106.2,111.9 L110,107 L114.2,102.1 L118.8,97.2 L123.8,92.3 L129.2,87.4 L135,82.5 L141.2,77.6 L147.8,72.7 L154.8,67.8 L162.2,62.9 L170,58 L178.2,53.1 L186.8,48.2 L195.8,43.3 L205.2,38.4 L215.1,33.5 L225.3,28.6 L235.9,23.7 L246.9,18.8 L258.3,13.9 L270.1,9\" class=\"u\" stroke-width=\"2.8\"/><path d=\"M120,216 L120,96\" stroke-width=\"2.6\"/><path d=\"M120,156 L210,36 L60,36\" stroke=\"#E0B400\" stroke-width=\"3\"/><circle cx=\"120\" cy=\"156\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"210\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"156\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"127\" y=\"172\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">F (1, 0)</text><text x=\"218\" y=\"50\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P (x, y)</text><text x=\"53\" y=\"41\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"54\" y=\"265\" font-size=\"12.5\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">x = −1</text></svg>\n<figcaption>Focus F, directrix x = −a (here a = 1), point P and the foot B.</figcaption>\n</figure>\n\nLet ${P(x,y)}$ be a point of the curve and ${B(-a,y)}$ the foot of the perpendicular on the directrix.\n\n<u>By definition PF = PB:</u>\n\n$$\\sqrt{(x-a)^2+y^2}=x+a$$\n\nSquare both sides:\n\n$$\\begin{aligned}x^2-2ax+a^2&+y^2\\\\&=x^2+2ax+a^2\\end{aligned}$$\n\n$$\\boxed{y^2=4ax}$$\n\n**The way back:** if ${y^2=4ax}{,}$ then ${x\\ge0}$ and\n\n$$PF^2=(x-a)^2+4ax=(x+a)^2$$\n\n<mark>So PF = PB: every point of the curve obeys the rule.</mark>\n\n**Use:** ${a=2.5}{,}$ so ${y^2=10x}$ and the latus rectum is ${4a=10}.$\n\n:::tip Your answer must contain\n- the sketch with F, directrix, P and B\n- PF = PB as the first line\n- the squares written out\n- the way back\n:::\n\n**Marks are lost for:** starting with the result, or no sketch.",
+  "hint": "As far from F as from the line.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q29",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Derive the equation of the ellipse with foci (±c, 0) and the sum of distances 2a. Then find the equation of the path of a runner whose distances from two flags 16 m apart always add up to 20 m.",
+  "scheme": [
+   {
+    "step": "Sketch and rule with both roots",
+    "marks": 1
+   },
+   {
+    "step": "First squaring",
+    "marks": 1
+   },
+   {
+    "step": "Second squaring",
+    "marks": 1
+   },
+   {
+    "step": "b² = a² − c², equation",
+    "marks": 1
+   },
+   {
+    "step": "x²/100 + y²/36 = 1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 10 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330.6 268.6\" role=\"img\" aria-label=\"An ellipse drawn with two pins and a string; the two golden parts of the string add up to 10\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"165.3\" cy=\"138.3\" rx=\"135\" ry=\"108\" class=\"u\" stroke-width=\"2.8\"/><path d=\"M84.3,138.3 L219.3,39.3 L246.3,138.3\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><circle cx=\"84.3\" cy=\"138.3\" r=\"5\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"246.3\" cy=\"138.3\" r=\"5\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"219.3\" cy=\"39.3\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"84.3\" y=\"157.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">F₁</text><text x=\"246.3\" y=\"157.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">F₂</text><text x=\"225.3\" y=\"30.3\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P</text></svg>\n<figcaption>The two distances from P to the foci add up to 2a.</figcaption>\n</figure>\n\n$$\\begin{aligned}&\\sqrt{(x+c)^2+y^2}\\\\&=2a-\\sqrt{(x-c)^2+y^2}\\end{aligned}$$\n\n<u>Square</u> and cancel:\n\n$$\\sqrt{(x-c)^2+y^2}=a-\\frac cax$$\n\n<u>Square again</u> and sort:\n\n$$\\frac{x^2}{a^2}+\\frac{y^2}{a^2-c^2}=1$$\n\n<mark>With ${b^2=a^2-c^2}{:}$</mark>\n\n$$\\boxed{\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1}$$\n\n**Runner:** ${2a=20,\\ 2c=16}{,}$ so ${a=10,\\ c=8,\\ b^2=36}$\n\n$$\\boxed{\\frac{x^2}{100}+\\frac{y^2}{36}=1}$$\n\n:::tip Your answer must contain\n- the sketch\n- one root alone before squaring\n- both squarings\n- b² = a² − c²\n- the runner’s ellipse\n:::\n\n**Marks are lost for:** squaring the sum of two roots term by term.",
+  "hint": "Never square two roots at once.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q30",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "A hyperbola has the foci (±10, 0) and the eccentricity 5/3. Find its equation and its latus rectum, sketch it, and say by how much the distances of any of its points from the two foci differ.",
+  "scheme": [
+   {
+    "step": "a = 6",
+    "marks": 1
+   },
+   {
+    "step": "b² = 64, equation",
+    "marks": 1
+   },
+   {
+    "step": "Latus rectum 64/3",
+    "marks": 1
+   },
+   {
+    "step": "Sketch",
+    "marks": 1
+   },
+   {
+    "step": "Difference 12",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 9 minutes.*\n\n<u>${c=10}$ and ${e=\\dfrac ca=\\dfrac53}$</u> give ${a=6}$\n\n$$b^2=c^2-a^2=100-36=64$$\n\n$$\\boxed{\\frac{x^2}{36}-\\frac{y^2}{64}=1}$$\n\nLatus rectum: ${\\dfrac{2b^2}a=\\dfrac{128}6=\\dfrac{64}3}$\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330.2 308\" role=\"img\" aria-label=\"The box 6 wide and 8 high: its diagonals are the lines the hyperbola comes ever closer to\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6,154 L324.2,154\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M319.1,150.9 L324.2,154 L319.1,157.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M165.1,302 L165.1,6\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M162,11.1 L165.1,6 L168.2,11.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"322.2\" y=\"147\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"158.1\" y=\"16\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M109.6,228 L220.6,228 L220.6,80 L109.6,80 Z\" fill=\"#E0B400\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M109.6,228 L220.6,228 L220.6,80 L109.6,80 Z\" stroke-width=\"1.5\"/><path d=\"M55.9,299.5 L274.2,8.5\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><path d=\"M55.9,8.5 L274.2,299.5\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><path d=\"M283,292.8 L279.4,287.2 L275.8,281.7 L272.2,276.1 L268.6,270.6 L265.2,265 L261.7,259.4 L258.3,253.9 L255,248.3 L251.8,242.8 L248.6,237.2 L245.6,231.7 L242.6,226.2 L239.8,220.6 L237,215.1 L234.5,209.5 L232.1,203.9 L229.8,198.4 L227.8,192.8 L226,187.3 L224.4,181.8 L223,176.2 L222,170.7 L221.2,165.1 L220.8,159.6 L220.6,154 L220.8,148.5 L221.2,142.9 L222,137.3 L223,131.8 L224.4,126.2 L226,120.7 L227.8,115.2 L229.8,109.6 L232.1,104.1 L234.5,98.5 L237,92.9 L239.8,87.4 L242.6,81.8 L245.6,76.3 L248.6,70.8 L251.8,65.2 L255,59.7 L258.3,54.1 L261.7,48.6 L265.2,43 L268.6,37.4 L272.2,31.9 L275.8,26.3 L279.4,20.8 L283,15.2\" class=\"u\" stroke-width=\"2.8\"/><path d=\"M47.2,292.8 L50.8,287.2 L54.4,281.7 L58,276.1 L61.6,270.6 L65,265 L68.5,259.4 L71.9,253.9 L75.2,248.3 L78.4,242.8 L81.6,237.2 L84.6,231.7 L87.6,226.2 L90.4,220.6 L93.2,215.1 L95.7,209.5 L98.1,203.9 L100.4,198.4 L102.4,192.8 L104.2,187.3 L105.8,181.8 L107.2,176.2 L108.2,170.7 L109,165.1 L109.4,159.6 L109.6,154 L109.4,148.5 L109,142.9 L108.2,137.3 L107.2,131.8 L105.8,126.2 L104.2,120.7 L102.4,115.2 L100.4,109.6 L98.1,104.1 L95.7,98.5 L93.2,92.9 L90.4,87.4 L87.6,81.8 L84.6,76.3 L81.6,70.8 L78.4,65.2 L75.2,59.7 L71.9,54.1 L68.5,48.6 L65,43 L61.6,37.4 L58,31.9 L54.4,26.3 L50.8,20.8 L47.2,15.2\" class=\"u\" stroke-width=\"2.8\"/><path d=\"M165.1,154 L220.6,80\" stroke=\"#E0B400\" stroke-width=\"3.4\"/><circle cx=\"72.6\" cy=\"154\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"257.6\" cy=\"154\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"182.2\" y=\"114.8\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">10</text><text x=\"214.6\" y=\"126.5\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">8</text><text x=\"192.8\" y=\"169\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">6</text><text x=\"262.6\" y=\"171\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">F₂</text><text x=\"67.6\" y=\"171\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">F₁</text></svg>\n<figcaption>Sketch: box, diagonals, curve. For this hyperbola the box is 12 by 16, twice as large in both directions.</figcaption>\n</figure>\n\n<mark>The distances from the foci always differ by 2a = 12.</mark>\n\n:::tip Your answer must contain\n- a from the eccentricity\n- b² = c² − a²\n- a sketch with vertices and foci\n- the difference 2a\n:::\n\n**Marks are lost for:** a sketch with the curve between ${x=-6}$ and ${x=6}.$",
+  "hint": "Eccentricity and c give a.",
+  "topic": "Hyperbola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q31",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "An equilateral triangle is inscribed in the parabola ${y^2=6x}$ with one corner at the vertex. Find its side and its area.",
+  "scheme": [
+   {
+    "step": "Sketch, symmetry, 30°",
+    "marks": 1
+   },
+   {
+    "step": "y = x/√3",
+    "marks": 1
+   },
+   {
+    "step": "x = 18",
+    "marks": 1
+   },
+   {
+    "step": "Side 12√3",
+    "marks": 1
+   },
+   {
+    "step": "Area 108√3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 318.6 348\" role=\"img\" aria-label=\"An equilateral triangle in the parabola y squared equals 4x with one corner at the vertex\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6,174 L312.6,174\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M307.5,170.9 L312.6,174 L307.5,177.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M31.2,342 L31.2,6\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M28.1,11.1 L31.2,6 L34.3,11.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"310.6\" y=\"167\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"24.2\" y=\"16\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M303.4,325.2 L285.5,320.2 L268.3,315.1 L251.6,310.1 L235.6,305 L220.2,300 L205.4,295 L191.2,289.9 L177.6,284.9 L164.6,279.8 L152.2,274.8 L140.4,269.8 L129.2,264.7 L118.6,259.7 L108.6,254.6 L99.2,249.6 L90.5,244.6 L82.3,239.5 L74.7,234.5 L67.8,229.4 L61.4,224.4 L55.7,219.4 L50.6,214.3 L46,209.3 L42.1,204.2 L38.8,199.2 L36,194.2 L33.9,189.1 L32.4,184.1 L31.5,179 L31.2,174 L31.5,169 L32.4,163.9 L33.9,158.9 L36,153.8 L38.8,148.8 L42.1,143.8 L46,138.7 L50.6,133.7 L55.7,128.6 L61.4,123.6 L67.8,118.6 L74.7,113.5 L82.3,108.5 L90.5,103.4 L99.2,98.4 L108.6,93.4 L118.6,88.3 L129.2,83.3 L140.4,78.2 L152.2,73.2 L164.6,68.2 L177.6,63.1 L191.2,58.1 L205.4,53 L220.2,48 L235.6,43 L251.6,37.9 L268.3,32.9 L285.5,27.8 L303.4,22.8\" class=\"u\" stroke-width=\"2.8\"/><path d=\"M31.2,174 L283.2,28.5 L283.2,319.5 Z\" class=\"uf\" fill-opacity=\"0.12\" stroke=\"none\"/><path d=\"M31.2,174 L283.2,28.5 L283.2,319.5 Z\" stroke-width=\"2\"/><path d=\"M283.2,174 L283.2,28.5\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><path d=\"M31.2,174 L283.2,174\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><circle cx=\"283.2\" cy=\"28.5\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"283.2\" cy=\"319.5\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"31.2\" cy=\"174\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"281.2\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">A</text><text x=\"281.2\" y=\"338\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"102.6\" y=\"166\" font-size=\"12.5\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">30°</text><text x=\"190.8\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">x</text><text x=\"290.2\" y=\"110.8\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">y</text><text x=\"22.2\" y=\"189\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">O</text></svg>\n<figcaption>The axis of the parabola halves the angle of 60° at O.</figcaption>\n</figure>\n\nThe triangle is symmetric about the x-axis. Let A be ${(x,y)}$ with ${y>0}.$\n\n<u>Angle between OA and the axis: 30°</u>\n\n$$y=x\\tan30^\\circ=\\frac x{\\sqrt3}$$\n\nA lies on the curve:\n\n$$\\frac{x^2}3=6x,\\quad x=18$$\n\n${y=\\dfrac{18}{\\sqrt3}=6\\sqrt3}{,}$ and the side is 2y:\n\n$$\\boxed{\\text{side}=12\\sqrt3}$$\n\n<mark>Area</mark> ${=\\dfrac12\\cdot2y\\cdot x=\\dfrac12\\cdot12\\sqrt3\\cdot18}$\n\n$$\\boxed{\\text{area}=108\\sqrt3\\approx187}$$\n\n:::tip Your answer must contain\n- the symmetry and the angle of 30°\n- the point put into the curve\n- the side as 2y\n- square units for the area\n:::\n\n**Marks are lost for:** taking 60° for the line OA, or y for the side.",
+  "hint": "The axis cuts the angle at the vertex into halves.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q32",
+  "chapter": "ch-10",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "A road goes through a tunnel that is 20 m wide and 8 m high in the middle. A machine 12 m wide and 6 m high must be brought through the middle. Does it fit if the tunnel is (a) half an ellipse, (b) a parabola with the vertex at the top?",
+  "scheme": [
+   {
+    "step": "Ellipse a = 10, b = 8",
+    "marks": 1
+   },
+   {
+    "step": "Height 6.4 m",
+    "marks": 1
+   },
+   {
+    "step": "Parabola 4a = 12.5",
+    "marks": 1
+   },
+   {
+    "step": "Height 5.12 m",
+    "marks": 1
+   },
+   {
+    "step": "Conclusion for both",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 9 minutes.*\n\nThe corners of the machine are 6 m from the middle. <u>How high is the tunnel there?</u>\n\n**(a) Half ellipse,** centre on the road: ${a=10,\\ b=8}$\n\n$$\\frac{36}{100}+\\frac{y^2}{64}=1$$\n\n$$y=8\\cdot0.8=\\boxed{6.4\\text{ m}}$$\n\n**(b) Parabola,** origin at the top: ${x^2=-4ay}$\n\nAt the road ${x=10,\\ y=-8}{:}$ ${4a=12.5}$\n\nAt ${x=6}{:}$ ${y=-\\dfrac{36}{12.5}=-2.88}$\n\nHeight above the road, ${8-2.88}{:}$\n\n$$\\boxed{5.12\\text{ m}}$$\n\n<mark>The machine fits through the ellipse, with 0.4 m to spare, but not through the parabola.</mark>\n\n:::tip Your answer must contain\n- the height at 6 m from the middle, twice\n- the origin named for both\n- the comparison with 6 m in a sentence\n:::\n\n**Marks are lost for:** checking only the middle, where both tunnels are 8 m high.",
+  "hint": "The corner of the machine is the danger, not its middle.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q33",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A wave without a cut.** To break a kidney stone, an electric spark under water is fired at one focus of a metal reflector. The reflector is part of an ellipse with half axes a = 15 cm and b = 9 cm. The person is placed so that the stone lies at the other focus.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How far is each focus from the centre of the ellipse?",
+    "marks": 1,
+    "model_answer": "${c=\\sqrt{225-81}=\\sqrt{144}=}$ <mark>12 cm</mark>",
+    "scheme": [
+     {
+      "step": "12 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How far must the stone be from the spark?",
+    "marks": 1,
+    "model_answer": "${2c=}$ <mark>24 cm</mark>",
+    "scheme": [
+     {
+      "step": "24 cm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Waves leave the spark in many directions and are reflected at different points. How long is each way to the stone, and how much time does it take at 1500 m/s?<br>**OR** Write the equation of the ellipse, centre at the origin and foci on the x-axis, and its eccentricity.",
+    "marks": 2,
+    "model_answer": "Sum of the distances from the foci: ${2a=}$ <mark>30 cm</mark> for every way. Time ${=\\dfrac{0.30}{1500}\\text{ s}=}$ <mark>0.0002 s</mark>, so all waves arrive together.\n\n**OR** <mark>${\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1}$</mark>, ${e=\\dfrac{12}{15}=}$ <mark>0.8</mark>",
+    "scheme": [
+     {
+      "step": "30 cm (or: the equation)",
+      "marks": 1
+     },
+     {
+      "step": "0.0002 s (or: e = 0.8)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 7 minutes.*\n\n**(i)** ${c=\\sqrt{225-81}=\\sqrt{144}=}$ <mark>12 cm</mark>\n\n**(ii)** ${2c=}$ <mark>24 cm</mark>\n\n**(iii)** Sum of the distances from the foci: ${2a=}$ <mark>30 cm</mark> for every way. Time ${=\\dfrac{0.30}{1500}\\text{ s}=}$ <mark>0.0002 s</mark>, so all waves arrive together.\n\n**OR** <mark>${\\dfrac{x^2}{225}+\\dfrac{y^2}{81}=1}$</mark>, ${e=\\dfrac{12}{15}=}$ <mark>0.8</mark>\n\n:::tip Your answer must contain\n- c from a and b\n- the sum 2a for every way\n- units\n:::\n\n**Marks are lost for:** giving 12 cm as the distance from spark to stone; it is 2c.",
+  "hint": "Two foci, and a sum that never changes.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q34",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**Cooking with the Sun.** A solar cooker is a dish with a parabolic cross-section. It is 1.2 m wide and 0.36 m deep. The pot hangs at the focus.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Put the vertex at the origin and the axis along the positive x-axis (in metres). Find the equation of the cross-section.",
+    "marks": 1,
+    "model_answer": "Rim point (0.36, 0.6): ${0.36=4a\\cdot0.36}{,}$ so ${4a=1}$ and <mark>${y^2=x}$</mark>",
+    "scheme": [
+     {
+      "step": "y² = x",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How far above the deepest point does the pot hang?",
+    "marks": 1,
+    "model_answer": "${a=\\dfrac14=}$ <mark>0.25 m</mark>",
+    "scheme": [
+     {
+      "step": "0.25 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How wide is the dish at a depth of 0.16 m, measured from the vertex?<br>**OR** A second dish is also 1.2 m wide, but its focus lies exactly in the plane of the rim. How deep is it?",
+    "marks": 2,
+    "model_answer": "${y^2=0.16}{,}$ so ${y=\\pm0.4}$ and the width is <mark>0.8 m</mark>.\n\n**OR** The depth equals a, so the rim point is (a, 0.6): ${0.36=4a^2}{,}$ <mark>a = 0.3 m</mark>, and the dish is 0.3 m deep.",
+    "scheme": [
+     {
+      "step": "y = ±0.4 (or: 0.36 = 4a²)",
+      "marks": 1
+     },
+     {
+      "step": "0.8 m (or: 0.3 m)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** Rim point (0.36, 0.6): ${0.36=4a\\cdot0.36}{,}$ so ${4a=1}$ and <mark>${y^2=x}$</mark>\n\n**(ii)** ${a=\\dfrac14=}$ <mark>0.25 m</mark>\n\n**(iii)** ${y^2=0.16}{,}$ so ${y=\\pm0.4}$ and the width is <mark>0.8 m</mark>.\n\n**OR** The depth equals a, so the rim point is (a, 0.6): ${0.36=4a^2}{,}$ <mark>a = 0.3 m</mark>, and the dish is 0.3 m deep.\n\n:::tip Your answer must contain\n- half the width at the rim\n- the equation with units in metres\n- the full width at the end\n:::\n\n**Marks are lost for:** 1.2 in place of 0.6, or 0.4 m as the whole width.",
+  "hint": "The rim is one known point of the curve.",
+  "topic": "Parabola",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-10-q35",
+  "chapter": "ch-10",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A satellite on an ellipse.** A satellite moves on an ellipse with the centre of the Earth at one focus. Its smallest distance from the centre of the Earth is 8000 km, its greatest 12 000 km.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find half the major axis, a.",
+    "marks": 1,
+    "model_answer": "Both distances together are 2a: ${a=\\dfrac{20\\,000}2=}$ <mark>10 000 km</mark>",
+    "scheme": [
+     {
+      "step": "10 000 km",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the eccentricity.",
+    "marks": 1,
+    "model_answer": "${c=12\\,000-10\\,000=2000}{,}$ so ${e=\\dfrac{2000}{10\\,000}=}$ <mark>0.2</mark>",
+    "scheme": [
+     {
+      "step": "0.2",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find b and say whether the path looks round.<br>**OR** The radius of the Earth is 6400 km. Find the smallest and the greatest height above the ground.",
+    "marks": 2,
+    "model_answer": "${b=\\sqrt{10\\,000^2-2000^2}\\approx}$ <mark>9800 km</mark>. That is 98 % of a: <mark>it looks almost like a circle</mark>.\n\n**OR** ${8000-6400=}$ <mark>1600 km</mark> and ${12\\,000-6400=}$ <mark>5600 km</mark>",
+    "scheme": [
+     {
+      "step": "b ≈ 9800 km (or: 1600 km)",
+      "marks": 1
+     },
+     {
+      "step": "almost round (or: 5600 km)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 7 minutes.*\n\n**(i)** Both distances together are 2a: ${a=\\dfrac{20\\,000}2=}$ <mark>10 000 km</mark>\n\n**(ii)** ${c=12\\,000-10\\,000=2000}{,}$ so ${e=\\dfrac{2000}{10\\,000}=}$ <mark>0.2</mark>\n\n**(iii)** ${b=\\sqrt{10\\,000^2-2000^2}\\approx}$ <mark>9800 km</mark>. That is 98 % of a: <mark>it looks almost like a circle</mark>.\n\n**OR** ${8000-6400=}$ <mark>1600 km</mark> and ${12\\,000-6400=}$ <mark>5600 km</mark>\n\n:::tip Your answer must contain\n- 2a as the sum of smallest and greatest distance\n- c as a distance from the centre\n- units\n:::\n\n**Marks are lost for:** taking one of the two distances for a.",
+  "hint": "Nearest is a − c, farthest is a + c.",
+  "topic": "Ellipse",
+  "label": "NCERT-based"
+ }
+]
