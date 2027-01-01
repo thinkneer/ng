@@ -441,6 +441,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English snapshots-02 The Address**
+- List the objects, then ask what each one proves. The burn mark (worth nothing, known only to the family) explained ownership better than the silver did.
+- Draw the same table twice, once with the people and once without: a story about loss becomes one picture, and the picture is the six-mark answer.
+- When the telling jumps, plot it: real time across, order of telling down. The zigzag shows at once that the suitcases belong to the War.
+- Check whether a character gets what she asked for. She wished to see, touch and remember, and did all three, so the visit succeeds and still does not help.
+- A true story behind the text goes into a side note, with the living family unnamed, and the notes say that the narrator is not the author.
+- A `|` link inside `[[ ]]` of an `ng-fill` splits the cell: put the dictionary link in the prose before it.
+
 **1 Jan 2027 · Class 11 English snapshots-01 White Horse**
 - Look for two scenes that match. The boy at the window and the farmer on the road make the same choice, and one pair of columns (eyes, heart) then carried the notes, the best card and the long answers.
 - When the book says "try to draw", teach the drawing: two ovals, neck and head, jointed legs, one outline. A limb helper with widths and a shapely union gives a clean animal from about 60 points.
