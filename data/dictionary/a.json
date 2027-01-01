@@ -1366,6 +1366,28 @@
    ]
   },
   {
+   "id": "addition-rule",
+   "word": "addition rule (of probability)",
+   "kind": "term",
+   "pos": "noun",
+   "say": "uh-DISH-un rool",
+   "short": "P(A or B) = P(A) + P(B) − P(A and B)",
+   "senses": [
+    {
+     "meaning": "The rule that adds the probabilities of two events and takes away once the part they share.",
+     "example": "40 % play chess, 30 % play carrom, 10 % both: by the addition rule 60 % play at least one.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "union",
+    "mutually-exclusive"
+   ]
+  },
+  {
    "id": "adenohypophysis",
    "word": "adenohypophysis",
    "kind": "term",
@@ -6707,6 +6729,31 @@
    "tip": "It is about gases only, and only at the same temperature and pressure.",
    "related": [
     "mole"
+   ]
+  },
+  {
+   "id": "axiom",
+   "word": "axiom",
+   "kind": "term",
+   "pos": "noun",
+   "say": "AK-see-um",
+   "short": "a starting rule that is accepted without proof",
+   "senses": [
+    {
+     "meaning": "A statement taken as a starting point, from which other results are proved.",
+     "example": "“The probability of the whole sample space is 1” is an axiom; P(not A) = 1 − P(A) is proved from it.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "postulate"
+   ],
+   "origin": "Greek axioma, 'what is thought worthy', from axios, 'worthy'.",
+   "related": [
+    "probability"
    ]
   },
   {

@@ -2590,7 +2590,8 @@
      "example": "Rolling a number from 1 to 6 on a die is a certain event.",
      "subject": "maths",
      "classes": [
-      "9"
+      "9",
+      "11"
      ]
     }
    ],
@@ -5409,6 +5410,32 @@
    "related": [
     "chain-rule",
     "function"
+   ]
+  },
+  {
+   "id": "compound-event",
+   "word": "compound event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KOM-pownd ih-VENT",
+   "short": "an event with more than one outcome",
+   "senses": [
+    {
+     "meaning": "An event whose set holds two or more outcomes.",
+     "example": "For a die, “an even number” is a compound event: 2, 4 or 6.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "opposites": [
+    "simple event"
+   ],
+   "origin": "Latin componere, 'to put together'.",
+   "related": [
+    "event",
+    "simple-event"
    ]
   },
   {
@@ -10370,6 +10397,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }

@@ -410,47 +410,19 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Pins and labels:** pins at the margin or the end of a row with a dotted line, staggered between rows; labels where sloping lines are widest apart. A log₁₀ axis is "power of ten".
 - **Sources:** go to Drive after ncert.nic.in's first refusal. Wikimedia refuses after a few tries: publish the event without a picture and say so.
 
+### Class 11 Maths ch-09 to ch-14, new chapters (condensed 1 Jan 2027)
+- **One question again carries each chapter:** *how steep, and through which point?* (lines) · *how far from where?* (conics) · *along, across, up?* (space) · *where is it heading?* (limits and slopes) · *how far from the middle?* (statistics) · *which outcomes are in, and how much do they weigh?* (probability).
+- **Search the test object by script before writing:** 3x + 4y = 24 with (7, 7); the 3-4-5 triangle in all four curves; (2, 3, 6) with distance 7; eight waiting times with mean 10, median 8, σ 5; two events on the 36 squares of two dice (6, 11, both 2, union 15).
+- **Show why the first idea fails** (deviations add up to 0, 6 + 11 is not 15, “two outcomes, so ½”); the formula is then a cure, not a recipe. Growing shapes carry the derivative rules; the distance of a point is “vertical gap, then tilt it”.
+- **Check the book's converse in the new setting** (equal opposite sides in space) and read CBSE's line first: class work only, or examined but gone from the reprint.
+- **A short chapter grows sideways** through uses that need only its own formula: CT voxels, methane, satellites, blood groups, a clinic's four regions.
+- **Typesetting:** box titles print in capitals, so words only, and data go on the first line. A line that begins with “+ ” turns into a bullet (write `\+`); “−” does not. Never start a numbered answer with a number. Long sums on a display line. No `[[…]]` in `ng-` blocks.
+- **Pictures of whole pages:** set `content-visibility` to visible, free the height of the inner scroll box, render all blocks, then cut the picture into strips of five. Look at Sheets with the solutions open, and at model answers through `renderMarkdown`.
+- **Sources:** Khan Academy's NCERT sitemaps give the YouTube ids (then oEmbed). “Summary” can head a box early in the book: test `end_before`. If ncert.nic.in hangs, stop it after a minute and take the PDF from Drive.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
-
-**2027-01-01 05:35 UTC · Class 11 Maths ch-13**
-- One list of eight small numbers can carry a whole chapter when mean, median, mean deviation, variance and σ all come out clean (10, 8, 4.5, 25, 5): search for it by script before writing.
-- Statistics is the distance from the middle: draw the distances as bars, then as squares, and σ is the side of the average square. Formulas come after the picture.
-- Show why the first idea fails (deviations add up to 0); then modulus and squaring are two cures, not two recipes.
-- Box titles print in capitals: σ turns into Σ and y = ax + b into Y = AX + B. Write box titles in words and put data on the first line of the box.
-- A sum of eight terms inside a sentence tears the justified line on a phone: say the total, or use a display line.
-
-**2027-01-01 04:38 UTC · Class 11 Maths ch-12**
-- "Where is it heading?" joins both halves of the chapter: the limit asks it of a value, the derivative asks it of a slope. Compute one table (the trolley), then meet the same numbers as the hole of (x² − 1)/(x − 1).
-- Value and limit are two questions: a parking fee shows a value without a limit, a hole a limit without a value.
-- Growing shapes carry the rules: a square gives 2x, a rectangle the product rule; the tiny corner is the part that dies. The same strips answer an estimate (10 m field, 1 cm).
-- CBSE's line and the reprint differ (e and ln in, chain rule class work only): read the line first, then the book.
-- "Summary" can also head a box early in the chapter: anchor `end_before` on a line of the summary itself.
-- In a numbered answer list never start with a number ("2. 2."): begin with a word.
-
-**2027-01-01 03:33 UTC · Class 11 Maths ch-11**
-- "Along, across, up" turns every space question into three small steps; one point, (2, 3, 6) with distance 7, serves box, octants, axes, distance and even the three stations of a phone.
-- A nine-page chapter grows sideways through uses that need nothing but the distance formula: voxels of a scan, the angle in methane, a crawl on an unfolded box, satellites.
-- Check the book's converse in the new setting: equal opposite sides do not make a parallelogram in space (fold a paper rhombus). Same middle of the diagonals is the safe proof.
-- A small oblique projection helper (x down left, y right, z up) draws every 3D figure to scale and gives the pin places for free; keep a letter 20 units from a pin (O was hidden).
-- To see a whole Read page: `content-visibility` hides what is off screen, so set it to visible before the picture, or the page looks empty.
-- Search Khan Academy's NCERT sitemaps: the video file name is the YouTube id (then oEmbed).
-
-**2027-01-01 02:36 UTC · Class 11 Maths ch-10**
-- "How far from where?" joins four curves that the book teaches one after the other: equal to a point, equal to a line, a fixed sum, a fixed difference.
-- One triangle, 3-4-5, sits in every curve, so a, b, c and e stay friendly and the two relations (a longest in the ellipse, c in the hyperbola) can be seen.
-- Students mix up "size" and "sign": settle which axis holds the foci before any formula list.
-- Box titles print in capitals, so an equation in a title turns x² into X²: words in the title, the equation on the first line.
-- Check that a drawing ends inside its viewBox: a ball ran over the caption and no check named it. Look at every Sheets figure too, with the solutions open; the page scrolls in an inner box, so free its height before the picture.
-
-**2027-01-01 01:40 UTC · Class 11 Maths ch-09**
-- "How steep, and through which point?" is enough for every form of a line: each form is only another way of being told these two things.
-- One line with friendly numbers (3x + 4y = 24: intercepts 8 and 6, root 5) and one point, (7, 7), give whole numbers for distance, foot and mirror point, so each new tool is tested on the last one.
-- The distance formula is easier as "vertical gap, then tilt it" than as the book's area proof; the area proof belongs on Sheets.
-- Questions with two answers (45° to a line, a given distance away) need a drawing with both lines before the algebra.
-- `[[word]]` inside an `ng-fill` shows raw and no check names it: scan the page text for `[[` after building.
-- Long equations in a `:::skeleton` title crowd the phone: short title, the data on the first line of the box.
+_Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._

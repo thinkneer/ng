@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 maths ch-14 · 2027-01-01 06:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -320,7 +319,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-11 Introduction to Three Dimensional Geometry (kemh111) · 1 Jan 2027
 - [x] maths ch-12 Limits and Derivatives (kemh112) · 1 Jan 2027
 - [x] maths ch-13 Statistics (kemh113) · 1 Jan 2027
-- [ ] maths ch-14 Probability (kemh114)
+- [x] maths ch-14 Probability (kemh114) · 1 Jan 2027 (Class 11 Maths is complete)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
@@ -684,3 +683,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 03:33 UTC · Class 11 · maths ch-11 Introduction to Three Dimensional Geometry · new chapter: 28 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 5 videos, 6 new dictionary entries, 4 timeline events, recipe kemh111 (12 sections, no box map); X: not searched · next: Class 11 maths ch-12 Limits and Derivatives (kemh112)
 - 2027-01-01 04:38 UTC · Class 11 · maths ch-12 Limits and Derivatives · new chapter: 32 sections, 3 living graphs, 35 questions, 15 cards, Sheets page, 6 videos, 8 new dictionary entries, 4 timeline events, recipe kemh112 (19 sections, no box map); X: not searched · next: Class 11 maths ch-13 Statistics (kemh113)
 - 2027-01-01 05:35 UTC · Class 11 · maths ch-13 Statistics · new chapter: 28 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 5 videos, 10 new dictionary entries, 4 timeline events, recipe kemh113 (18 sections, no box map); X: not searched · next: Class 11 maths ch-14 Probability (kemh114)
+- 2027-01-01 06:50 UTC · Class 11 · maths ch-14 Probability · new chapter: 27 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 6 videos, 5 new dictionary entries, 4 timeline events, recipe kemh114 (16 sections, no box map); X: not searched; **Class 11 Maths complete** · next: Class 11 english-core setup + about-hornbill
