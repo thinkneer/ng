@@ -16840,11 +16840,38 @@
                       "number": 0,
                       "title": "About the book: Snapshots",
                       "unit": "C3",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Not asked on its own; helps theme answers and speech openings (estimate)",
+                      "summary": "A moment with edges: what a picture keeps and cuts off · the word: a hunter's shot with no time to aim · why the name suits five texts · horse, spoon, cups, basins, melon: one album to remember the whole book · using the title in answers",
+                      "questions": 10,
+                      "question_types": {
+                        "mcq": 3,
+                        "ar": 1,
+                        "sa3": 4,
+                        "la5": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 2,
+                        "steps": 1,
+                        "explain": 2,
+                        "fill": 3,
+                        "mnemonic": 1,
+                        "draw": 1
+                      },
+                      "words": 1432,
+                      "read_minutes": 5,
+                      "cards": 8,
+                      "type_marks": {
+                        "la5": 6
+                      },
+                      "mnemonics": 1
                     },
                     {
                       "id": "snapshots-01",
@@ -16919,10 +16946,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 11,
-                "mustknow": 11,
-                "formulas": 11,
-                "questions": 11,
+                "notes": 12,
+                "mustknow": 12,
+                "formulas": 12,
+                "questions": 12,
                 "chapters": 26
               },
               "exam_mode": null

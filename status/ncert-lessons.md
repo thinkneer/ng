@@ -441,6 +441,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English about-snapshots**
+- Fetch `main` on its own line and read the date of the newest commit before choosing an item. I fetched it together with a branch that did not exist, the whole fetch failed, and I rewrote a Physics chapter that was already live.
+- Before writing any chapter, look at the folder on `origin/main`: a chapter with notes in it is done.
+- Look up the older sense of a title word. "A shot with no time to aim" gave the five texts one shared question, which "a quick photo" never would.
+- One object per text beats a grouping when the texts are few: horse, spoon, cups, basins, melon.
+- A white thing needs fixed colours (pale fill, dark line), or it turns black on dark paper.
+
 **1 Jan 2027 · Class 11 English poem-05 Father to Son**
 - A poem about a feeling needs a verb. "What does he reach out with, and what stops his hand?" turns helplessness into four attempts, one a stanza, and each six-mark answer plans itself.
 - Draw the gap, not the people: the same two dots on a globe, on the land and in the house show that the gap grows as you come closer.
