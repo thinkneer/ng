@@ -417,6 +417,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2027-01-01 03:33 UTC · Class 11 Maths ch-11**
+- "Along, across, up" turns every space question into three small steps; one point, (2, 3, 6) with distance 7, serves box, octants, axes, distance and even the three stations of a phone.
+- A nine-page chapter grows sideways through uses that need nothing but the distance formula: voxels of a scan, the angle in methane, a crawl on an unfolded box, satellites.
+- Check the book's converse in the new setting: equal opposite sides do not make a parallelogram in space (fold a paper rhombus). Same middle of the diagonals is the safe proof.
+- A small oblique projection helper (x down left, y right, z up) draws every 3D figure to scale and gives the pin places for free; keep a letter 20 units from a pin (O was hidden).
+- To see a whole Read page: `content-visibility` hides what is off screen, so set it to visible before the picture, or the page looks empty.
+- Search Khan Academy's NCERT sitemaps: the video file name is the YouTube id (then oEmbed).
+
 **2027-01-01 02:36 UTC · Class 11 Maths ch-10**
 - "How far from where?" joins four curves that the book teaches one after the other: equal to a point, equal to a line, a fixed sum, a fixed difference.
 - One triangle, 3-4-5, sits in every curve, so a, b, c and e stay friendly and the two relations (a longest in the ellipse, c in the hyperbola) can be seen.

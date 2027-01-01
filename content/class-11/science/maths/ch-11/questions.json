@@ -1,0 +1,917 @@
+[
+ {
+  "id": "mat11-11-q01",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The point (0, −3, 5) lies",
+  "options": [
+   "in the yz-plane",
+   "in the zx-plane",
+   "on the y-axis",
+   "in octant IV"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** x = 0, and only x. So the point lies in the yz-plane. A point with a zero has no octant.",
+  "hint": "Which coordinate is zero?",
+  "topic": "Coordinates and planes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q02",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The point (−4, −2, −6) lies in octant",
+  "options": [
+   "III",
+   "VI",
+   "VII",
+   "VIII"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** x and y are both negative: quadrant III. z is negative: ${3+4=7}.$",
+  "hint": "Quadrant first, then look at z.",
+  "topic": "Octants",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q03",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The distance between (1, −1, 2) and (3, 2, 8) is",
+  "options": [
+   "7",
+   "11",
+   "49",
+   "√41"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Steps 2, 3, 6: ${\\sqrt{4+9+36}=7}.$",
+  "hint": "Three steps, squared, added, root.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q04",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The distance of the point (3, 4, 5) from the z-axis is",
+  "options": [
+   "3",
+   "5",
+   "√34",
+   "√50"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** The height does not count: ${\\sqrt{3^2+4^2}=5}.$ √34 is the distance from the y-axis, √50 from the origin.",
+  "hint": "Leave out the letter of the axis.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q05",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The foot of the perpendicular from (6, −1, 4) on the zx-plane is",
+  "options": [
+   "(6, 0, 4)",
+   "(0, −1, 0)",
+   "(6, −1, 0)",
+   "(0, −1, 4)"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** In the zx-plane y is 0. The other two stay.",
+  "hint": "Which coordinate becomes 0?",
+  "topic": "Coordinates and planes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q06",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "In space, the equation ${y=-2}$ describes",
+  "options": [
+   "a point",
+   "a line parallel to the y-axis",
+   "a plane parallel to the zx-plane",
+   "a plane parallel to the xy-plane"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** x and z are free, y is fixed: a plane, 2 to the left of the zx-plane.",
+  "hint": "Which letters are free?",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q07",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The space diagonal of a cube is ${6\\sqrt3}$ cm. Its volume is",
+  "options": [
+   "18 cm³",
+   "108 cm³",
+   "216 cm³",
+   "648 cm³"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${a\\sqrt3=6\\sqrt3}$ gives ${a=6}$ and ${a^3=216}.$",
+  "hint": "Space diagonal = edge times √3.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q08",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The image of (5, −2, 3) in the yz-plane is",
+  "options": [
+   "(−5, −2, 3)",
+   "(5, 2, −3)",
+   "(−5, 2, −3)",
+   "(5, −2, −3)"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** The mirror x = 0 changes only x.",
+  "hint": "A plane changes one sign.",
+  "topic": "Coordinates and planes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q09",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Which point of the x-axis is equally far from (1, 2, 2) and (3, 0, 4)?",
+  "options": [
+   "(1, 0, 0)",
+   "(4, 0, 0)",
+   "(2, 0, 0)",
+   "(8, 0, 0)"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${(x-1)^2+8=(x-3)^2+16}$ gives ${4x=16}.$ Check: 9 + 8 = 17 and 1 + 16 = 17.",
+  "hint": "Call it (x, 0, 0) and compare squares.",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q10",
+  "chapter": "ch-11",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "If (2, 1, −3) is the mid-point of (−1, 4, 0) and B, then B is",
+  "options": [
+   "(0.5, 2.5, −1.5)",
+   "(5, −2, −6)",
+   "(3, −3, −3)",
+   "(1, 5, −3)"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Same steps again: 3, −3, −3 from the middle: (5, −2, −6).",
+  "hint": "Walk the same steps once more.",
+  "topic": "Parallelogram and mid-point",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q11",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The point (2, −3, −4) lies in octant VIII.<br>**Reason (R):** In octant VIII, x is positive and y and z are negative.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** x plus, y minus: quadrant IV; z minus: add 4. R is the reason.",
+  "hint": "Look at the three signs.",
+  "topic": "Octants",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q12",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** If the four sides of ABCD in space satisfy AB = CD and BC = DA, then ABCD must be a parallelogram.<br>**Reason (R):** In a parallelogram the opposite sides are equal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** R is true. But its converse can fail in space: fold a paper rhombus along a diagonal. The sides stay equal, the figure is not flat. A is false.",
+  "hint": "Think of folded paper.",
+  "topic": "Parallelogram and mid-point",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q13",
+  "chapter": "ch-11",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** All points that are equally far from (1, 0, 0) and (−1, 0, 0) form the yz-plane.<br>**Reason (R):** The origin is the mid-point of (1, 0, 0) and (−1, 0, 0).",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${(x-1)^2=(x+1)^2}$ gives ${x=0}{:}$ the yz-plane. R is true, but it gives only one point of the plane, not the whole set.",
+  "hint": "Does R explain all the points?",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q14",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the distance between the points P (2, −1, 5) and Q (−2, 3, −2).",
+  "scheme": [
+   {
+    "step": "Steps and squares",
+    "marks": 1
+   },
+   {
+    "step": "PQ = 9",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Distance formula:</u>\n\n$$\\begin{aligned}PQ^2={}&(-2-2)^2\\\\&+(3+1)^2\\\\&+(-2-5)^2\\end{aligned}$$\n\n$$PQ^2=16+16+49=81$$\n\n$$\\boxed{PQ=9\\text{ units}}$$\n\n:::tip Your answer must contain\n- the formula with numbers put in\n- the sum 81\n- the root and “units”\n:::\n\n**Marks are lost for:** ${3-1}$ in place of ${3-(-1)}{,}$ or stopping at 81.",
+  "hint": "Minus a negative number is plus.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q15",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Three corners of a parallelogram ABCD are A (4, 1, −2), B (1, 3, 5) and C (−2, 6, 4). Find D.",
+  "scheme": [
+   {
+    "step": "Same mid-point of AC and BD",
+    "marks": 1
+   },
+   {
+    "step": "D (1, 4, −3)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n<u>The diagonals AC and BD have the same mid-point</u>, so in every coordinate ${A+C=B+D}{:}$\n\n$$\\begin{aligned}x&=4-2-1=1\\\\y&=1+6-3=4\\\\z&=-2+4-5=-3\\end{aligned}$$\n\n$$\\boxed{D(1,4,-3)}$$\n\n:::tip Your answer must contain\n- the reason: diagonals bisect each other\n- all three coordinates\n:::\n\n**Marks are lost for:** using A + B − C: D is opposite B, so B is subtracted.",
+  "hint": "Which corner is opposite D?",
+  "topic": "Parallelogram and mid-point",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q16",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Find the distances of the point P (6, 2, 3) from the xy-plane, from the x-axis and from the origin.",
+  "scheme": [
+   {
+    "step": "3, and √13 from the x-axis",
+    "marks": 1
+   },
+   {
+    "step": "OP = 7",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nFrom the <u>xy-plane</u>: ${|z|=3}$\n\nFrom the <u>x-axis</u>: ${\\sqrt{y^2+z^2}=\\sqrt{4+9}=\\sqrt{13}\\approx3.61}$\n\nFrom the <u>origin</u>: ${\\sqrt{36+4+9}=\\sqrt{49}=}$ <mark>7</mark>\n\nAll in units of length.\n\n:::tip Your answer must contain\n- one number for the plane\n- two numbers for the axis\n- three for the origin\n:::\n\n**Marks are lost for:** giving 6 as the distance from the x-axis.",
+  "hint": "One, two and three numbers.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q17",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "The centroid of triangle ABC is G (2, −1, 3). A is (1, 4, 5) and B is (3, −2, −1). Find C.",
+  "scheme": [
+   {
+    "step": "Sum of each coordinate = 3 times G",
+    "marks": 1
+   },
+   {
+    "step": "C (2, −5, 5)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n<u>The centroid is the average of the corners</u>, so the three corners add up to ${3G}{:}$\n\n$$\\begin{aligned}1+3+x&=6\\\\4-2+y&=-3\\\\5-1+z&=9\\end{aligned}$$\n\n$$\\boxed{C(2,-5,5)}$$\n\n:::tip Your answer must contain\n- the centroid formula\n- three short equations\n- C as a triplet\n:::\n\n**Marks are lost for:** forgetting to multiply G by 3.",
+  "hint": "Corners together = 3 G.",
+  "topic": "Centroid and medians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q18",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A rod is 1.5 m long and thin. Does it fit into a closed box of 100 cm by 100 cm by 50 cm? Show your working.",
+  "scheme": [
+   {
+    "step": "Space diagonal 150 cm",
+    "marks": 1
+   },
+   {
+    "step": "Decision with comparison",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>The longest straight line in a box is its space diagonal:</u>\n\n$$\\begin{aligned}d&=\\sqrt{100^2+100^2+50^2}\\\\&=\\sqrt{22500}=150\\text{ cm}\\end{aligned}$$\n\n1.5 m = 150 cm. <mark>It fits exactly</mark>, from corner to opposite corner (if its thickness can be neglected).\n\n:::tip Your answer must contain\n- the space diagonal\n- same unit for rod and box\n- a clear answer in words\n:::\n\n**Marks are lost for:** using the floor diagonal, 141 cm, and answering “no”.",
+  "hint": "The longest way in a box goes through the air.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q19",
+  "chapter": "ch-11",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For which values of k is the distance between (1, 2, k) and (3, 4, 2) equal to 3?",
+  "scheme": [
+   {
+    "step": "4 + 4 + (2 − k)² = 9",
+    "marks": 1
+   },
+   {
+    "step": "k = 1 or k = 3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n<u>Square of the distance:</u>\n\n$$4+4+(2-k)^2=9$$\n\n$$(2-k)^2=1,\\qquad 2-k=\\pm1$$\n\n$$\\boxed{k=1\\ \\text{or}\\ k=3}$$\n\n:::tip Your answer must contain\n- 9 on the right side, not 3\n- both roots\n:::\n\n**Marks are lost for:** only one value: below and above there is one place each.",
+  "hint": "A square equal to 1 has two solutions.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q20",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Show that the points A (1, −2, 3), B (2, 0, 1) and C (4, 4, −3) are collinear.",
+  "scheme": [
+   {
+    "step": "AB = 3",
+    "marks": 1
+   },
+   {
+    "step": "BC = 6 and AC = 9",
+    "marks": 1
+   },
+   {
+    "step": "AB + BC = AC, conclusion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n<u>Three distances:</u>\n\n$$\\begin{aligned}AB&=\\sqrt{1+4+4}=3\\\\BC&=\\sqrt{4+16+16}=6\\\\AC&=\\sqrt{9+36+36}=9\\end{aligned}$$\n\n<mark>${AB+BC=3+6=9=AC}$</mark>\n\nThe way over B is no detour. So <u>A, B and C lie on one line</u>, with B between A and C.\n\n:::tip Your answer must contain\n- all three distances\n- the sum as a check\n- a closing sentence\n:::\n\n**Marks are lost for:** writing “collinear” without showing the sum.",
+  "hint": "Work out all three distances.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q21",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Show that (0, 1, 2), (2, 3, 3) and (1, −1, 4) are the corners of a right-angled isosceles triangle. At which corner is the right angle?",
+  "scheme": [
+   {
+    "step": "Three squares 9, 9, 18",
+    "marks": 2
+   },
+   {
+    "step": "Isosceles, right angle at the first point",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\nLet A (0, 1, 2), B (2, 3, 3), C (1, −1, 4).\n\n$$\\begin{aligned}AB^2&=4+4+1=9\\\\AC^2&=1+4+4=9\\\\BC^2&=1+16+1=18\\end{aligned}$$\n\n<u>${AB=AC=3}$</u>, so the triangle is **isosceles**.\n\n<u>${AB^2+AC^2=18=BC^2}$</u>, so by the converse of Pythagoras it has a right angle.\n\n<mark>It lies opposite BC, at A (0, 1, 2).</mark>\n\n:::tip Your answer must contain\n- the three squares\n- both facts, each with its reason\n- the corner of the right angle\n:::\n\n**Marks are lost for:** not naming the corner.",
+  "hint": "Compare squares, no roots needed.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q22",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the equation of the set of points that are equally far from A (2, −1, 3) and B (4, 3, 1). Test it with the mid-point of AB.",
+  "scheme": [
+   {
+    "step": "PA² = PB² written out",
+    "marks": 1
+   },
+   {
+    "step": "x + 2y − z = 3",
+    "marks": 1
+   },
+   {
+    "step": "Test with (3, 1, 2)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nLet ${P(x,y,z)}$ be such a point. <u>${PA^2=PB^2}{:}$</u>\n\n$$\\begin{aligned}(x-2)^2&+(y+1)^2+(z-3)^2\\\\=(x-4)^2&+(y-3)^2+(z-1)^2\\end{aligned}$$\n\nThe squares cancel:\n\n$$\\begin{aligned}&-4x+2y-6z+14\\\\={}&-8x-6y-2z+26\\end{aligned}$$\n\n$$4x+8y-4z=12$$\n\n$$\\boxed{x+2y-z=3}$$\n\n**Test:** the mid-point is (3, 1, 2), and ${3+2-2=3}.$ ✓\n\nIt is a plane across the middle of AB.\n\n:::tip Your answer must contain\n- a general point P (x, y, z)\n- both squares written out\n- the simplified equation\n- the test\n:::\n\n**Marks are lost for:** losing the constants 14 and 26.",
+  "hint": "Start with the squares of both distances.",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q23",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Show that A (1, 1, 2), B (3, 4, 1), C (6, 5, 3), D (4, 2, 4) are the corners of a parallelogram. Is it a rectangle?",
+  "scheme": [
+   {
+    "step": "Mid-points of AC and BD equal",
+    "marks": 1
+   },
+   {
+    "step": "AC² = 42 and BD² = 14",
+    "marks": 1
+   },
+   {
+    "step": "Not a rectangle, with reason",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>Mid-points of the diagonals:</u>\n\n$$\\begin{aligned}AC&:\\left(\\tfrac72,3,\\tfrac52\\right)\\\\BD&:\\left(\\tfrac72,3,\\tfrac52\\right)\\end{aligned}$$\n\nThey are the same, so the diagonals bisect each other: <mark>ABCD is a parallelogram</mark>.\n\n<u>Lengths of the diagonals:</u>\n\n$$\\begin{aligned}AC^2&=25+16+1=42\\\\BD^2&=1+4+9=14\\end{aligned}$$\n\nThey are not equal, so ABCD is **not a rectangle**.\n\n:::tip Your answer must contain\n- both mid-points\n- both diagonals\n- the reason in words\n:::\n\n**Marks are lost for:** comparing the sides only; that says nothing about the angles.",
+  "hint": "The diagonals answer both questions.",
+  "topic": "Parallelogram and mid-point",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q24",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the lengths of the medians of the triangle with the corners A (0, 0, 4), B (0, 8, 0), C (4, 0, 0).",
+  "scheme": [
+   {
+    "step": "Three mid-points",
+    "marks": 1
+   },
+   {
+    "step": "Two medians",
+    "marks": 1
+   },
+   {
+    "step": "Third median",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\n<u>Mid-points of the sides:</u>\n\nD of BC: (2, 4, 0)<br>\nE of CA: (2, 0, 2)<br>\nF of AB: (0, 4, 2)\n\n<u>Medians:</u>\n\n$$\\begin{aligned}AD&=\\sqrt{4+16+16}=6\\\\BE&=\\sqrt{4+64+4}=6\\sqrt2\\\\CF&=\\sqrt{16+16+4}=6\\end{aligned}$$\n\n$$\\boxed{6,\\ 6\\sqrt2,\\ 6\\text{ units}}$$\n\n:::tip Your answer must contain\n- three mid-points, named\n- each median from a corner to the opposite side\n- three lengths\n:::\n\n**Marks are lost for:** joining a corner to a mid-point of a side that starts at that corner.",
+  "hint": "Mid-points first.",
+  "topic": "Centroid and medians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q25",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A (2, 0, −1) and B (0, 4, 3) are given. Describe the set of all points P with ${PA^2+PB^2=54}.$",
+  "scheme": [
+   {
+    "step": "Sum written out",
+    "marks": 1
+   },
+   {
+    "step": "Squares completed",
+    "marks": 1
+   },
+   {
+    "step": "Sphere, centre (1, 2, 1), radius 3√2",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nLet ${P(x,y,z)}.$ <u>Add both squares:</u>\n\n$$\\begin{aligned}&2x^2+2y^2+2z^2\\\\&-4x-8y-4z\\\\&+5+25=54\\end{aligned}$$\n\nHalve: ${x^2+y^2+z^2-2x-4y-2z=12}$\n\n<u>Complete the squares:</u>\n\n$$\\begin{aligned}&(x-1)^2+(y-2)^2\\\\&+(z-1)^2=18\\end{aligned}$$\n\n<mark>A sphere round (1, 2, 1), the middle of AB, with radius ${3\\sqrt2}.$</mark>\n\n:::tip Your answer must contain\n- both squares added\n- the halved equation\n- centre and radius in words\n:::\n\n**Marks are lost for:** forgetting to add 1 + 4 + 1 on the right side.",
+  "hint": "Expand, halve, complete the squares.",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q26",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Find the point of the xy-plane that is equally far from A (2, 0, 3), B (0, 3, 2) and C (0, 0, 1).",
+  "scheme": [
+   {
+    "step": "Point (x, y, 0) and the squares",
+    "marks": 1
+   },
+   {
+    "step": "Two equations",
+    "marks": 1
+   },
+   {
+    "step": "Point (3, 2, 0)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\nEvery point of the xy-plane is <u>P (x, y, 0)</u>. The squares of the distances:\n\n$$\\begin{aligned}PA^2&=x^2+y^2-4x+13\\\\PB^2&=x^2+y^2-6y+13\\\\PC^2&=x^2+y^2+1\\end{aligned}$$\n\n${PA^2=PC^2}{:}$ ${-4x+13=1}{,}$ so ${x=3}.$\n\n${PB^2=PC^2}{:}$ ${-6y+13=1}{,}$ so ${y=2}.$\n\n$$\\boxed{(3,2,0)}$$\n\n**Test:** ${PA^2=1+4+9=14}{,}$ ${PB^2=9+1+4=14}{,}$ ${PC^2=9+4+1=14}.$ ✓\n\n:::tip Your answer must contain\n- z = 0 from the start\n- the two equations\n- the point, tested\n:::\n\n**Marks are lost for:** using three unknowns: the plane gives you z = 0 at once.",
+  "hint": "Which coordinate do you know already?",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q27",
+  "chapter": "ch-11",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The origin is the centroid of the triangle with the corners (2a, 4, −1), (3, b, 5) and (−7, −6, 2c). Find a, b and c. How far is the first corner from the origin?",
+  "scheme": [
+   {
+    "step": "Three sums equal to 0",
+    "marks": 1
+   },
+   {
+    "step": "a = 2, b = 2, c = −2",
+    "marks": 1
+   },
+   {
+    "step": "Distance √33",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>The centroid is the average of the corners.</u> It is (0, 0, 0), so every sum is 0:\n\n$$\\begin{aligned}2a+3-7&=0\\\\4+b-6&=0\\\\-1+5+2c&=0\\end{aligned}$$\n\n<mark>${a=2,\\quad b=2,\\quad c=-2}$</mark>\n\nFirst corner: (4, 4, −1). Distance from O:\n\n$$\\sqrt{16+16+1}=\\boxed{\\sqrt{33}}\\approx5.74$$\n\n:::tip Your answer must contain\n- three equations\n- all three letters\n- the corner with a put in\n:::\n\n**Marks are lost for:** using a in place of 2a for the corner.",
+  "hint": "What is the sum of numbers with the average 0?",
+  "topic": "Centroid and medians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q28",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Derive the formula for the distance between two points ${P(x_1,y_1,z_1)}$ and ${Q(x_2,y_2,z_2)}$ in space. Use it to find the distance between (−1, 2, 4) and (3, −2, 11).",
+  "scheme": [
+   {
+    "step": "Labelled box",
+    "marks": 1
+   },
+   {
+    "step": "Edges named, first right angle",
+    "marks": 1
+   },
+   {
+    "step": "Second right angle with reason",
+    "marks": 1
+   },
+   {
+    "step": "Formula",
+    "marks": 1
+   },
+   {
+    "step": "Distance 9",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 336 232\" role=\"img\" aria-label=\"A box with P and Q at opposite corners; first the floor diagonal, then the space diagonal\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g data-step=\"1\"><path d=\"M96,182 L60.9,211.5 L222.9,211.5 L258,182 Z\" class=\"uf\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M96,57.8 L96,182\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M258,182 L96,182\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M258,57.8 L96,57.8\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M258,57.8 L258,182\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M60.9,211.5 L96,182\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M60.9,87.3 L96,57.8\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M60.9,87.3 L60.9,211.5\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M222.9,211.5 L258,182\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M222.9,211.5 L60.9,211.5\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M222.9,87.3 L258,57.8\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M222.9,87.3 L60.9,87.3\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><path d=\"M222.9,87.3 L222.9,211.5\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.55\"/><circle cx=\"96\" cy=\"182\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"222.9\" cy=\"87.3\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"88\" y=\"179\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P</text><text x=\"230.9\" y=\"91.3\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Q</text></g><g data-step=\"2\"><path d=\"M96,182 L60.9,211.5\" stroke-width=\"3\"/><path d=\"M60.9,211.5 L222.9,211.5\" stroke-width=\"3\"/><text x=\"54.5\" y=\"201.7\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">a</text><text x=\"141.9\" y=\"229.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">b</text><path d=\"M65.9,207.3 L74.9,207.3 L69.9,211.5\" stroke-width=\"1.3\"/></g><g data-step=\"3\"><path d=\"M96,182 L222.9,211.5\" stroke-width=\"3.2\" class=\"u\"/><text x=\"177.4\" y=\"191.7\" font-size=\"14\" text-anchor=\"start\" class=\"uf\" stroke=\"none\" font-weight=\"700\">d</text><text x=\"230.9\" y=\"223.5\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">M</text></g><g data-step=\"4\"><path d=\"M222.9,211.5 L222.9,87.3\" stroke-width=\"3.6\" stroke=\"#E0B400\"/><text x=\"230.9\" y=\"153.4\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">c</text><path d=\"M213.3,208.9 L213.3,198.9 L222.9,201.5\" stroke-width=\"1.3\"/></g><g data-step=\"5\"><path d=\"M96,182 L222.9,87.3\" stroke-width=\"4\" class=\"u\"/><text x=\"151.4\" y=\"124.6\" font-size=\"14\" text-anchor=\"end\" class=\"uf\" stroke=\"none\" font-weight=\"700\">PQ</text></g></svg>\n<figcaption>P and Q at opposite corners of a box, M below Q.</figcaption>\n</figure>\n\nDraw planes through P and Q parallel to the coordinate planes. They form a box with PQ as diagonal. <u>Its edges are</u>\n\n$$\\begin{aligned}a&=|x_2-x_1|\\\\b&=|y_2-y_1|\\\\c&=|z_2-z_1|\\end{aligned}$$\n\n**In the base** a and b meet at a right angle: ${PM^2=a^2+b^2}.$\n\n**MQ is perpendicular to the base**, so also to PM. <u>Triangle PMQ is right-angled at M:</u>\n\n$$PQ^2=PM^2+c^2=a^2+b^2+c^2$$\n\n$$\\boxed{\\begin{aligned}PQ^2={}&(x_2-x_1)^2\\\\&+(y_2-y_1)^2\\\\&+(z_2-z_1)^2\\end{aligned}}$$\n\n**With numbers:** the steps are 4, −4, 7.\n\n$$\\sqrt{16+16+49}=\\sqrt{81}=9\\text{ units}$$\n\n:::tip Your answer must contain\n- a sketch with P, Q, M and the three edges\n- both right angles, the second with its reason\n- the root at the end\n:::\n\n**Marks are lost for:** using Pythagoras twice without saying why the second angle is a right angle.",
+  "hint": "A box, and two right-angled triangles inside it.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q29",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "The corners of a triangle are A (6, 0, 0), B (0, 6, 0) and C (0, 0, 6). (a) Show that it is equilateral. (b) Find the centroid G. (c) Show that AG is two thirds of the median from A. (d) Find the distance of G from the origin.",
+  "scheme": [
+   {
+    "step": "Three sides 6√2",
+    "marks": 1
+   },
+   {
+    "step": "G (2, 2, 2)",
+    "marks": 1
+   },
+   {
+    "step": "Median AD = 3√6",
+    "marks": 1
+   },
+   {
+    "step": "AG = 2√6, ratio 2/3",
+    "marks": 1
+   },
+   {
+    "step": "OG = 2√3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 14 lines · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 262\" role=\"img\" aria-label=\"Triangle with corners on the three axes, its medians and the centroid G (2, 2, 2)\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M140,172 L52.6,245.4\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><path d=\"M54.8,239.8 L52.6,245.4 L58.5,244.2\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><text x=\"43.6\" y=\"253.4\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">x</text><path d=\"M140,172 L314.8,172\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><path d=\"M309.5,174.9 L314.8,172 L309.5,169.1\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><text x=\"318.8\" y=\"164\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M140,172 L140,13.3\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><path d=\"M142.9,18.6 L140,13.3 L137.1,18.6\" stroke-width=\"1.4\" stroke-opacity=\"0.75\"/><text x=\"130\" y=\"19.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">z</text><path d=\"M71,230 L278,172 L140,34 Z\" class=\"uf\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M71,230 L278,172 L140,34 Z\" stroke-width=\"2.4\" class=\"u\"/><path d=\"M71,230 L209,103\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><path d=\"M278,172 L105.5,132\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><path d=\"M140,34 L174.5,201\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><circle cx=\"163\" cy=\"145.3\" r=\"5.5\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"173\" y=\"161.3\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">G</text><circle cx=\"71\" cy=\"230\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"278\" cy=\"172\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"140\" cy=\"34\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"63\" y=\"231\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">A</text><text x=\"280\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"148\" y=\"34\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">C</text><circle cx=\"209\" cy=\"103\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"217\" y=\"99\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">D</text></svg>\n<figcaption>The triangle with the medians and the centroid G.</figcaption>\n</figure>\n\n**(a)** Every pair of corners differs by steps of 6, 6 and 0:\n\n$$AB=BC=CA=\\sqrt{36+36}=6\\sqrt2$$\n\nSo the triangle is <u>equilateral</u>.\n\n**(b)** ${G=\\left(\\dfrac63,\\dfrac63,\\dfrac63\\right)=}$ <mark>(2, 2, 2)</mark>\n\n**(c)** D, the middle of BC, is (0, 3, 3).\n\n$$\\begin{aligned}AD&=\\sqrt{36+9+9}=3\\sqrt6\\\\AG&=\\sqrt{16+4+4}=2\\sqrt6\\end{aligned}$$\n\n$$\\frac{AG}{AD}=\\frac{2\\sqrt6}{3\\sqrt6}=\\boxed{\\frac23}$$\n\n**(d)** ${OG=\\sqrt{4+4+4}=2\\sqrt3\\approx3.46}$ units\n\n:::tip Your answer must contain\n- all three sides\n- the formula for G\n- D as the middle of BC\n- both lengths as simplified roots\n:::\n\n**Marks are lost for:** measuring the median to a corner, or rounding too early: with roots the ratio is exact.",
+  "hint": "Keep the roots until the end.",
+  "topic": "Centroid and medians",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q30",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Find the equation of the set of points P for which the distances from A (4, 0, 0) and B (−4, 0, 0) add up to 12. Which point of the positive z-axis belongs to it?",
+  "scheme": [
+   {
+    "step": "PA + PB = 12, one root alone",
+    "marks": 1
+   },
+   {
+    "step": "First squaring",
+    "marks": 1
+   },
+   {
+    "step": "Second squaring",
+    "marks": 1
+   },
+   {
+    "step": "5x² + 9y² + 9z² = 180",
+    "marks": 1
+   },
+   {
+    "step": "(0, 0, 2√5)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 15 lines · 9 minutes.*\n\nLet ${P(x,y,z)}.$ <u>Leave one root alone:</u> ${PA=12-PB}$\n\nSquare both sides:\n\n$$PA^2=144-24\\,PB+PB^2$$\n\nThe y and z parts cancel in the difference:\n\n$$\\begin{aligned}&PA^2-PB^2\\\\&=(x-4)^2-(x+4)^2\\\\&=-16x\\end{aligned}$$\n\nSo\n\n$$\\begin{aligned}24\\,PB&=144+16x\\\\3\\,PB&=18+2x\\end{aligned}$$\n\n<u>Square again:</u>\n\n$$\\begin{aligned}&9(x^2+8x+16+y^2+z^2)\\\\&=324+72x+4x^2\\end{aligned}$$\n\nThe terms 72x cancel:\n\n$$\\boxed{5x^2+9y^2+9z^2=180}$$\n\n**On the z-axis** x = y = 0: ${9z^2=180}{,}$ so ${z=2\\sqrt5}.$ <mark>The point is ${(0,0,2\\sqrt5)}.$</mark>\n\n**Test:** ${\\sqrt{16+20}=6}$ from each end, together 12. ✓\n\n:::tip Your answer must contain\n- one root alone before squaring\n- both squarings\n- the sorted equation\n- the test with the distances\n:::\n\n**Marks are lost for:** squaring PA + PB = 12 term by term: the double product is lost.",
+  "hint": "Same trick as for the ellipse.",
+  "topic": "Sets of points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q31",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "A phone is 7 units away from each of the three stations O (0, 0, 0), A (6, 0, 0) and B (0, 4, 0). (a) Write the three equations. (b) Find both possible places. (c) A fourth station at (0, 0, 10) measures the distance ${\\sqrt{29}}.$ Where is the phone?",
+  "scheme": [
+   {
+    "step": "Three equations",
+    "marks": 1
+   },
+   {
+    "step": "x = 3",
+    "marks": 1
+   },
+   {
+    "step": "y = 2",
+    "marks": 1
+   },
+   {
+    "step": "z = ±6, both places",
+    "marks": 1
+   },
+   {
+    "step": "Fourth station decides: (3, 2, 6)",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 8 minutes.*\n\n**(a)** Let the phone be at ${P(x,y,z)}.$ <u>Squares of the distances:</u>\n\n$$\\begin{aligned}x^2+y^2+z^2&=49\\\\(x-6)^2+y^2+z^2&=49\\\\x^2+(y-4)^2+z^2&=49\\end{aligned}$$\n\n**(b)** Subtract the second from the first: ${12x-36=0}{,}$ so ${x=3}.$\n\nSubtract the third from the first: ${8y-16=0}{,}$ so ${y=2}.$\n\nPut in: ${9+4+z^2=49}{,}$ so ${z=\\pm6}.$\n\n<mark>(3, 2, 6) or (3, 2, −6)</mark>\n\n**(c)** Distance squared from (0, 0, 10):\n\n$$\\begin{aligned}z=6&:\\ 9+4+16=29\\ \\checkmark\\\\z=-6&:\\ 9+4+256=269\\end{aligned}$$\n\n$$\\boxed{P(3,2,6)}$$\n\n:::tip Your answer must contain\n- three spheres as equations\n- subtracting to remove the squares\n- both signs of z\n- the decision with numbers\n:::\n\n**Marks are lost for:** giving only z = 6 in part (b).",
+  "hint": "Subtract two equations and the squares disappear.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q32",
+  "chapter": "ch-11",
+  "type": "la5",
+  "marks": 5,
+  "stars": 1,
+  "stem": "(a) Prove: if M is the mid-point of AB, then ${PA^2+PB^2=2PM^2+\\frac12AB^2}.$ Take M as the origin and AB along the x-axis. (b) Use it to find the median PM of a triangle with PA = 7, PB = 9 and AB = 8.",
+  "scheme": [
+   {
+    "step": "Coordinates of A, B, P",
+    "marks": 1
+   },
+   {
+    "step": "Both squares",
+    "marks": 1
+   },
+   {
+    "step": "Sum, x-terms cancel",
+    "marks": 1
+   },
+   {
+    "step": "Result of the proof",
+    "marks": 1
+   },
+   {
+    "step": "PM = 7",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 8 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 330 168\" role=\"img\" aria-label=\"Triangle ABP with the median PM to the middle of AB\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24,136 L300,136\" stroke-width=\"2.2\"/><path d=\"M24,136 L206,24\" stroke-width=\"2.6\" class=\"u\"/><path d=\"M300,136 L206,24\" stroke-width=\"2.6\" class=\"u\"/><path d=\"M206,24 L162,136\" stroke-width=\"3.4\" stroke=\"#E0B400\"/><circle cx=\"24\" cy=\"136\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"300\" cy=\"136\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"206\" cy=\"24\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"162\" cy=\"136\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"20\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">A</text><text x=\"304\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"216\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P</text><text x=\"162\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">M</text><text x=\"177\" y=\"92\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">m</text></svg>\n<figcaption>M is the middle of AB.</figcaption>\n</figure>\n\n**(a)** Take ${M(0,0,0)}{,}$ ${A(-c,0,0)}{,}$ ${B(c,0,0)}$ with ${AB=2c}{,}$ and ${P(x,y,z)}.$\n\n$$\\begin{aligned}PA^2&=(x+c)^2+y^2+z^2\\\\PB^2&=(x-c)^2+y^2+z^2\\end{aligned}$$\n\n<u>Add:</u> the terms ${+2cx}$ and ${-2cx}$ cancel.\n\n$$PA^2+PB^2=2(x^2+y^2+z^2)+2c^2$$\n\nHere ${x^2+y^2+z^2=PM^2}$ and ${2c^2=\\frac12(2c)^2=\\frac12AB^2}{:}$\n\n$$\\boxed{PA^2+PB^2=2PM^2+\\tfrac12AB^2}$$\n\n**(b)** ${49+81=2\\,PM^2+32}{,}$ so ${PM^2=49}$ and <mark>PM = 7</mark>.\n\n:::tip Your answer must contain\n- the chosen axes, said in words\n- both squares written out\n- 2c² turned into ½AB²\n- the number in part (b)\n:::\n\n**Marks are lost for:** forgetting the factor 2 in front of PM².",
+  "hint": "A good choice of axes makes the proof short.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q33",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**The bulb over the desk.** A room is 5 m long (x), 4 m wide (y) and 3 m high (z). One corner of the floor is the origin. A bulb hangs at L (2, 2, 2.5). A book lies on the desk at K (4, 1, 1).",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How far is the bulb from the ceiling, and how far from the floor?",
+    "marks": 1,
+    "model_answer": "Ceiling: ${3-2.5=}$ <mark>0.5 m</mark>. Floor: <mark>2.5 m</mark>.",
+    "scheme": [
+     {
+      "step": "Both values",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the coordinates of the corner of the ceiling that is farthest from the origin. How far is it from the origin?",
+    "marks": 1,
+    "model_answer": "<mark>(5, 4, 3)</mark>, at ${\\sqrt{25+16+9}=\\sqrt{50}\\approx}$ <mark>7.07 m</mark>",
+    "scheme": [
+     {
+      "step": "Corner and distance",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How far is the book from the bulb?<br>**OR** The bulb is lowered straight down until it is only ${\\sqrt5}$ m from the book. Find its new height.",
+    "marks": 2,
+    "model_answer": "Steps 2, −1, −1.5: ${\\sqrt{4+1+2.25}=\\sqrt{7.25}\\approx}$ <mark>2.69 m</mark>\n\n**OR** ${4+1+(z-1)^2=5}{,}$ so ${z=}$ <mark>1 m</mark>, the height of the book.",
+    "scheme": [
+     {
+      "step": "Steps (or: equation for z)",
+      "marks": 1
+     },
+     {
+      "step": "2.69 m (or: z = 1 m)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** Ceiling: ${3-2.5=}$ <mark>0.5 m</mark>. Floor: <mark>2.5 m</mark>.\n\n**(ii)** <mark>(5, 4, 3)</mark>, at ${\\sqrt{25+16+9}=\\sqrt{50}\\approx}$ <mark>7.07 m</mark>\n\n**(iii)** Steps 2, −1, −1.5: ${\\sqrt{4+1+2.25}=\\sqrt{7.25}\\approx}$ <mark>2.69 m</mark>\n\n**OR** ${4+1+(z-1)^2=5}{,}$ so ${z=}$ <mark>1 m</mark>, the height of the book.\n\n:::tip Your answer must contain\n- the steps with units\n- the corner as a triplet\n- one of the two parts of (iii)\n:::\n\n**Marks are lost for:** measuring the height of the bulb from the ceiling.",
+  "hint": "Three steps from K to L.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q34",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Two spots in a scan.** In a scan of the lungs every picture is a slice. Neighbouring rows and columns are 0.5 mm apart, neighbouring slices 2 mm. A small spot P is found at row 100, column 60, slice 10. A second spot Q is at row 112, column 76, slice 22.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How many millimetres is one spot from the other along the rows, along the columns and along the slices?",
+    "marks": 1,
+    "model_answer": "12, 16 and 12 steps: <mark>6 mm, 8 mm, 24 mm</mark>",
+    "scheme": [
+     {
+      "step": "Three values in mm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How far apart do the spots seem if both are drawn on one picture?",
+    "marks": 1,
+    "model_answer": "${\\sqrt{6^2+8^2}=}$ <mark>10 mm</mark>",
+    "scheme": [
+     {
+      "step": "10 mm",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "How far apart are they really?<br>**OR** In which slice would Q have to lie, above P, for the real distance to be 26 mm?",
+    "marks": 2,
+    "model_answer": "${\\sqrt{36+64+576}=\\sqrt{676}=}$ <mark>26 mm</mark>\n\n**OR** ${100+h^2=676}{,}$ so ${h=24}$ mm. That is 12 slices of 2 mm: <mark>slice 22</mark>.",
+    "scheme": [
+     {
+      "step": "Sum of three squares (or: h = 24 mm)",
+      "marks": 1
+     },
+     {
+      "step": "26 mm (or: slice 22)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** 12, 16 and 12 steps: <mark>6 mm, 8 mm, 24 mm</mark>\n\n**(ii)** ${\\sqrt{6^2+8^2}=}$ <mark>10 mm</mark>\n\n**(iii)** ${\\sqrt{36+64+576}=\\sqrt{676}=}$ <mark>26 mm</mark>\n\n**OR** ${100+h^2=676}{,}$ so ${h=24}$ mm. That is 12 slices of 2 mm: <mark>slice 22</mark>.\n\n:::tip Your answer must contain\n- steps changed into mm first\n- the distance in the picture and the real one\n- units\n:::\n\n**Marks are lost for:** putting 12, 16 and 12 into the formula: the steps are not equally long.",
+  "hint": "First turn every step into millimetres.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-11-q35",
+  "chapter": "ch-11",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**The shape of methane.** A model of methane uses a cube. The carbon atom is at the origin. Three of the four hydrogen atoms are at P (1, 1, 1), Q (1, −1, −1) and R (−1, 1, −1). All four H lie at corners of the cube and are equally far from each other.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In which octant does R lie?",
+    "marks": 1,
+    "model_answer": "x minus, y plus: quadrant II; z minus: <mark>octant VI</mark>",
+    "scheme": [
+     {
+      "step": "VI",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "How far is P from the carbon atom, in units of the model?",
+    "marks": 1,
+    "model_answer": "${\\sqrt{1+1+1}=}$ <mark>${\\sqrt3}$</mark>",
+    "scheme": [
+     {
+      "step": "√3",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the distance PQ, and the fourth hydrogen atom S.<br>**OR** With PQ = √8 and CP = CQ = √3, find cos ∠PCQ by the cosine rule, and the angle.",
+    "marks": 2,
+    "model_answer": "${PQ=\\sqrt{0+4+4}=}$ <mark>${\\sqrt8}$</mark>. The fourth is <mark>S (−1, −1, 1)</mark>: √8 from each of the others.\n\n**OR** ${8=3+3-6\\cos\\theta}{,}$ so ${\\cos\\theta=}$ <mark>${-\\frac13}$</mark> and ${\\theta\\approx}$ <mark>109.5°</mark>.",
+    "scheme": [
+     {
+      "step": "√8 (or: cos θ = −1/3)",
+      "marks": 1
+     },
+     {
+      "step": "S (−1, −1, 1) (or: 109.5°)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** x minus, y plus: quadrant II; z minus: <mark>octant VI</mark>\n\n**(ii)** ${\\sqrt{1+1+1}=}$ <mark>${\\sqrt3}$</mark>\n\n**(iii)** ${PQ=\\sqrt{0+4+4}=}$ <mark>${\\sqrt8}$</mark>. The fourth is <mark>S (−1, −1, 1)</mark>: √8 from each of the others.\n\n**OR** ${8=3+3-6\\cos\\theta}{,}$ so ${\\cos\\theta=}$ <mark>${-\\frac13}$</mark> and ${\\theta\\approx}$ <mark>109.5°</mark>.\n\n:::tip Your answer must contain\n- the octant by its signs\n- both distances as roots\n- one of the two parts of (iii)\n:::\n\n**Marks are lost for:** choosing (−1, −1, −1) for S: it is only 2 away from Q.",
+  "hint": "Every two hydrogens differ in exactly two signs.",
+  "topic": "Distance",
+  "label": "NCERT-based"
+ }
+]
