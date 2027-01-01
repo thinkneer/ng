@@ -153,8 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core hornbill-04 · 2027-01-01 15:21 UTC
-
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
 1. **Read the book first.** The chapter's PDF from Drive (`download_file_content`, then `pdftotext -layout` in /tmp; never commit a PDF, never put Drive file ids or book text in the repo). List every section heading and box of the chapter.
@@ -329,7 +327,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core poem-02 The Laburnum Top (kehb103) · 1 Jan 2027
 - [x] english-core poem-03 The Voice of the Rain (kehb103) · 1 Jan 2027
 - [x] english-core poem-04 Childhood (kehb104; The Ailing Planet skipped, not in CBSE's list) · 1 Jan 2027
-- [ ] english-core hornbill-04 The Adventure (kehb105)
+- [x] english-core hornbill-04 The Adventure (kehb105) · 1 Jan 2027
 - [ ] english-core hornbill-05 Silk Road (kehb106)
 - [ ] english-core poem-05 Father to Son (kehb106)
 - [ ] english-core about-snapshots (kesp1ps)
@@ -717,3 +715,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 12:45 UTC · Class 11 · english-core poem-02 The Laburnum Top · new chapter (in copyright, notes only): 15 sections on one question (what does the bird bring, and what is left?), 7 own drawings and Fabritius's Goldfinch, 25 questions, 11 cards, 3 checked videos, 17 new dictionary entries, 4 timeline events, recipe + layout map; X: nothing credible found · next: english-core poem-03 The Voice of the Rain
 - 2027-01-01 13:31 UTC · Class 11 · english-core poem-03 The Voice of the Rain · new chapter (public domain, full text with Cox's 1887 portrait and Constable's rain): 15 sections on one question (what does the rain take away, and what does it bring back?), 5 own drawings in Read, 25 questions, 11 cards, 2 checked videos, 17 new dictionary entries, 4 timeline events, recipe + layout map; X: nothing credible found · next: english-core poem-04 Childhood
 - 2027-01-01 14:30 UTC · Class 11 · english-core poem-04 Childhood · new chapter (in copyright, notes only): 15 sections on one question (what does each discovery give, and what does it take away?), 8 own drawings and the Hereford map of about 1300, 25 questions, 12 cards, 2 checked videos, 10 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core hornbill-04 The Adventure
+- 2027-01-01 15:33 UTC · Class 11 · english-core hornbill-04 The Adventure · new chapter (in copyright, notes only): 18 sections on one question (what has turned, and what has stayed the same?), 8 own drawings, a living graph, 25 questions, 12 cards, 2 checked videos, 23 new dictionary entries, 4 timeline events (no picture: Wikimedia refused every download), recipe + layout map; X: nothing credible found · next: english-core hornbill-05 Silk Road

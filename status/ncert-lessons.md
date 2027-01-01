@@ -440,3 +440,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
+
+**1 Jan 2027 · Class 11 English hornbill-04 The Adventure**
+- A story of ideas wants an object from its own first page: the railway line that splits became the fork figure, the draw, the cover card and the closing argument. Look for that object before drawing anything.
+- The hidden first scene (the truck) is told last. A fill "order in time | where the story tells it" clears up more confusion than a retelling.
+- Separate three layers and say which is which: what the text says, what is tested science, what the writer invented. Students write "time travel" when the layers run together.
+- A theory in a story can be a living graph: tanh(p·e^x) shows that only the sign of a tiny push decides, and the note says that it is our model.
+- Keep the first column of a two-column `ng-fill` to two or three words; whole sentences there stand eight lines high on a phone. Put the sentence in the hidden cell.
+- Wikimedia answered every picture request with its robot policy (w.wiki/4wJS), thumbnails too: stop after the first such answer, ship without, and name the wanted file in the status file.
