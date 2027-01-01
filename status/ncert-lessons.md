@@ -438,53 +438,26 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Hornbill recipes:** the drop capital splits off ("M y grandmother…"); delete the border strip from the box map; a repeated anchor matches the next place each time, so one refrain can open several stanzas.
 - `shapely` is not installed in a new container: `pip install shapely` before `scripts/art/*.py`, and run with `PYTHONDONTWRITEBYTECODE=1`.
 
+### Class 11 English: last Hornbill texts, About Snapshots, first two Snapshots (condensed 1 Jan 2027)
+- **Find the object or measure on the text's own pages** before drawing: the railway line that splits, the writer's watch that gives heights, the burn mark, one object per text in a book-name page.
+- **Two matching scenes or two columns** plan everything (eyes and heart, the same table twice, what he reaches out with and what stops his hand). Draw the gap, not the people.
+- **When the telling jumps, plot it:** real time across, order of telling down; or a fill "order in time | where the story tells it".
+- **Separate the layers** and say which is which: the text, tested fact, the writer's invention. Test the text's asides against sources; the text's version for answers, the true one in a side note.
+- **Name what never happens** (the kora, an accusation, a claim): students finish the story for the characters. Ask whether a character got what was asked for.
+- **Look up the old sense of a key word** (*shot*, *anger*): it often is the theme.
+- Real pictures: public-domain photographs or a book's own plates answer a text well. Crop and say "detail".
+- **Wikimedia:** it often refuses with 429. Run one slow background loop (a request a minute, generic User-Agent, page with `action=raw` and the original file) while you write; ship without it if it never answers.
+- **Phone:** the first column of an `ng-fill` two or three words; no `|` link inside `[[ ]]`; fixed pale fills for white things; cut shapes with shapely, because clipped parts still count as outside the viewBox.
+- **Before choosing an item** fetch `main` on its own line and look at the chapter's folder on `origin/main`.
+- Snapshots recipes: no drop capital; the "Reading with Insight" strip may need deleting from the box map.
+
 ## Run notes (newest first)
-_Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
+_Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
-**1 Jan 2027 · Class 11 English snapshots-02 The Address**
-- List the objects, then ask what each one proves. The burn mark (worth nothing, known only to the family) explained ownership better than the silver did.
-- Draw the same table twice, once with the people and once without: a story about loss becomes one picture, and the picture is the six-mark answer.
-- When the telling jumps, plot it: real time across, order of telling down. The zigzag shows at once that the suitcases belong to the War.
-- Check whether a character gets what she asked for. She wished to see, touch and remember, and did all three, so the visit succeeds and still does not help.
-- A true story behind the text goes into a side note, with the living family unnamed, and the notes say that the narrator is not the author.
-- A `|` link inside `[[ ]]` of an `ng-fill` splits the cell: put the dictionary link in the prose before it.
-
-**1 Jan 2027 · Class 11 English snapshots-01 White Horse**
-- Look for two scenes that match. The boy at the window and the farmer on the road make the same choice, and one pair of columns (eyes, heart) then carried the notes, the best card and the long answers.
-- When the book says "try to draw", teach the drawing: two ovals, neck and head, jointed legs, one outline. A limb helper with widths and a shapely union gives a clean animal from about 60 points.
-- Test a character's excuse against the real law in one side note. It wakes up a moral question better than a moral does.
-- Build a timeline from the text's own time words ("last month", "two weeks", "the following morning"); students lose the order here.
-- A long fact in the first column of an `ng-fill` stands eight lines high. Name it in three words.
-- A clipped map still counts as outside its viewBox in content-check: cut the shapes with shapely instead of `clipPath`.
-- Snapshots recipes: no drop capital; delete the "Reading with Insight" strip from the box map.
-
-**1 Jan 2027 · Class 11 English about-snapshots**
-- Fetch `main` on its own line and read the date of the newest commit before choosing an item. I fetched it together with a branch that did not exist, the whole fetch failed, and I rewrote a Physics chapter that was already live.
-- Before writing any chapter, look at the folder on `origin/main`: a chapter with notes in it is done.
-- Look up the older sense of a title word. "A shot with no time to aim" gave the five texts one shared question, which "a quick photo" never would.
-- One object per text beats a grouping when the texts are few: horse, spoon, cups, basins, melon.
-- A white thing needs fixed colours (pale fill, dark line), or it turns black on dark paper.
-
-**1 Jan 2027 · Class 11 English poem-05 Father to Son**
-- A poem about a feeling needs a verb. "What does he reach out with, and what stops his hand?" turns helplessness into four attempts, one a stanza, and each six-mark answer plans itself.
-- Draw the gap, not the people: the same two dots on a globe, on the land and in the house show that the gap grows as you come closer.
-- An old painting can answer a poem: Rembrandt's father has both hands full, this father's are empty. Crop to the hands and say "detail".
-- Test the book's "consistent rhyme scheme?" word by word: the order never breaks, but half the pairs are only half rhymes. Both halves make the answer.
-- Look up the origin of a poem's key word: *anger* comes from a word that meant *grief*, which is the poem's own line.
-- Wikimedia gave the picture (1280 px) and the raw file page to one slow curl with a plain User-Agent; the first page request failed and the second worked.
-
-**1 Jan 2027 · Class 11 English hornbill-05 Silk Road**
-- A travelogue wants its own measure: here the writer's watch gives heights, so the whole journey became one line of heights with five stops. It is the figure, the draw and the cover card.
-- "What holds him up, what carries him on" turns a string of small troubles into an argument, and it gives the gold: every helper, however small.
-- The people a text mentions may have left public-domain pictures. Hedin's own watercolour of the same lake (Project Gutenberg, plain curl works when Wikimedia refuses) beside our broken window makes the contrast at a glance. Timeline pictures must be Commons files, so it is in Read only.
-- Check the text's asides against the sources themselves: Hedin came in 1907, not "a couple of years" after 1900; lake salt is mostly young. Say so in a side note, and keep the text's version for answers.
-- Name what never happens (the kora) as the first trap: students finish the journey for him.
-- Hornbill drop capital: `start_at` must begin with the capital itself ("A flawless…"); leaving it out gives 0 items.
-
-**1 Jan 2027 · Class 11 English hornbill-04 The Adventure**
-- A story of ideas wants an object from its own first page: the railway line that splits became the fork figure, the draw, the cover card and the closing argument. Look for that object before drawing anything.
-- The hidden first scene (the truck) is told last. A fill "order in time | where the story tells it" clears up more confusion than a retelling.
-- Separate three layers and say which is which: what the text says, what is tested science, what the writer invented. Students write "time travel" when the layers run together.
-- A theory in a story can be a living graph: tanh(p·e^x) shows that only the sign of a tiny push decides, and the note says that it is our model.
-- Keep the first column of a two-column `ng-fill` to two or three words; whole sentences there stand eight lines high on a phone. Put the sentence in the hidden cell.
-- Wikimedia answered every picture request with its robot policy (w.wiki/4wJS), thumbnails too: stop after the first such answer, ship without, and name the wanted file in the status file.
+**1 Jan 2027 · Class 11 English snapshots-03 Mother's Day**
+- A play about an exchange is a tracking problem. One coloured thread for each mind, two columns for the bodies, and every scene becomes readable; the same picture is the card, the `ng-draw` and the trap box.
+- In a play count the brackets. *Coolly* belongs to one name before the spell and to the other after it, and that is the proof an examiner wants.
+- Look for who really causes the turn. The gentle mother stops the lesson herself, still in the wrong body, and this makes a far better character answer than "she learns to be firm".
+- When the question is "caricature or genuine", draw a portrait beside its caricature: enlarged, not invented. Then sort the play's details into those two boxes.
+- Teach stage left and right once, with a plan; the book's directions make no sense without it.
+- Play recipes: a section anchor inside a speech cuts the speech in two. Open sections on a stage direction that starts its own paragraph.
