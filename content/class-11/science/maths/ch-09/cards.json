@@ -1,0 +1,174 @@
+[
+ {
+  "id": "slope-card",
+  "kind": "figure",
+  "title": "What is the slope?",
+  "svg": "ref: notes#slope",
+  "back": "Rise over run: 3 up for 4 across is ¾, for any two points of the line.",
+  "stars": 3,
+  "tags": [
+   "slope"
+  ]
+ },
+ {
+  "id": "incl-card",
+  "kind": "figure",
+  "title": "Angle and slope?",
+  "svg": "ref: notes#incl",
+  "back": "m = tan θ, measured from the positive x-axis. Obtuse angle: negative slope.",
+  "stars": 3,
+  "tags": [
+   "slope"
+  ]
+ },
+ {
+  "id": "faces-card",
+  "kind": "figure",
+  "title": "Which line has no slope?",
+  "svg": "ref: notes#faces",
+  "back": "The upright one: its run is 0. The flat one has slope 0.",
+  "stars": 3,
+  "tags": [
+   "slope"
+  ]
+ },
+ {
+  "id": "turn-card",
+  "kind": "figure",
+  "title": "Slope after a quarter turn?",
+  "svg": "ref: notes#turn",
+  "back": "Flip and switch: ½ becomes −2. The product is −1.",
+  "stars": 3,
+  "tags": [
+   "perpendicular"
+  ]
+ },
+ {
+  "id": "between-card",
+  "kind": "figure",
+  "title": "Angle between two lines?",
+  "svg": "ref: notes#between",
+  "back": "Difference of the inclinations. tan θ = difference over 1 + product.",
+  "stars": 3,
+  "tags": [
+   "angle"
+  ]
+ },
+ {
+  "id": "two45-card",
+  "kind": "figure",
+  "title": "45° to a line: how many lines?",
+  "svg": "ref: notes#two45",
+  "back": "Two, one on each side. They are perpendicular to each other.",
+  "stars": 2,
+  "tags": [
+   "angle"
+  ]
+ },
+ {
+  "id": "onoff-card",
+  "kind": "figure",
+  "title": "What is an equation of a line?",
+  "svg": "ref: notes#onoff",
+  "back": "A test for points: 3x + 4y = 24 holds on the line and nowhere else.",
+  "stars": 2,
+  "tags": [
+   "equation"
+  ]
+ },
+ {
+  "id": "pslope-card",
+  "kind": "figure",
+  "title": "Point and slope: which equation?",
+  "svg": "ref: notes#pslope",
+  "back": "y − y₀ = m(x − x₀). All other forms grow from it.",
+  "stars": 3,
+  "tags": [
+   "equation"
+  ]
+ },
+ {
+  "id": "int-card",
+  "kind": "formula",
+  "title": "Intercept form",
+  "tex": "\\frac xa+\\frac yb=1",
+  "legend": [
+   "a = x-intercept",
+   "b = y-intercept"
+  ],
+  "back": "Read both intercepts at once. Not for lines through the origin.",
+  "stars": 3,
+  "tags": [
+   "equation"
+  ]
+ },
+ {
+  "id": "portrait-card",
+  "kind": "figure",
+  "title": "What can you read from 3x + 4y = 24?",
+  "svg": "ref: notes#portrait",
+  "back": "Intercepts 8 and 6, slope −¾, distance 4.8 from the origin.",
+  "stars": 3,
+  "tags": [
+   "equation"
+  ]
+ },
+ {
+  "id": "dist-card",
+  "kind": "formula",
+  "title": "Distance of a point from a line",
+  "tex": "d=\\frac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}",
+  "legend": [
+   "x₁, y₁ = the point"
+  ],
+  "back": "Put in, take the size, divide by the root. Bring all to one side first.",
+  "stars": 3,
+  "tags": [
+   "distance"
+  ]
+ },
+ {
+  "id": "foot-card",
+  "kind": "figure",
+  "title": "Foot and mirror point?",
+  "svg": "ref: notes#foot",
+  "back": "Perpendicular through P, meeting point F. F is the middle of P and P′.",
+  "stars": 3,
+  "tags": [
+   "image"
+  ]
+ },
+ {
+  "id": "gap-card",
+  "kind": "figure",
+  "title": "Distance of parallel lines?",
+  "svg": "ref: notes#gapline",
+  "back": "Same A and B, then |C₁ − C₂| over √(A² + B²). Here 12/5 = 2.4.",
+  "stars": 3,
+  "tags": [
+   "distance"
+  ]
+ },
+ {
+  "id": "river-card",
+  "kind": "figure",
+  "title": "Shortest way by the river?",
+  "svg": "ref: notes#river",
+  "back": "Mirror the house in the river, then go straight. Drink at (3, 0).",
+  "stars": 2,
+  "tags": [
+   "image"
+  ]
+ },
+ {
+  "id": "tri-card",
+  "kind": "figure",
+  "title": "Altitude, median, bisector: slope and point?",
+  "svg": "ref: notes#tri",
+  "back": "Altitude: ⊥ through A. Median: A and M. Bisector: ⊥ through M.",
+  "stars": 2,
+  "tags": [
+   "triangle"
+  ]
+ }
+]
