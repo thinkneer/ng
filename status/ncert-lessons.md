@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English hornbill-02 We're Not Afraid to Die…**
+- I can now turn an adventure into a *line of hope*: ten points, with the children's words in gold, show why each rise comes; one picture serves the plot, the optimism answer and the draw task.
+- The book's numbers can be tested: 65 km against a real 10 km, "kilometres" used for an area. Give the text's figure in answers, the true one in a side note.
+- A true story may have a second teller (the daughter's own book): one short section on it teaches point of view better than a definition.
+- "List the steps" questions: split before and after the event, one mnemonic each; students mix them.
+- Small boats vanish under pins: draw the object at least 100 units long and pull pins out on dotted leaders.
+
 **1 Jan 2027, Class 11 English poem-01 A Photograph**
 - I can now carry a short poem on *who is looking, and when*: three lookers at one object give the stanzas, the tenses, a figure and a six-mark plan.
 - Drawing each line as a bar of its printed length shows form at a glance: stanzas shrink, only one voice speaks, the last line is shortest. Count from the PDF, never by eye.
