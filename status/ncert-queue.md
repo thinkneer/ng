@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core about-snapshots · 2027-01-01 18:34 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -332,7 +331,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core hornbill-04 The Adventure (kehb105) · 1 Jan 2027
 - [x] english-core hornbill-05 Silk Road (kehb106) · 1 Jan 2027
 - [x] english-core poem-05 Father to Son (kehb106) · 1 Jan 2027 (**Hornbill is done**)
-- [ ] english-core about-snapshots (kesp1ps)
+- [x] english-core about-snapshots (kesp1ps)
 - [ ] english-core snapshots-01 The Summer of the Beautiful White Horse (kesp101)
 - [ ] english-core snapshots-02 The Address (kesp102)
 - [ ] english-core snapshots-03 Mother's Day (kesp103)
@@ -720,3 +719,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 15:33 UTC · Class 11 · english-core hornbill-04 The Adventure · new chapter (in copyright, notes only): 18 sections on one question (what has turned, and what has stayed the same?), 8 own drawings, a living graph, 25 questions, 12 cards, 2 checked videos, 23 new dictionary entries, 4 timeline events (no picture: Wikimedia refused every download), recipe + layout map; X: nothing credible found · next: english-core hornbill-05 Silk Road
 - 2027-01-01 16:35 UTC · Class 11 · english-core hornbill-05 Silk Road · new chapter (in copyright, notes only), the last Hornbill prose: 18 sections on one question (what holds him up, and what carries him on?), 9 own drawings and Hedin's watercolour of the lake (1909), a living graph, 25 questions, 12 cards, 3 checked videos, 22 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core poem-05 Father to Son (kehb106, pages 12–13)
 - 2027-01-01 17:45 UTC · Class 11 · english-core poem-05 Father to Son · new chapter (in copyright, notes only), the last of Hornbill: 17 sections on one question (what does the father reach out with, and what stops his hand?), 9 own drawings in Read and Rembrandt's Prodigal Son (c. 1668, detail), 25 questions, 12 cards, 1 checked video, 13 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core about-snapshots (kesp1ps)
+- 2027-01-01 18:40 UTC · Class 11 · english-core about-snapshots · book-name page: one moment with edges, the hunter's word, why the name suits the book, the five texts as an album (horse, spoon, cups, basins, melon); own drawings, 8 cards, 10 questions, 1 new dictionary entry, 3 timeline events; no recipe or videos needed; X: not searched · next: english-core snapshots-01 The Summer of the Beautiful White Horse (kesp101)
