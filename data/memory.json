@@ -202,6 +202,24 @@
    "prompt": "What fraction of a circle is a sector of angle θ?"
   },
   {
+   "id": "mn-missing",
+   "title": "Which coordinate is zero?",
+   "trick": "The **missing letter** is **zero**.",
+   "meaning": [
+    "**xy**-plane: z is missing, so z = 0. **yz**-plane: x = 0. **zx**-plane: y = 0."
+   ],
+   "prompt": "Which coordinate is 0 in the yz-plane, and how do you remember it?"
+  },
+  {
+   "id": "mn-plus4",
+   "title": "Name the octant in two looks",
+   "trick": "**Quadrant first.** Underground? **Add four.**",
+   "meaning": [
+    "x and y give the **quadrant**, 1 to 4. If z is negative, **add 4**. (−3, 1, −2): quadrant 2, below, so octant VI."
+   ],
+   "prompt": "In which octant does (−3, 1, −2) lie, and what is the quick way?"
+  },
+  {
    "id": "ratios-to-cosines",
    "title": "Direction ratios to direction cosines",
    "trick": "**Divide by the root of the sum of squares**",

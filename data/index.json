@@ -254,7 +254,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     }
                   ]
                 },
@@ -8692,7 +8692,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     },
                     {
                       "id": "ch-12",
@@ -12258,12 +12258,112 @@
                       "number": 11,
                       "title": "Introduction to Three Dimensional Geometry",
                       "unit": "III",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 9
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III (Chapters 9 to 11) = 12 marks (CBSE 2025–26 scheme)",
+                      "summary": "How far along, how far across, how far up? Three numbers for every point in space: axes, planes, octants, the distance formula, mid-point and centroid, planes and spheres as sets of points, a phone that finds itself and the angle in methane.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 22,
+                        "figure": 2,
+                        "mnemonic": 2,
+                        "video": 5,
+                        "draw": 2,
+                        "steps": 2,
+                        "fill": 4,
+                        "derive": 1,
+                        "numerical": 2,
+                        "graph": 2
+                      },
+                      "words": 3681,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh111",
+                        "pages": [
+                          1,
+                          9
+                        ],
+                        "start_at": "11.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "skip": [
+                          {
+                            "from": "Table 11.1",
+                            "to": "Example 1 In"
+                          }
+                        ],
+                        "sections": [
+                          {
+                            "at": "11.1 Introduction",
+                            "notes": "Two numbers are not enough"
+                          },
+                          {
+                            "at": "11.2 Coordinate",
+                            "notes": "Three axes through one point"
+                          },
+                          {
+                            "at": "11.3 Coordinates",
+                            "notes": "Along, across, up"
+                          },
+                          {
+                            "at": "Example 1 In",
+                            "notes": "The box behind a point"
+                          },
+                          {
+                            "at": "Example 2 Find",
+                            "notes": "Eight rooms around one corner"
+                          },
+                          {
+                            "at": "11.4 Distance",
+                            "notes": "Pythagoras, twice"
+                          },
+                          {
+                            "at": "Example 4 Show",
+                            "notes": "Three points on one line"
+                          },
+                          {
+                            "at": "Example 5 Are",
+                            "notes": "Which triangle is it?"
+                          },
+                          {
+                            "at": "Example 6 Find",
+                            "notes": "A fixed sum of squares"
+                          },
+                          {
+                            "at": "Example 7 Show",
+                            "notes": "Four corners, one middle"
+                          },
+                          {
+                            "at": "Example 8 Find",
+                            "notes": "Equally far from two points"
+                          },
+                          {
+                            "at": "Example 9 The",
+                            "notes": "The balance point of a triangle"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 11
                     }
                   ]
                 },
@@ -12347,10 +12447,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 10,
-                "mustknow": 10,
-                "formulas": 10,
-                "questions": 10,
+                "notes": 11,
+                "mustknow": 11,
+                "formulas": 11,
+                "questions": 11,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -21579,7 +21679,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 9
+                      "mnemonics": 11
                     }
                   ]
                 },

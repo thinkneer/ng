@@ -1,0 +1,170 @@
+[
+ {
+  "id": "axes-card",
+  "kind": "figure",
+  "title": "Three planes: what is zero in each?",
+  "svg": "ref: notes#axes",
+  "back": "xy: z = 0. yz: x = 0. zx: y = 0. The missing letter is zero.",
+  "stars": 3,
+  "tags": [
+   "planes"
+  ]
+ },
+ {
+  "id": "locate-card",
+  "kind": "figure",
+  "title": "How do you walk to (2, 3, 6)?",
+  "svg": "ref: notes#locate",
+  "back": "2 along x, 3 across, 6 up. Order counts.",
+  "stars": 3,
+  "tags": [
+   "coordinates"
+  ]
+ },
+ {
+  "id": "box-card",
+  "kind": "figure",
+  "title": "Name the eight corners of this box",
+  "svg": "ref: notes#pbox",
+  "back": "P (2, 3, 6) with some numbers put to 0: from (0, 0, 0) to (2, 3, 6).",
+  "stars": 3,
+  "tags": [
+   "coordinates"
+  ]
+ },
+ {
+  "id": "octant-card",
+  "kind": "figure",
+  "title": "Name any octant in two looks",
+  "svg": "ref: notes#octants",
+  "back": "Quadrant of x and y first. Below the floor: add 4.",
+  "stars": 3,
+  "tags": [
+   "octants"
+  ]
+ },
+ {
+  "id": "near-card",
+  "kind": "figure",
+  "title": "How far from the floor, how far from the z-axis?",
+  "svg": "ref: notes#near",
+  "back": "Floor: |z| = 6. Axis: √(x² + y²) = √13.",
+  "stars": 2,
+  "tags": [
+   "distance"
+  ]
+ },
+ {
+  "id": "mirror-card",
+  "kind": "figure",
+  "title": "The floor as a mirror?",
+  "svg": "ref: notes#mirror",
+  "back": "z changes its sign, x and y stay.",
+  "stars": 2,
+  "tags": [
+   "mirror"
+  ]
+ },
+ {
+  "id": "free-card",
+  "kind": "figure",
+  "title": "x = 3 on a line, in a plane, in space?",
+  "svg": "ref: notes#xthree",
+  "back": "A point, a line, a plane. Each free letter adds a direction.",
+  "stars": 2,
+  "tags": [
+   "sets-of-points"
+  ]
+ },
+ {
+  "id": "dist-card",
+  "kind": "figure",
+  "title": "Why three squares?",
+  "svg": "ref: notes#dist",
+  "back": "Pythagoras twice: d² = a² + b², then PQ² = d² + c².",
+  "stars": 3,
+  "tags": [
+   "distance"
+  ]
+ },
+ {
+  "id": "dist-formula-card",
+  "kind": "formula",
+  "title": "Distance of two points in space",
+  "tex": "\\begin{gathered}PQ^2=(x_2-x_1)^2\\\\+(y_2-y_1)^2\\\\+(z_2-z_1)^2\\end{gathered}",
+  "legend": [
+   "PQ = the distance"
+  ],
+  "back": "Three steps, squared, added. Then the root.",
+  "stars": 3,
+  "tags": [
+   "distance"
+  ]
+ },
+ {
+  "id": "coll-card",
+  "kind": "figure",
+  "title": "How do you see that A, B, C are on one line?",
+  "svg": "ref: notes#coll",
+  "back": "3 + 6 = 9: no detour. Or: the steps are in proportion.",
+  "stars": 3,
+  "tags": [
+   "collinear"
+  ]
+ },
+ {
+  "id": "fold-card",
+  "kind": "figure",
+  "title": "Equal opposite sides: a parallelogram?",
+  "svg": "ref: notes#fold",
+  "back": "In space it may be folded. Test the middles of the diagonals.",
+  "stars": 2,
+  "tags": [
+   "parallelogram"
+  ]
+ },
+ {
+  "id": "cent-card",
+  "kind": "figure",
+  "title": "Where is the balance point G?",
+  "svg": "ref: notes#cent",
+  "back": "At the average of the three corners, two thirds along each median.",
+  "stars": 3,
+  "tags": [
+   "centroid"
+  ]
+ },
+ {
+  "id": "bisect-card",
+  "kind": "figure",
+  "title": "All points equally far from A and B?",
+  "svg": "ref: notes#bisect",
+  "back": "The plane through the middle of AB, at a right angle to it.",
+  "stars": 3,
+  "tags": [
+   "sets-of-points"
+  ]
+ },
+ {
+  "id": "gps-card",
+  "kind": "figure",
+  "title": "Why does a phone need several satellites?",
+  "svg": "ref: notes#gps",
+  "back": "One distance: sphere. Two: circle. Three: two points. The fourth sets the clock.",
+  "stars": 1,
+  "tags": [
+   "use"
+  ]
+ },
+ {
+  "id": "methane-card",
+  "kind": "figure",
+  "title": "Why 109.5° in methane?",
+  "svg": "ref: notes#methane",
+  "back": "Alternate corners of a cube: 8 = 3 + 3 − 6 cos θ, so cos θ = −⅓.",
+  "stars": 1,
+  "tags": [
+   "use"
+  ]
+ }
+]
