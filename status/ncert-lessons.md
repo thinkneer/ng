@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English poem-03 The Voice of the Rain**
+- I can now show who speaks at a glance: each line as a bar of its true length, coloured by voice; it answers the book's first question and explains the brackets.
+- A nature poem beside its science: put the poem's phrase against each stage in one fill, then ask what science leaves out (*how* against *why*). That gap is the six-mark answer.
+- "Changed, and yet the same" became clear with six dots drawn three times; count, do not describe.
+- Old words live on in new ones: *reck* in *reckless*, *thou* beside Hindi *tu*. One such link is easier to keep than a definition.
+- A free poem can be quoted in extract questions and given whole. Check the edition against the book: spelling and line folds differ, so say which line count you use.
+
 **1 Jan 2027, Class 11 English poem-02 The Laburnum Top**
 - I can now count a poem instead of describing it: sound and movement words per line, stacked as blocks, show where the life is and answer the book's *Note down* in one picture.
 - Check a nature poem against nature: laburnums do not flower in September, goldfinches nest at twig ends, only adults wear the mask. Each fact clears a slip that many answers make.
