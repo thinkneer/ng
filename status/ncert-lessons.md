@@ -441,6 +441,15 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English poem-04 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027 · Class 11 English snapshots-01 White Horse**
+- Look for two scenes that match. The boy at the window and the farmer on the road make the same choice, and one pair of columns (eyes, heart) then carried the notes, the best card and the long answers.
+- When the book says "try to draw", teach the drawing: two ovals, neck and head, jointed legs, one outline. A limb helper with widths and a shapely union gives a clean animal from about 60 points.
+- Test a character's excuse against the real law in one side note. It wakes up a moral question better than a moral does.
+- Build a timeline from the text's own time words ("last month", "two weeks", "the following morning"); students lose the order here.
+- A long fact in the first column of an `ng-fill` stands eight lines high. Name it in three words.
+- A clipped map still counts as outside its viewBox in content-check: cut the shapes with shapely instead of `clipPath`.
+- Snapshots recipes: no drop capital; delete the "Reading with Insight" strip from the box map.
+
 **1 Jan 2027 · Class 11 English about-snapshots**
 - Fetch `main` on its own line and read the date of the newest commit before choosing an item. I fetched it together with a branch that did not exist, the whole fetch failed, and I rewrote a Physics chapter that was already live.
 - Before writing any chapter, look at the folder on `origin/main`: a chapter with notes in it is done.
