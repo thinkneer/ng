@@ -21,6 +21,7 @@ _School annual exam (no board exam in Class 11): theory 80, 3 hours, set by the 
 ## Done
 - **Setup (1 Jan 2027):** English Core live in the Science stream; `subject.json` with the chapters of the syllabus; provisional pattern; `timeline.json` started (5 events, 1 picture).
 - **about-hornbill About the book: Hornbill (1 Jan 2027):** the walled nest, the seed, the word (horn + bill), why the name suits the book, the ten texts as a 4-3-3; gold = what is passed on. Own drawings from `scripts/art/hornbill-about.py`, Mansur's hornbill (CC0, The Met) as the discovery card; 2 pinned figures, 1 `ng-steps`, 1 `ng-draw`; 8 cards; 10 questions (3 MCQ, 1 A–R, 4 × 3, 2 × 6).
+- **hornbill-01 The Portrait of a Lady (1 Jan 2027):** 16 sections in the book's order, then hands, beads, the book's questions, words, past perfect, own portrait, partners. Question: *what are her hands doing?* Drawings from `scripts/art/portrait-lady.py` (gold = the bread she gives away): one outline twice, three phases, six objects, ten beads, the last evening. 25 questions (6 MCQ, 2 A–R, 5 extracts × 3, 8 × 3, 4 × 6), 12 cards, recipe + box map. Wording to keep: no tears at the station; the sparrows' silence *suggests* grief; first printing not found, so no year is given.
 
 ## Next
-- hornbill-01 The Portrait of a Lady (kehb101), then the order in `status/ncert-queue.md`.
+- poem-01 A Photograph (kehb101, pages 10–11), then the order in `status/ncert-queue.md`.
