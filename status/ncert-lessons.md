@@ -454,6 +454,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English snapshots-05 The Tale of Melon City**
+- A chain tale is a ring. Draw who blames whom and look for the one true answer on the way: here the fourth person names the King, and the rest of the poem is his escape from it.
+- Follow one object through the text (the crown: head, road, nobody, melon). It gives the steps block, the colour gold and the second question for the reread.
+- In a satire list the targets; students name only the king. Then give both readings of the ending, and let them choose with a reason.
+- "Find similar examples in your language" can be answered from our own Library: अंधेर नगरी was there in full.
+- For grim comic texts, draw the rope on the stone and the height as a line; never the act. Say "a simple man" where the text says something harsher.
+- Verse recipe: `"verse": true` with section anchors on first lines worked at once. Count the lines by script only after the page heads are removed.
+
 **1 Jan 2027 · Class 11 English snapshots-04 Birth**
 - A rescue story is a graph. One line for each life on a shared clock shows the collapse, the order of the rescue and the change in the hero at once; it is the draw, the card and the six-mark plan.
 - Add up the times in a suspense text (an hour, fifteen minutes, half an hour). The small mismatch makes a good side note, and the sum gives the student the order of events.
