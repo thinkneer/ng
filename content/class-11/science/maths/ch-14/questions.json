@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-14-q01",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Two dice are thrown. How many outcomes are in the event “the sum is 8”?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** (2, 6), (3, 5), (4, 4), (5, 3), (6, 2): five ordered pairs. (4, 4) counts once.",
+  "hint": "Write ordered pairs, beginning with first die 2.",
+  "topic": "Events as sets",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q02",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "If P(A) = 3/8, then P(not A) is",
+  "options": [
+   "5/8",
+   "3/8",
+   "8/3",
+   "1"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** 1 − 3/8 = 5/8.",
+  "hint": "The two weights together are 1.",
+  "topic": "Not A",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q03",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A and B are mutually exclusive, P(A) = 0.35 and P(B) = 0.45. Then P(A ∪ B) is",
+  "options": [
+   "0.10",
+   "0.16",
+   "0.65",
+   "0.80"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** No overlap, so the probabilities just add: 0.80.",
+  "hint": "What is P(A ∩ B) here?",
+  "topic": "A or B",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q04",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "Which can be the probabilities of the three outcomes of an experiment?",
+  "options": [
+   "0.5, 0.4, 0.2",
+   "0.7, 0.5, −0.2",
+   "1/2, 1/3, 1/6",
+   "1/2, 1/2, 1/2"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** 1/2 + 1/3 + 1/6 = 1 and none is negative. In (B) the sum is 1 too, but −0.2 is not allowed.",
+  "hint": "Two tests: each between 0 and 1, sum exactly 1.",
+  "topic": "Axioms",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q05",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The event “A but not B” is",
+  "options": [
+   "A ∪ B′",
+   "A ∩ B′",
+   "A′ ∩ B",
+   "(A ∩ B)′"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** In A **and** outside B: A ∩ B′, also written A − B.",
+  "hint": "“But” means “and”.",
+  "topic": "Algebra of events",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q06",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "One card is drawn from a well shuffled pack of 52. The probability of a red queen is",
+  "options": [
+   "1/13",
+   "1/26",
+   "1/52",
+   "3/26"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Two red queens, hearts and diamonds: 2/52 = 1/26.",
+  "hint": "How many queens are red?",
+  "topic": "Cards",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q07",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "Three coins are tossed. The events “at least two heads” and “at least two tails” are",
+  "options": [
+   "mutually exclusive, not exhaustive",
+   "exhaustive, not mutually exclusive",
+   "mutually exclusive and exhaustive",
+   "neither"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** With three coins exactly one of the two sides comes at least twice. So no overlap and no gap.",
+  "hint": "Can both happen? Can neither happen?",
+  "topic": "Exclusive and exhaustive",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q08",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "P(A) = 0.6 and P(B) = 0.7. The smallest possible value of P(A ∩ B) is",
+  "options": [
+   "0",
+   "0.1",
+   "0.3",
+   "0.42"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** P(A ∪ B) ≤ 1, so P(A ∩ B) ≥ 0.6 + 0.7 − 1 = 0.3.",
+  "hint": "The union cannot be more than 1.",
+  "topic": "Overlap",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q09",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A letter is chosen at random from the word BANANA. The probability that it is not A is",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Six letters, three of them A. So 1 − 3/6 = 1/2.",
+  "hint": "Count letters, not different letters.",
+  "topic": "Equally likely outcomes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q10",
+  "chapter": "ch-14",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A leap year is chosen at random. The probability that it has 53 Sundays is",
+  "options": [
+   "2/7",
+   "1/7",
+   "53/366",
+   "1/366"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** 366 days = 52 weeks + 2 days. The two extra days are one of 7 neighbouring pairs; Sunday is in 2 of them.",
+  "hint": "52 full weeks. How many days remain?",
+  "topic": "Equally likely outcomes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q11",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** With two fair dice the sum 9 is more likely than the sum 10.<br>**Reason (R):** 9 and 10 can each be written in two ways as a sum of two numbers from 1 to 6.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** Both are true: 4/36 > 3/36, and 3 + 6, 4 + 5 as well as 4 + 6, 5 + 5. But R would suggest that they are equally likely. The true reason is that (5, 5) is one ordered pair, the others are two each.",
+  "hint": "Does R explain “more likely”?",
+  "topic": "Dice",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q12",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** If P(A) = 0.7 and P(B) = 0.6, then A and B are not mutually exclusive.<br>**Reason (R):** For mutually exclusive events P(A ∪ B) = P(A) + P(B), and no probability is greater than 1.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** If they were exclusive, the union would have the probability 1.3.",
+  "hint": "Suppose they were exclusive.",
+  "topic": "Overlap",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q13",
+  "chapter": "ch-14",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** If A and B are mutually exclusive, then they are exhaustive.<br>**Reason (R):** The events A and A′ are mutually exclusive and exhaustive.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is false: for a die “1” and “2” exclude each other but leave out 3 to 6. R is true.",
+  "hint": "Look for a small counter-example.",
+  "topic": "Exclusive and exhaustive",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q14",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "One card is drawn at random from a pack of 52. Find the probability that it is a diamond or an ace.",
+  "scheme": [
+   {
+    "step": "13 + 4 − 1 = 16 cards",
+    "marks": 1
+   },
+   {
+    "step": "4/13",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nLet D: “diamond”, A: “ace”.\n\nn(D) = 13, n(A) = 4, and the <u>ace of diamonds is in both</u>: n(D ∩ A) = 1.\n\n$$P(D\\cup A)=\\frac{13+4-1}{52}=\\boxed{\\frac4{13}}$$\n\n:::tip Your answer must contain\n- the two events named\n- the common card\n- lowest terms\n:::\n\n**Marks are lost for:** 17/52: the ace of diamonds counted twice.",
+  "hint": "Which card is both?",
+  "topic": "Cards",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q15",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "P(A) = 1/4, P(B) = 1/2 and P(A ∩ B) = 1/8. Find P(neither A nor B).",
+  "scheme": [
+   {
+    "step": "P(A ∪ B) = 5/8",
+    "marks": 1
+   },
+   {
+    "step": "3/8",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\n$$\\begin{aligned}P(A\\cup B)&=\\frac14+\\frac12-\\frac18\\\\&=\\frac58\\end{aligned}$$\n\n<u>Neither A nor B</u> is A′ ∩ B′ = (A ∪ B)′, so\n\n$$P(A'\\cap B')=1-\\frac58=\\boxed{\\frac38}$$\n\n:::tip Your answer must contain\n- the addition rule with numbers\n- (A ∪ B)′ for “neither”\n:::\n\n**Marks are lost for:** P(A′) · P(B′): that rule is not given here.",
+  "hint": "Find “at least one” first.",
+  "topic": "Neither",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q16",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Two dice are thrown. E: “the first die shows an even number”, F: “the sum is 3”. Are E and F mutually exclusive? Give a reason.",
+  "scheme": [
+   {
+    "step": "F = {(1, 2), (2, 1)}",
+    "marks": 1
+   },
+   {
+    "step": "(2, 1) in both: not exclusive",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 2 minutes.*\n\nF = {(1, 2), (2, 1)}.\n\nIn (2, 1) the first die shows 2, an even number. So (2, 1) lies in E and in F:\n\n$$E\\cap F=\\{(2,1)\\}\\ne\\varphi$$\n\n<mark>E and F are not mutually exclusive.</mark>\n\n:::tip Your answer must contain\n- the set F\n- one common outcome\n- the conclusion in words\n:::\n\n**Marks are lost for:** the answer “no” without an outcome.",
+  "hint": "Write F as a set.",
+  "topic": "Exclusive and exhaustive",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q17",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A die is loaded so that P(1) = P(2) = P(3) = P(4) = P(5) = k and P(6) = 3k. Find k and P(even).",
+  "scheme": [
+   {
+    "step": "k = 1/8",
+    "marks": 1
+   },
+   {
+    "step": "5/8",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nAll weights together are 1:\n\n$$5k+3k=1\\quad\\Rightarrow\\quad \\boxed{k=\\frac18}$$\n\n<u>Even</u> = {2, 4, 6}:\n\n$$P=k+k+3k=5k=\\boxed{\\frac58}$$\n\n:::tip Your answer must contain\n- the sum set equal to 1\n- addition of weights for 2, 4, 6\n:::\n\n**Marks are lost for:** writing 3/6: the outcomes are not equally likely.",
+  "hint": "The six weights add up to 1.",
+  "topic": "Weights",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q18",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "The probability that it rains on Saturday is 0.4, on Sunday 0.5, and on both days 0.25. Find the probability that it rains on exactly one of the two days.",
+  "scheme": [
+   {
+    "step": "Only Saturday 0.15, only Sunday 0.25",
+    "marks": 1
+   },
+   {
+    "step": "0.40",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 3 minutes.*\n\nOnly Saturday: 0.4 − 0.25 = 0.15\n\nOnly Sunday: 0.5 − 0.25 = 0.25\n\nThe two cases <u>exclude each other</u>:\n\n$$P=0.15+0.25=\\boxed{0.40}$$\n\n:::tip Your answer must contain\n- “both” taken away from each\n- addition of the two parts\n:::\n\n**Marks are lost for:** 0.65, which is “at least one”.",
+  "hint": "Draw two circles and fill the middle first.",
+  "topic": "Exactly one",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q19",
+  "chapter": "ch-14",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Five books, among them a dictionary, are put on a shelf in random order. Find the probability that the dictionary stands at one of the two ends.",
+  "scheme": [
+   {
+    "step": "n(S) = 120, n(E) = 48",
+    "marks": 1
+   },
+   {
+    "step": "2/5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 3 lines · 3 minutes.*\n\nn(S) = 5! = 120.\n\nThe dictionary has <u>2 places</u>, the other four books 4! = 24 orders: 2 × 24 = 48.\n\n$$P=\\frac{48}{120}=\\boxed{\\frac25}$$\n\nCheck: each of the 5 places is equally likely, and 2 of them are ends.\n\n:::tip Your answer must contain\n- both counts, or the argument with five places\n- lowest terms\n:::\n\n**Marks are lost for:** forgetting the second end.",
+  "hint": "How many of the five places are ends?",
+  "topic": "Random order",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q20",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Two fair dice are thrown. Find the probability that (i) the sum is 8 (ii) the two numbers are equal (iii) the sum is 8 or the two numbers are equal.",
+  "scheme": [
+   {
+    "step": "5/36",
+    "marks": 1
+   },
+   {
+    "step": "1/6",
+    "marks": 1
+   },
+   {
+    "step": "5/18, overlap (4, 4) taken away",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nn(S) = 36, all outcomes equally likely.\n\n**(i)** A = {(2, 6), (3, 5), (4, 4), (5, 3), (6, 2)}\n\n$$P(A)=\\boxed{\\frac5{36}}$$\n\n**(ii)** B = {(1, 1), (2, 2), …, (6, 6)}\n\n$$P(B)=\\frac6{36}=\\boxed{\\frac16}$$\n\n**(iii)** <u>Common outcome:</u> A ∩ B = {(4, 4)}\n\n$$P(A\\cup B)=\\frac{5+6-1}{36}=\\boxed{\\frac5{18}}$$\n\n:::tip Your answer must contain\n- n(S) = 36\n- the sets, at least the first one\n- the overlap (4, 4)\n:::\n\n**Marks are lost for:** 11/36 in (iii).",
+  "hint": "Which pair belongs to both?",
+  "topic": "Dice",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q21",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "A committee of 3 is chosen by lot from 5 women and 4 men. Find the probability that it has (i) exactly two women (ii) at least one woman.",
+  "scheme": [
+   {
+    "step": "⁹C₃ = 84",
+    "marks": 1
+   },
+   {
+    "step": "10/21",
+    "marks": 1
+   },
+   {
+    "step": "20/21 by “no woman”",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n$$n(S)={}^9C_3=84$$\n\n**(i)** Two women <u>and</u> one man:\n\n$$\\frac{{}^5C_2\\cdot{}^4C_1}{84}=\\frac{10\\cdot4}{84}=\\boxed{\\frac{10}{21}}$$\n\n**(ii)** Opposite: <u>no woman</u>, three men, ⁴C₃ = 4 ways.\n\n$$1-\\frac4{84}=\\boxed{\\frac{20}{21}}$$\n\n:::tip Your answer must contain\n- the total ⁹C₃\n- the product for “and”\n- the opposite event in words\n:::\n\n**Marks are lost for:** adding ⁵C₂ and ⁴C₁.",
+  "hint": "For (ii) ask: what is the opposite?",
+  "topic": "Choosing together",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q22",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "In a class of 50 students 28 play cricket, 20 play football and 9 play both. One student is chosen at random. Find the probability that the student plays (i) at least one of the games (ii) neither (iii) football only.",
+  "scheme": [
+   {
+    "step": "39/50",
+    "marks": 1
+   },
+   {
+    "step": "11/50",
+    "marks": 1
+   },
+   {
+    "step": "11/50",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nLet C: “cricket”, F: “football”.\n\n**(i)** 28 + 20 − 9 = 39\n\n$$P(C\\cup F)=\\boxed{\\frac{39}{50}}$$\n\n**(ii)** <u>Neither</u> is the rest:\n\n$$1-\\frac{39}{50}=\\boxed{\\frac{11}{50}}$$\n\n**(iii)** <u>Football only:</u> 20 − 9 = 11\n\n$$P(F\\cap C')=\\boxed{\\frac{11}{50}}$$\n\n:::tip Your answer must contain\n- the overlap taken away once\n- “neither” as 1 minus the union\n- 20 − 9 for “only”\n:::\n\n**Marks are lost for:** using 20 for “football only”.",
+  "hint": "Draw the circles, write 9 in the middle.",
+  "topic": "Four regions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q23",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The probability that a student passes in both Physics and Maths is 0.55, in at least one of them 0.9. The probability of passing in Physics is 0.7. Find the probability of passing (i) in Maths (ii) in exactly one of the two.",
+  "scheme": [
+   {
+    "step": "Addition rule solved for P(M)",
+    "marks": 1
+   },
+   {
+    "step": "0.75",
+    "marks": 1
+   },
+   {
+    "step": "0.35",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nLet F: “passes in Physics”, M: “passes in Maths”.\n\n**(i)** From the addition rule\n\n$$\\begin{aligned}0.9&=0.7+P(M)-0.55\\\\P(M)&=\\boxed{0.75}\\end{aligned}$$\n\n**(ii)** <u>Exactly one</u> = at least one, without both:\n\n$$0.9-0.55=\\boxed{0.35}$$\n\nCheck: only Physics 0.15, only Maths 0.20, together 0.35.\n\n:::tip Your answer must contain\n- the rule with the unknown in it\n- “at least one” minus “both”\n:::\n\n**Marks are lost for:** 0.9 read as “exactly one”.",
+  "hint": "Three of four numbers are given.",
+  "topic": "Addition rule backwards",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q24",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A fair coin is tossed four times. Find the probability of (i) exactly two heads (ii) at least one head (iii) more heads than tails.",
+  "scheme": [
+   {
+    "step": "6/16 = 3/8",
+    "marks": 1
+   },
+   {
+    "step": "15/16",
+    "marks": 1
+   },
+   {
+    "step": "5/16",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\nn(S) = 2⁴ = 16, all rows equally likely.\n\n**(i)** Choose the two places for H: ⁴C₂ = 6.\n\n$$P=\\frac6{16}=\\boxed{\\frac38}$$\n\n**(ii)** Only TTTT has <u>no head</u>:\n\n$$1-\\frac1{16}=\\boxed{\\frac{15}{16}}$$\n\n**(iii)** Three or four heads: 4 + 1 = 5 rows.\n\n$$P=\\boxed{\\frac5{16}}$$\n\n:::tip Your answer must contain\n- 16 outcomes\n- ⁴C₂, or the six rows\n- “none” for at least one\n:::\n\n**Marks are lost for:** taking 0, 1, 2, 3, 4 heads as equally likely.",
+  "hint": "The rows are equally likely, the numbers of heads are not.",
+  "topic": "Coins",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q25",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A three-digit number is formed at random from the digits 0, 1, 4, 5, 7 without repetition. Find the probability that it is divisible by 5.",
+  "scheme": [
+   {
+    "step": "48 numbers in all",
+    "marks": 1
+   },
+   {
+    "step": "12 + 9 = 21 fitting ones",
+    "marks": 1
+   },
+   {
+    "step": "7/16",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 5 minutes.*\n\n<u>All numbers:</u> first place 4 ways (not 0), then 4, then 3: 48.\n\n<u>Divisible by 5:</u> the last digit is 0 or 5.\n\n- ends in 0: 4 × 3 = 12\n- ends in 5: first place 3 ways (not 0, not 5), then 3: 9\n\n$$P=\\frac{12+9}{48}=\\boxed{\\frac7{16}}$$\n\n:::tip Your answer must contain\n- 0 excluded from the first place, in both counts\n- two separate cases for the last digit\n:::\n\n**Marks are lost for:** 12 + 12: with 5 at the end 0 is still not allowed in front.",
+  "hint": "Treat the last digit 0 and the last digit 5 separately.",
+  "topic": "Digits",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q26",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Six friends, among them Asha and Bilal, sit down in a row at random. Find the probability that the two sit (i) side by side (ii) not side by side.",
+  "scheme": [
+   {
+    "step": "n(S) = 720",
+    "marks": 1
+   },
+   {
+    "step": "240 and 1/3",
+    "marks": 1
+   },
+   {
+    "step": "2/3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nn(S) = 6! = 720\n\n**(i)** <u>Tie the two together:</u> 5 things in a row, 5! = 120 orders, and 2 orders inside the parcel: 240.\n\n$$P=\\frac{240}{720}=\\boxed{\\frac13}$$\n\n**(ii)** The opposite event:\n\n$$1-\\frac13=\\boxed{\\frac23}$$\n\n:::tip Your answer must contain\n- the parcel with its factor 2\n- 1 minus for “not”\n:::\n\n**Marks are lost for:** 120/720: the two orders inside the parcel forgotten.",
+  "hint": "Two people as one parcel.",
+  "topic": "Random order",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q27",
+  "chapter": "ch-14",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A and B are events with P(A) = 0.6, P(B) = 0.5 and P(not A or not B) = 0.7. Find P(A ∩ B) and P(A ∪ B), and say whether A and B are mutually exclusive.",
+  "scheme": [
+   {
+    "step": "A′ ∪ B′ = (A ∩ B)′",
+    "marks": 1
+   },
+   {
+    "step": "P(A ∩ B) = 0.3",
+    "marks": 1
+   },
+   {
+    "step": "0.8, not exclusive",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 4 minutes.*\n\nBy <u>De Morgan's law</u> A′ ∪ B′ = (A ∩ B)′. So\n\n$$P(A\\cap B)=1-0.7=\\boxed{0.3}$$\n\n$$\\begin{aligned}P(A\\cup B)&=0.6+0.5-0.3\\\\&=\\boxed{0.8}\\end{aligned}$$\n\nP(A ∩ B) ≠ 0, so A and B are <mark>not mutually exclusive</mark>.\n\n:::tip Your answer must contain\n- De Morgan named\n- both values\n- a reason for the last answer\n:::\n\n**Marks are lost for:** reading “not A or not B” as “neither”.",
+  "hint": "“Not A or not B” is the opposite of “both”.",
+  "topic": "De Morgan",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q28",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Using the axioms of probability, prove that P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Then find P(A ∪ B) for P(A) = 0.5, P(B) = 0.35 and P(A ∩ B) = 0.15.",
+  "scheme": [
+   {
+    "step": "A ∪ B cut into A and B − A",
+    "marks": 1
+   },
+   {
+    "step": "Axiom 3 for the union",
+    "marks": 1
+   },
+   {
+    "step": "B cut into A ∩ B and B − A, axiom 3",
+    "marks": 1
+   },
+   {
+    "step": "P(B − A) eliminated, result",
+    "marks": 1
+   },
+   {
+    "step": "0.70",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines and a sketch · 8 minutes.*\n\n<figure class=\"fig\">\n\n<svg viewBox=\"0 0 320 176\" role=\"img\" aria-label=\"Venn diagram: A kept whole, the part of B outside A is gold\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"8\" width=\"304\" height=\"160\" rx=\"8\" stroke-opacity=\"0.4\"/><path d=\"M160,40.8 A62 62 0 1 1 160,143.2 A62 62 0 0 0 160,40.8 Z\" fill=\"#E0B400\" fill-opacity=\"0.45\" stroke=\"none\"/><circle cx=\"125\" cy=\"92\" r=\"62\"/><circle cx=\"195\" cy=\"92\" r=\"62\"/><text x=\"66\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">A</text><text x=\"254\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">B</text><text x=\"300\" y=\"26\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">S</text></svg>\n<figcaption>Gold: B − A. Together with A it fills the union.</figcaption>\n</figure>\n\nA and B − A are <u>mutually exclusive</u>, and A ∪ B = A ∪ (B − A). By axiom 3\n\n$$\\begin{aligned}P(A\\cup B)=\\;&P(A)\\\\&+P(B-A)\\quad(1)\\end{aligned}$$\n\nA ∩ B and B − A are mutually exclusive too, and B is their union:\n\n$$\\begin{aligned}P(B)=\\;&P(A\\cap B)\\\\&+P(B-A)\\quad(2)\\end{aligned}$$\n\nFrom (2): P(B − A) = P(B) − P(A ∩ B). Put into (1):\n\n$$\\boxed{\\begin{aligned}P(A\\cup B)=\\;&P(A)+P(B)\\\\&-P(A\\cap B)\\end{aligned}}$$\n\n**Numbers:** 0.5 + 0.35 − 0.15 = <mark>0.70</mark>\n\n:::tip Your answer must contain\n- both cuts as sets\n- “mutually exclusive” at each use of axiom 3\n- the elimination\n- the value\n:::\n\n**Marks are lost for:** a Venn diagram alone: it explains, but it does not use the axioms.",
+  "hint": "Cut the union into A and the rest.",
+  "topic": "Addition rule, proof",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q29",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "A box holds 5 red and 7 blue pens. Four pens are taken out together at random. Find the probability that (i) exactly two are red (ii) at least one is red (iii) at least three are red.",
+  "scheme": [
+   {
+    "step": "¹²C₄ = 495",
+    "marks": 1
+   },
+   {
+    "step": "14/33",
+    "marks": 1
+   },
+   {
+    "step": "No red: 35/495",
+    "marks": 1
+   },
+   {
+    "step": "92/99",
+    "marks": 1
+   },
+   {
+    "step": "5/33",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 8 minutes.*\n\nOrder does not matter:\n\n$$n(S)={}^{12}C_4=495$$\n\n**(i)** Two red <u>and</u> two blue:\n\n$$\\frac{{}^5C_2\\cdot{}^7C_2}{495}=\\frac{10\\cdot21}{495}=\\boxed{\\frac{14}{33}}$$\n\n**(ii)** Opposite: <u>no red pen</u>, all four blue, ⁷C₄ = 35.\n\n$$1-\\frac{35}{495}=1-\\frac7{99}=\\boxed{\\frac{92}{99}}$$\n\n**(iii)** Three red and one blue, <u>or</u> four red:\n\n$$\\begin{aligned}{}^5C_3\\cdot{}^7C_1+{}^5C_4&=70+5\\\\&=75\\end{aligned}$$\n\n$$P=\\frac{75}{495}=\\boxed{\\frac5{33}}$$\n\n:::tip Your answer must contain\n- the total 495\n- “and” multiplied, “or” added\n- the opposite event in (ii)\n- lowest terms\n:::\n\n**Marks are lost for:** ⁵C₃ · ⁹C₁ in (iii): that counts four red pens several times.",
+  "hint": "(iii) has two cases that exclude each other.",
+  "topic": "Choosing together",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q30",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Two fair dice are thrown. A: “the sum is at least 10”, B: “at least one die shows six”. (i) Write A as a set. (ii) Find P(A), P(B) and P(A ∩ B). (iii) Find the probability of A or B, of neither, and of exactly one of them.",
+  "scheme": [
+   {
+    "step": "A with 6 outcomes",
+    "marks": 1
+   },
+   {
+    "step": "P(A) = 1/6, P(B) = 11/36",
+    "marks": 1
+   },
+   {
+    "step": "P(A ∩ B) = 5/36",
+    "marks": 1
+   },
+   {
+    "step": "1/3 and 2/3",
+    "marks": 1
+   },
+   {
+    "step": "7/36",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\nn(S) = 36.\n\n**(i)** A = {(4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6)}\n\n**(ii)** P(A) = 6/36 = <mark>1/6</mark>\n\nB: <u>no six</u> in 5 × 5 = 25 outcomes, so n(B) = 11 and P(B) = <mark>11/36</mark>\n\nOnly (5, 5) of A has no six: n(A ∩ B) = 5 and P(A ∩ B) = <mark>5/36</mark>\n\n**(iii)** A or B:\n\n$$\\frac{6+11-5}{36}=\\frac{12}{36}=\\boxed{\\frac13}$$\n\nNeither:\n\n$$1-\\frac13=\\boxed{\\frac23}$$\n\nExactly one: only A has 1 outcome, only B has 6.\n\n$$\\frac{1+6}{36}=\\boxed{\\frac7{36}}$$\n\n:::tip Your answer must contain\n- the six pairs of A\n- 25 outcomes without a six, or a list\n- the overlap\n- three answers in words or signs\n:::\n\n**Marks are lost for:** counting (6, 6) twice in B.",
+  "hint": "Count “no six” to find B.",
+  "topic": "Dice, four regions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q31",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Five films P, Q, R, S, T are shown in a random order, one a day. Find the probability that (i) P is shown first (ii) P is shown before Q (iii) P and Q are shown on two days in a row (iv) P, Q, R are shown before S and T.",
+  "scheme": [
+   {
+    "step": "n(S) = 120",
+    "marks": 1
+   },
+   {
+    "step": "1/5",
+    "marks": 1
+   },
+   {
+    "step": "1/2 with a reason",
+    "marks": 1
+   },
+   {
+    "step": "2/5",
+    "marks": 1
+   },
+   {
+    "step": "1/10",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\nn(S) = 5! = 120, all orders equally likely.\n\n**(i)** P fixed on day 1, the others in 4! = 24 orders:\n\n$$\\frac{24}{120}=\\boxed{\\frac15}$$\n\n**(ii)** <u>Exchange P and Q</u>: every order with P before Q becomes one with Q before P. So they are equally many:\n\n$$\\boxed{\\frac12}$$\n\n**(iii)** P and Q as one parcel: 4! orders, 2 inside:\n\n$$\\frac{2\\cdot24}{120}=\\boxed{\\frac25}$$\n\n**(iv)** P, Q, R fill days 1 to 3 in 3! ways, S and T days 4 and 5 in 2! ways:\n\n$$\\frac{6\\cdot2}{120}=\\boxed{\\frac1{10}}$$\n\n:::tip Your answer must contain\n- 120 orders\n- the exchange argument, or 60 orders\n- the factor 2 of the parcel\n- 3! · 2!\n:::\n\n**Marks are lost for:** counting “before” as “directly before” in (ii).",
+  "hint": "“Before” does not mean “just before”.",
+  "topic": "Random order",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q32",
+  "chapter": "ch-14",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Four letters are put at random into four addressed envelopes, one into each. Find the probability that (i) all are right (ii) exactly two are right (iii) exactly three are right (iv) none is right.",
+  "scheme": [
+   {
+    "step": "4! = 24 ways",
+    "marks": 1
+   },
+   {
+    "step": "1/24",
+    "marks": 1
+   },
+   {
+    "step": "6/24 = 1/4",
+    "marks": 1
+   },
+   {
+    "step": "0 with a reason",
+    "marks": 1
+   },
+   {
+    "step": "9/24 = 3/8",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 10 lines · 9 minutes.*\n\nn(S) = 4! = 24.\n\n**(i)** Only one way:\n\n$$\\boxed{\\frac1{24}}$$\n\n**(ii)** Choose the two right ones: ⁴C₂ = 6. The other two <u>must be exchanged</u>: 1 way.\n\n$$\\frac6{24}=\\boxed{\\frac14}$$\n\n**(iii)** If three are right, the fourth letter has only its own envelope left. So this is <u>impossible</u>: $\\boxed{0}$\n\n**(iv)** Exactly one right: 4 ways to choose it. The other three must all be wrong: abc → bca or cab, 2 ways. That makes 8.\n\nThe rest has none right:\n\n$$24-(1+6+0+8)=9$$\n\n$$\\frac9{24}=\\boxed{\\frac38}$$\n\n| Right | Ways |\n|---|---|\n| 0 | 9 |\n| 1 | 8 |\n| 2 | 6 |\n| 3 | 0 |\n| 4 | 1 |\n| together | 24 |\n\n:::tip Your answer must contain\n- 24 ways\n- the reason for 0\n- the case “exactly one”\n- a check that all cases make 24\n:::\n\n**Marks are lost for:** (3/4)⁴ for “none”: where one letter goes changes the chances of the others.",
+  "hint": "For (iv) count all other cases first.",
+  "topic": "Letters and envelopes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q33",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A health camp.** At a school health camp 120 students are examined. 42 need glasses, 30 have low haemoglobin and 12 have both. One student's card is drawn at random.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the probability that the student needs glasses.",
+    "marks": 1,
+    "model_answer": "42/120 = <mark>7/20</mark>.",
+    "scheme": [
+     {
+      "step": "7/20",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the probability that the student has at least one of the two.",
+    "marks": 1,
+    "model_answer": "42 + 30 − 12 = 60, so 60/120 = <mark>1/2</mark>.",
+    "scheme": [
+     {
+      "step": "1/2",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the probability that the student (a) needs glasses but has no low haemoglobin (b) has exactly one of the two.<br>**OR** 24 of the 60 students with neither are in Class 11. Find the probability that the card shows a Class 11 student with neither. How many such cards would you expect in 50 draws, if each card is put back?",
+    "marks": 2,
+    "model_answer": "(a) 42 − 12 = 30: 30/120 = <mark>1/4</mark>. (b) 30 + 18 = 48: 48/120 = <mark>2/5</mark>.\n\n**OR** 24/120 = <mark>1/5</mark>. In 50 draws about 50/5 = <mark>10</mark>, though not exactly 10 each time.",
+    "scheme": [
+     {
+      "step": "30 cards, 1/4 (or: 1/5)",
+      "marks": 1
+     },
+     {
+      "step": "48 cards, 2/5 (or: about 10)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 6 minutes.*\n\n**(i)** 42/120 = <mark>7/20</mark>.\n\n**(ii)** 42 + 30 − 12 = 60, so 60/120 = <mark>1/2</mark>.\n\n**(iii)** (a) 42 − 12 = 30: 30/120 = <mark>1/4</mark>. (b) 30 + 18 = 48: 48/120 = <mark>2/5</mark>.\n\n**OR** 24/120 = <mark>1/5</mark>. In 50 draws about 50/5 = <mark>10</mark>, though not exactly 10 each time.\n\n:::tip Your answer must contain\n- the overlap 12 taken away once in (ii)\n- 12 taken away from 42 for “but not”\n- lowest terms\n:::\n\n**Marks are lost for:** 72/120 in (ii).",
+  "hint": "Put 12 into the middle of two circles first.",
+  "topic": "Four regions",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q34",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**A wheel with unequal parts.** A school fair has a wheel with the outcomes 1 to 5. From many trial spins the weights were fixed: P(1) = 0.30, P(2) = 0.25, P(3) = 0.20, P(4) = 0.15 and P(5) = x.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find x.",
+    "marks": 1,
+    "model_answer": "0.30 + 0.25 + 0.20 + 0.15 = 0.90, so x = <mark>0.10</mark>.",
+    "scheme": [
+     {
+      "step": "0.10",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the probability of an odd number.",
+    "marks": 1,
+    "model_answer": "0.30 + 0.20 + 0.10 = <mark>0.60</mark>.",
+    "scheme": [
+     {
+      "step": "0.60",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "E: “odd”, F: “at least 3”. Find P(E ∪ F), and say whether E and F are mutually exclusive.<br>**OR** Name two events for this wheel that are mutually exclusive but not exhaustive, and the probability that neither of them occurs.",
+    "marks": 2,
+    "model_answer": "E ∪ F = {1, 3, 4, 5}: 0.30 + 0.20 + 0.15 + 0.10 = <mark>0.75</mark>. Not exclusive: <mark>3 and 5 lie in both</mark>.\n\n**OR** For example {1} and {2}: no common outcome, but 3, 4, 5 are left out. Neither occurs with 0.20 + 0.15 + 0.10 = <mark>0.45</mark>.",
+    "scheme": [
+     {
+      "step": "0.75 (or: two fitting events)",
+      "marks": 1
+     },
+     {
+      "step": "Not exclusive, with a common outcome (or: 0.45)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 5 minutes.*\n\n**(i)** 0.30 + 0.25 + 0.20 + 0.15 = 0.90, so x = <mark>0.10</mark>.\n\n**(ii)** 0.30 + 0.20 + 0.10 = <mark>0.60</mark>.\n\n**(iii)** E ∪ F = {1, 3, 4, 5}: 0.30 + 0.20 + 0.15 + 0.10 = <mark>0.75</mark>. Not exclusive: <mark>3 and 5 lie in both</mark>.\n\n**OR** For example {1} and {2}: no common outcome, but 3, 4, 5 are left out. Neither occurs with 0.20 + 0.15 + 0.10 = <mark>0.45</mark>.\n\n:::tip Your answer must contain\n- the sum 1 used for x\n- weights added, not outcomes counted\n- an outcome as a reason\n:::\n\n**Marks are lost for:** 3/5 for “odd” because three of five numbers are odd.",
+  "hint": "These outcomes are not equally likely.",
+  "topic": "Weights",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-14-q35",
+  "chapter": "ch-14",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Checking by sample.** A box holds 10 torches, 3 of them faulty. The shopkeeper does not know how many. He takes two at random and tests them.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "In how many ways can he choose the two?",
+    "marks": 1,
+    "model_answer": "¹⁰C₂ = <mark>45</mark>.",
+    "scheme": [
+     {
+      "step": "45",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Find the probability that both work.",
+    "marks": 1,
+    "model_answer": "⁷C₂ / 45 = 21/45 = <mark>7/15</mark>.",
+    "scheme": [
+     {
+      "step": "7/15",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "Find the probability that he finds (a) at least one faulty torch (b) exactly one.<br>**OR** He tests three torches instead of two. Find the probability that he finds at least one faulty one.",
+    "marks": 2,
+    "model_answer": "(a) 1 − 7/15 = <mark>8/15</mark>. (b) 3 × 7 = 21 pairs: 21/45 = <mark>7/15</mark>.\n\n**OR** ¹⁰C₃ = 120, all three good: ⁷C₃ = 35. So 1 − 35/120 = 85/120 = <mark>17/24</mark>.",
+    "scheme": [
+     {
+      "step": "8/15 (or: none faulty 35/120)",
+      "marks": 1
+     },
+     {
+      "step": "7/15 (or: 17/24)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 6 minutes.*\n\n**(i)** ¹⁰C₂ = <mark>45</mark>.\n\n**(ii)** ⁷C₂ / 45 = 21/45 = <mark>7/15</mark>.\n\n**(iii)** (a) 1 − 7/15 = <mark>8/15</mark>. (b) 3 × 7 = 21 pairs: 21/45 = <mark>7/15</mark>.\n\n**OR** ¹⁰C₃ = 120, all three good: ⁷C₃ = 35. So 1 − 35/120 = 85/120 = <mark>17/24</mark>.\n\n:::tip Your answer must contain\n- ¹⁰C₂ below\n- “at least one” as 1 − none\n- 3 × 7 for one of each\n:::\n\n**Marks are lost for:** 7/10 · 7/10 for “both work”: the second torch comes from the remaining nine.",
+  "hint": "The opposite of “at least one faulty” is “both work”.",
+  "topic": "At least one",
+  "label": "NCERT-based"
+ }
+]

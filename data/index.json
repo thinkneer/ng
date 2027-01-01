@@ -1439,7 +1439,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     }
                   ]
                 },
@@ -8920,7 +8920,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     }
                   ]
                 }
@@ -12652,12 +12652,123 @@
                       "number": 14,
                       "title": "Probability",
                       "unit": "V",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 10
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit V (with Statistics) = 12 marks (CBSE 2025–26 scheme)",
+                      "summary": "Which outcomes are in, and how much do they weigh? Events as sets, mutually exclusive and exhaustive events, the three axioms, not A, A or B, and chances by counting: cards, dice, coins, teams, orders, at least one.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 20,
+                        "fill": 6,
+                        "figure": 2,
+                        "video": 6,
+                        "mnemonic": 2,
+                        "draw": 1,
+                        "compare": 1,
+                        "numerical": 3,
+                        "steps": 1,
+                        "derive": 1,
+                        "graph": 2
+                      },
+                      "words": 4068,
+                      "read_minutes": 16,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh114",
+                        "pages": [
+                          1,
+                          25
+                        ],
+                        "start_at": "14.1 Event",
+                        "end_before": "Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "14.1 Event",
+                            "notes": "An event is a set of outcomes"
+                          },
+                          {
+                            "at": "14.1.1 Occurrence",
+                            "notes": "Did it happen?"
+                          },
+                          {
+                            "at": "14.1.3 Algebra",
+                            "notes": "Not, or, and, but not"
+                          },
+                          {
+                            "at": "14.1.4 Mutually",
+                            "notes": "Never together"
+                          },
+                          {
+                            "at": "14.1.5 Exhaustive",
+                            "notes": "Nothing left out"
+                          },
+                          {
+                            "at": "14.2 Axiomatic",
+                            "notes": "Give every outcome a weight"
+                          },
+                          {
+                            "at": "Example 4 Let",
+                            "notes": "Valid or not?"
+                          },
+                          {
+                            "at": "14.2.1 Probability",
+                            "notes": "When outcomes do not weigh the same"
+                          },
+                          {
+                            "at": "14.2.2 Probabilities",
+                            "notes": "When they all weigh the same"
+                          },
+                          {
+                            "at": "14.2.3 Probability",
+                            "notes": "A or B"
+                          },
+                          {
+                            "at": "14.2.4 Probability",
+                            "notes": "Not A"
+                          },
+                          {
+                            "at": "Example 5 One",
+                            "notes": "A pack of cards"
+                          },
+                          {
+                            "at": "Example 7 Two",
+                            "notes": "Only one, or neither"
+                          },
+                          {
+                            "at": "Example 8 A",
+                            "notes": "Choose several at once"
+                          },
+                          {
+                            "at": "Example 9 On",
+                            "notes": "In a random order"
+                          },
+                          {
+                            "at": "Example 11 If",
+                            "notes": "Three events at once"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 12
                     }
                   ]
                 }
@@ -12678,6 +12789,7 @@
                 "Sums of k, k² and k³ up to n: class work only (Ch 8)",
                 "Normal form of a line: class work only (Ch 9)",
                 "Chain rule (derivative of a function inside a function): class work only (Ch 12)",
+                "Random experiments, outcomes and sample spaces as a topic of their own: class work only (Ch 14)",
                 "Mathematical reasoning (the old Ch 14)"
               ],
               "links": {
@@ -12688,10 +12800,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 13,
-                "mustknow": 13,
-                "formulas": 13,
-                "questions": 13,
+                "notes": 14,
+                "mustknow": 14,
+                "formulas": 14,
+                "questions": 14,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -22208,7 +22320,7 @@
                       "words": 1408,
                       "read_minutes": 5,
                       "cards": 8,
-                      "mnemonics": 10
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-15",

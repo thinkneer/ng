@@ -2992,6 +2992,32 @@
    ]
   },
   {
+   "id": "simple-event",
+   "word": "simple event",
+   "kind": "term",
+   "pos": "noun",
+   "say": "SIM-pul ih-VENT",
+   "short": "an event with exactly one outcome",
+   "senses": [
+    {
+     "meaning": "An event whose set holds exactly one outcome; also called an elementary event.",
+     "example": "With two dice, “the sum is 2” is a simple event: only (1, 1) gives it.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "opposites": [
+    "compound event"
+   ],
+   "origin": "Latin simplus, 'single'; eventus, 'what comes out'.",
+   "related": [
+    "event",
+    "compound-event"
+   ]
+  },
+  {
    "id": "simple-harmonic-motion",
    "word": "simple harmonic motion",
    "kind": "term",
@@ -8777,6 +8803,7 @@
      "subject": "maths",
      "classes": [
       "9",
+      "11",
       "12"
      ]
     }

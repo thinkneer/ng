@@ -1333,6 +1333,24 @@
    "prompt": "How do you find the probability of \"at least one\" quickly?"
   },
   {
+   "id": "mn-words",
+   "title": "Which sign for which word?",
+   "trick": "**OR** gathers, **AND** shares, **NOT** flips.",
+   "meaning": [
+    "**OR** is ∪: take everything from both. **AND** is ∩: only what they share. **NOT** is the dash ′: everything else."
+   ],
+   "prompt": "Which set sign belongs to “or”, and which to “and”?"
+  },
+  {
+   "id": "mn-atleast",
+   "title": "At least one?",
+   "trick": "**At least one? Ask for none.**",
+   "meaning": [
+    "Count the cases with **none** and take them from the whole: 1 − P(none). One short case instead of many."
+   ],
+   "prompt": "What is the quickest way to “at least one”?"
+  },
+  {
    "id": "act-dost",
    "title": "Which one is the equivalence relation?",
    "trick": "**P**arallel **P**asses all three",
