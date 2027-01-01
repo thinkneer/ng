@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core setup + about-hornbill · 2027-01-01 07:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -321,9 +320,32 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-12 Limits and Derivatives (kemh112) · 1 Jan 2027
 - [x] maths ch-13 Statistics (kemh113) · 1 Jan 2027
 - [x] maths ch-14 Probability (kemh114) · 1 Jan 2027 (Class 11 Maths is complete)
-- [ ] english-core setup + about-hornbill (kehb1ps)
-- [ ] english-core Hornbill texts, one per run (split when setup is done)
-- [ ] english-core about-snapshots, then Snapshots texts
+- [x] english-core setup + about-hornbill (kehb1ps) · 1 Jan 2027
+- [ ] english-core hornbill-01 The Portrait of a Lady (kehb101)
+- [ ] english-core poem-01 A Photograph (kehb101, after the prose text)
+- [ ] english-core hornbill-02 We're Not Afraid to Die… (kehb102)
+- [ ] english-core hornbill-03 Discovering Tut (kehb103)
+- [ ] english-core poem-02 The Laburnum Top (kehb103)
+- [ ] english-core poem-03 The Voice of the Rain (kehb103)
+- [ ] english-core poem-04 Childhood (kehb104; skip The Ailing Planet, not in CBSE's list)
+- [ ] english-core hornbill-04 The Adventure (kehb105)
+- [ ] english-core hornbill-05 Silk Road (kehb106)
+- [ ] english-core poem-05 Father to Son (kehb106)
+- [ ] english-core about-snapshots (kesp1ps)
+- [ ] english-core snapshots-01 The Summer of the Beautiful White Horse (kesp101)
+- [ ] english-core snapshots-02 The Address (kesp102)
+- [ ] english-core snapshots-03 Mother's Day (kesp103)
+- [ ] english-core snapshots-04 Birth (kesp104)
+- [ ] english-core snapshots-05 The Tale of Melon City (kesp105)
+- [ ] english-core note-making + summary (8 marks) (kehb107, kehb108 as background)
+- [ ] english-core grammar-gaps (own sentences)
+- [ ] english-core grammar-sentences (own sentences)
+- [ ] english-core writing-ad and writing-poster, one a run (3 marks each)
+- [ ] english-core writing-speech (5 marks)
+- [ ] english-core writing-debate (5 marks)
+- [ ] english-core reading-unseen (own passages)
+- [ ] english-core reading-case (own passages and charts)
+- [ ] english-core internal assessment: listening, speaking, project (20) (CBSE syllabus)
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
 - [hold] hindi-core about-vitan, then Vitan chapters
 - [hold] english-elective setup (add it to the Science stream in data/classes.json) + about-woven-words, then Woven Words texts, one per run
@@ -686,3 +708,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 04:38 UTC · Class 11 · maths ch-12 Limits and Derivatives · new chapter: 32 sections, 3 living graphs, 35 questions, 15 cards, Sheets page, 6 videos, 8 new dictionary entries, 4 timeline events, recipe kemh112 (19 sections, no box map); X: not searched · next: Class 11 maths ch-13 Statistics (kemh113)
 - 2027-01-01 05:35 UTC · Class 11 · maths ch-13 Statistics · new chapter: 28 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 5 videos, 10 new dictionary entries, 4 timeline events, recipe kemh113 (18 sections, no box map); X: not searched · next: Class 11 maths ch-14 Probability (kemh114)
 - 2027-01-01 06:50 UTC · Class 11 · maths ch-14 Probability · new chapter: 27 sections, 2 living graphs, 35 questions, 15 cards, Sheets page, 6 videos, 5 new dictionary entries, 4 timeline events, recipe kemh114 (16 sections, no box map); X: not searched; **Class 11 Maths complete** · next: Class 11 english-core setup + about-hornbill
+- 2027-01-01 08:20 UTC · Class 11 · english-core set-up + about-hornbill (kehb1ps, CBSE syllabus 301) · subject live with 26 chapters listed, provisional pattern, timeline (5 events, Mansur's hornbill); book-name page on nest 4, casque 3, seed 3; 10 questions, 8 cards, 2 new dictionary words. Lane split into single texts; reading, grammar, writing and internal lines added (49 + 20 marks the lane had missed) · next: hornbill-01 The Portrait of a Lady (kehb101)

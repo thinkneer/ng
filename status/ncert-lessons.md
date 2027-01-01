@@ -426,3 +426,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
+
+**1 Jan 2027, Class 11 English set-up + About the book: Hornbill**
+- I can now build a book-name page on one true habit of the bird (food through a slit) and let the texts hang on it; three pictures (nest, casque, seed) hold ten texts better than ten reasons.
+- A count students already know (ten outfield players, 4-3-3) is a stronger hook than a made-up sentence.
+- Check the printed book against CBSE's list, text by text: The Ailing Planet is still printed but not prescribed.
+- Long answers here carry 6 marks and short ones 3. The pattern's section E (`la5`, 6 marks) tells build-index, so literature `la5` = 6 marks with a six-line scheme.
+- A card that crops a bigger drawing by its viewBox fails content-check (parts outside count): draw the crop itself.
+- The notes page scrolls inside the reader: for a long screenshot use a tall window and scroll the inner box.

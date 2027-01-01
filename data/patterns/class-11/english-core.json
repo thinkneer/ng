@@ -1,0 +1,71 @@
+{
+ "$schema": "../../../schemas/pattern.schema.json",
+ "class": "11",
+ "subject": "english-core",
+ "syllabus_year": "2026-27",
+ "source": "Provisional. CBSE publishes no Class 11 sample paper; the school sets the annual paper. Sections and marks follow CBSE's Class XI English Core (301) syllabus, 2025-26 PDF read 1 Jan 2027; published copies of the 2026-27 syllabus agree. Ask for your school's blueprint.",
+ "total_marks": 80,
+ "duration_minutes": 180,
+ "reading_time_minutes": 15,
+ "sections": [
+  {
+   "id": "A",
+   "name": "Section A: Reading Skills",
+   "marks": 26,
+   "types": [
+    "case"
+   ],
+   "internal_choice": 0,
+   "note": "An unseen passage (10) and a case-based factual passage (8), together 600–750 words, objective; then note-making (5) and a summary of up to 50 words (3) on a passage of 200–250 words."
+  },
+  {
+   "id": "B",
+   "name": "Section B: Grammar and Creative Writing",
+   "marks": 23,
+   "types": [
+    "mcq",
+    "case"
+   ],
+   "internal_choice": 4,
+   "note": "Grammar 7 (7 of 8 items); a classified advertisement (3) and a poster (3) in up to 50 words; a speech (5) and a debate (5) in 120–150 words."
+  },
+  {
+   "id": "C",
+   "name": "Section C: Literature, extracts",
+   "marks": 10,
+   "types": [
+    "case"
+   ],
+   "internal_choice": 3,
+   "note": "One poetry extract (3) and one prose extract (3) from Hornbill, and one prose extract from Snapshots (4), each one out of two."
+  },
+  {
+   "id": "D",
+   "name": "Section C: Literature, short answers",
+   "count": 3,
+   "marks_each": 3,
+   "marks": 9,
+   "types": [
+    "sa3"
+   ],
+   "internal_choice": 0,
+   "note": "Two answers on Hornbill and one on Snapshots, 40–50 words each, chosen from the questions given."
+  },
+  {
+   "id": "E",
+   "name": "Section C: Literature, long answers",
+   "count": 2,
+   "marks_each": 6,
+   "marks": 12,
+   "types": [
+    "la5"
+   ],
+   "internal_choice": 2,
+   "note": "One answer on Hornbill and one on Snapshots, 120–150 words each, one out of two."
+  }
+ ],
+ "notes": [
+  "English Core does not fit a fixed count × marks grid; exam mode will use fixed paper files once enough chapters are written.",
+  "Section marks: Reading 26, Grammar and Creative Writing 23, Literature 31. Internal 20 is separate."
+ ]
+}
