@@ -427,6 +427,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 Maths ch-14 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**1 Jan 2027, Class 11 English poem-02 The Laburnum Top**
+- I can now count a poem instead of describing it: sound and movement words per line, stacked as blocks, show where the life is and answer the book's *Note down* in one picture.
+- Check a nature poem against nature: laburnums do not flower in September, goldfinches nest at twig ends, only adults wear the mask. Each fact clears a slip that many answers make.
+- Ask what the poem never says (nest, chicks, food): it teaches inference and the words "this suggests".
+- One metaphor drawn as two pictures side by side (shovel and fire, bird and beaks) gives the figure, a card and the three-mark answer.
+- In raw HTML captions use `<em>`, not `*…*`: the stars show on the page.
+
 **1 Jan 2027, Class 11 English hornbill-03 Discovering Tut**
 - I can now carry a science feature on *what does each look find, and what does it cost?*: one outline drawn three times (cut, shadow, slices) is the figure, the best card and the six-mark plan.
 - When an exercise asks for "results" that the text never gives, say so plainly, list what is there, and keep later research in a part marked *beyond the book*.

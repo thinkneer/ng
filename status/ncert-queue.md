@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core poem-02 · 2027-01-01 12:26 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -326,7 +325,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core poem-01 A Photograph (kehb101) · 1 Jan 2027
 - [x] english-core hornbill-02 We're Not Afraid to Die… (kehb102) · 1 Jan 2027
 - [x] english-core hornbill-03 Discovering Tut (kehb103) · 1 Jan 2027
-- [ ] english-core poem-02 The Laburnum Top (kehb103)
+- [x] english-core poem-02 The Laburnum Top (kehb103) · 1 Jan 2027
 - [ ] english-core poem-03 The Voice of the Rain (kehb103)
 - [ ] english-core poem-04 Childhood (kehb104; skip The Ailing Planet, not in CBSE's list)
 - [ ] english-core hornbill-04 The Adventure (kehb105)
@@ -714,3 +713,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 09:29 UTC · Class 11 · english-core poem-01 A Photograph · new chapter (in copyright, notes only): 12 sections on one question (who is looking at the picture now?), 5 own drawings in Read, 25 questions, 11 cards, 2 checked videos, 9 new dictionary entries, 3 timeline events, recipe + layout map · next: english-core hornbill-02 We're Not Afraid to Die…
 - 2027-01-01 10:32 UTC · Class 11 · english-core hornbill-02 We're Not Afraid to Die… · new chapter (in copyright, notes only): 16 sections on one question (what is holding them together?), 7 own drawings in Read, 25 questions, 11 cards, 2 checked videos, 18 new dictionary entries, 4 timeline events, recipe + layout map · next: english-core hornbill-03 Discovering Tut
 - 2027-01-01 11:55 UTC · Class 11 · english-core hornbill-03 Discovering Tut · new chapter (in copyright, notes only): 15 sections on one question (what does each look find, and what does it cost?), 6 own drawings and a 1925 photograph, 25 questions, 10 cards, 2 checked videos, 18 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core poem-02 The Laburnum Top
+- 2027-01-01 12:45 UTC · Class 11 · english-core poem-02 The Laburnum Top · new chapter (in copyright, notes only): 15 sections on one question (what does the bird bring, and what is left?), 7 own drawings and Fabritius's Goldfinch, 25 questions, 11 cards, 3 checked videos, 17 new dictionary entries, 4 timeline events, recipe + layout map; X: nothing credible found · next: english-core poem-03 The Voice of the Rain
