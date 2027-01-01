@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 maths ch-10 · 2027-01-01 02:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -315,7 +316,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-07 Binomial Theorem (kemh107) · 1 Jan 2027
 - [x] maths ch-08 Sequences and Series (kemh108) · 1 Jan 2027
 - [x] maths ch-09 Straight Lines (kemh109) · 1 Jan 2027
-- [ ] maths ch-10 to ch-14, one per run (kemh110 to kemh114)
+- [ ] maths ch-10 (kemh110)
+- [ ] maths ch-11 to ch-14, one per run (kemh111 to kemh114)
 - [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
 - [ ] english-core about-snapshots, then Snapshots texts
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
