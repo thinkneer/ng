@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 english-core setup + about-hornbill · 2027-01-01 07:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -320,7 +321,8 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] maths ch-12 Limits and Derivatives (kemh112) · 1 Jan 2027
 - [x] maths ch-13 Statistics (kemh113) · 1 Jan 2027
 - [x] maths ch-14 Probability (kemh114) · 1 Jan 2027 (Class 11 Maths is complete)
-- [ ] english-core setup + about-hornbill, then Hornbill texts, one per run
+- [ ] english-core setup + about-hornbill (kehb1ps)
+- [ ] english-core Hornbill texts, one per run (split when setup is done)
 - [ ] english-core about-snapshots, then Snapshots texts
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
 - [hold] hindi-core about-vitan, then Vitan chapters
