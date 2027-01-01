@@ -1,0 +1,921 @@
+[
+ {
+  "id": "mat11-09-q01",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The slope of the line through (−3, 4) and (5, −2) is",
+  "options": [
+   "${\\dfrac34}$",
+   "${-\\dfrac34}$",
+   "${-\\dfrac43}$",
+   "${1}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${m=\\dfrac{-2-4}{5+3}=-\\dfrac68=-\\dfrac34}.$ The line falls, so the sign must be minus.",
+  "hint": "Rise over run, both in the same order.",
+  "topic": "Slope",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q02",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A line makes 120° with the positive x-axis, turned anticlockwise. Its slope is",
+  "options": [
+   "${\\sqrt3}$",
+   "${-\\sqrt3}$",
+   "${-\\dfrac1{\\sqrt3}}$",
+   "${\\dfrac1{\\sqrt3}}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\tan120^\\circ=-\\tan60^\\circ=-\\sqrt3}.$",
+  "hint": "tan of an obtuse angle is negative.",
+  "topic": "Inclination",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q03",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "A line perpendicular to ${2x-5y+1=0}$ has the slope",
+  "options": [
+   "${\\dfrac25}$",
+   "${\\dfrac52}$",
+   "${-\\dfrac25}$",
+   "${-\\dfrac52}$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** The given line has the slope ${\\dfrac25}.$ Flip and switch the sign: ${-\\dfrac52}.$",
+  "hint": "First solve for y.",
+  "topic": "Perpendicular lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q04",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The points (2, 1), (4, 5) and (7, k) lie on one line. Then k is",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "14"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** Slope ${\\dfrac{5-1}{4-2}=2}.$ From (4, 5) go 3 across, so 6 up: ${k=11}.$",
+  "hint": "Find the slope from the two known points.",
+  "topic": "Collinear points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q05",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The intercepts of ${4x-3y=24}$ on the x-axis and the y-axis are",
+  "options": [
+   "6 and −8",
+   "6 and 8",
+   "−8 and 6",
+   "4 and −3"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${y=0}$ gives ${x=6}.$ ${x=0}$ gives ${-3y=24}{,}$ so ${y=-8}.$",
+  "hint": "Put one letter equal to 0 at a time.",
+  "topic": "Intercept form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q06",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The line through (−5, 2) parallel to the y-axis is",
+  "options": [
+   "${y=2}$",
+   "${x=-5}$",
+   "${y=-5}$",
+   "${x=2}$"
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** On an upright line x never changes: ${x=-5}.$",
+  "hint": "What stays the same on an upright line?",
+  "topic": "Lines along the axes",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q07",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The distance of the origin from ${5x+12y-26=0}$ is",
+  "options": [
+   "2",
+   "${\\dfrac{26}{17}}$",
+   "13",
+   "26"
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** ${d=\\dfrac{|-26|}{\\sqrt{25+144}}=\\dfrac{26}{13}=2}.$",
+  "hint": "For the origin only C stays on top.",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q08",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "The acute angle between two lines with slopes 2 and −3 is",
+  "options": [
+   "30°",
+   "60°",
+   "45°",
+   "90°"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${\\tan\\theta=\\left|\\dfrac{-3-2}{1-6}\\right|=1}{,}$ so 45°.",
+  "hint": "Difference on top, one plus product below.",
+  "topic": "Angle between lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q09",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 3,
+  "stem": "The distance between ${3x-4y+7=0}$ and ${6x-8y-6=0}$ is",
+  "options": [
+   "${\\dfrac{13}{10}}$",
+   "${\\dfrac{13}5}$",
+   "${1}$",
+   "${2}$"
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** Halve the second line: ${3x-4y-3=0}.$ Then ${d=\\dfrac{|7+3|}5=2}.$",
+  "hint": "Make the numbers before x and y equal first.",
+  "topic": "Parallel lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q10",
+  "chapter": "ch-09",
+  "type": "mcq",
+  "marks": 1,
+  "stars": 2,
+  "stem": "A line cuts off equal intercepts, both positive, and passes through (3, 4). Its equation is",
+  "options": [
+   "${x-y+1=0}$",
+   "${4x+3y=24}$",
+   "${x+y=7}$",
+   "${x+y=1}$"
+  ],
+  "answer": "C",
+  "model_answer": "**(C)** ${\\dfrac xa+\\dfrac ya=1}$ means ${x+y=a}.$ The point gives ${a=3+4=7}.$",
+  "hint": "Write ${x+y=a}.$",
+  "topic": "Intercept form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q11",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 3,
+  "stem": "**Assertion (A):** The points (1, 2), (3, 6) and (5, 10) are collinear.<br>**Reason (R):** If AB and BC have equal slopes, then A, B, C lie on one line.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "A",
+  "model_answer": "**(A)** Both slopes are 2, and B belongs to both pieces. So R is the reason for A.",
+  "hint": "Work out both slopes.",
+  "topic": "Collinear points",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q12",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** For any two perpendicular lines the product of the slopes is −1.<br>**Reason (R):** The slope of a line parallel to the y-axis is not defined.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "D",
+  "model_answer": "**(D)** A is false: the two axes are perpendicular, but the y-axis has no slope. R is true.",
+  "hint": "Think of the two axes.",
+  "topic": "Perpendicular lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q13",
+  "chapter": "ch-09",
+  "type": "ar",
+  "marks": 1,
+  "stars": 2,
+  "stem": "**Assertion (A):** The distance of the origin from ${3x+4y+10=0}$ is 2.<br>**Reason (R):** The distance between ${Ax+By+C_1=0}$ and ${Ax+By+C_2=0}$ is ${\\dfrac{|C_1-C_2|}{\\sqrt{A^2+B^2}}}.$",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": "B",
+  "model_answer": "**(B)** ${\\dfrac{10}5=2}{,}$ so A is true. R is true as well, but it speaks of two parallel lines, not of a point and a line.",
+  "hint": "Are both about the same thing?",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q14",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Find the equation of the line through (3, −2) that is perpendicular to ${x-4y+5=0}.$",
+  "scheme": [
+   {
+    "step": "Slope of the required line −4",
+    "marks": 1
+   },
+   {
+    "step": "4x + y = 10",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\nGiven line: ${y=\\dfrac14x+\\dfrac54}{,}$ <u>slope ${\\dfrac14}$</u>\n\nPerpendicular line: ${m=-4}$\n\n$$y+2=-4(x-3)$$\n\n$$\\boxed{4x+y=10}$$\n\n<mark>Test: ${4\\cdot3-2=10}$</mark>\n\n:::tip Your answer must contain\n- the slope of the given line\n- the product −1\n- the equation in one tidy line\n:::\n\n**Marks are lost for:** the slope ${+4}{,}$ or ${y-2}$ in place of ${y+2}.$",
+  "hint": "Flip and switch.",
+  "topic": "Perpendicular lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q15",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Show by slopes that (−1, −2), (4, −1), (6, 3) and (1, 2) are the corners of a parallelogram.",
+  "scheme": [
+   {
+    "step": "Slopes of one pair of opposite sides",
+    "marks": 1
+   },
+   {
+    "step": "Second pair and conclusion",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nCall the points A, B, C, D in this order.\n\n$$\\begin{aligned}m_{AB}&=\\frac{-1+2}{4+1}=\\frac15\\\\m_{CD}&=\\frac{2-3}{1-6}=\\frac15\\end{aligned}$$\n\n$$\\begin{aligned}m_{BC}&=\\frac{3+1}{6-4}=2\\\\m_{DA}&=\\frac{-2-2}{-1-1}=2\\end{aligned}$$\n\n<u>Equal slopes:</u> AB ∥ CD and BC ∥ DA.\n\n<mark>Both pairs of opposite sides are parallel, so ABCD is a parallelogram.</mark>\n\n:::tip Your answer must contain\n- four slopes\n- which sides are parallel\n- the closing sentence\n:::\n\n**Marks are lost for:** comparing neighbouring sides, or leaving out the sentence at the end.",
+  "hint": "Compare opposite sides.",
+  "topic": "Parallel lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q16",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "A line cuts the x-axis 4 units to the left of the origin and has the inclination 135°. Find its equation.",
+  "scheme": [
+   {
+    "step": "Slope −1 and point (−4, 0)",
+    "marks": 1
+   },
+   {
+    "step": "x + y + 4 = 0",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n<u>Slope:</u> ${m=\\tan135^\\circ=-1}$\n\n<u>Point:</u> ${(-4,0)}$\n\n$$y-0=-1(x+4)$$\n\n$$\\boxed{x+y+4=0}$$\n\n:::tip Your answer must contain\n- the slope from the angle\n- the point (−4, 0)\n- the equation\n:::\n\n**Marks are lost for:** the point ${(4,0)}{,}$ or ${(0,-4)}.$",
+  "hint": "Left of the origin means a negative x.",
+  "topic": "Point-slope form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q17",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "Find the points on the x-axis whose distance from ${3x+4y-5=0}$ is 2 units.",
+  "scheme": [
+   {
+    "step": "|3x − 5| = 10",
+    "marks": 1
+   },
+   {
+    "step": "Both points",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 3 minutes.*\n\nLet the point be ${(x,0)}.$\n\n$$\\frac{|3x+0-5|}{\\sqrt{9+16}}=2$$\n\n<u>${|3x-5|=10}$</u>\n\n${3x-5=10}$ gives ${x=5}.$\n\n${3x-5=-10}$ gives ${x=-\\dfrac53}.$\n\n$$\\boxed{(5,0)\\ \\text{ and }\\ \\left(-\\tfrac53,0\\right)}$$\n\n:::tip Your answer must contain\n- the distance formula with y = 0\n- both signs\n- two points, not two numbers\n:::\n\n**Marks are lost for:** dropping the bars and giving only one point.",
+  "hint": "On the x-axis y is 0. Keep the bars.",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q18",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 3,
+  "stem": "Write ${2x-3y+12=0}$ in intercept form and give both intercepts and the slope.",
+  "scheme": [
+   {
+    "step": "Intercept form and intercepts",
+    "marks": 1
+   },
+   {
+    "step": "Slope 2/3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 5 lines · 3 minutes.*\n\n$$2x-3y=-12$$\n\nDivide by ${-12}{:}$\n\n$$\\boxed{\\frac x{-6}+\\frac y4=1}$$\n\n<u>Intercepts:</u> −6 on the x-axis, 4 on the y-axis\n\n<u>Slope:</u> ${y=\\dfrac23x+4}{,}$ so <mark>${m=\\dfrac23}$</mark>\n\n:::tip Your answer must contain\n- 1 on the right side\n- both intercepts with signs\n- the slope\n:::\n\n**Marks are lost for:** dividing by 12 and leaving ${-1}$ on the right.",
+  "hint": "The right side must become 1.",
+  "topic": "Intercept form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q19",
+  "chapter": "ch-09",
+  "type": "vsa2",
+  "marks": 2,
+  "stars": 2,
+  "stem": "For which k are ${kx+2y-5=0}$ and ${3x-y+4=0}$ perpendicular?",
+  "scheme": [
+   {
+    "step": "Both slopes",
+    "marks": 1
+   },
+   {
+    "step": "k = 2/3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 4 lines · 2 minutes.*\n\n<u>Slopes:</u> ${m_1=-\\dfrac k2,\\quad m_2=3}$\n\n$$-\\frac k2\\cdot3=-1$$\n\n$$\\boxed{k=\\frac23}$$\n\n:::tip Your answer must contain\n- both slopes\n- the product −1\n- k\n:::\n\n**Marks are lost for:** taking ${\\dfrac k2}$ without the minus sign.",
+  "hint": "Write each line as y = mx + c.",
+  "topic": "Perpendicular lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q20",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The perpendicular from the origin to the line ${y=mx+c}$ meets it at (2, −4). Find m and c.",
+  "scheme": [
+   {
+    "step": "Slope of the perpendicular −2",
+    "marks": 1
+   },
+   {
+    "step": "m = 1/2",
+    "marks": 1
+   },
+   {
+    "step": "c = −5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n<u>Slope of the perpendicular</u> from ${(0,0)}$ to ${(2,-4)}{:}$\n\n$$\\frac{-4-0}{2-0}=-2$$\n\nThe line is perpendicular to it:\n\n$$m=\\frac12$$\n\n${(2,-4)}$ lies on the line:\n\n$$-4=\\frac12\\cdot2+c$$\n\n$$\\boxed{m=\\tfrac12,\\quad c=-5}$$\n\n:::tip Your answer must contain\n- the slope of the perpendicular\n- the product −1\n- the point put into the line\n:::\n\n**Marks are lost for:** giving −2 as the slope of the line itself.",
+  "hint": "The point gives you two things: a slope and a test.",
+  "topic": "Perpendicular lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q21",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "One line has three times the slope of another. The tangent of the angle between them is ${\\dfrac12}.$ Find the slopes.",
+  "scheme": [
+   {
+    "step": "Formula with m and 3m",
+    "marks": 1
+   },
+   {
+    "step": "m = 1, 1/3",
+    "marks": 1
+   },
+   {
+    "step": "m = −1, −1/3 and all pairs",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 5 minutes.*\n\nSlopes m and 3m:\n\n$$\\left|\\frac{3m-m}{1+3m^2}\\right|=\\frac12$$\n\n<u>Case +:</u> ${4m=1+3m^2}$\n\n$$3m^2-4m+1=0$$\n\n$$(3m-1)(m-1)=0$$\n\n$$m=1\\ \\text{ or }\\ m=\\tfrac13$$\n\n<u>Case −:</u> ${3m^2+4m+1=0}$\n\n$$m=-1\\ \\text{ or }\\ m=-\\tfrac13$$\n\nSlopes (m, 3m):\n\n$$\\boxed{\\begin{gathered}(1,3),\\ \\left(\\tfrac13,1\\right),\\\\(-1,-3),\\ \\left(-\\tfrac13,-1\\right)\\end{gathered}}$$\n\n:::tip Your answer must contain\n- the formula with bars\n- both quadratic equations\n- slopes in pairs\n:::\n\n**Marks are lost for:** forgetting the case with the minus sign.",
+  "hint": "Call the slopes m and 3m.",
+  "topic": "Angle between lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q22",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A stall sells 120 glasses of juice a day at ₹20 a glass and 90 glasses at ₹25. The number sold is a linear function of the price. How many glasses would be sold at ₹30, and at which price none at all?",
+  "scheme": [
+   {
+    "step": "Slope −6",
+    "marks": 1
+   },
+   {
+    "step": "n = 240 − 6p",
+    "marks": 1
+   },
+   {
+    "step": "60 glasses, ₹40",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nLet p be the price and n the number. Points ${(20,120)}$ and ${(25,90)}.$\n\n<u>Slope:</u>\n\n$$\\frac{90-120}{25-20}=-6$$\n\n$$n-120=-6(p-20)$$\n\n$$n=240-6p$$\n\nAt ₹30: ${n=240-180=}$ <mark>60 glasses</mark>\n\nNone: ${240-6p=0}{,}$ so <mark>${p=40}$ rupees</mark>\n\n:::tip Your answer must contain\n- what p and n stand for\n- the slope with its sign\n- the equation and both answers\n:::\n\n**Marks are lost for:** mixing up price and number when the slope is formed.",
+  "hint": "Each price with its number is a point.",
+  "topic": "Linear laws",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q23",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "The corners of a triangle are A (1, 8), B (0, 1) and C (4, 4). Find the equation and the length of the altitude from A.",
+  "scheme": [
+   {
+    "step": "Line BC: 3x − 4y + 4 = 0",
+    "marks": 1
+   },
+   {
+    "step": "Altitude 4x + 3y = 28",
+    "marks": 1
+   },
+   {
+    "step": "Length 5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 8 lines · 5 minutes.*\n\n<u>BC:</u> slope ${\\dfrac{4-1}{4-0}=\\dfrac34}$\n\n$$y-1=\\tfrac34x,\\quad3x-4y+4=0$$\n\n<u>Altitude:</u> slope ${-\\dfrac43}$ through A\n\n$$y-8=-\\tfrac43(x-1)$$\n\n$$\\boxed{4x+3y=28}$$\n\n<u>Length:</u> distance of A from BC\n\n$$\\frac{|3-32+4|}5=\\frac{25}5$$\n\n$$\\boxed{5\\text{ units}}$$\n\n:::tip Your answer must contain\n- the line BC\n- the perpendicular slope\n- the distance formula for the length\n:::\n\n**Marks are lost for:** measuring from A to the middle of BC; that is the median.",
+  "hint": "The length is the distance of A from the line BC.",
+  "topic": "Lines in a triangle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q24",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 3,
+  "stem": "Find the equation of the perpendicular bisector of the segment from (1, −3) to (5, 5).",
+  "scheme": [
+   {
+    "step": "Mid-point (3, 1)",
+    "marks": 1
+   },
+   {
+    "step": "Slope −1/2",
+    "marks": 1
+   },
+   {
+    "step": "x + 2y = 5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 6 lines · 4 minutes.*\n\n<u>Mid-point:</u>\n\n$$\\left(\\frac{1+5}2,\\ \\frac{-3+5}2\\right)=(3,1)$$\n\n<u>Slope of the segment:</u> ${\\dfrac{5+3}{5-1}=2}{,}$ so the bisector has ${-\\dfrac12}$\n\n$$y-1=-\\tfrac12(x-3)$$\n\n$$\\boxed{x+2y=5}$$\n\n:::tip Your answer must contain\n- the mid-point\n- the slope turned and switched\n- the equation\n:::\n\n**Marks are lost for:** using an end point instead of the middle.",
+  "hint": "Which slope, which point?",
+  "topic": "Lines in a triangle",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q25",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "Find p so that the lines ${3x-y=5}{,}$ ${x+2y=4}$ and ${5x+py-7=0}$ pass through one point.",
+  "scheme": [
+   {
+    "step": "Meeting point (2, 1)",
+    "marks": 1
+   },
+   {
+    "step": "Put into the third line",
+    "marks": 1
+   },
+   {
+    "step": "p = −3",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\n<u>First two lines:</u> from the first ${y=3x-5}.$\n\n$$x+2(3x-5)=4$$\n\n$$7x=14,\\quad x=2,\\ y=1$$\n\n<u>The third line must pass through ${(2,1)}{:}$</u>\n\n$$10+p-7=0$$\n\n$$\\boxed{p=-3}$$\n\n:::tip Your answer must contain\n- the meeting point\n- the sentence why it is put into the third line\n- p\n:::\n\n**Marks are lost for:** solving with the third line first, where p is still unknown.",
+  "hint": "Use the two lines without p first.",
+  "topic": "Concurrent lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q26",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "A line has the intercepts a and b, and its distance from the origin is p. Show that ${\\dfrac1{p^2}=\\dfrac1{a^2}+\\dfrac1{b^2}}.$ Find p for ${a=15,\\ b=20}.$",
+  "scheme": [
+   {
+    "step": "Distance of the origin from x/a + y/b − 1 = 0",
+    "marks": 1
+   },
+   {
+    "step": "Square and turn over",
+    "marks": 1
+   },
+   {
+    "step": "p = 12",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nLine: ${\\dfrac xa+\\dfrac yb-1=0}$\n\n<u>Distance of the origin:</u>\n\n$$p=\\frac{|-1|}{\\sqrt{\\frac1{a^2}+\\frac1{b^2}}}$$\n\nSquare and turn over:\n\n$$\\boxed{\\frac1{p^2}=\\frac1{a^2}+\\frac1{b^2}}$$\n\nFor ${a=15,\\ b=20}{:}$\n\n$$\\frac1{p^2}=\\frac{16+9}{3600}=\\frac1{144}$$\n\n$$\\boxed{p=12}$$\n\n:::tip Your answer must contain\n- the line with 0 on the right\n- the distance formula\n- p = 12\n:::\n\n**Marks are lost for:** writing ${p=a+b}$ or forgetting to take the root at the end.",
+  "hint": "Bring the 1 to the left, then use the distance formula.",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q27",
+  "chapter": "ch-09",
+  "type": "sa3",
+  "marks": 3,
+  "stars": 2,
+  "stem": "The point R (4, 2) divides the segment of a line between the axes in the ratio 2 : 1, counted from the x-axis. Find the equation of the line.",
+  "scheme": [
+   {
+    "step": "End points and ratio",
+    "marks": 1
+   },
+   {
+    "step": "a = 12, b = 3",
+    "marks": 1
+   },
+   {
+    "step": "x + 4y = 12",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 7 lines · 4 minutes.*\n\nEnds: ${A(a,0)}$ and ${B(0,b)}{,}$ with ${AR:RB=2:1}.$\n\n<u>Section formula:</u>\n\n$$4=\\frac{2\\cdot0+1\\cdot a}3,\\quad2=\\frac{2\\cdot b+1\\cdot0}3$$\n\n$$a=12,\\quad b=3$$\n\n$$\\frac x{12}+\\frac y3=1$$\n\n$$\\boxed{x+4y=12}$$\n\n<mark>Test: ${4+8=12}$</mark>\n\n:::tip Your answer must contain\n- both ends with letters\n- the section formula in the right order\n- the equation with a test\n:::\n\n**Marks are lost for:** mixing up the ratio: then ${a=6}$ and ${b=6}.$",
+  "hint": "R is nearer to the y-axis end.",
+  "topic": "Intercept form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q28",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Derive the formula for the distance of the point ${(x_1,y_1)}$ from the line ${Ax+By+C=0}.$ Use it to find the distance of (2, −3) from ${5x-12y+6=0}.$",
+  "scheme": [
+   {
+    "step": "Sketch, Q and R on the axes",
+    "marks": 1
+   },
+   {
+    "step": "Area by coordinates",
+    "marks": 1
+   },
+   {
+    "step": "Length QR",
+    "marks": 1
+   },
+   {
+    "step": "Comparison and formula",
+    "marks": 1
+   },
+   {
+    "step": "Distance 4",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 16 lines · 9 minutes.*\n\n<figure class=\"fig\">\n<svg viewBox=\"0 0 340 272\" role=\"img\" aria-label=\"Triangle P Q R: Q and R are the points where the line cuts the axes, d is the height from P\" font-family=\"sans-serif\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M264,36 L292,232 L68,64 Z\" class=\"uf\" fill-opacity=\"0.14\" stroke=\"none\"/><path d=\"M40,232 L324,232\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M318.9,235.1 L324,232 L318.9,228.9\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M68,260 L68,4\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><path d=\"M71.1,9.1 L68,4 L64.9,9.1\" stroke-width=\"1.4\" stroke-opacity=\"0.7\"/><text x=\"322\" y=\"225\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">x</text><text x=\"61\" y=\"14\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">y</text><path d=\"M40,43 L320,253\" class=\"u\" stroke-width=\"2.6\"/><path d=\"M264,36 L292,232\" stroke-width=\"1.5\"/><path d=\"M264,36 L68,64\" stroke-width=\"1.5\"/><path d=\"M264,36 L180,148\" stroke=\"#E0B400\" stroke-width=\"3.2\"/><path d=\"M186,140 L194,146 L188,154\" stroke-width=\"1.4\"/><circle cx=\"264\" cy=\"36\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"264\" y=\"27\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">P (x₁, y₁)</text><circle cx=\"292\" cy=\"232\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"299\" y=\"225\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">Q</text><circle cx=\"68\" cy=\"64\" r=\"4\" fill=\"currentColor\" stroke=\"none\" stroke-width=\"1\"/><text x=\"61\" y=\"80\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">R</text><circle cx=\"180\" cy=\"148\" r=\"4\" fill=\"#E0B400\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"175\" y=\"165\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">M</text><text x=\"215\" y=\"92\" font-size=\"15\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" font-weight=\"700\">d</text></svg>\n<figcaption>d is the height of triangle PQR.</figcaption>\n</figure>\n\nThe line cuts the axes at\n\n$$Q\\left(-\\tfrac CA,0\\right),\\quad R\\left(0,-\\tfrac CB\\right)$$\n\n<u>Area of PQR by coordinates:</u>\n\n$$\\tfrac12\\left|\\tfrac C{AB}\\right||Ax_1+By_1+C|$$\n\n<u>Side QR:</u>\n\n$$QR=\\sqrt{\\tfrac{C^2}{A^2}+\\tfrac{C^2}{B^2}}=\\left|\\tfrac C{AB}\\right|\\sqrt{A^2+B^2}$$\n\nThe area is also ${\\dfrac12\\,QR\\cdot d}.$ <mark>Compare both areas; the common factor cancels:</mark>\n\n$$\\boxed{d=\\frac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}}$$\n\n**Use:**\n\n$$d=\\frac{|10+36+6|}{\\sqrt{25+144}}=\\frac{52}{13}$$\n\n$$\\boxed{d=4\\text{ units}}$$\n\n:::tip Your answer must contain\n- a sketch with P, Q, R and the height\n- the area in two ways\n- the length QR\n- the bars in the result\n:::\n\n**Marks are lost for:** ${-12\\cdot(-3)=-36}{,}$ or a formula without bars.",
+  "hint": "Measure the area of one triangle in two ways.",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q29",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the foot of the perpendicular from P (5, 5) to the line ${x+2y=5}$ and the mirror image of P in this line. How far are P and its image apart?",
+  "scheme": [
+   {
+    "step": "Perpendicular 2x − y = 5",
+    "marks": 1
+   },
+   {
+    "step": "Foot (3, 1)",
+    "marks": 1
+   },
+   {
+    "step": "Mid-point condition",
+    "marks": 1
+   },
+   {
+    "step": "Image (1, −3)",
+    "marks": 1
+   },
+   {
+    "step": "Distance 4√5",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\n<u>Perpendicular through P:</u> the line has the slope ${-\\dfrac12}{,}$ so ${m=2}.$\n\n$$y-5=2(x-5),\\quad2x-y=5$$\n\n<u>Foot:</u> put ${y=2x-5}$ into ${x+2y=5}{:}$\n\n$$5x=15,\\quad x=3,\\ y=1$$\n\n$$\\boxed{F(3,1)}$$\n\n<u>Image ${P'(h,k)}{:}$</u> <mark>F is the middle of P and P′.</mark>\n\n$$\\frac{5+h}2=3,\\quad\\frac{5+k}2=1$$\n\n$$\\boxed{P'(1,-3)}$$\n\n<u>Distance:</u>\n\n$$PP'=\\sqrt{4^2+8^2}=\\sqrt{80}$$\n\n$$\\boxed{PP'=4\\sqrt5}$$\n\nCheck: P is ${\\dfrac{|5+10-5|}{\\sqrt5}=2\\sqrt5}$ from the line, half of it.\n\n:::tip Your answer must contain\n- the perpendicular through P\n- the meeting point\n- the sentence “F is the middle”\n- image and distance\n:::\n\n**Marks are lost for:** taking the foot for the image.",
+  "hint": "First the foot, then the same way again.",
+  "topic": "Foot and image",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q30",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 3,
+  "stem": "Find the equations of the two lines through (1, 4) that make an angle of 45° with ${2x-3y+6=0}.$ Show that they are perpendicular to each other.",
+  "scheme": [
+   {
+    "step": "Slope 2/3 and formula",
+    "marks": 1
+   },
+   {
+    "step": "Two cases",
+    "marks": 1
+   },
+   {
+    "step": "m = 5 and m = −1/5",
+    "marks": 1
+   },
+   {
+    "step": "Both equations",
+    "marks": 1
+   },
+   {
+    "step": "Product −1",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 8 minutes.*\n\nGiven line: <u>slope ${\\dfrac23}$</u>\n\n$$\\left|\\frac{m-\\frac23}{1+\\frac23m}\\right|=\\tan45^\\circ=1$$\n\nMultiply top and bottom by 3: ${\\dfrac{3m-2}{3+2m}=\\pm1}$\n\n<u>Case +:</u> ${3m-2=3+2m}{,}$ so ${m=5}$\n\n<u>Case −:</u> ${3m-2=-3-2m}{,}$ so ${m=-\\dfrac15}$\n\nLines through ${(1,4)}{:}$\n\n$$y-4=5(x-1),\\quad y-4=-\\tfrac15(x-1)$$\n\n$$\\boxed{5x-y=1,\\quad x+5y=21}$$\n\n<mark>${5\\cdot\\left(-\\dfrac15\\right)=-1}{,}$ so the two lines are perpendicular.</mark>\n\n:::tip Your answer must contain\n- the formula with bars\n- both cases\n- two slopes and two equations\n- the product −1\n:::\n\n**Marks are lost for:** giving one line only.",
+  "hint": "The bars open into plus and minus.",
+  "topic": "Angle between lines",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q31",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "A segment has one end on the line ${3x-y+2=0}$ and the other on ${x+2y-5=0}.$ Its mid-point is (2, 3). Find the equation of the line on which it lies.",
+  "scheme": [
+   {
+    "step": "Ends with letters on the two lines",
+    "marks": 1
+   },
+   {
+    "step": "Mid-point conditions",
+    "marks": 1
+   },
+   {
+    "step": "Two equations solved",
+    "marks": 1
+   },
+   {
+    "step": "End (1, 5)",
+    "marks": 1
+   },
+   {
+    "step": "2x + y = 7",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 12 lines · 8 minutes.*\n\nLet the ends be ${(a,\\ 3a+2)}$ on the first line and ${(5-2b,\\ b)}$ on the second.\n\n<u>Mid-point ${(2,3)}{:}$</u>\n\n$$\\begin{aligned}a+5-2b&=4\\\\3a+2+b&=6\\end{aligned}$$\n\nFrom the first: ${a=2b-1}.$ Into the second:\n\n$$6b-3+b=4,\\quad b=1,\\ a=1$$\n\n<u>Ends:</u> ${(1,5)}$ and ${(3,1)}.$ <mark>Their middle is ${(2,3)}.$</mark>\n\nSlope: ${\\dfrac{1-5}{3-1}=-2}$\n\n$$y-3=-2(x-2)$$\n\n$$\\boxed{2x+y=7}$$\n\n:::tip Your answer must contain\n- each end written with one letter\n- both mid-point equations\n- the ends and a test\n- the final line\n:::\n\n**Marks are lost for:** using the same letter for both ends.",
+  "hint": "A point on 3x − y + 2 = 0 can be written (a, 3a + 2).",
+  "topic": "Two-point form",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q32",
+  "chapter": "ch-09",
+  "type": "la5",
+  "marks": 5,
+  "stars": 2,
+  "stem": "Show that the lines ${y=m_1x+c_1}{,}$ ${y=m_2x+c_2}$ and ${x=0}$ form a triangle of area ${\\dfrac{(c_1-c_2)^2}{2|m_1-m_2|}}.$ Use it for ${y=2x+1}$ and ${y=-x+7}{,}$ and check with a direct calculation.",
+  "scheme": [
+   {
+    "step": "Two corners on the y-axis",
+    "marks": 1
+   },
+   {
+    "step": "x of the third corner",
+    "marks": 1
+   },
+   {
+    "step": "Base and height",
+    "marks": 1
+   },
+   {
+    "step": "Area formula",
+    "marks": 1
+   },
+   {
+    "step": "Area 6, checked",
+    "marks": 1
+   }
+  ],
+  "model_answer": "*How much to write: 13 lines · 8 minutes.*\n\n<u>Corners on the y-axis:</u> ${(0,c_1)}$ and ${(0,c_2)}$\n\nBase: ${|c_1-c_2|}$\n\n<u>Third corner:</u>\n\n$$m_1x+c_1=m_2x+c_2$$\n\n$$x=\\frac{c_2-c_1}{m_1-m_2}$$\n\n<mark>The height on the y-axis is the size of this x.</mark>\n\n$$\\text{area}=\\frac12\\,|c_1-c_2|\\cdot\\frac{|c_1-c_2|}{|m_1-m_2|}$$\n\n$$\\boxed{\\text{area}=\\frac{(c_1-c_2)^2}{2|m_1-m_2|}}$$\n\n**Use:** ${\\dfrac{(1-7)^2}{2\\cdot|2+1|}=\\dfrac{36}6}$\n\n$$\\boxed{6\\text{ square units}}$$\n\n**Direct:** the lines meet where ${2x+1=-x+7}{,}$ at ${x=2}.$ Base 6, height 2, area 6.\n\n:::tip Your answer must contain\n- the base on the y-axis\n- x of the third corner as height\n- the formula and the check\n:::\n\n**Marks are lost for:** taking y of the third corner for the height.",
+  "hint": "The base lies on the y-axis. Which number is then the height?",
+  "topic": "Where lines meet",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q33",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A ramp for everyone.** A school entrance lies 0.6 m above the ground. A common rule for wheelchair ramps allows a slope of at most 1 : 12. The school builds the ramp exactly at this limit. Put the foot of the ramp at the origin.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How long is the ramp, measured along the ground?",
+    "marks": 1,
+    "model_answer": "${\\dfrac{0.6}x=\\dfrac1{12}}$ gives <mark>7.2 m</mark>",
+    "scheme": [
+     {
+      "step": "7.2 m",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write the equation of the ramp.",
+    "marks": 1,
+    "model_answer": "Through the origin with slope ${\\dfrac1{12}}{:}$ <mark>${y=\\dfrac x{12}}$</mark>",
+    "scheme": [
+     {
+      "step": "y = x/12",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "A support stands 3 m from the foot. How high is it, and how high is one 3 m further on?<br>**OR** A builder offers a ramp that needs only 4.8 m of ground. Find its slope and say whether the rule is kept.",
+    "marks": 2,
+    "model_answer": "${y=\\dfrac3{12}=}$ <mark>0.25 m</mark>, and at 6 m ${y=\\dfrac6{12}=}$ <mark>0.5 m</mark>.\n\n**OR** Slope ${\\dfrac{0.6}{4.8}=}$ <mark>${\\dfrac18}$</mark>. Since <u>${\\dfrac18>\\dfrac1{12}}$</u>, the ramp is too steep: the rule is <mark>not kept</mark>.",
+    "scheme": [
+     {
+      "step": "0.25 m (or: slope 1/8)",
+      "marks": 1
+     },
+     {
+      "step": "0.5 m (or: steeper than 1/12, not kept)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** ${\\dfrac{0.6}x=\\dfrac1{12}}$ gives <mark>7.2 m</mark>\n\n**(ii)** Through the origin with slope ${\\dfrac1{12}}{:}$ <mark>${y=\\dfrac x{12}}$</mark>\n\n**(iii)** ${y=\\dfrac3{12}=}$ <mark>0.25 m</mark>, and at 6 m ${y=\\dfrac6{12}=}$ <mark>0.5 m</mark>.\n\n**OR** Slope ${\\dfrac{0.6}{4.8}=}$ <mark>${\\dfrac18}$</mark>. Since <u>${\\dfrac18>\\dfrac1{12}}$</u>, the ramp is too steep: the rule is <mark>not kept</mark>.\n\n:::tip Your answer must contain\n- rise over run with units\n- the equation\n- the comparison of the two slopes in a sentence\n:::\n\n**Marks are lost for:** turning the slope upside down: 12 in place of 1/12.",
+  "hint": "1 : 12 means 1 up for 12 across.",
+  "topic": "Slope",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q34",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 3,
+  "stem": "**A pipe to the village.** On a map with the unit 1 km the main water pipe runs along ${4x-3y-6=0}.$ The village lies at V (2, 9). A new pipe is to join it to the main pipe and be as short as possible.",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "How long is the new pipe?",
+    "marks": 1,
+    "model_answer": "${\\dfrac{|8-27-6|}{\\sqrt{16+9}}=\\dfrac{25}5=}$ <mark>5 km</mark>",
+    "scheme": [
+     {
+      "step": "5 km",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "What is the slope of the new pipe?",
+    "marks": 1,
+    "model_answer": "The main pipe has the slope ${\\dfrac43}{,}$ so the new one has <mark>${-\\dfrac34}$</mark>.",
+    "scheme": [
+     {
+      "step": "−3/4",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "At which point does it meet the main pipe?<br>**OR** A road through the village runs parallel to the main pipe. Find its equation and its y-intercept.",
+    "marks": 2,
+    "model_answer": "New pipe: ${y-9=-\\dfrac34(x-2)}{,}$ so <u>${3x+4y=42}$</u>. With ${4x-3y=6}$ this gives <mark>(6, 6)</mark>.\n\n**OR** ${4x-3y=8-27}{,}$ so <mark>${4x-3y+19=0}$</mark>. For ${x=0}{:}$ <mark>${y=\\dfrac{19}3}$</mark>",
+    "scheme": [
+     {
+      "step": "Line 3x + 4y = 42 (or: 4x − 3y + 19 = 0)",
+      "marks": 1
+     },
+     {
+      "step": "(6, 6) (or: y-intercept 19/3)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 7 minutes.*\n\n**(i)** ${\\dfrac{|8-27-6|}{\\sqrt{16+9}}=\\dfrac{25}5=}$ <mark>5 km</mark>\n\n**(ii)** The main pipe has the slope ${\\dfrac43}{,}$ so the new one has <mark>${-\\dfrac34}$</mark>.\n\n**(iii)** New pipe: ${y-9=-\\dfrac34(x-2)}{,}$ so <u>${3x+4y=42}$</u>. With ${4x-3y=6}$ this gives <mark>(6, 6)</mark>.\n\n**OR** ${4x-3y=8-27}{,}$ so <mark>${4x-3y+19=0}$</mark>. For ${x=0}{:}$ <mark>${y=\\dfrac{19}3}$</mark>\n\n:::tip Your answer must contain\n- the distance formula with bars\n- the turned slope\n- the point where both lines meet\n:::\n\n**Marks are lost for:** reading ${C=6}$ in place of ${-6}.$",
+  "hint": "The shortest way is the perpendicular.",
+  "topic": "Distance from a line",
+  "label": "NCERT-based"
+ },
+ {
+  "id": "mat11-09-q35",
+  "chapter": "ch-09",
+  "type": "case",
+  "marks": 4,
+  "stars": 2,
+  "stem": "**Colder with every step.** On a mountain day the air has 27 °C at a height of 0.5 km and 14 °C at 2.5 km. Up to about 10 km the temperature T is nearly a linear function of the height h. (Invented readings.)",
+  "parts": [
+   {
+    "id": "i",
+    "stem": "Find the slope, with its unit.",
+    "marks": 1,
+    "model_answer": "${\\dfrac{14-27}{2.5-0.5}=}$ <mark>−6.5 °C per km</mark>",
+    "scheme": [
+     {
+      "step": "−6.5 °C per km",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "ii",
+    "stem": "Write T in terms of h.",
+    "marks": 1,
+    "model_answer": "${T-27=-6.5(h-0.5)}{,}$ so <mark>${T=30.25-6.5h}$</mark>",
+    "scheme": [
+     {
+      "step": "T = 30.25 − 6.5h",
+      "marks": 1
+     }
+    ]
+   },
+   {
+    "id": "iii",
+    "stem": "At which height is the air at the freezing point of water?<br>**OR** What does the number 30.25 mean, and at which height is the air at 17.25 °C?",
+    "marks": 2,
+    "model_answer": "<u>${30.25-6.5h=0}$</u> gives ${h=\\dfrac{30.25}{6.5}\\approx}$ <mark>4.65 km</mark>.\n\n**OR** <mark>30.25 °C is the temperature at height 0</mark>, the intercept. <u>${6.5h=13}$</u> gives <mark>${h=2}$ km</mark>.",
+    "scheme": [
+     {
+      "step": "T = 0 put in (or: meaning of the intercept)",
+      "marks": 1
+     },
+     {
+      "step": "4.65 km (or: 2 km)",
+      "marks": 1
+     }
+    ]
+   }
+  ],
+  "model_answer": "*How much to write: 9 lines · 6 minutes.*\n\n**(i)** ${\\dfrac{14-27}{2.5-0.5}=}$ <mark>−6.5 °C per km</mark>\n\n**(ii)** ${T-27=-6.5(h-0.5)}{,}$ so <mark>${T=30.25-6.5h}$</mark>\n\n**(iii)** <u>${30.25-6.5h=0}$</u> gives ${h=\\dfrac{30.25}{6.5}\\approx}$ <mark>4.65 km</mark>.\n\n**OR** <mark>30.25 °C is the temperature at height 0</mark>, the intercept. <u>${6.5h=13}$</u> gives <mark>${h=2}$ km</mark>.\n\n:::tip Your answer must contain\n- the slope with sign and unit\n- the equation\n- the sentence with the height\n:::\n\n**Marks are lost for:** losing the minus sign: then it would get warmer on the way up.",
+  "hint": "Two readings are two points (h, T).",
+  "topic": "Linear laws",
+  "label": "NCERT-based"
+ }
+]

@@ -399,49 +399,28 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - Class 11 Maths PDFs reflow with `maths: true`; the box map fails. If ncert.nic.in resets the connection, Drive has the PDF.
 - Breaks silently, look at 390 px: `[[…]]` inside any `ng-` block; `|` in `ng-graph` labels; bold round a sign (`**+**ωt`); "1. … 2. …" on one line; four-column tables; symbols in tip titles; signs outside `$…$` without no-break spaces; a long inline formula before a comma or full stop (no `.math-wide` on any page). Dictionary `forms` is a list.
 
+### Class 11 Maths ch-04 to ch-08, new chapters (condensed 1 Jan 2027)
+- **One moving picture carries a Maths chapter:** arrows (add = walk on, times i = a quarter turn), three moves of the number line (slide, stretch, mirror), boxes for counting, "one letter from each bracket", two rows of boxes moved one place. The algebra then only confirms the picture.
+- **One pair or row of numbers through the chapter**, chosen so results are whole or round (3 + i and 1 + 2i; 3, 6, 12, 24, 48), and some numbers that expose the wrong way (126 "teams" where there are only 126 in all).
+- **Posts and gaps:** n terms, n − 1 steps; n numbers put in between make n + 1 steps. Give every expansion a ten-second test (x = 1) and every sum one with n = 2.
+- **A short chapter grows sideways:** the same answer on a graph, a test with two numbers, the cases where nothing or everything works; one growing, one shrinking and one level example.
+- **Read CBSE's line before the book:** the infinite G.P. is examined but gone from the reprint; sums of squares are the other way round.
+- **Check by script:** `itertools` lists for counting, a grid of twelfths for inequalities.
+- **Typesetting, one script over all files at the end:** `${x\ge8}$` braces, full stop or comma inside `$…$`, no-break spaces in plain text. Never separate equations with a middle dot. Bold words, not signs, at the start of a list item. In `ng-numerical` keep a space between a TeX brace and `{{`. A table cell starting with + or − loses its sign: put it inside `$…$` and tap *Show all* once. No `|r|` in an `ng-fill` cell.
+- **Pins and labels:** pins at the margin or the end of a row with a dotted line, staggered between rows; labels where sloping lines are widest apart. A log₁₀ axis is "power of ten".
+- **Sources:** go to Drive after ncert.nic.in's first refusal. Wikimedia refuses after a few tries: publish the event without a picture and say so.
+
 ### Carry into Class 11
 - School year: provisional pattern, `NCERT-based` labels, no PYQ. New chapters, so no old blocks to keep: start from the puzzle, then the figures script.
 - Class 12 chapters now lean on Class 11 ideas ("You need from earlier"): when writing a Class 11 chapter, search Class 12 notes for its name and teach what they assume.
 
 ## Run notes (newest first)
-_Runs up to Class 11 Maths ch-03 were folded into Lessons on 31 Dec 2026. Next condense after 8 more runs or 40 lines._
+_Runs up to Class 11 Maths ch-08 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
-**2027-01-01 00:35 UTC · Class 11 Maths ch-08**
-- “Posts and gaps” settles half of a progression chapter: n terms, n − 1 steps, and n numbers put in between make n + 1 steps.
-- The sum formula is a picture first: two rows of boxes, the second moved one place, four pairs crossed out. The algebra is then the same drawing in letters.
-- Read CBSE's line before the book: the infinite G.P. is examined but gone from the reprint; sums of squares are the other way round.
-- One growing, one shrinking and one level example (doubling, a ball, a daily dose) show what r does better than three formulas.
-- Choose the numbers so that the answer is round (175, 1820, 40 m) and give each sum a test with n = 2.
-- One builder script that puts `${…}$` braces, full stops inside the formula and no-break spaces into all files saves the last round; `|r|` cannot stand in an `ng-fill` cell.
-
-**2026-12-31 23:33 UTC · Class 11 Maths ch-07**
-- “One letter from each bracket” carries the whole Binomial chapter: the words sorted by b explain the coefficient, the shape and the proof before any formula.
-- A split square does four jobs: (a + b)², the tiny corner in an approximation, 8² = 7 · 7 + 7 + 7 + 1 for remainders, and the first look at a slope.
-- Give students a ten-second test for every expansion (put x = 1); it also checks our own answers.
-- In `ng-numerical` keep a space between a TeX brace and the double brace of a value; three braces in a row are cut at the wrong place.
-- A table cell that starts with + or − becomes a bullet and loses its sign, and no check sees it: write signs inside `$…$`; tap *Show all* once on every fill table.
-- Pins go at the end of a row, never above a number; stagger the pins of neighbouring rows.
-- Drive had the PDF, and Wikimedia gave the 1303 triangle at the first try.
-
-**2026-12-31 22:34 UTC · Class 11 Maths ch-06**
-- Counting is taught by boxes first; a formula is then only the short way to write them. The same grid of pairs, folded, turns P into C without a new idea.
-- Pick numbers that expose the wrong way: “2 girls first, then any 2” gives 126, as many as there are teams at all.
-- Check counting answers by listing: `itertools` over all words, numbers and teams takes a second and settles every “how many”.
-- “3! = 6 · 4! = 24” reads as a product: never separate equations with a middle dot in Maths.
-- Pins on a number triangle cover the numbers: put them at the margin with a dotted line to the row. A log₁₀ axis is “power of ten”, not “number of digits”.
-- ncert.nic.in reset every connection again: go to Drive after the first refusal.
-
-**2026-12-31 22:00 UTC · Class 11 Maths ch-05**
-- Three moves of the number line (slide, stretch, mirror) explain all rules for inequalities; the turned sign is then seen before it is proved.
-- A short chapter grows well sideways: the same answer on a graph, a test with two numbers, the cases where nothing or everything works.
-- Mixtures land with one curve, strength against litres added, and a strip for the wanted range.
-- Braces round a short formula, `${x\ge8}$`, keep KaTeX from breaking it after the sign; no-break spaces do the same in plain text. One script over all files at the end does both.
-- `**−2x < 6.**` at the start of a list item stays raw: bold words, not signs.
-- Check every solved inequality by script: a grid of twelfths from −40 to 40 against the claimed answer.
-
-**2026-12-31 20:53 UTC · Class 11 Maths ch-04**
-- A complex number drawn as an arrow makes every rule visible: add = walk on, times i = a quarter turn, conjugate = mirror, modulus = length. Algebra then only confirms the picture.
-- One pair (3 + i and 1 + 2i) gives whole numbers for sum, product, quotient and moduli, so results can be compared all through the chapter.
-- Put the full stop or comma inside `$…$`: it can then never be stranded on the next line.
-- Labels beside a line that slopes towards them collide at phone size: put them where the lines are widest apart.
-- Wikimedia refuses pictures after a few tries (429, then its robot policy): publish the event without one and say so in the status file.
+**2027-01-01 01:40 UTC · Class 11 Maths ch-09**
+- "How steep, and through which point?" is enough for every form of a line: each form is only another way of being told these two things.
+- One line with friendly numbers (3x + 4y = 24: intercepts 8 and 6, root 5) and one point, (7, 7), give whole numbers for distance, foot and mirror point, so each new tool is tested on the last one.
+- The distance formula is easier as "vertical gap, then tilt it" than as the book's area proof; the area proof belongs on Sheets.
+- Questions with two answers (45° to a line, a given distance away) need a drawing with both lines before the algebra.
+- `[[word]]` inside an `ng-fill` shows raw and no check names it: scan the page text for `[[` after building.
+- Long equations in a `:::skeleton` title crowd the phone: short title, the data on the first line of the box.

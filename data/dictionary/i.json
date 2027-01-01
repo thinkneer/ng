@@ -1842,6 +1842,29 @@
    ]
   },
   {
+   "id": "inclination",
+   "word": "inclination",
+   "kind": "term",
+   "pos": "noun",
+   "say": "in-kli-NAY-shun",
+   "short": "the angle a line makes with the positive x-axis",
+   "senses": [
+    {
+     "meaning": "The angle, turned anticlockwise, from the positive direction of the x-axis to a line. It is at least 0° and less than 180°; its tan is the slope.",
+     "example": "A line with the inclination 45° has the slope 1.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Latin inclinare, 'to lean towards'.",
+   "related": [
+    "slope",
+    "gradient"
+   ]
+  },
+  {
    "id": "inclined-plane",
    "word": "inclined plane",
    "kind": "term",
@@ -3422,6 +3445,7 @@
      "example": "x + 2y = 10 has x-intercept 10 and y-intercept 5.",
      "subject": "maths",
      "classes": [
+      "11",
       "12"
      ]
     }
@@ -3430,6 +3454,28 @@
    "related": [
     "axis",
     "linear-equation"
+   ]
+  },
+  {
+   "id": "intercept-form",
+   "word": "intercept form",
+   "kind": "term",
+   "pos": "noun",
+   "say": "IN-tur-sept fawrm",
+   "short": "the equation of a line from its two intercepts",
+   "senses": [
+    {
+     "meaning": "The equation x/a + y/b = 1 of the line that meets the x-axis at a and the y-axis at b, neither of them 0.",
+     "example": "x/3 + y/5 = 1 is the intercept form of 5x + 3y = 15.",
+     "subject": "maths",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "related": [
+    "intercept",
+    "slope-intercept-form"
    ]
   },
   {

@@ -1063,7 +1063,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 9
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-12",
@@ -8607,7 +8607,7 @@
                         ]
                       },
                       "cards": 10,
-                      "mnemonics": 9
+                      "mnemonics": 12
                     }
                   ]
                 },
@@ -11958,12 +11958,142 @@
                       "number": 9,
                       "title": "Straight Lines",
                       "unit": "III",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 9
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Unit III (Chapters 9 to 11) = 12 marks (CBSE 2025–26 scheme)",
+                      "summary": "Two things fix a line: how steep it is and one of its points. Slope and angle, parallel and perpendicular lines, every form of the equation, the distance from a line, mirror points and the shortest way by a river.",
+                      "questions": 35,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 6,
+                        "sa3": 8,
+                        "la5": 5,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 26,
+                        "mnemonic": 3,
+                        "numerical": 3,
+                        "video": 5,
+                        "fill": 4,
+                        "steps": 1,
+                        "draw": 2,
+                        "derive": 1,
+                        "graph": 2,
+                        "figure": 2
+                      },
+                      "words": 3899,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 2,
+                        "problems": 3
+                      },
+                      "book": {
+                        "file": "kemh109",
+                        "pages": [
+                          1,
+                          25
+                        ],
+                        "start_at": "9.1 Introduction",
+                        "end_before": "=Summary",
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "9.1 Introduction",
+                            "notes": "Six puzzles to settle"
+                          },
+                          {
+                            "at": "Let us have a brief",
+                            "notes": "Points we can calculate with"
+                          },
+                          {
+                            "at": "9.2 Slope of a Line",
+                            "notes": "The angle behind the slope"
+                          },
+                          {
+                            "at": "9.2.1",
+                            "notes": "Steepness is one number"
+                          },
+                          {
+                            "at": "9.2.2",
+                            "notes": "Parallel lines"
+                          },
+                          {
+                            "at": "If the lines",
+                            "notes": "A quarter turn"
+                          },
+                          {
+                            "at": "Example 1 Find",
+                            "notes": "Four faces of a line"
+                          },
+                          {
+                            "at": "9.2.3",
+                            "notes": "The angle between two lines"
+                          },
+                          {
+                            "at": "Example 2 If",
+                            "notes": "Why two answers?"
+                          },
+                          {
+                            "at": "9.3 Various",
+                            "notes": "On the line or off it?"
+                          },
+                          {
+                            "at": "9.3.1",
+                            "notes": "Flat and upright lines"
+                          },
+                          {
+                            "at": "9.3.2",
+                            "notes": "One point and the slope"
+                          },
+                          {
+                            "at": "9.3.3",
+                            "notes": "Two points"
+                          },
+                          {
+                            "at": "9.3.4",
+                            "notes": "Slope and starting height"
+                          },
+                          {
+                            "at": "9.3.5",
+                            "notes": "Two intercepts"
+                          },
+                          {
+                            "at": "9.4 Distance",
+                            "notes": "How far is the line?"
+                          },
+                          {
+                            "at": "9.4.1",
+                            "notes": "The gap between parallel lines"
+                          },
+                          {
+                            "at": "Example 11 If",
+                            "notes": "Where lines meet"
+                          },
+                          {
+                            "at": "Example 12 Find",
+                            "notes": "Far along a direction"
+                          },
+                          {
+                            "at": "Example 13 Assuming",
+                            "notes": "Foot and mirror point"
+                          },
+                          {
+                            "at": "Example 16 Show",
+                            "notes": "Paths that are lines"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 12
                     },
                     {
                       "id": "ch-10",
@@ -12060,6 +12190,7 @@
                 "Principle of mathematical induction (the old Ch 4)",
                 "General and middle term of a binomial expansion: class work only (Ch 7)",
                 "Sums of k, k² and k³ up to n: class work only (Ch 8)",
+                "Normal form of a line: class work only (Ch 9)",
                 "Mathematical reasoning (the old Ch 14)"
               ],
               "links": {
@@ -12070,10 +12201,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 8,
-                "mustknow": 8,
-                "formulas": 8,
-                "questions": 8,
+                "notes": 9,
+                "mustknow": 9,
+                "formulas": 9,
+                "questions": 9,
                 "chapters": 14
               },
               "exam_mode": "built"
@@ -21040,7 +21171,7 @@
                         ]
                       },
                       "cards": 15,
-                      "mnemonics": 9
+                      "mnemonics": 12
                     }
                   ]
                 },
