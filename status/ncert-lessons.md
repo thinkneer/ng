@@ -477,6 +477,11 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+- **2 Jan 2027 · Class 10 Science ch-02:** two sides and one question (*which is winning, H⁺ or OH⁻?*) join indicators, neutralisation, pH, teeth and salts; four small beakers with counted ions explain all of it.
+- Where the book's remedy is exam truth but not the whole truth (bee sting), say both in one side note.
+- Anchor a recipe on the run-in heading plus the first body word ("Baking soda The baking"): pdf.js joins them. 23 of 24 sections linked at the first try.
+- `\ce{CaSO4.1/2H2O}` with a mixed number: write `\ce{CaSO4}\cdot\tfrac12\ce{H2O}+1\tfrac12\,\ce{H2O}`. Keep pH out of box titles (shown as PH).
+- Whole Read pages are now over 32 000 px: cut the screenshot with Python's PIL, ImageMagick refuses.
 - **2 Jan 2027 · Class 10 Science setup + ch-01:** start from a thing most people guess wrong (the ash is heavier) and let its question run through every section: *which atoms changed partners?*
 - The book's seven balancing steps fit one ledger that grows a row per step; gold marks each pair that matches.
 - The official sample paper opens with WebFetch: take the pattern from it, not from news sites.

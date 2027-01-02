@@ -1951,7 +1951,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 5
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-03",
@@ -9144,12 +9144,154 @@
                       "number": 2,
                       "title": "Acids, Bases and Salts",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 5
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "about 5–7 of Unit I's 25 marks (estimate)",
+                      "summary": "Which is winning, H⁺ or OH⁻? Indicators, what acids and bases do, why water matters, the pH scale in your body, teeth and soil, and the chemicals made from common salt: bleaching powder, baking soda, washing soda, plaster of Paris.",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "video": 3,
+                        "explain": 11,
+                        "fill": 9,
+                        "figure": 3,
+                        "draw": 2,
+                        "steps": 1,
+                        "graph": 1,
+                        "numerical": 4,
+                        "mnemonic": 2,
+                        "derive": 1,
+                        "compare": 1
+                      },
+                      "words": 3895,
+                      "read_minutes": 15,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "jesc102",
+                        "pages": [
+                          1,
+                          17
+                        ],
+                        "end_before": "What you have learnt",
+                        "drop": [
+                          "Reprint 2026-27"
+                        ],
+                        "maths": true,
+                        "start_at": "You have learnt in your",
+                        "sections": [
+                          {
+                            "at": "You have learnt in your",
+                            "notes": "A stain that changes colour"
+                          },
+                          {
+                            "at": "These indicators tell us whether",
+                            "notes": "Indicators you can smell"
+                          },
+                          {
+                            "at": "2.1.2 How do Acids",
+                            "notes": "Acid meets metal: hydrogen"
+                          },
+                          {
+                            "at": "2.1.3 How do Metal",
+                            "notes": "Acid meets carbonate: fizz"
+                          },
+                          {
+                            "at": "2.1.4 How do Acids",
+                            "notes": "Acid meets base: they cancel"
+                          },
+                          {
+                            "at": "2.1.5 Reaction of Metallic",
+                            "notes": "Oxides take sides"
+                          },
+                          {
+                            "at": "In Section 2.1 we",
+                            "notes": "What every acid shares"
+                          },
+                          {
+                            "at": "2.2.1 What Happens to",
+                            "notes": "Why water matters"
+                          },
+                          {
+                            "at": "Bases generate hydroxide",
+                            "notes": "What every base shares"
+                          },
+                          {
+                            "at": "Let us see what is",
+                            "notes": "Diluting safely"
+                          },
+                          {
+                            "at": "We know how acid-base",
+                            "notes": "The pH scale"
+                          },
+                          {
+                            "at": "The strength of acids and",
+                            "notes": "Strong is not the same as concentrated"
+                          },
+                          {
+                            "at": "Are plants and animals",
+                            "notes": "pH inside you"
+                          },
+                          {
+                            "at": "pH change as the cause",
+                            "notes": "pH and your teeth"
+                          },
+                          {
+                            "at": "Self defence by animals",
+                            "notes": "pH outside: rain, soil and stings"
+                          },
+                          {
+                            "at": "2.4.1 Family of Salts",
+                            "notes": "Families of salts"
+                          },
+                          {
+                            "at": "2.4.2 pH of Salts",
+                            "notes": "When a salt is not neutral"
+                          },
+                          {
+                            "at": "2.4.3 Chemicals from",
+                            "notes": "Salt plus electricity: three products"
+                          },
+                          {
+                            "at": "Bleaching powder You have",
+                            "notes": "Bleaching powder"
+                          },
+                          {
+                            "at": "Baking soda The baking",
+                            "notes": "Baking soda"
+                          },
+                          {
+                            "at": "Washing soda Another",
+                            "notes": "Washing soda"
+                          },
+                          {
+                            "at": "2.4.4 Are the Crystals",
+                            "notes": "Water hidden in a dry crystal"
+                          },
+                          {
+                            "at": "calcium sulphate hemihydrate",
+                            "notes": "Plaster of Paris"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 7
                     },
                     {
                       "id": "ch-03",
@@ -9344,10 +9486,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 1,
-                "mustknow": 1,
-                "formulas": 1,
-                "questions": 1,
+                "notes": 2,
+                "mustknow": 2,
+                "formulas": 2,
+                "questions": 2,
                 "chapters": 13
               },
               "exam_mode": "built"
