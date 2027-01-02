@@ -454,6 +454,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English gap filling**
+- Grammar becomes one skill when every rule is a kind of clue. Ask the same question of each gap and let the rule answer it.
+- Twelve tenses are four shapes moved to three places: a dot, a bar around the line, a dot before it, a bar up to it. One grid replaces a page of names.
+- Give the first form of the verb in brackets in every verb gap, in notes too; without it a student cannot know what is wanted.
+- In `ng-fill` a hidden cell must be the whole cell. For gaps in sentences use "word and clue" (hidden) first and the sentence with ____ second.
+- Real usage allows two answers more often than tests admit. Say so, and accept both in the scheme.
+- A page over about 16 000 px comes out blank in a screenshot: cut the page at a heading and take it in two parts.
+
 **2 Jan 2027 · Class 11 English note-making and summary**
 - A skills chapter needs one piece of work carried from start to finish. Here a single passage is underlined, named, numbered, shortened and squeezed; each section changes only one thing on it.
 - Let a script count the words and draw the count: one square a word, gold where the underlining stands. The picture is then a fact, and it says how much must go better than a rule does.
