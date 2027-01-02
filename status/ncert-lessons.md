@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English skills-speaking**
+- Read the Class 12 chapter on the same skill first and choose another centre: that one teaches the shape of a turn, this one what passes between two turns.
+- One measured number can carry a chapter: a gap of 0.2 s against 0.6 s to find a word proves that speaking is made of listening. Draw it to scale.
+- Write the model discussion as data (speaker, words, word picked up): the script draws the map and refuses a label that is not in the turn.
+- A Hindi line that turns round with one pause (*Roko mat jaane do*) teaches pausing faster than any English example.
+- To look at a page on the phone, the local test server lives under `/ng/`: `localhost:<port>/ng/?autologin#/…`; without it you see only the sign-in page.
+
 **2 Jan 2027 · Class 11 English skills-listening**
 - Teach why the skill fails before how to do it: a misheard ballad, a cough nobody noticed, two voices at once. Each experiment gives one rule for the test.
 - A listening test works on paper when the script sits folded under the questions, and the answers say *how you know* (a fact, an update, something worked out).
