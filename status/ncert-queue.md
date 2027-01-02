@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 10 science setup + ch-01 · 2027-01-02 15:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -252,7 +253,19 @@ _Niyaz: "for each english or hindi book write a short introduction on book name 
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
 - [x] about-kaveri (Class 9 English, book-name page, backfill) · 23 Dec 2026
 - [x] about-ganga (Class 9 Hindi, book-name page, backfill) · 2 Jan 2027
-- [ ] science setup + ch-01 (then one chapter per run in book order, ch-01 … ch-13; split into items when reached)
+- [ ] science setup + ch-01 Chemical Reactions and Equations
+- [ ] science ch-02 Acids, Bases and Salts
+- [ ] science ch-03 Metals and Non-metals
+- [ ] science ch-04 Carbon and its Compounds
+- [ ] science ch-05 Life Processes
+- [ ] science ch-06 Control and Coordination
+- [ ] science ch-07 How do Organisms Reproduce?
+- [ ] science ch-08 Heredity
+- [ ] science ch-09 Light: Reflection and Refraction
+- [ ] science ch-10 The Human Eye and the Colourful World
+- [ ] science ch-11 Electricity
+- [ ] science ch-12 Magnetic Effects of Electric Current
+- [ ] science ch-13 Our Environment
 - [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
 - [ ] english setup + about-first-flight, then First Flight texts in book order, one per run
 - [ ] english about-footprints-without-feet, then Footprints without Feet texts, one per run
