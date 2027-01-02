@@ -1238,6 +1238,42 @@
    ]
   },
   {
+   "id": "imply",
+   "word": "imply",
+   "kind": "word",
+   "pos": "verb",
+   "say": "im-PLY",
+   "short": "to suggest something without saying it",
+   "senses": [
+    {
+     "meaning": "To let a meaning be understood without stating it directly.",
+     "example": "His silence implied that he did not agree.",
+     "subject": "english-core",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "suggest",
+    "hint"
+   ],
+   "opposites": [
+    "state"
+   ],
+   "forms": [
+    "implies",
+    "implied",
+    "implying",
+    "implication"
+   ],
+   "tip": "The writer or speaker implies; the reader or listener infers.",
+   "related": [
+    "infer"
+   ],
+   "origin": "Latin implicare, to fold in: the meaning is folded inside the words."
+  },
+  {
    "id": "imposing",
    "word": "imposing",
    "kind": "word",
@@ -3142,6 +3178,40 @@
    "related": [
     "feasible-solution"
    ]
+  },
+  {
+   "id": "infer",
+   "word": "infer",
+   "kind": "word",
+   "pos": "verb",
+   "say": "in-FUR",
+   "short": "to work out something that is not stated",
+   "senses": [
+    {
+     "meaning": "To reach a conclusion from what is said or shown, although nobody states it.",
+     "example": "From the wet umbrella I inferred that it was raining.",
+     "subject": "english-core",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "deduce",
+    "conclude"
+   ],
+   "forms": [
+    "infers",
+    "inferred",
+    "inferring",
+    "inference"
+   ],
+   "tip": "The writer implies; the reader infers. Do not exchange them.",
+   "related": [
+    "imply",
+    "inference"
+   ],
+   "origin": "Latin in, in, and ferre, to carry: to carry something in from the evidence."
   },
   {
    "id": "infertility",
@@ -5438,6 +5508,14 @@
      "subject": "maths",
      "classes": [
       "9"
+     ]
+    },
+    {
+     "meaning": "A conclusion that the writer does not state, reached in one step from the words of the text.",
+     "example": "That the guest is not coming is an inference from the cup she puts back.",
+     "subject": "english-core",
+     "classes": [
+      "11"
      ]
     }
    ],
