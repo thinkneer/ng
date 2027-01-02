@@ -15907,11 +15907,37 @@
                       "number": 4,
                       "title": "Posters",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "3 marks, one of two, up to 50 words: CBSE's plan, the school sets the paper",
+                      "summary": "Three marks on a wall · three seconds · five parts and a box · come or change · three sizes · slogans that stick · points with one shape · a picture that adds · models · when a poster does harm · ten repairs · eight minutes",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 2,
+                        "sa3": 12,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 7,
+                        "numerical": 2,
+                        "explain": 8,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "draw": 2,
+                        "steps": 1,
+                        "video": 1
+                      },
+                      "words": 3368,
+                      "read_minutes": 14,
+                      "cards": 12,
+                      "mnemonics": 4
                     },
                     {
                       "id": "writing-speech",
@@ -17505,10 +17531,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 21,
-                "mustknow": 21,
-                "formulas": 21,
-                "questions": 21,
+                "notes": 22,
+                "mustknow": 22,
+                "formulas": 22,
+                "questions": 22,
                 "chapters": 26
               },
               "exam_mode": null
