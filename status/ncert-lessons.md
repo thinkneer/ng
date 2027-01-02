@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English project-viva**
+- A chapter about answering needs a test and not more advice: one true story in which an answer had nothing behind it (Clever Hans) gives the question for every section.
+- Let the reader fail safely first: *draw a bicycle before you scroll* shows the gap between seen and understood better than any warning.
+- Sort endless lists by kind. Four kinds of question (what, how do you know, so what, what if) replace a bank of twenty.
+- Press pages and the paper itself can quote different experiments: 81 and 75 belong to experiment 1, 83 and 71 to experiment 2. Take all the numbers of one chart from one experiment.
+- Import the numbers of the earlier chapter's script instead of typing them again; the viva then cannot contradict the report.
+
 **2 Jan 2027 · Class 11 English project-report**
 - The question of the last chapter can turn round on the writer: Meher asked who is missing from an album, and now she decides what is missing from her report. A pair of chapters that answer each other needs no introduction.
 - Draw a famous mistake as the same chart twice, once with the missing dots. Nobody has to be told what was left out. Say fairly who had asked to wait.
