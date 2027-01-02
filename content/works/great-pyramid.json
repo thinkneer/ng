@@ -1,0 +1,326 @@
+{
+ "title": "How the Great Pyramid rose",
+ "height": 146.6,
+ "side": 230.34,
+ "missing": 14,
+ "layers": [148.8, 124.7, 122.4, 111.8, 102.1, 96.5, 99.6, 96, 92.5, 91.4, 85.6, 75.4, 75.7, 74.7, 74.4, 73.4, 71.1, 79, 96.8, 59.7, 60.5, 87.6, 83.8, 82.3, 82, 78.2, 75.4, 74.2, 71.4, 71.6, 70.6, 66.8, 66.8, 66.5, 126.5, 104.4, 97, 92.2, 86.1, 81, 78.5, 71.1, 84.6, 104.4, 96.3, 69.3, 90.4, 90.2, 79.2, 71.1, 67.6, 66.8, 65, 65.3, 64.3, 63, 57.2, 72.6, 72.9, 71.4, 66.5, 62, 66, 65, 66.5, 60.2, 88.9, 77.7, 82.3, 70.6, 73.2, 65.5, 64.3, 77.2, 73.7, 59.9, 64.8, 60.2, 58.7, 61.2, 58.9, 59.2, 57.4, 70.6, 58.2, 66.8, 55.6, 58.7, 57.7, 97.8, 87.1, 84.1, 74.7, 66.3, 65, 58.4, 66, 95.3, 97.3, 90.4, 85.1, 69.6, 74.4, 66.8, 67.1, 63.5, 63, 74.4, 67.6, 58.9, 58.2, 61.2, 58.9, 58.4, 56.1, 68.8, 56.9, 90.4, 80.8, 75.7, 73.9, 66, 67.1, 61.7, 63, 58.4, 57.4, 57.9, 56.1, 67.6, 63.2, 58.9, 54.6, 57.9, 53.8, 60.2, 56.6, 65.3, 64.8, 55.1, 53.3, 58.7, 53.1, 79, 61.5, 60.7, 56.1, 55.6, 55.1, 67.6, 62, 58.4, 56.4, 55.4, 52.1, 54.1, 53.8, 54.9, 52.3, 54.6, 52.6, 60.5, 56.1, 65.5, 54.4, 65.5, 52.3, 50.8, 52.1, 52.8, 50, 53.8, 52.8, 50, 51.6, 52.1, 51.6, 51.1, 52.3, 67.3, 62.7, 59.2, 57.2, 56.4, 52.6, 53.6, 50, 53.1, 52.1, 51.8, 53.8, 51.1, 52.3, 52.6, 50.3, 60.7, 59.7, 56.1, 54.9, 57.9, 56.4, 57.2, 54.4],
+ "steps": [
+  {
+   "id": "start",
+   "from": 0,
+   "to": 0,
+   "title": "How the Great Pyramid rose",
+   "text": "Nobody wrote down the order of its 2.3 million stones. But every layer still standing has been measured. Scroll, and each goes down at its true height.",
+   "sure": ""
+  },
+  {
+   "id": "ground",
+   "from": 0,
+   "to": 1,
+   "title": "First, flat ground",
+   "text": "The rock under the edges was levelled to within 2.1 cm, along sides of 230 m. In the middle a hump of natural rock stayed, and was built over.",
+   "sure": "Measured"
+  },
+  {
+   "id": "quarry",
+   "from": 1,
+   "to": 10,
+   "title": "The stone came from next door",
+   "text": "Most blocks were cut from a quarry just south of the pyramid. The hole left there is about as big as the pyramid itself. Layer 1 is the tallest: 1.49 m.",
+   "sure": "Measured"
+  },
+  {
+   "id": "sledge",
+   "from": 10,
+   "to": 10,
+   "title": "Dragged, not rolled",
+   "text": "Men pulled each block on a wooden sledge. Wetting the sand just enough halves the pull, tests show, and an Egyptian tomb painting, made centuries later, shows a man doing exactly that.",
+   "sure": "Tested, and painted by Egyptians",
+   "scene": "sledge"
+  },
+  {
+   "id": "door",
+   "from": 10,
+   "to": 25,
+   "title": "A layer made for the door",
+   "text": "Layer 19 jumps to 97 cm, exactly the height the doorway needs. So, Petrie argued, the door was planned before they reached it.",
+   "sure": "Best reading of the measurements",
+   "kind": "e"
+  },
+  {
+   "id": "queen",
+   "from": 25,
+   "to": 34,
+   "title": "The Queen’s Chamber",
+   "text": "Its floor is 21 m up. No queen was buried here; the name came long afterwards.",
+   "sure": "Measured"
+  },
+  {
+   "id": "giants",
+   "from": 34,
+   "to": 44,
+   "title": "Suddenly, giants again",
+   "text": "Layer 34 is 67 cm. Layer 35 is 127 cm. The stones shrink, then jump, again and again all the way up. Nobody is sure why.",
+   "sure": "Measured; the reason is not known"
+  },
+  {
+   "id": "gallery",
+   "from": 44,
+   "to": 50,
+   "title": "The Grand Gallery",
+   "text": "A sloping hall, 47 m long and 8.6 m high, rises inside the stone while the layers close around it.",
+   "sure": "Measured"
+  },
+  {
+   "id": "granite",
+   "from": 50,
+   "to": 50,
+   "title": "Granite, 900 km by river",
+   "text": "The King’s Chamber needed granite from Aswan, far up the Nile. Petrie counted 56 roof beams and put them at 54 tons each on average. Boats brought them down with the current.",
+   "sure": "Stone matched to Aswan; the weights are estimates",
+   "scene": "aswan"
+  },
+  {
+   "id": "king",
+   "from": 50,
+   "to": 78,
+   "title": "The King’s Chamber",
+   "text": "43 m up, and almost two thirds of all the stone is already below its floor. Above it, five low empty rooms are stacked over the ceiling.",
+   "sure": "Measured"
+  },
+  {
+   "id": "how",
+   "from": 78,
+   "to": 98,
+   "title": "So how did stone get up here?",
+   "text": "By ramp, nearly every expert agrees. At the Hatnub quarry a steep ramp of Khufu’s time survives, with holes for posts and ropes. But which shape stood here? Four ideas.",
+   "sure": "A ramp: agreed. Its shape: debated",
+   "kind": "q"
+  },
+  {
+   "id": "straight",
+   "from": 98,
+   "to": 98,
+   "title": "1. Straight, outside",
+   "text": "",
+   "sure": "Unlikely for the top",
+   "kind": "q",
+   "scene": "straight",
+   "good": "Simple. Good for the lowest layers.",
+   "bad": "For the top it must be over 1.8 km long, and as big as the pyramid. Look: it runs off your screen."
+  },
+  {
+   "id": "wrapped",
+   "from": 98,
+   "to": 98,
+   "title": "2. Wrapped around, outside",
+   "text": "",
+   "sure": "Partly found; the upper part is a guess",
+   "kind": "q",
+   "scene": "wrapped",
+   "good": "Two rubble ramp walls were found on the south side, running from the quarry towards this corner.",
+   "bad": "It hides the faces and corners the builders had to measure, and the turns are hard."
+  },
+  {
+   "id": "inside",
+   "from": 98,
+   "to": 98,
+   "title": "3. Inside",
+   "text": "",
+   "sure": "Not proved",
+   "kind": "q",
+   "scene": "inside",
+   "good": "Architect Jean-Pierre Houdin: an outside ramp for the lowest third, then a tunnel climbing just behind the faces. It leaves the corners in view.",
+   "bad": "No one has found the tunnel."
+  },
+  {
+   "id": "edges",
+   "from": 98,
+   "to": 98,
+   "title": "4. In the edges",
+   "text": "",
+   "sure": "A computer model, 2026",
+   "kind": "q",
+   "scene": "edges",
+   "good": "Leave out a few edge stones to make a climbing lane, then fill it in from the top. No giant ramp to remove.",
+   "bad": "No trace has been found. Its author says it is an idea to test."
+  },
+  {
+   "id": "verdict",
+   "from": 98,
+   "to": 98,
+   "title": "Inside or outside?",
+   "text": "Outside, at least low down: that is where ramp remains were found. And the gold part here, below 43 m, is almost two thirds of the stone. How the rest went up is still an open question.",
+   "sure": "What the evidence allows today",
+   "kind": "e",
+   "scene": "verdict"
+  },
+  {
+   "id": "diary",
+   "from": 98,
+   "to": 98,
+   "title": "A boatman’s diary",
+   "text": "White limestone for the outer skin came from Tura, across the river. Merer, who led a boat crew, logged the trips. His papyri, found in 2013, name this pyramid: Akhet-Khufu, the Horizon of Khufu.",
+   "sure": "Written down at the time",
+   "scene": "tura"
+  },
+  {
+   "id": "climb",
+   "from": 98,
+   "to": 159,
+   "title": "Less and less to lift",
+   "text": "Every layer is smaller than the one below. By layer 100, nine tenths of the stone is already laid.",
+   "sure": "Measured"
+  },
+  {
+   "id": "sky",
+   "from": 159,
+   "to": 203,
+   "title": "Small stones, near the sky",
+   "text": "Layers here are about half a metre. Only 1% of the stone is left to place, and it has the furthest to climb.",
+   "sure": "Measured"
+  },
+  {
+   "id": "top",
+   "from": 203,
+   "to": 217,
+   "title": "Past the last measured layer",
+   "text": "The top 8 m or so is gone. We know it only from the slope of the sides, so these layers are our estimate.",
+   "sure": "Best estimate",
+   "kind": "e"
+  },
+  {
+   "id": "white",
+   "from": 217,
+   "to": 217,
+   "title": "The white skin",
+   "text": "The outer stones were most likely smoothed from the top down, as the ramps came away. Finished, it shone white.",
+   "sure": "Best reading of the evidence",
+   "kind": "e",
+   "scene": "white"
+  },
+  {
+   "id": "today",
+   "from": 217,
+   "to": 203,
+   "title": "And today",
+   "text": "Most of the white skin was carried off for other buildings. The rooms are still where they were left, about 4,600 years ago.",
+   "sure": "Measured",
+   "scene": "today"
+  }
+ ],
+ "timeline": [
+  [
+   "2629 to 2558 BC",
+   "Khufu becomes king, somewhere in this range. Most experts think the work began early in his reign.",
+   "Carbon dating, 2010"
+  ],
+  [
+   "About his year 27",
+   "Merer’s crew is still shipping white limestone from Tura, from summer into autumn.",
+   "Written at the time"
+  ],
+  [
+   "About his year 28",
+   "The latest date we have for Khufu, painted in a boat pit beside the pyramid.",
+   "Written at the time"
+  ],
+  [
+   "Middle Ages",
+   "Most of the white casing is taken for buildings in Cairo.",
+   "Written history"
+  ],
+  [
+   "1837",
+   "Vyse blasts his way into four rooms above the King’s Chamber, and finds work gangs’ names in red paint.",
+   "Excavation"
+  ],
+  [
+   "1880 to 1882",
+   "Flinders Petrie measures every layer.",
+   "Survey"
+  ],
+  [
+   "2013",
+   "Merer’s papyri are found on the Red Sea coast.",
+   "Excavation"
+  ],
+  [
+   "2017 and 2023",
+   "Cosmic rays show a large empty space above the Grand Gallery, then a corridor 9 m long behind the north face.",
+   "Measured; the purpose is not known"
+  ]
+ ],
+ "paper": {
+  "task": "Draw the pyramid as a triangle, 23 cm wide and 14.7 cm high, so 1 cm is 10 m. Mark the King’s Chamber floor at 4.3 cm. What part of all the stone lies below that line? (The piece above it is a small copy of the whole pyramid.) Then draw the ramp idea you believe, and write two reasons.",
+  "answer": "The piece above is (146.6 − 43) ÷ 146.6 = 0.707 as tall as the whole. Its volume is 0.707 × 0.707 × 0.707 = 0.35 of the whole. So about 65% of the stone lies below the King’s floor."
+ },
+ "sure": [
+  [
+   "Measured",
+   "The height of all 203 layers, the ground and the rooms: Petrie’s survey. Our layers add up to 138.6 m; his own total is 138.5 m."
+  ],
+  [
+   "Written at the time",
+   "Merer’s diary, and the names of work gangs painted inside."
+  ],
+  [
+   "Best estimate",
+   "2.3 million blocks, the lost top, and the year at the top of the screen. The year assumes a steady pace over 27 years, up to the time of Merer’s diary."
+  ],
+  [
+   "Not known",
+   "The ramp above the lowest part, and the order of stones within a layer. Here each layer starts on the side facing you, only so that you can see it grow. Ramps are drawn from each author’s description, simplified."
+  ]
+ ],
+ "sources": [
+  [
+   "https://archive.org/details/cu31924012038927",
+   "Petrie, The Pyramids and Temples of Gizeh, 1883"
+  ],
+  [
+   "https://cheops-pyramide.ch/khufu-pyramid/stonecourses-pyramid.html",
+   "Layer table after Petrie and Goyon (we checked it against Petrie’s own levels at layers 19, 25 and 50)"
+  ],
+  [
+   "https://aeraweb.org/great-pyramid-quarry/",
+   "Ancient Egypt Research Associates: the quarry"
+  ],
+  [
+   "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_stadelmann.pdf",
+   "Hawass: the ramp walls found south of the pyramid"
+  ],
+  [
+   "https://archive.archaeology.org/0705/etc/pyramid.html",
+   "Brier, Archaeology, 2007: straight, wrapped and inside ramps"
+  ],
+  [
+   "https://arxiv.org/abs/2511.06112v1",
+   "Rosell Roig: the edge-ramp model (npj Heritage Science, 2026)"
+  ],
+  [
+   "https://news.liverpool.ac.uk/?p=79973",
+   "University of Liverpool: the Hatnub ramp, 2018"
+  ],
+  [
+   "https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html",
+   "University of Amsterdam: sledges on wet sand, 2014"
+  ],
+  [
+   "https://en.wikipedia.org/wiki/Diary_of_Merer",
+   "Diary of Merer, after Pierre Tallet’s edition, 2017"
+  ],
+  [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9477388",
+   "Sheisha and others, 2022: the Nile beside Giza in Khufu’s time"
+  ],
+  [
+   "https://www.nature.com/articles/s41467-023-36351-0",
+   "Procureur and others, 2023: the corridor behind the north face"
+  ],
+  [
+   "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "Great Pyramid of Giza: the levelling, block count and rooms"
+  ]
+ ]
+}

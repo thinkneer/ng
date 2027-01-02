@@ -12,7 +12,7 @@ const PHYSICS_CHAPTERS = require('../content/class-12/science/physics/subject.js
 
 const BASE = process.argv[2] || 'http://localhost:4173/ng/';
 const COMMON = ['/home', '/today', '/school', '/career', '/plan', '/subjects', '/classes', '/practice', '/progress', '/more', '/more/settings', '/more/about', '/more/account',
-  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/guide', '/topics', '/goal', '/goal/example',
+  '/mind', '/mind/pareto', '/dictionary', '/library', '/library/hi', '/library/shelf/en-beyond', '/library/shelf/en-pieces', '/library/shelf/en-stories', '/library/shelf/hi-articles', '/timetable', '/recall', '/cards/today', '/cards/mine', '/books', '/students', '/admin', '/write', '/requests', '/articles', '/guide', '/topics', '/goal', '/goal/example', '/works',
   '/9', '/10', '/12', '/12/science', '/12/english', '/11/english', '/hvac', '/feynman', '/ielts', '/languages', '/ai', '/ai/mile-1', '/ai/mile-1/watch', '/economics', '/management', '/no-such-page'];
 const AS = {
   '9|general': ['/9/social-science', '/9/social-science/ch-01', '/9/social-science/ch-01/mustknow', '/9/social-science/ch-01/practice', '/9/social-science/ch-01/paper', '/9/english'],
@@ -66,7 +66,7 @@ async function homeAndDoors(page) {
   const missed = await seen({}), did = await seen({ '2026-12-22': { morning: 'done' } });
   say(!/Done for today/.test(missed.task) && /Continue reading/i.test(missed.task), `a session that passed without work shows: ${missed.task}`);
   say(/Done for today/.test(did.task) && !did.under, `a kept day shows: ${did.task}${did.under ? ' + Continue reading' : ''}`);
-  say(did.doors === '#/school #/library #/career #/goal #/guide', `doors on Home: ${did.doors}`);
+  say(did.doors === '#/school #/library #/career #/works #/goal #/guide', `doors on Home: ${did.doors}`);
   const list = async (route) => { await page.goto(BASE + '#' + route); await page.waitForSelector('.option, .career-row'); await page.waitForTimeout(300); return page.locator('#view').innerText(); };
   say(/HVAC/.test(await list('/career')), 'the admin does not see HVAC on Career');
   say(!/HVAC|AI\b|IELTS|Feynman/.test(await list('/school')), 'School still lists a class after Class 12');

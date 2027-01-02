@@ -1,0 +1,29 @@
+/* Great Works (app/views/works.js): one long scroll over one drawing. It keeps its own sand and dark earth in both themes. */
+.wk { position: fixed; inset: 0; overflow: hidden auto; overscroll-behavior: contain; background: #2b1a12; color: #fbeedd; outline: 0; line-height: 1.5; }
+.wk h1, .wk h2 { font-family: 'Literata', ui-serif, Georgia, serif; font-weight: 500; line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 .35em; text-wrap: balance; }
+.wk__stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.wk__stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.wk__x { position: fixed; z-index: 2; top: calc(var(--sat) + .35rem); right: .35rem; width: var(--tap); height: var(--tap); display: grid; place-items: center; color: #fff; }
+.wk__x svg { box-sizing: content-box; padding: 6px; border-radius: 50%; background: #2b1a1299; }
+.wk__read { position: absolute; top: var(--sat); left: 0; right: var(--tap); display: flex; justify-content: center; gap: clamp(.8rem, 4vw, 3.5rem); padding: .8rem .5rem; color: #fff; text-shadow: 0 1px 6px #0009; font-size: var(--fs-footnote); line-height: 1.25; white-space: nowrap; }
+.wk__read b { display: block; font: 500 1.45rem/1.15 'Literata', ui-serif, Georgia, serif; font-variant-numeric: tabular-nums lining-nums; }
+.wk__cards { position: absolute; inset: 0; pointer-events: none; }
+.wk__c { position: absolute; top: 69%; left: 0; right: 0; max-width: 39rem; margin: 0 auto; padding: 0 1.25rem; opacity: 0; visibility: hidden; }
+.wk__c--up { top: 60%; }
+.wk__c h1 { font-size: clamp(1.9rem, 8vw, 2.9rem); } .wk__c h2 { font-size: clamp(1.45rem, 6vw, 2rem); }
+.wk__c p { margin: 0 0 .45rem; font-size: 1rem; }
+.wk__sure { font-size: var(--fs-footnote); font-weight: 600; color: #ffcf6b; } .wk__sure.is-q { color: #ffab91; } .wk__sure.is-e { color: #f3dcc0; }
+@media (max-width: 359px) { .wk__read { gap: .55rem; font-size: .72rem; } .wk__read b { font-size: 1.15rem; } }
+.wk__jump { margin-top: -.5rem; pointer-events: auto; min-height: var(--tap); padding: 0; border: 0; background: none; color: #ffcf6b; font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.wk__after { position: relative; background: #f4e3c8; color: #2b1a12; }
+.wk__after > div { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem calc(3rem + var(--sab)); }
+.wk__after h2 { font-size: 1.8rem; margin-top: 2.5rem; } .wk__after a:not(.btn) { color: #7c2d10; }
+.wk__after .paperbox { background: #fff6e4; color: #2b1a12; } .wk__after .paperbox__text, .wk__after .paperbox__label { color: inherit; }
+.wk__after summary { min-height: var(--tap); display: flex; align-items: center; font-weight: 600; cursor: pointer; }
+.wk__after dt { font-weight: 700; } .wk__after dd { margin: 0 0 .9rem; } .wk__after ul { padding-left: 1.2rem; } .wk__after ul li { margin-bottom: .6rem; }
+.wk__dates { list-style: none; margin: 0; padding: 0 0 0 1.1rem; border-left: 2px solid #b5793f; }
+.wk__dates li { position: relative; padding-bottom: 1.1rem; } .wk__dates li::before { content: ''; position: absolute; left: calc(-1.1rem - 6px); top: .45rem; width: 10px; height: 10px; border-radius: 50%; background: #7c2d10; }
+.wk__dates b, .wk__dates span, .wk__dates small { display: block; } .wk__dates small { color: #6b4a33; font-size: var(--fs-footnote); }
+@media (max-height: 700px) { .wk__c p { font-size: .92rem; line-height: 1.4; } .wk__c h2 { font-size: 1.35rem; } .wk__c h1 { font-size: 1.7rem; } }
+@media (orientation: landscape) and (max-height: 500px) { .wk__c { top: 61%; } .wk__c--up { top: 52%; } .wk__c p { font-size: .8rem; margin-bottom: .2rem; } }
+@media print { .wk { position: static; } .wk__track { display: none; } }
