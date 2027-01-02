@@ -454,6 +454,14 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English note-making and summary**
+- A skills chapter needs one piece of work carried from start to finish. Here a single passage is underlined, named, numbered, shortened and squeezed; each section changes only one thing on it.
+- Let a script count the words and draw the count: one square a word, gold where the underlining stands. The picture is then a fact, and it says how much must go better than a rule does.
+- Show the same answer three times getting shorter (84, 59, 45 words) and name the tool used each time. Students are told to shorten and are seldom shown how.
+- Write full practice passages as true, surprising pieces (ORS, the waggle dance, mangroves, Braille) and assert their length and the length of each summary in the build script.
+- `ng-fill` with a long sentence in the first column becomes a tall thin strip: put the short hidden answer first and the sentence second.
+- A newline after `<br>` in a `:::skeleton` doubles the space unless the lines are numbered: keep it on one line.
+
 **2 Jan 2027 · Class 11 English snapshots-05 The Tale of Melon City**
 - A chain tale is a ring. Draw who blames whom and look for the one true answer on the way: here the fourth person names the King, and the rest of the poem is his escape from it.
 - Follow one object through the text (the crown: head, road, nobody, melon). It gives the steps block, the colour gold and the second question for the reread.
