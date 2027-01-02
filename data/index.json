@@ -2139,7 +2139,7 @@
                         ]
                       },
                       "cards": 14,
-                      "mnemonics": 7
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-11",
@@ -9298,12 +9298,154 @@
                       "number": 3,
                       "title": "Metals and Non-metals",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 7
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "about 5–7 of Unit I's 25 marks (estimate)",
+                      "summary": "How easily does an atom let go of its outer electrons? That one question explains the reactivity series, ionic compounds, how each metal is won from its ore, refining, rusting and alloys.",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "figure": 4,
+                        "explain": 16,
+                        "fill": 9,
+                        "draw": 4,
+                        "mnemonic": 3,
+                        "video": 4,
+                        "steps": 1,
+                        "derive": 1,
+                        "compare": 1,
+                        "numerical": 4,
+                        "graph": 1
+                      },
+                      "words": 4400,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "book": {
+                        "file": "jesc103",
+                        "pages": [
+                          1,
+                          21
+                        ],
+                        "start_at": "In Class IX you have",
+                        "end_before": "What you have learnt",
+                        "drop": [
+                          "Reprint 2026-27"
+                        ],
+                        "maths": true,
+                        "sections": [
+                          {
+                            "at": "In Class IX you have",
+                            "notes": "What a metal feels like"
+                          },
+                          {
+                            "at": "3.1.2 Non-metals",
+                            "notes": "The rule-breakers"
+                          },
+                          {
+                            "at": "Elements can be more clearly",
+                            "notes": "Burn them and test the ash"
+                          },
+                          {
+                            "at": "Recall from Chapter 2",
+                            "notes": "Oxides with two sides"
+                          },
+                          {
+                            "at": "We have observed in Activity",
+                            "notes": "Metals meet oxygen"
+                          },
+                          {
+                            "at": "3.2.2 What happens when",
+                            "notes": "Metals meet water"
+                          },
+                          {
+                            "at": "Metals like aluminium, iron",
+                            "notes": "Steam for the slower ones"
+                          },
+                          {
+                            "at": "3.2.3 What happens when",
+                            "notes": "Metals meet acids"
+                          },
+                          {
+                            "at": "3.2.4 How do Metals",
+                            "notes": "Metal against metal"
+                          },
+                          {
+                            "at": "3.2.5 The Reactivity Series",
+                            "notes": "The reactivity series"
+                          },
+                          {
+                            "at": "In the above activities, you",
+                            "notes": "Why metals react at all"
+                          },
+                          {
+                            "at": "We can see from Table",
+                            "notes": "Sodium gives, chlorine takes"
+                          },
+                          {
+                            "at": "Let us see the formation",
+                            "notes": "Draw it with dots"
+                          },
+                          {
+                            "at": "3.3.1 Properties of Ionic",
+                            "notes": "What ionic compounds are like"
+                          },
+                          {
+                            "at": "The earth’s crust is the",
+                            "notes": "Where metals are found"
+                          },
+                          {
+                            "at": "3.4.3 Extracting Metals Low",
+                            "notes": "Low in the series: heat is enough"
+                          },
+                          {
+                            "at": "3.4.4 Extracting Metals in",
+                            "notes": "The middle: make an oxide, then use carbon"
+                          },
+                          {
+                            "at": "Besides using carbon",
+                            "notes": "Aluminium as a reducing agent"
+                          },
+                          {
+                            "at": "3.4.5 Extracting Metals towards",
+                            "notes": "The top: electricity gives electrons back"
+                          },
+                          {
+                            "at": "3.4.6 Refining of Metals",
+                            "notes": "Refining: copper crosses over"
+                          },
+                          {
+                            "at": "You have learnt the following",
+                            "notes": "What makes iron rust"
+                          },
+                          {
+                            "at": "3.5.1 Prevention of Corrosion",
+                            "notes": "Keeping metals safe"
+                          },
+                          {
+                            "at": "Alloying is a very good",
+                            "notes": "Alloys: better together"
+                          }
+                        ]
+                      },
+                      "cards": 15,
+                      "mnemonics": 10
                     },
                     {
                       "id": "ch-04",
@@ -9486,10 +9628,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 2,
-                "mustknow": 2,
-                "formulas": 2,
-                "questions": 2,
+                "notes": 3,
+                "mustknow": 3,
+                "formulas": 3,
+                "questions": 3,
                 "chapters": 13
               },
               "exam_mode": "built"
