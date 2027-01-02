@@ -1,0 +1,136 @@
+{
+ "$schema": "../../../../schemas/subject.schema.json",
+ "id": "science",
+ "name": "Science",
+ "code": "086",
+ "class": "10",
+ "stream": "general",
+ "syllabus_year": "2026-27",
+ "theory_marks": 80,
+ "internal_marks": 20,
+ "internal_note": "Internal assessment 20: periodic assessment 5 + 5, subject enrichment (practical work and the lab record) 5, portfolio 5. CBSE lists 14 experiments; the theory paper also asks about them.",
+ "duration_minutes": 180,
+ "exam_date": "2027-02-22",
+ "colour": "1F7A6B",
+ "units": [
+  {
+   "id": "I",
+   "name": "Chemical Substances: Nature and Behaviour",
+   "colour": "B5452B",
+   "marks": 25,
+   "chapters": [
+    {
+     "id": "ch-01",
+     "number": 1,
+     "title": "Chemical Reactions and Equations"
+    },
+    {
+     "id": "ch-02",
+     "number": 2,
+     "title": "Acids, Bases and Salts"
+    },
+    {
+     "id": "ch-03",
+     "number": 3,
+     "title": "Metals and Non-metals"
+    },
+    {
+     "id": "ch-04",
+     "number": 4,
+     "title": "Carbon and its Compounds"
+    }
+   ]
+  },
+  {
+   "id": "II",
+   "name": "World of Living",
+   "colour": "2E8B3A",
+   "marks": 25,
+   "chapters": [
+    {
+     "id": "ch-05",
+     "number": 5,
+     "title": "Life Processes"
+    },
+    {
+     "id": "ch-06",
+     "number": 6,
+     "title": "Control and Coordination"
+    },
+    {
+     "id": "ch-07",
+     "number": 7,
+     "title": "How do Organisms Reproduce?"
+    },
+    {
+     "id": "ch-08",
+     "number": 8,
+     "title": "Heredity"
+    }
+   ]
+  },
+  {
+   "id": "III",
+   "name": "Natural Phenomena",
+   "colour": "6A3FA0",
+   "marks": 12,
+   "chapters": [
+    {
+     "id": "ch-09",
+     "number": 9,
+     "title": "Light: Reflection and Refraction"
+    },
+    {
+     "id": "ch-10",
+     "number": 10,
+     "title": "The Human Eye and the Colourful World"
+    }
+   ]
+  },
+  {
+   "id": "IV",
+   "name": "Effects of Current",
+   "colour": "2F5DA8",
+   "marks": 13,
+   "chapters": [
+    {
+     "id": "ch-11",
+     "number": 11,
+     "title": "Electricity"
+    },
+    {
+     "id": "ch-12",
+     "number": 12,
+     "title": "Magnetic Effects of Electric Current"
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Natural Resources",
+   "colour": "8C6400",
+   "marks": 5,
+   "chapters": [
+    {
+     "id": "ch-13",
+     "number": 13,
+     "title": "Our Environment"
+    }
+   ]
+  }
+ ],
+ "not_in_syllabus": [
+  "Periodic Classification of Elements (old Ch 5)",
+  "Evolution, fossils and classification (old part of Heredity and Evolution)",
+  "Electric motor, electromagnetic induction and electric generator (old part of Magnetic Effects of Electric Current)",
+  "Sources of Energy (old Ch 14)",
+  "Management of Natural Resources (old Ch 16: not assessed in the year-end exam)",
+  "Information in the textbook's boxes ('Do You Know?', 'More to Know!'): not assessed in the year-end exam"
+ ],
+ "content_note": "Book: NCERT Science, Textbook for Class X (reprint 2026-27), 13 chapters. Unit marks follow the CBSE 2026-27 syllabus. In the paper, Section A is Biology, Section B Chemistry and Section C Physics.",
+ "links": {
+  "ncert": "https://ncert.nic.in/textbook.php",
+  "syllabus": "https://cbseacademic.nic.in/",
+  "sample_paper": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-SQP.pdf"
+ }
+}

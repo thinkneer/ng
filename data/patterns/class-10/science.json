@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schemas/pattern.schema.json",
+  "class": "10",
+  "subject": "science",
+  "syllabus_year": "2026-27",
+  "source": "Counts taken from the CBSE Class 10 Science sample question paper 2026-27 (cbseacademic.nic.in), read on 2 Jan 2027: 39 questions, 80 marks. The real paper groups them by subject (Section A Biology, B Chemistry, C Physics); here they are grouped by type. Two counts (3-mark and 4-mark questions) are inferred from the total.",
+  "total_marks": 80,
+  "duration_minutes": 180,
+  "reading_time_minutes": 15,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A",
+      "count": 20,
+      "marks_each": 1,
+      "types": [
+        "mcq",
+        "ar"
+      ],
+      "mix": {
+        "mcq": 16,
+        "ar": 4
+      },
+      "internal_choice": 0
+    },
+    {
+      "id": "B",
+      "name": "Section B",
+      "count": 6,
+      "marks_each": 2,
+      "types": [
+        "vsa2"
+      ],
+      "internal_choice": 2,
+      "note": "Very short answers, 30–50 words."
+    },
+    {
+      "id": "C",
+      "name": "Section C",
+      "count": 7,
+      "marks_each": 3,
+      "types": [
+        "sa3"
+      ],
+      "internal_choice": 1,
+      "note": "Short answers, 50–80 words."
+    },
+    {
+      "id": "D",
+      "name": "Section D",
+      "count": 3,
+      "marks_each": 5,
+      "types": [
+        "la5"
+      ],
+      "internal_choice": 3,
+      "note": "Long answers, 80–120 words; numericals and labelled diagrams."
+    },
+    {
+      "id": "E",
+      "name": "Section E",
+      "count": 3,
+      "marks_each": 4,
+      "types": [
+        "case"
+      ],
+      "internal_choice": 3,
+      "note": "Case-based, with parts; the last part has an internal choice."
+    }
+  ],
+  "notes": [
+    "All questions compulsory; internal choices as marked.",
+    "In the real paper: Section A Biology (Q1-16), Section B Chemistry (Q17-29), Section C Physics (Q30-39). Write each section's answers together.",
+    "A–R uses the standard four options."
+  ]
+}

@@ -477,6 +477,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+- **2 Jan 2027 · Class 10 Science setup + ch-01:** start from a thing most people guess wrong (the ash is heavier) and let its question run through every section: *which atoms changed partners?*
+- The book's seven balancing steps fit one ledger that grows a row per step; gold marks each pair that matches.
+- The official sample paper opens with WebFetch: take the pattern from it, not from news sites.
+- A script that counts atoms on both sides of every `\ce{…->…}` in all files takes a second; only the skeletal equations should fail.
+- Fill tables squeeze the first column: put the short hidden answer first and the reaction second. Box titles show `**` raw and turn (l) into (L).
+- A pin on a small heap of crystals hides it: put the pin beside it. Class 10 recipes: activities sit beside the text, so a few lines go missing; anchors on "1.2.1 …" headings all work.
 - **2 Jan 2027 · Class 9 Hindi about-ganga:** read the picture pages of the prelims too: *Ganga* explains its own name on a full-page photograph, so the answer is "the book says", not "the name suggests".
 - Look where the writers lived: half of them belong to two cities on the river. A true fact about the book beats a comparison we make up.
 - One object per text (ox, hat, cage …) gives the cards, the memory story and the order of the chapters at once.
