@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English writing-debate**
+- What makes this genre different from the one before it? Here it is two blocks, the objection and the answer, a third of the words. Name that part, colour it gold, and the whole chapter follows.
+- Write one motion from both sides and draw lines between the answers. The points left with a question mark teach more than the points that were met.
+- Three ways to answer (not so, outweighed, turned) free students who think that they must prove everything false.
+- Keep our own claims as small as their proof: a model debate may say that satellites helped, and the notes then show what else did.
+- A portrait may already be in another subject's `art/` folder: look there before asking Wikimedia, which still answers 429.
+
 **2 Jan 2027 · Class 11 English writing-speech**
 - Work out the limit first again: 150 words are about one minute, heard once. One idea, short sentences and signposts all follow from that.
 - Store each model speech by its parts (greeting, hook, purpose, points, call, end) in the drawing script: the block plan, the sentence bars and the word counts then come from the same words and cannot disagree.
