@@ -143,10 +143,11 @@ export async function home() {
         ${String(cover({ colour: cur.ch.unitObj?.colour || cur.sub.colour, name: cur.sub.name }, { small: true }))}
         <span class="continue__main"><span class="continue__sec">${{ read: 'Continue reading', cards: 'Next · cards', paper: 'Next · on paper' }[step]}</span><span class="continue__title truncate" style="display:block">Ch ${esc(String(cur.ch.number))} · ${esc(cur.ch.title)}</span><span class="continue__sec">${esc(cur.sub.name)}${step === 'read' ? ` · ${Math.round(readSoFar(cur.sub, cur.ch) * 100)}% read` : ''}</span></span>
         ${icon('chevronRight', { class: 'chev', size: 20 })}</a>`) : ''}
-      <nav class="doors" aria-label="School, Library, Career and your goal grid">
+      <nav class="doors" aria-label="School, Library, Career, Great Works and your goal grid">
         <a class="door door--school pressable" href="#/school"><span class="door__ic">${raw(icon('layers', { size: 26 }))}</span><span class="door__t">School</span><span class="door__s">${career ? 'Classes 9 to 12' : mineName}</span>${paperLine && !career ? raw(`<span class="door__s">${esc(paperLine)}</span>`) : ''}</a>
         <a class="door door--library pressable" href="#/library"><span class="door__ic">${raw(icon('book', { size: 26 }))}</span><span class="door__t">Library</span><span class="door__s">Stories, poems and big ideas</span><span class="door__s">English and हिन्दी</span></a>
         <a class="door door--career pressable" href="#/career"><span class="door__ic">${raw(icon('route', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Career</span><span class="door__s">${career ? `Your class: ${mineName}` : 'Fields to work in, deep study, study abroad'}</span></span></a>
+        <a class="door door--career door--works pressable" href="#/works"><span class="door__ic">${raw(icon('pyramid', { size: 26 }))}</span><span class="door__txt"><span class="door__t">Great Works</span><span class="door__s">What humans built, and how we know</span></span></a>
         <a class="door door--goal pressable" href="#/goal"><span class="door__txt"><span class="door__t">Goal grid</span><span class="door__s">${grid.goal.trim() || 'One goal, the eight things it needs, 64 small steps'}</span>${week.of ? raw(`<span class="door__score"><b>${week.got}</b> of ${week.of} this week</span>`) : ''}</span><span class="door__grid">${raw(miniGrid(grid, (id) => GW.depth(kept[id])))}</span></a>
         ${admin() ? raw(guideDoor(OWNER)) : ''}
       </nav>

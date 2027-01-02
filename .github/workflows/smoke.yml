@@ -22,7 +22,7 @@ jobs:
       - run: npm install --no-save playwright@1.49.1
       - run: node scripts/build-index.mjs
       - name: Chapter steps (Read, Cards, Paper, Done)
-        run: node tests/steps.mjs && node tests/road.mjs && node tests/goal.mjs && node tests/class.mjs
+        run: node tests/steps.mjs && node tests/road.mjs && node tests/goal.mjs && node tests/class.mjs && node tests/works.mjs
       - name: Open every route as Class 9, Class 12 and HVAC
         run: |
           node scripts/serve.mjs 4173 --test & sleep 1

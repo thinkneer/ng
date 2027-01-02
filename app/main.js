@@ -27,7 +27,7 @@ const TABS = [
   { id: 'more', label: 'More', href: '#/more', icon: 'more' },
 ];
 /** Which tab / side link a screen belongs to. */
-const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more', articles: 'articles', topics: 'home', goal: 'home' };
+const TAB_OF = { subjects: 'school', timetable: 'school', recall: 'home', cards: 'home', progress: 'more', mind: 'more', library: 'library', dictionary: 'dictionary', glossary: 'dictionary', books: 'more', classes: 'school', write: 'write', requests: 'more', articles: 'articles', topics: 'home', goal: 'home', works: 'home' };
 
 function renderTabbar(active) {
   const a = { school: 'home', career: 'home', library: 'home', dictionary: 'more', write: 'more', articles: 'more' }[active] || active;
@@ -175,7 +175,8 @@ async function openSearch() {
   const [lib, dict, glossary, ...maps] = await Promise.all([fetch('data/library.json').then((r) => r.json()).catch(() => null), fetch('data/dictionary-index.json').then((r) => r.json()).catch(() => null),
     classVisible('hvac') ? fetch('data/glossary/hvac-index.json').then((r) => r.json()).catch(() => null) : null,
     ...Object.values(MAPS).map((m) => (classVisible(m.cls) ? fetch(m.index).then((r) => r.json()).then((d) => ({ ...m, parts: d.parts })).catch(() => null) : null))]);
-  const items = [{ own: s.class === 'ai', kind: 'road', href: '#/ai', icon: 'route', colour: '1B7A43', title: 'The AI road', sub: 'Career · AI, milestone after milestone', hay: 'the ai road artificial intelligence milestone' }];
+  const items = [{ own: s.class === 'ai', kind: 'road', href: '#/ai', icon: 'route', colour: '1B7A43', title: 'The AI road', sub: 'Career · AI, milestone after milestone', hay: 'the ai road artificial intelligence milestone' },
+    { kind: 'lib', href: '#/works', icon: 'pyramid', colour: 'A5623A', title: 'How the Great Pyramid rose', sub: 'Great Works · Egypt, layer by layer', hay: 'how the great pyramid rose great works khufu giza egypt ramp civilisation' }];
   for (const c of idx.classes) for (const st of c.streams) {
     if (!classAllowed(c.id, st.id) || !classVisible(c.id)) continue;
     const own = c.id === s.class && (streamless(c.id) || st.id === s.stream);

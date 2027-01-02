@@ -4,6 +4,7 @@ colour shows through faintly and it follows light and dark.
   School   a pair of compasses drawing the six-petal rose: one tool, one paper, a whole pattern
   Library  a ship setting out from an open book, its pages the sea
   Career   a path climbing through hills to the far peak
+  Works    the Great Pyramid, its layers and the sun
 Run: python3 scripts/art/home-doors.py assets/doors
 """
 import math, sys, os
@@ -86,4 +87,13 @@ def career():
     b.append(brush(arc(276, 40, 13, 0, 360), 1.8, .01, .01, .2))
     save('career', 320, 140, b)
 
-school(); library(); career()
+def works():
+    b, X = [], 210                           # the pyramid from its south-west corner, one line for every few layers
+    for i in range(1, 15):
+        t = i / 14; l, m, r = (X - 104 * t, 10 + 98 * t), (X - 14 * t, 10 + 124 * t), (X + 92 * t, 10 + 96 * t)
+        b.append(brush([l, m], 1.2, .1, .3, .1)); b.append(brush([m, r], 1.2, .1, .3, .1))
+    for x, y in ((X - 104, 108), (X - 14, 134), (X + 92, 106)): b.append(brush([(X, 10), (x, y)], 2, .05, .2, .05))
+    b.append(brush(arc(292, 34, 13, 0, 360), 1.8, .01, .01, .2))
+    save('works', 320, 140, b)
+
+school(); library(); career(); works()
