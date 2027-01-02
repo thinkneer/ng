@@ -461,6 +461,14 @@ _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027
 - In a build script, check that the answer to a jumble uses exactly the words of the jumble. It is the mistake students make, and writers make it too.
 - Screenshots of a long reader page: the page scrolls inside its own box, so set that box's `scrollTop`; `window.scrollTo` gives the same picture every time.
 
+**2 Jan 2027 · Class 11 English classified advertisements**
+- Teach a writing format from the reader's side. "What will a stranger ask?" gives the content, the order and the self-check at once; the format is then only a box.
+- Draw the cost of a vague text: the same object in two advertisements, with the phone calls each one brings.
+- Headings come in pairs (have it / need it). Two columns cure the wrong-heading mistake better than a list of types.
+- Turn the rule upside down once (a Found notice hides a fact on purpose), and students see why the rule exists.
+- Keep model texts in one dictionary in the build script, assert their length there, and reuse them in notes and answers.
+- `ng-explain` takes no `title`; `build-index` says so only after everything is written.
+
 **2 Jan 2027 · Class 11 English gap filling**
 - Grammar becomes one skill when every rule is a kind of clue. Ask the same question of each gap and let the rule answer it.
 - Twelve tenses are four shapes moved to three places: a dot, a bar around the line, a dot before it, a bar up to it. One grid replaces a page of names.

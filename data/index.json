@@ -15871,11 +15871,36 @@
                       "number": 3,
                       "title": "Classified advertisements",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "3 marks, one of two, up to 50 words: CBSE's plan, the school sets the paper",
+                      "summary": "Three marks in a box · half of a conversation · six parts · headings and their twins · cutting words · facts on a noun · work, things, homes, lost and found, missing, services · honest and safe · ten repairs · seven minutes",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 2,
+                        "sa3": 12,
+                        "case": 3
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "explain": 6,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "draw": 1,
+                        "steps": 1,
+                        "numerical": 1
+                      },
+                      "words": 3531,
+                      "read_minutes": 14,
+                      "cards": 11,
+                      "mnemonics": 3
                     },
                     {
                       "id": "writing-poster",
@@ -17480,10 +17505,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 20,
-                "mustknow": 20,
-                "formulas": 20,
-                "questions": 20,
+                "notes": 21,
+                "mustknow": 21,
+                "formulas": 21,
+                "questions": 21,
                 "chapters": 26
               },
               "exam_mode": null

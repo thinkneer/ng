@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core writing-ad · 2027-01-02 03:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -341,7 +340,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core note-making + summary (8 marks) (kehb107, kehb108 as background) · 2 Jan 2027
 - [x] english-core grammar-gaps (own sentences) · 2 Jan 2027
 - [x] english-core grammar-sentences (own sentences)
-- [ ] english-core writing-ad (3 marks)
+- [x] english-core writing-ad (3 marks) · 2 Jan 2027
 - [ ] english-core writing-poster (3 marks)
 - [ ] english-core writing-speech (5 marks)
 - [ ] english-core writing-debate (5 marks)
@@ -730,3 +729,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 00:45 UTC · Class 11 · english-core note-making Note-making and summary · new skills chapter on one question (if I cut this, does the passage still say the same?): 15 sections, one own passage (stepwells) carried from underlining to a 45-word summary, 7 own figures in Read, 25 questions (four full 8-mark tasks on own passages), 10 cards, 1 checked video, 6 new dictionary entries, 3 timeline events with 1 public-domain picture; no recipe (the NCERT units are practice text); X: not searched · next: english-core grammar-gaps (own sentences)
 - 2027-01-02 01:32 UTC · Class 11 · english-core grammar-gaps Grammar: gap filling (tenses and clauses) · new skills chapter on one question (what else in the sentence already knows the answer?): 17 sections, a true story with sixteen gaps, 8 own figures in Read, 25 questions (three full sets of seven on own passages), 12 cards, 3 checked videos, 6 new dictionary entries, 3 timeline events (no picture: Wikimedia refused); no recipe (no NCERT unit); X: not searched · next: english-core grammar-sentences (reordering and transformation, own sentences)
 - 2027-01-02 02:30 UTC · Class 11 · english-core grammar-sentences Grammar: reordering and transformation · new skills chapter on one question (what may move, and what must stay?): 15 sections, the measuring of Peak XV carried through, 9 own figures in Read, 25 questions (three full sets of seven), 13 cards, 3 checked videos, 5 new dictionary entries + 1 sense, 4 timeline events (no picture); no recipe (no NCERT unit); X: not searched · next: english-core writing-ad (classified advertisements)
+- 2027-01-02 03:29 UTC · Class 11 · english-core writing-ad Classified advertisements · new chapter: 14 sections, 6 figures (1 pinned, 1 stepped), 25 questions, 11 cards, 13 new dictionary words, 4 timeline events; no recipe (not a book chapter), no video · next: english-core writing-poster
