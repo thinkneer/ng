@@ -558,6 +558,32 @@
    ]
   },
   {
+   "id": "sarcasm",
+   "word": "sarcasm",
+   "kind": "literary",
+   "pos": "noun",
+   "say": "SAR-kaz-um",
+   "short": "saying the opposite of what you mean, in order to mock",
+   "senses": [
+    {
+     "meaning": "A sharp kind of irony: words of praise spoken so that everybody hears the blame.",
+     "example": "\"Early again,\" she said with sarcasm, when he came in at ten.",
+     "subject": "english-core",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "synonyms": [
+    "mockery"
+   ],
+   "tip": "Irony may be gentle and aimed at nobody; sarcasm is aimed at a person.",
+   "origin": "Greek sarkazein, \"to tear flesh\": words that bite.",
+   "related": [
+    "irony"
+   ]
+  },
+  {
    "id": "sarcolemma",
    "word": "sarcolemma",
    "kind": "term",
@@ -6670,6 +6696,28 @@
    ]
   },
   {
+   "id": "stethoscope",
+   "word": "stethoscope",
+   "kind": "term",
+   "pos": "noun",
+   "say": "STETH-uh-skohp",
+   "short": "the instrument a doctor uses to listen to the chest",
+   "senses": [
+    {
+     "meaning": "An instrument that carries the sounds of the heart, the lungs or the blood to the listener’s ears.",
+     "example": "She moved the stethoscope and asked him to breathe in.",
+     "subject": "english-core",
+     "classes": [
+      "11"
+     ]
+    }
+   ],
+   "origin": "Greek stethos (chest) + skopein (to look at): the doctor \"looks\" with the ears.",
+   "related": [
+    "auditory"
+   ]
+  },
+  {
    "id": "sticky-ends",
    "word": "sticky ends",
    "kind": "term",
@@ -7264,12 +7312,20 @@
    "kind": "term",
    "pos": "noun",
    "say": "STRESS",
-   "short": "force on each unit of area inside a body",
+   "short": "extra weight on a word; in physics, force on each unit of area",
    "senses": [
     {
      "meaning": "The restoring force per unit area inside a loaded body, measured in pascal.",
      "example": "A load of 100 N on a wire of 1 mm² makes a stress of 100 MPa.",
      "subject": "physics",
+     "classes": [
+      "11"
+     ]
+    },
+    {
+     "meaning": "The extra loudness and length that a speaker gives to one part of a word, or to one word in a sentence.",
+     "example": "Put the stress on \"my\", and everybody knows that the pen was not hers.",
+     "subject": "english-core",
      "classes": [
       "11"
      ]

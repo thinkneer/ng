@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English skills-listening**
+- Teach why the skill fails before how to do it: a misheard ballad, a cough nobody noticed, two voices at once. Each experiment gives one rule for the test.
+- A listening test works on paper when the script sits folded under the questions, and the answers say *how you know* (a fact, an update, something worked out).
+- `[[word]]` links stay raw inside `ng-compare` and `ng-graph` notes, and content-check does not flag them: grep the blocks for letters in double brackets, or look at the page.
+- Put the short hidden answer in the first column of an `ng-fill` and the long quotation in the second; the other way round makes a ribbon five lines deep.
+- When two good sources disagree on a detail (which owl ear hears the higher sounds), write the part they share.
+
 **2 Jan 2027 · Class 11 English reading-case**
 - Real data teach more than made-up data: the tiger count brought the estimate, the range, the slower growth and "more cameras or more tigers?" with it. Check each figure at its source, and label every invented survey.
 - Divide a famous table again before printing it: Snow's own rates do not match his own counts. The slip became a side note.
