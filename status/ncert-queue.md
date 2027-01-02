@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 9 hindi about-ganga · 2027-01-02 14:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -252,7 +251,7 @@ _Niyaz: "for each english or hindi book write a short introduction on book name 
 ## Class 10 (lane C): every subject
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
 - [x] about-kaveri (Class 9 English, book-name page, backfill) · 23 Dec 2026
-- [ ] about-ganga (Class 9 Hindi, book-name page, backfill)
+- [x] about-ganga (Class 9 Hindi, book-name page, backfill) · 2 Jan 2027
 - [ ] science setup + ch-01 (then one chapter per run in book order, ch-01 … ch-13; split into items when reached)
 - [ ] maths learning-quality pass (§4d gaps 1, 2, 3, 6, 7) + recipe, in the order its status file gives: ch-02, 03, 04, 05, 08, 09, 11, 12, 13, 14, 01, 07; one chapter per run
 - [ ] english setup + about-first-flight, then First Flight texts in book order, one per run
@@ -745,3 +744,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 11:50 UTC · Class 11 · english-core project-plan Project plan · new skills chapter on one question (what would surprise me here?): 14 sections, one invented project (who is missing from our albums?) carried from the odd page to a one-page proposal, 7 own figures in Read (2 pinned, 1 stepped), Armstrong in Aldrin's visor (NASA, public domain, also on the timeline), 12 cards, 2 checked videos, 8 new dictionary entries + 8 words opened to Class 11, 4 timeline events; no question bank (as in Listening and Speaking), no recipe (no NCERT unit); X: not searched · next: english-core project-report (go on with the same project)
 - 2027-01-02 12:33 UTC · Class 11 · english-core project-report Project report: now you hold the scissors · new chapter: 14 sections, 8 drawings, a whole 818-word model report from Meher's album project, 12 cards, 2 videos, 5 new dictionary words, 3 timeline events; no question file (project chapter) · next: Class 11 english-core project-viva
 - 2027-01-02 13:28 UTC · Class 11 · english-core project-viva Project viva: what stands behind that? · new chapter: 13 sections, 9 drawings (3 pinned), a model viva of eight questions from Meher's project, Clever Hans (public domain, also on the timeline), 12 cards, 2 checked videos, 8 new dictionary words + 3 senses, 4 timeline events; no question file (project chapter), no recipe (no NCERT unit); X: not searched · next: Class 10 (about-ganga, then Class 10 Science setup + ch-01)
+- 2027-01-02 14:55 UTC · Class 9 · hindi about-ganga पुस्तक के बारे में: गंगा · book-name page: 6 sections, 15 own drawings (map and six lamps pinned, two streams to draw, one object per text), 14 cards, 8 questions, 7 new dictionary entries, 2 timeline events; the book explains its own name on a page of its prelims · no recipe or videos (book-name page) · next: Class 10 Science setup + ch-01 (jesc101)

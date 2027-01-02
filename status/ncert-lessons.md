@@ -477,3 +477,9 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+- **2 Jan 2027 · Class 9 Hindi about-ganga:** read the picture pages of the prelims too: *Ganga* explains its own name on a full-page photograph, so the answer is "the book says", not "the name suggests".
+- Look where the writers lived: half of them belong to two cities on the river. A true fact about the book beats a comparison we make up.
+- One object per text (ox, hat, cage …) gives the cards, the memory story and the order of the chapters at once.
+- Pins hide small drawings: put them under the name, not on the lamp. No pins on a figure whose parts already carry numbers.
+- A Markdown list numbered past 9 loses its first digit at the page edge on a phone: write "- **10 · title:**".
+- Prelims are in Drive as `<book>1ps`; ncert.nic.in reset the connection today, so try Drive first.
