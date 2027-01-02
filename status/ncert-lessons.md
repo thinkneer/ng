@@ -464,3 +464,10 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+
+**2 Jan 2027 · Class 11 English writing-speech**
+- Work out the limit first again: 150 words are about one minute, heard once. One idea, short sentences and signposts all follow from that.
+- Store each model speech by its parts (greeting, hook, purpose, points, call, end) in the drawing script: the block plan, the sentence bars and the word counts then come from the same words and cannot disagree.
+- Most students list points. *Named against developed*, side by side, and then *what, so what, now what*, shows the difference faster than advice.
+- A 5-mark task in a subject where `la5` is 6 marks: a `case` with one part, the full script in the top-level `model_answer`.
+- Notes of 16 sections passed 3,700 words; cut to 3,600 by dropping second examples, not ideas. Plan 14 sections for the debate.

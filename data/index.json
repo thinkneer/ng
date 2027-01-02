@@ -15944,11 +15944,37 @@
                       "number": 5,
                       "title": "Speech",
                       "unit": "B",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "5 marks, one of two, 120 to 150 words: CBSE's plan, the school sets the paper",
+                      "summary": "Five marks for the ear · no page to turn back · six parts · greeting · four hooks · one sentence · two points · numbers you can see · signposts · long, long, short · beside them · the last line · farewells · say it aloud · ten repairs",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 8,
+                        "ar": 2,
+                        "case": 11,
+                        "sa3": 4
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 8,
+                        "numerical": 2,
+                        "explain": 10,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "draw": 1,
+                        "steps": 1,
+                        "video": 2
+                      },
+                      "words": 4365,
+                      "read_minutes": 18,
+                      "cards": 15,
+                      "mnemonics": 4
                     },
                     {
                       "id": "writing-debate",
@@ -17531,10 +17557,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 22,
-                "mustknow": 22,
-                "formulas": 22,
-                "questions": 22,
+                "notes": 23,
+                "mustknow": 23,
+                "formulas": 23,
+                "questions": 23,
                 "chapters": 26
               },
               "exam_mode": null
