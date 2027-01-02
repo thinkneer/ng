@@ -454,6 +454,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English reordering and transformation**
+- Two opposite tasks are best taught by what must *not* change: the words in one, the meaning in the other. Gold for that fixed thing in every picture ties twelve rules together.
+- Set English beside Hindi: seats against name tags (ने, को). It explains at once why order matters in English, and a student already owns half of it.
+- Carry one true fact through all the transformations. Superlative, comparative, passive and report then look like views of one mountain, and the history gives the examples their interest.
+- In a build script, check that the answer to a jumble uses exactly the words of the jumble. It is the mistake students make, and writers make it too.
+- Screenshots of a long reader page: the page scrolls inside its own box, so set that box's `scrollTop`; `window.scrollTo` gives the same picture every time.
+
 **2 Jan 2027 · Class 11 English gap filling**
 - Grammar becomes one skill when every rule is a kind of clue. Ask the same question of each gap and let the rule answer it.
 - Twelve tenses are four shapes moved to three places: a dot, a bar around the line, a dot before it, a bar up to it. One grid replaces a page of names.
