@@ -451,59 +451,16 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Before choosing an item** fetch `main` on its own line and look at the chapter's folder on `origin/main`.
 - Snapshots recipes: no drop capital; the "Reading with Insight" strip may need deleting from the box map.
 
+### Class 11 English snapshots-03 to -05 and the writing and grammar chapters (condensed 2 Jan 2027)
+- **One question per skills chapter, asked from the reader's side:** what will a stranger ask (advertisement), what does a walker take away (poster), what else in the sentence knows the answer (gaps), what must stay (transformation), does it still say the same (summary). Gold in every picture is the answer to it.
+- **One piece of work carried through:** a single passage underlined, named, cut and squeezed; one true fact (Peak XV) put through every transformation. Work out a limit as a number first (distance ÷ speed × words a second = about ten words on a poster) and the rules follow.
+- **Teach the format by its pairs and its failures:** have it / need it, come / change, the same object in a vague and a clear text with the phone calls each brings, the one case where the rule turns round (a Found notice hides a fact; a sign that says "many do it" does harm).
+- **Let scripts check the words:** keep model texts in one dictionary, assert their length, check that a jumble and its answer use the same words. When the answer is itself a picture, one function that draws a model from its words makes fourteen as cheap as one.
+- **Grammar:** tenses are four shapes in three places; set English beside Hindi (seats against name tags ने, को); give the verb in brackets in every gap; accept both answers where good English allows two.
+- **Plays and stories:** one coloured thread for each mind or life on a shared clock; count the stage brackets; follow one object (the crown); add up the times; list the targets of a satire; give both readings of an open ending. Grim moments are never drawn. An old treatment gets a tip: this is history, and this is done today.
+- **Build and phone:** `ng-explain` takes no `title`; `ng-fill` has the short hidden answer first, the sentence second, and a hidden cell is the whole cell; write `<br>` in a `:::skeleton` without a newline after it unless the lines are numbered; pins at least 35 units apart in a figure about 358 wide; a page over about 16 000 px is photographed in slices by setting `scrollTop` on its own scroll box.
+- **Wikimedia:** ask for the original file, not the thumbnail, and try again every minute or two while you write.
+- **Recipes:** a section anchor inside a speech or paragraph cuts it in two, so start on a paragraph or stage direction; delete page-head strips from the box map; small capitals read as "T hough"; verse needs `"verse": true` and first-line anchors.
+
 ## Run notes (newest first)
-_Runs up to Class 11 English snapshots-02 were folded into Lessons on 1 Jan 2027. Next condense after 8 more runs or 40 lines._
-
-**2 Jan 2027 · Class 11 English reordering and transformation**
-- Two opposite tasks are best taught by what must *not* change: the words in one, the meaning in the other. Gold for that fixed thing in every picture ties twelve rules together.
-- Set English beside Hindi: seats against name tags (ने, को). It explains at once why order matters in English, and a student already owns half of it.
-- Carry one true fact through all the transformations. Superlative, comparative, passive and report then look like views of one mountain, and the history gives the examples their interest.
-- In a build script, check that the answer to a jumble uses exactly the words of the jumble. It is the mistake students make, and writers make it too.
-- Screenshots of a long reader page: the page scrolls inside its own box, so set that box's `scrollTop`; `window.scrollTo` gives the same picture every time.
-
-**2 Jan 2027 · Class 11 English classified advertisements**
-- Teach a writing format from the reader's side. "What will a stranger ask?" gives the content, the order and the self-check at once; the format is then only a box.
-- Draw the cost of a vague text: the same object in two advertisements, with the phone calls each one brings.
-- Headings come in pairs (have it / need it). Two columns cure the wrong-heading mistake better than a list of types.
-- Turn the rule upside down once (a Found notice hides a fact on purpose), and students see why the rule exists.
-- Keep model texts in one dictionary in the build script, assert their length there, and reuse them in notes and answers.
-- `ng-explain` takes no `title`; `build-index` says so only after everything is written.
-
-**2 Jan 2027 · Class 11 English gap filling**
-- Grammar becomes one skill when every rule is a kind of clue. Ask the same question of each gap and let the rule answer it.
-- Twelve tenses are four shapes moved to three places: a dot, a bar around the line, a dot before it, a bar up to it. One grid replaces a page of names.
-- Give the first form of the verb in brackets in every verb gap, in notes too; without it a student cannot know what is wanted.
-- In `ng-fill` a hidden cell must be the whole cell. For gaps in sentences use "word and clue" (hidden) first and the sentence with ____ second.
-- Real usage allows two answers more often than tests admit. Say so, and accept both in the scheme.
-- A page over about 16 000 px comes out blank in a screenshot: cut the page at a heading and take it in two parts.
-
-**2 Jan 2027 · Class 11 English note-making and summary**
-- A skills chapter needs one piece of work carried from start to finish. Here a single passage is underlined, named, numbered, shortened and squeezed; each section changes only one thing on it.
-- Let a script count the words and draw the count: one square a word, gold where the underlining stands. The picture is then a fact, and it says how much must go better than a rule does.
-- Show the same answer three times getting shorter (84, 59, 45 words) and name the tool used each time. Students are told to shorten and are seldom shown how.
-- Write full practice passages as true, surprising pieces (ORS, the waggle dance, mangroves, Braille) and assert their length and the length of each summary in the build script.
-- `ng-fill` with a long sentence in the first column becomes a tall thin strip: put the short hidden answer first and the sentence second.
-- A newline after `<br>` in a `:::skeleton` doubles the space unless the lines are numbered: keep it on one line.
-
-**2 Jan 2027 · Class 11 English snapshots-05 The Tale of Melon City**
-- A chain tale is a ring. Draw who blames whom and look for the one true answer on the way: here the fourth person names the King, and the rest of the poem is his escape from it.
-- Follow one object through the text (the crown: head, road, nobody, melon). It gives the steps block, the colour gold and the second question for the reread.
-- In a satire list the targets; students name only the king. Then give both readings of the ending, and let them choose with a reason.
-- "Find similar examples in your language" can be answered from our own Library: अंधेर नगरी was there in full.
-- For grim comic texts, draw the rope on the stone and the height as a line; never the act. Say "a simple man" where the text says something harsher.
-- Verse recipe: `"verse": true` with section anchors on first lines worked at once. Count the lines by script only after the page heads are removed.
-
-**1 Jan 2027 · Class 11 English snapshots-04 Birth**
-- A rescue story is a graph. One line for each life on a shared clock shows the collapse, the order of the rescue and the change in the hero at once; it is the draw, the card and the six-mark plan.
-- Add up the times in a suspense text (an hour, fifteen minutes, half an hour). The small mismatch makes a good side note, and the sum gives the student the order of events.
-- When an old treatment is described, say in a tip that it is history and what is done today. A later tool (the Apgar score) can reread the page sign by sign.
-- List what the comparisons stand for: three similes make the child a thing, and they stop when he cries.
-- Snapshots recipe: a small-caps opening reads as "T hough"; anchor sections on paragraph starts, since an anchor inside a paragraph makes two boxes overlap. Delete the page-head strips from the box map.
-
-**1 Jan 2027 · Class 11 English snapshots-03 Mother's Day**
-- A play about an exchange is a tracking problem. One coloured thread for each mind, two columns for the bodies, and every scene becomes readable; the same picture is the card, the `ng-draw` and the trap box.
-- In a play count the brackets. *Coolly* belongs to one name before the spell and to the other after it, and that is the proof an examiner wants.
-- Look for who really causes the turn. The gentle mother stops the lesson herself, still in the wrong body, and this makes a far better character answer than "she learns to be firm".
-- When the question is "caricature or genuine", draw a portrait beside its caricature: enlarged, not invented. Then sort the play's details into those two boxes.
-- Teach stage left and right once, with a plan; the book's directions make no sense without it.
-- Play recipes: a section anchor inside a speech cuts the speech in two. Open sections on a stage direction that starts its own paragraph.
+_Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
