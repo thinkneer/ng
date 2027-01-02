@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English reading-unseen**
+- Let the practice passage teach the method: ours is about how the eye reads, so its facts (jumps, guesses, the question steers the gaze) are the advice, and the reader can test them in a mirror and on a painting.
+- Check the famous name before it goes in: Javal is usually credited with seeing the eye jump, but Hering and Lamare did the listening. The true version was the better story.
+- Name how a wrong option is made (too wide, too narrow, turned round, from elsewhere), draw it, then let students sort the faults. That is worth more than more passages.
+- Store the passage in the drawing script; the figure draws one bar for each word and the word count cannot go wrong.
+- `<figure class="fig scene">` images take no `width` or `height`: with them the phone stretches the picture. content-check does not see this, so look at the page.
+
 **2 Jan 2027 · Class 11 English writing-debate**
 - What makes this genre different from the one before it? Here it is two blocks, the objection and the answer, a third of the words. Name that part, colour it gold, and the whole chapter follows.
 - Write one motion from both sides and draw lines between the answers. The points left with a question mark teach more than the points that were met.
