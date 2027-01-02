@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "classes": [
     {
       "id": "9",
@@ -15750,11 +15750,38 @@
                       "number": 3,
                       "title": "Note-making and summary",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {}
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "Notes (5) and summary (3) on one passage: CBSE's plan, the school sets the paper",
+                      "summary": "Eight marks, three for shape · read with questions · underline and ERASE · headings · sentence to point · number and indent · short forms and the key · the finished page · down to fifty words · other shapes",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 9,
+                        "ar": 2,
+                        "case": 8,
+                        "sa3": 6
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "mnemonic": 2,
+                        "numerical": 1,
+                        "compare": 1,
+                        "fill": 10,
+                        "figure": 2,
+                        "explain": 2,
+                        "draw": 2,
+                        "steps": 1,
+                        "video": 1
+                      },
+                      "words": 3171,
+                      "read_minutes": 12,
+                      "cards": 10,
+                      "mnemonics": 2
                     }
                   ]
                 },
@@ -17401,10 +17428,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 17,
-                "mustknow": 17,
-                "formulas": 17,
-                "questions": 17,
+                "notes": 18,
+                "mustknow": 18,
+                "formulas": 18,
+                "questions": 18,
                 "chapters": 26
               },
               "exam_mode": null

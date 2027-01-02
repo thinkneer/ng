@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core note-making + summary · 2027-01-02 00:25 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -338,7 +337,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core snapshots-03 Mother's Day (kesp103) · 1 Jan 2027
 - [x] english-core snapshots-04 Birth (kesp104) · 1 Jan 2027
 - [x] english-core snapshots-05 The Tale of Melon City (kesp105) · 2 Jan 2027
-- [ ] english-core note-making + summary (8 marks) (kehb107, kehb108 as background)
+- [x] english-core note-making + summary (8 marks) (kehb107, kehb108 as background) · 2 Jan 2027
 - [ ] english-core grammar-gaps (own sentences)
 - [ ] english-core grammar-sentences (own sentences)
 - [ ] english-core writing-ad and writing-poster, one a run (3 marks each)
@@ -726,3 +725,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-01 21:40 UTC · Class 11 · english-core snapshots-03 Mother's Day · new chapter (in copyright, notes only), the first play of the class: 18 sections on one question (whose body, and whose mind?), 7 own figures in Read and 6 on cards, a 1941 public-domain photograph, 25 questions (extracts of 4 marks), 12 cards, 2 checked videos, 16 new dictionary entries, 5 timeline events, recipe (play mode) + layout map; X: not searched · next: english-core snapshots-04 Birth (kesp104)
 - 2027-01-01 23:00 UTC · Class 11 · english-core snapshots-04 Birth · new chapter (in copyright, notes only): 18 sections on one question (who is losing life, and who is giving it back?), 7 own drawings in Read and 6 on cards, a public-domain portrait of Virginia Apgar, 25 questions (extracts of 4 marks), 12 cards, 2 checked videos (1 admin only), 18 new dictionary entries, 4 timeline events, recipe + layout map; X: not searched · next: english-core snapshots-05 The Tale of Melon City (kesp105)
 - 2027-01-01 23:32 UTC · Class 11 · english-core snapshots-05 The Tale of Melon City · new chapter (in copyright, notes only): 18 sections on one question (where is the blame, and where is the crown?), 8 own drawings in Read and 6 on cards, 25 questions (extracts of 4 marks), 12 cards, 1 checked video, 14 new dictionary entries, 4 timeline events (no picture), recipe (verse) + layout map; X: not searched · next: english-core note-making + summary (kehb107, kehb108)
+- 2027-01-02 00:45 UTC · Class 11 · english-core note-making Note-making and summary · new skills chapter on one question (if I cut this, does the passage still say the same?): 15 sections, one own passage (stepwells) carried from underlining to a 45-word summary, 7 own figures in Read, 25 questions (four full 8-mark tasks on own passages), 10 cards, 1 checked video, 6 new dictionary entries, 3 timeline events with 1 public-domain picture; no recipe (the NCERT units are practice text); X: not searched · next: english-core grammar-gaps (own sentences)
