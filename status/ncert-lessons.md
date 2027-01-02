@@ -477,6 +477,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+- **2 Jan 2027 · Class 10 Science ch-03:** one question runs the whole chapter both ways: *how easily does it let go of its electrons?* explains reactions, and "give them back" explains extraction, refining and rust.
+- The app takes the first two numericals as paper work, so a one-step sum at the start of a chapter wastes a place: use an `ng-explain` there and keep the numericals for the real sums.
+- In a puzzle table, teach "find the highest metal it displaces and the first it cannot", and ask what the table *cannot* decide.
+- 24 sections of 120 words pass the length check; all figures in one Python file, seen on one sheet before any text is written, needed only one fix.
+- ncert.nic.in reset every connection again: Drive had the PDF. oEmbed answers with a limit when several are asked at once; ask one or two at a time.
+- The atom checker must join an equation split over two `\\ce{}` lines only when the second starts with an arrow or a plus.
 - **2 Jan 2027 · Class 10 Science ch-02:** two sides and one question (*which is winning, H⁺ or OH⁻?*) join indicators, neutralisation, pH, teeth and salts; four small beakers with counted ions explain all of it.
 - Where the book's remedy is exam truth but not the whole truth (bee sting), say both in one side note.
 - Anchor a recipe on the run-in heading plus the first body word ("Baking soda The baking"): pdf.js joins them. 23 of 24 sections linked at the first try.
