@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core writing-speech · 2027-01-02 05:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -343,7 +342,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core grammar-sentences (own sentences)
 - [x] english-core writing-ad (3 marks) · 2 Jan 2027
 - [x] english-core writing-poster (3 marks) · 2 Jan 2027
-- [ ] english-core writing-speech (5 marks)
+- [x] english-core writing-speech (5 marks) · 2 Jan 2027
 - [ ] english-core writing-debate (5 marks)
 - [ ] english-core reading-unseen (own passages)
 - [ ] english-core reading-case (own passages and charts)
@@ -732,3 +731,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 02:30 UTC · Class 11 · english-core grammar-sentences Grammar: reordering and transformation · new skills chapter on one question (what may move, and what must stay?): 15 sections, the measuring of Peak XV carried through, 9 own figures in Read, 25 questions (three full sets of seven), 13 cards, 3 checked videos, 5 new dictionary entries + 1 sense, 4 timeline events (no picture); no recipe (no NCERT unit); X: not searched · next: english-core writing-ad (classified advertisements)
 - 2027-01-02 03:29 UTC · Class 11 · english-core writing-ad Classified advertisements · new chapter: 14 sections, 6 figures (1 pinned, 1 stepped), 25 questions, 11 cards, 13 new dictionary words, 4 timeline events; no recipe (not a book chapter), no video · next: english-core writing-poster
 - 2027-01-02 04:33 UTC · Class 11 · english-core writing-poster Posters · new skills chapter on one question (what does somebody take away without stopping?): 13 sections, 14 model posters drawn by one script, 6 other figures, 25 questions, 12 cards, 1 checked video, 7 new dictionary entries + 1 sense, 4 timeline events with the 1939 Keep Calm poster (public domain); no recipe (no NCERT unit); X: not searched · next: english-core writing-speech
+- 2027-01-02 05:31 UTC · Class 11 · english-core writing-speech Speech · new skills chapter on one question (what does the listener carry home?): 16 sections, nine whole model speeches counted by script, 8 figures in Read (1 pinned, 1 stepped), 25 questions (7 full 5-mark speeches), 15 cards, 2 checked videos, 8 new dictionary entries, 4 timeline events (no picture: Wikimedia refused); no recipe (Hornbill has no speech unit); X: not searched · next: english-core writing-debate
