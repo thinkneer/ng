@@ -153,6 +153,7 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
+- Class 11 english-core skills-listening · 2027-01-02 09:22 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -346,7 +347,9 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core writing-debate (5 marks) · 2 Jan 2027
 - [x] english-core reading-unseen (own passages) · 2 Jan 2027
 - [x] english-core reading-case (own passages and charts) · 2 Jan 2027
-- [ ] english-core internal assessment: listening, speaking, project (20) (CBSE syllabus)
+- [ ] english-core skills-listening (unit D setup + listening, 5 marks; CBSE syllabus)
+- [ ] english-core skills-speaking (speaking, 5 marks; CBSE syllabus)
+- [ ] english-core project (10 marks: choosing and planning, report, viva; CBSE syllabus)
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
 - [hold] hindi-core about-vitan, then Vitan chapters
 - [hold] english-elective setup (add it to the Science stream in data/classes.json) + about-woven-words, then Woven Words texts, one per run
