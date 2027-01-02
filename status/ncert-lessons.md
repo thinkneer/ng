@@ -462,68 +462,18 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 - **Wikimedia:** ask for the original file, not the thumbnail, and try again every minute or two while you write.
 - **Recipes:** a section anchor inside a speech or paragraph cuts it in two, so start on a paragraph or stage direction; delete page-head strips from the box map; small capitals read as "T hough"; verse needs `"verse": true` and first-line anchors.
 
+### Class 11 English: speech, debate, reading and the school-marks unit (condensed 2 Jan 2027)
+- **One true experiment or event is the chapter's question:** a 0.2 s gap against 0.6 s to find a word (speaking), a misheard ballad (listening), the Moon photographs without their photographer (plan), the flights nobody put on the chart (report), Clever Hans (viva). The same question then ends every section.
+- **Read the Class 12 chapter on the same skill first** and choose another centre. For a genre, name what it has that the one before it lacks (debate: objection and answer) and colour that gold.
+- **Let the reader fail safely first:** *draw a bicycle before you scroll*; a trial evening that kills the guess; a famous mistake drawn twice, without and with the missing dots.
+- **Sort endless lists by kind:** four kinds of viva question, three ways to answer in a debate, four ways to make a wrong option. Draw the kinds, then let students sort.
+- **Words and numbers live in the drawing script:** passages, speeches by their parts, discussions as turns, studies whose sums are asserted (160 = 40 + 120). Later chapters import the earlier script, so nothing can contradict. Work out the limit first (150 words = one minute, heard once).
+- **Check the tidy story:** Javal, Wald's armour, the "30 per cent" premortem and Snow's rates were all neater than their sources. Press pages mix experiments: take one chart from one experiment. Where good sources differ, write the part they share. Keep a model text's claims as small as their proof.
+- **Passages:** real data beat invented data (label every invented survey); let a practice passage teach the method itself; give each one weak place, so that the last 2-mark item needs thought. No gold inside a passage.
+- **Format:** a 5-mark task where `la5` is 6 marks is a one-part `case`; plan 13 or 14 sections (16 pass 3,700 words); a listening script sits folded under its questions and the answers say *how you know*.
+- **What content-check does not see:** `[[word]]` raw inside `ng-` blocks; a long quotation in a 3-column `ng-compare` or in the first column of an `ng-fill` (a ribbon; use a `:::skeleton`); `width`/`height` on `fig scene` images; a newline after `<br>` in a skeleton (double gaps); a pin over the thing it names. Look at the page: `localhost:<port>/ng/?autologin#/…`.
+- **Dictionary:** read a word's senses before linking it (*draft* opened the army meaning).
+- **Pictures:** look in other subjects' `art/` folders first. Wikimedia's answer changes by the hour: try the original file, then the `1280px-` thumbnail.
+
 ## Run notes (newest first)
-_Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
-
-**2 Jan 2027 · Class 11 English project-viva**
-- A chapter about answering needs a test and not more advice: one true story in which an answer had nothing behind it (Clever Hans) gives the question for every section.
-- Let the reader fail safely first: *draw a bicycle before you scroll* shows the gap between seen and understood better than any warning.
-- Sort endless lists by kind. Four kinds of question (what, how do you know, so what, what if) replace a bank of twenty.
-- Press pages and the paper itself can quote different experiments: 81 and 75 belong to experiment 1, 83 and 71 to experiment 2. Take all the numbers of one chart from one experiment.
-- Import the numbers of the earlier chapter's script instead of typing them again; the viva then cannot contradict the report.
-
-**2 Jan 2027 · Class 11 English project-report**
-- The question of the last chapter can turn round on the writer: Meher asked who is missing from an album, and now she decides what is missing from her report. A pair of chapters that answer each other needs no introduction.
-- Draw a famous mistake as the same chart twice, once with the missing dots. Nobody has to be told what was left out. Say fairly who had asked to wait.
-- Make the model report a dictionary of numbers that must add up (160 = 40 + 120, 120 = 30 + 31 + 21 + 38) before writing a sentence of it, and let one number stay unexplained on purpose.
-- A 3-column `ng-compare` with a long quotation turns into a ribbon on the phone, and content-check passes it: use a `:::skeleton`.
-- Before linking a word, read its senses: *draft* would have opened the army meaning for English. A wrong meaning is worse than no link.
-
-**2 Jan 2027 · Class 11 English project-plan**
-- Let the model project fail on its trial evening. A guess that explains 4 gaps out of 34 teaches testing better than any rule, and it gives the viva its best minute.
-- Find the true thing that *is* the chapter's question: the first person on the Moon, missing from the photographs because he held the camera.
-- An invented study needs its numbers in the script from the start (40 = 6 + 4 + 30), so that figure, text, sum and proposal cannot disagree. Write them in the status file for the chapters that go on with it.
-- Check famous stories before using them: Wald's armour tale and the "30 per cent better" premortem are both tidier than their sources.
-- Wikimedia refuses the original file (429) but often gives the `1280px-` or `1920px-` thumbnail at once: try that first.
-
-**2 Jan 2027 · Class 11 English skills-speaking**
-- Read the Class 12 chapter on the same skill first and choose another centre: that one teaches the shape of a turn, this one what passes between two turns.
-- One measured number can carry a chapter: a gap of 0.2 s against 0.6 s to find a word proves that speaking is made of listening. Draw it to scale.
-- Write the model discussion as data (speaker, words, word picked up): the script draws the map and refuses a label that is not in the turn.
-- A Hindi line that turns round with one pause (*Roko mat jaane do*) teaches pausing faster than any English example.
-- To look at a page on the phone, the local test server lives under `/ng/`: `localhost:<port>/ng/?autologin#/…`; without it you see only the sign-in page.
-
-**2 Jan 2027 · Class 11 English skills-listening**
-- Teach why the skill fails before how to do it: a misheard ballad, a cough nobody noticed, two voices at once. Each experiment gives one rule for the test.
-- A listening test works on paper when the script sits folded under the questions, and the answers say *how you know* (a fact, an update, something worked out).
-- `[[word]]` links stay raw inside `ng-compare` and `ng-graph` notes, and content-check does not flag them: grep the blocks for letters in double brackets, or look at the page.
-- Put the short hidden answer in the first column of an `ng-fill` and the long quotation in the second; the other way round makes a ribbon five lines deep.
-- When two good sources disagree on a detail (which owl ear hears the higher sounds), write the part they share.
-
-**2 Jan 2027 · Class 11 English reading-case**
-- Real data teach more than made-up data: the tiger count brought the estimate, the range, the slower growth and "more cameras or more tigers?" with it. Check each figure at its source, and label every invented survey.
-- Divide a famous table again before printing it: Snow's own rates do not match his own counts. The slip became a side note.
-- Draw every chart from a list of numbers in one script, with no gold inside a passage; the same function serves Read, question stems and cards.
-- Give each passage one weak place of its own (a changed rule, a missed gate, a second cause), so that the last 2-mark item needs thought and not arithmetic.
-- To look at question stems and answers at 390 px, append what `renderMarkdown` returns (an element, not a string) to an empty page.
-
-**2 Jan 2027 · Class 11 English reading-unseen**
-- Let the practice passage teach the method: ours is about how the eye reads, so its facts (jumps, guesses, the question steers the gaze) are the advice, and the reader can test them in a mirror and on a painting.
-- Check the famous name before it goes in: Javal is usually credited with seeing the eye jump, but Hering and Lamare did the listening. The true version was the better story.
-- Name how a wrong option is made (too wide, too narrow, turned round, from elsewhere), draw it, then let students sort the faults. That is worth more than more passages.
-- Store the passage in the drawing script; the figure draws one bar for each word and the word count cannot go wrong.
-- `<figure class="fig scene">` images take no `width` or `height`: with them the phone stretches the picture. content-check does not see this, so look at the page.
-
-**2 Jan 2027 · Class 11 English writing-debate**
-- What makes this genre different from the one before it? Here it is two blocks, the objection and the answer, a third of the words. Name that part, colour it gold, and the whole chapter follows.
-- Write one motion from both sides and draw lines between the answers. The points left with a question mark teach more than the points that were met.
-- Three ways to answer (not so, outweighed, turned) free students who think that they must prove everything false.
-- Keep our own claims as small as their proof: a model debate may say that satellites helped, and the notes then show what else did.
-- A portrait may already be in another subject's `art/` folder: look there before asking Wikimedia, which still answers 429.
-
-**2 Jan 2027 · Class 11 English writing-speech**
-- Work out the limit first again: 150 words are about one minute, heard once. One idea, short sentences and signposts all follow from that.
-- Store each model speech by its parts (greeting, hook, purpose, points, call, end) in the drawing script: the block plan, the sentence bars and the word counts then come from the same words and cannot disagree.
-- Most students list points. *Named against developed*, side by side, and then *what, so what, now what*, shows the difference faster than advice.
-- A 5-mark task in a subject where `la5` is 6 marks: a `case` with one part, the full script in the top-level `model_answer`.
-- Notes of 16 sections passed 3,700 words; cut to 3,600 by dropping second examples, not ideas. Plan 14 sections for the debate.
+_Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
