@@ -15763,12 +15763,38 @@
                       "number": 2,
                       "title": "Case-based / factual passage with charts",
                       "unit": "A",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 8
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "One factual passage for 8 marks: CBSE's plan, the school sets the paper",
+                      "summary": "Eight marks in words and numbers · counting tigers · five edges of a chart · four kinds of picture · a verb for the line · how many more? · out of what? · counted or worked out · a chart that pushes · together is not because · which half? · shown, suggested, not said · eighteen minutes",
+                      "questions": 25,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 2,
+                        "case": 8,
+                        "sa3": 5
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "fill": 10,
+                        "explain": 2,
+                        "figure": 1,
+                        "mnemonic": 2,
+                        "draw": 1,
+                        "numerical": 2,
+                        "graph": 1,
+                        "video": 2,
+                        "steps": 1
+                      },
+                      "words": 3333,
+                      "read_minutes": 13,
+                      "cards": 12,
+                      "mnemonics": 10
                     },
                     {
                       "id": "note-making",
@@ -17608,10 +17634,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 25,
-                "mustknow": 25,
-                "formulas": 25,
-                "questions": 25,
+                "notes": 26,
+                "mustknow": 26,
+                "formulas": 26,
+                "questions": 26,
                 "chapters": 26
               },
               "exam_mode": null
@@ -26908,7 +26934,7 @@
                       "read_minutes": 7,
                       "likely": 3,
                       "cards": 8,
-                      "mnemonics": 8
+                      "mnemonics": 10
                     }
                   ]
                 },

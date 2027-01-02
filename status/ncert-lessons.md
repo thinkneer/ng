@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English reading-case**
+- Real data teach more than made-up data: the tiger count brought the estimate, the range, the slower growth and "more cameras or more tigers?" with it. Check each figure at its source, and label every invented survey.
+- Divide a famous table again before printing it: Snow's own rates do not match his own counts. The slip became a side note.
+- Draw every chart from a list of numbers in one script, with no gold inside a passage; the same function serves Read, question stems and cards.
+- Give each passage one weak place of its own (a changed rule, a missed gate, a second cause), so that the last 2-mark item needs thought and not arithmetic.
+- To look at question stems and answers at 390 px, append what `renderMarkdown` returns (an element, not a string) to an empty page.
+
 **2 Jan 2027 · Class 11 English reading-unseen**
 - Let the practice passage teach the method: ours is about how the eye reads, so its facts (jumps, guesses, the question steers the gaze) are the advice, and the reader can test them in a mirror and on a painting.
 - Check the famous name before it goes in: Javal is usually credited with seeing the eye jump, but Hering and Lamare did the listening. The true version was the better story.
