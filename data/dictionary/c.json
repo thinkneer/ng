@@ -1789,6 +1789,14 @@
       "11",
       "12"
      ]
+    },
+    {
+     "meaning": "A substance that speeds up a reaction and is left unchanged at the end.",
+     "example": "Enzymes are the catalysts of the body.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
     }
    ],
    "origin": "Greek katalysis, 'dissolving': kata 'down' + lyein 'to loosen'. Berzelius coined catalysis in 1835."
@@ -3269,6 +3277,29 @@
    ]
   },
   {
+   "id": "chemical-equation",
+   "word": "chemical equation",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEM-i-kul i-KWAY-zhun",
+   "short": "a reaction written in symbols and formulae",
+   "senses": [
+    {
+     "meaning": "A short way to write a reaction: formulae of the reactants, an arrow, then formulae of the products.",
+     "example": "The chemical equation for rusting has iron, oxygen and water on the left.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
+    }
+   ],
+   "related": [
+    "reactant",
+    "product",
+    "balanced-equation"
+   ]
+  },
+  {
    "id": "chemical-evolution",
    "word": "chemical evolution",
    "kind": "term",
@@ -3288,6 +3319,29 @@
    "related": [
     "evolution",
     "spontaneous-generation"
+   ]
+  },
+  {
+   "id": "chemical-reaction",
+   "word": "chemical reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "KEM-i-kul ree-AK-shun",
+   "short": "a change in which new substances form",
+   "senses": [
+    {
+     "meaning": "A change in which atoms break old bonds and join new partners, so that new substances form.",
+     "example": "Milk turning sour is a chemical reaction; ice melting is not.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
+    }
+   ],
+   "related": [
+    "reactant",
+    "product",
+    "chemical-equation"
    ]
   },
   {
@@ -5270,6 +5324,27 @@
    "related": [
     "permutation",
     "subset"
+   ]
+  },
+  {
+   "id": "combination-reaction",
+   "word": "combination reaction",
+   "kind": "term",
+   "pos": "noun",
+   "say": "kom-bi-NAY-shun ree-AK-shun",
+   "short": "two or more substances become one",
+   "senses": [
+    {
+     "meaning": "A reaction in which two or more substances join to form a single product.",
+     "example": "Burning magnesium in oxygen is a combination reaction.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
+    }
+   ],
+   "related": [
+    "decomposition-reaction"
    ]
   },
   {
@@ -8564,6 +8639,14 @@
      "classes": [
       "12"
      ]
+    },
+    {
+     "meaning": "The slow damage of a metal by air, moisture or acids around it.",
+     "example": "The green coat on old copper is a sign of corrosion.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
     }
    ],
    "synonyms": [
@@ -10953,6 +11036,14 @@
       "11",
       "12"
      ]
+    },
+    {
+     "meaning": "The number written in front of a formula in an equation; it tells how many units take part.",
+     "example": "In 2 H₂O the coefficient is 2.",
+     "subject": "science",
+     "classes": [
+      "10"
+     ]
     }
    ],
    "origin": "Latin co + efficiens 'working': working together with the variable. Used by François Viète around 1600.",
@@ -13229,7 +13320,8 @@
      "example": "Each grain of table salt is a tiny cube-shaped crystal.",
      "subject": "science",
      "classes": [
-      "9"
+      "9",
+      "10"
      ]
     }
    ],

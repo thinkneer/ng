@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 10 science setup + ch-01 · 2027-01-02 15:23 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -253,7 +252,7 @@ _Niyaz: "for each english or hindi book write a short introduction on book name 
 Check which book is current for 2026–27 before the first chapter of each subject (CLAUDE.md §1). The Class 10 Maths model is `status/class-10/maths.md`. Order (16 Dec 2026): Science first (written for a future doctor, silently), then the Maths pass, English, Hindi, Social Science. Book-name backfills come first because they are short.
 - [x] about-kaveri (Class 9 English, book-name page, backfill) · 23 Dec 2026
 - [x] about-ganga (Class 9 Hindi, book-name page, backfill) · 2 Jan 2027
-- [ ] science setup + ch-01 Chemical Reactions and Equations
+- [x] science setup + ch-01 Chemical Reactions and Equations · 2 Jan 2027
 - [ ] science ch-02 Acids, Bases and Salts
 - [ ] science ch-03 Metals and Non-metals
 - [ ] science ch-04 Carbon and its Compounds
@@ -758,3 +757,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 12:33 UTC · Class 11 · english-core project-report Project report: now you hold the scissors · new chapter: 14 sections, 8 drawings, a whole 818-word model report from Meher's album project, 12 cards, 2 videos, 5 new dictionary words, 3 timeline events; no question file (project chapter) · next: Class 11 english-core project-viva
 - 2027-01-02 13:28 UTC · Class 11 · english-core project-viva Project viva: what stands behind that? · new chapter: 13 sections, 9 drawings (3 pinned), a model viva of eight questions from Meher's project, Clever Hans (public domain, also on the timeline), 12 cards, 2 checked videos, 8 new dictionary words + 3 senses, 4 timeline events; no question file (project chapter), no recipe (no NCERT unit); X: not searched · next: Class 10 (about-ganga, then Class 10 Science setup + ch-01)
 - 2027-01-02 14:55 UTC · Class 9 · hindi about-ganga पुस्तक के बारे में: गंगा · book-name page: 6 sections, 15 own drawings (map and six lamps pinned, two streams to draw, one object per text), 14 cards, 8 questions, 7 new dictionary entries, 2 timeline events; the book explains its own name on a page of its prelims · no recipe or videos (book-name page) · next: Class 10 Science setup + ch-01 (jesc101)
+- 2027-01-02 15:45 UTC · Class 10 · science setup + ch-01 Chemical Reactions and Equations · subject set up from the official 2026–27 sample paper and syllabus (39 questions, 22 Feb 2027); chapter on one question (which atoms changed partners?): 19 sections, 14 own figures (3 pinned, 1 stepped), 1 living graph, 28 questions, 14 cards, 2 famous problems, 3 checked videos + 1 for the admin, 16 new dictionary entries + 14 senses, 14 timeline events for the book, recipe (17 of 19 sections); X: not searched · next: Class 10 science ch-02 (jesc102)
