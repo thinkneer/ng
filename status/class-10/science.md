@@ -20,11 +20,12 @@ _Started 2 Jan 2027 by the hourly NCERT run (queue: `status/ncert-queue.md` → 
 ## Done
 - **Setup (2 Jan 2027):** classes.json live (086), subject.json with all 13 chapters, pattern, exam date, timeline (14 events, 4 pictures reused from other subjects).
 - **ch-01 Chemical Reactions and Equations (2 Jan 2027):** 19 sections (the ash that weighs more; four signs; words to symbols; why balance; balancing as a ledger; state symbols; combination and the lime cycle; heat out and in; decomposition by heat, electricity and light; displacement; double displacement; naming the type; redox by oxygen, by hydrogen; corrosion; rancidity; four reactions in the lab). 14 own figures (3 pinned, 1 stepped), 1 living graph (ash against oxygen supplied), 3 numericals, 1 derivation, 2 draw pads, 3 mnemonics, 28 questions, 14 cards, 2 famous problems (where your food goes; balancing by algebra), 3 videos for everyone + 1 for the admin, 16 new dictionary words + 14 science senses, recipe `book.json` (17 of 19 sections linked).
+- **ch-02 Acids, Bases and Salts (2 Jan 2027):** 24 sections on one question (which is winning, H⁺ or OH⁻?): indicators by colour and smell; acids with metals, carbonates, bases and oxides; what acids and bases share; why water matters; diluting; the pH scale; strong against concentrated; pH in the body, teeth, rain, soil and stings; families and pH of salts; chlor-alkali, bleaching powder, baking soda, washing soda; water of crystallisation; plaster of Paris; two listed practicals. 15 own figures (3 pinned, 1 stepped), 1 living graph, 4 numericals, 1 derivation (five chemicals from salt), 2 draw pads, 28 questions, 15 cards, 2 famous problems, 3 videos, 21 new dictionary words + 7 science senses, 4 timeline events, recipe `book.json` (23 of 24 sections). Logarithms are not used (CBSE leaves them out); the factor of ten is taught in words.
 
 ## Corrections
 - none yet
 
 ## What's next
-1. ch-02 Acids, Bases and Salts (`jesc102`), then in book order to ch-13.
+1. ch-03 Metals and Non-metals (`jesc103`), then in book order to ch-13.
 2. `bank-check science --class 10` once Units I–V each have chapters.
 3. Layout maps: the book sets its activities beside the text, so recipes only for now.
