@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 10 science ch-04 · 2027-01-02 18:24 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -256,7 +255,7 @@ Check which book is current for 2026–27 before the first chapter of each subje
 - [x] science setup + ch-01 Chemical Reactions and Equations · 2 Jan 2027
 - [x] science ch-02 Acids, Bases and Salts
 - [x] science ch-03 Metals and Non-metals · 2 Jan 2027
-- [ ] science ch-04 Carbon and its Compounds
+- [x] science ch-04 Carbon and its Compounds · 2 Jan 2027 (recipe `book.json` still to do: the PDF is over the 10 MB Drive limit and ncert.nic.in reset every connection)
 - [ ] science ch-05 Life Processes
 - [ ] science ch-06 Control and Coordination
 - [ ] science ch-07 How do Organisms Reproduce?
@@ -761,3 +760,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 15:45 UTC · Class 10 · science setup + ch-01 Chemical Reactions and Equations · subject set up from the official 2026–27 sample paper and syllabus (39 questions, 22 Feb 2027); chapter on one question (which atoms changed partners?): 19 sections, 14 own figures (3 pinned, 1 stepped), 1 living graph, 28 questions, 14 cards, 2 famous problems, 3 checked videos + 1 for the admin, 16 new dictionary entries + 14 senses, 14 timeline events for the book, recipe (17 of 19 sections); X: not searched · next: Class 10 science ch-02 (jesc102)
 - 2027-01-02 16:34 UTC · Class 10 · science ch-02 Acids, Bases and Salts · new chapter on one question (which is winning, H⁺ or OH⁻?): 24 sections, 15 own figures (3 pinned, 1 stepped), 1 living graph, 4 numericals, 28 questions, 15 cards, 2 famous problems, 3 checked videos, 21 new dictionary entries + 7 senses, 4 timeline events, recipe (23 of 24 sections); X: not searched · next: Class 10 science ch-03 (jesc103)
 - 2027-01-02 17:33 UTC · Class 10 · science ch-03 Metals and Non-metals · new chapter on one question (how easily does this atom let go of its outer electrons?): 24 sections, 17 own figures (4 pinned, 1 stepped), 1 living graph, 4 numericals, 28 questions, 15 cards, 2 famous problems, 4 checked videos, 14 new dictionary entries + 6 senses, 5 timeline events, recipe (23 of 24 sections); X: not searched · next: Class 10 science ch-04 (jesc104)
+- 2027-01-02 19:00 UTC · Class 10 · science ch-04 Carbon and its Compounds · new chapter on one question (where do carbon's four hands go?): 24 sections, 22 own figures (3 pinned, 1 stepped), 1 living graph, 3 numericals, 1 derivation, 28 questions, 15 cards, 2 famous problems, 3 checked videos, 16 new dictionary entries + 18 science senses, 4 timeline events; no recipe (read the book through Drive's text; PDF over 10 MB, ncert.nic.in down); X: not searched · next: Class 10 science ch-05 (jesc105)

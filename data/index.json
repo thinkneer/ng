@@ -2539,7 +2539,7 @@
                         ]
                       },
                       "cards": 13,
-                      "mnemonics": 4
+                      "mnemonics": 8
                     },
                     {
                       "id": "ch-06",
@@ -9452,12 +9452,47 @@
                       "number": 4,
                       "title": "Carbon and its Compounds",
                       "unit": "I",
-                      "items": {},
-                      "marks_hint": null,
-                      "summary": null,
-                      "questions": 0,
-                      "question_types": {},
-                      "mnemonics": 4
+                      "items": {
+                        "notes": true,
+                        "mustknow": true,
+                        "formulas": true,
+                        "sheets": true,
+                        "cards": true,
+                        "questions": true
+                      },
+                      "marks_hint": "about 6–8 of Unit I's 25 marks (estimate)",
+                      "summary": "Where do carbon's four hands go? That one question explains covalent bonds, diamond and graphite, chains and rings, isomers, names, burning, addition and substitution, ethanol, ethanoic acid, esters and soap.",
+                      "questions": 28,
+                      "question_types": {
+                        "mcq": 10,
+                        "ar": 3,
+                        "vsa2": 5,
+                        "sa3": 5,
+                        "la5": 3,
+                        "case": 2
+                      },
+                      "diagrams": [],
+                      "blocks": {
+                        "explain": 15,
+                        "fill": 7,
+                        "figure": 4,
+                        "video": 3,
+                        "draw": 3,
+                        "compare": 1,
+                        "steps": 1,
+                        "derive": 1,
+                        "numerical": 3,
+                        "mnemonic": 4,
+                        "graph": 1
+                      },
+                      "words": 4394,
+                      "read_minutes": 17,
+                      "sheets": {
+                        "derivations": 0,
+                        "problems": 2
+                      },
+                      "cards": 15,
+                      "mnemonics": 8
                     }
                   ]
                 },
@@ -9628,10 +9663,10 @@
               "papers": [],
               "timeline": true,
               "counts": {
-                "notes": 3,
-                "mustknow": 3,
-                "formulas": 3,
-                "questions": 3,
+                "notes": 4,
+                "mustknow": 4,
+                "formulas": 4,
+                "questions": 4,
                 "chapters": 13
               },
               "exam_mode": "built"

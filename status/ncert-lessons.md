@@ -477,6 +477,12 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 
 ## Run notes (newest first)
 _Runs up to Class 11 English project-viva were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
+- **2 Jan 2027 · Class 10 Science ch-04:** "four hands" does the work of valency, isomers, 2n + 2, addition and substitution: one plain picture carried through 24 sections beats a new idea in each.
+- Never draw a fifth bond, even for one step of an `ng-steps`: show the free hands as half-lines that the last step joins up.
+- Molecules by script: one function for overlapping shells, one for bond lines. The gold bond is always the one that changes.
+- A PDF over 10 MB: `read_file_content` on Drive gives the full text, enough to write from; the recipe waits for the PDF.
+- `\ce{}` turns the full stop in "conc." into a dot in the middle: write `->[conc H2SO4]`.
+- Keep the early `ng-draw` pads for the two drawings boards ask most (here methane's dots and the micelle): the app takes the first two.
 - **2 Jan 2027 · Class 10 Science ch-03:** one question runs the whole chapter both ways: *how easily does it let go of its electrons?* explains reactions, and "give them back" explains extraction, refining and rust.
 - The app takes the first two numericals as paper work, so a one-step sum at the start of a chapter wastes a place: use an `ng-explain` there and keep the numericals for the real sums.
 - In a puzzle table, teach "find the highest metal it displaces and the first it cannot", and ask what the table *cannot* decide.
