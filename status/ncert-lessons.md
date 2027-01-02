@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English project-report**
+- The question of the last chapter can turn round on the writer: Meher asked who is missing from an album, and now she decides what is missing from her report. A pair of chapters that answer each other needs no introduction.
+- Draw a famous mistake as the same chart twice, once with the missing dots. Nobody has to be told what was left out. Say fairly who had asked to wait.
+- Make the model report a dictionary of numbers that must add up (160 = 40 + 120, 120 = 30 + 31 + 21 + 38) before writing a sentence of it, and let one number stay unexplained on purpose.
+- A 3-column `ng-compare` with a long quotation turns into a ribbon on the phone, and content-check passes it: use a `:::skeleton`.
+- Before linking a word, read its senses: *draft* would have opened the army meaning for English. A wrong meaning is worse than no link.
+
 **2 Jan 2027 · Class 11 English project-plan**
 - Let the model project fail on its trial evening. A guess that explains 4 gaps out of 34 teaches testing better than any rule, and it gives the viva its best minute.
 - Find the true thing that *is* the chapter's question: the first person on the Moon, missing from the photographs because he held the camera.
