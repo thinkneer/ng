@@ -6958,6 +6958,98 @@
    "card": true
   }
  ],
+ "english-core/reading-case": [
+  {
+   "id": "rc-tauns",
+   "title": "Round the edges of a chart",
+   "trick": "**T**igers **A**re **U**sually **S**een at **N**ight",
+   "meaning": [
+    "**T**itle · **A**xes · **U**nit · **S**tart of the scale · **N**ote under the chart."
+   ],
+   "prompt": "Which five edges do you read before the middle of a chart?"
+  },
+  {
+   "id": "rc-cor",
+   "title": "Three doubts about a cause",
+   "trick": "**COR**relation: **C**hance, **O**ther cause, **R**eversed",
+   "meaning": [
+    "**C**hance: would it happen again? · **O**ther cause: does a third thing move both? · **R**eversed: does B lead to A?"
+   ],
+   "prompt": "Which three doubts come before the word *because*?"
+  },
+  {
+   "id": "case-percentage-points",
+   "title": "Per cent changes",
+   "trick": "**From–to, or points**",
+   "meaning": [
+    "48% to 60% = 'from 48% to 60%' or 'by 12 percentage points' — never 'by 12' or 'by 60%'."
+   ],
+   "prompt": "How do you state a change between two percentages?"
+  },
+  {
+   "id": "case-correlation",
+   "title": "Link, not cause",
+   "trick": "**A survey shows a link, not a cause**",
+   "meaning": [
+    "Heavier screen users sleep less = correlation within the sample; it does not prove screens cause poor sleep, and it does not prove a ban would fix it."
+   ],
+   "prompt": "What can a survey's data support, and what can it not?"
+  },
+  {
+   "id": "rc-points",
+   "title": "Percentage points",
+   "trick": "Percentage points",
+   "meaning": [
+    "Say 'from 48% to 60%' or 'by 12 percentage points'. 'By 12' or 'by 60%' loses the mark."
+   ],
+   "card": true
+  },
+  {
+   "id": "rc-figure",
+   "title": "Quote the figure",
+   "trick": "Quote the figure",
+   "meaning": [
+    "Name the category or year and give the value with its unit — hours, per cent, people — exactly as the chart has it."
+   ],
+   "card": true
+  },
+  {
+   "id": "rc-link",
+   "title": "Link, not cause",
+   "trick": "Link, not cause",
+   "meaning": [
+    "Infer only what the numbers show: 'late screen users sleep less here', not 'screens cause poor sleep'."
+   ],
+   "card": true
+  },
+  {
+   "id": "rc-rows",
+   "title": "Rows or columns?",
+   "trick": "Rows or columns?",
+   "meaning": [
+    "Reading a column for a row is the classic Q2 slip; follow a line-graph point down to the x-axis with your pencil."
+   ],
+   "card": true
+  },
+  {
+   "id": "rc-trend-words",
+   "title": "Describe a trend",
+   "trick": "Describe a trend",
+   "meaning": [
+    "Verb + start + end + period: 'rose from 40% to 60% between 2015 and 2020'. 'Increased' alone gives no figure."
+   ],
+   "card": true
+  },
+  {
+   "id": "rc-work-it",
+   "title": "Work the sum on paper",
+   "trick": "Work the sum on paper",
+   "meaning": [
+    "Share = part ÷ total × 100. Write the working in the margin, then the answer with its unit: per cent, people, hours."
+   ],
+   "card": true
+  }
+ ],
  "english-core/note-making": [
   {
    "id": "nm-teachers",
@@ -8872,80 +8964,6 @@
     "Scissors show it for a few cases; the pen proves it for all."
    ],
    "prompt": "What is the difference between verifying and proving?"
-  }
- ],
- "english-core/reading-case": [
-  {
-   "id": "case-percentage-points",
-   "title": "Per cent changes",
-   "trick": "**From–to, or points**",
-   "meaning": [
-    "48% to 60% = 'from 48% to 60%' or 'by 12 percentage points' — never 'by 12' or 'by 60%'."
-   ],
-   "prompt": "How do you state a change between two percentages?"
-  },
-  {
-   "id": "case-correlation",
-   "title": "Link, not cause",
-   "trick": "**A survey shows a link, not a cause**",
-   "meaning": [
-    "Heavier screen users sleep less = correlation within the sample; it does not prove screens cause poor sleep, and it does not prove a ban would fix it."
-   ],
-   "prompt": "What can a survey's data support, and what can it not?"
-  },
-  {
-   "id": "rc-points",
-   "title": "Percentage points",
-   "trick": "Percentage points",
-   "meaning": [
-    "Say 'from 48% to 60%' or 'by 12 percentage points'. 'By 12' or 'by 60%' loses the mark."
-   ],
-   "card": true
-  },
-  {
-   "id": "rc-figure",
-   "title": "Quote the figure",
-   "trick": "Quote the figure",
-   "meaning": [
-    "Name the category or year and give the value with its unit — hours, per cent, people — exactly as the chart has it."
-   ],
-   "card": true
-  },
-  {
-   "id": "rc-link",
-   "title": "Link, not cause",
-   "trick": "Link, not cause",
-   "meaning": [
-    "Infer only what the numbers show: 'late screen users sleep less here', not 'screens cause poor sleep'."
-   ],
-   "card": true
-  },
-  {
-   "id": "rc-rows",
-   "title": "Rows or columns?",
-   "trick": "Rows or columns?",
-   "meaning": [
-    "Reading a column for a row is the classic Q2 slip; follow a line-graph point down to the x-axis with your pencil."
-   ],
-   "card": true
-  },
-  {
-   "id": "rc-trend-words",
-   "title": "Describe a trend",
-   "trick": "Describe a trend",
-   "meaning": [
-    "Verb + start + end + period: 'rose from 40% to 60% between 2015 and 2020'. 'Increased' alone gives no figure."
-   ],
-   "card": true
-  },
-  {
-   "id": "rc-work-it",
-   "title": "Work the sum on paper",
-   "trick": "Work the sum on paper",
-   "meaning": [
-    "Share = part ÷ total × 100. Write the working in the margin, then the answer with its unit: per cent, people, hours."
-   ],
-   "card": true
   }
  ],
  "english-core/writing-notice": [
