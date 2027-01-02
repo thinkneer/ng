@@ -153,7 +153,6 @@ _Checked 23 Dec 2026: Biology has its six practical chapters (ch-14 to ch-19). P
 **Next lane:** see *Order now* at the top of this file.
 
 ## Claimed
-- Class 11 english-core project-plan · 2027-01-02 11:21 UTC
 
 ## What every run does (the steps are in the task's prompt; this is the summary)
 0. **Read `status/ncert-lessons.md` first** and apply it: it is what earlier runs learnt about note-taking, the books' layouts and mistakes to avoid. It overrides habit, never CLAUDE.md.
@@ -349,7 +348,7 @@ School year: provisional pattern. Science written for a future doctor, silently 
 - [x] english-core reading-case (own passages and charts) · 2 Jan 2027
 - [x] english-core skills-listening (unit D set up; listening, 5 marks) · 2 Jan 2027
 - [x] english-core skills-speaking (speaking, 5 marks) · 2 Jan 2027
-- [ ] english-core project-plan Project: choosing and planning (CBSE syllabus, no NCERT unit)
+- [x] english-core project-plan (choosing and planning) · 2 Jan 2027
 - [ ] english-core project-report Project: the report and the portfolio (CBSE syllabus)
 - [ ] english-core project-viva Project: the viva (CBSE syllabus)
 - [hold] hindi-core setup (add it to the Science stream in data/classes.json) + about-aroh, then Aroh chapters, one per run
@@ -742,3 +741,4 @@ _(one line per run: UTC time · lane · item · what was added · what the next 
 - 2027-01-02 08:35 UTC · Class 11 · english-core reading-case Case-based passage with charts · new skills chapter on one question (does the number say that?): 14 sections, one own passage on counting tigers with real figures carried through, 10 own figures in Read (1 pinned, 1 stepped), 1 living graph, Playfair's 1786 graph (public domain), 25 questions (five full 8-mark passages with charts), 12 cards, 2 checked videos, 7 new dictionary entries + 3 senses, 4 timeline events; no recipe (no NCERT unit); X: nothing credible found · next: english-core internal assessment (listening, speaking, project)
 - 2027-01-02 09:29 UTC · Class 11 · english-core skills-listening Listening · unit D (school marks) set up, new chapter on one question (what was said, and what did I hear?): 14 sections, 7 own figures in Read (2 pinned, 1 stepped), 2 listening blocks, 2 living graphs, three full 5-mark tests with scripts, 12 cards, 3 checked videos, 6 new dictionary entries + 1 sense, 4 timeline events with 1 public-domain picture (also in Read); no question bank (as in the Class 12 practical chapters), no recipe (no NCERT unit); X: not searched · next: english-core skills-speaking
 - 2027-01-02 10:45 UTC · Class 11 · english-core skills-speaking Speaking · new skills chapter on one question (what did you give me, and what did I do with it?): 13 sections, 7 own figures in Read (2 pinned, 1 stepped), a model one-minute talk and a nine-turn model discussion kept in the script, 2 listening blocks, 3 practice cards, 12 cards, 3 checked videos, 5 new dictionary entries + 4 words opened to Class 11, 4 timeline events with Raphael's Plato and Aristotle (public domain, also in Read); no question bank (as in Listening), no recipe (no NCERT unit); X: not searched · next: english-core project (split it: project-plan, project-report, project-viva)
+- 2027-01-02 11:50 UTC · Class 11 · english-core project-plan Project plan · new skills chapter on one question (what would surprise me here?): 14 sections, one invented project (who is missing from our albums?) carried from the odd page to a one-page proposal, 7 own figures in Read (2 pinned, 1 stepped), Armstrong in Aldrin's visor (NASA, public domain, also on the timeline), 12 cards, 2 checked videos, 8 new dictionary entries + 8 words opened to Class 11, 4 timeline events; no question bank (as in Listening and Speaking), no recipe (no NCERT unit); X: not searched · next: english-core project-report (go on with the same project)

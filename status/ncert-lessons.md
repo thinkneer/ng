@@ -465,6 +465,13 @@ _Condensed on 13 Dec 2026 (run 13) from the run notes of Class 12 Physics ch-01,
 ## Run notes (newest first)
 _Runs up to Class 11 English writing-poster were folded into Lessons on 2 Jan 2027. Next condense after 8 more runs or 40 lines._
 
+**2 Jan 2027 · Class 11 English project-plan**
+- Let the model project fail on its trial evening. A guess that explains 4 gaps out of 34 teaches testing better than any rule, and it gives the viva its best minute.
+- Find the true thing that *is* the chapter's question: the first person on the Moon, missing from the photographs because he held the camera.
+- An invented study needs its numbers in the script from the start (40 = 6 + 4 + 30), so that figure, text, sum and proposal cannot disagree. Write them in the status file for the chapters that go on with it.
+- Check famous stories before using them: Wald's armour tale and the "30 per cent better" premortem are both tidier than their sources.
+- Wikimedia refuses the original file (429) but often gives the `1280px-` or `1920px-` thumbnail at once: try that first.
+
 **2 Jan 2027 · Class 11 English skills-speaking**
 - Read the Class 12 chapter on the same skill first and choose another centre: that one teaches the shape of a turn, this one what passes between two turns.
 - One measured number can carry a chapter: a gap of 0.2 s against 0.6 s to find a word proves that speaking is made of listening. Draw it to scale.
